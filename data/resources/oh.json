@@ -84,7 +84,10 @@
   "phone": "",
   "url": "https://www.neighborupcle.org/",
   "source": "https://www.neighborupcle.org/community-grants",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "east-cleveland"
+  ]
  },
  {
   "id": "oh-invest-in-neighborhoods",
@@ -776,7 +779,10 @@
   "phone": "614-257-6300",
   "url": "https://www.cul.org/",
   "source": "https://www.cul.org/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ]
  },
  {
   "id": "urban-league-greater-cleveland",
@@ -808,7 +814,10 @@
   "phone": "513-281-9955",
   "url": "https://www.ulgso.org/",
   "source": "https://www.ulgso.org/contact",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "cincinnati-avondale"
+  ]
  },
  {
   "id": "akron-urban-league",
@@ -935,7 +944,10 @@
   "phone": "216-354-0896",
   "url": "https://www.100blackmencle.org/",
   "source": "https://www.100blackmencle.org",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "east-cleveland"
+  ]
  },
  {
   "id": "aacc-cincinnati",
@@ -1037,7 +1049,10 @@
   "phone": "216-795-7077",
   "url": "https://karamuhouse.org/",
   "source": "https://karamuhouse.org/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "cleveland-fairfax"
+  ]
  },
  {
   "id": "king-arts-complex",
@@ -1053,7 +1068,10 @@
   "phone": "614-645-5464",
   "url": "https://kingartscomplex.com/",
   "source": "https://kingartscomplex.com/?p=159",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ]
  },
  {
   "id": "paul-laurence-dunbar-house",
@@ -1067,7 +1085,10 @@
   "phone": "",
   "url": "https://www.ohiohistory.org/?p=996",
   "source": "https://ohiohistory.org/?p=996",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "west-dayton"
+  ]
  },
  {
   "id": "art-tatum-resource-center",
@@ -1711,7 +1732,10 @@
   "start": "Volunteer, partner or donate through GEO's website, or check its events page for what's coming up.",
   "url": "https://www.geononprofit.org/",
   "source": "https://www.geononprofit.org/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "southwest-springfield"
+  ]
  },
  {
   "id": "oh-cvso",
@@ -2333,7 +2357,10 @@
   "phone": "937-268-6571",
   "url": "https://dayton.jobcorps.gov/",
   "source": "https://dayton.jobcorps.gov/contact",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "west-dayton"
+  ]
  },
  {
   "id": "dayton-mcvsc",
@@ -2365,7 +2392,10 @@
   "start": "Email gwdi@udayton.edu or visit 1169 West Third Street, and join the mailing list to hear when applications open.",
   "url": "https://udayton.edu/centers/crotty/incubator.php",
   "source": "https://udayton.edu/centers/crotty/incubator.php",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "west-dayton"
+  ]
  },
  {
   "id": "springfield-public-defender",
@@ -3306,6 +3336,1306 @@
   "phone": "440-240-1655",
   "url": "https://www.lorainhealth-dentistry.org/",
   "source": "https://www.lorainhealth-dentistry.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-avondale-library",
+  "name": "Avondale Branch Library",
+  "place": "Avondale, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cincinnati-avondale"
+  ],
+  "what": "Public library branch at 3566 Reading Road. It reopened on November 7, 2026 after a renovation. It has a renovated meeting room with maker equipment, a larger lower-level meeting room with a kitchenette, more study rooms, a quiet group study area, a children's space, WiFi, a laptop kiosk and homework help.",
+  "who": "Anyone. Adults 18 and older can reserve a meeting room.",
+  "start": "Call or stop by the branch, or reserve a room on the library website.",
+  "phone": "513-369-4440",
+  "url": "https://chpl.org/locations/av",
+  "source": "https://chpl.org/next-generation/avondale",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-avondale-development-corp",
+  "name": "Avondale Development Corporation",
+  "place": "Avondale, Cincinnati, Ohio",
+  "need": "own",
+  "also": [
+   "housing",
+   "organize"
+  ],
+  "communities": [
+   "cincinnati-avondale"
+  ],
+  "what": "Community development corporation at 3635 Reading Road that leads housing, real estate and economic development in Avondale. It runs the Avondale Homeownership Program, the Avondale Home Improvement Program (matching grants and forgivable loans for exterior repairs), and an Economic Mobility Fund for emergency mortgage, rent and utility help. It also hosts Avondale Day and financial literacy events.",
+  "who": "Avondale residents and homeowners.",
+  "start": "Call or email the office to ask about the homeownership or home repair programs.",
+  "phone": "513-764-0986",
+  "url": "https://growavondale.org/",
+  "source": "https://growavondale.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-avondale-ambrose-clement-health-center",
+  "name": "Ambrose H. Clement Health Center (Cincinnati Health Department)",
+  "place": "Avondale, Cincinnati, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "cincinnati-avondale"
+  ],
+  "what": "City health center at 3559 Reading Road, Suite 101. It offers medical care, a pharmacy, and walk-in STI testing. Medical and pharmacy are open Monday to Friday, 8am to 5pm.",
+  "who": "Patients of the Cincinnati Health Department health centers.",
+  "start": "Call the medical line to make an appointment. Arrive 30 minutes early.",
+  "phone": "513-357-7300",
+  "url": "https://www.cincinnati-oh.gov/health/chd-primary-health-care/ambrose-h-clement-health-center/",
+  "source": "https://www.cincinnati-oh.gov/health/chd-primary-health-care/ambrose-h-clement-health-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-walnut-hills-library",
+  "name": "Walnut Hills Branch Library",
+  "place": "Walnut Hills, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cincinnati-walnut-hills"
+  ],
+  "what": "Public library branch at 2533 Kemper Lane, renovated in 2022. It has seven small and medium meeting and study rooms plus one larger community room, laptop kiosks, charging stations, WiFi, homework help and parking.",
+  "who": "Anyone. Adults 18 and older can reserve a meeting room.",
+  "start": "Call or visit the branch, or reserve a room on the library website.",
+  "phone": "513-369-6053",
+  "url": "https://chpl.org/locations/wh",
+  "source": "https://chpl.org/locations/wh",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-walnut-hills-redevelopment-foundation",
+  "name": "Walnut Hills Redevelopment Foundation",
+  "place": "Walnut Hills, Cincinnati, Ohio",
+  "need": "own",
+  "also": [
+   "organize",
+   "aid"
+  ],
+  "communities": [
+   "cincinnati-walnut-hills"
+  ],
+  "what": "Nonprofit community development corporation working to improve life in Walnut Hills. It works on real estate development, economic development, community building and food access. Projects include the Peebles Corner Festival, Five Points Alley, urban gardens and Friday Food and Fun. Office is at 2453 Gilbert Avenue, Suite 203.",
+  "who": "Walnut Hills residents and businesses.",
+  "start": "Call or email info@walnuthillsrf.org, or sign up for the newsletter on the website.",
+  "phone": "513-593-9473",
+  "url": "https://www.walnuthillsrf.org/",
+  "source": "https://www.walnuthillsrf.org/contact",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-walnut-hills-bush-rec",
+  "name": "Bush Recreation Center",
+  "place": "Walnut Hills, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-walnut-hills"
+  ],
+  "what": "Cincinnati Recreation Commission center at 2640 Kemper Lane with a gym.",
+  "who": "People in and near Walnut Hills.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-281-1286",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/bush/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-walnut-hills-stowe-house",
+  "name": "Harriet Beecher Stowe House",
+  "place": "Walnut Hills, Cincinnati, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "cincinnati-walnut-hills"
+  ],
+  "what": "Historic 1840 Beecher family home at 2950 Gilbert Avenue, tied to the story of Uncle Tom's Cabin, Lane Seminary and the Underground Railroad. It offers house tours, exhibits, oral histories, talks, discussion groups, open mics and student field trips. Evenings and Sundays are used for programs, speakers and rentals.",
+  "who": "Visitors, students and community groups.",
+  "start": "Check open hours on the website, or call to plan a visit or ask about rentals.",
+  "phone": "513-751-0651",
+  "url": "https://stowehousecincy.org/",
+  "source": "https://stowehousecincy.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-west-end-library",
+  "name": "West End Branch Library",
+  "place": "West End, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cincinnati-west-end"
+  ],
+  "what": "Public library branch at 805 Ezzard Charles Drive. It reopened after renovation in September 2023. It has two study spaces you can reserve, an outdoor patio, a kids and teens area, a laptop kiosk, WiFi and homework help.",
+  "who": "Anyone.",
+  "start": "Call or visit the branch, or reserve a study space on the library website.",
+  "phone": "513-369-6026",
+  "url": "https://chpl.org/locations/wt/",
+  "source": "https://chpl.org/locations/wt/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-west-end-seven-hills-neighborhood-houses",
+  "name": "Seven Hills Neighborhood Houses",
+  "place": "West End, Cincinnati, Ohio",
+  "need": "aid",
+  "also": [
+   "gather",
+   "housing",
+   "culture"
+  ],
+  "communities": [
+   "cincinnati-west-end"
+  ],
+  "what": "Neighborhood house at 901 Findlay Street. Its Daily Bread Room gives out donated food every day. Emergency help includes a food and household pantry and a clothing store, plus holiday food and gifts. It also does housing and community development, athletics, and runs the West End Art Gallery. The building has a gym, meeting rooms and a kitchen that can be rented for events.",
+  "who": "West End residents and individuals in need.",
+  "start": "Call the main number to ask about food help or renting space. Park on Baymiller Street and use the Baymiller entrance.",
+  "phone": "513-407-5362",
+  "url": "https://7hillsnh.com/",
+  "source": "https://7hillsnh.com/basic-needs/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-west-end-lincoln-rec",
+  "name": "Lincoln Recreation Center",
+  "place": "West End, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-west-end"
+  ],
+  "what": "Cincinnati Recreation Commission center at 1027 Linn Street.",
+  "who": "People in and near the West End.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-721-6514",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/lincoln/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-bond-hill-rec",
+  "name": "Bond Hill Recreation Center",
+  "place": "Bond Hill, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-bond-hill"
+  ],
+  "what": "Cincinnati Recreation Commission center at 1501 Elizabeth Place, with a playground.",
+  "who": "People in and near Bond Hill.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-242-9565",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/bond-hill/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-bond-hill-port",
+  "name": "The Port: Bond Hill revitalization",
+  "place": "Bond Hill, Cincinnati, Ohio",
+  "need": "own",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "communities": [
+   "cincinnati-bond-hill"
+  ],
+  "what": "The county's public development agency is rebuilding the Reading Road business district with retail space for small neighborhood businesses. A partner rehabs and sells homes in Bond Hill, and Woodward Career Technical High School students are building new homes on Ryland Avenue. The work follows the Bond Hill and Roselawn community plan.",
+  "who": "Bond Hill home buyers, small businesses and residents.",
+  "start": "See the Available Homes page on the Port website, or call the Port.",
+  "phone": "513-621-3000",
+  "url": "https://cincinnatiport.org/projects/bond-hill/",
+  "source": "https://cincinnatiport.org/projects/bond-hill/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-bond-hill-woodward-career-tech",
+  "name": "Woodward Career Technical High School",
+  "place": "Bond Hill, Cincinnati, Ohio",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "communities": [
+   "cincinnati-bond-hill"
+  ],
+  "what": "Cincinnati Public Schools career-tech high school at 7005 Reading Road. Its Manufacturing Employment Pipeline programs give students on-the-job manufacturing training.",
+  "who": "Cincinnati Public Schools students.",
+  "start": "Call the school, or use the district's Register to Enroll page.",
+  "phone": "513-363-9300",
+  "url": "https://woodwardcareertech.cps-k12.org/",
+  "source": "https://woodwardcareertech.cps-k12.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-evanston-community-council",
+  "name": "Evanston Community Council",
+  "place": "Evanston, Cincinnati, Ohio",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "communities": [
+   "cincinnati-evanston"
+  ],
+  "what": "Resident council for Evanston. It works on beautification, business, education, health, housing and advocacy, and puts on the Memorial Day Parade, Festival of Neighbors and Evanston Community Day.",
+  "who": "Evanston residents.",
+  "start": "Call or email contactevanstoncouncil@gmail.com to become a member or ask to speak at a meeting.",
+  "phone": "513-281-2775",
+  "url": "https://www.evanstoncinci.org/",
+  "source": "https://www.evanstoncinci.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-evanston-food-pantry",
+  "name": "Evanston Food Pantry",
+  "place": "Evanston, Cincinnati, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "cincinnati-evanston"
+  ],
+  "what": "Food pantry run by the Evanston Community Council at Grace A.M.E. Church, 1627 Fairfax Avenue. Open Thursdays, 2pm to 4pm.",
+  "who": "Neighbors from more than 30 zip codes, mostly in Cincinnati.",
+  "start": "Go on a Thursday between 2pm and 4pm, or call first with questions.",
+  "phone": "513-281-2775",
+  "url": "https://www.evanstoncinci.org/foodpantry",
+  "source": "https://www.evanstoncinci.org/foodpantry",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-evanston-employment-resource-center",
+  "name": "Evanston Employment Resource Center",
+  "place": "Evanston, Cincinnati, Ohio",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cincinnati-evanston"
+  ],
+  "what": "Evanston Community Council job center in the Five Points Flat Iron Building, 3301 Montgomery Road. Free computers, internet, printing, faxing and copying. One-on-one help with resumes, cover letters, job searches, career goals, school applications and the FAFSA, plus referrals and skills workshops. Open Tuesday to Thursday, 10am to 2pm.",
+  "who": "Anyone 18 or older.",
+  "start": "Walk in for self-help or quick help from 10am to 1pm. Call to book in-depth help.",
+  "phone": "513-281-2775",
+  "url": "https://www.evanstoncinci.org/eerc",
+  "source": "https://www.evanstoncinci.org/eerc",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-evanston-rec",
+  "name": "Evanston Recreation Center",
+  "place": "Evanston, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-evanston"
+  ],
+  "what": "Cincinnati Recreation Commission center at 3204 Woodburn Avenue with a gym and playground.",
+  "who": "People in and near Evanston.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-861-9417",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/evanston/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "lincoln-heights-village",
+  "name": "Village of Lincoln Heights",
+  "place": "Lincoln Heights, Cincinnati area, Ohio",
+  "need": "lead",
+  "also": [],
+  "communities": [
+   "lincoln-heights"
+  ],
+  "what": "Village government at 1201 Steffen Avenue. The website posts council meeting schedules, agendas and minutes, community events, newsletters, voter registration links, and sign-up for mass text and call alerts.",
+  "who": "Lincoln Heights residents.",
+  "start": "Check the council meeting schedule on the village website and attend, or call village hall.",
+  "phone": "513-733-5900",
+  "url": "https://vlho.org/",
+  "source": "https://vlho.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "lincoln-heights-health-center",
+  "name": "Lincoln Heights Health Center (The HealthCare Connection)",
+  "place": "Lincoln Heights, Cincinnati area, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "lincoln-heights"
+  ],
+  "what": "Community health center at 1401 Steffen Avenue with medical, dental, behavioral health and a pharmacy. It has a sliding fee discount program and help enrolling in health insurance. Hours are Monday to Wednesday 8am to 4:30pm, Thursday 8am to 6:30pm, Friday 8am to 2pm.",
+  "who": "Residents of northern Hamilton County.",
+  "start": "Call medical appointments at 513-588-3623 or dental at 513-483-3088.",
+  "phone": "513-554-4100",
+  "url": "https://www.healthcare-connection.org/locations",
+  "source": "https://www.healthcare-connection.org/locations",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "lincoln-heights-outreach",
+  "name": "Lincoln Heights Outreach",
+  "place": "Lincoln Heights, Cincinnati area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "lincoln-heights"
+  ],
+  "what": "Nonprofit at 9913 Wayne Avenue listed by the village for food and clothing. Programs include the Lincoln Heights Food Pantry, a clothing closet, a food distribution center and Cafe Hope.",
+  "who": "Lincoln Heights residents.",
+  "start": "Call the office to ask when the pantry and clothing closet are open.",
+  "phone": "513-744-6260",
+  "url": "https://vlho.org/residents/safety_and_health.php",
+  "source": "https://vlho.org/residents/safety_and_health.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "forest-park-library",
+  "name": "Forest Park Branch Library",
+  "place": "Forest Park, Cincinnati area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "forest-park"
+  ],
+  "what": "Public library branch at 660 Northland Boulevard. It has a meeting room, a study room, a MakerSpace, a laptop kiosk, WiFi, homework help, a drive-thru and holds lockers.",
+  "who": "Anyone. Adults 18 and older can reserve a meeting room.",
+  "start": "Call or visit the branch, or reserve a room on the library website.",
+  "phone": "513-369-4478",
+  "url": "https://chpl.org/locations/fo",
+  "source": "https://chpl.org/locations/fo",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-hough-cpl-hough-branch",
+  "name": "Cleveland Public Library - Hough Branch",
+  "place": "Hough, Cleveland, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-hough"
+  ],
+  "what": "Public library branch at 1566 Crawford Road with a meeting room that seats up to 40 and can be reserved in advance. Free wifi and public computers. During the school year it offers America Reads tutoring and a Kids Cafe with free bagged lunches for children.",
+  "who": "The public.",
+  "start": "Visit Monday through Saturday, 10am to 6pm, or call to reserve the meeting room.",
+  "phone": "216-623-6997",
+  "url": "https://cpl.org/locations/hough/",
+  "source": "https://cpl.org/locations/hough/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-hough-thurgood-marshall-rec",
+  "name": "Thurgood Marshall Recreation Center",
+  "place": "Hough, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-hough"
+  ],
+  "what": "City of Cleveland recreation center at 8611 Hough Avenue.",
+  "who": "The public.",
+  "start": "Call the center or use the city's Parks and Recreation Locator for programs.",
+  "phone": "216-664-4045",
+  "url": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "source": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-hough-fatima-family-center",
+  "name": "Fatima Family Center (Catholic Charities)",
+  "place": "Hough, Cleveland, Ohio",
+  "need": "aid",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "communities": [
+   "cleveland-hough"
+  ],
+  "what": "Family center at 6600 Lexington Avenue in Hough. Runs a food pantry, after-school program for grades K to 8, kids club, summer camp, teen leadership, arts classes, parenting classes, health screenings, computer lab and classes, emergency job clothing for women, and the Silver Threads program for adults 55 and older.",
+  "who": "Youth, families, adults and seniors in the surrounding communities.",
+  "start": "Call during business hours (Monday to Friday 9am to 6pm, Saturday 10am to 2pm) or use the contact form.",
+  "phone": "216-391-0505",
+  "url": "https://www.ccdocle.org/locations/fatima-family-center",
+  "source": "https://www.ccdocle.org/locations/fatima-family-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-hough-baseball-heritage-museum",
+  "name": "Baseball Heritage Museum",
+  "place": "Hough, Cleveland, Ohio",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-hough"
+  ],
+  "what": "Baseball museum at 6601 Lexington Avenue, next to League Park. Offers exhibits, school field trips and tours, and a League Park Academy.",
+  "who": "The public and school groups.",
+  "start": "Check the website for current hours, or call to set up a field trip or tour.",
+  "phone": "216-789-1083",
+  "url": "https://www.baseballheritagemuseum.org/",
+  "source": "https://www.baseballheritagemuseum.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-glenville-cpl-glenville-branch",
+  "name": "Cleveland Public Library - Glenville Branch",
+  "place": "Glenville, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-glenville"
+  ],
+  "what": "Public library branch at 11900 St. Clair Avenue. Staff work with neighborhood churches, community groups and schools, and the branch serves as a link between Ward 9 residents and their councilman.",
+  "who": "The public.",
+  "start": "Visit Monday, Tuesday and Thursday 10 to 7, or Wednesday, Friday and Saturday 10 to 6.",
+  "phone": "216-623-6983",
+  "url": "https://cpl.org/locations/glenville/",
+  "source": "https://cpl.org/locations/glenville/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-glenville-glenville-rec",
+  "name": "Glenville Recreation Center",
+  "place": "Glenville, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-glenville"
+  ],
+  "what": "City of Cleveland recreation center at 680 E. 113th Street.",
+  "who": "The public.",
+  "start": "Call the center or use the city's Parks and Recreation Locator for programs.",
+  "phone": "216-664-2516",
+  "url": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "source": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-glenville-st-martin-de-porres",
+  "name": "St. Martin de Porres Family Center (Catholic Charities)",
+  "place": "Glenville, Cleveland, Ohio",
+  "need": "aid",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-glenville"
+  ],
+  "what": "Family center at 1264 E. 123rd Street, in the heart of Glenville. Runs a food pantry (3rd Tuesday and Wednesday of each month, 9am to noon), meal delivery for homebound older adults, emergency help with rent, utilities and eviction, ID and birth certificate vouchers, children's shoes and clothing, an after-school program, teen leadership, and Parents As Teachers.",
+  "who": "Food pantry: residents of ZIP codes 44106, 44108, 44110 and 44112. Emergency help: low-income people in 44108, 44110 and 44119. Meals: income-eligible homebound adults 60 and older.",
+  "start": "Call Monday to Friday, 9am to 5:30pm. For the pantry, bring proof of residency; you can register the same day.",
+  "phone": "216-268-3909",
+  "url": "https://www.ccdocle.org/locations/st-martin-de-porres-family-center",
+  "source": "https://www.ccdocle.org/locations/st-martin-de-porres-family-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-glenville-glenville-collaborative",
+  "name": "The Glenville Collaborative (Catholic Charities)",
+  "place": "Glenville, Cleveland, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "cleveland-glenville"
+  ],
+  "what": "A group of over 100 member organizations working to strengthen children and families in Glenville and Collinwood. Meets the third Wednesday of each month, 12:30 to 2pm, at St. Martin de Porres Family Center.",
+  "who": "Organizations serving children and families in Glenville and Collinwood.",
+  "start": "Use the program's contact page or call Catholic Charities.",
+  "phone": "216-334-2900",
+  "url": "https://www.ccdocle.org/programs/community-based-services-for-at-risk-youth/the-glenville-collective",
+  "source": "https://www.ccdocle.org/programs/community-based-services-for-at-risk-youth/the-glenville-collective",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-fairfax-frdc",
+  "name": "Fairfax Renaissance Development Corporation",
+  "place": "Fairfax, Cleveland, Ohio",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "communities": [
+   "cleveland-fairfax"
+  ],
+  "what": "Community development corporation for Fairfax. Develops affordable and market-rate housing and commercial real estate, does community planning, code enforcement and community building, and runs a lead safe home program, rentals, and free computer classes at its Neighborhood Technology Center.",
+  "who": "Fairfax residents.",
+  "start": "Call or visit the office at 8111 Quincy Avenue, Suite 100, Monday to Friday 9am to 5pm.",
+  "phone": "216-361-8400",
+  "url": "https://fairfaxrenaissance.org/",
+  "source": "https://fairfaxrenaissance.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-fairfax-frdc-workforce",
+  "name": "Fairfax Workforce Development (FRDC)",
+  "place": "Fairfax, Cleveland, Ohio",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-fairfax"
+  ],
+  "what": "Job access, training and supportive services from Fairfax Renaissance, plus hiring events. Its technology center also helps with resumes, cover letters, online applications and job searches.",
+  "who": "Low- to moderate-income residents, with a focus on Cleveland and East Cleveland.",
+  "start": "Fill out the hiring event registration form on the program page, or call the office.",
+  "phone": "216-361-8400",
+  "url": "https://fairfaxrenaissance.org/programs-and-services/fairfax-workforce-development/",
+  "source": "https://fairfaxrenaissance.org/programs-and-services/fairfax-workforce-development/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-fairfax-langston-hughes-center",
+  "name": "The Langston Hughes Center (Cleveland Clinic Community Health and Education Center)",
+  "place": "Fairfax, Cleveland, Ohio",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "communities": [
+   "cleveland-fairfax"
+  ],
+  "what": "Cleveland Clinic community health center at 2390 E. 79th Street (E. 79th and Quincy). Offers primary care, family and internal medicine, women's health, mammography, behavioral health, community health workers, help with housing and utilities, fitness classes, a gym and yoga. Cleveland Clinic says the site now has a teaching kitchen and a food pantry open to people who meet food insecurity criteria, patients or not.",
+  "who": "Area residents and the communities around Cleveland Clinic's main campus.",
+  "start": "Call for information. For a primary care appointment, Fairfax Renaissance lists 216-445-0700.",
+  "phone": "216-361-1773",
+  "url": "https://my.clevelandclinic.org/locations/directions/287-the-langston-hughes-center-cleveland-clinic-community-health-and-education-center",
+  "source": "https://my.clevelandclinic.org/locations/directions/287-the-langston-hughes-center-cleveland-clinic-community-health-and-education-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-fairfax-fairfax-rec",
+  "name": "Fairfax Recreation Center",
+  "place": "Fairfax, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-fairfax"
+  ],
+  "what": "City of Cleveland recreation center at 2335 E. 82nd Street.",
+  "who": "The public.",
+  "start": "Call the center or use the city's Parks and Recreation Locator for programs.",
+  "phone": "216-664-4141",
+  "url": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "source": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-mount-pleasant-cpl-mt-pleasant-branch",
+  "name": "Cleveland Public Library - Mt. Pleasant Branch",
+  "place": "Mount Pleasant, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-mount-pleasant"
+  ],
+  "what": "Public library branch at 14000 Kinsman Road.",
+  "who": "The public.",
+  "start": "Visit Monday, Tuesday and Thursday 10 to 7, or Wednesday, Friday and Saturday 10 to 6.",
+  "phone": "216-623-7032",
+  "url": "https://cpl.org/locations/mtpleasant/",
+  "source": "https://cpl.org/locations/mtpleasant/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-mount-pleasant-alexander-hamilton-rec",
+  "name": "Alexander Hamilton Recreation Center",
+  "place": "Mount Pleasant, Cleveland, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cleveland-mount-pleasant"
+  ],
+  "what": "City of Cleveland recreation center at 13200 Kinsman Road.",
+  "who": "The public.",
+  "start": "Call the center or use the city's Parks and Recreation Locator for programs.",
+  "phone": "216-664-4121",
+  "url": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "source": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-mount-pleasant-thea-bowman-center",
+  "name": "The Thea Bowman Center",
+  "place": "Mount Pleasant, Cleveland, Ohio",
+  "need": "aid",
+  "also": [
+   "school",
+   "health"
+  ],
+  "communities": [
+   "cleveland-mount-pleasant"
+  ],
+  "what": "Nonprofit at 11901 Oakfield Avenue (E. 120th and Union) that supports the people of Mt. Pleasant. Gives out food every Saturday 9:30 to 10:30am, with hot meals, pantry items and bread. Also offers adult literacy and GED prep, computer classes, senior programs, and after-school and summer programs for youth.",
+  "who": "The Mt. Pleasant community.",
+  "start": "Come by for Saturday food support, or call or email info@theabowmancenter.com to join a program.",
+  "phone": "216-491-0699",
+  "url": "https://www.theabowmancenter.org/",
+  "source": "https://www.theabowmancenter.org/explore",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-near-east-king-lincoln-bronzeville-lincoln-theatre",
+  "name": "Lincoln Theatre",
+  "place": "King-Lincoln Bronzeville, Near East Side, Columbus, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ],
+  "what": "A landmark in African American and jazz history at 769 E. Long St. Renovated performing arts center with concerts, Community Conversations, a free Artist Production Development Workshop, a dance initiative, a summer camp and a Young Artist Development Program. The theatre and Club Lincoln can be rented.",
+  "who": "The Columbus community, local artists and young people.",
+  "start": "Check the event calendar for shows, or use the Book Your Event page to rent space.",
+  "url": "https://www.lincolntheatrecolumbus.com/",
+  "source": "https://www.lincolntheatrecolumbus.com/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-near-east-king-lincoln-bronzeville-osu-healthy-community-center",
+  "name": "Ohio State Healthy Community Center",
+  "place": "Near East Side, Columbus, Ohio",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ],
+  "what": "Wellness center at 1600 E. Long St., the former Martin Luther King library branch. Offers health screenings for concerns like high blood pressure and diabetes, smoking cessation, a teaching kitchen, a Healthy Cafe, youth programs like Kids in the Kitchen, and a Moms2B meeting site. Three conference rooms are open to nonprofits and local groups.",
+  "who": "Near East Side residents, families, seniors, and local organizations that need meeting space.",
+  "start": "Call or stop in during open hours (Monday to Friday, plus Saturday morning).",
+  "phone": "614-292-9671",
+  "url": "https://wexnermedical.osu.edu/locations/healthy-community-center",
+  "source": "https://wexnermedical.osu.edu/health-equity/healthy-community-center/building-and-programming",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-near-east-king-lincoln-bronzeville-area-commission",
+  "name": "Near East Area Commission",
+  "place": "Near East Side, Columbus, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ],
+  "what": "The neighborhood's area commission. It works on advocacy, responsible development and preserving cultural heritage, and gives residents a voice with city officials and developers.",
+  "who": "Near East Side residents.",
+  "start": "Attend a meeting: 6:30 p.m. on the second Thursday of the month at the Near East Neighborhood Pride Center, 1393 E. Broad St.",
+  "url": "https://cbusareacommissions.org/near-east/",
+  "source": "https://cbusareacommissions.org/near-east/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-linden-cml-linden-branch",
+  "name": "Columbus Metropolitan Library, Linden Branch",
+  "place": "Linden, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "school",
+   "work"
+  ],
+  "communities": [
+   "columbus-linden"
+  ],
+  "what": "New two-level library branch at 2223 Cleveland Ave. with three meeting rooms and 10 study rooms, a Learning Center, a Business Center, public computers, and kids, tween and teen spaces. Meeting rooms are free during regular hours.",
+  "who": "Anyone can use the branch. To book a meeting room you need a library card and must be 18 or older.",
+  "start": "Reserve a room on the library website or with staff help, up to 90 days ahead.",
+  "phone": "614-645-2275",
+  "url": "https://www.columbuslibrary.org/?p=36203",
+  "source": "https://www.columbuslibrary.org/?p=36203",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-linden-community-center",
+  "name": "Linden Community Center (Columbus Recreation and Parks)",
+  "place": "Linden, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "aid"
+  ],
+  "communities": [
+   "columbus-linden"
+  ],
+  "what": "City community center at 1350 Briarwood Ave. with a gym, fitness and weight rooms, dance, art, ceramics and gymnastics rooms, a game room and a kitchen. Hosts free Mobile Produce Markets during the year.",
+  "who": "Linden and Columbus residents. Classes need a Columbus Recreation and Parks Leisure Card.",
+  "start": "Get a Leisure Card, then register for classes through ActiveNet, or call the center.",
+  "phone": "614-645-3067",
+  "url": "https://columbusrecparks.com/community-center/linden/",
+  "source": "https://columbusrecparks.com/community-center/linden/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-linden-greater-columbus-community-house",
+  "name": "Greater Columbus Community House (formerly St. Stephen's Community House)",
+  "place": "Linden, Columbus, Ohio",
+  "need": "aid",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "columbus-linden"
+  ],
+  "what": "Community house at 1500 E. 17th Ave. that has served the Linden area since 1965. Runs a Mid-Ohio Market food shop, early childhood education, after-school and summer STEAM programs for youth, senior services for people 60 and older, family services, and rental and utility help for extremely low-income Columbus residents.",
+  "who": "Linden families, kids, seniors and low-income Columbus residents.",
+  "start": "Call or visit, or pick a program on the website and choose Learn More.",
+  "phone": "614-294-6347",
+  "url": "https://greatercolumbusch.org/",
+  "source": "https://greatercolumbusch.org/about/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-linden-primaryone-east-17th",
+  "name": "PrimaryOne Health, East 17th Ave Location",
+  "place": "Linden, Columbus, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "columbus-linden"
+  ],
+  "what": "Community health center location at 1500 E. 17th Ave., in the same building as the Greater Columbus Community House.",
+  "who": "Patients in the Linden area.",
+  "start": "Call the location to make an appointment.",
+  "phone": "614-645-2700",
+  "url": "https://www.primaryonehealth.org/locations/",
+  "source": "https://www.primaryonehealth.org/locations/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "southwest-springfield-southside-incubator",
+  "name": "Southside Incubator (The Conscious Connect CDC)",
+  "place": "Southwest Springfield, Springfield, Ohio",
+  "need": "business",
+  "also": [
+   "gather",
+   "organize"
+  ],
+  "communities": [
+   "southwest-springfield"
+  ],
+  "what": "Economic empowerment and community innovation hub at 515 S. Yellow Springs St., called the front porch of Southwest Springfield's business district. Offers culturally relevant technical assistance, business development resources and a place to gather and collaborate. The Conscious Connect CDC also runs parks and green spaces, housing and literacy work.",
+  "who": "Entrepreneurs, residents, artists, nonprofits and neighborhood leaders.",
+  "start": "Visit the incubator page on The Conscious Connect website to connect.",
+  "url": "https://theconsciousconnect.org/incubator",
+  "source": "https://theconsciousconnect.org/incubator",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "southwest-springfield-family-needs",
+  "name": "Family Needs Inc. food pantry",
+  "place": "Southwest Springfield, Springfield, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "southwest-springfield"
+  ],
+  "what": "Food pantry at 36 E. Grand Ave., listed by the City of Springfield under Southwest Springfield. Pantry Tuesday 10 a.m. to noon by appointment only, and a sandwich giveaway Thursday 10 a.m. to noon (city list from October 2025).",
+  "who": "People who need food. Some programs may ask for ID or proof of residency.",
+  "start": "Times may have changed since the city's list was posted. Make an appointment for the pantry.",
+  "url": "https://springfieldohio.gov/?p=5886",
+  "source": "https://springfieldohio.gov/?p=5886",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "southwest-springfield-soup-kitchen",
+  "name": "Springfield Soup Kitchen",
+  "place": "Southwest Springfield, Springfield, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "southwest-springfield"
+  ],
+  "what": "Free community meals at 830 W. Main St., Monday and Wednesday 5 to 6 p.m., listed by the City of Springfield under Southwest Springfield (city list from October 2025).",
+  "who": "Anyone who needs a meal.",
+  "start": "Times may have changed since the city's list was posted. Go during meal hours.",
+  "url": "https://springfieldohio.gov/?p=5886",
+  "source": "https://springfieldohio.gov/?p=5886",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-dml-west-branch",
+  "name": "Dayton Metro Library, West Branch",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "Public library branch at 300 Abbey Ave. (45417). Rooms include a Community Room for 50, two conference rooms for up to 18, small group and tutor rooms, a 12-seat Tech Lab and a Tech Studio.",
+  "who": "The public.",
+  "start": "Visit during open hours, or reserve a room through the library's room booking system. Closed Sundays.",
+  "phone": "937-463-2665",
+  "url": "https://www.daytonmetrolibrary.org/locations/23/",
+  "source": "https://www.daytonmetrolibrary.org/locations/23/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-gdrc",
+  "name": "Greater Dayton Recreation Center",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "City of Dayton recreation center at 2021 W. Third Street. The city's Recreation and Youth Services Division runs programs for youth, teens, adults and seniors, including fitness classes at its centers.",
+  "who": "Dayton residents and visitors of all ages.",
+  "start": "Call the center for programs and passes, or see the city's Recreation page.",
+  "phone": "937-333-4732",
+  "url": "https://www.daytonohio.gov/422",
+  "source": "https://www.daytonohio.gov/422",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-dakota-center",
+  "name": "The Dakota Center",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "Community center at 33 Barnett Street serving youth and seniors since 1965. It runs a Homework Club after-school program with a meal, the Golden Age club for seniors 55 and older, summer camp and Vipers basketball. Its stated vision is to be a leading institution in Inner-West Dayton.",
+  "who": "Homework Club: K-8 students in Montgomery County, first come, first served. Golden Age club: seniors 55 and older.",
+  "start": "Homework Club enrollment opens before each school year and before the second semester. Office hours are Monday to Friday, 10am to 5pm.",
+  "phone": "937-228-8961",
+  "url": "https://dakotacenter.org/about/",
+  "source": "https://dakotacenter.org/about/contact/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-charles-drew-health-center",
+  "name": "Charles Drew Health Center (First Flight Health Centers)",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "Community health center at 1323 West Third St. offering family medicine, internal medicine, pediatrics, behavioral health and patient support. Formerly Community Health Centers of Greater Dayton.",
+  "who": "Patients of all ages. It accepts Medicaid, Medicare, private insurance and patients without insurance, with a sliding fee scale for uninsured patients.",
+  "start": "Call for an appointment. Open Monday 8am to 7pm and Tuesday to Friday 8am to 5pm.",
+  "phone": "937-461-4336",
+  "url": "https://firstflighthealthcenters.org/charles-drew-health-center/",
+  "source": "https://firstflighthealthcenters.org/charles-drew-health-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-gettysburg-grocery",
+  "name": "Gettysburg Grocery (Homefull)",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "Nonprofit full-service grocery store opened by Homefull in 2025 at 811 S. Gettysburg, part of Homefull's 16 Acre Project, which it calls a pillar of healthy living in West Dayton. It has a deli, fresh produce, meat and a rewards program. Homefull accepts SNAP/EBT and Produce Perks at all of its sites.",
+  "who": "Anyone can shop.",
+  "start": "Open Monday to Friday 8am to 7pm, Saturday and Sunday 8am to 6pm.",
+  "phone": "937-519-0845",
+  "url": "https://gettysburggrocery.org/",
+  "source": "https://www.homefull.org/food",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-wright-dunbar-center",
+  "name": "Wright-Dunbar Interpretive Center and Wright Cycle Company",
+  "place": "Wright-Dunbar, West Dayton, Dayton, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "National Park Service visitor center and the Wright brothers' Fourth Shop at 16 South Williams Street, part of Dayton Aviation Heritage National Historical Park.",
+  "who": "The public.",
+  "start": "Visit Wednesday to Sunday, 9am to 4pm. Closed Thanksgiving, Christmas and New Year's Day.",
+  "phone": "937-345-0433",
+  "url": "https://www.nps.gov/daav/planyourvisit/hours.htm",
+  "source": "https://www.nps.gov/daav/planyourvisit/hours.htm",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "west-dayton-development-trust-fund-board",
+  "name": "West Dayton Development Trust Fund Advisory Board (City of Dayton)",
+  "place": "West Dayton, Dayton, Ohio",
+  "need": "organize",
+  "also": [
+   "fund"
+  ],
+  "communities": [
+   "west-dayton"
+  ],
+  "what": "City board that oversees a fund meant to primarily benefit the growth and development of West Dayton. Seven voting members include two picked by the West Priority Land Use Committee and two with business leadership experience who understand West Dayton's needs.",
+  "who": "Members are appointed by the City Commission and the West Priority Land Use Board.",
+  "start": "Read the board page and the city's agendas and minutes, or call the city's main line.",
+  "phone": "937-333-3333",
+  "url": "https://daytonohio.gov/1339/West-Dayton-Development-Trust-Fund-Advis",
+  "source": "https://daytonohio.gov/1339/West-Dayton-Development-Trust-Fund-Advis",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "trotwood-dml-branch",
+  "name": "Dayton Metro Library, Trotwood Branch",
+  "place": "Trotwood, Ohio (Dayton area)",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "trotwood"
+  ],
+  "what": "Public library branch at 855 E. Main St. Rooms include a Community Room for 48, a 10-seat conference room, a group study room for up to 6 and two 4-person quads.",
+  "who": "The public.",
+  "start": "Visit during open hours, or reserve a room through the library's online booking system. Closed Sundays.",
+  "phone": "937-463-2665",
+  "url": "https://www.daytonmetrolibrary.org/locations/20/",
+  "source": "https://www.daytonmetrolibrary.org/locations/20/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "trotwood-tccac",
+  "name": "Trotwood Community and Cultural Arts Center",
+  "place": "Trotwood, Ohio (Dayton area)",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "trotwood"
+  ],
+  "what": "City-run center at 4000 Lake Center Drive with a rentable community room, with or without kitchen. Civic clubs pay $70 an hour and Trotwood residents $95 an hour. Residents get 20% off and nonprofits 15% off.",
+  "who": "Civic clubs, residents, nonprofits and others who rent the space.",
+  "start": "Apply with the city's Indoor Facilities Reservation form. Rentals must be paid one week before the event.",
+  "phone": "937-854-7228",
+  "url": "https://trotwood.org/public-works-department/rental-of-parks-and-facilities/",
+  "source": "https://trotwood.org/public-works-department/rental-of-parks-and-facilities/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "trotwood-premier-physician-center",
+  "name": "Trotwood Physician Center (Premier Physician Network)",
+  "place": "Trotwood, Ohio (Dayton area)",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "trotwood"
+  ],
+  "what": "Primary care practice at 3038 Olive Road offering care for the whole family, in-person and video visits, and same-day appointments.",
+  "who": "Patients of all ages; new patients are welcome.",
+  "start": "Call or schedule online. Open Monday to Thursday 8am to 5pm and Friday 8am to 3pm.",
+  "phone": "937-208-7050",
+  "url": "https://www.premierhealth.com/trotwood-physician-center",
+  "source": "https://premierhealth.com/locations/primary-care/3038-olive-rd/trotwood-physician-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "trotwood-madison-historical-society",
+  "name": "Trotwood-Madison Historical Society (Iams Homestead Museum)",
+  "place": "Trotwood, Ohio (Dayton area)",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "trotwood"
+  ],
+  "what": "Local history society based in the Iams House, built in 1847, at 349 S. Broadway in Trotwood.",
+  "who": "The public.",
+  "start": "The museum opens by appointment. Use the contacts on the city's historical society page.",
+  "phone": "",
+  "url": "https://trotwood.org/community/trotwood-historical-society/",
+  "source": "https://trotwood.org/community/trotwood-historical-society/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "east-cleveland-public-library",
+  "name": "East Cleveland Public Library",
+  "place": "East Cleveland, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "communities": [
+   "east-cleveland"
+  ],
+  "what": "The city's public library at 14101 Euclid Avenue. It has meeting rooms, internet and computer access, a Creative Print Center, notary and passport services, tax forms, events and programs, the Icabod Flewellen Collection, Shaw High School yearbooks, and the Greg L. Reese Performing Arts Center.",
+  "who": "East Cleveland residents and anyone who visits the library.",
+  "start": "Visit the library or check its site for hours, events and meeting room information.",
+  "phone": "216-541-4128",
+  "url": "https://www.eastclevelandpubliclibrary.org/",
+  "source": "https://www.eastclevelandpubliclibrary.org/info",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "east-cleveland-stephanie-tubbs-jones-health-center",
+  "name": "Cleveland Clinic Stephanie Tubbs Jones Health Center",
+  "place": "East Cleveland, Cleveland area, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "east-cleveland"
+  ],
+  "what": "Cleveland Clinic health center at 13944 Euclid Ave. in East Cleveland. It offers an Express Care clinic for urgent care, plus primary and specialty care and a lab.",
+  "who": "Patients needing urgent, primary or specialty care.",
+  "start": "Call or check the site. Hours vary by specialty and service.",
+  "phone": "216-767-4242",
+  "url": "https://my.clevelandclinic.org/locations/stephanie-tubbs-jones-health-center",
+  "source": "https://my.clevelandclinic.org/locations/stephanie-tubbs-jones-health-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "east-cleveland-salvation-army-pantry",
+  "name": "The Salvation Army East Cleveland (Doan Avenue) Food Pantry",
+  "place": "East Cleveland, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "east-cleveland"
+  ],
+  "what": "Salvation Army location at 1507 Doan Avenue that helps area residents with basic needs. Its food pantry gives food to individuals and families in need. New clients are seen Tuesday and Wednesday, 9:00 to 11:30 AM.",
+  "who": "Individuals and families in need.",
+  "start": "Come during new client hours or call for more information.",
+  "phone": "216-249-4334",
+  "url": "https://www.salvationarmyusa.org/oh/east-cleveland/doan-avenue-corps/",
+  "source": "https://www.salvationarmyusa.org/oh/east-cleveland/doan-avenue-corps/hunger/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "east-cleveland-chambers-empowerment-center",
+  "name": "Chambers Community Empowerment Center (East Cleveland City Schools)",
+  "place": "East Cleveland, Cleveland area, Ohio",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "communities": [
+   "east-cleveland"
+  ],
+  "what": "The transformation and technology hub of East Cleveland City Schools. It provides tools and resources to support the academic and career goals of young people, and partners with families and community members.",
+  "who": "East Cleveland students, families and community members.",
+  "start": "Contact East Cleveland City Schools through the center's page.",
+  "phone": "",
+  "url": "https://www.east-cleveland.k12.oh.us/Domain/488",
+  "source": "https://www.east-cleveland.k12.oh.us/Domain/488",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warrensville-heights-library",
+  "name": "Cuyahoga County Public Library, Warrensville Heights Branch",
+  "place": "Warrensville Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "communities": [
+   "warrensville-heights"
+  ],
+  "what": "Library branch at 4415 Northfield Road with meeting, study and Zoom rooms to reserve, a drive-up window, an audio recording studio, an Innovation Center with 3D printers and sewing machines, a Student Success Center, a pollinator garden, and a Greater Cleveland Food Bank Kids Cafe. The city lists a monthly mobile food pantry here on the 2nd Thursday.",
+  "who": "Anyone. Kids Cafe and the Student Success Center serve young people.",
+  "start": "Visit the branch or reserve a room on the library site.",
+  "phone": "216-464-5280",
+  "url": "https://cuyahogalibrary.org/branches/warrensville-heights",
+  "source": "https://cuyahogalibrary.org/branches/warrensville-heights",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warrensville-heights-civic-senior-center",
+  "name": "Warrensville Heights Civic & Senior Center",
+  "place": "Warrensville Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "warrensville-heights"
+  ],
+  "what": "City center at 4567 Green Road with services and activities for seniors and adults. Partners provide health talks, screenings and programs. Residents can rent rooms for adult events. The city also holds a yearly Black History Program on the last Wednesday in February.",
+  "who": "Senior and adult residents of Warrensville Heights.",
+  "start": "Call the center, open Monday to Friday, 9 a.m. to 5 p.m.",
+  "phone": "216-587-1250",
+  "url": "https://cityofwarrensville.com/201/Civic-Senior-Center",
+  "source": "https://cityofwarrensville.com/201/Civic-Senior-Center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warrensville-heights-ymca",
+  "name": "Warrensville Heights Family YMCA",
+  "place": "Warrensville Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "health",
+   "school"
+  ],
+  "communities": [
+   "warrensville-heights"
+  ],
+  "what": "YMCA at 4433 Northfield Road with an indoor pool, gym, fitness center, community garden, child watch, swim lessons, teen and youth programs, day camp, adaptive programs and community health programs.",
+  "who": "Families, youth, teens and adults.",
+  "start": "Visit or call the branch.",
+  "phone": "216-518-9622",
+  "url": "https://www.clevelandymca.org/locations/warrensville-heights-family-ymca",
+  "source": "https://www.clevelandymca.org/locations/warrensville-heights-family-ymca",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warrensville-heights-nourish-pantry",
+  "name": "Nourish Plus Food Pantry at Cleveland Clinic South Pointe Hospital",
+  "place": "Warrensville Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "warrensville-heights"
+  ],
+  "what": "Free groceries, including produce, meat and staples, at South Pointe Hospital, 4180 Warrensville Heights Blvd. (Entrance 2, Medical Office Building A, Suite SPS2-412). It also offers free group nutrition lessons. Walk-in hours are Thursday, 1 to 3 p.m. Other times are by appointment.",
+  "who": "Patients, Cleveland Clinic caregivers and community neighbors who meet Ohio income guidelines.",
+  "start": "Walk in Thursday afternoon or call to schedule.",
+  "phone": "216-491-6352",
+  "url": "https://my.clevelandclinic.org/locations/south-pointe-hospital/guest-services/support",
+  "source": "https://my.clevelandclinic.org/locations/south-pointe-hospital/guest-services/support",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warrensville-heights-pantry-list",
+  "name": "Warrensville Heights Food Pantry List (City of Warrensville Heights)",
+  "place": "Warrensville Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "warrensville-heights"
+  ],
+  "what": "City list of nearby food pantries with days and times. Pantries in Warrensville Heights include The Word Church (18909 S. Miles Rd.), Aldersgate United Methodist Church (4067 Eastwood Lane), a mobile pantry at South Pointe Hospital on the 1st and 3rd Friday, and the library branch mobile pantry.",
+  "who": "Residents who need food.",
+  "start": "Check the list for the pantry, day and time that works for you.",
+  "phone": "",
+  "url": "https://www.cityofwarrensville.com/328",
+  "source": "https://www.cityofwarrensville.com/328",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-junction-coalition",
+  "name": "The Junction Coalition",
+  "place": "Junction, Toledo, Ohio",
+  "need": "organize",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "toledo-junction"
+  ],
+  "what": "Nonprofit grassroots group in Toledo's Junction community that gives neighbors a voice with local, state and federal government. In 2023 it won a three-year, $600,000 CDC grant to prevent childhood lead poisoning through community engagement, education and family support. The city's Junction Neighborhood Master Plan was prepared with and for the coalition.",
+  "who": "Junction residents and local business owners.",
+  "start": "Read about its work through the source page. Its own website did not load when checked.",
+  "phone": "",
+  "url": "https://kaptur.house.gov/media-center/press-releases/kaptur-junction-coalition-announce-600000-cdc-grant-award-combat-lead",
+  "source": "https://kaptur.house.gov/media-center/press-releases/kaptur-junction-coalition-announce-600000-cdc-grant-award-combat-lead",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-junction-art-tatum-zone",
+  "name": "Art Tatum Zone",
+  "place": "Junction, Toledo, Ohio",
+  "need": "school",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "communities": [
+   "toledo-junction"
+  ],
+  "what": "Community group with an office at 435 Nebraska Ave. It runs Bright Beginning early learning for ages 3 to 5, afterschool programs (Tatum Town Kids and ARTrepreneurs, Monday to Thursday, 2:30 to 5:30 pm), school hubs at Robinson Elementary and Jones Leadership Academy, Artful Minds, and student success planning.",
+  "who": "Children, students and families in the neighborhood.",
+  "start": "Call or visit the website to sign up for programs.",
+  "phone": "419-902-5902",
+  "url": "https://www.arttatumzone.org/",
+  "source": "https://www.arttatumzone.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-junction-urban-wholistics",
+  "name": "Urban Wholistics at Tatum Park",
+  "place": "Junction, Toledo, Ohio",
+  "need": "school",
+  "also": [
+   "aid",
+   "health"
+  ],
+  "communities": [
+   "toledo-junction"
+  ],
+  "what": "Grassroots group that runs Tatum Park, a community green space at 1209 City Park Ave. open sunrise to sunset. It offers free weekly spring, summer and fall farming lessons for students, the student-run Urban South Youth Farmers Market at Tatum Park in summer, guided tours, and health and wellness events.",
+  "who": "Students and neighbors.",
+  "start": "Visit Tatum Park or sign up for youth farming lessons on the website.",
+  "phone": "",
+  "url": "https://www.urbanwholistics.org/",
+  "source": "https://www.urbanwholistics.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-near-east-king-lincoln-bronzeville-cml-mlk-branch",
+  "name": "Columbus Metropolitan Library, Martin Luther King Branch",
+  "place": "Near East Side, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "columbus-near-east-king-lincoln-bronzeville"
+  ],
+  "what": "Public library branch at 1467 E. Long St. Groups can use library meeting rooms free of charge during the branch's regular hours.",
+  "who": "Anyone can use the branch. To book a meeting room you need a library card and must be 18 or older.",
+  "start": "Reserve a room on the library website or with staff help, up to 90 days ahead.",
+  "phone": "614-645-2275",
+  "url": "https://www.columbuslibrary.org/",
+  "source": "https://columbuslibrary.org/branch-address-location-hours-of-operations-2024-01",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-junction-hope-center-pantry",
+  "name": "Hope Center Food Pantry (Art Tatum Zone)",
+  "place": "Junction, Toledo, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "toledo-junction"
+  ],
+  "what": "Free groceries and a hot meal on Tuesdays, 4 to 5 pm, at 531 Pinewood Ave.",
+  "who": "Anyone who needs food.",
+  "start": "Come on Tuesday between 4 and 5 pm.",
+  "phone": "419-902-5902",
+  "url": "https://www.arttatumzone.org/",
+  "source": "https://www.arttatumzone.org/",
   "checked": "2026-11-29"
  }
 ]
