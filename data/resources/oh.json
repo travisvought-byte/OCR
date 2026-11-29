@@ -1636,5 +1636,19 @@
   "url": "https://www.franklincountyohio.gov/Agency-Directory/Veterans-Service-Commission",
   "source": "https://www.franklincountyohio.gov/Agency-Directory/Veterans-Service-Commission",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "springfield-ccpl-meeting-rooms",
+  "name": "Clark County Public Library",
+  "place": "Springfield, Ohio",
+  "need": "gather",
+  "also": [],
+  "what": "Free community rooms at every library location for nonprofit, civic, cultural and educational groups, plus smaller meeting rooms, study rooms and a recording booth at the Main Library.",
+  "who": "Community rooms: outside groups with a nonprofit, civic, cultural or educational purpose. Meeting rooms: anyone 18 or older.",
+  "start": "Book online at ccplohio.libcal.com with a library card. Community rooms need at least a week's notice; smaller meeting rooms open up to three days ahead, for up to three hours a day.",
+  "phone": "937-328-6903",
+  "url": "https://www.ccplohio.org/meeting-spaces/",
+  "source": "https://www.ccplohio.org/meeting-spaces/",
+  "checked": "2026-11-29"
  }
 ]
