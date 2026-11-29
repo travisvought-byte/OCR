@@ -85,7 +85,9 @@ pages = {p: parse(p) for p in paths + ['404.html']}
 symbols = set(re.findall(r'<symbol id="([^"]+)"', (ROOT / 'assets/icons.svg').read_text(encoding='utf-8')))
 
 # 1. Every page has the basics, for search engines and screen readers.
-expected = {'index.html', 'build.html', 'help.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html'}
+expected = ({'index.html', 'build.html', 'help.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html'}
+            | {f'city/{key}.html' for key, *_ in build.CITIES}
+            | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES})
 if set(paths) != expected:
     fail(f'sitemap lists {sorted(paths)}, expected {sorted(expected)}')
 for name, p in pages.items():
