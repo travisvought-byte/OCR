@@ -1,0 +1,185 @@
+{
+ "groups": [
+  {
+   "key": "build",
+   "label": "Build community",
+   "page": "build.html",
+   "intro": "The tools people use to build and keep community: groups, land, money, places to meet, neighbors helping neighbors, civic power and the organizations already doing the work."
+  },
+  {
+   "key": "help",
+   "label": "Find help",
+   "page": "help.html",
+   "intro": "Help for you and your family: legal aid and record sealing, health care, housing, business, school, jobs, cannabis laws and veterans' benefits."
+  }
+ ],
+ "needs": [
+  {
+   "key": "organize",
+   "group": "build",
+   "icon": "organize",
+   "label": "Start and run a group",
+   "short": "Nonprofits, co-ops, block clubs",
+   "blurb": "Start a nonprofit, a co-op or a block club, and get the training to run it well.",
+   "steps": [
+    "Start with the people, not the paperwork: a handful of neighbors who meet on a set day and agree on one first project.",
+    "A block club or community council needs no filing at all. In Cincinnati, Invest in Neighborhoods lists every community council and when it meets.",
+    "If you will take donations or apply for grants, form a nonprofit. Our <a href=\"start-a-nonprofit.html\">step-by-step Ohio nonprofit guide</a> lists each filing and fee, with sources.",
+    "If members will own the business together, talk to a co-op developer before you file anything: the Ohio Employee Ownership Center, Co-op Cincy and Co-op Dayton all help groups start."
+   ]
+  },
+  {
+   "key": "own",
+   "group": "build",
+   "icon": "land",
+   "label": "Own land and buildings",
+   "short": "Land banks, land trusts, family land",
+   "blurb": "Community ownership keeps homes, lots and storefronts in the hands of the people who live there.",
+   "steps": [
+    "County land banks take in vacant and abandoned property and put it back to use. Many have side-lot programs for the neighbor next door; ask yours what it has.",
+    "A community land trust holds the land under homes so they stay affordable for the next family too.",
+    "Family land passed down without a will (heirs' property) is easy to lose. A clear title protects it; the national groups below explain how."
+   ]
+  },
+  {
+   "key": "fund",
+   "group": "build",
+   "icon": "coins",
+   "label": "Fund the work",
+   "short": "CDFIs, community foundations, grants",
+   "blurb": "Money for community groups and community businesses: mission lenders, local foundations, grants and Black-led philanthropy.",
+   "steps": [
+    "Community development financial institutions (CDFIs) are lenders certified by the U.S. Treasury to serve people and places that banks often miss.",
+    "Every big Ohio city has a community foundation that gives grants to local groups. The Cleveland Foundation and Akron Community Foundation also hold funds led by Black donors.",
+    "Writing your first grant? The free <a href=\"https://travisvought.com/grants/\">grant writing guide at travisvought.com</a> walks through it, from finding funders to the budget."
+   ]
+  },
+  {
+   "key": "gather",
+   "group": "build",
+   "icon": "calendar",
+   "label": "Places to meet",
+   "short": "Free meeting rooms, rec centers",
+   "blurb": "Free and low-cost rooms for meetings, classes and events.",
+   "steps": [
+    "Most Ohio library systems lend meeting rooms to community groups for free. Book early; rooms go fast in the evenings.",
+    "Community and recreation centers are the next stop for bigger events."
+   ]
+  },
+  {
+   "key": "aid",
+   "group": "build",
+   "icon": "food",
+   "label": "Mutual aid and food",
+   "short": "Food banks, 211, benefits",
+   "blurb": "Neighbors meeting each other's needs, backed up by food banks, 211 and public benefits.",
+   "steps": [
+    "Mutual aid starts with two lists: what people need and what people can share. Match them, and keep it going on a set schedule.",
+    "For anything you can't cover yourselves, Ohio 211 and the food banks below fill the gaps, and Ohio Benefits handles food, cash and health coverage."
+   ]
+  },
+  {
+   "key": "lead",
+   "group": "build",
+   "icon": "speech",
+   "label": "Leadership and civic power",
+   "short": "Training, voting, your representatives",
+   "blurb": "Know who represents you, vote, show up, and get trained to lead.",
+   "steps": [
+    "Look up your Ohio House and Senate members, and write to them about what your neighborhood needs.",
+    "Check your voter registration and polling place before every election.",
+    "City council and school board meetings are open to the public. Going as a group, with one clear ask, gets noticed."
+   ]
+  },
+  {
+   "key": "join",
+   "group": "build",
+   "icon": "community",
+   "label": "Organizations to join",
+   "short": "Urban League, NAACP, chambers",
+   "blurb": "Long-standing Black-led organizations with local chapters across Ohio, and the national bodies behind them.",
+   "steps": []
+  },
+  {
+   "key": "culture",
+   "group": "build",
+   "icon": "landmark",
+   "label": "Culture and history",
+   "short": "Museums, theaters, history sites",
+   "blurb": "Places that keep Black history and culture alive in Ohio, from Underground Railroad sites to theaters and arts centers.",
+   "steps": []
+  },
+  {
+   "key": "legal",
+   "group": "help",
+   "icon": "legal",
+   "label": "Legal help and record sealing",
+   "short": "Free legal aid, sealing, expungement",
+   "blurb": "Free legal aid, and help sealing or expunging a criminal record so it stops blocking jobs and housing.",
+   "steps": []
+  },
+  {
+   "key": "health",
+   "group": "help",
+   "icon": "health",
+   "label": "Health and care",
+   "short": "Health centers, mothers and babies, mental health",
+   "blurb": "Health coverage, clinics, care for mothers and babies, sickle cell support and mental health care.",
+   "steps": []
+  },
+  {
+   "key": "housing",
+   "group": "help",
+   "icon": "housing",
+   "label": "Housing and fair housing",
+   "short": "Buying a home, discrimination",
+   "blurb": "Help buying a home, housing counseling, and where to turn if you are treated unfairly.",
+   "steps": []
+  },
+  {
+   "key": "business",
+   "group": "help",
+   "icon": "work",
+   "label": "Black-owned business",
+   "short": "Certification, capital, advising",
+   "blurb": "Free advising, minority business certification and capital for Black-owned businesses.",
+   "steps": []
+  },
+  {
+   "key": "school",
+   "group": "help",
+   "icon": "cap",
+   "label": "School, scholarships and HBCUs",
+   "short": "HBCUs, scholarships, college aid",
+   "blurb": "Ohio's two HBCUs, scholarships for Black students and how to pay for college.",
+   "steps": []
+  },
+  {
+   "key": "work",
+   "group": "help",
+   "icon": "tools",
+   "label": "Jobs and training",
+   "short": "Job centers, apprenticeships",
+   "blurb": "Job centers, apprenticeships and paid training.",
+   "steps": []
+  },
+  {
+   "key": "cannabis",
+   "group": "help",
+   "icon": "leaf",
+   "label": "Cannabis laws and record relief",
+   "short": "Expungement, licenses, advocacy",
+   "blurb": "What Ohio's cannabis law now says about old records and licenses, and who is working on it.",
+   "steps": []
+  },
+  {
+   "key": "veterans",
+   "group": "help",
+   "icon": "veterans",
+   "label": "Veterans",
+   "short": "VA benefits, county offices",
+   "blurb": "Benefits for veterans and their families.",
+   "steps": []
+  }
+ ]
+}

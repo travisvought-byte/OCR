@@ -1,0 +1,85 @@
+{
+ "title": "How to start a nonprofit in Ohio",
+ "checked": "2026-11-29",
+ "cost": [
+  {
+   "label": "Ohio filing",
+   "amount": 99,
+   "source": "https://codes.ohio.gov/ohio-revised-code/section-111.16"
+  },
+  {
+   "label": "IRS Form 1023-EZ",
+   "amount": 275,
+   "source": "https://www.irs.gov/charities-non-profits/form-1023-and-1023-ez-amount-of-user-fee"
+  }
+ ],
+ "steps": [
+  {
+   "icon": "notes",
+   "title": "Write down what you do and who you serve",
+   "text": "One or two sentences. You will reuse them on every form, and they keep the group pointed the same way.",
+   "sources": [],
+   "advice": true
+  },
+  {
+   "icon": "papers",
+   "title": "File nonprofit articles of incorporation with the state",
+   "text": "File with the <a href=\"https://www.ohiosos.gov/\">Ohio Secretary of State</a>. The fee for a corporation without stock, which is what a nonprofit is, is $99.",
+   "sources": [
+    "https://codes.ohio.gov/ohio-revised-code/section-111.16"
+   ]
+  },
+  {
+   "icon": "community",
+   "title": "Seat a board of at least three directors",
+   "text": "Ohio nonprofit corporations need at least three directors unless the corporation has only one or two members. Adopt your bylaws (Ohio law calls them regulations) at the first board meeting.",
+   "sources": [
+    "https://codes.ohio.gov/ohio-revised-code/section-1702.27"
+   ]
+  },
+  {
+   "icon": "apply",
+   "title": "Get a free EIN from the IRS",
+   "text": "Apply online. If approved, the number comes right away. The IRS never charges for an EIN, so skip any site that asks you to pay.",
+   "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+   ]
+  },
+  {
+   "icon": "shield",
+   "title": "Apply for 501(c)(3) tax exemption",
+   "text": "Small groups can use the short Form 1023-EZ ($275, filed online) if gross receipts stay at $50,000 or less a year for the past three years and the next three, and total assets are $250,000 or less. Everyone else files Form 1023 ($600). Both are paid through Pay.gov.",
+   "sources": [
+    "https://www.irs.gov/charities-non-profits/form-1023-and-1023-ez-amount-of-user-fee",
+    "https://www.irs.gov/pub/irs-pdf/i1023ez.pdf"
+   ]
+  },
+  {
+   "icon": "check",
+   "title": "Register with the Ohio Attorney General",
+   "text": "Most charities in Ohio, and charities that ask Ohioans for money, must register online with the Attorney General's Charitable Law Section within six months of forming.",
+   "sources": [
+    "https://charitable.ohioago.gov/Charity-Registration/Publications/Online-Charitable-Registration-Information-Sheet"
+   ]
+  },
+  {
+   "icon": "calendar",
+   "title": "File every year",
+   "text": "Ohio: an annual report to the Attorney General, due on the 15th day of the fifth month after your fiscal year ends. The fee goes by what you raised: $0 under $5,000, $50 up to $25,000, $100 up to $50,000 and $200 above that. IRS: Form 990-N if gross receipts are normally $50,000 or less, Form 990-EZ under $200,000 in receipts and $500,000 in assets, and the full Form 990 above that.",
+   "sources": [
+    "https://charitable.ohioago.gov/Charity-Registration/Publications/Online-Charitable-Registration-Information-Sheet",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-109:1-2-02",
+    "https://www.irs.gov/charities-non-profits/form-990-series-which-forms-do-exempt-organizations-file-filing-phase-in"
+   ]
+  },
+  {
+   "icon": "update",
+   "title": "Stay active every five years",
+   "text": "File a statement of continued existence with the Secretary of State every five years. The fee is $25.",
+   "sources": [
+    "https://codes.ohio.gov/ohio-revised-code/section-111.16",
+    "https://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2021-state-agency-fees-sos.pdf"
+   ]
+  }
+ ]
+}
