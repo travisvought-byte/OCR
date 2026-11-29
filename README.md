@@ -1,1 +1,19 @@
-# OCR
+# Afromaps
+
+A free guide for Black communities, live at https://afromaps.org/. It leads with the tools neighbors use to build community together (starting and running a group, owning land and buildings, funding the work, places to meet, mutual aid, leadership and civic power, organizations to join, culture and history), then the help people need along the way (legal aid and record sealing, health, housing, Black-owned business, school and HBCUs, jobs, cannabis law, veterans). Ohio first, then the whole country.
+
+Founded by Travis Vought and Gerald Moore Jr.
+
+## How it works
+
+- `data/` holds everything: `site.json` (name, founders, contact), `needs.json` (the sections and their first steps), `resources/oh.json` and `resources/us.json` (one listing each, with its official source and the date it was checked), `howto/nonprofit.json` (the Ohio nonprofit steps) and `map/ohio.json` (the Ohio outline, from the U.S. Census Bureau via us-atlas).
+- `python3 scripts/build.py` writes every page. Edit `data/`, never the built `.html` files.
+- `python3 tests/test_site.py` checks the pages: one h1 per page, skip link, icons hidden from screen readers, internal links and anchors, https sources, and that every listing shows up.
+- GitHub Actions runs both on every push and fails if a built page is out of date.
+- GitHub Pages serves the `main` branch; `CNAME` points it at afromaps.org.
+
+## Adding a listing
+
+Add an entry to `data/resources/oh.json` (Ohio) or `us.json` (national) with `id`, `name`, `place`, `need` (a key from `needs.json`), optional `also`, `what`, `who`, `start`, optional `phone`, `url`, `source` and `checked` (YYYY-MM-DD). Only list what the organization's own site or a government page says. Then build and test.
+
+Corrections and new listings: travis@vethomeguard.org.

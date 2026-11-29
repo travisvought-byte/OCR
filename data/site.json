@@ -1,0 +1,17 @@
+{
+ "name": "Afromaps",
+ "tagline": "Build community. Find help.",
+ "description": "A free guide for Black communities: how to organize, own land, fund the work and gather, plus legal, health, housing, business and school help. Ohio first, then the whole country.",
+ "base_url": "https://afromaps.org/",
+ "repo": "https://github.com/travisvought-byte/OCR",
+ "email": "travis@vethomeguard.org",
+ "counter": "https://vhg-guide.goatcounter.com/count",
+ "founders": [
+  {"name": "Travis Vought", "role": "Founder", "url": "https://travisvought.com/",
+   "about": "builds free resource guides, including the Veteran Resource Guide and Nina's Map."},
+  {"name": "Gerald Moore Jr.", "role": "Co-founder", "url": "https://ohioweed.org/ocr",
+   "about": "hosts Ohio Cannabis Report, which covers Ohio cannabis news, politics and policy, and is president of Green Environmental Outreach (GEO), a nonprofit in Springfield, Ohio.",
+   "source": "https://ohioweed.org/ocr"}
+ ],
+ "featured_request": "https://travisvought.com/grants/featured.html"
+}
