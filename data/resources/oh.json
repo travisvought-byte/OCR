@@ -1756,5 +1756,47 @@
   "url": "https://www.cul.org/career-connect/franklin-county-trades-academy/",
   "source": "https://www.cul.org/career-connect/franklin-county-trades-academy/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-cradle-cincinnati",
+  "name": "Cradle Cincinnati",
+  "place": "Cincinnati, Ohio (Hamilton County)",
+  "need": "health",
+  "also": [],
+  "what": "A Hamilton County network working to cut infant deaths, which hit Black babies in Cincinnati hardest. Community health workers, social workers, nurses and dietitians help families get baby items, stable housing, breastfeeding support and mental health care. Its Queens Village circles are a space for Black women to rest, recharge and support each other.",
+  "who": "Pregnant people, new parents and families in Hamilton County.",
+  "start": "Use Get Connected on the website to reach a community health worker, or call.",
+  "phone": "513-803-4822",
+  "url": "https://www.cradlecincinnati.org/",
+  "source": "https://www.cradlecincinnati.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-moms2b",
+  "name": "Moms2B (Ohio State Wexner Medical Center)",
+  "place": "Columbus, Ohio",
+  "need": "health",
+  "also": [],
+  "what": "Free weekly pregnancy and parenting sessions in Columbus neighborhoods, started in 2010 to fight high rates of Black infant deaths. Sessions cover nutrition and parenting and connect moms with services.",
+  "who": "Anyone pregnant who lives in Franklin County. No other requirement.",
+  "start": "Call or email Moms2B@osumc.edu to find the nearest weekly session.",
+  "phone": "614-292-1605",
+  "url": "https://wexnermedical.osu.edu/obstetrics-gynecology/pregnancy/moms2b/prenatal-educational-sessions",
+  "source": "https://wexnermedical.osu.edu/obstetrics-gynecology/pregnancy/moms2b/prenatal-educational-sessions",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-say-yes",
+  "name": "Say Yes Cleveland",
+  "place": "Cleveland, Ohio",
+  "need": "school",
+  "also": [],
+  "what": "Support services for Cleveland Metropolitan School District students from kindergarten through 12th grade, plus gap-funding scholarships so every eligible CMSD graduate can attend college, university or an approved training program.",
+  "who": "CMSD students, graduates and their families.",
+  "start": "Read the scholarship guidebook on the website, then log in to the Say Yes scholarship portal; families can also request support online.",
+  "phone": "216-454-5400",
+  "url": "https://www.sayyescleveland.org/",
+  "source": "https://www.sayyescleveland.org/",
+  "checked": "2026-11-29"
  }
 ]

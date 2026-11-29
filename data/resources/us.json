@@ -717,5 +717,35 @@
   "url": "https://www.va.gov/",
   "source": "https://www.va.gov/health-care/how-to-apply/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "us-black-chambers",
+  "name": "U.S. Black Chambers, Inc. (USBC)",
+  "place": "Nationwide",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "National network of more than 145 Black chambers of commerce and business groups. Members get training, technical help and access to grant and capital programs, and Black-owned businesses can get free ByBlack certification and a directory listing.",
+  "who": "Black-owned businesses and Black chambers of commerce.",
+  "start": "Find a local chamber in the USBC directory, or become a member through the membership page.",
+  "url": "https://www.usblackchambers.org/",
+  "source": "https://www.usblackchambers.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "us-score",
+  "name": "SCORE",
+  "place": "Nationwide",
+  "need": "business",
+  "also": [],
+  "what": "Free, confidential one-on-one business mentoring, plus free workshops and templates, funded in part by the U.S. Small Business Administration.",
+  "who": "Anyone starting, running or growing a small business in the U.S.",
+  "start": "Enter your ZIP code on the website to be matched with a mentor, or find the nearest SCORE office.",
+  "phone": "800-634-0245",
+  "url": "https://www.score.org/",
+  "source": "https://www.score.org/",
+  "checked": "2026-11-29"
  }
 ]
