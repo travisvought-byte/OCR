@@ -200,3 +200,9 @@ footer p{max-width:none}
  .feature h2,.feature a{color:#000}
  a{color:#000}
 }
+
+/* Founders' roots: GEO in Springfield */
+.roots{background:var(--mint);border-left:6px solid var(--gold);border-radius:8px;padding:6px 22px 14px;margin:2em 0}
+.roots h2{margin-top:.6em}
+.roots ul{padding-left:1.2em}
+.roots .cta .btn{margin:4px 6px 4px 0}
