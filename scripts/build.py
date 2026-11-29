@@ -31,6 +31,8 @@ E = html.escape
 PAGES = []
 
 # Ohio cities shown on the map and on the Ohio page, with their coordinates (degrees).
+CITY_ALIASES = {'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman']}
+
 CITIES = [
     ('columbus', 'Columbus', 39.9612, -82.9988),
     ('cleveland', 'Cleveland', 41.4993, -81.6944),
@@ -41,6 +43,11 @@ CITIES = [
     ('youngstown', 'Youngstown', 41.0998, -80.6495),
     ('canton', 'Canton', 40.7989, -81.3784),
     ('springfield', 'Springfield', 39.9242, -83.8088),
+    ('lorain', 'Lorain', 41.4529, -82.1824),
+    ('lima', 'Lima', 40.7426, -84.1052),
+    ('mansfield', 'Mansfield', 40.7584, -82.5154),
+    ('warren', 'Warren', 41.2376, -80.8184),
+    ('hamilton', 'Hamilton', 39.3995, -84.5613),
     ('wilberforce', 'Wilberforce', 39.7162, -83.8780),
 ]
 
@@ -141,7 +148,9 @@ def cities_for(r):
         return []
     if 'statewide' in place or 'all of ohio' in place or place == 'statewide':
         return ['statewide']
-    found = [key for key, name, _, _ in CITIES if name.lower() in place]
+    # match a city name as a word, but not a county of the same name ("Hamilton County" is Cincinnati)
+    found = [key for key, name, _, _ in CITIES
+             if any(re.search(r'\b' + re.escape(n) + r'\b(?! county)', place) for n in [name.lower()] + CITY_ALIASES.get(key, []))]
     return found or ['elsewhere']
 
 
@@ -225,6 +234,10 @@ def ohio_map(up='', link=True, cls='ohmap'):
         dy = 1.2 if key not in ('akron',) else -1.2
         if key == 'canton':
             dy = 2.6
+        if key == 'warren':
+            label_dx, anchor, dy = 2.2, 'start', -1.0
+        if key == 'youngstown':
+            label_dx, anchor, dy = 0, 'middle', 4.6
         g = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.6"/>'
              f'<text x="{x + label_dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{E(name)}</text>')
         if link:
@@ -418,7 +431,7 @@ def build_ohio():
             + '<div data-list>' + ''.join(sections) + '</div>'
             f'<p>For national organizations, see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>.</p>')
     page('ohio.html', 'Black community resources in Ohio, by city | Afromaps',
-         'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton, Springfield and Wilberforce, Ohio.', body)
+         'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton, Springfield, Lorain, Lima, Mansfield, Warren, Hamilton and Wilberforce, Ohio.', body)
 
 
 def build_nonprofit():
