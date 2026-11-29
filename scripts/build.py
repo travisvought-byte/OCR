@@ -40,6 +40,7 @@ CITIES = [
     ('akron', 'Akron', 41.0814, -81.5190),
     ('youngstown', 'Youngstown', 41.0998, -80.6495),
     ('canton', 'Canton', 40.7989, -81.3784),
+    ('springfield', 'Springfield', 39.9242, -83.8088),
     ('wilberforce', 'Wilberforce', 39.7162, -83.8780),
 ]
 
@@ -217,7 +218,7 @@ def ohio_map(up='', link=True, cls='ohmap'):
     vb = '680 204 90 96'
     dots = []
     for key, name, x, y in pts:
-        label_dx = -2.2 if key in ('cincinnati', 'dayton', 'toledo', 'wilberforce') else 2.2
+        label_dx = -2.2 if key in ('cincinnati', 'dayton', 'toledo') else 2.2
         anchor = 'end' if label_dx < 0 else 'start'
         if key == 'canton':
             label_dx, anchor = 2.2, 'start'
@@ -267,7 +268,8 @@ def page(path, title, description, body, noindex=False):
 <meta name="description" content="{E(description)}">
 <link rel="canonical" href="{E(canonical)}">{'<meta name="robots" content="noindex">' if noindex else ''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{E(SITE['name'])}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:url" content="{E(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{E(SITE['base_url'])}assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Afromaps: Build community. Find help. A free guide for Black communities.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#123f2e">
 {structured_data(path, title, description, canonical)}
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261129">
@@ -402,7 +404,7 @@ def build_ohio():
             + '<div data-list>' + ''.join(sections) + '</div>'
             f'<p>For national organizations, see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>.</p>')
     page('ohio.html', 'Black community resources in Ohio, by city | Afromaps',
-         'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton and Wilberforce, Ohio.', body)
+         'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton, Springfield and Wilberforce, Ohio.', body)
 
 
 def build_nonprofit():
