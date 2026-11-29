@@ -3263,5 +3263,49 @@
   "url": "https://www.starkurbanleague.org/",
   "source": "https://www.starkurbanleague.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "hamilton-shared-harvest",
+  "name": "Shared Harvest Foodbank",
+  "place": "Hamilton and Middletown, Ohio (Butler County)",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Butler, Darke, Miami, Preble and Warren counties. It supplies more than 100 food pantries, meal sites and shelters, helps people apply for SNAP, and gives monthly food boxes to seniors.",
+  "who": "Anyone facing food insecurity in its five counties.",
+  "start": "Use Find Food on the website to locate a nearby pantry or meal site, or call.",
+  "phone": "513-874-0114",
+  "url": "https://www.sharedharvest.org/find-food",
+  "source": "https://www.sharedharvest.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "warren-tcap",
+  "name": "Trumbull Community Action Program (TCAP)",
+  "place": "Warren, Ohio (Trumbull County)",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Trumbull County's community action agency. Programs include winter and summer crisis help with utility bills, water bill help, a home relief grant, Head Start, and breast and cervical cancer screenings.",
+  "who": "Trumbull County households; each program has its own income rules.",
+  "start": "Call or check the program pages on the website for eligibility and how to apply. Office: 611 Main Avenue SW, Warren.",
+  "phone": "330-393-2507",
+  "url": "https://www.tcaphelps.org/",
+  "source": "https://www.tcaphelps.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "lorain-health-dentistry",
+  "name": "Lorain County Health & Dentistry",
+  "place": "Lorain and Elyria, Ohio (Lorain County)",
+  "need": "health",
+  "also": [],
+  "what": "A federally funded community health center with medical, dental, behavioral health, OB and women's health care and pharmacies, with sites in Lorain, Elyria, North Ridgeville and Oberlin. It has a sliding fee discount based on income.",
+  "who": "Anyone in Lorain County, including people without insurance.",
+  "start": "Call to make an appointment and ask about the sliding fee discount.",
+  "phone": "440-240-1655",
+  "url": "https://www.lorainhealth-dentistry.org/",
+  "source": "https://www.lorainhealth-dentistry.org/",
+  "checked": "2026-11-29"
  }
 ]
