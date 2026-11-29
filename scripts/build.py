@@ -298,6 +298,18 @@ def count_all():
 
 # ---------- pages ----------
 
+def roots(level=2, full=True):
+    r = SITE['roots']
+    h = f'h{level}'
+    pts = ''.join(f'<li>{E(x)}</li>' for x in r['points'])
+    links = ''.join(f'<a class="btn{" line" if i else ""}" href="{E(u)}">{icon("arrow")}{E(t)}</a> ' for i, (t, u) in enumerate(r['links']))
+    extra = (f'<p>{E(r["ocr"])}</p><p class="checked">Sources: '
+             + ' · '.join(f'<a href="{E(u)}" rel="noopener">{i + 1}</a>' for i, u in enumerate(r['sources'])) + '</p>') if full else ''
+    return (f'<section class="roots" aria-labelledby="roots-h"><{h} id="roots-h">{icon("pin", "", "ico hico")}{E(r["heading"])}</{h}>'
+            f'<p>{E(r["intro"])} GEO&#x27;s work includes:</p><ul>{pts}</ul><p>{E(r["why"])}</p>{extra}'
+            f'<p class="cta">{links}</p></section>')
+
+
 def build_home():
     who = ''.join(
         f'<li><a href="{E(url)}">{icon(ic)}<span><strong>{E(label)}</strong>'
@@ -331,6 +343,8 @@ def build_home():
 <p>{E(GROUPS[1]['intro'])}</p>
 {section_grid("help")}
 </section>
+
+{roots(2, full=False)}
 
 <section class="panel" aria-labelledby="who-h">
 <h2 id="who-h">I'm…</h2>
@@ -446,6 +460,7 @@ def build_about():
 <p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio and grows from there.</p>
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
+{roots(2)}
 <h2>How listings are checked</h2>
 <ol>
 <li>Every listing is read from the organization's own website or a government page, and that page is linked as its source.</li>

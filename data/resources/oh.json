@@ -1650,5 +1650,111 @@
   "url": "https://www.ccplohio.org/meeting-spaces/",
   "source": "https://www.ccplohio.org/meeting-spaces/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "springfield-naacp-3201",
+  "name": "NAACP Springfield Ohio Branch 3201",
+  "place": "Springfield, Ohio (Clark, Greene and Champaign counties)",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The local NAACP branch for Clark, Greene and Champaign counties, with an office in downtown Springfield.",
+  "who": "Anyone in Clark, Greene or Champaign county who wants to join or needs the branch's help.",
+  "start": "Join through the membership page on the branch website, or stop by the office on Tuesdays or Thursdays from noon to 2 p.m. at 20 S. Limestone St., Suite 20.",
+  "phone": "937-521-2650",
+  "url": "https://www.naacpspringfieldohio.com/",
+  "source": "https://www.naacpspringfieldohio.com/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "springfield-foundation",
+  "name": "The Springfield Foundation",
+  "place": "Springfield, Ohio (Clark County)",
+  "need": "fund",
+  "also": [],
+  "what": "Clark County's community foundation. It runs one competitive grant round a year for arts and culture, community development, education, environment, health and human services.",
+  "who": "501(c)(3) nonprofits, churches and government units serving Clark County. Groups without 501(c)(3) status can apply through a nonprofit fiscal agent. Fraternal, social, athletic and veterans' groups are not funded from its open grants.",
+  "start": "Watch for the yearly cycle (in 2026 it opened June 29 and closed August 10), then apply through the foundation's online portal. Up to three applications per group.",
+  "phone": "937-324-8773",
+  "url": "https://www.springfieldfoundation.org/grants/grant-applications.html",
+  "source": "https://www.springfieldfoundation.org/grants/grant-applications.html",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "springfield-clark-land-bank",
+  "name": "Clark County Land Bank (Clark County Land Reutilization Corporation)",
+  "place": "Springfield, Ohio (Clark County)",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "The county land bank takes in tax-foreclosed, abandoned and vacant property and puts it back to use. It runs side lot, vacant lot, rehab and affordable homes programs and lists lots and buildings for sale.",
+  "who": "Clark County residents, neighbors of vacant lots, and groups looking for land or buildings.",
+  "start": "Browse the vacant lots, homes and commercial property listed on the land bank's site, then call about the program that fits.",
+  "phone": "937-521-2160",
+  "url": "https://www.clarkcountylandbank.org/",
+  "source": "https://www.clarkcountylandbank.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "springfield-geo",
+  "name": "Green Environmental Outreach (GEO)",
+  "place": "Springfield, Ohio (Clark County)",
+  "need": "aid",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "A Springfield nonprofit working in the city's historically disenfranchised neighborhoods: free health resources and wellness services, turning neglected spaces into gardens with hands-on learning, connecting families with resources, and environmental justice advocacy on issues like air quality and data centers. Its president is one of Afromaps' two co-founders.",
+  "who": "Residents of Springfield and Clark County, especially neighborhoods that have been left out.",
+  "start": "Volunteer, partner or donate through GEO's website, or check its events page for what's coming up.",
+  "url": "https://www.geononprofit.org/",
+  "source": "https://www.geononprofit.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "oh-cvso",
+  "name": "County Veterans Service Offices (Ohio Department of Veterans Services)",
+  "place": "Statewide",
+  "need": "veterans",
+  "also": [],
+  "what": "Every Ohio county has a free veterans service office that helps file and manage VA claims, gives temporary emergency financial help, and points to other local and state help.",
+  "who": "Veterans, their dependents and surviving spouses.",
+  "start": "Find your county's office at ohiovets.gov/cvsos, or call 877-OHIO-VET.",
+  "phone": "877-644-6838",
+  "url": "https://ohiovets.gov/cvsos",
+  "source": "https://dam.assets.ohio.gov/image/upload/dvs.ohio.gov/benefits/resource-guide-2026.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-towards-employment",
+  "name": "Towards Employment",
+  "place": "Cleveland, Ohio",
+  "need": "work",
+  "also": [
+   "legal"
+  ],
+  "what": "Cleveland job program with job readiness, training for in-demand work (including manufacturing), career coaching, direct connections to employers, and services for young adults and people coming home after justice involvement.",
+  "who": "Job seekers, including young adults and people with a record.",
+  "start": "Click Get Started on the job seekers page or sign up for an info session; call or email to ask about eligibility first.",
+  "phone": "216-696-5750",
+  "url": "https://www.towardsemployment.org/",
+  "source": "https://www.towardsemployment.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-trades-academy",
+  "name": "Franklin County Trades Academy (Columbus Urban League)",
+  "place": "Columbus, Ohio",
+  "need": "work",
+  "also": [],
+  "what": "A free, full-time, seven-week skilled trades program run with Columbus State, covering construction, HVAC, electrical, carpentry and union apprenticeship paths, with OSHA-10, CPR and equipment certifications. Eligible students may get a weekly stipend.",
+  "who": "Adults 18 and older with a diploma or GED who can commit to the full schedule and pass a drug screen and background check.",
+  "start": "Fill out the interest form on the program page, then attend an Explain/Explore information session.",
+  "phone": "614-257-6300",
+  "url": "https://www.cul.org/career-connect/franklin-county-trades-academy/",
+  "source": "https://www.cul.org/career-connect/franklin-county-trades-academy/",
+  "checked": "2026-11-29"
  }
 ]

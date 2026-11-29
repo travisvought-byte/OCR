@@ -7,11 +7,50 @@
  "email": "travis@vethomeguard.org",
  "counter": "https://vhg-guide.goatcounter.com/count",
  "founders": [
-  {"name": "Travis Vought", "role": "Founder", "url": "https://travisvought.com/",
-   "about": "builds free resource guides, including the Veteran Resource Guide and Nina's Map."},
-  {"name": "Gerald Moore Jr.", "role": "Co-founder", "url": "https://ohioweed.org/ocr",
+  {
+   "name": "Travis Vought",
+   "role": "Founder",
+   "url": "https://travisvought.com/",
+   "about": "builds free resource guides, including the Veteran Resource Guide and Nina's Map."
+  },
+  {
+   "name": "Gerald Moore Jr.",
+   "role": "Co-founder",
+   "url": "https://ohioweed.org/ocr",
    "about": "hosts Ohio Cannabis Report, which covers Ohio cannabis news, politics and policy, and is president of Green Environmental Outreach (GEO), a nonprofit in Springfield, Ohio.",
-   "source": "https://ohioweed.org/ocr"}
+   "source": "https://ohioweed.org/ocr"
+  }
  ],
- "featured_request": "https://travisvought.com/grants/featured.html"
+ "featured_request": "https://travisvought.com/grants/featured.html",
+ "roots": {
+  "heading": "Rooted in Springfield",
+  "intro": "Afromaps grows out of work already happening on the ground. Co-founder Gerald Moore Jr. is president of Green Environmental Outreach (GEO), a veteran- and Black-owned nonprofit in Springfield, Ohio, founded in 2020 by Kenneth Tyree, a Black veteran.",
+  "points": [
+   "Free health resources and wellness services for neighborhoods that have been left out.",
+   "Neglected spaces turned into community gardens, with hands-on learning.",
+   "Families connected with the resources they need.",
+   "Advocacy on environmental justice in Springfield, from air quality to data centers."
+  ],
+  "why": "That is the kind of work this guide is built to help start and grow: neighbors organizing, finding land and money, and pushing for what their community needs.",
+  "ocr": "Gerald also hosts Ohio Cannabis Report, a free show on Ohio cannabis news, politics and policy, and testified at the Statehouse in June 2025 against Senate Bill 56, which rewrote what voters passed in Issue 2.",
+  "links": [
+   [
+    "Visit GEO",
+    "https://www.geononprofit.org/"
+   ],
+   [
+    "Watch Ohio Cannabis Report",
+    "https://ohioweed.org/ocr"
+   ],
+   [
+    "GEO in the Springfield listings",
+    "ohio.html#springfield-springfield-geo"
+   ]
+  ],
+  "sources": [
+   "https://www.geononprofit.org/",
+   "https://ohioweed.org/ocr",
+   "https://www.wyso.org/environment/2023-11-30/grassroots-environmental-groups-are-blooming-out-of-springfields-southwest-sides"
+  ]
+ }
 }
