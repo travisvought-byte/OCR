@@ -1798,5 +1798,32 @@
   "url": "https://www.sayyescleveland.org/",
   "source": "https://www.sayyescleveland.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "oh-medicaid",
+  "name": "Ohio Medicaid",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "Free or low-cost health coverage from the state. Since Medicaid expansion, it also covers adults under 65 without children whose income is up to 138% of the federal poverty level.",
+  "who": "Ohioans who meet the income limits, including adults without children.",
+  "start": "Apply online at benefits.ohio.gov or by phone at 844-640-6446. Questions about eligibility go to the Medicaid Consumer Hotline.",
+  "phone": "800-324-8680",
+  "url": "https://benefits.ohio.gov/",
+  "source": "https://hcjfs.org/services/medical-assistance/medicaid-expansion",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "oh-college-credit-plus",
+  "name": "College Credit Plus",
+  "place": "Statewide",
+  "need": "school",
+  "also": [],
+  "what": "Ohio's program for students in grades 7 through 12 to take college courses and earn high school and college credit at the same time. For public school students at a public Ohio college, tuition, books and fees cost nothing.",
+  "who": "College-ready Ohio students in grades 7 to 12. Homeschooled students and those choosing a private college may have some costs.",
+  "start": "Talk to your school counselor; districts share College Credit Plus information each year before February 1, and you then apply to the college.",
+  "url": "https://highered.ohio.gov/initiatives/access-acceleration/college-credit-plus",
+  "source": "https://education.ohio.gov/Topics/Ohio-Education-Options/College-Credit-Plus",
+  "checked": "2026-11-29"
  }
 ]
