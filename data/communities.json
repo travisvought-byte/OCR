@@ -1,0 +1,24 @@
+{
+ "_note": "Community pages (neighborhoods and towns). city = a CITIES key. match = words that, when found in a listing's place or description, mean the listing is right in this community. host = the local group that has agreed to steward the page (null until one says yes; record who and when).",
+ "communities": [
+  {"slug": "columbus-near-east-king-lincoln-bronzeville", "name": "Near East Side and King-Lincoln Bronzeville", "city": "columbus", "kind": "neighborhood", "match": ["King-Lincoln", "Bronzeville", "Near East", "Mount Vernon Avenue", "Mt. Vernon Ave"], "host": null},
+  {"slug": "columbus-linden", "name": "Linden", "city": "columbus", "kind": "neighborhood", "match": ["Linden"], "host": null},
+  {"slug": "cleveland-hough", "name": "Hough", "city": "cleveland", "kind": "neighborhood", "match": ["Hough"], "host": null},
+  {"slug": "cleveland-glenville", "name": "Glenville", "city": "cleveland", "kind": "neighborhood", "match": ["Glenville"], "host": null},
+  {"slug": "cleveland-fairfax", "name": "Fairfax", "city": "cleveland", "kind": "neighborhood", "match": ["Fairfax"], "host": null},
+  {"slug": "cleveland-mount-pleasant", "name": "Mount Pleasant", "city": "cleveland", "kind": "neighborhood", "match": ["Mount Pleasant", "Mt. Pleasant"], "host": null},
+  {"slug": "east-cleveland", "name": "East Cleveland", "city": "cleveland", "kind": "city", "match": ["East Cleveland"], "host": null},
+  {"slug": "warrensville-heights", "name": "Warrensville Heights", "city": "cleveland", "kind": "city", "match": ["Warrensville"], "host": null},
+  {"slug": "cincinnati-avondale", "name": "Avondale", "city": "cincinnati", "kind": "neighborhood", "match": ["Avondale"], "host": null},
+  {"slug": "cincinnati-walnut-hills", "name": "Walnut Hills", "city": "cincinnati", "kind": "neighborhood", "match": ["Walnut Hills"], "host": null},
+  {"slug": "cincinnati-west-end", "name": "West End", "city": "cincinnati", "kind": "neighborhood", "match": ["West End"], "host": null},
+  {"slug": "cincinnati-bond-hill", "name": "Bond Hill", "city": "cincinnati", "kind": "neighborhood", "match": ["Bond Hill"], "host": null},
+  {"slug": "cincinnati-evanston", "name": "Evanston", "city": "cincinnati", "kind": "neighborhood", "match": ["Evanston"], "host": null},
+  {"slug": "lincoln-heights", "name": "Lincoln Heights", "city": "cincinnati", "kind": "village", "match": ["Lincoln Heights"], "host": null},
+  {"slug": "forest-park", "name": "Forest Park", "city": "cincinnati", "kind": "city", "match": ["Forest Park"], "host": null},
+  {"slug": "west-dayton", "name": "West Dayton", "city": "dayton", "kind": "neighborhood", "match": ["West Dayton"], "host": null},
+  {"slug": "trotwood", "name": "Trotwood", "city": "dayton", "kind": "city", "match": ["Trotwood"], "host": null},
+  {"slug": "toledo-junction", "name": "Junction", "city": "toledo", "kind": "neighborhood", "match": ["Junction neighborhood", "Junction Avenue", "Junction Coalition"], "host": null},
+  {"slug": "southwest-springfield", "name": "Southwest Springfield", "city": "springfield", "kind": "neighborhood", "match": ["Southwest Springfield", "South Plum"], "host": null}
+ ]
+}

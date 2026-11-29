@@ -241,7 +241,7 @@ def ohio_map(up='', link=True, cls='ohmap'):
         g = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.6"/>'
              f'<text x="{x + label_dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{E(name)}</text>')
         if link:
-            dots.append(f'<a href="{up}ohio.html#{key}" aria-label="{E(name)}: {counts[key]} listings">{g}</a>')
+            dots.append(f'<a href="{up}city/{key}.html" aria-label="{E(name)}: {counts[key]} listings">{g}</a>')
         else:
             dots.append(f'<g>{g}</g>')
     title = 'Map of Ohio with the cities this guide covers: ' + ', '.join(f'{n}' for _, n, *_ in pts)
@@ -328,7 +328,8 @@ def build_home():
         f'<li><a href="{E(url)}">{icon(ic)}<span><strong>{E(label)}</strong>'
         + (f'<span class="via">Go to {E(name)}</span>' if name else '') + '</span></a></li>'
         for ic, label, url, name in WHO)
-    cities = ''.join(f'<li><a href="ohio.html#{key}">{E(name)}</a></li>' for key, name, *_ in CITIES)
+    cities = ''.join(f'<li><a href="city/{key}.html">{E(name)}</a></li>' for key, name, *_ in CITIES)
+    comms = ''.join(f'<li><a href="c/{E(c["slug"])}.html">{E(c["name"])}</a></li>' for c in COMMUNITIES)
     np_total = sum(c['amount'] for c in NONPROFIT['cost'])
     body = f'''<section class="hero" aria-labelledby="hero-h">
 <div class="hero-text"><p class="kicker">{icon("pin")}Ohio first, then the whole country</p>
@@ -366,8 +367,10 @@ def build_home():
 </section>
 
 <section aria-labelledby="cities-h" class="block">
-<h2 id="cities-h">{icon("city", "", "ico hico")}Ohio by city</h2>
-<ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
+<h2 id="cities-h">{icon("city", "", "ico hico")}Find your community</h2>
+<p>Every city and neighborhood here has its own page: what is already there, what is missing, and a place for neighbors, nonprofits, churches, businesses and leaders to back each other up. Each one is open for a local host.</p>
+<h3 class="sub">Cities</h3><ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
+<h3 class="sub">Neighborhoods and towns</h3><ul class="chips">{comms}</ul>
 </section>
 
 <section class="panel" aria-labelledby="add-h">
@@ -423,7 +426,7 @@ def build_ohio():
                 inner += (f'<h3 class="sub">{icon(n["icon"], "", "ico")}{E(n["label"])}</h3><div class="cards">'
                           + ''.join(card(r, '', 4).replace(f'id="r-{r["id"]}"', f'id="{key}-{r["id"]}"') for r in part) + '</div>')
         sections.append(f'<section class="need city" id="{key}" aria-labelledby="h-{key}"><h2 id="h-{key}">{icon("city", "", "ico hico")}{E(name)}</h2>'
-                        + (f'<p>{E(note)}</p>' if note else '') + inner + '</section>')
+                        + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
             f'<p class="lede">Every Ohio listing, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
@@ -432,6 +435,119 @@ def build_ohio():
             f'<p>For national organizations, see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>.</p>')
     page('ohio.html', 'Black community resources in Ohio, by city | Afromaps',
          'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton, Springfield, Lorain, Lima, Mansfield, Warren, Hamilton and Wilberforce, Ohio.', body)
+
+
+COMMUNITIES = load('communities.json')['communities']
+CITY_NAME = {key: name for key, name, *_ in CITIES}
+
+
+def by_id(i):
+    return next((dict(r, area='OH') for r in RES['OH'] if r['id'] == i), None)
+
+
+def mail(subject, body=''):
+    from urllib.parse import quote
+    return f'mailto:{SITE["email"]}?subject={quote(subject)}' + (f'&body={quote(body)}' if body else '')
+
+
+def city_rows(key):
+    order = [n['key'] for n in NEEDS]
+    rows = [dict(r, area='OH') for r in RES['OH'] if key in cities_for(dict(r, area='OH'))]
+    return sorted(rows, key=lambda r: (order.index(r['need']), r['name'].lower()))
+
+
+def cards_by_need(rows, up):
+    out = ''
+    for n in NEEDS:
+        part = [r for r in rows if r['need'] == n['key']]
+        if part:
+            out += (f'<h3 class="sub">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3><div class="cards">'
+                    + ''.join(card(r, up, 4) for r in part) + '</div>')
+    return out
+
+
+def community_blocks(name, where, up, host, page_label):
+    """The parts every community page shares: host, mutual aid, missing, civic."""
+    if host:
+        status = (f'<p><strong>Community host:</strong> <a href="{E(host["url"])}">{E(host["name"])}</a> keeps this page current, '
+                  f'shares what neighbors need and offer, and helps groups here work together.</p>')
+    else:
+        status = (f'<p><strong>This page is open and looking for a community host.</strong> A church, block club, nonprofit, business or group of neighbors '
+                  f'in {E(name)} can host it for free. The host keeps it current, shares what people need and can offer, and brings groups, neighbors and leaders together. '
+                  f'We help build the rest: listings, events, and the steps to organize and fund the work.</p>'
+                  f'<p class="cta"><a class="btn" href="{mail(f"Host the {page_label} page on Afromaps")}">{icon("community", up)}Host this page</a></p>')
+    civic = [c for c in (by_id(i) for i in ('ohio-house-find', 'ohio-senate-find', 'vote411-ohio')) if c]
+    civic_html = ''.join(f'<li><a href="{E(c["url"])}">{E(c["name"])}</a>: {E(c["what"])}</li>' for c in civic)
+    top = (f'<section class="roots" aria-labelledby="host-h"><h2 id="host-h">{icon("community", up, "ico hico")}Who keeps this page going</h2>{status}</section>'
+           f'<section class="panel" aria-labelledby="aid-h"><h2 id="aid-h">{icon("heart", up, "ico hico")}Ask for help or offer it</h2>'
+           f'<p>Mutual aid means neighbors, nonprofits, churches, businesses and leaders covering each other. Tell us what you need or what you can give in {E(where)}: '
+           f'a ride, food, a room to meet in, a skill, volunteers, money for a project. We connect people and groups directly and never post your name or contact details without your OK.</p>'
+           f'<p class="cta"><a class="btn" href="{mail(f"Need in {page_label}", "What do you need, and how can we reach you?")}">{icon("mail", up)}I need help</a> '
+           f'<a class="btn line" href="{mail(f"Offer in {page_label}", "What can you offer, and how can we reach you?")}">{icon("share", up)}I can help</a></p></section>')
+    civic_block = (f'<section class="panel" aria-labelledby="civic-h"><h2 id="civic-h">{icon("council", up, "ico hico")}Who represents {E(where)}</h2>'
+                   f'<p>Find your state lawmakers and what is on your ballot, then bring them into the work. Leaders of every party are welcome to connect with the groups here.</p>'
+                   f'<ul class="plain">{civic_html}</ul>'
+                   f'<p><strong>Communities don\'t follow county lines, and district lines can split them on purpose.</strong> '
+                   f'When a map cuts one neighborhood into several districts, its voters get outnumbered in each one. '
+                   f'<a href="{up}about.html#lines">Why Afromaps maps communities, not just counties</a>.</p></section>')
+    return top, civic_block
+
+
+def missing_block(rows, where, up, page_label):
+    have = {n for r in rows for n in [r['need'], *r.get('also', [])]}
+    missing = [n for n in NEEDS if n['key'] not in have and n['key'] != 'cannabis']
+    miss = ''.join(f'<li>{icon(n["icon"], up)}{E(n["label"])}</li>' for n in missing)
+    return (f'<section class="panel" aria-labelledby="miss-h"><h2 id="miss-h">{icon("search", up, "ico hico")}Still missing in {E(where)}</h2>'
+            f'<p>We have not found a group we can verify for these yet. If you run one or know one, send it in. If nobody is doing it, that is a place to start something: '
+            f'see <a href="{up}start-a-nonprofit.html">how to start a nonprofit in Ohio</a> and <a href="{up}build.html#organize">how to start and run a group</a>.</p>'
+            f'<ul class="plain">{miss or "<li>Every area has at least one listing. Help us add more.</li>"}</ul>'
+            f'<p class="cta"><a class="btn line" href="{mail(f"New listing for {page_label}")}">{icon("mail", up)}Suggest a group</a></p></section>')
+
+
+def local_rows(c):
+    pats = [re.compile(r'\b' + re.escape(m) + r'\b', re.I) for m in c['match']]
+    return [r for r in city_rows(c['city']) if any(p.search(' '.join([r['place'], r['what'], r.get('start', '')])) for p in pats)]
+
+
+def build_communities():
+    up = '../'
+    for key, name, *_ in CITIES:
+        rows = city_rows(key)
+        comms = [c for c in COMMUNITIES if c['city'] == key]
+        top, civic = community_blocks(name, name, up, None, name)
+        comm_list = ''.join(f'<li><a href="{up}c/{E(c["slug"])}.html">{E(c["name"])}</a></li>' for c in comms)
+        comm_block = (f'<section class="block" aria-labelledby="comm-h"><h2 id="comm-h">{icon("pin", up, "ico hico")}Communities in and around {E(name)}</h2>'
+                      f'<p>Each one has its own page that neighbors can build on.</p><ul class="chips">{comm_list}</ul>'
+                      f'<p>Don\'t see yours? <a href="{mail(f"Add a community page in {name}", "Neighborhood or town name:")}">Ask us to add it</a>.</p></section>') if comms else (
+                      f'<section class="block" aria-labelledby="comm-h"><h2 id="comm-h">{icon("pin", up, "ico hico")}Your neighborhood</h2>'
+                      f'<p>Want a page for your neighborhood in {E(name)}? <a href="{mail(f"Add a community page in {name}", "Neighborhood name:")}">Ask us to add it</a>.</p></section>')
+        body = (f'<h1>{icon("city", up, "ico h1ico")}{E(name)}, Ohio</h1>'
+                f'<p class="lede">The groups, help and places in {E(name)}, what is still missing, and how neighbors, nonprofits and leaders can back each other up.</p>'
+                + comm_block + top
+                + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
+                f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
+                + missing_block(rows, name, up, name) + civic)
+        page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
+             f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
+    for c in COMMUNITIES:
+        city = CITY_NAME[c['city']]
+        label = f'{c["name"]}, {city}' if c['kind'] == 'neighborhood' else c['name']
+        here = local_rows(c)
+        allc = city_rows(c['city'])
+        top, civic = community_blocks(c['name'], c['name'], up, c.get('host'), label)
+        near = ''.join(f'<li><a href="{up}city/{c["city"]}.html#r-{E(r["id"])}">{E(r["name"])}</a> <span class="count">({E(NEED[r["need"]]["label"])})</span></li>' for r in allc if r not in here)
+        kind = {'neighborhood': f'a neighborhood in {city}', 'city': f'a city in the {city} area', 'village': f'a village in the {city} area'}[c['kind']]
+        body = (f'<h1>{icon("pin", up, "ico h1ico")}{E(c["name"])}</h1>'
+                f'<p class="lede">The community page for {E(c["name"])}, {E(kind)}, Ohio. It starts with what is already here and grows as neighbors add to it.</p>'
+                + top
+                + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Right here in {E(c["name"])}</h2>'
+                + (cards_by_need(here, up) if here else f'<p>Nothing listed inside {E(c["name"])} yet. Churches, block clubs, community centers, gardens, pantries: if it is here, <a href="{mail(f"New listing for {label}")}">tell us</a>.</p>')
+                + '</section>'
+                + f'<section class="block" aria-labelledby="near-h"><h2 id="near-h">{icon("city", up, "ico hico")}Help across {E(city)} ({len(allc) - len(here)})</h2>'
+                f'<p>These serve all of {E(city)}, {E(c["name"])} included. Open the <a href="{up}city/{c["city"]}.html">{E(city)} page</a> for details.</p><ul class="plain cols">{near}</ul></section>'
+                + missing_block(here + allc, c['name'], up, label) + civic)
+        page(f'c/{c["slug"]}.html', f'{label}, Ohio: community page | Afromaps',
+             f'Community page for {label}, Ohio: local groups, mutual aid, help across {city}, and how to host this page.', body)
 
 
 def build_nonprofit():
@@ -474,6 +590,15 @@ def build_about():
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
 {roots(2)}
+<h2 id="lines">Communities, not just counties</h2>
+<p>Black communities in Ohio don't stop at county lines or city limits. A neighborhood, the suburb next to it and the church people drive back to on Sunday are one community, even when three different governments draw lines through it. That's why Afromaps has pages for neighborhoods and towns, not only counties.</p>
+<p>The lines that decide who represents you can split a community on purpose. Drawing a district line through the middle of a neighborhood, so its voters are outnumbered in two or three districts instead of deciding one, is called cracking. It's one of the ways a gerrymander works.</p>
+<ul class="plain">
+<li>In 2022 the Ohio Supreme Court struck down Ohio's state legislative maps again and again, and its congressional map twice, as unconstitutional partisan gerrymanders. Ohio still held its 2022 elections on maps the court had ruled unconstitutional. (<a href="https://redistricting.lls.edu/?p=4977">Loyola Law School redistricting case file</a>, <a href="https://www.lwv.org/node/941846">League of Women Voters case summary</a>)</li>
+<li>The congressional map adopted on October 31, 2025 runs through 2030. It leans 12 districts Republican and 3 Democratic, and it splits Mansfield into two congressional districts. When an earlier version was introduced, the Ohio Organizing Collaborative said the map targets Black and brown communities. (<a href="https://ballotpedia.org/Redistricting_in_Ohio_after_the_2020_census">Ballotpedia</a>, <a href="https://www.yahoo.com/news/articles/ohio-approves-congressional-map-used-074821094.html">Columbus Dispatch</a>)</li>
+<li>On April 29, 2026, the U.S. Supreme Court's decision in Louisiana v. Callais narrowed how Section 2 of the Voting Rights Act can be used to challenge maps that dilute Black voting power. (<a href="https://constitutioncenter.org/blog/the-supreme-courts-callais-decision-sets-new-framework-for-racial-gerrymandering">National Constitution Center</a>)</li>
+</ul>
+<p>Lines on a map can divide votes. They don't have to divide people. Every community page here is a place for neighbors, nonprofits, churches, businesses and leaders on both sides of those lines to find each other and back each other up.</p>
 <h2>How listings are checked</h2>
 <ol>
 <li>Every listing is read from the organization's own website or a government page, and that page is linked as its source.</li>
@@ -525,6 +650,7 @@ def main():
     group_page('build')
     group_page('help')
     build_ohio()
+    build_communities()
     build_nonprofit()
     build_about()
     build_404()
