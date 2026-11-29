@@ -1956,22 +1956,6 @@
   "checked": "2026-11-29"
  },
  {
-  "id": "canton-greater-stark-urban-league",
-  "name": "Greater Stark County Urban League",
-  "place": "Canton, Ohio (Stark County)",
-  "need": "join",
-  "also": [
-   "work",
-   "housing"
-  ],
-  "what": "A local affiliate of the National Urban League. It works to help African Americans and other underserved people reach economic, social and health parity. Its main areas are workforce, housing, health, education and social justice. Its office is at the Edward \"Peel\" Coleman Community Center.",
-  "who": "African Americans and other underserved residents of Stark County.",
-  "start": "Visit the league's website or stop by the Edward \"Peel\" Coleman Community Center to ask about programs and membership.",
-  "url": "https://nul.org/news/greater-stark-county-urban-league-celebrates-100-years-community-resource",
-  "source": "https://nul.org/news/greater-stark-county-urban-league-celebrates-100-years-community-resource",
-  "checked": "2026-11-29"
- },
- {
   "id": "canton-stark-county-naacp",
   "name": "Stark County NAACP (Unit 3202)",
   "place": "Canton, Ohio (Stark County)",
@@ -3231,6 +3215,53 @@
   "phone": "330-675-2585",
   "url": "https://trumbullcountyvets.org/",
   "source": "https://trumbullcountyvets.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mansfield-third-street-family-health",
+  "name": "Third Street Family Health Services",
+  "place": "Mansfield, Ohio (Richland County)",
+  "need": "health",
+  "also": [],
+  "what": "A nonprofit community health center offering primary care, pediatrics, OB/GYN, dental, behavioral health, psychiatry, a pharmacy and a mobile health unit. It takes all forms of insurance and provides care regardless of ability to pay.",
+  "who": "People across north-central Ohio, with campuses in Richland, Ashland and Crawford counties.",
+  "start": "Call to become a new patient; check the site first for which campuses are open.",
+  "phone": "419-522-6191",
+  "url": "https://www.thirdstreetfamily.org/",
+  "source": "https://www.thirdstreetfamily.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mansfield-richland-county-foundation",
+  "name": "Richland County Foundation",
+  "place": "Mansfield, Ohio (Richland County)",
+  "need": "fund",
+  "also": [],
+  "what": "Richland County's community foundation. Its Community Fund gives grants to local nonprofits meeting critical needs, and its Women's Fund supports education, leadership and economic opportunity for women and girls.",
+  "who": "Nonprofits serving Richland County.",
+  "start": "Read the grant opportunities page on the foundation's site for current rounds, then call with questions.",
+  "phone": "419-525-3020",
+  "url": "https://www.richlandcountyfoundation.org/",
+  "source": "https://www.richlandcountyfoundation.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "canton-greater-stark-urban-league-site",
+  "name": "Greater Stark County Urban League",
+  "place": "Canton, Ohio (Stark County)",
+  "need": "join",
+  "also": [
+   "work",
+   "housing",
+   "school",
+   "health"
+  ],
+  "what": "Canton's Urban League works on jobs (readiness training and connecting people with employers), education (college credit and pre-college prep), homeownership guidance, health, and civic participation.",
+  "who": "African Americans and other underserved residents of Stark County.",
+  "start": "Call or use the contact page to ask for services; membership and volunteer sign-ups are on the website.",
+  "phone": "330-754-1576",
+  "url": "https://www.starkurbanleague.org/",
+  "source": "https://www.starkurbanleague.org/",
   "checked": "2026-11-29"
  }
 ]
