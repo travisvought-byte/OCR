@@ -57,11 +57,17 @@ def main():
             if why:
                 problems.append((f.name, r.get('id'), why))
                 continue
-            clean = {k: r[k] for k in ['id', 'name', 'place', 'need', 'also', 'what', 'who', 'start', 'phone', 'url', 'source', 'checked'] if k in r}
+            clean = {k: r[k] for k in ['id', 'name', 'place', 'need', 'also', 'communities', 'what', 'who', 'start', 'phone', 'url', 'source', 'checked'] if k in r}
             added.append(clean)
             ids.add(r['id'])
             names.add(r['name'].lower())
             urls.add(norm(r['url']))
+    # tags: {"existing-id": ["community-slug", ...]} puts an existing listing on a community page
+    for f in sorted((ROOT / 'work').glob('*.json')):
+        for i, slugs in json.loads(f.read_text()).get('tags', {}).items():
+            for r in oh:
+                if r['id'] == i:
+                    r['communities'] = sorted(set(r.get('communities', [])) | set(slugs))
     for f, i, why in problems:
         print(f'SKIP {f} {i}: {", ".join(why)}')
     print(f'adding {len(added)} listings')

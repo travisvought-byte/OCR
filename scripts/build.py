@@ -506,7 +506,8 @@ def missing_block(rows, where, up, page_label):
 
 def local_rows(c):
     pats = [re.compile(r'\b' + re.escape(m) + r'\b', re.I) for m in c['match']]
-    return [r for r in city_rows(c['city']) if any(p.search(' '.join([r['place'], r['what'], r.get('start', '')])) for p in pats)]
+    return [r for r in city_rows(c['city'])
+            if c['slug'] in r.get('communities', []) or any(p.search(' '.join([r['place'], r['what'], r.get('start', '')])) for p in pats)]
 
 
 def build_communities():
