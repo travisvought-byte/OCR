@@ -256,6 +256,7 @@ def history_block(rows, where, up, city_name=None):
             f'<p>Who built {E(where)}, what they did, and where to find your own family in the records.</p>{body}{story_cta(up, where)}</section>')
 
 
+EVENTS = sorted(load('events.json')['events'], key=lambda x: x['month'])
 STORIES = sorted(load('stories.json')['stories'], key=lambda x: x['date'], reverse=True)
 
 
@@ -378,7 +379,7 @@ PLEDGE = ('Money raised through Afromaps stays in the community where it was rai
           'Co-founder Travis Vought takes no money from Afromaps.')
 
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
-       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
+       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -798,6 +799,32 @@ GOV = re.compile(r'\b(County|Counties|City of|Department|Dept\.|Auditor|USDA|Lan
                  r'Recreation|Parks?|Forest|Hospital|Clinic|Public Health|Physician|Marker|Cemetery|Monument|Mound|Plaza|Elementary|Academy|Wexner|Ohio History Connection|Village of|Plan|Grant Program|Foundation|Senior (?:Bus|Programs|Services|Center|Dining Center)|Administration|City Council|Community Center|Civic)\b')
 
 
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def build_events():
+    names = {k: n for k, n, *_ in CITIES}
+    out, last = '', None
+    for e in EVENTS:
+        if e['month'] != last:
+            if last is not None:
+                out += '</div></section>'
+            out += f'<section><h2>{MONTHS[e["month"] - 1]}</h2><div class="cards">'
+            last = e['month']
+        city = names.get(e['city'], '')
+        out += (f'<article class="card"><h3><a href="{E(e["url"])}" rel="noopener">{E(e["name"])}</a></h3>'
+                f'<p class="meta">{E(e["when"])} · {E(e["where"])}</p><p>{E(e["what"])}</p>'
+                f'<p class="checked">{f'<a href="city/{e["city"]}.html">More in {E(city)}</a> · ' if city else ""}<a href="{E(e["source"])}" rel="noopener">source</a></p></article>')
+    out += '</div></section>' if EVENTS else ''
+    body = f'''<h1>{icon("calendar", "", "ico h1ico")}Events: celebrate together</h1>
+<p class="lede">Yearly Black community festivals and celebrations across Ohio. Dates move from year to year, so confirm with the organizer before you go.</p>
+{out}
+<section class="panel"><h2>Hosting an event?</h2><p>Festivals, markets, block parties, reunions, classes, bingo nights. Tell us and we will list it for free, and help you plan it so the money stays local.</p>
+<p><a class="btn" href="add.html#group">{icon("share", "")}Add your event</a> <a class="btn line" href="grow.html">Plan it</a></p></section>'''
+    page('events.html', 'Events: Black community festivals and celebrations in Ohio | Afromaps',
+         'Yearly Black community events in Ohio: Ohio Black Expo, Juneteenth festivals in Columbus, Cincinnati and Cleveland, arts and cultural festivals and more.', body)
+
+
 def build_give():
     causes = ('aid', 'gather', 'culture', 'health', 'school', 'roots', 'housing', 'veterans', 'organize', 'lead')
     label = {n['key']: n['label'] for n in NEEDS}
@@ -961,6 +988,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_events()
     build_give()
     build_grow()
     build_add()
