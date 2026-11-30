@@ -1,0 +1,246 @@
+[
+ {
+  "id": "mo-urban-league-metro-st-louis",
+  "name": "Urban League of Metropolitan St. Louis",
+  "place": "St. Louis, Missouri",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Offers employment services, HUD-certified housing counseling, utility and energy assistance, food and clothing help, Head Start, scholarships and small business training, plus a Young Professionals auxiliary.",
+  "who": "St. Louis area residents who need work, housing or utility help, and people who want to get involved",
+  "start": "Call or visit the main office at 1408 N. Kingshighway Blvd., or look into the Young Professionals group.",
+  "phone": "314-615-3600",
+  "url": "https://www.ulstl.com/",
+  "source": "https://www.ulstl.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-urban-league-greater-kansas-city",
+  "name": "Urban League of Greater Kansas City",
+  "place": "Kansas City, Missouri",
+  "need": "join",
+  "also": [
+   "work"
+  ],
+  "what": "Runs job training and placement programs such as Career Marketplace, Project Ready and Project Pathways, education programs for students and parents, and social justice advocacy with town halls.",
+  "who": "Kansas City residents looking for work, education help or a way to speak up on racial justice",
+  "start": "Call the office at 1710 The Paseo or check the upcoming events on the site.",
+  "phone": "816-471-0550",
+  "url": "https://www.ulkc.org/",
+  "source": "https://www.ulkc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-invest-stl",
+  "name": "Invest STL",
+  "place": "St. Louis, Missouri",
+  "need": "fund",
+  "also": [
+   "organize"
+  ],
+  "what": "Gives flexible funding and capacity-building support to resident leaders and neighborhood groups, funds resident-led neighborhood planning, and with SLACO runs the Small Dollars Action Fund, which grants up to $2,000 for resident-led neighborhood efforts. Its investment areas include The Ville, Greater Ville and West End.",
+  "who": "Resident leaders and neighborhood groups in St. Louis, especially in its investment neighborhoods",
+  "start": "Read about the Small Dollars Action Fund on the site and call to ask about the next round.",
+  "phone": "314-399-8812",
+  "url": "https://www.investstl.org/",
+  "source": "https://www.investstl.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-action-st-louis",
+  "name": "Action St. Louis",
+  "place": "St. Louis, Missouri",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "Builds community power for St. Louisans through campaigns on housing justice and tenants' rights, and trains new organizers through its BOSS Organizing Summer School. It shares the Northside Movement Center with ArchCity Defenders.",
+  "who": "St. Louis residents who want to organize on housing and other community issues",
+  "start": "Read about the campaigns and the BOSS Organizing Summer School on the site, and use its contact page to get involved.",
+  "phone": "",
+  "url": "https://actionstl.org/",
+  "source": "https://www.actionstl.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-lincoln-small-farmers-outreach",
+  "name": "Innovative Small Farmers' Outreach Program (Lincoln University Cooperative Extension)",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "work"
+  ],
+  "what": "Lincoln University's extension program helps small and new farmers and urban gardeners with farm and business plans, farming skills, record-keeping, finding markets and grant opportunities, through one-on-one training and hands-on workshops.",
+  "who": "Small Missouri farm families with total family income under $50,000, new farmers and urban gardeners",
+  "start": "Read the eligibility list on the program page and contact the program to set up one-on-one help.",
+  "phone": "",
+  "url": "https://www.lincolnu.edu/cooperative-extension-and-research/cooperative-extension/plant-science/innovative-small-farmers-outreach-program.html",
+  "source": "https://www.lincolnu.edu/cooperative-extension-and-research/cooperative-extension/plant-science/innovative-small-farmers-outreach-program.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-black-archives-of-mid-america",
+  "name": "Black Archives of Mid-America",
+  "place": "Kansas City, Missouri",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "An archive and museum of Black history in Kansas City with oral histories, special collections, newspapers, court documents and photo galleries, plus exhibits, events and facility rentals.",
+  "who": "Researchers, families tracing their history, and anyone who wants to learn Kansas City's Black history",
+  "start": "Visit Monday to Friday 10am to 5pm or Saturday 10am to 3pm, or browse the research resources on the site.",
+  "phone": "816-221-1600",
+  "url": "https://www.blackarchives.org/",
+  "source": "https://www.blackarchives.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-griot-museum-of-black-history",
+  "name": "The Griot Museum of Black History",
+  "place": "St. Louis, Missouri",
+  "need": "culture",
+  "also": [],
+  "what": "A museum open since 1997 that preserves and shares African American history and culture in St. Louis through life-size wax figures, artifacts and exhibits.",
+  "who": "Families, students and groups in St. Louis",
+  "start": "Visit Tuesday to Saturday, 10am to 5pm; groups of 30 or more get a discount.",
+  "phone": "314-241-7057",
+  "url": "https://www.thegriotmuseum.com/",
+  "source": "https://www.thegriotmuseum.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-negro-leagues-baseball-museum",
+  "name": "Negro Leagues Baseball Museum",
+  "place": "Kansas City, Missouri",
+  "need": "culture",
+  "also": [],
+  "what": "A nonprofit museum founded in 1990 in the 18th & Vine Jazz District that preserves and celebrates the history of African American baseball, with exhibits, digital exhibitions and learning resources.",
+  "who": "Families, students and visitors to Kansas City",
+  "start": "Visit Tuesday to Saturday 10am to 5pm or Sunday noon to 5pm, or use the learning resources on the site.",
+  "phone": "816-221-1920",
+  "url": "https://nlbm.com/",
+  "source": "https://nlbm.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-harris-stowe-state-university",
+  "name": "Harris-Stowe State University",
+  "place": "St. Louis, Missouri",
+  "need": "school",
+  "also": [],
+  "what": "The only HBCU in St. Louis, offering bachelor's degrees in business, education, science, technology and math, with 63 majors, minors and certificates.",
+  "who": "Students looking for an HBCU in St. Louis",
+  "start": "Look over the programs on the site or call Admissions at 314-340-3300.",
+  "phone": "314-340-3366",
+  "url": "https://www.hssu.edu/",
+  "source": "https://www.hssu.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-lincoln-university",
+  "name": "Lincoln University of Missouri",
+  "place": "Jefferson City, Missouri",
+  "need": "school",
+  "also": [],
+  "what": "One of the oldest historically Black colleges and universities in the country, offering more than 75 associate, bachelor's, master's and specialist degrees in nursing, education, business, agriculture and more.",
+  "who": "Students looking for an HBCU in Missouri",
+  "start": "Look over the degree programs and admissions pages on the site.",
+  "phone": "573-681-5000",
+  "url": "https://www.lincolnu.edu/",
+  "source": "https://www.lincolnu.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-jamaa-birth-village",
+  "name": "Jamaa Birth Village",
+  "place": "Ferguson, Missouri",
+  "need": "health",
+  "also": [],
+  "what": "A nonprofit offering midwifery, doula care and maternal health services rooted in Black and African Indigenous midwifery traditions, including free or low-cost services, a midwifery school and a planned birth center in Ferguson.",
+  "who": "Pregnant people and families in the St. Louis region, and people training to become midwives",
+  "start": "Call the number on the site to ask about free or low-cost midwifery and doula care.",
+  "phone": "833-464-3943",
+  "url": "https://www.jamaabirthvillage.org/",
+  "source": "https://www.jamaabirthvillage.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-uzazi-village",
+  "name": "Uzazi Village",
+  "place": "Kansas City, Missouri",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit working to improve maternal and infant health for Black and Brown families, with group prenatal care, childbirth classes, doula training, a food pantry, diaper distribution and Community Care Days.",
+  "who": "Black and Brown expecting parents and families in Kansas City, and people who want to train as doulas",
+  "start": "Call or visit 4232 Troost Avenue; register for the food pantry before visiting.",
+  "phone": "816-541-3718",
+  "url": "https://www.uzazivillage.org/",
+  "source": "https://www.uzazivillage.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-courts-marijuana-expungement",
+  "name": "Missouri Courts: Expungement and Amendment 3 Marijuana Records",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "The Missouri Courts page explains expungement and says some marijuana convictions covered by the 2022 Amendment 3 are expunged automatically, with local courts finding eligible cases, while most other expungements need a petition. Free forms and instructions are on the courts site.",
+  "who": "Missourians with an old marijuana offense or other record they want cleared",
+  "start": "Read the page, then use the free court forms and instructions if your case needs a petition.",
+  "phone": "",
+  "url": "https://www.courts.mo.gov/page.jsp?id=45443",
+  "source": "https://www.courts.mo.gov/page.jsp?id=45443",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-cannabis-microbusiness-licenses",
+  "name": "Missouri Cannabis Microbusiness Licenses (Division of Cannabis Regulation)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "business"
+  ],
+  "what": "Missouri licenses microbusiness cannabis dispensaries and wholesalers for majority owners who meet the eligibility criteria in the state constitution, and offers an eligibility check and census tract locator. The latest application window closed July 28, 2026.",
+  "who": "Missourians who may qualify to own a small cannabis business",
+  "start": "Use the eligibility check and census tract locator, and join the division's email list for news of future rounds.",
+  "phone": "866-219-0165",
+  "url": "https://health.mo.gov/safety/cannabis/application-resources.php",
+  "source": "https://health.mo.gov/safety/cannabis/application-resources.php",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-oeo-mbe-certification",
+  "name": "Missouri Office of Equal Opportunity MBE/WBE Certification",
+  "place": "Statewide",
+  "need": "business",
+  "also": [],
+  "what": "A free state certification for businesses at least 51% owned and controlled by minority owners, including Black owners, or by women. Certified firms are listed in a public directory and get more chances to bid on state contracts with every agency except MoDOT.",
+  "who": "Black-owned Missouri businesses that want to bid on state contracts",
+  "start": "Read the Am I Ready to Apply page, then create an account through the state's login system to apply.",
+  "phone": "573-751-8130",
+  "url": "https://oeo.mo.gov/mbe-wbe-certification-program/faqs/",
+  "source": "https://oeo.mo.gov/mbe-wbe-certification-program/faqs/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-archcity-defenders",
+  "name": "ArchCity Defenders",
+  "place": "St. Louis, Missouri",
+  "need": "legal",
+  "also": [],
+  "what": "A holistic legal advocacy group fighting the criminalization of poverty and state violence, especially in communities of color, through civil and criminal representation, social services, civil rights litigation and expungement work.",
+  "who": "St. Louis area residents facing legal trouble tied to poverty or policing",
+  "start": "Use the Apply for Services page on the site or call the office.",
+  "phone": "314-361-8834",
+  "url": "https://www.archcitydefenders.org/",
+  "source": "https://www.archcitydefenders.org/",
+  "checked": "2026-11-30"
+ }
+]

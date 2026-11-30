@@ -1,0 +1,230 @@
+[
+ {
+  "id": "tn-beck-cultural-exchange-center",
+  "name": "Beck Cultural Exchange Center",
+  "place": "Knoxville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center for African American history and culture in East Tennessee since 1975, running the Beck Museum and the Delaney Museum at Beck, history research archives, and community events such as the Eighth of August Jubilee and Juneteenth.",
+  "who": "Anyone in East Tennessee who wants to learn, research or celebrate local Black history",
+  "start": "Check the What's Happening section for events, or ask about the history research archives.",
+  "phone": "865-524-8461",
+  "url": "https://www.beckcenter.net/",
+  "source": "https://www.beckcenter.net/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-national-civil-rights-museum",
+  "name": "National Civil Rights Museum",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [],
+  "what": "A museum that teaches the history and legacy of the American civil rights movement through exhibitions, teacher and student resources, and yearly events such as King Day, the April 4 Commemoration and Juneteenth.",
+  "who": "Families, students, teachers and groups visiting Memphis",
+  "start": "Check the hours and events on the site; it is closed Tuesdays and offers group visits and space rentals.",
+  "phone": "901-521-9699",
+  "url": "https://www.civilrightsmuseum.org/",
+  "source": "https://www.civilrightsmuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-bessie-smith-cultural-center",
+  "name": "Bessie Smith Cultural Center and Chattanooga African American Museum",
+  "place": "Chattanooga, Tennessee",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum and cultural center for African American history in Chattanooga, with permanent and rotating exhibits, education programs, an events calendar and a facility people can rent.",
+  "who": "Chattanooga residents, students and visitors, and groups looking for event space",
+  "start": "Check the events calendar, request a tour, or use the Rent Our Facility page.",
+  "phone": "",
+  "url": "https://bessiesmithcc.org/",
+  "source": "https://bessiesmithcc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-equity-alliance",
+  "name": "The Equity Alliance",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "A Black-led grassroots group working to build Black political and economic power in Tennessee through voter registration, election protection, voter guides and the LiberTEA Collective, an 8-week leadership program for Black Tennesseans.",
+  "who": "Black Tennesseans who want to vote, organize or build leadership skills, with work in Nashville, Memphis and Clarksville",
+  "start": "Sign up on the site for its programs or events, or read its Tennessee voter guides.",
+  "phone": "",
+  "url": "https://theequityalliance.org/",
+  "source": "https://theequityalliance.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-urban-league-middle-tennessee",
+  "name": "Urban League of Middle Tennessee",
+  "place": "Nashville, Tennessee",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "A civil rights and urban advocacy group founded in 1968 that offers job training, a summer youth employment program, housing and community development programs, small business help and civic engagement across nine Middle Tennessee counties.",
+  "who": "Residents of Davidson and eight nearby counties looking for work, housing help or a way to get involved",
+  "start": "Browse the programs on the site or choose one of the membership options.",
+  "phone": "615-254-0525",
+  "url": "https://www.ulmt.org/",
+  "source": "https://www.ulmt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-knoxville-area-urban-league",
+  "name": "Knoxville Area Urban League",
+  "place": "Knoxville, Tennessee",
+  "need": "join",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "what": "An affiliate of the National Urban League offering job training, HUD-certified housing counseling, a Starting A Business 101 course, youth programs and a Young Professionals group for ages 21 to 40.",
+  "who": "Knoxville residents looking for work, homeownership help or small business help, and young professionals who want to serve",
+  "start": "Call or visit the office at 1514 E. Fifth Ave., or look into membership and KAUL Young Professionals.",
+  "phone": "865-524-5511",
+  "url": "https://www.thekaul.org/",
+  "source": "https://www.thekaul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-give-828-greater-memphis",
+  "name": "Give 8/28 Greater Memphis (Community Foundation of Greater Memphis)",
+  "place": "Memphis, Tennessee",
+  "need": "fund",
+  "also": [
+   "organize"
+  ],
+  "what": "The Community Foundation of Greater Memphis runs the local Give 8/28 campaign, a day of giving each August 28 for Black-led and Black-benefiting nonprofits, with groups taking gifts through their LIVEGIVEmidsouth profiles. The 2025 campaign raised about $2.98 million for 100 nonprofits.",
+  "who": "Black-led nonprofits in Greater Memphis, and people who want to give to them",
+  "start": "Make sure your nonprofit's LIVEGIVEmidsouth profile is set up to take gifts, and call the Community Foundation about the next August 28 campaign.",
+  "phone": "901-728-4600",
+  "url": "https://www.cfgm.org/give828",
+  "source": "https://www.cfgm.org/give828",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-tennessee-state-university",
+  "name": "Tennessee State University",
+  "place": "Nashville, Tennessee",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university and Carnegie R2 research university offering undergraduate, graduate and online degrees, with colleges of agriculture, business, education, engineering, health sciences and more.",
+  "who": "Students looking for an HBCU in Middle Tennessee",
+  "start": "Look over the degree programs and admissions pages on the site.",
+  "phone": "615-963-5000",
+  "url": "https://www.tnstate.edu/",
+  "source": "https://www.tnstate.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-fisk-university",
+  "name": "Fisk University",
+  "place": "Nashville, Tennessee",
+  "need": "school",
+  "also": [],
+  "what": "A small liberal arts HBCU in Nashville teaching since 1866, with dual-degree programs, a pathway to nursing, graduate studies and distance education.",
+  "who": "Students looking for a small HBCU in Nashville",
+  "start": "Look over the programs and admissions pages, or use the Contact Us page.",
+  "phone": "",
+  "url": "https://www.fisk.edu/",
+  "source": "https://www.fisk.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-lemoyne-owen-college",
+  "name": "LeMoyne-Owen College",
+  "place": "Memphis, Tennessee",
+  "need": "school",
+  "also": [],
+  "what": "Memphis's only HBCU, offering 21 majors and 19 minors across business, computer science, education, fine arts and humanities, sciences and social sciences.",
+  "who": "Students looking for an HBCU in Memphis",
+  "start": "Look over the majors, admissions and financial aid pages on the site.",
+  "phone": "901-435-1000",
+  "url": "https://www.loc.edu/",
+  "source": "https://www.loc.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-black-business-association-memphis",
+  "name": "Black Business Association of Memphis (Black Chamber of Memphis)",
+  "place": "Memphis, Tennessee",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "A group for Black entrepreneurs and professionals, now becoming the Black Chamber of Memphis, that offers membership, advocacy, counseling, networking and programs such as Memphis Restart, Build to Scale and BBA Business Booster.",
+  "who": "Black business owners and professionals in Memphis",
+  "start": "Read about the programs on the site and use the Join BBA page; the office is at the Entrepreneurs Network Center, 480 Dr. M.L.K. Jr. Avenue.",
+  "phone": "",
+  "url": "https://www.bbamemphis.com/",
+  "source": "https://www.bbamemphis.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-go-dbe-certification",
+  "name": "Tennessee Go-DBE Minority Business Certification",
+  "place": "Statewide",
+  "need": "business",
+  "also": [],
+  "what": "The state's Governor's Office of Diversity Business Enterprise certifies minority-owned, woman-owned, disability-owned, service-disabled veteran-owned and small businesses. A minority business must be at least 51% owned and controlled by minority owners, in Tennessee, and in operation for at least two years.",
+  "who": "Black-owned Tennessee businesses that want to bid on state contracts",
+  "start": "Register as a supplier in the state's Edison Supplier Portal, then file the online certification application with your most recent federal tax return.",
+  "phone": "",
+  "url": "https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/go-dbe/go-dbe-certification.html",
+  "source": "https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/go-dbe/go-dbe-certification.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-justice-for-all-tn",
+  "name": "Justice For All TN (Tennessee Supreme Court Access to Justice)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "The Tennessee Supreme Court's Access to Justice site, with free legal information, a resource map of free legal help and court forms, and information on the TN Justice Bus and legal clinics.",
+  "who": "Tennesseans who need free legal help or court forms",
+  "start": "Use the Resource Map to find free legal help near you, or contact your local legal aid office as the site suggests.",
+  "phone": "",
+  "url": "https://www.justiceforalltn.org/",
+  "source": "https://www.justiceforalltn.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-tennessee-fair-housing-council",
+  "name": "Tennessee Fair Housing Council",
+  "place": "Nashville, Tennessee (intake statewide)",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "A nonprofit law firm working to end housing discrimination in Tennessee. It gives legal help to residents of Davidson and 11 other Middle Tennessee counties, and intake, information and referral to people anywhere in the state.",
+  "who": "Tennesseans who think they have faced housing discrimination",
+  "start": "Call the council to describe what happened and get intake or a referral.",
+  "phone": "615-874-2344",
+  "url": "https://www.tennfairhousing.org/",
+  "source": "https://www.tennfairhousing.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-sickle-cell-foundation-of-tennessee",
+  "name": "Sickle Cell Foundation of Tennessee",
+  "place": "Memphis, Tennessee",
+  "need": "health",
+  "also": [],
+  "what": "A nonprofit that supports people and families living with sickle cell disease and sickle cell trait through social services, a caregiver toolkit, advocacy, a youth ambassadors program, a scholarship and a summer kids camp.",
+  "who": "People with sickle cell disease or trait and their caregivers",
+  "start": "Call the foundation or read the Social Services and Caregiver Support sections of the site.",
+  "phone": "901-552-4267",
+  "url": "https://www.sicklecelltn.org/",
+  "source": "https://www.sicklecelltn.org/",
+  "checked": "2026-11-30"
+ }
+]
