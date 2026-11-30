@@ -378,7 +378,7 @@ PLEDGE = ('Money raised through Afromaps stays in the community where it was rai
           'Co-founder Travis Vought takes no money from Afromaps.')
 
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
-       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('grow.html', 'Make it work'), ('about.html', 'About')]
+       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -460,7 +460,7 @@ def build_home():
 </section>
 <div class="kente" aria-hidden="true"></div>
 
-<p class="pledge">{icon("heart", "", "ico")}<strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ",1)[1])} <a href="about.html#money">How it works</a></p>
+<p class="pledge">{icon("heart", "", "ico")}<strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ",1)[1])} <a href="give.html">Give local</a> · <a href="about.html#money">How it works</a></p>
 <section class="how" aria-labelledby="how-h">
 <h2 id="how-h">{icon("community", "", "ico hico")}How Afromaps works</h2>
 <ol class="how3">
@@ -787,6 +787,37 @@ def build_world():
          intro + search + '<div data-list>' + ''.join(groups) + '</div>')
 
 
+GOV = re.compile(r'\b(County|Counties|City of|Department|Dept\.|Auditor|USDA|Land Bank|Library|Schools?|State of Ohio|University|College|Bureau|Commission|Township|'
+                 r'Recreation|Parks?|Forest|Hospital|Clinic|Public Health|Physician|Marker|Cemetery|Monument|Mound|Plaza|Elementary|Academy|Wexner|Ohio History Connection|Village of|Plan|Grant Program|Foundation|Senior (?:Bus|Programs|Services|Center|Dining Center)|Administration|City Council|Community Center|Civic)\b')
+
+
+def build_give():
+    causes = ('aid', 'gather', 'culture', 'health', 'school', 'roots', 'housing', 'veterans', 'organize', 'lead')
+    label = {n['key']: n['label'] for n in NEEDS}
+    sections, total = '', 0
+    for key, name, *_ in CITIES:
+        rows = [r for r in city_rows(key) if r['need'] in causes and not GOV.search(r['name'])]
+        if not rows:
+            continue
+        total += len(rows)
+        items = ''.join(f'<li id="g-{key}-{E(r["id"])}"><a href="{E(r["url"])}" rel="noopener">{E(r["name"])}</a> '
+                        f'<span class="count">{E(label[r["need"]])}</span></li>' for r in rows)
+        sections += (f'<section><h2 id="{key}">{E(name)} <span class="meta">{len(rows)}</span></h2>'
+                     f'<ul class="plain cols">{items}</ul>'
+                     f'<p class="meta"><a href="city/{key}.html">Everything in {E(name)}</a></p></section>')
+    jump = ''.join(f'<li><a href="#{key}">{E(name)}</a></li>' for key, name, *_ in CITIES if f'id="{key}"' in sections)
+    body = f'''<h1>{icon("heart", "", "ico h1ico")}Give local</h1>
+<p class="lede">{total} community groups across Ohio that feed people, teach, heal, keep history and bring neighbors together. Give to the ones near you, or give your time.</p>
+<p class="pledge">{icon("heart", "", "ico")}<strong>Our promise:</strong> {E(PLEDGE)}</p>
+<nav aria-label="Jump to a city"><ul class="chips">{jump}</ul></nav>
+{sections}
+<section class="panel"><h2>Run a local cause?</h2><p>Get it listed and highlighted here for free.</p>
+<p><a class="btn" href="add.html#group">{icon("share", "")}Add your cause</a> <a class="btn line" href="grow.html">Plan a fundraiser</a></p></section>
+<p class="meta">Each group links to its own website. Check how to give there; we never handle the money.</p>'''
+    page('give.html', 'Give local: Black community causes in Ohio, by city | Afromaps',
+         f'Find {total} Black community groups across Ohio to give to or volunteer with, city by city. Money stays local.', body)
+
+
 def build_grow():
     steps = [
         ('Name who you serve', 'Pick one group of people, as specific as you can: parents on the East Side, seniors without a car, barbers who want to own their shop. Everything else follows from them.'),
@@ -923,6 +954,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_give()
     build_grow()
     build_add()
     build_about()
