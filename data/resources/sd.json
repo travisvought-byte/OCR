@@ -29,5 +29,85 @@
   "url": "https://sites.google.com/view/naacp-sf-4102-b/shop-black-owned",
   "source": "https://sites.google.com/view/naacp-sf-4102-b/shop-black-owned",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-division-of-human-rights",
+  "name": "South Dakota Division of Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state office that administers the South Dakota Human Relations Act. It investigates discrimination complaints in areas such as employment, housing, education and public accommodations, including race, color and national origin, and the Human Rights Commission holds hearings on those that don't settle.",
+  "who": "Anyone in South Dakota who believes they faced discrimination",
+  "start": "Fill out the discrimination complaint form on the Division's forms page or call the office in Pierre.",
+  "phone": "605-773-3681",
+  "url": "https://dlr.sd.gov/human_rights/default.aspx",
+  "source": "https://dlr.sd.gov/human_rights/default.aspx",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-east-river-legal-services",
+  "name": "East River Legal Services",
+  "place": "Sioux Falls and Aberdeen, South Dakota (33 eastern counties)",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal aid for residents of 33 eastern South Dakota counties, covering family law, housing (evictions, repairs, lease problems), consumer law and public benefits such as SSI and SSDI appeals.",
+  "who": "Residents of eastern South Dakota counties, including Minnehaha, Lincoln and Brown",
+  "start": "Apply through the Apply for Services button (SD Law Help) or call the toll-free number.",
+  "phone": "800-952-3015",
+  "url": "https://www.erlservices.org/",
+  "source": "https://www.erlservices.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-law-help",
+  "name": "SD Law Help",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "A free online application for civil legal help that matches each application with one of three legal aid organizations in South Dakota. People with lower incomes, people 60 or older, domestic violence victims and veterans may qualify; it does not take criminal cases.",
+  "who": "South Dakota residents who need help with a civil legal problem",
+  "start": "Apply online with your household's monthly income ready; staff call or email within 2 to 5 business days.",
+  "phone": "",
+  "url": "https://sdlawhelp.org/apply",
+  "source": "https://sdlawhelp.org/apply",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-african-american-history-museum",
+  "name": "South Dakota African American History Museum",
+  "place": "Sioux Falls, South Dakota",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum at the Washington Pavilion that shares the history of African Americans in South Dakota through exhibits, community events, outreach and workshops, including stories of the Booker T. Washington Service Center in Sioux Falls and local civil rights work.",
+  "who": "South Dakota residents, families, schools and visitors",
+  "start": "Visit the Washington Pavilion at 301 S. Main Ave. in Sioux Falls or use the contact page to plan a visit.",
+  "phone": "",
+  "url": "https://sdaahmuseum.org/",
+  "source": "https://sdaahmuseum.org/about-us/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-open-road-fund",
+  "name": "Open Road Fund (Nexus Community Partners)",
+  "place": "Statewide (South Dakota, North Dakota and Minnesota)",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Gives $50,000 wealth-building gifts to Black people descended from Africans enslaved in the Americas who live in Minnesota, North Dakota or South Dakota. The money can go to things like starting a business, buying a home, car or farm, paying down debt or paying tuition; qualified applicants are picked at random.",
+  "who": "Black residents 14 and older who descend from people enslaved in the Americas",
+  "start": "The 2026 application window closed July 19, 2026; check the page for the next round and its eligibility rules.",
+  "phone": "612-886-3449",
+  "url": "https://www.nexuscp.org/open-road-fund/",
+  "source": "https://www.nexuscp.org/open-road-fund/",
+  "checked": "2026-11-30"
  }
 ]

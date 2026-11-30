@@ -62,5 +62,103 @@
   "url": "https://nisaa-afs.org/",
   "source": "https://nisaa-afs.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-iowa-juneteenth-observance",
+  "name": "Iowa Juneteenth Observance",
+  "place": "Des Moines, Iowa",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Runs Iowa Juneteenth celebrations honoring African American history and culture, including a jubilee, a gospel celebration, Neighbors Day, a 5K, an essay contest and the Iowa Juneteenth awards.",
+  "who": "Iowans of all ages who want to celebrate or volunteer",
+  "start": "Check the site for this year's events, or sign up to volunteer.",
+  "phone": "515-508-9688",
+  "url": "https://iowajuneteenth.org/",
+  "source": "https://iowajuneteenth.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-waterloo-naacp",
+  "name": "Waterloo NAACP",
+  "place": "Waterloo, Iowa",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The local NAACP branch, which works on education and advocacy for equality and social change.",
+  "who": "Waterloo-area residents",
+  "start": "Call the branch or visit the site to join or donate.",
+  "phone": "319-214-3434",
+  "url": "https://waterloonaacp.org/",
+  "source": "https://waterloonaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-directors-council",
+  "name": "The Directors Council",
+  "place": "Des Moines, Iowa",
+  "need": "lead",
+  "also": [
+   "organize",
+   "business"
+  ],
+  "what": "A coalition of community leaders in Des Moines that publishes the One Economy reports, including the State of Black Polk County, and a yearly advocacy agenda. It runs the African American Leadership Academy and a Financial Empowerment Center.",
+  "who": "Black Des Moines residents and neighborhood leaders",
+  "start": "Read the latest One Economy report and advocacy agenda on the site, or ask about the African American Leadership Academy through the contact page.",
+  "phone": "",
+  "url": "https://www.tdcdsm.org/",
+  "source": "https://www.tdcdsm.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-black-iowa-business-directory",
+  "name": "Black Iowa Business Directory",
+  "place": "Statewide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A list of Black-owned businesses in Iowa that you can filter by business type, kept by The Directors Council. Business owners can apply to be listed.",
+  "who": "Shoppers looking for Black-owned businesses, and owners who want to be listed",
+  "start": "Browse by business type, or use Get Listed to add a business.",
+  "phone": "",
+  "url": "https://www.tdcdsm.org/black-business-directory",
+  "source": "https://www.tdcdsm.org/black-business-directory",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-civil-rights-commission",
+  "name": "Iowa Civil Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state body, now within the Iowa Office of Civil Rights, that investigates discrimination complaints filed in Iowa. Complaints can be filed online or on a paper form.",
+  "who": "Anyone in Iowa who believes they faced discrimination",
+  "start": "File online or download the complaint form from the site.",
+  "phone": "515-281-4121",
+  "url": "https://icrc.iowa.gov/",
+  "source": "https://icrc.iowa.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-iowa-legal-aid",
+  "name": "Iowa Legal Aid",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free legal help to low-income and underserved Iowans with housing, family, safety, disaster recovery and public benefits problems.",
+  "who": "Low-income and underserved Iowans",
+  "start": "Apply for help online through the site, or call.",
+  "phone": "800-532-1503",
+  "url": "https://www.iowalegalaid.org/",
+  "source": "https://www.iowalegalaid.org/",
+  "checked": "2026-11-30"
  }
 ]
