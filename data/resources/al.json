@@ -253,5 +253,190 @@
   "url": "https://www.federation.coop/",
   "source": "https://www.federation.coop/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "al-100-black-men-greater-huntsville",
+  "name": "100 Black Men of Greater Huntsville",
+  "place": "Huntsville, Alabama",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "A local chapter of 100 Black Men of America that runs youth mentoring (including Men of Tomorrow and a Collegiate 100 program at Alabama A&M), college scholarships, free health screenings and financial literacy programs.",
+  "who": "Young people in the Huntsville area, and men who want to mentor them",
+  "start": "Read the mentoring and events sections on the site and come to a membership interest meeting.",
+  "phone": "256-277-3488",
+  "url": "https://100bmogh.com/",
+  "source": "https://100bmogh.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-alabama-green-book",
+  "name": "Alabama Green Book",
+  "place": "Statewide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A statewide online directory of Black-owned businesses in Alabama that you can search by category and city. Business owners can submit their business for a listing.",
+  "who": "Anyone looking to buy from Black-owned businesses in Alabama, and Black business owners who want to be listed",
+  "start": "Search the directory by category, or use the Add Your Business form to submit a listing.",
+  "phone": "",
+  "url": "https://alabamagreenbook.com",
+  "source": "https://alabamagreenbook.com",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-birmingham-civil-rights-national-monument",
+  "name": "Birmingham Civil Rights National Monument",
+  "place": "Birmingham, Alabama",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service monument tying together civil rights sites in downtown Birmingham, including the A.G. Gaston Motel, 16th Street Baptist Church and the Birmingham Civil Rights Institute.",
+  "who": "Visitors, families and school groups",
+  "start": "Read the park's visitor information page, then visit the sites downtown. Call the park with questions.",
+  "phone": "205-679-0065",
+  "url": "https://www.nps.gov/bicr/planyourvisit/basicinfo.htm",
+  "source": "https://www.nps.gov/bicr/planyourvisit/basicinfo.htm",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-magic-city-bar-association",
+  "name": "Magic City Bar Association",
+  "place": "Birmingham, Alabama",
+  "need": "join",
+  "also": [
+   "legal"
+  ],
+  "what": "An association of African American attorneys in Birmingham, active since 1984, that works to advance Black attorneys, improve economic conditions and protect civil and political rights. It holds an annual scholarship banquet.",
+  "who": "Black attorneys, judges and law students in the Birmingham area",
+  "start": "See the Join and Events pages on the site.",
+  "phone": "",
+  "url": "https://magiccitybarassociation.org/",
+  "source": "https://magiccitybarassociation.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-rosa-parks-museum",
+  "name": "Rosa Parks Museum (Troy University)",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [],
+  "what": "A museum at the site of Rosa Parks' arrest with exhibits on the Montgomery Bus Boycott, including a 1955 city bus, plus a Children's Wing on the history of segregation. It runs educational programs and free community events.",
+  "who": "Visitors, families and school groups",
+  "start": "Check the hours on the site (closed Sundays and at lunch). Groups of 10 or more book a tour slot ahead.",
+  "phone": "334-241-8615",
+  "url": "https://www.troy.edu/student-life-resources/arts-culture/rosa-parks-museum/index.html",
+  "source": "https://www.troy.edu/student-life-resources/arts-culture/rosa-parks-museum/index.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-asu-national-center-civil-rights",
+  "name": "National Center for the Study of Civil Rights and African American Culture (Alabama State University)",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Offers guided bus tours of Alabama State University's historic campus (including the Nat King Cole House and the Selma to Montgomery March Interpretive Center) and of Montgomery civil rights sites, plus talks on ASU's role in the civil rights movement and the 1965 voting rights campaign.",
+  "who": "School, church and community groups, and visitors to Montgomery",
+  "start": "Send a request through the tour and presentation form on the page.",
+  "phone": "334-604-9164",
+  "url": "https://www.lib.alasu.edu/natctr/tours-and-presentations.html",
+  "source": "https://www.lib.alasu.edu/natctr/tours-and-presentations.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-clotilda-descendants-association",
+  "name": "Clotilda Descendants Association",
+  "place": "Mobile, Alabama (Africatown)",
+  "need": "culture",
+  "also": [
+   "roots",
+   "join"
+  ],
+  "what": "A nonprofit that works to preserve the history of Africatown and the legacy of the 110 Africans brought to Mobile on the Clotilda. It holds the yearly Landing Event and Ancestor Festival (L.E.A.F.) and has a membership for those who want to join.",
+  "who": "Clotilda descendants, Africatown residents and anyone who wants to learn the history",
+  "start": "Read the L.E.A.F. and membership pages on the site.",
+  "phone": "",
+  "url": "https://theclotildastory.com",
+  "source": "https://theclotildastory.com",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-tuskegee-airmen-nhs",
+  "name": "Tuskegee Airmen National Historic Site",
+  "place": "Tuskegee, Alabama",
+  "need": "culture",
+  "also": [
+   "veterans"
+  ],
+  "what": "A National Park Service site at Moton Field, where the Tuskegee Airmen trained. Hangar #1 has exhibits including training aircraft, a P-51D Mustang, a World War II flight simulator and displays on the women who supported the program.",
+  "who": "Visitors, families and school groups",
+  "start": "Check the park's hours, then visit Hangar #1. Groups of 10 or more should let the park know ahead; kids can earn a Junior Ranger badge.",
+  "phone": "334-727-1247",
+  "url": "https://www.nps.gov/tuai/",
+  "source": "https://www.nps.gov/tuai/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-state-black-chamber",
+  "name": "Alabama State Black Chamber of Commerce",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Works to grow Black-owned businesses in Alabama with free one-on-one counseling (with America's SBDC Alabama), credit and digital literacy workshops, monthly lunch-and-learns and an annual conference. It links local Black chambers in Birmingham, Tuscaloosa, Mobile, Huntsville and East and Northeast Alabama.",
+  "who": "Black business owners and people starting a business anywhere in Alabama",
+  "start": "Request free counseling through the site, or find your local affiliate chamber on it.",
+  "phone": "",
+  "url": "https://alblackcc.org",
+  "source": "https://alblackcc.org",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-huntsville-metro-black-chamber",
+  "name": "Huntsville Metro Black Chamber of Commerce",
+  "place": "Huntsville, Alabama",
+  "need": "business",
+  "also": [],
+  "what": "A nonprofit chamber for the Huntsville metro that offers free one-on-one business counseling, training seminars on topics like QuickBooks and credit, help with procurement and access to capital, and monthly networking meetings.",
+  "who": "Black-owned businesses and new entrepreneurs in the Huntsville metro area",
+  "start": "Come to a monthly meeting (third Tuesday at noon) or ask for free business counseling through the site.",
+  "phone": "",
+  "url": "https://hsvblackchamber.org/",
+  "source": "https://hsvblackchamber.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-tuscaloosa-area-black-chamber",
+  "name": "Tuscaloosa Area Black Chamber of Commerce",
+  "place": "Tuscaloosa, Alabama",
+  "need": "business",
+  "also": [],
+  "what": "Offers business support, networking and financial resources to members in Tuscaloosa, West Central Alabama and the Black Belt, with monthly meetings and a business and leadership conference.",
+  "who": "Black business owners and entrepreneurs in Tuscaloosa, West Central Alabama and the Black Belt",
+  "start": "Come to a monthly meeting (fourth Thursday, 6 to 8 p.m.) or call the chamber.",
+  "phone": "205-614-8585",
+  "url": "https://tuscblackchamber.org",
+  "source": "https://tuscblackchamber.org",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-mobile-area-black-chamber",
+  "name": "Mobile Area Black Chamber of Commerce",
+  "place": "Mobile, Alabama",
+  "need": "business",
+  "also": [
+   "shop"
+  ],
+  "what": "Gives Black-owned businesses in the Mobile area tools and training, including a business accelerator cohort for new entrepreneurs and workshops on growing a business, and keeps a Black business directory.",
+  "who": "Black-owned and new businesses in the Mobile area",
+  "start": "Come to a general body meeting (fourth Wednesday, 11:30 a.m., at Spring Hill College's Byrne Hall) or add your business to the directory.",
+  "phone": "",
+  "url": "https://mabcc.org",
+  "source": "https://mabcc.org",
+  "checked": "2026-11-30"
  }
 ]
