@@ -541,6 +541,7 @@ def build_communities():
         kind = {'neighborhood': f'a neighborhood in {city}', 'city': f'a city in the {city} area', 'village': f'a village in the {city} area'}[c['kind']]
         body = (f'<h1>{icon("pin", up, "ico h1ico")}{E(c["name"])}</h1>'
                 f'<p class="lede">The community page for {E(c["name"])}, {E(kind)}, Ohio. It starts with what is already here and grows as neighbors add to it.</p>'
+                + (f'<p class="checked">Why this community has a page: {E(c["why"].rstrip("."))}. <a href="{E(c["why_source"])}">Source</a>.</p>' if c.get('why') and c.get('why_source') else '')
                 + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Right here in {E(c["name"])}</h2>'
                 + (cards_by_need(here, up) if here else f'<p>Nothing listed inside {E(c["name"])} yet. Churches, block clubs, community centers, gardens, pantries: if it is here, <a href="{mail(f"New listing for {label}")}">tell us</a>.</p>')

@@ -834,7 +834,10 @@
   "phone": "330-434-3101",
   "url": "https://www.akronurbanleague.org/",
   "source": "https://www.akronurbanleague.org/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "akron-west-akron"
+  ]
  },
  {
   "id": "naacp-ohio-state-conference",
@@ -3292,7 +3295,10 @@
   "phone": "330-754-1576",
   "url": "https://www.starkurbanleague.org/",
   "source": "https://www.starkurbanleague.org/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "communities": [
+   "canton-southeast"
+  ]
  },
  {
   "id": "hamilton-shared-harvest",
@@ -4636,6 +4642,1014 @@
   "phone": "419-902-5902",
   "url": "https://www.arttatumzone.org/",
   "source": "https://www.arttatumzone.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-odom-library",
+  "name": "Akron-Summit County Public Library, Odom Boulevard Branch",
+  "place": "West Akron, Akron, Ohio",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "Library branch at 600 Vernon Odom Blvd. (44307) with two meeting rooms. It has murals by local artist Woodrow Nash honoring African-American leaders and pioneers, and a large African-American fiction, non-fiction and gospel music collection. Free computers, Wi-Fi, printing, copying, fax and scanning.",
+  "who": "The public.",
+  "start": "Visit Monday to Thursday 10am to 8pm, Friday 12pm to 6pm, or Saturday 10am to 5pm. Book a meeting room on the library's online reservation page.",
+  "phone": "330-434-8726",
+  "url": "https://www.akronlibrary.org/locations/odom-boulevard",
+  "source": "https://www.akronlibrary.org/locations/odom-boulevard",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-maple-valley-library",
+  "name": "Akron-Summit County Public Library, Maple Valley Branch",
+  "place": "Maple Valley, West Akron, Akron, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "Library branch at 1187 Copley Road (44320) with two meeting rooms, free computers, Wi-Fi, printers, copiers, fax and scanner.",
+  "who": "The public.",
+  "start": "Visit Monday to Thursday 10am to 8pm, Friday 12pm to 6pm, or Saturday 10am to 5pm. Ask about booking a meeting room.",
+  "phone": "330-864-5721",
+  "url": "https://akronlibrary.org/locations/maple-valley",
+  "source": "https://akronlibrary.org/locations/maple-valley",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-ed-davis-center",
+  "name": "Ed Davis Community Center",
+  "place": "West Akron, Akron, Ohio",
+  "need": "gather",
+  "also": [
+   "health",
+   "aid"
+  ],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "City of Akron community center at 730 Perkins Park Drive (44320). Walking track, open gym, youth basketball, chess club, fitness classes, a senior club, an 8-week summer camp, community meetings and food distribution. Rentals available.",
+  "who": "Akron residents of all ages.",
+  "start": "Call or email davis_cc@akronohio.gov. Open Monday to Thursday 8am to 8pm and Friday 8am to 5pm. For food distribution updates, text GOODSAMHUNGER to 80123.",
+  "phone": "330-375-2832",
+  "url": "https://akronohio.gov/business_detail_T10_R23.php",
+  "source": "https://akronohio.gov/business_detail_T10_R23.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-lawton-street-center",
+  "name": "Lawton Street Community Center",
+  "place": "West Akron, Akron, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "City of Akron community center at 1225 Lawton Street (44320). Gym, afterschool program for grades K-6, youth and adult basketball, chess and card games, senior clubs, stepping and ballroom dance, and space for community meetings. Several local groups meet here free and open to the public.",
+  "who": "Akron residents of all ages.",
+  "start": "Call the center. Open weekdays from 9am and Saturday 9am to 1pm. Summer camp registration is at Akron.RecDesk.com.",
+  "phone": "330-375-2825",
+  "url": "https://akronohio.gov/business_detail_T10_R33.php",
+  "source": "https://akronohio.gov/business_detail_T10_R33.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-summit-history",
+  "name": "Summit County Historical Society (Perkins Stone Mansion and John Brown House)",
+  "place": "West Akron, Akron, Ohio",
+  "need": "culture",
+  "also": [
+   "join"
+  ],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "Preserves the history of Akron and Summit County. Gives tours of the Perkins Stone Mansion and the John Brown House at 550 Copley Road (44320), where the abolitionist John Brown lived on Mutton Hill. The site has an African-American History section, school field trips, membership and volunteer roles.",
+  "who": "Visitors, students and anyone interested in local history.",
+  "start": "Check the hours page for tour days, then park at 465 S. Portage Path. Join or volunteer through the website.",
+  "phone": "330-535-1120",
+  "url": "https://www.summithistory.org/",
+  "source": "https://www.summithistory.org/hours-directions",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-west-akron-mustard-seed-dev",
+  "name": "Mustard Seed Development Center",
+  "place": "West Akron, Akron, Ohio",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "communities": [
+   "akron-west-akron"
+  ],
+  "what": "Credit counseling and homeownership services at 1557 Vernon Odom Blvd., Suite 201. Listed by Summit County Public Health under financial and housing counseling.",
+  "who": "People who want help with credit or buying a home.",
+  "start": "Call or visit Monday to Thursday 9am to 4pm, Friday 9am to 3pm.",
+  "phone": "330-631-0350",
+  "url": "https://www.scph.org/sites/default/files/docs/2025-26_Street_Card_Front.pdf",
+  "source": "https://www.scph.org/sites/default/files/docs/2025-26_Street_Card_Front.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-summit-lake-community-center",
+  "name": "Summit Lake Community Center",
+  "place": "Summit Lake, Akron, Ohio",
+  "need": "gather",
+  "also": [
+   "aid"
+  ],
+  "communities": [
+   "akron-summit-lake"
+  ],
+  "what": "City of Akron community center at 380 W. Crosier Street (44311). Gym, community room, table tennis, youth and senior basketball, senior line dancing, a teen program (SWAG, ages 12 to 15), Girl Scouts, and a free Salvation Army community meal weekdays 11:30am to 12:30pm. Farmer's market outside on Tuesdays, June to September. Rentals available.",
+  "who": "Akron residents of all ages.",
+  "start": "Call or email summit_cc@akronohio.gov. Open Monday to Thursday 10am to 7pm, Friday and Saturday 10am to 3pm.",
+  "phone": "330-375-2826",
+  "url": "https://akronohio.gov/business_detail_T10_R38.php",
+  "source": "https://akronohio.gov/business_detail_T10_R38.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-summit-lake-nature-center",
+  "name": "Summit Lake Nature Center (Summit Metro Parks)",
+  "place": "Summit Lake, Akron, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "akron-summit-lake"
+  ],
+  "what": "Nature center at 411 Ira Ave. (44301) with exhibits on the people and natural resources of the Summit Lake community, live native animals, and free programs on wildlife, urban gardening and water recreation. Next to the Towpath Trail and the lake.",
+  "who": "The public.",
+  "start": "Visit Wednesday to Saturday 10am to 5pm or Sunday 12pm to 5pm. Closed Monday and Tuesday.",
+  "phone": "330-864-8431",
+  "url": "https://www.summitmetroparks.org/nature-centers/summit-lake-nature-center/",
+  "source": "https://www.summitmetroparks.org/nature-centers/summit-lake-nature-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "akron-summit-lake-reach-center",
+  "name": "Reach Opportunity Center at Summit Lake",
+  "place": "Summit Lake, Akron, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "akron-summit-lake"
+  ],
+  "what": "Community-based education and support center at 390 W. Crosier St. Listed by Summit County Public Health under educational services.",
+  "who": "Summit Lake residents and neighbors.",
+  "start": "Call the center to ask what is offered.",
+  "phone": "330-252-9271",
+  "url": "https://www.scph.org/sites/default/files/docs/2025-26_Street_Card_Front.pdf",
+  "source": "https://www.scph.org/sites/default/files/docs/2025-26_Street_Card_Front.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-east-side-east-library",
+  "name": "Public Library of Youngstown and Mahoning County, East Library",
+  "place": "East Side, Youngstown, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "youngstown-east-side"
+  ],
+  "what": "Branch library at 430 Early Rd. on the East Side. The City of Youngstown lists it as a public place to stay cool. The library is planning roof, siding and grounds repairs to keep serving the community.",
+  "who": "The public.",
+  "start": "Visit Monday to Saturday (closed Sunday). Check the library website for current hours.",
+  "url": "https://www.libraryvisit.org/news/the-public-library-of-youngstown-and-mahoning-county-plymc-invites-community-members-to-learn-more-about-planned-exterior-improvements-to-the-east-branch-library/",
+  "source": "https://youngstownohio.gov/sites/default/files/notices/Places%20to%20Stay%20Cool%20Youngstown%2C%20OH.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-east-side-john-white-park",
+  "name": "John White Park",
+  "place": "East Side, Youngstown, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "youngstown-east-side"
+  ],
+  "what": "City park at 2300 Kimmel St. in the McGuffey area. Open-air picnic pavilion you can reserve, basketball court, practice football field, soccer field, walking path, splash fountain and playground.",
+  "who": "The public.",
+  "start": "Contact Youngstown Parks and Recreation to reserve the pavilion.",
+  "url": "https://www.youngstownohio.gov/park_facilities",
+  "source": "https://www.youngstownohio.gov/park_facilities",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-east-side-lincoln-knolls-park",
+  "name": "Lincoln Knolls Community Park",
+  "place": "Lincoln Knolls, East Side, Youngstown, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "youngstown-east-side"
+  ],
+  "what": "City park at 23 Maranatha Court in Lincoln Knolls with an accessible playground and a basketball court.",
+  "who": "The public.",
+  "start": "Stop by. Contact Youngstown Parks and Recreation with questions.",
+  "url": "https://www.youngstownohio.gov/park_facilities",
+  "source": "https://www.youngstownohio.gov/park_facilities",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-greater-glenwood-newport-library",
+  "name": "Public Library of Youngstown and Mahoning County, Newport Library",
+  "place": "South Side, Youngstown, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "youngstown-greater-glenwood"
+  ],
+  "what": "Branch library at 3730 Market St. on the South Side. The City of Youngstown lists it as a public place to stay cool.",
+  "who": "The public.",
+  "start": "Visit Monday to Saturday (closed Sunday). Check the library website for current hours.",
+  "url": "https://www.libraryvisit.org/news/the-public-library-of-youngstown-and-mahoning-county-plymc-newport-branch-will-close-at-1-pm-on-monday-august-18th-and-reopen-at-9-am-on-tuesday/",
+  "source": "https://youngstownohio.gov/sites/default/files/notices/Places%20to%20Stay%20Cool%20Youngstown%2C%20OH.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-greater-glenwood-glenwood-park",
+  "name": "Glenwood Community Park",
+  "place": "Glenwood Avenue, South Side, Youngstown, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "youngstown-greater-glenwood"
+  ],
+  "what": "City park at 2538 Glenwood Ave. with an open-air picnic pavilion, basketball court, restrooms and playground.",
+  "who": "The public.",
+  "start": "Stop by. Contact Youngstown Parks and Recreation to ask about the pavilion.",
+  "url": "https://www.youngstownohio.gov/park_facilities",
+  "source": "https://www.youngstownohio.gov/park_facilities",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-greater-glenwood-playhouse",
+  "name": "The Youngstown Playhouse",
+  "place": "Glenwood Avenue Corridor, South Side, Youngstown, Ohio",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "youngstown-greater-glenwood"
+  ],
+  "what": "Community theatre at 600 Playhouse Lane in the Glenwood Avenue Corridor, running since 1924. Ten productions a season plus workshops, readings and concerts. Youth theatre has no participation fees, and classes offer tuition help.",
+  "who": "Audiences, actors, crews, volunteers and young people.",
+  "start": "Call the box office (Monday, Wednesday, Friday 10am to 5pm) or email info@youngstownplayhouse.org. Auditions, classes and volunteer sign-ups are on the website.",
+  "phone": "330-788-8739",
+  "url": "https://www.youngstownplayhouse.org/home/about/",
+  "source": "https://www.youngstownplayhouse.org/home/about/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-greater-glenwood-salvation-army",
+  "name": "Salvation Army, Mahoning County Area Services (Glenwood Ave.)",
+  "place": "Glenwood Avenue, South Side, Youngstown, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "youngstown-greater-glenwood"
+  ],
+  "what": "Salvation Army office at 1501 Glenwood Ave. The public library lists a food pantry here Tuesday and Friday 1pm to 2pm, and a community clothing closet Friday 10am to noon.",
+  "who": "People who need food or clothing.",
+  "start": "For the pantry, bring valid ID. For clothing, bring ID and proof of residency (utility bill or lease), plus birth certificates for children's clothing. Office open weekdays 8:30am to 4pm.",
+  "phone": "330-270-5999",
+  "url": "https://www.salvationarmyusa.org/usa-eastern-territory/northeast-ohio/mahoning-county-area-services/",
+  "source": "https://www.libraryvisit.org/wp-content/uploads/sites/122/2025/11/Community-Food-Resources-October-2025.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "youngstown-greater-glenwood-fresh-market",
+  "name": "Glenwood Fresh Market",
+  "place": "Glenwood Avenue, South Side, Youngstown, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "youngstown-greater-glenwood"
+  ],
+  "what": "YNDC's free market at 2915 Glenwood Ave. Members get free fruits, vegetables and other healthy food, year-round.",
+  "who": "Households that get SNAP or have income under 200% of the poverty level.",
+  "start": "Call to schedule. Open Tuesday and Thursday. Bring proof of ID, income and residency.",
+  "phone": "330-333-3561",
+  "url": "https://yndc.org/node/3732",
+  "source": "https://www.libraryvisit.org/wp-content/uploads/sites/122/2025/11/Community-Food-Resources-October-2025.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "canton-southeast-dehoff-library",
+  "name": "Stark Library, DeHoff Memorial Branch",
+  "place": "Southeast Canton, Canton, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "canton-southeast"
+  ],
+  "what": "Library branch at 216 Hartford Ave SE (44707) with meeting rooms and study rooms for job interviews, small gatherings or large community group meetings. Free computers and help, free notary, printing and Wi-Fi.",
+  "who": "The public.",
+  "start": "Visit Monday and Tuesday 9am to 8pm, Wednesday and Thursday 9am to 6pm, Friday and Saturday 9am to 5pm. Call ahead for notary service.",
+  "phone": "330-452-9014",
+  "url": "https://starklibrary.org/locations/SD",
+  "source": "https://starklibrary.org/locations/SD",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "canton-southeast-peel-coleman-center",
+  "name": "Edward \"Peel\" Coleman Community Center",
+  "place": "Southeast Canton, Canton, Ohio",
+  "need": "gather",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "communities": [
+   "canton-southeast"
+  ],
+  "what": "Canton Parks and Recreation center at 1400 Sherrick Road SE (44707). Free summer day camp (grades 1 to 6), free tutoring for grades 1 to 9, a kids literacy program with Stark Library, STEAM classes, family movie nights, and a community room. A free pop-up food pantry with the Akron-Canton Foodbank runs the first Tuesday of each month, 2pm to 4pm.",
+  "who": "Canton families, kids and residents.",
+  "start": "Call or stop in Monday to Thursday 8am to 8pm or Friday 8am to 5pm (Saturday 9am to 2pm, November to March).",
+  "phone": "330-489-3350",
+  "url": "https://cantonparksandrec.com/facilities/edward-peel-coleman-community-center/",
+  "source": "https://cantonparksandrec.com/facilities/edward-peel-coleman-community-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-community-park-ymca",
+  "name": "Whitehall Community Park YMCA",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "Community center at 402 N. Hamilton Rd., run by the YMCA in partnership with the City of Whitehall. It has an indoor turf field, outdoor track, fitness equipment, before and after school care, day camp and youth sports. The YMCA reports giving financial assistance to members. The Great Room and Turf Room can be rented through the city.",
+  "who": "Members and program participants. Rooms can be rented through Whitehall Parks and Recreation.",
+  "start": "Call or visit the YMCA. To rent a room, use the city's facility rentals page.",
+  "phone": "614-689-2050",
+  "url": "https://ymcacolumbus.org/whitehall",
+  "source": "https://ymcacolumbus.org/whitehall",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-parks-rentals",
+  "name": "Whitehall Parks and Recreation",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "The city runs seven parks with more than 115 acres, plus youth sports. Shelters and spaces you can rent include shelters at Whitehall Community Park (one holds up to 150 people), Shelter 3 and an amphitheater at John Bishop Park, and the Lamby Lane shelter.",
+  "who": "Anyone who books a city facility. Groups that make money from a facility must contact the parks office before booking fields or the hockey rink.",
+  "start": "Reserve online on the city's facility rentals page, or call the parks office Monday to Friday, 8am to 4pm.",
+  "phone": "614-863-0121",
+  "url": "https://oh-whitehall.civicplus.com/561/Parks-and-Recreation",
+  "source": "https://oh-whitehall.civicplus.com/562/Facility-Rentals",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-senior-center",
+  "name": "Whitehall Senior Center",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "City senior center at 4924 Etna Road with activities and programs. No membership or dues are needed. Open Monday to Thursday 10am to 5pm and Friday 10am to 7pm.",
+  "who": "Whitehall residents 55 and older.",
+  "start": "Stop by during open hours or call the city.",
+  "phone": "614-338-3100",
+  "url": "https://oh-whitehall.civicplus.com/184/Senior-Center",
+  "source": "https://oh-whitehall.civicplus.com/184/Senior-Center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-senior-dining",
+  "name": "Whitehall Senior Dining Center",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "A group meal run by LifeCare Alliance at the Whitehall Community Park YMCA, Tuesdays and Thursdays, 10am to 1pm.",
+  "who": "People 60 and older.",
+  "start": "Call to register.",
+  "phone": "614-545-9706",
+  "url": "https://oh-whitehall.civicplus.com/454/Teen-Employment-Initiative",
+  "source": "https://oh-whitehall.civicplus.com/454/Teen-Employment-Initiative",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-victory-ministries-pantry",
+  "name": "Victory Ministries food pantry",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "Food pantry at 3964 E. Main St., Whitehall. Columbus Public Health's January 2024 pantry list shows it open Tuesday to Friday, noon to 3pm, by appointment.",
+  "who": "People who need food. Hours may have changed since 2024.",
+  "start": "Call ahead for an appointment.",
+  "phone": "614-252-7996",
+  "url": "https://columbus.gov/files/sharedassets/city/v/1/public-health/health-resource-lists/food-pantry-2024-resource-list.pdf",
+  "source": "https://columbus.gov/files/sharedassets/city/v/1/public-health/health-resource-lists/food-pantry-2024-resource-list.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-roselawn-neighborhood-plan",
+  "name": "Roselawn Neighborhood Plan",
+  "place": "Roselawn, Cincinnati, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "cincinnati-roselawn"
+  ],
+  "what": "A City of Cincinnati plan made with Roselawn residents to guide the neighborhood's physical, social and economic future. It builds on the 2019 Bond Hill and Roselawn Plan. The final plan is posted, and it goes next to City Planning Commission and a City Council committee review expected in January 2027.",
+  "who": "Roselawn residents, businesses and anyone who cares about the neighborhood.",
+  "start": "Read the final plan on the city's project page and follow the hearing schedule there.",
+  "phone": "",
+  "url": "https://www.cincinnati-oh.gov/planning/plans/ongoing/roselawn/",
+  "source": "https://www.cincinnati-oh.gov/planning/plans/ongoing/roselawn/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-roselawn-reds-youth-academy",
+  "name": "P&G MLB Cincinnati Reds Youth Academy",
+  "place": "Roselawn, Cincinnati, Ohio",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "cincinnati-roselawn"
+  ],
+  "what": "Free, year-round baseball and softball training at Roselawn Park, with the indoor Joey Votto Training Center and four ballfields. It also offers tutors and mentors, college prep classes, life skills training and coach and umpire training.",
+  "who": "Boys and girls ages 4 to 18, mainly from Greater Cincinnati and Northern Kentucky urban neighborhoods.",
+  "start": "Register through the academy's sign-up link on its MLB page.",
+  "phone": "",
+  "url": "https://mlb.com/mlb-youth-academy/cincinnati/about",
+  "source": "https://mlb.com/news/celebrating-10-years-of-the-p-g-mlb-cincinnati-reds-youth-academy",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-roselawn-condon-school",
+  "name": "Roselawn Condon School",
+  "place": "Roselawn, Cincinnati, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "cincinnati-roselawn"
+  ],
+  "what": "Cincinnati Public Schools PreK to 8 school at 1594 Summit Road. It is a CPS Community Learning Center.",
+  "who": "Students in PreK through grade 8 and their families.",
+  "start": "Call the school or enroll through its website.",
+  "phone": "513-363-4800",
+  "url": "https://roselawncondon.cps-k12.org/",
+  "source": "https://www.cps-k12.org/our-community/community-learning-centers/clcs-and-resource-coordinators",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-college-hill-library",
+  "name": "College Hill Branch Library",
+  "place": "College Hill, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cincinnati-college-hill"
+  ],
+  "what": "Public library branch at 1400 W. North Bend Road with a meeting room, homework help, a laptop kiosk, curbside service and WiFi. A new branch is being built at 1609 W. North Bend Road, at Hamilton Avenue. The current branch stays open until the library announces the move.",
+  "who": "Anyone. Adults 18 and older can reserve a meeting room.",
+  "start": "Call or visit the branch, or reserve a room on the library website.",
+  "phone": "513-369-6036",
+  "url": "https://chpl.org/locations/co",
+  "source": "https://chpl.org/next-generation/college-hill",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-college-hill-rec",
+  "name": "College Hill Recreation Center",
+  "place": "College Hill, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-college-hill"
+  ],
+  "what": "Cincinnati Recreation Commission center at 5545 Belmont Avenue. Open Monday to Friday 6am to 9pm and Saturday 9am to 1pm.",
+  "who": "People in and near College Hill.",
+  "start": "Call the center to ask about programs.",
+  "phone": "513-591-3555",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/college-hill/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-college-hill-aiken-health-center",
+  "name": "Aiken High School health and dental center (Cincinnati Health Department)",
+  "place": "College Hill, Cincinnati, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "cincinnati-college-hill"
+  ],
+  "what": "One of the city health department's school-based health centers, with a Delta Dental site at Aiken High School, 5641 Belmont Ave. The city says these centers serve students and members of the community.",
+  "who": "Students and community members. Some centers take adult and child patients who do not attend the school, so check first.",
+  "start": "Call the health centers line to ask about appointments.",
+  "phone": "513-357-7320",
+  "url": "https://www.cincinnati-oh.gov/health/chd-programs/school-adolescent-health/",
+  "source": "https://www.cincinnati-oh.gov/health/chd-programs/school-adolescent-health/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-mount-airy-forest",
+  "name": "Mt. Airy Forest",
+  "place": "Mount Airy, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-mount-airy"
+  ],
+  "what": "Cincinnati's largest park, 1,459 acres between Mt. Airy and Westwood. It has hiking and mountain bike trails, a bike skills course, the accessible Everybody's Treehouse, Oak Ridge and Maple Ridge lodges, a picnic grove and an accessible hiking wheelchair program.",
+  "who": "Anyone.",
+  "start": "Visit the park. Call 311 for city questions.",
+  "phone": "513-765-1212",
+  "url": "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/mt-airy-forest/",
+  "source": "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/mt-airy-forest/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-mount-airy-school-health-center",
+  "name": "Mt. Airy School-Based Health Center (Cincinnati Health Department)",
+  "place": "Mount Airy, Cincinnati, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "cincinnati-mount-airy"
+  ],
+  "what": "City health department health center at Mt. Airy School, 5730 Colerain Ave. The city says its school-based centers serve students and members of the community.",
+  "who": "Students and community members. Check with the center about who it can see.",
+  "start": "Call the health centers line.",
+  "phone": "513-357-7320",
+  "url": "https://www.cincinnati-oh.gov/health/chd-programs/school-adolescent-health/mt-airy/",
+  "source": "https://www.cincinnati-oh.gov/health/chd-programs/school-adolescent-health/mt-airy/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-mount-airy-cure",
+  "name": "Mt. Airy CURE",
+  "place": "Mount Airy, Cincinnati, Ohio",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "communities": [
+   "cincinnati-mount-airy"
+  ],
+  "what": "Nonprofit working to rebuild the Mt. Airy business district one block at a time. It has acquired more than three acres in the business district, led the neighborhood plan, and is working on Mt. Airy Commons. The city's 2023 plan lists it at 2563 W. North Bend Road.",
+  "who": "Mt. Airy residents, businesses and supporters.",
+  "start": "Visit the website to support or get involved, or call.",
+  "phone": "513-437-2873",
+  "url": "https://www.mtairycure.com/",
+  "source": "https://cincinnati-oh.gov/sites/planning/assets/Neighborhood%20Plans/Mt%20Airy/2023%20MAP%20Our%20Future.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-mount-airy-plan",
+  "name": "Mount Airy Plan: Our Future (MAP)",
+  "place": "Mount Airy, Cincinnati, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "cincinnati-mount-airy"
+  ],
+  "what": "The neighborhood plan for Mt. Airy, approved by City Council in March 2023. It was made by the city with a steering committee from Mt. Airy Town Council, Mt. Airy CURE and the Community Learning Centers Institute.",
+  "who": "Mt. Airy residents and groups.",
+  "start": "Read the plan, then connect with Mt. Airy Town Council or Mt. Airy CURE.",
+  "phone": "",
+  "url": "https://cincinnati-oh.gov/sites/planning/assets/Neighborhood%20Plans/Mt%20Airy/2023%20MAP%20Our%20Future.pdf",
+  "source": "https://cincinnati-oh.gov/sites/planning/assets/Neighborhood%20Plans/Mt%20Airy/2023%20MAP%20Our%20Future.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "maple-heights-ccpl-maple-heights-branch",
+  "name": "Cuyahoga County Public Library - Maple Heights Branch",
+  "place": "Maple Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "maple-heights"
+  ],
+  "what": "County library branch at 5225 Library Lane. Meeting rooms, study rooms and Zoom Rooms can be reserved. It is a Student Success Center and a Greater Cleveland Food Bank Kids Cafe location, and it hosts an early learning center run by The Centers for Families and Children.",
+  "who": "The public.",
+  "start": "Visit the branch or reserve a room through the library website.",
+  "phone": "216-475-5000",
+  "url": "https://www.cuyahogalibrary.org/branches/maple-heights",
+  "source": "https://www.cuyahogalibrary.org/branches/maple-heights",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "maple-heights-senior-center",
+  "name": "Maple Heights Senior Center",
+  "place": "Maple Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health",
+   "gather"
+  ],
+  "communities": [
+   "maple-heights"
+  ],
+  "what": "City senior center at 15901 Libby Road, open weekdays 9am to 5pm. Weekday lunch at noon, van rides to medical visits, pharmacy, grocery and banking, homebound outreach, daily phone reassurance calls, health screenings, Medicare and Homestead help, and AARP tax help.",
+  "who": "Older adults in the Maple Heights area. Lunch and van rides are for adults 60 and older.",
+  "start": "Call the center. Lunch and van rides are reserved one week ahead.",
+  "phone": "216-587-5481",
+  "url": "https://mapleheightsohio.gov/community/senior-center/",
+  "source": "https://mapleheightsohio.gov/community/senior-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "maple-heights-food-pantry",
+  "name": "Maple Heights Food Pantry",
+  "place": "Maple Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "maple-heights"
+  ],
+  "what": "City-run food pantry at 17100 Broadway Ave. It gives a 5-day supply of food for breakfast, lunch and dinner for everyone in the household, once a month. The city's Human Services department also runs a mobile produce pantry.",
+  "who": "Maple Heights residents.",
+  "start": "Go Tuesdays 12pm to 3pm, Wednesdays 9am to 12pm, or Thursdays 4:30pm to 7:30pm. Bring photo ID and proof of residency.",
+  "phone": "216-365-2842",
+  "url": "https://mapleheightsohio.gov/departments/human-services/",
+  "source": "https://mapleheightsohio.gov/departments/human-services/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "maple-heights-city-hall-human-services",
+  "name": "City of Maple Heights Human Services",
+  "place": "Maple Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "maple-heights"
+  ],
+  "what": "City department that runs the senior center, food pantry and mobile market, and partners with JumpStart Sports and Maple Heights City Schools on youth sports. It also points residents to addiction, mental health and domestic violence help. City Hall is at 5353 Lee Road.",
+  "who": "Maple Heights residents.",
+  "start": "Call Human Services, or City Hall at 216-662-6000, weekdays 8:30am to 5pm.",
+  "phone": "216-587-5481",
+  "url": "https://mapleheightsohio.gov/departments/human-services/",
+  "source": "https://mapleheightsohio.gov/departments/human-services/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "maple-heights-historical-society",
+  "name": "Maple Heights Historical Society and Little Red Schoolhouse Museum",
+  "place": "Maple Heights, Cleveland area, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "maple-heights"
+  ],
+  "what": "Local history society and museum listed in the city's resident guide.",
+  "who": "The public.",
+  "start": "Visit by appointment, or during public hours June through September, Mondays and Wednesdays 7pm to 9pm.",
+  "phone": "216-215-5982",
+  "url": "https://mapleheightsohio.gov/wp-content/uploads/2026/01/Resident-Guide-Large-Version22026.pdf",
+  "source": "https://mapleheightsohio.gov/wp-content/uploads/2026/01/Resident-Guide-Large-Version22026.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-heights-community-center",
+  "name": "Bedford Heights Community Center",
+  "place": "Bedford Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "bedford-heights"
+  ],
+  "what": "City community center with an indoor pool, fitness and weight rooms, basketball court, indoor track, game room, learning center and senior center. It offers classes, youth basketball camps and leagues. A meeting and party room can be rented.",
+  "who": "The public. Room rentals are only for Bedford Heights residents.",
+  "start": "Register for activities online through the city site, or call City Hall. Open Monday to Thursday 6am to 8pm, Friday 6am to 4:30pm, Saturday 9am to 4:30pm.",
+  "phone": "440-786-3200",
+  "url": "https://www.bedfordheights.gov/departments/community_life/index.php",
+  "source": "https://www.bedfordheights.gov/departments/community_life/index.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-heights-senior-department",
+  "name": "Bedford Heights Senior Department",
+  "place": "Bedford Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "bedford-heights"
+  ],
+  "what": "City senior department with a monthly activity calendar, senior transportation including a shopping schedule, movie days, bingo, card players, chair volleyball and a senior fair.",
+  "who": "Seniors in Bedford Heights.",
+  "start": "Call the Senior Department or pick up a transportation application.",
+  "phone": "440-786-3207",
+  "url": "https://www.bedfordheights.gov/departments/community_life/senior_department.php",
+  "source": "https://www.bedfordheights.gov/departments/community_life/senior_department.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-heights-housing-department",
+  "name": "Bedford Heights Housing Department",
+  "place": "Bedford Heights, Cleveland area, Ohio",
+  "need": "own",
+  "also": [
+   "aid"
+  ],
+  "communities": [
+   "bedford-heights"
+  ],
+  "what": "City housing office at City Hall, 5661 Perkins Road. It links residents to home repair programs, a senior deferred rehab loan, down payment help, foreclosure prevention, the Homestead program and tenant help lines.",
+  "who": "Bedford Heights homeowners and renters.",
+  "start": "Call the Housing Department, or at City Hall use the vestibule phone and select housing. Open weekdays 8:30am to 5pm.",
+  "phone": "440-786-3244",
+  "url": "https://www.bedfordheights.gov/departments/housing_department/index.php",
+  "source": "https://www.bedfordheights.gov/departments/housing_department/index.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "euclid-public-library",
+  "name": "Euclid Public Library",
+  "place": "Euclid, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "euclid"
+  ],
+  "what": "The city's public library at 631 E. 222nd Street. It offers meeting and study rooms, mobile hotspots to borrow, digital magazines, and passport applications.",
+  "who": "The public. Some services need a Euclid Public Library card.",
+  "start": "Visit the library or check its website for hours and room booking.",
+  "url": "https://www.euclidlibrary.org/",
+  "source": "https://www.euclidlibrary.org/node/10949",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "euclid-recreation-wellness-center",
+  "name": "Euclid Recreation and Wellness Center",
+  "place": "Euclid, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "euclid"
+  ],
+  "what": "City recreation center with an indoor walking track, fitness and weight room, three basketball courts, pickleball and volleyball, and programs for all ages.",
+  "who": "The public. Membership required.",
+  "start": "Buy a membership through the city's online registration portal or ask staff. Open weekdays 7am to 9pm, weekends 10am to 5pm.",
+  "phone": "216-289-8114",
+  "url": "https://www.cityofeuclid.gov/euclid-recreation-and-wellness-center",
+  "source": "https://www.cityofeuclid.gov/euclid-recreation-and-wellness-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "euclid-senior-programs",
+  "name": "Euclid Senior Programs at Lakefront Community Center",
+  "place": "Euclid, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "euclid"
+  ],
+  "what": "City senior program run from the Lakefront Community Center at 1 Bliss Lane. It offers information, referrals, meals, 60+ transportation, and learning and social activities.",
+  "who": "Adults 60 and older. Membership is $10 a year, cash or check.",
+  "start": "Call or visit weekdays 8am to 4pm.",
+  "phone": "216-289-2985",
+  "url": "https://www.cityofeuclid.gov/seniors",
+  "source": "https://www.cityofeuclid.gov/seniors",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "euclid-social-services-referral",
+  "name": "City of Euclid Social Services Referral (Euclid Neighborhood Center)",
+  "place": "Euclid, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "euclid"
+  ],
+  "what": "A city referral form that connects Euclid residents to the Euclid Neighborhood Center and partner agencies for human services. Staff follow up within 48 hours.",
+  "who": "Euclid residents, and partners referring a Euclid resident.",
+  "start": "Fill out the Community / Self Referral Form online with a short statement of need. Agencies use the separate agency referral link.",
+  "phone": "216-289-2700",
+  "url": "https://www.cityofeuclid.gov/referral-for-social-services",
+  "source": "https://www.cityofeuclid.gov/referral-for-social-services",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "euclid-shore-cultural-centre",
+  "name": "Shore Cultural Centre",
+  "place": "Euclid, Cleveland area, Ohio",
+  "need": "culture",
+  "also": [
+   "gather",
+   "work"
+  ],
+  "communities": [
+   "euclid"
+  ],
+  "what": "City-owned historic building on the National Register of Historic Places, with 125,000 square feet of space for businesses and groups, including meeting rooms, dance studios, gyms and an auditorium.",
+  "who": "Businesses, arts groups and organizations looking for space.",
+  "start": "Use the Leasing Info Request form on the city site, or call City Hall.",
+  "phone": "216-289-2700",
+  "url": "https://www.cityofeuclid.gov/shore-centre-info",
+  "source": "https://www.cityofeuclid.gov/shore-centre-info",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-lee-harvard-cpl-harvard-lee-branch",
+  "name": "Cleveland Public Library - Harvard-Lee Branch",
+  "place": "Lee-Harvard, Cleveland, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-lee-harvard"
+  ],
+  "what": "Public library branch at 16918 Harvard Avenue with a meeting room that seats up to 50 and can be reserved in advance. Free wifi and 24 public computers. Printing, copying, scanning and faxing for a fee.",
+  "who": "The public.",
+  "start": "Visit Monday through Saturday, 10am to 6pm, or call to reserve the meeting room.",
+  "phone": "216-623-6990",
+  "url": "https://cpl.org/locations/harvard-lee/",
+  "source": "https://cpl.org/locations/harvard-lee/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-lee-harvard-suburb-in-the-city",
+  "name": "Lee Harvard: The Suburb in the City (Cleveland Restoration Society)",
+  "place": "Lee-Harvard, Cleveland, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "cleveland-lee-harvard"
+  ],
+  "what": "The first published history of the Lee-Harvard neighborhoods. It tells how a Black enclave near Lee and Seville Roads, starting in the 1920s, grew into a Black suburb in the city. It draws on resident interviews, film and archival images gathered from 2015 to 2019.",
+  "who": "Residents and anyone interested in Lee-Harvard history.",
+  "start": "Buy the book through the Cleveland Restoration Society website.",
+  "phone": "216-426-1000",
+  "url": "https://clevelandrestoration.org/suburb-in-the-city/",
+  "source": "https://clevelandrestoration.org/suburb-in-the-city/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-englewood-mott-branch-library",
+  "name": "Toledo Lucas County Public Library, Mott Branch",
+  "place": "Englewood, Toledo, Ohio",
+  "need": "gather",
+  "also": [
+   "school",
+   "work"
+  ],
+  "communities": [
+   "toledo-englewood"
+  ],
+  "what": "Library branch at 1010 Dorr St. It has free self-serve community meeting rooms. The large room holds up to 202 people and can be split. It also has quiet study rooms, maker space, programs for kids, teens and adults, computer classes, and partner services such as OhioMeansJobs, Mercy Health screenings and Owens Community College advising.",
+  "who": "Anyone. Groups using the rooms follow the library's Community Room policy.",
+  "start": "Visit during open hours: Monday to Thursday 9 a.m. to 8:30 p.m., Friday and Saturday 9 a.m. to 5:30 p.m. Check the branch page for room booking and programs.",
+  "phone": "419-259-5230",
+  "url": "https://www.toledolibrary.org/locations/mott",
+  "source": "https://www.toledolibrary.org/locations/mott",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-englewood-smith-park",
+  "name": "Smith Park",
+  "place": "Englewood, Toledo, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "toledo-englewood"
+  ],
+  "what": "City of Toledo park at 910 Dorr St. with basketball and tennis courts.",
+  "who": "Open to the public.",
+  "start": "Go to the park. See the city's recreation page for other parks and facilities.",
+  "url": "https://toledo.oh.gov/residents/parks/recreation",
+  "source": "https://toledo.oh.gov/residents/parks/recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-englewood-uplift",
+  "name": "City of Toledo UPLIFT Program",
+  "place": "Englewood, Toledo, Ohio",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "communities": [
+   "toledo-englewood"
+  ],
+  "what": "A City of Toledo housing program that pays $10,000 to $125,000 per home to close funding gaps for developers who build new affordable homes for ownership. It covers new homes in the Englewood Neighborhood Revitalization Strategy Area, bounded by I-75, Dorr St., Detroit Ave. and Monroe St. The city says funding may expand to other areas later.",
+  "who": "Nonprofit and for-profit developers with at least 2 years of affordable housing experience who will sell the homes to qualified buyers.",
+  "start": "Read the program page and packet. The 2026 round required a pre-application meeting and a ZoomGrants application due Aug. 19, 2026, so check the page for the next round.",
+  "url": "https://toledo.oh.gov/business/how-to-build-in-the-city/uplift-program",
+  "source": "https://toledo.oh.gov/business/how-to-build-in-the-city/uplift-program",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mansfield-north-end-friendly-house",
+  "name": "Friendly House",
+  "place": "North End, Mansfield, Ohio",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "communities": [
+   "mansfield-north-end"
+  ],
+  "what": "Community house at 380 N. Mulberry St. that runs after-school and summer programs for children. The Mansfield/Richland County Public Library keeps an Honor Library there with picture books, easy readers, fiction and nonfiction that children can borrow or read on site.",
+  "who": "Children in Friendly House's after-school and summer programs.",
+  "start": "Contact Friendly House at 380 N. Mulberry St. to ask about enrolling.",
+  "url": "https://www.mrcpl.org/?p=4156",
+  "source": "https://www.mrcpl.org/?p=4156",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mansfield-north-end-grace-episcopal-pantry",
+  "name": "Grace Episcopal Church Food Pantry",
+  "place": "North End, Mansfield, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "mansfield-north-end"
+  ],
+  "what": "Food pantry at Grace Episcopal Church, 41 Bowman St. The Episcopal Diocese of Ohio says it serves more than 300 households a week and is the largest pantry in Ashland and Richland counties. Third Street Family Health Services offers free health screenings there on the fourth Thursday of each month.",
+  "who": "People who need food. Bring a photo ID, plus proof of address if it differs from the ID.",
+  "start": "Drive-thru or walk-up on the 2nd and 4th Wednesday, 4 to 6 p.m., and every Thursday, 9 to 11 a.m. November and December dates may differ, so call first.",
+  "phone": "419-524-2661",
+  "url": "https://www.dohio.org/difference-makers/grace-episcopal-pantry",
+  "source": "https://www.mrcpl.org/wp-content/uploads/2026/08/Food-Pantries-8.17.26.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mansfield-north-end-providence-baptist-pantry",
+  "name": "Providence Baptist Church Food Pantry",
+  "place": "North End, Mansfield, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "mansfield-north-end"
+  ],
+  "what": "Monthly food pantry at Providence Baptist Church, 112 W. Sixth St., listed on the Mansfield/Richland County Public Library's food pantry list.",
+  "who": "People who need food. Bring a driver's license or photo ID.",
+  "start": "Go on the 4th Saturday of the month, 10 a.m. to noon. Hours can change for holidays or weather, so call first.",
+  "phone": "419-524-9032",
+  "url": "https://www.mrcpl.org/wp-content/uploads/2026/08/Food-Pantries-8.17.26.pdf",
+  "source": "https://www.mrcpl.org/wp-content/uploads/2026/08/Food-Pantries-8.17.26.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-area-whitehall-cml-branch",
+  "name": "Columbus Metropolitan Library, Whitehall Branch",
+  "place": "Whitehall, Columbus area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "columbus-area-whitehall"
+  ],
+  "what": "Public library branch at 4445 E. Broad St. Open Monday to Thursday 9am to 9pm, Friday and Saturday 9am to 6pm, Sunday 1 to 5pm. Groups can use library meeting rooms free during regular hours.",
+  "who": "Anyone can use the branch. To book a meeting room you need a library card and must be 18 or older.",
+  "start": "Visit the branch, or reserve a room on the library website.",
+  "phone": "614-645-2275",
+  "url": "https://www.columbuslibrary.org/",
+  "source": "https://columbuslibrary.org/branch-address-location-hours-of-operations-2024-01",
   "checked": "2026-11-29"
  }
 ]
