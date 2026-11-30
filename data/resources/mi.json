@@ -246,5 +246,87 @@
   "url": "https://www.michigan.gov/cra/sections/social-equity-program",
   "source": "https://www.michigan.gov/cra/sections/social-equity-program",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-black-bottom-archives",
+  "name": "Black Bottom Archives",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A community-driven media platform centering Black Detroiters that preserves local Black history and archives the present through a community archive, digital storytelling, journalism, art and community organizing. It is a sponsored project of Allied Media Projects.",
+  "who": "Black Detroiters and anyone researching or sharing Detroit's Black history",
+  "start": "Browse the archives and program calendar on the site, or use the contact page to volunteer.",
+  "phone": "",
+  "url": "https://www.blackbottomarchives.com/",
+  "source": "https://www.blackbottomarchives.com/aboutthearchives",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mi-detroit-branch-naacp",
+  "name": "NAACP Detroit Branch",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [
+   "legal",
+   "lead"
+  ],
+  "what": "Detroit's NAACP branch runs the ACT-SO youth competition, a Youth Council for ages 12 to 18, voter education events, free civic and legal education sessions through its community law school, and free short legal consultations by appointment through Ask The Lawyer.",
+  "who": "Detroit residents; youth ages 12 to 18 for the Youth Council",
+  "start": "Join through the site's Join page, or come to a general membership meeting, which is open to the public.",
+  "phone": "",
+  "url": "https://www.detroitnaacp.org/",
+  "source": "https://www.detroitnaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mi-communities-first-flint",
+  "name": "Communities First, Inc.",
+  "place": "Flint, Michigan (also Detroit)",
+  "need": "organize",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit that works to build healthy, vibrant communities through economic development, affordable housing and community programs, with offices in Flint and Detroit.",
+  "who": "Flint residents and tenants looking for affordable housing and neighborhood programs",
+  "start": "Call the Flint office or check the events calendar on the site.",
+  "phone": "810-422-5358",
+  "url": "https://www.communitiesfirstinc.org/",
+  "source": "https://www.communitiesfirstinc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mi-our-kitchen-table",
+  "name": "Our Kitchen Table",
+  "place": "Grand Rapids, Michigan (Southeast side)",
+  "need": "aid",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "A food justice group in southeast Grand Rapids that manages the Southeast Area Farmers Market, which takes SNAP Bridge Cards, WIC, Project Fresh and Double Up Food Bucks, and teaches food growing and healthy eating to parents and caregivers at local schools.",
+  "who": "Southeast Grand Rapids families, especially income-challenged women",
+  "start": "Shop the Southeast Area Farmers Market in season, or check the site for free food growing workshops.",
+  "phone": "",
+  "url": "https://www.oktjustice.org/",
+  "source": "https://www.oktjustice.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mi-detroit-justice-center",
+  "name": "Detroit Justice Center",
+  "place": "Detroit, Michigan",
+  "need": "legal",
+  "also": [
+   "organize"
+  ],
+  "what": "A Detroit legal nonprofit that serves individual clients through legal services and community lawyering, runs community legal advocate and bail fund work, and works with communities on economic opportunity, the justice system and fair development.",
+  "who": "Detroit residents, with a focus on the city's poorest residents",
+  "start": "Call to set up an appointment; the office is appointment only.",
+  "phone": "313-736-5957",
+  "url": "https://detroitjustice.org/",
+  "source": "https://detroitjustice.org/",
+  "checked": "2026-11-30"
  }
 ]

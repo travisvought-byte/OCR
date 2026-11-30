@@ -181,5 +181,115 @@
   "url": "https://www.birthmarkdoulas.com/",
   "source": "https://www.birthmarkdoulas.com/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "la-jane-place-clt",
+  "name": "Jane Place Neighborhood Sustainability Initiative",
+  "place": "New Orleans, Louisiana",
+  "need": "own",
+  "also": [
+   "housing",
+   "organize"
+  ],
+  "what": "A community land trust and housing rights group that creates permanently affordable housing and organizes tenants in New Orleans, including through the Renters Rights Assembly.",
+  "who": "Low and moderate income New Orleans residents, especially renters",
+  "start": "Call weekdays 9 to 5, or join tenant organizing through the site.",
+  "phone": "504-799-1704",
+  "url": "https://www.jpnsi.org/",
+  "source": "https://www.jpnsi.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-sankofa-cdc",
+  "name": "Sankofa Community Development Corporation",
+  "place": "New Orleans, Louisiana (Lower Ninth Ward)",
+  "need": "aid",
+  "also": [
+   "health",
+   "gather"
+  ],
+  "what": "Runs the Fresh Start Market, a food pantry serving more than 800 households, community gardens and a 40-acre wetland park and nature trail in the Lower Ninth Ward. It also leads the Lower Ninth Ward Main Street program.",
+  "who": "Lower Ninth Ward residents, families and youth",
+  "start": "Visit the Fresh Start Market on St. Claude Avenue Monday to Saturday, or call about the food pantry.",
+  "phone": "504-872-9214",
+  "url": "https://www.sankofanola.org/",
+  "source": "https://www.sankofanola.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-backstreet-cultural-museum",
+  "name": "Backstreet Cultural Museum",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [],
+  "what": "A museum built on a collection documenting New Orleans African American cultural life: Black Masking Indians, Social Aid and Pleasure Clubs, jazz funerals, brass bands and Baby Dolls. It offers Second Line tours.",
+  "who": "Anyone; residents and visitors",
+  "start": "Visit Tuesday to Saturday, 10 a.m. to 4 p.m., or book a tour on the site.",
+  "phone": "504-657-6700",
+  "url": "https://www.backstreetmuseum.org/",
+  "source": "https://www.backstreetmuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-urec-baton-rouge",
+  "name": "Urban Restoration Enhancement Corporation (UREC)",
+  "place": "Baton Rouge, Louisiana",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Develops and manages affordable housing in Greater Baton Rouge and runs homebuyer programs, including the Lock & Key Homebuyers Club and homebuyer seminars.",
+  "who": "Low- to moderate-income families in Greater Baton Rouge",
+  "start": "Call the office to ask about the Lock & Key Homebuyers Club.",
+  "phone": "225-356-8871",
+  "url": "https://www.urecbr.com/",
+  "source": "https://www.urecbr.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-le-musee-de-fpc",
+  "name": "Le Musée de f.p.c.",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A historic house museum on Esplanade Avenue that tells the story of New Orleans' free people of color through guided tours. The house can be rented for events such as family reunions.",
+  "who": "Anyone; families and groups",
+  "start": "Book a general admission tour in advance (Friday to Sunday) through the site.",
+  "phone": "",
+  "url": "https://www.lemuseedefpc.com/",
+  "source": "https://www.lemuseedefpc.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-southern-university-new-orleans",
+  "name": "Southern University at New Orleans (SUNO)",
+  "place": "New Orleans, Louisiana",
+  "need": "school",
+  "also": [],
+  "what": "A campus of the Southern University system of historically Black colleges and universities, with an Evening & Weekend College for working adults and caregivers and a Center for Grief & Trauma Therapy at its School of Social Work.",
+  "who": "Students, including working adults and caregivers",
+  "start": "Look at the Evening & Weekend College if you work or care for family.",
+  "phone": "",
+  "url": "https://www.suno.edu/",
+  "source": "https://www.suno.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "la-xavier-university-louisiana",
+  "name": "Xavier University of Louisiana",
+  "place": "New Orleans, Louisiana",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "The only historically Black Roman Catholic university in the United States, with more than 50 majors, a College of Pharmacy and a new College of Medicine.",
+  "who": "Students, especially those headed for health and science careers",
+  "start": "Look at majors and admissions on the site.",
+  "phone": "",
+  "url": "https://www.xula.edu/",
+  "source": "https://www.xula.edu/",
+  "checked": "2026-11-30"
  }
 ]

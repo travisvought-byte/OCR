@@ -234,5 +234,117 @@
   "url": "https://htu.edu/",
   "source": "https://htu.edu/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-project-row-houses",
+  "name": "Project Row Houses",
+  "place": "Houston, Texas (Third Ward)",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "An arts and community organization in Houston's Historic Third Ward with art houses, a community gallery and programs for Third Ward neighbors, creative entrepreneurs and artists. Its Holiday House gives families free gifts.",
+  "who": "Third Ward families and neighbors, creative entrepreneurs and artists",
+  "start": "Visit Wednesday to Sunday (closed Monday and Tuesday) and look at the programs page for current offerings.",
+  "phone": "713-526-7662",
+  "url": "https://projectrowhouses.org/",
+  "source": "https://projectrowhouses.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-fifth-ward-crc",
+  "name": "Fifth Ward Community Redevelopment Corporation (Fifth Ward CRC)",
+  "place": "Houston, Texas (Fifth Ward)",
+  "need": "own",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "what": "Builds and preserves homes and commercial space in Houston's Fifth Ward and offers homebuyer education, foreclosure counseling and small business help. It also runs the 5th Ward Cultural Arts District and the DeLUXE Theater.",
+  "who": "Fifth Ward residents, first-time homebuyers and small businesses",
+  "start": "Register for a homebuyer education workshop through the site, or call the office.",
+  "phone": "713-674-0175",
+  "url": "https://www.fifthwardcrc.org/",
+  "source": "https://www.fifthwardcrc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-houston-museum-african-american-culture",
+  "name": "Houston Museum of African American Culture (HMAAC)",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [],
+  "what": "A museum that collects and exhibits the culture of Africans and African Americans, with exhibitions, artist lectures, panel discussions and a film series. General admission is free.",
+  "who": "Anyone; families, students and groups",
+  "start": "Check current hours on the site before visiting; guided tours can be scheduled online.",
+  "phone": "713-526-1015",
+  "url": "https://www.hmaac.org/",
+  "source": "https://www.hmaac.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-carver-museum-austin",
+  "name": "George Washington Carver Museum, Cultural and Genealogy Center",
+  "place": "Austin, Texas (East Austin)",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "A free City of Austin museum on African American history, culture and art, with a genealogy center offering free databases and workshops. The Boyd Vance Theatre and an atrium can be rented for events.",
+  "who": "Anyone, including families researching their history and groups needing event space",
+  "start": "Visit Monday to Saturday; ask the genealogy center about free workshops, or call about renting the theatre.",
+  "phone": "512-974-4926",
+  "url": "https://www.austintexas.gov/department/george-washington-carver-museum-cultural-and-genealogy-center",
+  "source": "https://www.austintexas.gov/department/george-washington-carver-museum-cultural-and-genealogy-center",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-austin-justice-coalition",
+  "name": "Austin Justice Coalition",
+  "place": "Austin, Texas",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "A Black-led nonprofit that organizes Black and Brown communities in Austin on education, policing and public safety, civic engagement and community building, with programs such as Black Food Month and Black Art Matters.",
+  "who": "Black and Brown residents of Greater Austin",
+  "start": "Sign up to volunteer or look at the programs on the site.",
+  "phone": "512-576-5848",
+  "url": "https://www.austinjustice.org/",
+  "source": "https://www.austinjustice.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-tarrant-county-black-historical-society",
+  "name": "Tarrant County Black Historical and Genealogical Society (Lenora Rolla Heritage Center Museum)",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Runs the Lenora Rolla Heritage Center Museum on African American history in Tarrant County, with a gallery, exhibits, events and the TC Harambee Festival. Membership and volunteering are open.",
+  "who": "Anyone interested in Black history in Fort Worth and Tarrant County",
+  "start": "Visit the museum Tuesday to Sunday afternoons, or call before you go.",
+  "phone": "817-332-6049",
+  "url": "https://www.tcbhgs.org/",
+  "source": "https://www.tcbhgs.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-dallas-black-dance-theatre",
+  "name": "Dallas Black Dance Theatre",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A professional modern dance company founded in 1976 that performs a season in Dallas. It runs the Dallas Black Dance Academy, with classes for all ages and skill levels, and the DBDT: Encore! company for young artists.",
+  "who": "Audiences, and dance students of all ages",
+  "start": "See the season calendar, or enroll in Dallas Black Dance Academy classes through the site.",
+  "phone": "",
+  "url": "https://www.dbdt.com/",
+  "source": "https://www.dbdt.com/",
+  "checked": "2026-11-30"
  }
 ]

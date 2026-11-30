@@ -209,5 +209,127 @@
   "url": "https://www.allenuniversity.edu/",
   "source": "https://www.allenuniversity.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "sc-center-for-heirs-property",
+  "name": "Center for Heirs' Property",
+  "place": "North Charleston, South Carolina (serves the state)",
+  "need": "own",
+  "also": [
+   "legal"
+  ],
+  "what": "Helps families protect land they inherited jointly (heirs' property), with free and low-cost legal help to clear titles and reach family agreements, education seminars, free wills clinics, and sustainable forestry programs.",
+  "who": "South Carolina families holding inherited land without clear title",
+  "start": "Call or use the contact page to ask for help, or attend one of its seminars or wills clinics.",
+  "phone": "843-745-7055",
+  "url": "https://www.heirsproperty.org/",
+  "source": "https://www.heirsproperty.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-mcleod-plantation",
+  "name": "McLeod Plantation Historic Site",
+  "place": "Charleston, South Carolina",
+  "need": "culture",
+  "also": [],
+  "what": "A 37-acre Gullah Geechee heritage site run by Charleston County Parks, where visitors compare the main house with the dwellings of enslaved people and learn about daily life before and after emancipation, the growth of Gullah culture and the Freedmen's Bureau.",
+  "who": "Residents, students, groups and visitors",
+  "start": "Check the site's page for visit details and group visits.",
+  "phone": "",
+  "url": "https://www.ccprc.com/1447/McLeod-Plantation-Historic-Site",
+  "source": "https://www.ccprc.com/1447/McLeod-Plantation-Historic-Site",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-benedict-allen-cdc",
+  "name": "Benedict-Allen Community Development Corporation",
+  "place": "Columbia, South Carolina",
+  "need": "own",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "what": "A nonprofit community development corporation in Columbia that acquires, renovates and resells homes to individuals and families, works to revitalize commercial corridors, and runs the Benedict-Allen Micro-Revitalization Loan Fund for small and minority-owned businesses.",
+  "who": "Columbia families buying a home and small or minority-owned business owners seeking a loan",
+  "start": "Call the office (weekdays 9 a.m. to 5 p.m.) about homes, or call the loan fund at 803-705-4715.",
+  "phone": "803-253-5000",
+  "url": "https://benedict.edu/benedict-allen-community-development-corporation/",
+  "source": "https://benedict.edu/benedict-allen-community-development-corporation/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-mann-simons-site",
+  "name": "Mann-Simons Site (Historic Columbia)",
+  "place": "Columbia, South Carolina",
+  "need": "culture",
+  "also": [],
+  "what": "A house museum and outdoor museum on land owned and run by one African American family from at least 1843 until 1970. It tells the story of Columbia's Black community from enslavement through urban renewal.",
+  "who": "Residents, school groups and visitors",
+  "start": "Visit the outdoor museum (Monday to Saturday 10 a.m. to 4 p.m., Sunday 1 to 4 p.m.) or book a tour; watch for Free Sundays and the Jubilee festival.",
+  "phone": "803-252-7742",
+  "url": "https://www.historiccolumbia.org/tours/house-tours/mann-simons-site",
+  "source": "https://www.historiccolumbia.org/tours/house-tours/mann-simons-site",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-african-american-heritage-commission",
+  "name": "South Carolina African American Heritage Commission",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [],
+  "what": "Works to uplift, preserve and connect the heritage of Black South Carolinians through a historical marker program, National Register nominations, an annual conference and a resource library of organizations, archives and historic sites.",
+  "who": "Communities, churches and families working to mark and preserve Black history sites",
+  "start": "Browse the resource library and statewide events, or register for the annual conference (February 27, 2027).",
+  "phone": "803-896-8256",
+  "url": "https://scaahc.org/",
+  "source": "https://scaahc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-gullah-geechee-nation",
+  "name": "Gullah/Geechee Nation",
+  "place": "St. Helena Island, South Carolina (Sea Islands coast)",
+  "need": "organize",
+  "also": [
+   "culture",
+   "own"
+  ],
+  "what": "The self-governing nation of the Gullah/Geechee people, spanning the coast from Jacksonville, North Carolina to Jacksonville, Florida. It works to preserve Gullah/Geechee history, language and traditions, takes up land ownership rights, environmental justice and human rights, and runs conferences, workshops, festivals, a fishing association and the Sea Island Coalition.",
+  "who": "Gullah/Geechee families and communities of the Sea Islands and coast",
+  "start": "Read the blog and attend a festival or workshop; meetings are by appointment only.",
+  "phone": "843-838-1171",
+  "url": "https://gullahgeecheenation.com/",
+  "source": "https://gullahgeecheenation.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-reconstruction-era-nhp",
+  "name": "Reconstruction Era National Historical Park",
+  "place": "Beaufort and St. Helena Island, South Carolina",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service site on the Reconstruction era, when newly freed African Americans worked to build social, political and economic lives. Sites include the visitor center in the Old Beaufort Firehouse, the Penn Center district with Brick Baptist Church, and Camp Saxton.",
+  "who": "Residents, students, school groups and visitors",
+  "start": "Start at the visitor center in downtown Beaufort and check the park calendar for ranger-guided tours.",
+  "phone": "843-962-0039",
+  "url": "https://www.nps.gov/reer/index.htm",
+  "source": "https://www.nps.gov/reer/index.htm",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-beaufort-county-black-chamber",
+  "name": "BCBCC Center for Culture & Commerce (Beaufort County Black Chamber of Commerce)",
+  "place": "Beaufort, South Carolina",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "A membership organization founded in 1999 for business owners and professionals in Beaufort and nearby communities, offering networking, training, marketing help, and startup and expansion loans as a certified micro lender and CDFI. It also lists community resources such as food help and critical home repairs.",
+  "who": "Black business owners, professionals and residents of Beaufort County",
+  "start": "Come to a monthly networking breakfast or roundtable, or look at the membership plans on the site.",
+  "phone": "843-962-3928",
+  "url": "https://www.bcbcc.org/",
+  "source": "https://www.bcbcc.org/",
+  "checked": "2026-11-30"
  }
 ]
