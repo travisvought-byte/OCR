@@ -1,0 +1,33 @@
+{
+ "note": "Yearly Black community events in Ohio. 'when' describes the usual timing; always confirm dates with the organizer.",
+ "events": [
+  {"name": "Ohio Black Expo: Riverfront Culture Fest", "city": "columbus", "month": 5, "when": "Memorial Day weekend",
+   "where": "Genoa Park, 303 W Broad St, Columbus",
+   "what": "The signature event of the statewide Ohio Black Expo: a festival of Black culture with Black-owned vendors and food trucks, plus workshops, networking and a convention.",
+   "url": "https://ohioblackexpo.com/", "source": "https://downtowncolumbus.com/organizer/ohio-black-expo/"},
+  {"name": "Juneteenth Ohio Festival", "city": "columbus", "month": 6, "when": "Around June 19 (29th year in 2026)",
+   "where": "Genoa Park, Columbus",
+   "what": "A long-running family festival of cultural discovery: live music, local food, a children's Underground Railroad journey, a classic car show and more.",
+   "url": "https://www.franklincountyohio.gov/County-Government/Events-directory/JFS/29th-Annual-Juneteenth-Ohio-Festival", "source": "https://www.franklincountyohio.gov/County-Government/Events-directory/JFS/29th-Annual-Juneteenth-Ohio-Festival"},
+  {"name": "Juneteenth Jubilee at the National Underground Railroad Freedom Center", "city": "cincinnati", "month": 6, "when": "June 19",
+   "where": "National Underground Railroad Freedom Center, Cincinnati",
+   "what": "The Freedom Center's Juneteenth celebration of music, food and community on the banks of the Ohio River.",
+   "url": "https://www.freedomcenter.org/juneteenth/", "source": "https://www.freedomcenter.org/juneteenth/"},
+  {"name": "Cincinnati Juneteenth Festival", "city": "cincinnati", "month": 6, "when": "The weekend around June 19 (39th year in 2026)",
+   "where": "Eden Park, Cincinnati",
+   "what": "Started as a neighborhood festival in 1988 and now one of Cincinnati's biggest Juneteenth events.",
+   "url": "https://www.cincinnatimagazine.com/article/juneteenth-2026/", "source": "https://www.cincinnatimagazine.com/article/juneteenth-2026/"},
+  {"name": "Cleveland Juneteenth Freedom Fest", "city": "cleveland", "month": 6, "when": "June; on pause in 2026, returning in 2027",
+   "where": "Downtown Cleveland",
+   "what": "A city-wide Juneteenth festival presented with Karamu House and downtown partners. Organizers paused it for 2026 and plan to return in 2027.",
+   "url": "https://juneteenthcle.com/", "source": "https://www.juneteenthevents.us/state/ohio"},
+  {"name": "African American Arts & Cultural Festival", "city": "canton", "month": 7, "when": "Mid-July (July 10-11 in 2026)",
+   "where": "Canton",
+   "what": "A two-day celebration of African American arts and culture in Canton.",
+   "url": "https://www.visitcanton.com/events/african-american-arts-cultural-festival-2", "source": "https://www.visitcanton.com/events/african-american-arts-cultural-festival-2"},
+  {"name": "Festival513 and the Cincinnati Music Festival", "city": "cincinnati", "month": 7, "when": "Late July",
+   "where": "Downtown Cincinnati",
+   "what": "Festival513 brings nearly 100 vendors of clothing, art and food ahead of the Cincinnati Music Festival weekend.",
+   "url": "https://www.cincymusicfestival.com/event-details/festival513-2026-07-25-12-00", "source": "https://www.cincymusicfestival.com/event-details/festival513-2026-07-25-12-00"}
+ ]
+}
