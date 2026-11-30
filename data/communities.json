@@ -686,6 +686,33 @@
    "host": null,
    "why": "Ohio historical marker 28-55 (Ohio Historical Society): the 383 people freed by John Randolph's will were turned away from their Mercer County land in 1846, settled north of Piqua and founded the Village of Rossville, with a church, cemetery and school. Ohio History Connection: William Rial bought a Rossville lot in 1857 and the Randolph Settlement was founded there.",
    "why_source": "https://remarkableohio.org/?p=10279"
+  },
+  {
+   "slug": "lima-far-west-end",
+   "name": "Far West End",
+   "city": "lima",
+   "kind": "neighborhood",
+   "match": [
+    "Far West End",
+    "St. Paul AME",
+    "St. Paul's AME"
+   ],
+   "host": null,
+   "why": "Bluffton University house-history class (2023): Lima's historic African American neighborhood is around St. Paul AME Church on West Spring Street; nearly 70 percent of the homes students studied there were owned or occupied by Black residents. Jobs at the Ohio Steel Foundry opened to Black workers in the late 1930s, when the foundry recruited from the South.",
+   "why_source": "https://www.bluffton.edu/news/-2022-23/022423perrybclass.aspx"
+  },
+  {
+   "slug": "lima-south-lima",
+   "name": "South Lima",
+   "city": "lima",
+   "kind": "neighborhood",
+   "match": [
+    "South Lima",
+    "Kibby Corners"
+   ],
+   "host": null,
+   "why": "Bluffton University house-history class (2023) studied South Lima, around Kibby Corners and South Main, as one of Lima's historic neighborhoods. Black residents make up about 26 percent of Lima's population today.",
+   "why_source": "https://www.bluffton.edu/news/-2022-23/022423perrybclass.aspx"
   }
  ]
 }
