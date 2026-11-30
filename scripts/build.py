@@ -415,7 +415,7 @@ def structured_data(path, title, description, canonical):
     if path == 'index.html':
         data = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': site_id, 'name': SITE['name'],
                 'url': SITE['base_url'], 'description': SITE['description'], 'inLanguage': 'en',
-                'founder': [dict({'@type': 'Person', 'name': f['name']}, **({'url': f['url']} if f.get('url') else {})) for f in SITE['founders']]}
+                'founder': [dict({'@type': 'Person', 'name': f['name']}, **({'url': f['url']} if f.get('url') else {}), **({'sameAs': [f['contact']]} if f.get('contact') else {})) for f in SITE['founders']]}
     else:
         data = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'url': canonical,
                 'description': description, 'inLanguage': 'en',
@@ -427,6 +427,14 @@ def structured_data(path, title, description, canonical):
 def person(f):
     """A founder's name, linked only when a link is given."""
     return f'<a href="{E(f["url"])}">{E(f["name"])}</a>' if f.get('url') else E(f['name'])
+
+
+def contact_line(up=''):
+    """Ways to reach the team: each founder's own public contact link first (as their own site gives it), then the email."""
+    ways = [f'<a href="{E(f["contact"])}">{E(f["name"])} on {E(f["contact_label"])}</a>'
+            for f in SITE['founders'] if f.get('contact')]
+    ways.append(f'email <a href="mailto:{E(SITE["email"])}">{E(SITE["email"])}</a>')
+    return 'Contact: ' + ', or '.join(ways) + '.'
 
 
 PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them.')
@@ -461,6 +469,7 @@ def page(path, title, description, body, noindex=False):
 {body}
 </main>
 <footer><p><strong>{E(SITE['name'])}</strong>: {E(SITE['tagline'])} Co-founded by {founders}. <a href="{up}add.html">Add a listing or send a fix</a> · <a href="{up}about.html">About and sources</a></p>
+<p>{contact_line(up)}</p>
 <p class="related">More free guides: {RELATED}</p>
 <p>Every listing comes from the organization's own site or a government page, with the date it was checked. Afromaps is not legal, tax or medical advice and does not decide who qualifies for anything. Organizations can ask to have a listing corrected or removed.</p></footer>
 </body></html>
@@ -1057,6 +1066,8 @@ def build_about():
 <li>Some state listings come from the team's other free guides, such as Medicaid, job and disability help, veterans' claims and how to clear a cannabis record. Each one names the guide it came from and keeps that guide's source and check date.</li>
 <li>Organizations can ask for a correction or removal at <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>, and we make it.</li>
 </ol>
+<h2 id="contact">Contact</h2>
+<p>{contact_line()}</p>
 <h2>What's here now</h2>
 <ul class="plain">{counts}</ul>
 <p>Beyond Ohio: {sum(len(RES[c]) for c in STATE_CODES)} listings in {len(STATE_CODES)} more states and DC, on the <a href="states.html">state pages</a>.</p>
