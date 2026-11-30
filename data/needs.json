@@ -48,6 +48,19 @@
    ]
   },
   {
+   "key": "shop",
+   "group": "build",
+   "icon": "bag",
+   "label": "Shop Black-owned",
+   "short": "Directories of Black-owned businesses by city",
+   "blurb": "Every dollar spent at a Black-owned business stays closer to home. These directories list hundreds of them across Ohio.",
+   "steps": [
+    "Pick your city below and browse its directory: food, shops, beauty, services and more.",
+    "Own a business? Most of these directories list you for free. Use the add link on each one.",
+    "Tag the business when you post about it and leave a review. Word of mouth is free money for them."
+   ]
+  },
+  {
    "key": "fund",
    "group": "build",
    "icon": "coins",
