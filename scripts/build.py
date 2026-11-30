@@ -25,6 +25,7 @@ GROUPS = NEEDS_FILE['groups']
 NEEDS = NEEDS_FILE['needs']
 NEED = {n['key']: n for n in NEEDS}
 RES = {'OH': load('resources/oh.json'), 'US': load('resources/us.json')}
+WORLD = load('resources/world.json')
 NONPROFIT = load('howto/nonprofit.json')
 OHIO_MAP = load('map/ohio.json')
 E = html.escape
@@ -265,7 +266,7 @@ def structured_data(path, title, description, canonical):
 
 
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('ohio.html', 'Ohio by city'),
-       ('start-a-nonprofit.html', 'Start a nonprofit'), ('about.html', 'About')]
+       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -306,7 +307,7 @@ def page(path, title, description, body, noindex=False):
 
 
 def count_all():
-    return len(RES['OH']) + len(RES['US'])
+    return len(RES['OH']) + len(RES['US']) + len(WORLD)
 
 
 # ---------- pages ----------
@@ -332,11 +333,11 @@ def build_home():
     comms = ''.join(f'<li><a href="c/{E(c["slug"])}.html">{E(c["name"])}</a></li>' for c in COMMUNITIES)
     np_total = sum(c['amount'] for c in NONPROFIT['cost'])
     body = f'''<section class="hero" aria-labelledby="hero-h">
-<div class="hero-text"><p class="kicker">{icon("pin")}Ohio first, then the whole country</p>
+<div class="hero-text"><p class="kicker">{icon("pin")}Ohio, the United States and the world</p>
 <h1 id="hero-h">Build community. Find help.</h1>
 <p class="lede">A free guide for Black communities: how neighbors organize, own land, fund the work and gather, and where to find legal, health, housing, business and school help.</p>
 <p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(RES['OH'])}</strong> in Ohio</span><span><strong>{len(CITIES)}</strong> Ohio cities</span></p>
-<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a></p></div>
+<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="world.html">{icon("map")}World directory</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
 
@@ -369,7 +370,7 @@ def build_home():
 <section aria-labelledby="cities-h" class="block">
 <h2 id="cities-h">{icon("city", "", "ico hico")}Find your community</h2>
 <p>Every city and neighborhood here has its own page: what is already there, what is missing, and a place for neighbors, nonprofits, churches, businesses and leaders to back each other up. Each one is open for a local host.</p>
-<h3 class="sub">Cities</h3><ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
+<h3 class="sub">Ohio cities</h3><ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
 <h3 class="sub">Neighborhoods and towns</h3><ul class="chips">{comms}</ul>
 </section>
 
@@ -580,6 +581,45 @@ def build_nonprofit():
          'Start a nonprofit in Ohio: file with the Secretary of State ($99), seat a board of three, get a free EIN, apply for 501(c)(3) ($275 or $600), register with the Attorney General, and file each year.', body)
 
 
+def build_world():
+    countries = sorted({r['country'] for r in WORLD})
+    links = ''.join(f'<li><a href="world/{slug(c)}.html">{E(c)}</a></li>' for c in countries)
+    intro = ('<h1>Black community resources around the world</h1>'
+             '<p class="lede">Find organizations, programs and places to connect. '
+             'Each listing names the country it covers and the language of its source.</p>'
+             '<p>For U.S. resources, browse <a href="build.html">Build community</a>, '
+             '<a href="help.html">Find help</a> or <a href="ohio.html">Ohio by city</a>.</p>'
+             f'<nav aria-label="Browse by country"><h2>Browse by country</h2><ul class="chips">{links}</ul></nav>'
+             f'<p>Know a Black-led group, legal aid service or community network in your country? '
+             f'<a href="{mail("New world listing for Afromaps", "Country, organization name and its website:")}">Suggest it</a>. '
+             'We list it once we can check it against its own website.</p>')
+    search = ('<form class="finder" role="search" data-finder onsubmit="return false">'
+              '<div class="ctl grow"><label for="q">Search resources</label>'
+              '<input id="q" type="search" placeholder="Country, organization, topic or language"></div>'
+              '<p class="count" role="status" data-count></p></form>')
+    groups = []
+    for country in countries:
+        rows = sorted((r for r in WORLD if r['country'] == country), key=lambda r: r['name'].casefold())
+        cards = []
+        for r in rows:
+            keywords = ' '.join(r[k] for k in ('name', 'country', 'region', 'category', 'description', 'language'))
+            cards.append(f'<article class="card" data-text="{E(keywords.lower())}"><h3>{E(r["name"])}</h3>'
+                         f'<p class="meta">{E(r["region"])} · {E(r["category"])}</p>'
+                         f'<p>{E(r["description"])}</p>'
+                         f'<p><a href="{E(r["url"])}">Visit {E(r["name"])}</a></p>'
+                         f'<p class="checked">Source language: {E(r["language"])} · Checked {E(r["checked"])}</p></article>')
+        grid = '<div class="cards">' + ''.join(cards) + '</div>'
+        path = f'world/{slug(country)}.html'
+        groups.append(f'<section><h2><a href="{path}">{E(country)}</a></h2>{grid}</section>')
+        body = (f'<p><a href="../world.html">All countries</a></p><h1>Black community resources in {E(country)}</h1>'
+                f'<section><h2>Organizations and programs</h2>{grid}</section>')
+        page(path, f'{country} resources for Black communities | Afromaps',
+             f'Browse organizations and programs in {country}, with direct links, descriptions and source languages.', body)
+    page('world.html', 'Global directory for Black communities | Afromaps',
+         'Find community organizations and practical resources by country, topic or source language.',
+         intro + search + '<div data-list>' + ''.join(groups) + '</div>')
+
+
 def build_about():
     founders = ''.join(
         f'<li><strong><a href="{E(f["url"])}">{E(f["name"])}</a></strong>, {E(f["role"].lower())}, {E(f["about"])}</li>'
@@ -651,6 +691,7 @@ def main():
     group_page('build')
     group_page('help')
     build_ohio()
+    build_world()
     build_communities()
     build_nonprofit()
     build_about()
