@@ -5651,5 +5651,1404 @@
   "url": "https://www.columbuslibrary.org/",
   "source": "https://columbuslibrary.org/branch-address-location-hours-of-operations-2024-01",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "oh-grants-ohio-gov",
+  "name": "grants.ohio.gov (Ohio Office of Budget and Management)",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [],
+  "what": "The state's grants site, with funding opportunities, grant management training, best practices and guidance. It is built mainly for state agencies and the groups that receive state grant money through them.",
+  "who": "Ohio nonprofits and local governments that receive or want state grant funds.",
+  "start": "Check the funding opportunities and training sections.",
+  "url": "https://grants.ohio.gov/",
+  "source": "https://grants.ohio.gov/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-public-library",
+  "name": "Adams County Public Library",
+  "place": "West Union, Adams County, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [],
+  "what": "The county library system has four branches: West Union Public Library (212 East Sparks Street, West Union), Peebles Public Library (157 High Street, Peebles), Manchester Public Library (401 Pike Street, Manchester) and North Adams Public Library (2469 Moores Road, Seaman). The library's website lists room reservations, computers and WiFi, and technology help among its services.",
+  "who": "The public.",
+  "start": "Visit a branch or use the Room Reservations page on the library website. West Union branch phone is shown; Peebles is 937-587-2085, Manchester is 937-549-3359, North Adams is 937-386-2556.",
+  "phone": "937-544-2591",
+  "url": "https://www.adamscolibrary.org/",
+  "source": "https://www.adamscolibrary.org/findinfo/community",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-osu-extension",
+  "name": "OSU Extension, Adams County",
+  "place": "West Union, Adams County, Ohio",
+  "need": "school",
+  "also": [
+   "own",
+   "work"
+  ],
+  "communities": [],
+  "what": "The county office of Ohio State University Extension at 836 Boyd Ave. Its agriculture and natural resources program focuses on beef and other livestock, plus tobacco education, horticulture, good agricultural practices, pesticide and fertilizer training, and forage production. It also runs Adams County 4-H, which new members can join any time of year.",
+  "who": "Farmers, landowners, families and youth in Adams County.",
+  "start": "Call or visit Monday to Friday, 8:30 a.m. to noon and 12:30 to 4:00 p.m. To show 4-H projects at the county or state fair, enroll in 4-H Online by February 15.",
+  "phone": "937-544-2339",
+  "url": "https://adams.osu.edu/",
+  "source": "https://adams.osu.edu/program-areas/agriculture-and-natural-resources",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-auditor-cauv",
+  "name": "Adams County Auditor: CAUV farmland tax program",
+  "place": "West Union, Adams County, Ohio",
+  "need": "own",
+  "also": [],
+  "communities": [],
+  "what": "Current Agricultural Use Valuation (CAUV) gives a large cut in the taxable value of land used only for farming. Farms of 10 or more acres can qualify, not counting the homesite. Smaller tracts can qualify with at least $2,500 a year in gross farm income. Land taken out of the program owes a charge equal to three years of savings.",
+  "who": "Owners of land used only for agriculture, including crops, timber, livestock, horses, aquaculture and beekeeping.",
+  "start": "File the first application before the first Monday in March at 110 West Main Street, Room 104, West Union. The first application fee is $25. Renewals are mailed each year and have no fee.",
+  "url": "https://adamsoh-auditor.schneidergis.com/site-links/cauv",
+  "source": "https://adamsoh-auditor.schneidergis.com/site-links/cauv",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-land-bank",
+  "name": "Adams County Reutilization Corp (Land Bank)",
+  "place": "West Union, Adams County, Ohio",
+  "need": "own",
+  "also": [],
+  "communities": [],
+  "what": "The county land bank. Its 2026 meetings are at 3:00 p.m. in the Annex Conference Room, 215 N. Cross St., West Union, on January 12, March 16, May 18, July 20, September 21 and November 16.",
+  "who": "Residents who want to follow or speak at land bank meetings.",
+  "start": "Attend a scheduled meeting. The county page does not list a phone or other contact.",
+  "url": "https://adamscountyoh.gov/land-bank-meeting-schedule-2026/",
+  "source": "https://adamscountyoh.gov/land-bank-meeting-schedule-2026/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-usda-service-center",
+  "name": "USDA Service Center for Adams County",
+  "place": "Adams County, Ohio",
+  "need": "own",
+  "also": [
+   "fund"
+  ],
+  "communities": [],
+  "what": "The local USDA Service Center is where farmers work with USDA on farm programs. USDA says it offers dedicated help to beginning farmers and ranchers, meaning anyone farming less than ten years, from farm loans to crop insurance. It also has help for military veteran producers.",
+  "who": "Farmers and landowners, including beginning farmers and veterans.",
+  "start": "Use the USDA Service Center Locator (set to Adams County, Ohio) to find the office and book a visit.",
+  "url": "https://www.farmers.gov/service-center-locator?state=39&county=001",
+  "source": "https://www.farmers.gov/your-business/beginning-farmers",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-abcap-home-energy",
+  "name": "ABCAP Home Energy Services, Adams County office",
+  "place": "Winchester, Adams County, Ohio",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "communities": [],
+  "what": "Adams Brown Community Action Partnership helps with heating and cooling bills through HEAP, including shutoff help, emergency bulk fuel and furnace or AC repair. Its Weatherization program does energy audits and work like insulation, air sealing and furnace repair. The Adams County office is at 19211 State Route 136, Winchester.",
+  "who": "HEAP: households that meet income guidelines. Weatherization: households at or below 200% of poverty, or on HEAP or SSI.",
+  "start": "Call Monday to Friday, 7:30 a.m. to 4:00 p.m., or walk in 7:30 to 10:00 a.m. Appointments: 937-200-8090 or online.",
+  "phone": "937-695-0316",
+  "url": "https://www.abcap.net/home-energy-services.html",
+  "source": "https://www.abcap.net/home-energy-services.html",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-abcap-clinic-wic",
+  "name": "ABCAP Clinic and WIC, Adams County",
+  "place": "West Union, Adams County, Ohio",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "communities": [],
+  "what": "Reproductive health clinic and WIC at 9137 St. Rt. 136, West Union. The clinic offers exams, screenings, STD testing and treatment, and birth control. No one is denied for inability to pay, and services are confidential. WIC gives nutrition and breastfeeding support and food benefits.",
+  "who": "Clinic: teens, women and men. WIC: pregnant or breastfeeding women, women with a baby under 6 months, and children up to age 5.",
+  "start": "Call for an appointment. Open 8 a.m. to 4:30 p.m. Monday to Friday.",
+  "phone": "937-544-3796",
+  "url": "https://www.abcap.net/clinic-and-wic.html",
+  "source": "https://www.abcap.net/clinic-and-wic.html",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-regional-medical-center",
+  "name": "Adams County Regional Medical Center",
+  "place": "Seaman, Adams County, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [],
+  "what": "A 25-bed critical access hospital at 230 Medical Center Dr., Seaman, with an emergency department and inpatient and outpatient care. It runs family medicine clinics in Adams County at 11100 State Route 41 in West Union, 154 Elliott Ave. in Peebles, and 19262 St. Rte. 136 in Winchester.",
+  "who": "The public.",
+  "start": "See the Find a Location page for clinics, or go to the emergency department.",
+  "url": "https://acrmc.com/",
+  "source": "https://acrmc.com/find-a-location/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-health-department",
+  "name": "Adams County Health Department",
+  "place": "West Union, Adams County, Ohio",
+  "need": "health",
+  "also": [
+   "own"
+  ],
+  "communities": [],
+  "what": "The county health department at 560 Rice Drive. Public health nurses offer immunizations, disease control and health screenings. Environmental health covers septic systems, private water and food licenses. It also offers behavioral health treatment, Project DAWN and vital statistics.",
+  "who": "Adams County residents.",
+  "start": "Call or visit Monday to Friday, 8 a.m. to 4 p.m. (closed noon to 1 p.m.).",
+  "phone": "937-544-5547",
+  "url": "https://www.adamscountyhealth.org/",
+  "source": "https://www.adamscountyhealth.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-veterans-service-office",
+  "name": "Adams County Veterans Service Office",
+  "place": "West Union, Adams County, Ohio",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "communities": [],
+  "what": "Helps veterans and their families file VA claims. Offers limited financial aid for rent or mortgage, food and utilities, and rides to and from VA medical facilities. Office is at 923 Sunrise Ave, Room 102.",
+  "who": "Veterans and veterans' families in Adams County.",
+  "start": "Call for more information. Open Monday to Friday, 8 a.m. to 4 p.m.",
+  "phone": "937-544-7857",
+  "url": "https://adamscountyoh.gov/adams-county-veterans-service-office/",
+  "source": "https://adamscountyoh.gov/adams-county-veterans-service-office/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-seols-portsmouth",
+  "name": "Southeastern Ohio Legal Services, Portsmouth Office",
+  "place": "Portsmouth, serving Adams County, Ohio",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "communities": [],
+  "what": "Free civil (noncriminal) legal help. The Portsmouth office at 800 Gallia Street, Suite 700, serves Adams, Lawrence and Scioto counties. Case types include housing and eviction, family, health benefits, debt and foreclosure, Social Security and SNAP, and help for seniors and veterans.",
+  "who": "Mainly low-income people, seniors and veterans.",
+  "start": "Apply online any time, or call the office 9 a.m. to 4:30 p.m. Toll free: 800-837-2508.",
+  "phone": "740-354-7563",
+  "url": "https://www.lasco.org/apply",
+  "source": "https://www.lasco.org/local-offices",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-enterprise-center",
+  "name": "Enterprise Center of Southern State",
+  "place": "Winchester, Adams County, Ohio",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "communities": [],
+  "what": "A small business support center at 2035 Tri-County Road, Winchester, staffed by a Certified Business Advisor. It gives no-cost consulting and referrals. Southern State also offers an online Entrepreneurship Certificate and workforce training.",
+  "who": "People with a business idea, new businesses and established businesses.",
+  "start": "Call Monday to Friday, 8:00 a.m. to 4:00 p.m. Toll free: 800-628-7722.",
+  "phone": "937-695-9002",
+  "url": "https://www.sscc.edu/specialized/enterprise-center.shtml",
+  "source": "https://adamscountyoh.gov/adams-county-enterprise-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-serpent-mound",
+  "name": "Serpent Mound",
+  "place": "Peebles, Adams County, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "communities": [],
+  "what": "A National Historic Landmark and the world's largest effigy mound, shaped like a snake with a curled tail, built by ancient American Indian cultures of Ohio. Managed by the Ohio History Connection, with a museum visitor center and guided walks.",
+  "who": "The public.",
+  "start": "Open Tuesday to Saturday 10 a.m. to 5 p.m. and Sunday noon to 5 p.m., closed Mondays. Last entry 4 p.m. Parking is $8 per car.",
+  "url": "https://www.ohiohistory.org/?p=1000",
+  "source": "https://www.ohiohistory.org/?p=1000",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "adams-county-heritage-center",
+  "name": "Adams County Heritage Center (Adams County Historical Society)",
+  "place": "West Union, Adams County, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "communities": [],
+  "what": "The Historical Society's center at 262 Heritage Way has a genealogy collection, museum, post office and log house. The Society's 2026 calendar listed an Underground Railroad Freedom Train marker dedication at the Heritage Center on April 18. Society meetings are held at the center.",
+  "who": "The public, researchers and families tracing local history.",
+  "start": "Visit Thursday or Saturday, noon to 4 p.m. Phone answered during open hours.",
+  "phone": "937-544-8522",
+  "url": "https://www.achs-ohio.org/",
+  "source": "https://www.achs-ohio.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-milo-grogan-community-center",
+  "name": "Milo Grogan Community Center",
+  "place": "Milo-Grogan, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "communities": [
+   "columbus-milo-grogan"
+  ],
+  "what": "City recreation center at 862 E. 2nd Ave. It has a gym, weight room, kitchen, and art, ceramics and crafts rooms. Seasonal classes and activities run through Columbus Recreation and Parks. The center also hosts free Mobile Produce Markets during the year.",
+  "who": "Neighborhood residents of all ages. Classes need a Columbus Recreation and Parks Leisure Card.",
+  "start": "Stop in Monday to Friday 11 a.m. to 8 p.m. or Saturday 9 a.m. to 1 p.m., or call. Register for classes through ACTIVENet.",
+  "phone": "614-645-7376",
+  "url": "https://columbusrecparks.com/community-center/milo-grogan",
+  "source": "https://columbusrecparks.com/community-center/milo-grogan",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-milo-grogan-area-commission",
+  "name": "Milo-Grogan Area Commission",
+  "place": "Milo-Grogan, Columbus, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "columbus-milo-grogan"
+  ],
+  "what": "The neighborhood's official area commission. It meets at 6 p.m. on the second Tuesday of the month at the Milo-Grogan Community Center, 862 E. 2nd Ave. The city's 2007 neighborhood plan names the commission as the group that coordinates the plan and hears code enforcement reports.",
+  "who": "Milo-Grogan residents, property owners and businesses.",
+  "start": "Come to a monthly meeting, or check the commission's calendar, news and documents pages. The city neighborhood liaison can also help.",
+  "phone": "614-645-7131",
+  "url": "https://www.cbusareacommissions.org/milo-grogan",
+  "source": "https://www.cbusareacommissions.org/milo-grogan",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-livingston-avenue-area-driving-park-community-center",
+  "name": "Driving Park Community Center",
+  "place": "Driving Park, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "communities": [
+   "columbus-livingston-avenue-area"
+  ],
+  "what": "City recreation center at 1100 Rhoads Ave. with an auditorium and classrooms. Seasonal classes run through Columbus Recreation and Parks, and the center hosts free Mobile Produce Markets during the year.",
+  "who": "Neighborhood residents of all ages. Classes need a Columbus Recreation and Parks Leisure Card.",
+  "start": "Stop in Monday to Friday 8 a.m. to 8 p.m. or Saturday 9 a.m. to 1 p.m., or call. Register for classes through ActiveNet.",
+  "phone": "614-645-3228",
+  "url": "https://columbusrecparks.com/community-center/driving-park/",
+  "source": "https://columbusrecparks.com/community-center/driving-park/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-livingston-avenue-area-commission",
+  "name": "Livingston Avenue Area Commission (LAVA-C)",
+  "place": "Driving Park, Columbus, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "columbus-livingston-avenue-area"
+  ],
+  "what": "The official area commission for Hanford Village, Driving Park, Old Oaks and Livingston Park. It meets at 6:30 p.m. on the third Tuesday of the month at Hope Lutheran Church, 820 Lilley Ave. Committees cover zoning, governance, education, recreation and parks, public service, and economic development.",
+  "who": "Residents, property owners and businesses in the four neighborhoods. Commissioners are elected to three-year terms.",
+  "start": "Come to a monthly meeting or join a committee. You can also email lavacinfo@gmail.com or call the city neighborhood liaison.",
+  "phone": "614-645-7131",
+  "url": "https://cbusareacommissions.org/livingston-avenue/",
+  "source": "https://cbusareacommissions.org/livingston-avenue/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-east-columbus-elementary",
+  "name": "East Columbus Elementary School",
+  "place": "East Columbus, Columbus, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "columbus-east-columbus"
+  ],
+  "what": "Columbus City Schools elementary school at 3100 E. 7th Ave. School hours are 8:50 a.m. to 3:30 p.m.",
+  "who": "Elementary students in the school's attendance area and their families.",
+  "start": "Call or email the school office at eastcolumbuses@columbus.k12.oh.us.",
+  "phone": "614-365-6147",
+  "url": "https://www.ccsoh.us/Domain/45",
+  "source": "https://www.ccsoh.us/Domain/45",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "urbancrest-village-hall",
+  "name": "Village of Urbancrest Administration Building",
+  "place": "Urbancrest, Columbus area, Ohio",
+  "need": "organize",
+  "also": [
+   "culture"
+  ],
+  "communities": [
+   "urbancrest"
+  ],
+  "what": "Village government offices at 3492 First Avenue. Village council meets at the Village Municipal Hall. The village website lists its boards and committees (zoning, planning, parks, finance, health and safety) and tells the village's history as a community first settled by an African American family in 1889.",
+  "who": "Urbancrest residents and anyone with village business.",
+  "start": "Call or email urbancrest@sbcglobal.net. Check the village calendar for council meeting dates.",
+  "phone": "614-875-1279",
+  "url": "https://villageofurbancrestoh.us/",
+  "source": "https://villageofurbancrestoh.us/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "urbancrest-southwest-community-center",
+  "name": "Vaughn E. Hairston South West Community Center",
+  "place": "Urbancrest, Columbus area, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "urbancrest"
+  ],
+  "what": "Community center at 3500 First Avenue with a pool, gym, fitness center, outdoor walking track, outdoor field, computer room, art room and community rental space.",
+  "who": "Urbancrest residents and the community.",
+  "start": "Stop in Monday to Friday 7 a.m. to 8 p.m. or Saturday 9 a.m. to 1 p.m. Hours can change for rentals, programs or holidays, so call first.",
+  "phone": "614-957-5081",
+  "url": "https://villageofurbancrestoh.us/recreation.htm",
+  "source": "https://villageofurbancrestoh.us/recreation.htm",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "urbancrest-mlk-park",
+  "name": "Martin Luther King Park and Mayors Park Pavilion",
+  "place": "Urbancrest, Columbus area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "urbancrest"
+  ],
+  "what": "Village parks. Martin Luther King Park on First Avenue, between the community center and Union Baptist Church, has a shelter house, basketball court, playground and baseball diamond. Mayors Park Pavilion on Augustus Drive has a shelter house, grills and a playground.",
+  "who": "Open to the public, dawn to dusk.",
+  "start": "Call the village office about using a shelter house.",
+  "phone": "614-875-1279",
+  "url": "https://villageofurbancrestoh.us/recreation.htm",
+  "source": "https://villageofurbancrestoh.us/recreation.htm",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "rendville-color-barrier-marker",
+  "name": "Rendville, Breaking the Color Barrier (Ohio Historical Marker 11-64)",
+  "place": "Rendville, Perry County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "rendville"
+  ],
+  "what": "State historical marker at Rendville Town Hall, 6520 Main St. SE. It tells how this 1879 coal town elected Ohio's first African American mayor in 1888, was home to labor leader Richard L. Davis, a founder of the United Mine Workers, and to Adam Clayton Powell Sr. as a young miner, and elected Ohio's first African American woman mayor in 1969.",
+  "who": "Anyone. Open outdoors.",
+  "start": "Visit the marker at the Town Hall.",
+  "url": "https://remarkableohio.org/marker/11-64-rendville-breaking-the-color-barrier/",
+  "source": "https://remarkableohio.org/marker/11-64-rendville-breaking-the-color-barrier/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "rendville-historic-preservation-society",
+  "name": "Rendville Historic Preservation Society",
+  "place": "Rendville, Perry County, Ohio",
+  "need": "culture",
+  "also": [
+   "organize"
+  ],
+  "communities": [
+   "rendville"
+  ],
+  "what": "Local nonprofit founded in 2015 that preserves Rendville's history. With Ohio State's Center for Folklore Studies it ran a cemetery preservation and oral history project, including an Emancipation Day celebration and Decoration Day events. It is restoring the Little White House as a future community museum and visitor center, and rebuilt the Town Hall stairs.",
+  "who": "Rendville residents, descendants and anyone interested in the town's history.",
+  "start": "See the cemetery project site for history resources. The society runs a Facebook group.",
+  "url": "https://u.osu.edu/rendvillecemetery/researching-rendville-resources",
+  "source": "https://www.ohio.edu/news/2026/11/saving-rendvilles-story-how-voinovich-school-helped-preserve-ohios-smallest-town",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "carthagena-black-cemetery",
+  "name": "Carthagena Black Cemetery (Union Cemetery) and Ohio Historical Marker 5-54",
+  "place": "Carthagena, Mercer County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "carthagena"
+  ],
+  "what": "Cemetery and state historical marker at 6032 OH-274, at the southeast corner of US 127 and OH 274. Headstones date from 1840. Burials include a War of 1812 veteran and eight Civil War veterans. The marker tells the story of the Black farm community that grew here from 1835 and had about 600 people by 1860.",
+  "who": "Anyone. Descendants and researchers.",
+  "start": "Visit the site.",
+  "url": "https://remarkableohio.org/marker/5-54-carthagena-black-cemetery/",
+  "source": "https://remarkableohio.org/marker/5-54-carthagena-black-cemetery/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "longtown-clemens-farmstead",
+  "name": "James and Sophia Clemens Farmstead and Ohio Historical Marker 8-19",
+  "place": "Longtown, near Greenville, Darke County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "longtown"
+  ],
+  "what": "One of the last farm sites of Longtown, at 467 Stingley Road. The Clemens family founded the settlement, started its first school, gave land for a Wesleyan church, began a community cemetery and helped people escaping slavery. Listed on the National Register of Historic Places in 2001. A state historical marker stands at the farmstead.",
+  "who": "Anyone can see the marker. The house is private property and not open to the public.",
+  "start": "View the marker and house from Stingley Road.",
+  "url": "https://www.nps.gov/places/james-and-sophia-clemens-farmstead.htm",
+  "source": "https://remarkableohio.org/marker/8-19-james-sophia-clemens-greenville-settlement-in-long-ohio/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "longtown-history-harvest",
+  "name": "Longtown History Harvest",
+  "place": "Longtown, Darke County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "longtown"
+  ],
+  "what": "Online archive where Longtown descendants share their own family histories. It grew from a 2019 History Harvest at a homecoming event, with oral histories, a family exhibit and a tour. It describes the settlement's remaining sites: the Clemens farmstead, the Union Literary Institute building and three cemeteries.",
+  "who": "Descendants, researchers and anyone learning about Longtown.",
+  "start": "Read the archive online.",
+  "url": "https://longtownhistory.github.io",
+  "source": "https://longtownhistory.github.io",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "burlington-macedonia-church-marker",
+  "name": "Macedonia Missionary Baptist Church",
+  "place": "Macedonia Ridge, near Burlington, Lawrence County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "burlington-macedonia"
+  ],
+  "what": "Historic church at Lawrence County Road 144 and County Road 120, South Point, with a state historical marker. The 1849 building was raised by the congregation and 37 freed people from Virginia. It became the religious and social center of the Black community and the mother church for about eight Baptist churches in Ohio and West Virginia. Listed on the National Register in 1978.",
+  "who": "Anyone can visit the marker.",
+  "start": "Visit the marker at the church site.",
+  "url": "https://remarkableohio.org/?p=8312",
+  "source": "https://remarkableohio.org/?p=8312",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "burlington-macedonia-settlement-cemetery",
+  "name": "Macedonia Settlement Cemetery (Ohio Historical Marker 9-44)",
+  "place": "Macedonia Ridge, near Burlington, Lawrence County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "burlington-macedonia"
+  ],
+  "what": "Cemetery from about 1840 on Burlington-Macedonia Road (County Road 120), South Point. Settlers of the Macedonia Free Black Settlement, who helped freedom seekers, are buried here, along with U.S. Colored Troops soldiers, many from the 5th Regiment.",
+  "who": "Anyone. Descendants and researchers.",
+  "start": "Visit the marker at the cemetery.",
+  "url": "https://remarkableohio.org/?p=8339",
+  "source": "https://remarkableohio.org/?p=8339",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "burlington-macedonia-burlington-37-cemetery",
+  "name": "Burlington 37 Cemetery",
+  "place": "Burlington, Lawrence County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "burlington-macedonia"
+  ],
+  "what": "Cemetery with a marble memorial at its gates engraved with the names of 37 people freed in 1849 by a Virginia plantation owner, who settled in the Burlington area.",
+  "who": "Anyone.",
+  "start": "Visit the cemetery in Burlington.",
+  "url": "https://lawrencecountyohio-org.lawrencecountyohio.org/pages/CVB/attractions/burlington_cemetary.html",
+  "source": "https://lawrencecountyohio-org.lawrencecountyohio.org/pages/CVB/attractions/burlington_cemetary.html",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "garfield-heights-ccpl-branch",
+  "name": "Cuyahoga County Public Library - Garfield Heights Branch",
+  "place": "Garfield Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "garfield-heights"
+  ],
+  "what": "County library branch at 5409 Turney Road. Meeting rooms, study rooms and Zoom Rooms can be reserved. It has a Student Success Center for homework help, a Greater Cleveland Food Bank Kids Cafe with free afterschool meals, video and audio recording studios, and an Innovation Center with 3D printing, a laser cutter, sewing machines and Adobe Creative Cloud.",
+  "who": "The public. Some Innovation Center equipment needs a basics class first.",
+  "start": "Visit the branch or reserve a room through the library website.",
+  "phone": "216-475-8178",
+  "url": "https://www.cuyahogalibrary.org/branches/garfield-heights",
+  "source": "https://www.cuyahogalibrary.org/branches/garfield-heights",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "garfield-heights-parks-recreation",
+  "name": "Garfield Heights Parks and Recreation",
+  "place": "Garfield Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "garfield-heights"
+  ],
+  "what": "City recreation department. Runs the Dan Kostel Rec Center Ice Rink behind the Civic Center, an Olympic size outdoor pool, ball diamonds, playgrounds and basketball courts. Programs include youth sports, figure skating and beginner hockey, youth travel hockey, skating lessons and adult recreation programs.",
+  "who": "Residents and families. Check each program page for details.",
+  "start": "Call the department or see the program pages on the city website.",
+  "phone": "216-475-7272",
+  "url": "https://www.garfieldhts.org/178/Parks-Recreation",
+  "source": "https://www.garfieldhts.org/178/Parks-Recreation",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "garfield-heights-marymount-hospital",
+  "name": "Cleveland Clinic Marymount Hospital",
+  "place": "Garfield Heights, Cleveland area, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "garfield-heights"
+  ],
+  "what": "Hospital at 12300 McCracken Road. The campus has a critical care tower, a behavioral health center, a medical office building and a surgery center.",
+  "who": "Patients.",
+  "start": "Call the main number or see the hospital page. In an emergency call 911.",
+  "phone": "216-581-0500",
+  "url": "https://my.clevelandclinic.org/locations/marymount-hospital",
+  "source": "https://my.clevelandclinic.org/locations/marymount-hospital",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "richmond-heights-ccpl-branch",
+  "name": "Cuyahoga County Public Library - Richmond Heights Branch",
+  "place": "Richmond Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "richmond-heights"
+  ],
+  "what": "County library branch at 449 Richmond Road, opened in 2021. It shares a building with Richmond Heights Upper School but has its own entrance and is open seven days a week. Meeting rooms, study rooms and Zoom Rooms can be reserved. Student Success Center for homework help and a Greater Cleveland Food Bank Kids Cafe with free afterschool meals.",
+  "who": "The public.",
+  "start": "Visit the branch or reserve a room through the library website.",
+  "phone": "440-449-2666",
+  "url": "https://www.cuyahogalibrary.org/branches/richmond-heights",
+  "source": "https://www.cuyahogalibrary.org/branches/richmond-heights",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "richmond-heights-mobile-food-pantry",
+  "name": "Richmond Heights Mobile Food Pantry",
+  "place": "Richmond Heights, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "richmond-heights"
+  ],
+  "what": "Mobile food pantry at the Richmond Heights Community Center on the third Thursday of every month except January, from 9:00 AM until supplies last.",
+  "who": "Open to everyone. Bring ID.",
+  "start": "Come to the Community Center on pantry day with ID. Call City Hall with questions.",
+  "phone": "216-486-2474",
+  "url": "https://www.richmondheightsohio.org/303/Programs",
+  "source": "https://www.richmondheightsohio.org/303/Programs",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "richmond-heights-recreation-programs",
+  "name": "Richmond Heights Recreation Department",
+  "place": "Richmond Heights, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "richmond-heights"
+  ],
+  "what": "City recreation programs. Youth programs and camps run year round, with after school clubs (some free) run with the Richmond Heights library branch. Adult and senior weekly programs include bingo, a morning fitness class, yoga, a free walking group and line dancing, plus bus trips. An Alzheimer's support group is also listed.",
+  "who": "Kids, teens, adults and seniors.",
+  "start": "Registration opens two months before each program starts. Call City Hall, 26789 Highland Road.",
+  "phone": "216-486-2474",
+  "url": "https://www.richmondheightsohio.org/303/Programs",
+  "source": "https://www.richmondheightsohio.org/303/Programs",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "south-euclid-ccpl-branch",
+  "name": "Cuyahoga County Public Library - South Euclid-Lyndhurst Branch",
+  "place": "South Euclid, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "communities": [
+   "south-euclid"
+  ],
+  "what": "County library branch at 1876 South Green Road. Meeting rooms, study rooms and a Zoom Room can be reserved. It houses the William N. Skirball Writers' Center with free private writing rooms and workshops, a recording studio, a Student Success Center and a Greater Cleveland Food Bank Kids Cafe with free afterschool meals.",
+  "who": "The public.",
+  "start": "Visit the branch or reserve a room through the library website.",
+  "phone": "216-382-4880",
+  "url": "https://www.cuyahogalibrary.org/branches/south-euclid-lyndhurst",
+  "source": "https://www.cuyahogalibrary.org/branches/south-euclid-lyndhurst",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "south-euclid-damico-community-center",
+  "name": "South Euclid Parks and Recreation (Arnold C. D'Amico Community Center)",
+  "place": "South Euclid, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "south-euclid"
+  ],
+  "what": "City recreation department based at the Arnold C. D'Amico Community Center, 1370 Victory Drive. It runs programs for all ages and abilities, plus pools, parks, community gardens and youth sports. Office open Monday to Friday, 9:00 AM to 5:00 PM.",
+  "who": "Residents of all ages.",
+  "start": "Register online through the city's activity registration site or call the center.",
+  "phone": "216-291-0771",
+  "url": "https://southeuclid.gov/parks",
+  "source": "https://southeuclid.gov/parks",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "south-euclid-community-partnership-on-aging",
+  "name": "Community Partnership on Aging",
+  "place": "South Euclid, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health",
+   "gather"
+  ],
+  "communities": [
+   "south-euclid",
+   "richmond-heights"
+  ],
+  "what": "Senior services nonprofit at 1370 Victory Drive in South Euclid, serving older adults in eight member cities including South Euclid and Richmond Heights. Services include transportation, social work, fresh produce and food distribution, minor home safety changes, technology help, lunches and meals, and social, learning and wellness programs.",
+  "who": "Older adults, families and caregivers in member cities. County levy and Title III funded services are not denied for inability to pay.",
+  "start": "Call the main office. Lunch needs a reservation; many programs take walk-ins.",
+  "phone": "216-291-3902",
+  "url": "https://www.communitypartnershiponaging.org/",
+  "source": "https://www.communitypartnershiponaging.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "south-euclid-one-south-euclid",
+  "name": "One South Euclid",
+  "place": "South Euclid, Cleveland area, Ohio",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "communities": [
+   "south-euclid"
+  ],
+  "what": "Nonprofit community development corporation that helps support and revitalize South Euclid. It offers a Black-owned business directory, business grants, commercial property listings, community grants, neighborhood and property resources, and events.",
+  "who": "South Euclid residents and businesses.",
+  "start": "Contact the office at 4645 Mayfield Road or see the website.",
+  "phone": "216-396-9392",
+  "url": "https://www.onesoutheuclid.org",
+  "source": "https://www.onesoutheuclid.org",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "oakwood-village-senior-services",
+  "name": "Oakwood Village Senior Services (Golden Age Center and Senior Van)",
+  "place": "Oakwood Village, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "oakwood-village"
+  ],
+  "what": "Village senior services. The Golden Age Center offers weekday lunches at the center or delivered, a licensed social worker for benefits and care planning, a monthly nurse and podiatrist clinic, flu shots, health screenings and social events. The Senior Van gives door to door rides for medical visits, shopping, banking and pharmacy trips.",
+  "who": "Oakwood Village residents 60 and older. The van also serves physically challenged residents. Riders must board on their own or bring an aide.",
+  "start": "Book medical rides one week ahead and other rides 24 hours ahead. Call the Golden Age Center at 440-735-1157.",
+  "phone": "440-232-9988",
+  "url": "https://www.oakwoodvillageoh.com/services-to-residents/senior-services/",
+  "source": "https://www.oakwoodvillageoh.com/services-to-residents/senior-services/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "oakwood-village-recreation",
+  "name": "Oakwood Village Recreation Department",
+  "place": "Oakwood Village, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "oakwood-village"
+  ],
+  "what": "Village recreation department in Village Hall, 24800 Broadway Avenue. Runs a summer camp for kids and other recreation programs. The community center can be rented.",
+  "who": "Residents. Call about eligibility for each program.",
+  "start": "Sign up in person at the Recreation Department in Village Hall during office hours.",
+  "phone": "440-232-9988",
+  "url": "https://www.oakwoodvillageoh.com/departments/recreation-department/",
+  "source": "https://www.oakwoodvillageoh.com/departments/recreation-department/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "highland-hills-tri-c-eastern",
+  "name": "Cuyahoga Community College (Tri-C) Eastern Campus",
+  "place": "Highland Hills, Cleveland area, Ohio",
+  "need": "school",
+  "also": [
+   "work",
+   "culture",
+   "gather"
+  ],
+  "communities": [
+   "highland-hills"
+  ],
+  "what": "Community college campus at 4250 Richmond Road. Transfer degrees and career programs such as nursing, EMT, IT and design. Student services include financial aid, counseling, tutoring and a career center. The campus has the 600-seat Mandel Theatre, Gallery East art gallery, a pool, tracks, a fitness center and a massage therapy student clinic. Facilities can be rented.",
+  "who": "Students and the community.",
+  "start": "Call the campus or see the campus page.",
+  "phone": "216-987-6000",
+  "url": "https://www.tri-c.edu/campuses-and-locations/eastern/",
+  "source": "https://www.tri-c.edu/campuses-and-locations/eastern/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "highland-hills-village-hall-seniors",
+  "name": "Village of Highland Hills (Village Hall and Senior Department)",
+  "place": "Highland Hills, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "highland-hills"
+  ],
+  "what": "Village government for Highland Hills. It has a senior department with a monthly senior calendar, Code Red emergency alerts sign up, public works and building services.",
+  "who": "Highland Hills residents.",
+  "start": "Call Village Hall, or the senior department line at 216-283-3001.",
+  "phone": "216-283-3000",
+  "url": "https://vhhohio.org",
+  "source": "https://vhhohio.org",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "north-randall-senior-bus",
+  "name": "North Randall Senior Bus",
+  "place": "North Randall, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "north-randall"
+  ],
+  "what": "Free senior bus run by the Village of North Randall for rides to appointments, meetings and errands. It runs Monday through Friday.",
+  "who": "Elderly North Randall residents who need help getting around.",
+  "start": "Call the village to set a pickup time and drop off place with the driver.",
+  "phone": "216-662-0430",
+  "url": "https://northrandall.com/senior-services/",
+  "source": "https://northrandall.com/senior-services/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "north-randall-village-hall",
+  "name": "Village of North Randall",
+  "place": "North Randall, Cleveland area, Ohio",
+  "need": "organize",
+  "also": [],
+  "communities": [
+   "north-randall"
+  ],
+  "what": "Village government at 4610 Northfield Road. Police, fire, service, building, senior services and council. It offers a free Your 911 safety app to residents, businesses and guests.",
+  "who": "North Randall residents and businesses.",
+  "start": "Call Village Hall or see the village website.",
+  "phone": "216-662-0430",
+  "url": "https://northrandall.com/?p=1094",
+  "source": "https://northrandall.com/?p=1094",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-ccpl-branch",
+  "name": "Cuyahoga County Public Library - Bedford Branch",
+  "place": "Bedford, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "bedford",
+   "oakwood-village"
+  ],
+  "what": "County library branch at 70 Columbus Road, in the library system since 1924. Meeting rooms, study rooms and Zoom Rooms can be reserved. Student Success Center for homework help and a Greater Cleveland Food Bank Kids Cafe with free afterschool meals.",
+  "who": "The public.",
+  "start": "Visit the branch or reserve a room through the library website.",
+  "phone": "440-439-4997",
+  "url": "https://www.cuyahogalibrary.org/branches/bedford",
+  "source": "https://www.cuyahogalibrary.org/branches/bedford",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-ellenwood-center",
+  "name": "Ellenwood Recreation Center (Bedford Parks and Recreation)",
+  "place": "Bedford, Cleveland area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "bedford"
+  ],
+  "what": "City recreation center at 124 Ellenwood Avenue with classrooms, meeting spaces, a gym and multipurpose room, and a warming kitchen. It is the main office of the Parks and Recreation Department.",
+  "who": "Bedford residents and community groups can rent space.",
+  "start": "Call Parks and Recreation for rentals and programs.",
+  "phone": "440-735-6570",
+  "url": "https://bedfordoh.gov/locations/ellenwood-recreation-center",
+  "source": "https://bedfordoh.gov/locations/ellenwood-recreation-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "bedford-senior-programs",
+  "name": "Bedford Senior Programs and Community Transportation",
+  "place": "Bedford, Cleveland area, Ohio",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "bedford"
+  ],
+  "what": "City senior programs at the Ellenwood Center: congregate meals, exercise and fitness, crafts, movies and trips, with sit down lunches twice a month (not November or December). The city also runs senior rides Monday to Friday, 8:00 AM to 4:30 PM, for $2 a round trip within set boundaries.",
+  "who": "Bedford residents 60 and older. Membership is free. Residents of nursing, assisted living or retirement facilities cannot use the rides.",
+  "start": "Turn in the Senior Participant Intake Form with proof of residency. File a ride application with Parks and Recreation.",
+  "phone": "440-735-6570",
+  "url": "https://bedfordoh.gov/senior-programs",
+  "source": "https://bedfordoh.gov/community-transportation-service",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-union-miles-cpl-union-branch",
+  "name": "Cleveland Public Library - Union Branch",
+  "place": "Union-Miles, Cleveland, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "cleveland-union-miles"
+  ],
+  "what": "City library branch at 3463 East 93rd Street at Union Avenue. Free Wi-Fi and computers, printing and faxing for a fee, a meeting room for up to 50 people, an adaptive technology station, and a summer garden project run by children and volunteers.",
+  "who": "The public.",
+  "start": "Contact the branch to reserve the meeting room.",
+  "phone": "216-623-7088",
+  "url": "https://cpl.org/locations/union/",
+  "source": "https://cpl.org/locations/union/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-union-miles-earle-b-turner-nrrc",
+  "name": "Earle B. Turner Neighborhood Resource and Recreation Center",
+  "place": "Union-Miles, Cleveland, Ohio",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "communities": [
+   "cleveland-union-miles"
+  ],
+  "what": "City of Cleveland recreation center at 11300 Miles Avenue with a gym, pool and boxing space. The spring 2026 catalog lists adult and youth open gym, youth basketball skills, yoga, public swim, boxing training and baseball conditioning.",
+  "who": "Youth and adults. Age ranges vary by program.",
+  "start": "Call the center or register through the city's online recreation catalog.",
+  "phone": "216-420-8358",
+  "url": "https://www.clevelandohio.gov/city-hall/departments/parks-recreation/recreation",
+  "source": "https://www.clevelandohio.gov/sites/clevelandohio/files/aging/Service%20flyers/Spring%202026%20Recreation%20Catalog%20V3.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-union-miles-salvation-army",
+  "name": "The Salvation Army Cleveland Miles Park Corps",
+  "place": "Union-Miles (Miles Park), Cleveland, Ohio",
+  "need": "aid",
+  "also": [],
+  "communities": [
+   "cleveland-union-miles"
+  ],
+  "what": "Salvation Army site at 4139 East 93rd Street that helps area residents with basic needs. It has held monthly fresh produce giveaways with the Greater Cleveland Food Bank. Office open Monday to Friday, 8:00 AM to 4:00 PM.",
+  "who": "Area residents. The produce giveaways asked for proof of residence.",
+  "start": "Call the corps office.",
+  "phone": "216-341-1640",
+  "url": "https://www.salvationarmyusa.org/oh/cleveland/east-93rd-street-corps/",
+  "source": "https://easternusa.salvationarmy.org/northeast-ohio/news/the-salvation-army-in-miles-park-neighborhood-partners-with-greater-cleveland-food-bank",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cleveland-union-miles-southeast-side-promise",
+  "name": "Southeast Side Promise (City of Cleveland)",
+  "place": "Southeast Side (Union-Miles, Lee-Harvard, Lee-Seville, Mount Pleasant), Cleveland, Ohio",
+  "need": "organize",
+  "also": [
+   "own"
+  ],
+  "communities": [
+   "cleveland-union-miles",
+   "cleveland-lee-harvard",
+   "cleveland-mount-pleasant"
+  ],
+  "what": "Mayor's initiative for Cleveland's southeast side, covering Lee-Harvard, Union-Miles, Lee-Seville and Mount Pleasant in Wards 1, 2, 4 and part of 6. The city says the area lost 13.5% of its population from 2010 to 2020 and is focusing investment there.",
+  "who": "Southeast side residents, businesses and groups.",
+  "start": "See the city's Southeast Side Promise page for updates and meetings.",
+  "url": "https://clevelandohio.gov/city-hall/office-mayor/mayors-initiatives/southeast-side-promise",
+  "source": "https://clevelandohio.gov/city-hall/office-mayor/mayors-initiatives/southeast-side-promise",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-winton-hills-rec",
+  "name": "Winton Hills Recreation Center",
+  "place": "Winton Hills, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-winton-hills"
+  ],
+  "what": "Cincinnati Recreation Commission center at 5170 Winneste Avenue.",
+  "who": "People in and near Winton Hills.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-641-0422",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/winton-hills/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-winton-hills-academy",
+  "name": "Winton Hills Academy",
+  "place": "Winton Hills, Cincinnati, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "cincinnati-winton-hills"
+  ],
+  "what": "Cincinnati Public Schools preschool and elementary school at 5300 Winneste Avenue. It lists preschool, after school programming and Title I programs.",
+  "who": "Cincinnati Public Schools families.",
+  "start": "Call the school or use the Get Involved page on its website.",
+  "phone": "513-363-6300",
+  "url": "https://wintonhills.cps-k12.org/",
+  "source": "https://wintonhills.cps-k12.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-winton-hills-plan",
+  "name": "Winton Hills Plan (City of Cincinnati)",
+  "place": "Winton Hills, Cincinnati, Ohio",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "communities": [
+   "cincinnati-winton-hills"
+  ],
+  "what": "The neighborhood's first official plan, started in May 2024. Once adopted by City Council it guides development and public funding priorities. A steering committee holds working group meetings twice a month, and community events have been held at Winton Hills Community Church, 5255 Winneste Avenue.",
+  "who": "Winton Hills residents, business owners and community partners.",
+  "start": "Email the city planner listed on the plan page to get updates or join the meeting list.",
+  "url": "https://www.cincinnati-oh.gov/planning/plans/ongoing/winton-hills/",
+  "source": "https://www.cincinnati-oh.gov/planning/plans/ongoing/winton-hills/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-kennedy-heights-arts-center",
+  "name": "Kennedy Heights Arts Center",
+  "place": "Kennedy Heights, Cincinnati, Ohio",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "communities": [
+   "cincinnati-kennedy-heights"
+  ],
+  "what": "Arts center at 6546 Montgomery Road, with the Lindner Annex at 6620 Montgomery Road. It offers youth, teen and adult classes, summer camps, the Cincinnati Jazz Academy, exhibitions, artist studios and an event space for rent. It says 100% of its programs are accessible to everyone regardless of ability to pay. Open Tuesday to Friday 10am to 5pm and Saturday 11am to 4pm.",
+  "who": "Anyone. Programs are open regardless of ability to pay.",
+  "start": "Call or visit during open hours, or sign up for a class on the website.",
+  "phone": "513-631-4278",
+  "url": "https://kennedyarts.org/",
+  "source": "https://kennedyarts.org/contact/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-kennedy-heights-community-council",
+  "name": "Kennedy Heights Community Council",
+  "place": "Kennedy Heights, Cincinnati, Ohio",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "communities": [
+   "cincinnati-kennedy-heights"
+  ],
+  "what": "Nonprofit council for the Kennedy Heights neighborhood. It meets the third Tuesday of each month (not in July or December) at the Kennedy Heights Arts Center Lindner Annex, with online and phone options. It runs neighborhood programs and a newsletter. The Kennedy Heights Development Corporation is a separate nonprofit.",
+  "who": "Kennedy Heights residents.",
+  "start": "Come to a monthly meeting, volunteer, or use the Contact Us page.",
+  "url": "https://www.kennedyheights.org/",
+  "source": "https://www.kennedyheights.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-kennedy-heights-home-repair",
+  "name": "Kennedy Heights Home Repair Program",
+  "place": "Kennedy Heights, Cincinnati, Ohio",
+  "need": "housing",
+  "also": [
+   "aid"
+  ],
+  "communities": [
+   "cincinnati-kennedy-heights"
+  ],
+  "what": "Volunteer neighbors make essential repairs for neighbors in need, from leaky faucets and fences to small renovation projects. The neighborhood also runs a Senior Home Safety Program with free AARP HomeFit assessments and home changes from September 1 to December 15, 2026, or while supplies last.",
+  "who": "Kennedy Heights residents in need of repairs. The page does not list other rules.",
+  "start": "Call or email HomeRepair@KennedyHeights.org to ask for help or to volunteer.",
+  "phone": "513-202-4345",
+  "url": "https://www.kennedyheights.org/homerepair",
+  "source": "https://www.kennedyheights.org/homerepair",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-kennedy-heights-montessori",
+  "name": "Kennedy Heights Montessori Center",
+  "place": "Kennedy Heights, Cincinnati, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "cincinnati-kennedy-heights"
+  ],
+  "what": "Montessori school at 6620 Montgomery Road, Unit 1, for children aged 2 through kindergarten.",
+  "who": "Families with young children.",
+  "start": "Call, schedule a visit, or use the Apply page on the website.",
+  "phone": "513-631-8135",
+  "url": "https://kennedyheightsmontessori.org/",
+  "source": "https://kennedyheightsmontessori.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-north-fairmount-health-center",
+  "name": "Millvale at Hopple Street Health Center (Cincinnati Health Department)",
+  "place": "North Fairmount, Cincinnati, Ohio",
+  "need": "health",
+  "also": [],
+  "communities": [
+   "cincinnati-north-fairmount"
+  ],
+  "what": "City health center at 2750 Beekman Street with medical, pharmacy and dental care. Medical and pharmacy are open Monday 9am to 6pm, Tuesday to Friday 8am to 5pm, and Saturday 8am to noon. It is a Safe Places Cincy location.",
+  "who": "Patients of the Cincinnati Health Department health centers.",
+  "start": "Call the medical line to make an appointment. Arrive 30 minutes early.",
+  "phone": "513-357-7320",
+  "url": "https://www.cincinnati-oh.gov/health/chd-primary-health-care/millvale-health-center/",
+  "source": "https://www.cincinnati-oh.gov/health/chd-primary-health-care/millvale-health-center/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-north-fairmount-leap-academy",
+  "name": "LEAP Academy",
+  "place": "North Fairmount, Cincinnati, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [
+   "cincinnati-north-fairmount"
+  ],
+  "what": "Cincinnati Public Schools Spanish-language magnet school at 2001 Baltimore Avenue, serving preschool through grade 8, with before and after school programming.",
+  "who": "Cincinnati Public Schools families.",
+  "start": "Call the school.",
+  "phone": "513-363-1200",
+  "url": "https://leapacademy.cps-k12.org/",
+  "source": "https://leapacademy.cps-k12.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cincinnati-millvale-rec",
+  "name": "Millvale Recreation Center",
+  "place": "Millvale, Cincinnati, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "cincinnati-millvale-south-cumminsville"
+  ],
+  "what": "Cincinnati Recreation Commission center at 3303 Beekman Street, with an outdoor pool shown on the city page.",
+  "who": "People in and near Millvale and South Cumminsville.",
+  "start": "Call the center to ask about hours and programs.",
+  "phone": "513-352-4351",
+  "url": "https://www.cincinnati-oh.gov/crc/find-a-facility/recreation-center/millvale/",
+  "source": "https://www.cincinnati-oh.gov/sites/cityofcincinnati/assets/File/Recreation%20Centers%20Hours%20Addresses%20and%20Phone%20Numbers.pdf",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "woodlawn-recreation-center",
+  "name": "Woodlawn Recreation Center",
+  "place": "Woodlawn, Cincinnati area, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [
+   "woodlawn"
+  ],
+  "what": "Village community center at 10050 Woodlawn Boulevard, sharing a building with the Ohio Army National Guard. Open Monday to Thursday 9am to 8pm, Friday 9am to 6pm and Saturday 10am to 4pm. Recent events include a CPR class and family night. The village also has a municipal pool and facility rentals.",
+  "who": "Woodlawn residents and visitors.",
+  "start": "Call or stop by. Park in the lot across the street and use the front door.",
+  "phone": "513-771-7713",
+  "url": "https://www.beautifulwoodlawn.us/departments/parks___recreation/departments_parks___recreation_index.php",
+  "source": "https://www.beautifulwoodlawn.us/departments/parks___recreation/departments_parks___recreation_index.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "woodlawn-village-hall",
+  "name": "Village of Woodlawn",
+  "place": "Woodlawn, Cincinnati area, Ohio",
+  "need": "lead",
+  "also": [],
+  "communities": [
+   "woodlawn"
+  ],
+  "what": "Village government at the municipal building, 10141 Woodlawn Boulevard. Open Monday to Friday, 8:30am to 4:30pm.",
+  "who": "Woodlawn residents and businesses.",
+  "start": "Call or visit the municipal building, or check public notices on the village website for council meetings.",
+  "phone": "513-771-6130",
+  "url": "https://beautifulwoodlawn.us/government/",
+  "source": "https://beautifulwoodlawn.us/government/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "rossville-jackson-cemetery-marker",
+  "name": "Randolph Settlement and African Jackson Cemetery",
+  "place": "Rossville, near Piqua, Miami County, Ohio",
+  "need": "culture",
+  "also": [],
+  "communities": [
+   "rossville-randolph-settlement"
+  ],
+  "what": "Ohio historical marker 28-55 at the African Jackson Cemetery, southeast corner of McFarland Road and Zimmerlin Road. It tells how 383 people freed by John Randolph's will were driven from their Mercer County land in 1846, settled north of Piqua and founded Rossville, with a church, cemetery and public school.",
+  "who": "Anyone. Descendants, students and visitors.",
+  "start": "Visit the marker at the cemetery, or read the marker text online.",
+  "url": "https://remarkableohio.org/?p=10279",
+  "source": "https://remarkableohio.org/?p=10279",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "rossville-randolph-freedpeople-history",
+  "name": "The Randolph Freedpeople: Settling Rossville (Ohio History Connection)",
+  "place": "Rossville, near Piqua, Miami County, Ohio",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "rossville-randolph-settlement"
+  ],
+  "what": "Ohio History Connection article on the Randolph Settlement in Rossville, founded after William Rial bought a lot there in 1857. It covers the African Jackson Cemetery, the school and the Randolph Ex-Slaves Association reunions that began in 1900. A photo collection of Randolph descendants is held at the National Afro-American Museum in Wilberforce and has been digitized for researchers.",
+  "who": "Anyone researching the Randolph Freedpeople or their descendants.",
+  "start": "Read the article series online, or contact the National Afro-American Museum about the digitized photos.",
+  "url": "https://www.ohiohistory.org/?p=11632",
+  "source": "https://www.ohiohistory.org/?p=11632",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "columbus-livingston-avenue-area-cml-driving-park-branch",
+  "name": "Columbus Metropolitan Library, Driving Park Branch",
+  "place": "Driving Park, Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [
+   "columbus-livingston-avenue-area"
+  ],
+  "what": "Public library branch at 1422 E. Livingston Ave.",
+  "who": "Anyone can use the branch.",
+  "start": "Check branch hours on the library website, then stop in.",
+  "url": "https://www.columbuslibrary.org/",
+  "source": "https://columbuslibrary.org/branch-address-location-hours-of-operations-2024-01",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ohc-archives-library",
+  "name": "Ohio History Connection Archives & Library",
+  "place": "Columbus, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "State history archive and library at 800 E. 17th Ave. in Columbus. It helps genealogists with appointments, a reading room, microfilm, interlibrary loan, and research and scanning services. It holds Ohio death certificates from 1908 through 1970.",
+  "who": "Genealogists, researchers, students and anyone with Ohio history questions.",
+  "start": "Book an appointment online, or visit during open hours (Wednesday to Friday). Phone voicemail is usually returned Thursdays and Fridays.",
+  "phone": "614-297-2510",
+  "url": "https://www.ohiohistory.org/research/archives-library/",
+  "source": "https://www.ohiohistory.org/research/archives-library/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ohc-death-index",
+  "name": "Ohio Death Certificate Index, Ohio History Connection",
+  "place": "Statewide",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Free online index of Ohio death certificates for 1913 to 1944 and 1954 to 1970, plus stillborn and early Columbus records. It also indexes veterans' burials in Ohio's federal cemeteries.",
+  "who": "Anyone looking for an Ohio death record.",
+  "start": "Search the index online. It has no copies to order; for certified copies, contact the county health department where the death happened.",
+  "url": "https://resources.ohiohistory.org/death/",
+  "source": "https://ohiohistory.libguides.com/vital/death",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "familysearch-ohio-deaths",
+  "name": "FamilySearch: Ohio, Deaths, 1908-1953",
+  "place": "Statewide",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Index and images of Ohio statewide death certificates from 1908 to 1953, with over 3.5 million records. Certificates may list parents, birthplace, spouse, occupation and burial.",
+  "who": "Anyone tracing Ohio ancestors who died from 1908 to 1953.",
+  "start": "Make a free FamilySearch account to view the original images.",
+  "url": "https://www.familysearch.org/en/search/collection/1307272",
+  "source": "https://www.familysearch.org/en/search/collection/1307272",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ogs-african-american",
+  "name": "Ohio Genealogical Society: African American Resources",
+  "place": "Bellville, Ohio (Statewide)",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "The state genealogical society's guide to African American research in Ohio. It explains common problems, points to Ohio's African American research groups, and lists collections in its archive. Most items require membership.",
+  "who": "Ohio family researchers.",
+  "start": "Read the guide, then join OGS or contact one of the local African American research groups it names.",
+  "phone": "419-886-1903",
+  "url": "https://www.ogs.org/ethnicity/african-american/",
+  "source": "https://www.ogs.org/ethnicity/african-american/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "aags-cleveland",
+  "name": "African American Genealogical Society (Cleveland)",
+  "place": "Cleveland, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Cleveland group that helps new researchers start family history. It holds monthly meetings with speakers, in person or on Zoom, and staffs monthly genealogy clinics with Cleveland Public Library.",
+  "who": "Open to anyone interested in genealogy and family history.",
+  "start": "Check the website for meeting and clinic dates, or email info@aagsclev.org. Join online.",
+  "url": "https://aagsclev.org/",
+  "source": "https://aagsclev.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "wrhs-african-american-archives",
+  "name": "Western Reserve Historical Society African American Archives",
+  "place": "Cleveland, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Archive started in 1970 that collects papers, photos and artifacts about African Americans in Northeast Ohio. Strengths include community groups, business, the Civil Rights Era, education and genealogy. Located at the Cleveland History Center, 10825 East Boulevard.",
+  "who": "Researchers and families with Northeast Ohio roots.",
+  "start": "Call or visit the Cleveland History Center.",
+  "phone": "216-721-5722",
+  "url": "https://www.wrhs.org/research/library/significant-collections/african-american/",
+  "source": "https://www.wrhs.org/research/library/significant-collections/african-american/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "chpl-genealogy",
+  "name": "Cincinnati & Hamilton County Public Library Genealogy and Local History",
+  "place": "Cincinnati, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Library department with research-level help in genealogy and African American history. Holdings include federal censuses from 1790 to 1930, city directories, church and cemetery records, southern plantation records on microfilm, and records of enslaved and freed people.",
+  "who": "Researchers of all skill levels.",
+  "start": "Call or email research@CHPL.org, or visit the Main Library at 800 Vine Street.",
+  "phone": "513-369-6909",
+  "url": "https://chpl.org/genealogy-history/african-american/",
+  "source": "https://chpl.org/genealogy-history/african-american/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "freedom-center-familysearch",
+  "name": "John Parker Library and FamilySearch Center, National Underground Railroad Freedom Center",
+  "place": "Cincinnati, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Free genealogy library on the 4th floor of the Freedom Center, 50 East Freedom Way. Volunteers give free, personal help tracing ancestors and searching online records. No museum ticket is needed.",
+  "who": "Beginners and advanced researchers. Groups can book ahead.",
+  "start": "Call for an appointment. Open Wednesday to Saturday, 11 a.m. to 4 p.m., by appointment.",
+  "phone": "513-333-7654",
+  "url": "https://freedomcenter.org/visit/permanent-exhibits/genealogy/",
+  "source": "https://freedomcenter.org/visit/permanent-exhibits/genealogy/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "cml-african-american-heritage",
+  "name": "Columbus Metropolitan Library: African American Local History and Genealogy",
+  "place": "Columbus, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Library resources for African American genealogy, including census, vital, church, military and Freedman's Bank records, a Columbus Black history photo collection, Columbus Dispatch archives from 1871, and an Ohio death certificate index.",
+  "who": "Library users researching Black family history in Columbus and beyond.",
+  "start": "Visit the Main Library or use Reserve an Expert online for one-on-one help.",
+  "url": "https://www.columbuslibrary.org/resources-by-subject/topics/african-american-local-history-genealogy",
+  "source": "https://www.columbuslibrary.org/resources-by-subject/topics/african-american-local-history-genealogy",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "dayton-metro-library-genealogy",
+  "name": "Dayton Metro Library Genealogy and History",
+  "place": "Dayton, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Genealogy resources at 215 E. Third St., including a Dayton obituary database, Dayton Remembers digital images, and African American databases such as African American Heritage and Black Freedom Struggle. Many need a library card.",
+  "who": "Library users researching Miami Valley families.",
+  "start": "Call or visit the Main Library.",
+  "phone": "937-463-2665",
+  "url": "https://www.daytonmetrolibrary.org/resources/history/",
+  "source": "https://www.daytonmetrolibrary.org/resources/history/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "toledo-library-local-history",
+  "name": "Toledo Lucas County Public Library Local History and Genealogy",
+  "place": "Toledo, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Department on the Main Library's 3rd floor with newspaper archives, yearbooks, an obituary index, genealogy and house history help, and one-to-one appointments with a librarian.",
+  "who": "Anyone researching Toledo and Northwest Ohio families.",
+  "start": "Call to book a one-to-one appointment.",
+  "phone": "419-259-5233",
+  "url": "https://www.toledolibrary.org/localhistory",
+  "source": "https://www.toledolibrary.org/localhistory",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "naamcc-archives",
+  "name": "National Afro-American Museum and Cultural Center",
+  "place": "Wilberforce, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "Ohio History Connection museum next to Central State University that tells the African American story from 1619 to today. Its collection has about 9,000 artifacts, nearly 700 linear feet of documents, and tens of thousands of photos. Many items are digitized on Ohio Memory.",
+  "who": "Researchers and visitors.",
+  "start": "Book an appointment in advance to see items not on display, and say what you want to see.",
+  "url": "https://historicsites.ohiohistory.org/naamcc",
+  "source": "https://historicsites.ohiohistory.org/naamcc",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "wilberforce-archives",
+  "name": "William S. Scarborough Archives, Wilberforce University",
+  "place": "Wilberforce, Ohio",
+  "need": "roots",
+  "also": [],
+  "communities": [],
+  "what": "University archive with finding aids for collections such as the Daniel Payne Papers, Records of the AME Church, and The Christian Recorder. Located in the Rembert E. Stokes Library.",
+  "who": "Researchers. Access is by appointment only.",
+  "start": "Email WUarchives@wilberforce.edu to ask about an appointment.",
+  "url": "https://wilberforcepayne.libguides.com/Archives",
+  "source": "https://wilberforcepayne.libguides.com/Archives",
+  "checked": "2026-11-29"
  }
 ]

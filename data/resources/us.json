@@ -747,5 +747,153 @@
   "url": "https://www.score.org/",
   "source": "https://www.score.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "us-grants-for-real",
+  "name": "Grants for Real (free grant guide)",
+  "place": "Nationwide, Ohio first",
+  "need": "fund",
+  "also": [
+   "organize"
+  ],
+  "what": "A free guide to how grant funding actually works, built from funders' own rules: getting ready, fiscal sponsorship for groups without a 501(c)(3), finding federal, Ohio and foundation grants, writing the application, and a practice round. Written by Afromaps co-founder Travis Vought.",
+  "who": "Small and new nonprofits, block clubs and community groups.",
+  "start": "Start with the Get ready page, then Find grants.",
+  "url": "https://travisvought.com/grants/",
+  "source": "https://travisvought.com/grants/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "us-candid-free-search",
+  "name": "Candid funder search, free at partner libraries",
+  "place": "Nationwide",
+  "need": "fund",
+  "also": [],
+  "what": "Candid's database of foundations and grants is free to use at more than 2,180 partner libraries and resource centers in the U.S.",
+  "who": "Anyone researching funders for a nonprofit or community project.",
+  "start": "Find a partner location on Candid's site and use the special access link there. Candid also offers free remote access to many nonprofits.",
+  "url": "https://candid.org/find-us",
+  "source": "https://candid.org/blogs/search-nonprofits-candid-free-access/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "us-propublica-nonprofit-explorer",
+  "name": "ProPublica Nonprofit Explorer",
+  "place": "Nationwide",
+  "need": "fund",
+  "also": [],
+  "what": "Search nonprofits and the full text of their tax returns, including Form 990-PF filings from private foundations, which show who a foundation has funded.",
+  "who": "Anyone checking out a funder or a nonprofit.",
+  "start": "Search a foundation's name and open its latest 990-PF to see its grants.",
+  "url": "https://projects.propublica.org/nonprofits/",
+  "source": "https://projects.propublica.org/nonprofits/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "us-no-free-money",
+  "name": "Grant scam warning (USAGov)",
+  "place": "Nationwide",
+  "need": "fund",
+  "also": [
+   "legal"
+  ],
+  "what": "Promises of government grants or free money that come by text, email, ads or websites are often scams.",
+  "who": "Anyone offered a grant they did not apply for.",
+  "start": "Report a grant scam to the Federal Trade Commission at reportfraud.ftc.gov.",
+  "url": "https://www.usa.gov/no-free-money",
+  "source": "https://www.usa.gov/no-free-money",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nara-african-american-heritage",
+  "name": "National Archives: African American Heritage",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "The National Archives holds a wealth of records on the Black experience. This page links to its Black Family Research guide, slavery and emancipation records, and genealogy help.",
+  "who": "Anyone researching African American ancestors.",
+  "start": "Open the page and start with the Black Family Research reference paper and the Genealogy Research page.",
+  "url": "https://www.archives.gov/research/african-americans",
+  "source": "https://www.archives.gov/research/african-americans",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nara-freedmens-bureau",
+  "name": "National Archives: Freedmen's Bureau Records",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "Records of the Bureau of Refugees, Freedmen, and Abandoned Lands, set up in 1865. Field office records hold contracts, registers, censuses, affidavits and complaints, rich with names. Marriage records from 1861 to 1869 are included.",
+  "who": "Families tracing people freed from slavery after the Civil War.",
+  "start": "Read the page, then view the digital images on FamilySearch.org, where the page says some image viewing may be restricted.",
+  "url": "https://www.archives.gov/research/african-americans/freedmens-bureau",
+  "source": "https://www.archives.gov/research/african-americans/freedmens-bureau",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "familysearch",
+  "name": "FamilySearch",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "Free family history website and apps with searchable historical records. In-person help is offered at more than 5,000 local family history centers.",
+  "who": "Everyone. The site says it is free of charge to everyone.",
+  "start": "Make a free account, then search records or visit a FamilySearch center.",
+  "url": "https://www.familysearch.org/en/about",
+  "source": "https://www.familysearch.org/en/about",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "familysearch-african-american-wiki",
+  "name": "FamilySearch Wiki: African American Genealogy",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "A free research guide for African American ancestors. It advises beginning with yourself, oral history, and birth, marriage and death certificates, and links to church, cemetery, newspaper and Freedmen's Bureau record topics.",
+  "who": "Beginners and experienced researchers.",
+  "start": "Read the guide and follow the record topic links for the state you are researching.",
+  "url": "https://www.familysearch.org/en/wiki/African_American_Genealogy",
+  "source": "https://www.familysearch.org/en/wiki/African_American_Genealogy",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nmaahc-family-history-center",
+  "name": "Robert Frederick Smith Explore Your Family History Center, NMAAHC",
+  "place": "Washington, D.C. (Nationwide)",
+  "need": "roots",
+  "also": [],
+  "what": "Center at the Smithsonian National Museum of African American History and Culture that helps people start family history research and learn African American genealogy. It offers research sessions, a Freedmen's Bureau records exhibit, monthly workshops, and state resource guides.",
+  "who": "Museum visitors, from beginners to experienced researchers.",
+  "start": "Sign up in person during a museum visit for a session on Monday, Wednesday or Thursday. The center is on the 2nd floor.",
+  "url": "https://nmaahc.si.edu/explore/initiatives/family-history-center",
+  "source": "https://nmaahc.si.edu/explore/initiatives/family-history-center",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nmaahc-freedmens-bureau-portal",
+  "name": "Freedmen's Bureau Search Portal, NMAAHC",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "Online tool from the National Museum of African American History and Culture to search Freedmen's Bureau records in one place by names, places, dates and other words.",
+  "who": "Anyone searching for formerly enslaved ancestors and their families.",
+  "start": "Open the page and use the search portal.",
+  "url": "https://nmaahc.si.edu/explore/initiatives/freedmens-bureau-records",
+  "source": "https://nmaahc.si.edu/explore/initiatives/freedmens-bureau-records",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "aahgs",
+  "name": "Afro-American Historical and Genealogical Society (AAHGS)",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "Nonprofit that preserves African-ancestored family history and genealogy. It teaches research methods, publishes a journal and newsletter, holds a yearly conference, and has chapters in cities across the country.",
+  "who": "Anyone interested. Membership gives journal access, events and a researcher network.",
+  "start": "Join online or contact the society.",
+  "phone": "202-234-5350",
+  "url": "https://aahgs.org",
+  "source": "https://aahgs.org",
+  "checked": "2026-11-29"
  }
 ]

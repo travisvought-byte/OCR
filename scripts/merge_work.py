@@ -30,7 +30,7 @@ def main():
     urls = {norm(r['url']) for r in oh}
     added, problems = [], []
     for f in sorted((ROOT / 'work').glob('*.json')):
-        for r in json.loads(f.read_text())['listings']:
+        for r in json.loads(f.read_text()).get('listings', []):
             why = []
             if r.get('id') in drop:
                 why.append('dropped by review')
