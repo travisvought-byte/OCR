@@ -79,5 +79,53 @@
   "url": "https://umt.edu/african-american-studies",
   "source": "https://umt.edu/african-american-studies",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-montana-black-collective",
+  "name": "Montana Black Collective",
+  "place": "Missoula, Montana",
+  "need": "organize",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black-owned and operated grassroots group in Missoula that works on social justice, community support and protecting cultural heritage, with programs on dismantling racism, economic justice, education and civic engagement. It holds community events such as an African Diaspora Dialogue.",
+  "who": "People of African ancestry living in the Missoula area, and anyone who wants to volunteer",
+  "start": "Check the current events page, or use the contact form on the site to ask about services or volunteering.",
+  "phone": "406-550-0591",
+  "url": "https://montanablackcollective.org/",
+  "source": "https://montanablackcollective.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-helena-juneteenth",
+  "name": "Juneteenth in Helena (Montana Historical Society, City of Helena and partners)",
+  "place": "Helena, Montana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly community Juneteenth observance in Helena planned by the Montana Historical Society, the City of Helena, Alive at Five, The Myrna Loy and the Holter Museum of Art. Past programs have included a Black history tour train, spoken word, a city barbecue and community artmaking.",
+  "who": "Helena residents and visitors",
+  "start": "Watch the Montana Historical Society Juneteenth page in late spring for the June schedule.",
+  "phone": "406-444-2694",
+  "url": "https://mths.mt.gov/education/juneteenth",
+  "source": "https://news.mt.gov/Montana-Historical-Society/Helena-Community-to-Celebrate-Juneteenth",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-msu-juneteenth",
+  "name": "Juneteenth at Montana State University",
+  "place": "Bozeman, Montana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Montana State University's yearly Juneteenth celebration, with a campus gathering and a public afternoon celebration hosted with the MSU Black Student Union and local groups. The 2025 event, hosted by the Black Student Union, was free and open to the public.",
+  "who": "Bozeman residents, students, faculty and staff; all are welcome",
+  "start": "Check the page in spring for the June 19 times and places.",
+  "phone": "406-994-4701",
+  "url": "https://www.montana.edu/studentcommons/programs_events/Juneteenth.html",
+  "source": "https://www.montana.edu/studentcommons/programs_events/Juneteenth.html",
+  "checked": "2026-11-30"
  }
 ]

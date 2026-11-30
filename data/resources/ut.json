@@ -137,5 +137,86 @@
   "url": "https://bpou.org/",
   "source": "https://bpou.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-utah-black-history-museum",
+  "name": "Utah Black History Museum",
+  "place": "Statewide (based in Taylorsville, Utah)",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A mobile museum in a renovated school bus that travels to schools, community centers and public events, sharing the stories of Black Utahns, including pioneers, musicians, cowboys and everyday citizens.",
+  "who": "Schools, community groups and event organizers anywhere in Utah",
+  "start": "Use the contact form on the site to schedule a visit; the museum comes to your location by appointment.",
+  "phone": "",
+  "url": "https://ubhm.org/",
+  "source": "https://ubhm.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-salt-lake-juneteenth",
+  "name": "Salt Lake Juneteenth Celebration and Black Owned Business Expo (Beloved Community)",
+  "place": "Salt Lake City, Utah",
+  "need": "culture",
+  "also": [
+   "gather",
+   "business"
+  ],
+  "what": "An annual Juneteenth celebration, in its sixth year in 2026, with a program at the Utah State Capitol, a walk to The Gateway, live performances, a Black art gallery, a kids' corner and an expo of Black-owned businesses from across Utah.",
+  "who": "Anyone in the Salt Lake area; Black-owned businesses can apply to be vendors",
+  "start": "Check the site for this year's date and tickets, or use the Become a Vendor link to join the business expo.",
+  "phone": "",
+  "url": "https://saltlakejuneteenth.org/",
+  "source": "https://saltlakejuneteenth.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-oursundays",
+  "name": "OurSundays",
+  "place": "Salt Lake City, Utah",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "A Salt Lake City group that creates events for Black people to fellowship, including Summer Sessions, a ski and board club, a cabin trip and The Cookout, a gathering in Fairmont Park for Black families from across the state.",
+  "who": "Black residents and families in Utah",
+  "start": "See the Experiences page on the site for upcoming gatherings; businesses can sponsor The Cookout.",
+  "phone": "",
+  "url": "https://www.oursundaysslc.com/",
+  "source": "https://www.oursundaysslc.com/cookout",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-curly-me",
+  "name": "Curly Me!",
+  "place": "Salt Lake City and Murray, Utah",
+  "need": "join",
+  "also": [
+   "gather"
+  ],
+  "what": "A nonprofit resource for families with Black girls that holds quarterly events and group mentoring to educate, empower and encourage girls, with annual events such as High Tea with a Twist and a book club.",
+  "who": "Families with Black girls ages 5 to 18",
+  "start": "Become a member through the site and check the calendar for the next event.",
+  "phone": "",
+  "url": "https://curlyme.org/",
+  "source": "https://curlyme.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-ngoma-yafrica-cultural-center",
+  "name": "Ngoma y'Africa Cultural Center",
+  "place": "Provo and Orem, Utah",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A nonprofit that teaches African cultures through classes, workshops, youth camps and performances, runs a support network for African diaspora families, and holds an annual African Heritage Festival in Orem.",
+  "who": "African diaspora families in Utah and anyone who wants to learn about African cultures",
+  "start": "Check the site for classes and the next African Heritage Festival.",
+  "phone": "",
+  "url": "https://culturelearningcenter.org/",
+  "source": "https://culturelearningcenter.org/",
+  "checked": "2026-11-30"
  }
 ]

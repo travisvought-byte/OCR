@@ -79,5 +79,86 @@
   "url": "https://courts.maine.gov/help/criminal/sealing.html",
   "source": "https://courts.maine.gov/help/criminal/sealing.html",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "me-greater-bangor-naacp",
+  "name": "Greater Bangor Area Branch NAACP",
+  "place": "Bangor, Maine",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "An all-volunteer, nonpartisan NAACP branch, organized in the early 1960s, that holds regular membership meetings, organizes racial justice events and helps people dealing with racial bias. It hosts a yearly Dr. Martin Luther King Jr. Breakfast; the 2026 breakfast was held January 19 in Brewer.",
+  "who": "People in central and northern Maine who want to join civil rights work or need help with racial bias",
+  "start": "Join through the membership page, or check the upcoming events page for the next meeting.",
+  "phone": "",
+  "url": "https://www.bangornaacp.org/",
+  "source": "https://www.bangornaacp.org/dr-martin-luther-king-jr-breakfast",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-congolese-community-of-maine",
+  "name": "Congolese Community of Maine (COCOMAINE)",
+  "place": "Portland, Maine",
+  "need": "aid",
+  "also": [
+   "business",
+   "culture"
+  ],
+  "what": "A volunteer, immigrant-founded group that helps the Congolese community and other immigrants in Maine with food distribution, education programs, business support and cultural events. Its office helps people find legal support, food, shelter, housing, medical care and transportation, free of charge.",
+  "who": "Congolese and other immigrant families in Maine",
+  "start": "Call or visit the office at 175 Lancaster St in Portland; check the site for current office hours.",
+  "phone": "207-870-7206",
+  "url": "https://congocomaine.org/",
+  "source": "https://congocomaine.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-maine-community-integration",
+  "name": "Maine Community Integration",
+  "place": "Lewiston, Maine",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "A Lewiston nonprofit that runs nature-based programs for New Mainer girls and their families, a community health worker program for expecting mothers, infants and toddlers, and Somali and French interpretation and translation.",
+  "who": "New Mainer girls and families in Lewiston-Auburn",
+  "start": "Call the Lewiston office or read the program pages on the site.",
+  "phone": "207-777-4765",
+  "url": "https://mcimaine.org/",
+  "source": "https://mcimaine.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-atlantic-black-box",
+  "name": "Atlantic Black Box",
+  "place": "Portland, Maine",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A research platform and learning community that helps New England communities research the region's role in colonization, the slave trade and enslavement. Its projects include Maine Slaving Vessels, the Maine Middle Passage Project and the Prince Project Database, along with a speaker series and community events.",
+  "who": "Residents, schools and local groups researching Maine's history of slavery and Black life",
+  "start": "Browse the projects and the events list on the site.",
+  "phone": "",
+  "url": "https://atlanticblackbox.com/",
+  "source": "https://atlanticblackbox.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-permanent-commission-racial-indigenous-tribal",
+  "name": "Permanent Commission on the Status of Racial, Indigenous, and Tribal Populations",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "fund"
+  ],
+  "what": "An independent state commission set up by Maine law in 2019 that studies how systemic injustice shapes life in Maine, publishes reports such as the State of Racial Disparities report, supports community-identified needs through grant programs and advises state government.",
+  "who": "Maine community groups and residents working on racial equity",
+  "start": "Read the reports and data tools on the site, and check its grant programs.",
+  "phone": "",
+  "url": "https://www.pcritp.me/",
+  "source": "https://www.pcritp.me/",
+  "checked": "2026-11-30"
  }
 ]

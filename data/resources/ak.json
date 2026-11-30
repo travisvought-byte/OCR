@@ -108,5 +108,22 @@
   "url": "https://www.alsc-law.org/",
   "source": "https://www.alsc-law.org/apply-for-services/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-somali-community-center-anchorage",
+  "name": "Somali Community Center (Somali Communities of Alaska)",
+  "place": "Anchorage, Alaska",
+  "need": "gather",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "A community center that works to empower Somali individuals and families through cultural preservation, education and community support. Its events include parent workshops, mental health nights, youth advocacy, a community health fair and holiday celebrations.",
+  "who": "Somali families and other East African newcomers in Anchorage",
+  "start": "Look at the events page for upcoming workshops and gatherings, or call the center.",
+  "phone": "907-744-3146",
+  "url": "https://sites.google.com/view/somalicommunitiesak/about",
+  "source": "https://sites.google.com/view/somalicommunitiesak/events",
+  "checked": "2026-11-30"
  }
 ]

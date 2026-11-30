@@ -110,5 +110,38 @@
   "url": "https://www.legalaidhawaii.org/",
   "source": "https://www.legalaidhawaii.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "hi-delta-sigma-theta-hawaii-alumnae",
+  "name": "Hawaii Alumnae Chapter of Delta Sigma Theta Sorority",
+  "place": "Honolulu, Hawaii",
+  "need": "join",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "An O'ahu chapter of the public service sorority, chartered in 1983, that runs an emergency response team, annual scholarships for Hawaii high school students, youth programs (Delta Academy and Delta GEMS), social action work and a yearly toy drive. In February 2025 it held a Founders Day Prayer Breakfast with the Honolulu NAACP.",
+  "who": "O'ahu residents, including high school students looking for scholarships and young people in its youth programs",
+  "start": "Check the chapter's programs page for scholarship and youth program details and upcoming events.",
+  "phone": "",
+  "url": "https://www.hawaiidst.com/programs",
+  "source": "https://www.hawaiidst.com/programs",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "hi-honolulu-african-american-film-festival",
+  "name": "Honolulu African American Film Festival (Honolulu Museum of Art)",
+  "place": "Honolulu, Hawaii",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly film festival at the Honolulu Museum of Art, presented with a community festival committee, that screens comedies, documentaries and short films celebrating the Black experience at home and abroad. Its 15th edition ran February 5 to March 1, 2026.",
+  "who": "Film lovers and families on O'ahu",
+  "start": "Watch the museum's festival page for next year's lineup and tickets.",
+  "phone": "",
+  "url": "https://honolulumuseum.org/honolulu-african-american-film-festival-2026-sxs2",
+  "source": "https://honolulumuseum.org/honolulu-african-american-film-festival-2026-sxs2",
+  "checked": "2026-11-30"
  }
 ]

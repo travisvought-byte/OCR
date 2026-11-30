@@ -46,7 +46,7 @@ PAGES = []
 # Ohio cities shown on the map and on the Ohio page, with their coordinates (degrees).
 CITY_LEDE = {'adams-county': 'A rural county along the Ohio River in southern Ohio. This page is built around land: farming it, owning it, using it to bring people together, and the help that keeps a rural community going.'}
 
-CITY_ALIASES = {'carthagena': ['mercer county', 'celina'], 'longtown': ['darke county', 'greenville'], 'burlington-macedonia': ['lawrence county', 'macedonia'], 'miami-county': ['piqua', 'rossville', 'troy'], 'rendville': ['perry county'], 'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman']}
+CITY_ALIASES = {'carthagena': ['mercer county', 'celina'], 'longtown': ['darke county', 'greenville'], 'burlington-macedonia': ['lawrence county', 'macedonia'], 'miami-county': ['piqua', 'rossville', 'troy'], 'rendville': ['perry county'], 'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman'], 'fairfield-county': ['lancaster', 'pickerington'], 'sandusky': ['erie county']}
 
 CITIES = [
     ('columbus', 'Columbus', 39.9612, -82.9988),
@@ -63,6 +63,8 @@ CITIES = [
     ('mansfield', 'Mansfield', 40.7584, -82.5154),
     ('warren', 'Warren', 41.2376, -80.8184),
     ('hamilton', 'Hamilton', 39.3995, -84.5613),
+    ('fairfield-county', 'Fairfield County', 39.71368, -82.59933),
+    ('sandusky', 'Sandusky', 41.44894, -82.70796),
     ('adams-county', 'Adams County', 38.7945, -83.5452),
     ('rendville', 'Rendville', 39.6196106, -82.09023),
     ('carthagena', 'Carthagena', 40.436611, -84.571015),

@@ -460,6 +460,20 @@
 "Boise"
 ]
 ],
+"ID|Boise, Idaho (Treasure Valley)": [
+[
+43.6135,
+-116.2035,
+"Boise"
+]
+],
+"ID|Idaho Falls, Idaho": [
+[
+43.4666,
+-112.0341,
+"Idaho Falls"
+]
+],
 "ID|Statewide": [],
 "IL|Chicago, Illinois": [
 [
@@ -740,7 +754,21 @@
 ],
 "MD|Princess Anne, Maryland": [],
 "MD|Statewide": [],
+"ME|Bangor, Maine": [
+[
+44.7988,
+-68.7726,
+"Bangor"
+]
+],
 "ME|Lewiston and Wales, Maine": [
+[
+44.1003,
+-70.2148,
+"Lewiston"
+]
+],
+"ME|Lewiston, Maine": [
 [
 44.1003,
 -70.2148,
@@ -909,6 +937,20 @@
 "MS|Statewide": [],
 "MS|Sumner, Mississippi (Delta)": [],
 "MS|Tougaloo, Mississippi": [],
+"MT|Bozeman, Montana": [
+[
+45.6797,
+-111.0386,
+"Bozeman"
+]
+],
+"MT|Helena, Montana": [
+[
+46.5927,
+-112.0361,
+"Helena"
+]
+],
 "MT|Missoula, Montana": [
 [
 46.8721,
@@ -993,6 +1035,13 @@
 "Winston-Salem"
 ]
 ],
+"ND|Fargo, North Dakota": [
+[
+46.8772,
+-96.7898,
+"Fargo"
+]
+],
 "ND|Grand Forks, North Dakota": [
 [
 47.9253,
@@ -1024,6 +1073,13 @@
 ]
 ],
 "NE|Statewide": [],
+"NH|Manchester and Concord, New Hampshire": [
+[
+42.9956,
+-71.4548,
+"Manchester"
+]
+],
 "NH|Manchester, New Hampshire": [
 [
 42.9956,
@@ -1387,6 +1443,13 @@
 "SC|St. Helena Island, South Carolina": [],
 "SC|St. Helena Island, South Carolina (Sea Islands coast)": [],
 "SC|Statewide": [],
+"SD|Rapid City, South Dakota": [
+[
+44.0805,
+-103.231,
+"Rapid City"
+]
+],
 "SD|Sioux Falls and Aberdeen, South Dakota (33 eastern counties)": [
 [
 43.5437,
@@ -1564,6 +1627,20 @@
 "Ogden"
 ]
 ],
+"UT|Provo and Orem, Utah": [
+[
+40.2338,
+-111.6585,
+"Provo"
+]
+],
+"UT|Salt Lake City and Murray, Utah": [
+[
+40.7608,
+-111.8911,
+"Salt Lake City"
+]
+],
 "UT|Salt Lake City, Utah": [
 [
 40.7608,
@@ -1572,6 +1649,7 @@
 ]
 ],
 "UT|Statewide": [],
+"UT|Statewide (based in Taylorsville, Utah)": [],
 "UT|West Valley City, Utah": [
 [
 40.6916,
@@ -1615,6 +1693,7 @@
 ]
 ],
 "VA|Statewide": [],
+"VT|Brattleboro, Vermont": [],
 "VT|Burlington, Vermont": [
 [
 44.4759,
@@ -1624,6 +1703,14 @@
 ],
 "VT|Charlotte, Vermont": [],
 "VT|Ferrisburgh, Vermont": [],
+"VT|Newfane, Vermont": [],
+"VT|Rutland, Vermont": [
+[
+43.6106,
+-72.9726,
+"Rutland"
+]
+],
 "VT|Statewide": [],
 "WA|Seattle and Federal Way, Washington": [
 [
@@ -1662,6 +1749,13 @@
 ],
 "WI|Statewide": [],
 "WV|Bluefield, West Virginia": [],
+"WV|Clarksburg, West Virginia": [
+[
+39.2807,
+-80.3445,
+"Clarksburg"
+]
+],
 "WV|Dunbar, West Virginia": [],
 "WV|Huntington, West Virginia": [
 [
@@ -1671,6 +1765,20 @@
 ]
 ],
 "WV|Institute, West Virginia": [],
+"WV|Martinsburg, West Virginia": [
+[
+39.4562,
+-77.9639,
+"Martinsburg"
+]
+],
+"WV|Morgantown, West Virginia": [
+[
+39.6295,
+-79.9559,
+"Morgantown"
+]
+],
 "WV|Statewide": [],
 "WY|Cheyenne, Wyoming": [
 [
