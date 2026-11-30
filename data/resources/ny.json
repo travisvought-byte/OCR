@@ -212,5 +212,145 @@
   "url": "https://www.ancientsongdoulaservices.com/",
   "source": "https://www.ancientsongdoulaservices.com/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "ny-bedstuy-restoration",
+  "name": "Bedford Stuyvesant Restoration Corporation",
+  "place": "Brooklyn, New York City, New York (Bedford-Stuyvesant)",
+  "need": "organize",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A community development corporation in Bedford-Stuyvesant that has worked for more than 55 years on community development and racial equity. It offers affordable housing and homeownership help, job training, small business support, financial coaching and arts programs, including the Billie Holiday Theatre.",
+  "who": "Central Brooklyn residents, job seekers, small business owners and families",
+  "start": "Look through the program areas on the site and use the contact page for the one you need.",
+  "phone": "",
+  "url": "https://restorationplaza.org/",
+  "source": "https://restorationplaza.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-brooklyn-movement-center",
+  "name": "Brooklyn Movement Center",
+  "place": "Brooklyn, New York City, New York (Central Brooklyn)",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "A grassroots, community-led organization building in Central Brooklyn, focused on supporting, strengthening, preserving and uniting Black Central Brooklyn. It runs community campaigns and events and publishes BMC News.",
+  "who": "Black residents of Central Brooklyn who want to organize in their neighborhood",
+  "start": "Become a member or volunteer through the site, or sign up for BMC News.",
+  "phone": "",
+  "url": "https://brooklynmovementcenter.org/",
+  "source": "https://brooklynmovementcenter.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-national-black-theatre",
+  "name": "National Black Theatre",
+  "place": "Harlem, New York City, New York",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Harlem theater centered on Black storytelling and culture, with a season of productions, a residency for playwrights, directors and producers, education and community programs, and a digital stage.",
+  "who": "Audiences, artists and community members in Harlem and beyond",
+  "start": "Check the season and events calendar on the site, or join the mailing list.",
+  "phone": "",
+  "url": "https://www.nationalblacktheatre.org/",
+  "source": "https://www.nationalblacktheatre.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-hcci-harlem",
+  "name": "Harlem Congregations for Community Improvement (HCCI)",
+  "place": "Harlem, New York City, New York",
+  "need": "housing",
+  "also": [
+   "own",
+   "work"
+  ],
+  "what": "A Harlem nonprofit that develops and manages housing and offers homebuyer education, an ownership program, tenant organizing, jobs and workforce help, small business services, youth programs and social service referrals.",
+  "who": "Harlem residents, renters and first-time homebuyers",
+  "start": "Call the office or look through the programs and services on the site.",
+  "phone": "212-281-4887",
+  "url": "https://www.hcci.org/",
+  "source": "https://www.hcci.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-studio-museum-harlem",
+  "name": "The Studio Museum in Harlem",
+  "place": "Harlem, New York City, New York",
+  "need": "culture",
+  "also": [],
+  "what": "A museum on 125th Street for art by artists of African descent and work influenced by Black culture, with exhibitions, public events such as Studio Sunday, education programs and artist residencies.",
+  "who": "Anyone, including families, students and educators",
+  "start": "Check the Visit page for hours and tickets and the events calendar for programs.",
+  "phone": "212-864-4500",
+  "url": "https://www.studiomuseum.org/",
+  "source": "https://www.studiomuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-aacc-buffalo",
+  "name": "African American Cultural Center",
+  "place": "Buffalo, New York (East Side, Masten Avenue)",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A cultural center founded in 1958 to promote and preserve the history, art and culture of the African Diaspora. It runs the Paul Robeson Theatre, a dance and drum company, and after-school and summer enrichment programs.",
+  "who": "Buffalo families, young people and audiences",
+  "start": "Call or look at the programs on the site; ask about after-school and summer enrichment.",
+  "phone": "716-884-2013",
+  "url": "https://www.aaccbuffalo.org/",
+  "source": "https://www.aaccbuffalo.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-michigan-street-heritage-corridor",
+  "name": "Michigan Street African American Heritage Corridor Commission",
+  "place": "Buffalo, New York (Michigan Avenue, East Side)",
+  "need": "culture",
+  "also": [],
+  "what": "Manages a New York State heritage area in Buffalo that showcases African American history, including the Michigan Street Baptist Church (founded 1836). It offers tours, festivals, cultural events and a walking map.",
+  "who": "Residents, students and visitors learning Buffalo's Black history",
+  "start": "Take a Saturday tour (10 a.m. to 2 p.m.) or call to book one by appointment.",
+  "phone": "716-322-1002",
+  "url": "https://michiganstreetbuffalo.org/",
+  "source": "https://michiganstreetbuffalo.org/about-us",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-bronx-african-american-history-project",
+  "name": "Bronx African American History Project (Fordham University)",
+  "place": "The Bronx, New York City, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An oral history project at Fordham University, founded in 2002 with the Bronx County Historical Society, with more than 300 interviews of people who lived or worked in the Bronx from the late 1930s on. Its oral histories and essays can be browsed online.",
+  "who": "Anyone researching Black life and family history in the Bronx",
+  "start": "Browse the Oral Histories section online.",
+  "phone": "",
+  "url": "https://research.library.fordham.edu/baahp",
+  "source": "https://research.library.fordham.edu/baahp",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-black-giving-collective-rochester",
+  "name": "Black Giving Collective (Rochester Area Community Foundation)",
+  "place": "Rochester, New York (eight-county region)",
+  "need": "fund",
+  "also": [],
+  "what": "A grant program of the Rochester Area Community Foundation that supports Black-led and Black-owned community initiatives addressing disparities facing the Black community. Typical grants run from $5,000 to $15,000.",
+  "who": "Nonprofits and fiscally sponsored groups in Genesee, Livingston, Monroe, Ontario, Orleans, Seneca, Wayne and Yates counties, with preference for Black leadership or majority-Black boards",
+  "start": "Watch the foundation's Grant Opportunities newsletter for the next letter-of-intent deadline (the 2026 one was July 31), then apply through the online grant portal.",
+  "phone": "585-271-4100",
+  "url": "https://www.racf.org/grant/black-giving-collective/",
+  "source": "https://www.racf.org/grant/black-giving-collective/",
+  "checked": "2026-11-30"
  }
 ]

@@ -226,5 +226,80 @@
   "url": "https://www.sicklecelltn.org/",
   "source": "https://www.sicklecelltn.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-urban-league-greater-chattanooga",
+  "name": "Urban League of Greater Chattanooga",
+  "place": "Chattanooga, Tennessee",
+  "need": "join",
+  "also": [
+   "business",
+   "work"
+  ],
+  "what": "Offers financial stability, career readiness and workforce services, youth leadership programs, and business coaching, mentorship and access to capital for minority-owned businesses through its Minority Business Hub.",
+  "who": "Chattanooga individuals and families, youth, and minority business owners",
+  "start": "Call the office, or sign up free for the Minority Business Hub on the site.",
+  "phone": "423-756-1762",
+  "url": "https://www.ulchatt.net/",
+  "source": "https://www.ulchatt.net/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-naacp-memphis-branch",
+  "name": "NAACP Memphis Branch",
+  "place": "Memphis, Tennessee",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "One of the oldest and largest NAACP branches, working on civil rights with committees, regular meetings, a Youth Council and the ACT-SO program.",
+  "who": "Memphis residents and youth",
+  "start": "Join through the branch's Join Us page or attend a meeting from its calendar.",
+  "phone": "901-521-1343",
+  "url": "https://www.naacpmemphis.org/",
+  "source": "https://www.naacpmemphis.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-stax-museum",
+  "name": "Stax Museum of American Soul Music",
+  "place": "Memphis, Tennessee (Soulsville)",
+  "need": "culture",
+  "also": [],
+  "what": "A museum of Stax Records and American soul music run by the Soulsville Foundation, which also runs the Stax Music Academy and Soulsville Charter School. It offers free field trips for Title 1 schools.",
+  "who": "Anyone; schools and groups",
+  "start": "Visit Tuesday to Sunday, 10 a.m. to 5 p.m.; children 6 and under get in free.",
+  "phone": "901-261-6338",
+  "url": "https://staxmuseum.org/",
+  "source": "https://staxmuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-national-museum-african-american-music",
+  "name": "National Museum of African American Music (NMAAM)",
+  "place": "Nashville, Tennessee",
+  "need": "culture",
+  "also": [],
+  "what": "A museum of African American music with galleries on blues, jazz and religious music. Gallery admission is free on the first Wednesday of each month, and Heartbeat Saturdays in the lobby are free.",
+  "who": "Anyone; families and students",
+  "start": "Go on a free first Wednesday or a Heartbeat Saturday, listed on the site.",
+  "phone": "",
+  "url": "https://www.nmaam.org/",
+  "source": "https://www.nmaam.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-withers-collection",
+  "name": "Withers Collection Museum and Gallery",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [],
+  "what": "Holds about 1.8 million photographs by Ernest C. Withers, best known for his civil rights coverage including the 1968 Memphis Sanitation Workers Strike, with a gallery on Beale Street and an online archive.",
+  "who": "Anyone; students and history researchers",
+  "start": "Visit the Beale Street gallery Tuesday to Sunday, or explore the online archive.",
+  "phone": "901-523-2344",
+  "url": "https://www.thewitherscollection.com/",
+  "source": "https://www.thewitherscollection.com/",
+  "checked": "2026-11-30"
  }
 ]

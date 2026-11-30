@@ -160,5 +160,81 @@
   "url": "https://www.nsu.edu/",
   "source": "https://www.nsu.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "va-maggie-walker-nhs",
+  "name": "Maggie L. Walker National Historic Site",
+  "place": "Richmond, Virginia",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service site preserving the Jackson Ward-area home of Maggie Lena Walker, the first African American woman to serve as a bank president, with house tours and special programs.",
+  "who": "Visitors, students and groups in the Richmond area",
+  "start": "Check the park's tour hours page, then visit 3215 E Broad Street or take the virtual tour online.",
+  "phone": "804-226-5040",
+  "url": "https://www.nps.gov/mawa/index.htm",
+  "source": "https://www.nps.gov/mawa/index.htm",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "va-jackson-ward-collective",
+  "name": "Jackson Ward Collective",
+  "place": "Richmond, Virginia",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "A hub that connects Black business owners and aspiring entrepreneurs in the Richmond region to each other, to one-on-one mentoring, expert Q&A sessions and funding and investment opportunities.",
+  "who": "Black entrepreneurs and people starting a business",
+  "start": "Membership is full right now; sign up on the site to be told when it reopens.",
+  "phone": "",
+  "url": "https://www.jacksonwardcollective.com/",
+  "source": "https://www.jacksonwardcollective.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "va-naacp-state-conference",
+  "name": "NAACP Virginia State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The state conference of the NAACP, with more than 100 branches, youth councils and college chapters, working on voting rights, racial justice and political power for communities of color.",
+  "who": "Virginians who want to join a local NAACP branch, including Richmond, Norfolk and Petersburg",
+  "start": "Use the Connect with a Branch, Youth Council or College Chapter page to find your local unit.",
+  "phone": "",
+  "url": "https://www.naacpva.org/",
+  "source": "https://www.naacpva.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "va-attucks-theatre",
+  "name": "Attucks Theatre",
+  "place": "Norfolk, Virginia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A 1919 theatre on Church Street designed by African American architect Harvey Johnson, once called the Apollo of the South, restored and reopened in 2004 and now a National Historic Landmark hosting shows and events.",
+  "who": "Hampton Roads residents looking for performances or an event space with Black history",
+  "start": "See the SevenVenues event listings for shows, or use its Book pages to ask about private events.",
+  "phone": "757-664-6464",
+  "url": "https://www.sevenvenues.com/venues/detail/attucks-theatre",
+  "source": "https://www.sevenvenues.com/venues/detail/attucks-theatre",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "va-fort-monroe",
+  "name": "Fort Monroe National Monument",
+  "place": "Fort Monroe, Hampton Roads, Virginia",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service site where the first enslaved Africans arrived in English North America in 1619 and where people escaping slavery sought freedom during the Civil War; it holds an annual commemoration of the First African Landing each August.",
+  "who": "Visitors and families learning African American history in Hampton Roads",
+  "start": "Plan a visit with the park's basic information and calendar pages, and look for the August First African Landing commemoration.",
+  "phone": "757-722-3678",
+  "url": "https://www.nps.gov/fomr/index.htm",
+  "source": "https://www.nps.gov/fomr/index.htm",
+  "checked": "2026-11-30"
  }
 ]

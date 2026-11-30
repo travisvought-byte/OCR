@@ -190,5 +190,68 @@
   "url": "https://www.talladega.edu/",
   "source": "https://www.talladega.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "al-urban-league-of-alabama",
+  "name": "Urban League of Alabama",
+  "place": "Birmingham, Alabama",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A Birmingham-based Urban League affiliate offering housing services, small business support, workforce training in healthcare, construction, IT and advanced manufacturing, community violence intervention, and community outreach that includes a mobile food pantry.",
+  "who": "Birmingham-area residents looking for housing help, job training or small business support",
+  "start": "Call the office or visit 505 20th Street North to ask which program fits.",
+  "phone": "205-326-0162",
+  "url": "https://www.ulalabama.org/",
+  "source": "https://www.ulalabama.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-africatown-heritage-house",
+  "name": "Africatown Heritage House (Clotilda: The Exhibition)",
+  "place": "Mobile, Alabama (Africatown)",
+  "need": "culture",
+  "also": [],
+  "what": "Houses Clotilda: The Exhibition, which tells the story of the 110 people who survived the Clotilda and the Africatown community they built, using panels, documents and pieces of the wreck on loan from the Alabama Historical Commission. The History Museum of Mobile curates and operates it.",
+  "who": "Anyone, including Clotilda descendants, families and school groups",
+  "start": "Open Tuesday through Saturday, 10am to 5pm, at 2465 Winbush St.; see the Tickets & Tour Information page on the site before you go.",
+  "phone": "251-206-5268",
+  "url": "https://clotilda.com/",
+  "source": "https://clotilda.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-birmingham-neighborhood-associations",
+  "name": "City of Birmingham Community Resource Services (Neighborhood Associations)",
+  "place": "Birmingham, Alabama",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "The city division that works with Birmingham's neighborhood associations, holding workshops for association officers and posting monthly neighborhood meeting schedules on its events calendar.",
+  "who": "Birmingham residents who want to join or lead their neighborhood association",
+  "start": "Call the division to find your neighborhood association and its monthly meeting time, since the schedules posted online may be out of date.",
+  "phone": "205-297-8192",
+  "url": "https://www.birminghamal.gov/community-development/community-resource-officers/events-calendar-crs/",
+  "source": "https://www.birminghamal.gov/community-development/community-resource-officers/events-calendar-crs/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "al-federation-rural-training-center",
+  "name": "Federation of Southern Cooperatives Rural Training & Research Center",
+  "place": "Sumter County, Alabama (near Epes, in the Black Belt)",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "what": "The Alabama center of the Federation of Southern Cooperatives/Land Assistance Fund, which supports cooperative development, land retention and advocacy for Black farmers, landowners and cooperatives. The Federation's CoopEcon gathering is held in Epes.",
+  "who": "Black farmers, landowners and cooperatives in Alabama",
+  "start": "Call the Alabama office to ask about land retention help, trainings and cooperative development.",
+  "phone": "205-652-9670",
+  "url": "https://www.federation.coop/",
+  "source": "https://www.federation.coop/",
+  "checked": "2026-11-30"
  }
 ]

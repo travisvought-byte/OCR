@@ -173,5 +173,80 @@
   "url": "https://www.tougaloo.edu/",
   "source": "https://www.tougaloo.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "ms-cooperation-jackson",
+  "name": "Cooperation Jackson",
+  "place": "Jackson, Mississippi",
+  "need": "organize",
+  "also": [
+   "own",
+   "aid"
+  ],
+  "what": "Works to build an economy in Jackson based on cooperatives and other worker-owned, democratically run businesses. Its projects include the Fannie Lou Hamer Community Land Trust, Freedom Farms Cooperative, a community production center and a Really Really Free Market at the Kuwasi Balagoon Center.",
+  "who": "Jackson residents who want to start or join a cooperative, or take part in community land and food projects",
+  "start": "Visit the Kuwasi Balagoon Center at 939 W. Capitol St. or call to ask about classes and cooperative work.",
+  "phone": "601-355-7224",
+  "url": "https://cooperationjackson.org/",
+  "source": "https://cooperationjackson.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ms-springboard-to-opportunities",
+  "name": "Springboard To Opportunities",
+  "place": "Jackson, Mississippi",
+  "need": "aid",
+  "also": [
+   "fund"
+  ],
+  "what": "Works with residents of federally subsidized housing in Jackson on their goals in school, work and life, through coaching, referrals and social connections. Its programs include guaranteed income (the Magnolia Mother's Trust), emergency cash disbursement and lending circles.",
+  "who": "Residents of federally subsidized housing in Jackson",
+  "start": "Call the office or check the resident portal on the site to learn which programs are open.",
+  "phone": "769-251-0924",
+  "url": "https://springboardto.org/",
+  "source": "https://springboardto.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ms-emmett-till-interpretive-center",
+  "name": "Emmett Till Interpretive Center",
+  "place": "Sumner, Mississippi (Delta)",
+  "need": "culture",
+  "also": [],
+  "what": "Preserves the story and sacred sites of Emmett Till and Mamie Till-Mobley through narrative, education and memorials, and is a partner of the Emmett Till and Mamie Till-Mobley National Monument. It offers tours, including of the Tallahatchie County Courthouse, and the Let the World See exhibit.",
+  "who": "Visitors, students and community groups in the Delta and beyond",
+  "start": "Book a tour online or call the center, and check the site for holiday closures.",
+  "phone": "662-339-3510",
+  "url": "https://www.emmett-till.org/",
+  "source": "https://www.emmett-till.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ms-smith-robertson-museum",
+  "name": "Smith Robertson Museum and Cultural Center",
+  "place": "Jackson, Mississippi (downtown)",
+  "need": "culture",
+  "also": [],
+  "what": "A city museum near the State Capitol that preserves and shares African American history and culture through exhibits, programs and educational experiences. Permanent exhibits include Field to Factory: The Afro-American Migration, 1915-1940, the Civil Rights Gallery, the Mississippi Black Doctors Gallery and Treasures of Africa.",
+  "who": "Jackson residents, families, students and visitors",
+  "start": "Read the City of Jackson's museum page and confirm hours with the city before you visit.",
+  "phone": "",
+  "url": "https://www.jacksonms.gov/smith-robertson-museum/",
+  "source": "https://www.jacksonms.gov/smith-robertson-museum/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ms-delta-blues-museum",
+  "name": "Delta Blues Museum",
+  "place": "Clarksdale, Mississippi (Delta)",
+  "need": "culture",
+  "also": [],
+  "what": "The state's oldest music museum, with exhibits, a collection and learning features on blues musicians such as Muddy Waters and Robert Johnson. It also runs educational programming and lists local music festivals and events.",
+  "who": "Visitors, students and music lovers in the Delta",
+  "start": "Visit Monday through Saturday, 10am to 5pm (last entry 4:30pm), at 1 Blues Alley Lane.",
+  "phone": "662-627-6820",
+  "url": "https://www.deltabluesmuseum.org/",
+  "source": "https://www.deltabluesmuseum.org/",
+  "checked": "2026-11-30"
  }
 ]

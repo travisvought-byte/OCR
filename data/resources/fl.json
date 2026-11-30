@@ -189,5 +189,103 @@
   "url": "https://commonsensechildbirth.org/",
   "source": "https://commonsensechildbirth.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-black-archives-lyric-theater",
+  "name": "The Black Archives History & Research Foundation of South Florida (Historic Lyric Theater)",
+  "place": "Miami, Florida (Overtown)",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "Stewards three historic properties in Historic Overtown, including the Historic Lyric Theater, and keeps physical and digital collections such as the Miami Times newspaper collection, with research services, group tours, exhibitions, events and space rentals.",
+  "who": "Residents, researchers, families and groups",
+  "start": "Check upcoming exhibits and Lyric Theater events on the site, or call about research services and tours.",
+  "phone": "786-708-4610",
+  "url": "https://www.bahlt.org/",
+  "source": "https://www.bahlt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-southern-birth-justice-network",
+  "name": "Southern Birth Justice Network",
+  "place": "Miami, Florida (Miami-Dade County)",
+  "need": "health",
+  "also": [],
+  "what": "A community-based nonprofit working to change how Black and marginalized communities experience pregnancy and birth. It runs a mobile midwife clinic in underserved Miami-Dade communities, trains community doulas, and is raising funds for a community birth and wellness center.",
+  "who": "Pregnant people and families in Miami-Dade, and people training as community birth workers",
+  "start": "Read about the Mobile Midwife Clinic and doula training on the site and use the contact page, or join the email list.",
+  "phone": "",
+  "url": "https://southernbirthjustice.org/",
+  "source": "https://southernbirthjustice.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-clara-white-mission",
+  "name": "Clara White Mission",
+  "place": "Jacksonville, Florida",
+  "need": "aid",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "A Jacksonville nonprofit working to prevent and reduce homelessness, with meals and food distribution, housing support for homeless veterans, free culinary arts job training, and community gardens.",
+  "who": "Adults experiencing homelessness, veterans and people seeking a second chance",
+  "start": "Call to attend an introduction session for the culinary training program.",
+  "phone": "904-354-4162",
+  "url": "https://www.clarawhitemission.org/",
+  "source": "https://www.clarawhitemission.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-cdc-of-tampa",
+  "name": "CDC of Tampa (Corporation to Develop Communities of Tampa)",
+  "place": "Tampa, Florida",
+  "need": "own",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A nonprofit community development corporation founded in 1992 that builds and rehabs homes and rentals, offers down payment help and homeownership counseling, and runs workforce and youth success centers.",
+  "who": "Tampa and Hillsborough County residents buying a home, looking for work or finishing school",
+  "start": "Look at available homes and down payment help on the site, or call the office.",
+  "phone": "813-231-4362",
+  "url": "https://www.cdcoftampa.org/",
+  "source": "https://www.cdcoftampa.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-woodson-museum",
+  "name": "The Woodson African American Museum of Florida",
+  "place": "St. Petersburg, Florida",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum of local, regional and national African American history and culture, with exhibits, a Legacy Garden with a Harriet Tubman sculpture, free community events, and indoor and garden space for events and meetings.",
+  "who": "St. Petersburg residents, families and visitors",
+  "start": "Visit Tuesday to Saturday, noon to 5 p.m., or ask about renting space for a meeting.",
+  "phone": "727-323-1104",
+  "url": "https://www.woodsonmuseum.org/",
+  "source": "https://www.woodsonmuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-urban-league-florida-suncoast",
+  "name": "Urban League of Florida Suncoast (formerly Pinellas County Urban League)",
+  "place": "St. Petersburg, Florida (Pinellas County)",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The Urban League affiliate for Pinellas County, founded in 1977 as the Pinellas County Urban League, with job training and placement, entrepreneurship, housing and community development, education and leadership, health, and disaster help.",
+  "who": "Pinellas County residents (expanding to Hillsborough County in 2027)",
+  "start": "Look at the programs on the site and check the events calendar.",
+  "phone": "",
+  "url": "https://www.ulfls.org/",
+  "source": "https://www.ulfls.org/",
+  "checked": "2026-11-30"
  }
 ]

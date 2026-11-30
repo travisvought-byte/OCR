@@ -293,5 +293,83 @@
   "url": "https://www.fvsu.edu/",
   "source": "https://www.fvsu.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "ga-westside-future-fund",
+  "name": "Westside Future Fund",
+  "place": "Atlanta, Georgia (Westside)",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A place-based nonprofit working to restore the historic Westside neighborhoods of Vine City, English Avenue, Ashview Heights, the Atlanta University Center and Just Us as mixed-income communities without displacing current residents. Its Home on the Westside program helps residents rent, buy or keep their homes, and it lists a property tax assistance program.",
+  "who": "Residents of Vine City, English Avenue, Ashview Heights, the Atlanta University Center area and Just Us",
+  "start": "Read the Home on the Westside and Property Tax Assistance pages on the site, then use the Contact page to ask about eligibility.",
+  "phone": "",
+  "url": "https://westsidefuturefund.org/",
+  "source": "https://westsidefuturefund.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ga-federation-southern-cooperatives",
+  "name": "Federation of Southern Cooperatives/Land Assistance Fund",
+  "place": "East Point (metro Atlanta) and Albany, Georgia",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "what": "Supports cooperative economic development, land retention and advocacy for Black farmers, landowners and cooperatives across the South, with education and technical assistance aimed at reversing Black land loss. Its administrative office is in East Point and it has a Georgia field office in Albany.",
+  "who": "Black farmers, landowners and cooperatives in Georgia and across the South",
+  "start": "Call the main office, or the Albany field office at 229-432-5799, to ask about land retention help, wills and estate planning clinics, or starting a cooperative.",
+  "phone": "404-765-0991",
+  "url": "https://www.federation.coop/",
+  "source": "https://www.federation.coop/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ga-pin-point-heritage-museum",
+  "name": "Pin Point Heritage Museum",
+  "place": "Savannah, Georgia (Pin Point)",
+  "need": "culture",
+  "also": [],
+  "what": "A museum in a former oyster and crab factory that presents Gullah Geechee culture in coastal Georgia and the story of Pin Point, a community founded in the 1890s by formerly enslaved African Americans and their descendants. Exhibits and guided tours cover religion, language, food and residents' stories.",
+  "who": "Anyone interested in Gullah Geechee history, including families and school groups",
+  "start": "Visit Thursday through Saturday, 9am to 4pm; guided tours run at 10am, noon and 2pm. Adult admission is $15 and children 3 to 12 are $7.",
+  "phone": "912-355-0064",
+  "url": "https://www.chsgeorgia.org/pin-point-heritage-museum",
+  "source": "https://www.chsgeorgia.org/pin-point-heritage-museum",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ga-community-movement-builders",
+  "name": "Community Movement Builders",
+  "place": "Atlanta and East Point, Georgia",
+  "need": "organize",
+  "also": [
+   "aid"
+  ],
+  "what": "A Black member-based collective of residents and activists that organizes to build power in Black working-class and poor communities, formed in response to gentrification, displacement and over-policing. Its campaigns cover anti-gentrification, ending police violence and food sustainability, and it runs cooperative businesses.",
+  "who": "Black working-class residents in metro Atlanta who want to organize in their neighborhoods",
+  "start": "Use the Join page on the site to become a member of the Atlanta chapter.",
+  "phone": "",
+  "url": "https://communitymovementbuilders.org/",
+  "source": "https://communitymovementbuilders.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ga-atlanta-npu",
+  "name": "Atlanta Neighborhood Planning Units (NPUs)",
+  "place": "Atlanta, Georgia (citywide, including the Westside and Southwest Atlanta)",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "Atlanta's 25 Neighborhood Planning Units are citizen advisory councils that make recommendations to the Mayor and City Council on zoning, land use and other planning issues. Each NPU meets monthly, and membership is open to residents 18 and older and to organizations and businesses in the NPU.",
+  "who": "Atlanta residents who want a say in zoning and development in their neighborhood",
+  "start": "Find your NPU on the city's list of neighborhoods, then check the Agendas page for the next monthly meeting.",
+  "phone": "",
+  "url": "https://citycouncil.atlantaga.gov/other/npu-by-neighborhood/neighborhood-planning-unit",
+  "source": "https://citycouncil.atlantaga.gov/other/npu-by-neighborhood/neighborhood-planning-unit",
+  "checked": "2026-11-30"
  }
 ]

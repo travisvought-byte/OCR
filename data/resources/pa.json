@@ -243,5 +243,98 @@
   "url": "https://www.sicklecelldisorder.com/",
   "source": "https://www.sicklecelldisorder.com/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "pa-johnson-house-historic-site",
+  "name": "Johnson House Historic Site",
+  "place": "Philadelphia, Pennsylvania (Germantown)",
+  "need": "culture",
+  "also": [],
+  "what": "A historic house museum and Underground Railroad station in Germantown that honors the Johnson family, Quaker abolitionists and enslaved Africans who escaped, with preservation, education and advocacy work and visits for students and the public.",
+  "who": "Students, families and visitors",
+  "start": "Check the site for visiting times and student programs.",
+  "phone": "",
+  "url": "https://www.johnsonhouse.org/",
+  "source": "https://www.johnsonhouse.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-village-of-arts-and-humanities",
+  "name": "The Village of Arts and Humanities",
+  "place": "Philadelphia, Pennsylvania (Fairhill-Hartranft, North Philadelphia)",
+  "need": "gather",
+  "also": [
+   "culture",
+   "organize"
+  ],
+  "what": "Runs a 4.5-acre creative campus of art parks, gardens and buildings, with youth leadership programs, the People's Paper Co-op, a Civic Power Studio and community safety work in Fairhill-Hartranft.",
+  "who": "Fairhill-Hartranft residents and youth",
+  "start": "Call the office weekdays 10 a.m. to 5 p.m. to learn about youth programs and campus events.",
+  "phone": "215-225-7830",
+  "url": "https://www.villagearts.org/",
+  "source": "https://www.villagearts.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-nicetown-cdc",
+  "name": "Nicetown Community Development Corporation",
+  "place": "Philadelphia, Pennsylvania (Nicetown, North Philadelphia)",
+  "need": "organize",
+  "also": [
+   "housing"
+  ],
+  "what": "A community development corporation working on public safety, job training, affordable housing, commercial corridor revitalization, arts and culture and land care in Nicetown, and host of the annual Give Back Festival.",
+  "who": "Nicetown residents and neighbors",
+  "start": "Call the office, or come to the Give Back Festival in August.",
+  "phone": "215-324-9772",
+  "url": "https://www.nicetowncdc.org/",
+  "source": "https://www.nicetowncdc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-operation-better-block",
+  "name": "Operation Better Block",
+  "place": "Pittsburgh, Pennsylvania (Homewood)",
+  "need": "organize",
+  "also": [
+   "housing"
+  ],
+  "what": "Works to strategize, organize and mobilize Homewood block by block, with resident-based cluster planning for land use, real estate development in the business core, a homeownership program, a youth Junior Green Corps and Bridge to Benefits help.",
+  "who": "Homewood residents",
+  "start": "Call the office to join cluster planning or ask about the homeownership program.",
+  "phone": "412-731-1908",
+  "url": "https://operationbetterblock.com/",
+  "source": "https://operationbetterblock.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-black-political-empowerment-project",
+  "name": "Black Political Empowerment Project (B-PEP)",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "lead",
+  "also": [],
+  "what": "A civic group that urges African Americans to vote in every election, runs civic engagement work and candidate forums, and convenes the Corporate Equity and Inclusion Roundtable.",
+  "who": "Black voters and community members in the Pittsburgh area",
+  "start": "Check the site's civic engagement page for upcoming forums and planning council membership.",
+  "phone": "",
+  "url": "https://www.b-pep.org/",
+  "source": "https://www.b-pep.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-homewood-childrens-village",
+  "name": "Homewood Children's Village",
+  "place": "Pittsburgh, Pennsylvania (Homewood)",
+  "need": "school",
+  "also": [
+   "organize"
+  ],
+  "what": "Supports Homewood children, parents and the wider community together through youth, family and community programs, in partnership with Pittsburgh Public Schools, and offers scholarship opportunities.",
+  "who": "Homewood children, youth and families",
+  "start": "Call or visit 801 N. Homewood Ave. to ask about youth and family programs.",
+  "phone": "412-727-7605",
+  "url": "https://hcvpgh.org/",
+  "source": "https://hcvpgh.org/",
+  "checked": "2026-11-30"
  }
 ]

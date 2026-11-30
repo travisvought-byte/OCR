@@ -243,5 +243,135 @@
   "url": "https://communitycare.sistaafya.com/",
   "source": "https://communitycare.sistaafya.com/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "il-blacks-in-green",
+  "name": "Blacks in Green (BIG)",
+  "place": "Chicago, Illinois (West Woodlawn)",
+  "need": "own",
+  "also": [
+   "organize",
+   "culture"
+  ],
+  "what": "A nonprofit working to close the racial health and wealth gap through the green economy, using its Sustainable Square Mile approach in West Woodlawn to grow neighbor ownership of land, property and businesses. It also runs the Till House Museum and the Great Migration Guest House.",
+  "who": "West Woodlawn residents and neighbors on Chicago's South Side",
+  "start": "Read about the Sustainable Square Mile on the site and reach out through its contact page.",
+  "phone": "",
+  "url": "https://blacksingreen.org/",
+  "source": "https://blacksingreen.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-austin-coming-together",
+  "name": "Austin Coming Together",
+  "place": "Chicago, Illinois (Austin, West Side)",
+  "need": "organize",
+  "also": [
+   "own",
+   "aid"
+  ],
+  "what": "Provides backbone support for a network of more than 50 nonprofit, faith-based, public and private groups working on early learning, living-wage careers, safe neighborhoods and housing in Austin, with initiatives that include the Austin Community Land Trust and the Austin Community Food Co-op.",
+  "who": "Austin residents and the groups that serve them",
+  "start": "Call the office weekdays 9 to 5 or join a Hub 101 virtual info session; food pantry and food box times are posted on the site.",
+  "phone": "773-417-8601",
+  "url": "https://austincomingtogether.org/",
+  "source": "https://austincomingtogether.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-teamwork-englewood",
+  "name": "Teamwork Englewood",
+  "place": "Chicago, Illinois (Englewood, South Side)",
+  "need": "organize",
+  "also": [
+   "work",
+   "legal"
+  ],
+  "what": "Brings Englewood residents, youth, schools, churches and leaders together on the Englewood Quality of Life plan through taskforces on education, health, housing, jobs and public safety, and runs re-entry, parent mentor, Safe Passage and know-your-rights legal clinic programs.",
+  "who": "Englewood residents, including returning citizens and parents",
+  "start": "Come to an Englewood Quality of Life Initiative quarterly meeting or call the office.",
+  "phone": "773-488-6600",
+  "url": "https://www.teamworkenglewood.org/",
+  "source": "https://www.teamworkenglewood.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-rebuild-foundation",
+  "name": "Rebuild Foundation (Stony Island Arts Bank)",
+  "place": "Chicago, Illinois (South Side)",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A platform for art, cultural development and neighborhood transformation that runs the Stony Island Arts Bank and The Land School and offers free public programs, classes, residencies, grants and access to its collections.",
+  "who": "South Side residents, artists and visitors",
+  "start": "Check the site for free public programs and exhibitions at the Stony Island Arts Bank.",
+  "phone": "",
+  "url": "https://www.rebuild-foundation.org/",
+  "source": "https://www.rebuild-foundation.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-north-lawndale-employment-network",
+  "name": "North Lawndale Employment Network (NLEN)",
+  "place": "Chicago, Illinois (North Lawndale, West Side)",
+  "need": "work",
+  "also": [],
+  "what": "Job training and placement for North Lawndale, including U-Turn Permitted for returning citizens and people facing barriers to work, Craft Your Path for ages 18 to 24, logistics training, transitional jobs at its Sweet Beginnings honey business, and a Financial Opportunity Center.",
+  "who": "North Lawndale residents, returning citizens and young adults 18 to 24 looking for work",
+  "start": "Attend an info session, held Tuesdays at 10 a.m. and Thursdays at 1 p.m.",
+  "phone": "773-638-1825",
+  "url": "https://www.nlen.org/",
+  "source": "https://www.nlen.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-tri-county-urban-league",
+  "name": "Tri-County Urban League",
+  "place": "Peoria, Illinois",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Peoria's Urban League, established in 1965, offers workforce development, a workforce closet and job board, education and youth services from pre-K up, a Parent-Child Education Center, counseling and a food pantry.",
+  "who": "Peoria-area residents looking for work, education, family support or food",
+  "start": "Call the office or visit at 317 S. MacArthur Hwy.",
+  "phone": "309-673-7474",
+  "url": "https://www.tcpul.com/",
+  "source": "https://www.tcpul.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-ethnic-heritage-museum",
+  "name": "Ethnic Heritage Museum",
+  "place": "Rockford, Illinois",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum with six ethnic heritage galleries, including an African American Gallery, offering guided tours on Sundays plus private tours, workshops and room rentals by arrangement.",
+  "who": "Rockford residents, schools and visitors",
+  "start": "Visit for guided tours Sundays 2 to 4 p.m., or call to arrange a group tour, workshop or room rental.",
+  "phone": "815-962-7402",
+  "url": "https://www.ethnicheritagemuseum.org/",
+  "source": "https://www.ethnicheritagemuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "il-lessie-bates-davis-neighborhood-house",
+  "name": "Lessie Bates Davis Neighborhood House",
+  "place": "East St. Louis, Illinois",
+  "need": "gather",
+  "also": [
+   "aid"
+  ],
+  "what": "A United Methodist community center that offers day care, Pre-K and Head Start, youth recreation, education and cultural arts, family support, a food pantry and emergency services, and senior services including Meals on Wheels.",
+  "who": "East St. Louis residents of all ages and families working to move out of poverty",
+  "start": "Read the program list on the site and visit the center at 13th and Winstanley.",
+  "phone": "",
+  "url": "https://lessiebatesdavis.org/",
+  "source": "https://lessiebatesdavis.org/about-us/",
+  "checked": "2026-11-30"
  }
 ]
