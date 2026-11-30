@@ -269,7 +269,7 @@ def grant_block(up, where=None):
     lead = (f'Most groups in {E(where)} lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.'
             if where else 'Most small groups lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.')
     return (f'<section class="panel" aria-labelledby="grant-h"><h2 id="grant-h">{icon("coins", up, "ico hico")}Before you apply for a grant</h2>'
-            f'<p>{lead} The free grant guide by Afromaps co-founder Travis Vought walks through it, Ohio first:</p>'
+            f'<p>{lead} A free grant guide walks through it, Ohio first:</p>'
             f'<ul class="plain">{items}</ul></section>')
 
 
@@ -415,7 +415,7 @@ def structured_data(path, title, description, canonical):
     if path == 'index.html':
         data = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': site_id, 'name': SITE['name'],
                 'url': SITE['base_url'], 'description': SITE['description'], 'inLanguage': 'en',
-                'founder': [{'@type': 'Person', 'name': f['name'], 'url': f['url']} for f in SITE['founders']]}
+                'founder': [dict({'@type': 'Person', 'name': f['name']}, **({'url': f['url']} if f.get('url') else {})) for f in SITE['founders']]}
     else:
         data = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'url': canonical,
                 'description': description, 'inLanguage': 'en',
@@ -424,8 +424,12 @@ def structured_data(path, title, description, canonical):
     return f'<script type="application/ld+json">{text}</script>'
 
 
-PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them. '
-          'Co-founder Travis Vought takes no money from Afromaps.')
+def person(f):
+    """A founder's name, linked only when a link is given."""
+    return f'<a href="{E(f["url"])}">{E(f["name"])}</a>' if f.get('url') else E(f['name'])
+
+
+PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them.')
 
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
        ('states.html', 'States'), ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
@@ -437,7 +441,7 @@ def page(path, title, description, body, noindex=False):
     canonical = SITE['base_url'] + ('' if path == 'index.html' else path)
     nav = ''.join(f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == path else ""}>{E(label)}</a></li>'
                   for href, label in NAV)
-    founders = ' and '.join(f'<a href="{E(f["url"])}">{E(f["name"])}</a> ({E(f["role"].lower())})' for f in SITE['founders'])
+    founders = ' and '.join(person(f) for f in SITE['founders'])
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title>
@@ -456,7 +460,7 @@ def page(path, title, description, body, noindex=False):
 <main id="main">
 {body}
 </main>
-<footer><p><strong>{E(SITE['name'])}</strong>: {E(SITE['tagline'])} Founded by {founders}. <a href="{up}add.html">Add a listing or send a fix</a> · <a href="{up}about.html">About and sources</a></p>
+<footer><p><strong>{E(SITE['name'])}</strong>: {E(SITE['tagline'])} Co-founded by {founders}. <a href="{up}add.html">Add a listing or send a fix</a> · <a href="{up}about.html">About and sources</a></p>
 <p class="related">More free guides: {RELATED}</p>
 <p>Every listing comes from the organization's own site or a government page, with the date it was checked. Afromaps is not legal, tax or medical advice and does not decide who qualifies for anything. Organizations can ask to have a listing corrected or removed.</p></footer>
 </body></html>
@@ -1025,7 +1029,7 @@ def build_add():
 
 def build_about():
     founders = ''.join(
-        f'<li><strong><a href="{E(f["url"])}">{E(f["name"])}</a></strong>, {E(f["role"].lower())}, {E(f["about"])}</li>'
+        f'<li><strong>{person(f)}</strong>, {E(f["role"].lower())}' + (f', {E(f["about"])}' if f.get('about') else '') + '</li>'
         for f in SITE['founders'])
     counts = ''.join(f'<li>{icon(n["icon"])}{E(n["label"])}: {len(records(n["key"], "OH"))} Ohio, {len(records(n["key"], "US"))} national</li>' for n in NEEDS)
     guides = ''.join(f'<li><a href="{url}">{E(name)}</a>: {E(who)}</li>' for name, url, who in GUIDES.values())

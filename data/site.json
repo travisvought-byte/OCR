@@ -8,17 +8,15 @@
  "counter": "https://vhg-guide.goatcounter.com/count",
  "founders": [
   {
-   "name": "Travis Vought",
-   "role": "Founder",
-   "url": "https://travisvought.com/",
-   "about": "builds free resource guides, including the Veteran Resource Guide and Nina's Map."
-  },
-  {
    "name": "Gerald Moore Jr.",
    "role": "Co-founder",
    "url": "https://ohioweed.org/ocr",
    "about": "hosts Ohio Cannabis Report, which covers Ohio cannabis news, politics and policy, and is president of Green Environmental Outreach (GEO), a nonprofit in Springfield, Ohio.",
    "source": "https://ohioweed.org/ocr"
+  },
+  {
+   "name": "Travis Vought",
+   "role": "Co-founder"
   }
  ],
  "featured_request": "https://travisvought.com/grants/featured.html",

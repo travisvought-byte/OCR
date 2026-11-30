@@ -2,7 +2,7 @@
 
 A free guide for Black communities, live at https://afromaps.org/. It leads with the tools neighbors use to build community together (starting and running a group, owning land and buildings, funding the work, places to meet, mutual aid, leadership and civic power, organizations to join, culture and history), then the help people need along the way (legal aid and record sealing, health, housing, Black-owned business, school and HBCUs, jobs, cannabis law, veterans). Ohio, U.S. and international resources.
 
-Founded by Travis Vought and Gerald Moore Jr.
+Co-founded by Gerald Moore Jr. and Travis Vought.
 
 ## How it works
 
