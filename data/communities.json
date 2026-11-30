@@ -713,6 +713,42 @@
    "host": null,
    "why": "Bluffton University house-history class (2023) studied South Lima, around Kibby Corners and South Main, as one of Lima's historic neighborhoods. Black residents make up about 26 percent of Lima's population today.",
    "why_source": "https://www.bluffton.edu/news/-2022-23/022423perrybclass.aspx"
+  },
+  {
+   "slug": "woodmere",
+   "name": "Woodmere",
+   "city": "cleveland",
+   "kind": "village",
+   "match": [
+    "Woodmere"
+   ],
+   "host": null,
+   "why": "2020 Census (PL 94-171), Cuyahoga County subdivisions table, Cleveland State University NODIS: 384 of 641 residents Black or African American alone (about 59.9%)",
+   "why_source": "https://cepa.csuohio.edu/sites/default/files/PopulationByRaceAndHispanicAncestry_CuyahogaCountySubdivisions2020.pdf"
+  },
+  {
+   "slug": "cleveland-heights",
+   "name": "Cleveland Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Cleveland Heights"
+   ],
+   "host": null,
+   "why": "2020 Census (PL 94-171), Cuyahoga County subdivisions table, Cleveland State University NODIS: 18,713 of 45,312 residents Black or African American alone (about 41.3%)",
+   "why_source": "https://cepa.csuohio.edu/sites/default/files/PopulationByRaceAndHispanicAncestry_CuyahogaCountySubdivisions2020.pdf"
+  },
+  {
+   "slug": "shaker-heights",
+   "name": "Shaker Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Shaker Heights"
+   ],
+   "host": null,
+   "why": "2020 Census (PL 94-171), Cuyahoga County subdivisions table, Cleveland State University NODIS: 9,996 of 29,439 residents Black or African American alone (about 34.0%)",
+   "why_source": "https://cepa.csuohio.edu/sites/default/files/PopulationByRaceAndHispanicAncestry_CuyahogaCountySubdivisions2020.pdf"
   }
  ]
 }
