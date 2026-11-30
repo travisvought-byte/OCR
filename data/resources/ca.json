@@ -1,0 +1,256 @@
+[
+ {
+  "id": "ca-black-cultural-zone",
+  "name": "Black Cultural Zone",
+  "place": "East Oakland, California",
+  "need": "gather",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A community development effort in East Oakland that centers Black arts, culture and economics, made up of a collaborative of more than 90 partners and a nonprofit developer. It runs Liberation Park, a lot used for community events and the Akoma Outdoor Market, plus a paid Community Stewards program, business navigation help and affordable housing projects aimed at community ownership.",
+  "who": "Current and legacy East Oakland residents, local businesses and artists",
+  "start": "Look at the events and Get Involved pages, or come to a market or community event at Liberation Park.",
+  "phone": "",
+  "url": "https://www.blackculturalzone.org/",
+  "source": "https://www.blackculturalzone.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-oakland-community-land-trust",
+  "name": "Oakland Community Land Trust (OakCLT)",
+  "place": "Oakland, California",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A community land trust offering resident-controlled housing on community-owned land, to keep homes affordable for low-income Oaklanders and keep culture and community in place. The site lists housing opportunities and has a section for people facing displacement.",
+  "who": "Low-income Oakland residents looking for affordable homes or facing displacement",
+  "start": "Read the Housing Opportunities and Facing Displacement? pages on the site.",
+  "phone": "",
+  "url": "https://oakclt.org/",
+  "source": "https://oakclt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-african-american-museum-library-oakland",
+  "name": "African American Museum and Library at Oakland (AAMLO)",
+  "place": "Oakland, California",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An Oakland Public Library location devoted to the history and culture of African Americans in California and the West. It has museum exhibits, a reference library and more than 160 archival collections on Northern California and Bay Area Black families, churches and organizations, plus events such as author talks, a kids' club and a Kwanzaa gathering.",
+  "who": "Anyone, including researchers tracing Bay Area Black families and organizations",
+  "start": "Visit at 659 14th Street (Mon to Thu and Sat 10 a.m. to 5:30 p.m., Fri noon to 5:30 p.m.); reference materials are for use in the library.",
+  "phone": "510-637-0200",
+  "url": "https://oaklandlibrary.org/aamlo/",
+  "source": "https://oaklandlibrary.org/aamlo/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-community-coalition",
+  "name": "Community Coalition (CoCo)",
+  "place": "South Los Angeles, California",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "A South Los Angeles organization working for racial and economic justice through community organizing, youth organizing and civic engagement. It runs a Center for Community Organizing with fellows and campaigns on education equity, neighborhood safety and land.",
+  "who": "South Los Angeles residents and youth",
+  "start": "Sign up for the newsletter or come to a community meeting or event listed on the site.",
+  "phone": "323-750-9087",
+  "url": "https://cocosouthla.org/",
+  "source": "https://cocosouthla.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-los-angeles-urban-league",
+  "name": "Los Angeles Urban League",
+  "place": "Los Angeles, California",
+  "need": "join",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "Works on economic empowerment, education, workforce development and advocacy for African Americans and others in underserved Los Angeles communities. Programs include the Construction Career Academy, medical assistant training, Women in the Trades, Backstage Careers, a youth entrepreneurship camp and small business capital programs.",
+  "who": "African Americans and others in underserved Los Angeles communities",
+  "start": "Look at the workforce and entrepreneurship programs on the site and use its contact page to ask about joining one.",
+  "phone": "",
+  "url": "https://www.laul.org/",
+  "source": "https://www.laul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-brotherhood-crusade",
+  "name": "Brotherhood Crusade",
+  "place": "South Los Angeles, California",
+  "need": "aid",
+  "also": [
+   "work"
+  ],
+  "what": "A grassroots South Los Angeles organization meeting the unmet needs of low-income and underserved people. It runs youth mentoring, sports and STEM programs, vocational and computer training, financial education, holiday food giveaways and a homeless feed, and says its programs are open to everyone.",
+  "who": "Low-income and underserved South Los Angeles residents, especially youth",
+  "start": "Call or visit the office at 200 E. Slauson Ave. to ask about youth programs, training or holiday giveaways.",
+  "phone": "323-846-1649",
+  "url": "https://www.brotherhoodcrusade.org/",
+  "source": "https://www.brotherhoodcrusade.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-california-african-american-museum",
+  "name": "California African American Museum (CAAM)",
+  "place": "Los Angeles, California",
+  "need": "culture",
+  "also": [],
+  "what": "The California African American Museum. Admission is free and no reservation is needed.",
+  "who": "Anyone",
+  "start": "Check the Visit page before you go; large bags are not allowed.",
+  "phone": "",
+  "url": "https://caamuseum.org/",
+  "source": "https://caamuseum.org/visit",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-black-women-for-wellness",
+  "name": "Black Women for Wellness",
+  "place": "Los Angeles, California",
+  "need": "health",
+  "also": [
+   "lead"
+  ],
+  "what": "Works on the health and well-being of Black women and girls through health education, empowerment and advocacy. Programs cover maternal, infant and reproductive health, exercise and diabetes prevention, environmental justice, and voter education and outreach for Black women.",
+  "who": "Black women and girls",
+  "start": "Sign up for the newsletter and look at the program pages and events on the site.",
+  "phone": "",
+  "url": "https://www.bwwla.org/",
+  "source": "https://www.bwwla.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-greater-sacramento-urban-league",
+  "name": "Greater Sacramento Urban League",
+  "place": "Sacramento, California",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Works to empower Black and other historically marginalized people in the Sacramento region. It offers employment services, housing counseling and homebuyer education, tutoring, the Black Child Legacy Campaign, and health, wealth-building and civic engagement programs.",
+  "who": "Black and historically marginalized residents, youth and families in Greater Sacramento",
+  "start": "Call or visit the Empowerment Center at 3725 Marysville Blvd., weekdays 8:30 a.m. to 5 p.m.",
+  "phone": "916-286-8600",
+  "url": "https://www.gsul.org/",
+  "source": "https://www.gsul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-urban-league-san-diego-county",
+  "name": "Urban League of San Diego County",
+  "place": "San Diego, California",
+  "need": "join",
+  "also": [
+   "housing",
+   "school"
+  ],
+  "what": "Founded in 1953 to assist African Americans and other underserved people in San Diego County. It offers youth and education programs such as Project Ready and mentoring, housing and homebuyer counseling from HUD-certified counselors, a housing financial assistance program, and small business development.",
+  "who": "African Americans and other underserved residents of San Diego County",
+  "start": "Call the University Avenue office to ask about housing counseling, homebuyer classes or youth programs.",
+  "phone": "619-266-6237",
+  "url": "https://www.sdul.org/",
+  "source": "https://www.sdul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-worldbeat-cultural-center",
+  "name": "WorldBeat Cultural Center",
+  "place": "San Diego, California",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A nonprofit arts center in Balboa Park that promotes and celebrates African Diaspora and Indigenous cultures. It offers events, classes, summer camp, exhibitions, a radio station and the Healing Peace Garden, and holds yearly Kwanzaa and Martin Luther King Jr. Day celebrations.",
+  "who": "Families and anyone interested in African Diaspora and Indigenous cultures",
+  "start": "Check the events calendar on the site for celebrations and classes.",
+  "phone": "619-230-1190",
+  "url": "https://www.worldbeatcenter.org/",
+  "source": "https://www.worldbeatcenter.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-naacp-california-hawaii",
+  "name": "NAACP California-Hawaii State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP's state conference for California and Hawaii, working on civil rights, voting rights and ending structural racism through 57 local branches. It publishes bill positions and state resolutions and has a youth and college division.",
+  "who": "Anyone who wants to join a local NAACP branch in California",
+  "start": "Find your local branch on the Branch Roster page and join through the NAACP membership link.",
+  "phone": "",
+  "url": "https://cahinaacp.org/",
+  "source": "https://cahinaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-california-black-chamber-of-commerce",
+  "name": "California Black Chamber of Commerce",
+  "place": "Statewide",
+  "need": "business",
+  "also": [],
+  "what": "A statewide nonprofit business organization representing small and emerging Black businesses, affiliates and local chambers of commerce in California. It offers membership, a member business directory, a yearly business summit and resources such as a financial literacy group.",
+  "who": "Black-owned small and emerging businesses in California",
+  "start": "Read the member benefits on the site, or search the Find a Member directory.",
+  "phone": "916-467-8878",
+  "url": "https://www.calbcc.org/",
+  "source": "https://www.calbcc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-sickle-cell-disease-foundation",
+  "name": "Sickle Cell Disease Foundation",
+  "place": "Ontario, California",
+  "need": "health",
+  "also": [],
+  "what": "A nonprofit supporting people with sickle cell disease and their families since 1957. It offers BabySteps for children up to age 6 and their parents, Camp Crescent Moon for ages 7 to 14, adult support groups, counseling and community health worker support, and works to make sickle cell care a statewide priority.",
+  "who": "People with sickle cell disease and their families in California",
+  "start": "Call the toll-free line to ask about support groups, counseling or camp.",
+  "phone": "877-288-2873",
+  "url": "https://www.scdfc.org/",
+  "source": "https://www.scdfc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-prop-64-cannabis-record-relief",
+  "name": "Proposition 64 marijuana conviction relief (California Courts)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Prop 64 lets people with eligible past marijuana convictions have them resentenced, dismissed and sealed, or reduced to a misdemeanor or infraction. The state Department of Justice reviews records for possibly eligible convictions, and people can also petition the court that convicted them.",
+  "who": "People with past California marijuana convictions, including juvenile cases",
+  "start": "File form CR-400 with proof of service (CR-401) at the court that entered the conviction, or use the courts' Self-Help site to find local help.",
+  "phone": "",
+  "url": "https://courts.ca.gov/programs-initiatives/criminal-justice-services/proposition-64-adult-use-marijuana-act",
+  "source": "https://courts.ca.gov/programs-initiatives/criminal-justice-services/proposition-64-adult-use-marijuana-act",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-cannabis-equity-programs",
+  "name": "Cannabis equity programs (Department of Cannabis Control)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "business"
+  ],
+  "what": "The state Department of Cannabis Control offers licensing help and equity fee relief, including fee deferrals, to cannabis business owners harmed by cannabis criminalization. The page also lists local equity programs, including in Los Angeles, Oakland, Sacramento, San Diego and San Francisco.",
+  "who": "Cannabis business owners and applicants harmed by cannabis criminalization",
+  "start": "Read the equity fee relief page, or contact the city or county equity program listed on the page.",
+  "phone": "844-612-2322",
+  "url": "https://www.cannabis.ca.gov/resources/equity/state-and-local-equity-programs/",
+  "source": "https://www.cannabis.ca.gov/resources/equity/state-and-local-equity-programs/",
+  "checked": "2026-11-30"
+ }
+]

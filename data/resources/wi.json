@@ -1,0 +1,179 @@
+[
+ {
+  "id": "wi-americas-black-holocaust-museum",
+  "name": "America's Black Holocaust Museum",
+  "place": "Milwaukee, Wisconsin",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum that builds public awareness of the harmful legacies of slavery and Jim Crow in America and works toward racial repair, reconciliation and healing. It offers guided tours, a book club, online galleries, and a community room that groups can rent.",
+  "who": "Visitors, school classes and community groups",
+  "start": "Visit at 401 W. North Ave. (Tuesday to Saturday; closed Sunday and Monday) or book a guided tour for a group of 10 or more.",
+  "phone": "414-209-3640",
+  "url": "https://abhmuseum.org/",
+  "source": "https://abhmuseum.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-walnut-way-conservation-corp",
+  "name": "Walnut Way Conservation Corp",
+  "place": "Milwaukee, Wisconsin",
+  "need": "organize",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "A resident-driven nonprofit in Milwaukee's Lindsay Heights neighborhood working on wellness, work and wealth. It runs the Wellness Commons, senior and emergency home repair, green jobs and landscaping work, small business support, affordable homeownership from foreclosed homes, digital literacy classes and meeting space rental.",
+  "who": "Lindsay Heights residents and neighbors",
+  "start": "Call or look at the services and events on the site, such as home repair or space rental.",
+  "phone": "414-264-2326",
+  "url": "https://www.walnutway.org/",
+  "source": "https://www.walnutway.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-milwaukee-community-land-trust",
+  "name": "Milwaukee Community Land Trust",
+  "place": "Milwaukee, Wisconsin",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Sells homes below market price to low- and moderate-income residents. Owners own the house and lease the land, and resale prices stay limited so homes remain affordable; it also offers homebuyer education, financial coaching, mortgage help and resale support.",
+  "who": "Low- and moderate-income Milwaukee residents buying a home",
+  "start": "Read the How to Buy page on the site, then apply online.",
+  "phone": "",
+  "url": "https://www.milwaukeeclt.org/",
+  "source": "https://www.milwaukeeclt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-milwaukee-urban-league",
+  "name": "Milwaukee Urban League (Greater Milwaukee Urban League)",
+  "place": "Milwaukee, Wisconsin",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Serves individuals and families in Milwaukee and surrounding areas with job skills and mentoring programs, youth career pathways and summits, entrepreneurship and civic engagement, and advocacy on health, homeownership and voter education.",
+  "who": "Milwaukee-area job seekers, families, and youth ages 14 to 24",
+  "start": "Call or visit the office at 435 W. North Ave. to ask about job skills or youth programs.",
+  "phone": "414-374-5850",
+  "url": "https://www.tmul.org/",
+  "source": "https://www.tmul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-urban-league-greater-madison",
+  "name": "Urban League of Greater Madison",
+  "place": "Madison, Wisconsin",
+  "need": "join",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "Works to educate, employ and empower African Americans and others in the Madison area. It offers job training and job leads, a Home Ownership Program, the Black Business Hub for Black and BIPOC entrepreneurs, youth tutoring and career programs, and voter engagement.",
+  "who": "African Americans and others in the Madison area, including job seekers, families, youth and entrepreneurs",
+  "start": "Call or visit the Center for Workforce & Economic Development at 2222 S. Park St.",
+  "phone": "608-729-1200",
+  "url": "https://www.ulgm.org/",
+  "source": "https://www.ulgm.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-center-for-black-excellence-and-culture",
+  "name": "The Center for Black Excellence and Culture",
+  "place": "Madison, Wisconsin",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A center at 671 W. Badger Rd. with performance and event spaces, meeting and community rooms, maker spaces, an innovation center, a senior center and a women's center. Spaces can be rented for celebrations, cultural events and performances, and it runs workshops and programs.",
+  "who": "Madison's Black community and groups looking for event or meeting space",
+  "start": "Request a space through the site, or sign up for the newsletter to hear about programs.",
+  "phone": "",
+  "url": "https://www.theblackcenter.org/",
+  "source": "https://www.theblackcenter.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-leaders-igniting-transformation",
+  "name": "Leaders Igniting Transformation (LIT)",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "Builds political power for young people of color in Wisconsin through issue organizing, year-round leadership training, and voter registration and education. It builds chapters in Milwaukee Public Schools and on college campuses across the state.",
+  "who": "Black and Brown youth and young people of color",
+  "start": "Use the Join Us page on the site or sign up for the newsletter.",
+  "phone": "",
+  "url": "https://www.litwi.org/",
+  "source": "https://www.litwi.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-african-american-chamber-of-commerce",
+  "name": "African American Chamber of Commerce of Wisconsin",
+  "place": "Milwaukee, Wisconsin",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "Works for the growth of African American owned businesses through access to capital, education and advocacy. It runs a revolving loan fund for minority businesses, RISE, a 14-week entrepreneur training program, and the SPUR workshop series.",
+  "who": "African American owned businesses and entrepreneurs",
+  "start": "Look at the RISE program and loan fund on the site, or fill out the membership application.",
+  "phone": "414-462-9450",
+  "url": "https://www.aaccwi.org/",
+  "source": "https://www.aaccwi.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-metropolitan-milwaukee-fair-housing-council",
+  "name": "Metropolitan Milwaukee Fair Housing Council",
+  "place": "Statewide",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "A private nonprofit working against illegal housing discrimination through enforcement, outreach and education, fair lending and inclusive communities programs. Its main office is in Milwaukee, with the Fair Housing Center of Greater Madison and the Fair Housing Center of Northeast Wisconsin.",
+  "who": "Anyone in Wisconsin who thinks they faced illegal housing discrimination",
+  "start": "Call the statewide complaint intake line.",
+  "phone": "877-647-3247",
+  "url": "https://www.fairhousingwisconsin.com/",
+  "source": "https://www.fairhousingwisconsin.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-foundation-for-black-womens-wellness",
+  "name": "Foundation for Black Women's Wellness",
+  "place": "Madison, Wisconsin",
+  "need": "health",
+  "also": [],
+  "what": "Works to energize, mobilize and support Black women to transform their health and lives. It holds the yearly Black Women's Wellness Day, runs Saving Our Babies to reduce low birth weight among Black mothers' babies in Dane County, and offers a walking collective, cancer and lupus support groups and financial wellness programs.",
+  "who": "Black women and girls and their families in Dane County and Wisconsin",
+  "start": "Join a walking collective or support group, or watch the site for Black Women's Wellness Day.",
+  "phone": "608-305-4422",
+  "url": "https://www.ffbww.org/",
+  "source": "https://www.ffbww.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-legal-action-of-wisconsin",
+  "name": "Legal Action of Wisconsin",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Legal aid for Wisconsin residents who qualify, covering evictions and housing conditions, public benefits such as BadgerCare and FoodShare, driver's licenses, and criminal records and pardons as they affect work.",
+  "who": "Wisconsin residents who meet its income and eligibility rules",
+  "start": "Call the intake line; staff will ask about income, household size and the legal problem.",
+  "phone": "855-947-2529",
+  "url": "https://www.legalaction.org/",
+  "source": "https://www.legalaction.org/",
+  "checked": "2026-11-30"
+ }
+]
