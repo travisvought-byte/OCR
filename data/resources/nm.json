@@ -80,5 +80,88 @@
   "url": "https://nmcourts.gov/",
   "source": "https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2025/10/Rule-1-077.1-NMRA.pdf",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-abq-office-black-community-engagement",
+  "name": "City of Albuquerque Office of Black Community Engagement",
+  "place": "Albuquerque, New Mexico",
+  "need": "lead",
+  "also": [
+   "business"
+  ],
+  "what": "A city office within the Office of Equity & Inclusion that supports Albuquerque's African American community, working on employment, homeownership and high school graduation to close the racial wealth gap. It offers workshops and consultations and puts on Black History Month and other events.",
+  "who": "Black Albuquerque residents and allies",
+  "start": "Request a workshop or consultation through the office's request survey, or call.",
+  "phone": "505-768-3491",
+  "url": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/black-community-engagement",
+  "source": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/black-community-engagement",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-abq-ujima-collective",
+  "name": "Ujima Collective Business Training Program",
+  "place": "Albuquerque, New Mexico",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "A 10-month, in-person business training run by the City of Albuquerque with a focus on Black and Native owned businesses. Graduates receive a $5,000 grant, a year of mentorship and a year of NM Black Chamber membership.",
+  "who": "Businesses and nonprofits registered in New Mexico and based in Albuquerque for at least a year",
+  "start": "Call the Office of Equity & Inclusion to ask when the next group starts.",
+  "phone": "505-768-3491",
+  "url": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/black-community-engagement/ujima-collective-business-training-program",
+  "source": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/black-community-engagement/ujima-collective-business-training-program",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-black-chamber-of-commerce",
+  "name": "Black Chamber of Commerce of New Mexico",
+  "place": "Albuquerque, New Mexico",
+  "need": "business",
+  "also": [
+   "fund",
+   "housing"
+  ],
+  "what": "Supports Black and other underserved businesses in New Mexico through workshops, small business grants, the Crosby Micro-Loan Program, technical help and networking. It also offers scholarships and a down payment assistance program.",
+  "who": "Black and other underserved business owners in New Mexico",
+  "start": "Look at the grant and micro-loan programs on the site, or call.",
+  "phone": "505-340-2773",
+  "url": "https://bccofnm.org/",
+  "source": "https://bccofnm.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-black-lawyers-association",
+  "name": "New Mexico Black Lawyers Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Founded in 1982 by Black attorneys, it supports Black legal professionals, gives merit scholarships to future Black lawyers and holds public advocacy forums. Its site has a Find an Attorney link.",
+  "who": "People looking for a Black attorney, and Black law students and lawyers",
+  "start": "Use Find an Attorney on the site.",
+  "phone": "",
+  "url": "https://www.newmexicoblacklawyersassociation.org/index.html",
+  "source": "https://www.newmexicoblacklawyersassociation.org/index.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-legal-aid",
+  "name": "New Mexico Legal Aid",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "A nonprofit giving free legal help to low-income New Mexicans with family law, housing, consumer, economic security and veterans' issues, from advice up to full representation in some cases.",
+  "who": "Low-income New Mexicans",
+  "start": "Call the intake line Monday through Thursday, or apply online.",
+  "phone": "833-545-4357",
+  "url": "https://www.newmexicolegalaid.org/",
+  "source": "https://www.newmexicolegalaid.org/",
+  "checked": "2026-11-30"
  }
 ]

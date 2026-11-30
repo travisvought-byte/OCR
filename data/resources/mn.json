@@ -256,5 +256,22 @@
   "url": "https://mn.gov/ocm/",
   "source": "https://mn.gov/ocm/faq/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mn-open-road-fund",
+  "name": "Open Road Fund (Nexus Community Partners)",
+  "place": "Statewide (Minnesota, North Dakota and South Dakota)",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Gives $50,000 wealth-building gifts to Black people descended from Africans enslaved in the Americas who live in Minnesota, North Dakota or South Dakota. The money can go to things like starting a business, buying a home, car or farm, paying down debt or paying tuition; qualified applicants are picked at random.",
+  "who": "Black residents 14 and older who descend from people enslaved in the Americas",
+  "start": "The 2026 application window closed July 19, 2026; check the page for the next round and its eligibility rules.",
+  "phone": "612-886-3449",
+  "url": "https://www.nexuscp.org/open-road-fund/",
+  "source": "https://www.nexuscp.org/open-road-fund/",
+  "checked": "2026-11-30"
  }
 ]

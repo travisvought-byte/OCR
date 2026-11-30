@@ -46,5 +46,38 @@
   "url": "https://mths.mt.gov/Shpo/AfricanAmericans/",
   "source": "https://mths.mt.gov/Shpo/AfricanAmericans/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-human-rights-bureau",
+  "name": "Montana Human Rights Bureau",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that takes and investigates complaints of illegal discrimination, including in employment and housing. An investigator does a phone intake and can draft the formal complaint for you to sign.",
+  "who": "Anyone in Montana who believes they faced illegal discrimination",
+  "start": "Call the bureau for an intake interview. Complaints must be filed within 180 days of what happened.",
+  "phone": "406-444-2884",
+  "url": "https://erd.dli.mt.gov/human-rights/filing-a-complaint/",
+  "source": "https://erd.dli.mt.gov/human-rights/filing-a-complaint/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-um-african-american-studies",
+  "name": "University of Montana African-American Studies Program",
+  "place": "Missoula, Montana",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Offers a bachelor's degree in African-American studies, which the university says is the third-oldest such program in the country. It hosts public talks, such as panel discussions at the Mansfield Library sponsored with the Black Student Union and Montana Black Collective Missoula.",
+  "who": "Students, and Missoula residents interested in Black history and public talks",
+  "start": "Check the program page for upcoming talks, or call the program office.",
+  "phone": "406-243-6225",
+  "url": "https://umt.edu/african-american-studies",
+  "source": "https://umt.edu/african-american-studies",
+  "checked": "2026-11-30"
  }
 ]

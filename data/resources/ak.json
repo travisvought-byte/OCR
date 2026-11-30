@@ -28,5 +28,85 @@
   "url": "https://www.anchorage.net/blog/post/when-in-anchorage-check-out-these-black-owned-businesses/",
   "source": "https://www.anchorage.net/blog/post/when-in-anchorage-check-out-these-black-owned-businesses/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-alaska-black-caucus",
+  "name": "Alaska Black Caucus",
+  "place": "Anchorage, Alaska",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "A non-partisan nonprofit that advocates for the constitutional rights and well-being of Black Alaskans, with committees on economics, health, education and justice. It hosts weekly Sunday evening Community Conversations with guest speakers.",
+  "who": "Black Alaskans and allies, mainly in Anchorage",
+  "start": "Look over the committees and upcoming events on the site, or join a Sunday Community Conversation.",
+  "phone": "",
+  "url": "https://www.thealaskablackcaucus.com/",
+  "source": "https://www.thealaskablackcaucus.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-abc-equity-center",
+  "name": "Equity Center (Alaska Black Caucus)",
+  "place": "Anchorage, Alaska",
+  "need": "gather",
+  "also": [
+   "business"
+  ],
+  "what": "A community center in downtown Anchorage, opened in June 2025, with gathering space, a commercial kitchen, below-market-rate office space, co-working and programming. It serves Black, Indigenous and People of Color Alaskans in Anchorage.",
+  "who": "Community groups, small businesses and residents in Anchorage",
+  "start": "Use the Book A Space button on the Equity Center page to request the center for a community event.",
+  "phone": "",
+  "url": "https://www.thealaskablackcaucus.com/equity-center/",
+  "source": "https://www.thealaskablackcaucus.com/equity-center/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-uaa-apu-archives-black-history",
+  "name": "UAA/APU Consortium Library Archives: Black Alaskan organization records",
+  "place": "Anchorage, Alaska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Archives and Special Collections at the UAA/APU Consortium Library hold the records of Black Alaskan groups, including the Alaska Black Caucus (1975 to 1993), the Black Arts Association and the Kuumba Black Artists Network.",
+  "who": "Families, students and researchers tracing Black history in Alaska",
+  "start": "Read the research guide, then schedule an appointment with the archives to see the collections.",
+  "phone": "907-786-1849",
+  "url": "https://archives.consortiumlibrary.org/",
+  "source": "https://libguides.consortiumlibrary.org/ASC_BCO",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-human-rights-commission",
+  "name": "Alaska State Commission for Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "The state agency that enforces the Alaska Human Rights Law and takes discrimination complaints from across the state, including race, color and national origin, in jobs, public places, housing, financing and government practices.",
+  "who": "Anyone in Alaska who faced discrimination",
+  "start": "Call the commission or file online with the complaint form linked on the site.",
+  "phone": "907-274-4692",
+  "url": "https://humanrights.alaska.gov/",
+  "source": "https://humanrights.alaska.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-alaska-legal-services",
+  "name": "Alaska Legal Services Corporation",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit that gives free civil legal help to low-income Alaskans in housing, family, consumer, public benefits, health, elder, veterans and domestic violence matters. It does not take criminal, ticket, personal injury or workers' compensation cases.",
+  "who": "Low-income Alaskans with a civil legal problem",
+  "start": "Start the online application on the site or call the statewide intake line; free interpreters are available on request.",
+  "phone": "888-478-2572",
+  "url": "https://www.alsc-law.org/",
+  "source": "https://www.alsc-law.org/apply-for-services/",
+  "checked": "2026-11-30"
  }
 ]

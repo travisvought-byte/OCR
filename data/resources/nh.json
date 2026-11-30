@@ -46,5 +46,71 @@
   "url": "https://naacpmanchesternh.com/",
   "source": "https://naacpmanchesternh.com/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-greater-nashua-naacp",
+  "name": "Greater Nashua Area Branch NAACP",
+  "place": "Nashua, New Hampshire",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The local NAACP branch, set up in 2004, works to end race-based discrimination through advocacy, community outreach and local partnerships. It has a youth council and holds an annual Freedom Fund Dinner.",
+  "who": "Nashua-area residents and young people",
+  "start": "Join through the membership page, or reach the branch through its contact page.",
+  "phone": "",
+  "url": "https://nashuanaacp.org/",
+  "source": "https://nashuanaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-black-lives-matter-nh",
+  "name": "Black Lives Matter New Hampshire",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "A nonprofit that runs a mutual aid fund and clothing closet, a Black maternal health division with a doula certification cohort, a youth division and the Black Students Matter Achievement Scholarship.",
+  "who": "Black New Hampshire residents, families and students",
+  "start": "Use the mutual aid or scholarship forms on the site, or the contact page.",
+  "phone": "",
+  "url": "https://blmnh.org/",
+  "source": "https://blmnh.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-commission-for-human-rights",
+  "name": "New Hampshire Commission for Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that takes discrimination charges in employment, housing, public accommodations and commercial property, including on the basis of race, color and national origin. There is no filing fee.",
+  "who": "Anyone in New Hampshire treated unfairly because of race, color, national origin or another protected trait",
+  "start": "Call for an intake interview or mail in the intake questionnaire. Charges generally must be filed within 180 days.",
+  "phone": "603-271-2767",
+  "url": "https://nh.gov/hrc/charge.html",
+  "source": "https://nh.gov/hrc/charge.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-legal-assistance",
+  "name": "New Hampshire Legal Assistance",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free civil legal help with housing and eviction, domestic violence and family law, and public benefits. Intake runs through 603 Legal Aid.",
+  "who": "New Hampshire residents with low income and limited assets, and adults 60 and older",
+  "start": "Apply through 603 Legal Aid online or by phone.",
+  "phone": "800-639-5290",
+  "url": "https://www.nhla.org/",
+  "source": "https://www.nhla.org/",
+  "checked": "2026-11-30"
  }
 ]

@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#123f2e"/>
-  <rect x="0" y="590" width="1200" height="40" fill="#c8911b"/>
-  <rect x="0" y="575" width="1200" height="15" fill="#9a3412"/>
+  <rect width="1200" height="630" fill="#0d0d0d"/>
+  <rect x="0" y="582" width="1200" height="16" fill="#c8102e"/>
+  <rect x="0" y="598" width="1200" height="16" fill="#f6b400"/>
+  <rect x="0" y="614" width="1200" height="16" fill="#0b6e3a"/>
   <g transform="translate(80,92) scale(2.6)">
-    <path d="M32 11c-8.8 0-16 7-16 15.7C16 38.5 32 53 32 53s16-14.5 16-26.3C48 18 40.8 11 32 11z" fill="#faf6ef"/>
-    <circle cx="32" cy="27" r="6.5" fill="#9a3412"/>
+    <path d="M32 11c-8.8 0-16 7-16 15.7C16 38.5 32 53 32 53s16-14.5 16-26.3C48 18 40.8 11 32 11z" fill="#f6b400"/>
+    <circle cx="32" cy="27" r="6.5" fill="#0d0d0d"/>
   </g>
-  <text x="270" y="200" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="104" fill="#faf6ef">Afromaps</text>
-  <text x="274" y="268" font-family="Inter, DejaVu Sans, sans-serif" font-weight="600" font-size="37" fill="#c8911b">Build community. Find help. Know your roots.</text>
-  <text x="80" y="390" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#faf6ef">Free and built by the community:</text>
-  <text x="80" y="440" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#e4efe8">help near you, Black-owned businesses, family</text>
-  <text x="80" y="490" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#e4efe8">history, local causes and events across Ohio.</text>
-  <text x="1120" y="545" text-anchor="end" font-family="Inter, DejaVu Sans, sans-serif" font-weight="700" font-size="34" fill="#faf6ef">afromaps.org</text>
-  <text x="80" y="545" font-family="Inter, DejaVu Sans, sans-serif" font-weight="600" font-size="30" fill="#c8911b">Every dollar stays local</text>
+  <text x="270" y="200" font-family="DejaVu Serif, Georgia, serif" font-weight="bold" font-size="104" fill="#ffffff">Afromaps</text>
+  <text x="274" y="268" font-family="Inter, DejaVu Sans, sans-serif" font-weight="600" font-size="37" fill="#ffd45c">Build community. Find help. Know your roots.</text>
+  <text x="80" y="390" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#ffffff">Free and built by the community:</text>
+  <text x="80" y="440" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#e9e6df">help near you, Black-owned businesses, family</text>
+  <text x="80" y="490" font-family="Inter, DejaVu Sans, sans-serif" font-size="34" fill="#e9e6df">history and local causes in every state.</text>
+  <text x="1120" y="545" text-anchor="end" font-family="Inter, DejaVu Sans, sans-serif" font-weight="700" font-size="34" fill="#ffffff">afromaps.org</text>
+  <text x="80" y="545" font-family="Inter, DejaVu Sans, sans-serif" font-weight="600" font-size="30" fill="#ffd45c">Every dollar stays local</text>
 </svg>

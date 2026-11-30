@@ -14,5 +14,69 @@
   "url": "https://www.history.nd.gov/archives/manuscripts/inventory/11144.html",
   "source": "https://www.history.nd.gov/archives/manuscripts/inventory/11144.html",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nd-labor-human-rights-division",
+  "name": "North Dakota Department of Labor and Human Rights, Human Rights Division",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state office that enforces the North Dakota Human Rights Act and Housing Discrimination Act. It takes complaints of discrimination in employment, housing, public accommodation, public services and credit or lending.",
+  "who": "Anyone in North Dakota who believes they faced discrimination",
+  "start": "Write down what happened, the dates and who was involved, then fill out the complaint form on the site or call the office.",
+  "phone": "701-328-2660",
+  "url": "https://www.nd.gov/labor/human-rights",
+  "source": "https://www.nd.gov/labor/human-rights",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nd-legal-services-of-north-dakota",
+  "name": "Legal Services of North Dakota",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "A nonprofit that gives free civil legal help to low-income and elderly North Dakotans. It does not charge clients for its services.",
+  "who": "Low-income North Dakota residents and people 60 and older with a North Dakota civil legal issue",
+  "start": "Apply online or call Monday through Thursday, 9 a.m. to 3 p.m. Central; people 60 and older call 866-621-9886.",
+  "phone": "800-634-5263",
+  "url": "https://www.lsnd.org/",
+  "source": "https://www.lsnd.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nd-high-plains-fair-housing-center",
+  "name": "High Plains Fair Housing Center",
+  "place": "Grand Forks, North Dakota",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "A fair housing center that takes housing discrimination concerns, does preliminary investigations, runs fair housing testing and offers community education and know-your-rights materials.",
+  "who": "Renters, buyers and others in the region who think they faced housing discrimination",
+  "start": "Call the intake line or submit a housing concern through the site.",
+  "phone": "701-203-1077",
+  "url": "https://www.highplainsfhc.org/",
+  "source": "https://www.highplainsfhc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nd-open-road-fund",
+  "name": "Open Road Fund (Nexus Community Partners)",
+  "place": "Statewide (North Dakota, South Dakota and Minnesota)",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Gives $50,000 wealth-building gifts to Black people descended from Africans enslaved in the Americas who live in Minnesota, North Dakota or South Dakota. The money can go to things like starting a business, buying a home, car or farm, paying down debt or paying tuition; qualified applicants are picked at random.",
+  "who": "Black residents 14 and older who descend from people enslaved in the Americas",
+  "start": "The 2026 application window closed July 19, 2026; check the page for the next round and its eligibility rules.",
+  "phone": "612-886-3449",
+  "url": "https://www.nexuscp.org/open-road-fund/",
+  "source": "https://www.nexuscp.org/open-road-fund/",
+  "checked": "2026-11-30"
  }
 ]

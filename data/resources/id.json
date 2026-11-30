@@ -29,5 +29,68 @@
   "url": "https://www.ibhm.org/",
   "source": "https://www.ibhm.org/about/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "id-juneteenth-idaho",
+  "name": "Juneteenth Idaho",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit that supports Black communities in Idaho and the Inland Northwest through Juneteenth celebrations designed by Black artists and leaders, with Idaho Black-owned businesses given priority. It reports giving away over 5,000 free meals and more than $100,000 in mutual aid since 2019.",
+  "who": "Black Idahoans and anyone who wants to take part in Juneteenth",
+  "start": "Check the site and its Instagram for this year's Juneteenth events.",
+  "phone": "",
+  "url": "https://juneteenthidaho.org/",
+  "source": "https://juneteenthidaho.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "id-naacp-treasure-valley",
+  "name": "NAACP Treasure Valley Branch",
+  "place": "Boise area (Treasure Valley), Idaho",
+  "need": "join",
+  "also": [
+   "legal",
+   "school"
+  ],
+  "what": "The local NAACP chapter, which advocates for civil and social justice and works with state and local government. It takes civil rights and fair housing complaints, runs a prison outreach program and offers scholarships for students at two-year, four-year and vocational schools.",
+  "who": "Treasure Valley residents, and students looking for scholarships",
+  "start": "Use the Civil Rights Complaints or Contact Us page on the site, or apply for a scholarship there.",
+  "phone": "",
+  "url": "https://naacp-treasurevalley.org/",
+  "source": "https://naacp-treasurevalley.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "id-human-rights-commission",
+  "name": "Idaho Human Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "The state agency that handles discrimination in employment, education, housing and public accommodations, including discrimination based on race, color and national origin.",
+  "who": "Anyone in Idaho who faced discrimination",
+  "start": "Call to discuss your situation confidentially, or submit an inquiry online through the link on the site.",
+  "phone": "208-334-2873",
+  "url": "https://humanrights.idaho.gov/",
+  "source": "https://humanrights.idaho.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "id-idaho-legal-aid-services",
+  "name": "Idaho Legal Aid Services",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "Gives free civil legal help to low-income people, seniors and vulnerable communities in Idaho, and keeps a library of self-help guides, forms and links.",
+  "who": "Low-income Idahoans and seniors with a civil legal problem",
+  "start": "Start with the Legal Resources self-help guides on the site, then use the site to reach an office.",
+  "phone": "",
+  "url": "https://www.idaholegalaid.org/",
+  "source": "https://www.idaholegalaid.org/",
+  "checked": "2026-11-30"
  }
 ]
