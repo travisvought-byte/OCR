@@ -48,3 +48,20 @@
   form.addEventListener('change', run);
   if (input.value) run();
 })();
+
+(function () {
+  var f = document.querySelector('[data-addform]');
+  if (!f) return;
+  var k = f.querySelector('[name=kind]'), h = location.hash.slice(1);
+  if (h && k.querySelector('option[value="' + h + '"]')) k.value = h;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.reportValidity()) return;
+    var v = function (n) { return f.querySelector('[name=' + n + ']').value.trim(); };
+    var label = k.options[k.selectedIndex].text;
+    var body = 'Type: ' + label + '\nName: ' + v('name') + '\nPlace: ' + v('place') + '\nWebsite: ' + v('url') +
+      '\nContact: ' + v('contact') + '\n\n' + v('details');
+    location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Afromaps: ' + label + ': ' + v('name')) +
+      '&body=' + encodeURIComponent(body);
+  });
+})();

@@ -392,7 +392,7 @@ def page(path, title, description, body, noindex=False):
 <main id="main">
 {body}
 </main>
-<footer><p><strong>{E(SITE['name'])}</strong>: {E(SITE['tagline'])} Founded by {founders}. <a href="mailto:{E(SITE['email'])}">Send a correction or a new listing</a> · <a href="{up}about.html">About and sources</a></p>
+<footer><p><strong>{E(SITE['name'])}</strong>: {E(SITE['tagline'])} Founded by {founders}. <a href="{up}add.html">Add a listing or send a fix</a> · <a href="{up}about.html">About and sources</a></p>
 <p class="related">More free guides: {RELATED}</p>
 <p>Every listing comes from the organization's own site or a government page, with the date it was checked. Afromaps is not legal, tax or medical advice and does not decide who qualifies for anything. Organizations can ask to have a listing corrected or removed.</p></footer>
 </body></html>
@@ -450,7 +450,7 @@ def build_home():
 <h2 id="how-h">{icon("community", "", "ico hico")}How Afromaps works</h2>
 <ol class="how3">
 <li><span class="num">1</span><h3>See what is here</h3><p>Every city and neighborhood has a page: the groups, help, history and good news already there, and what is still missing.</p><p><a href="ohio.html">Browse Ohio by city</a></p></li>
-<li><span class="num">2</span><h3>Ask for help or offer it</h3><p>Mutual aid: a ride, food, a room to meet in, a skill, volunteers. We connect neighbors and groups directly, and never post your details without your OK.</p><p><a href="{mail("Need help", "What do you need, where, and how can we reach you?")}">I need help</a> · <a href="{mail("I can help", "What can you offer, where, and how can we reach you?")}">I can help</a></p></li>
+<li><span class="num">2</span><h3>Ask for help or offer it</h3><p>Mutual aid: a ride, food, a room to meet in, a skill, volunteers. We connect neighbors and groups directly, and never post your details without your OK.</p><p><a href="add.html#need">I need help</a> · <a href="add.html#offer">I can help</a></p></li>
 <li><span class="num">3</span><h3>Host your community's page</h3><p>A church, block club, nonprofit, business or group of neighbors can host its community's page for free and grow it into a place to organize. We help build the rest.</p><p><a href="{mail("Host a community page on Afromaps", "Which community, and who you are:")}">Host a page</a></p></li>
 </ol>
 </section>
@@ -612,8 +612,8 @@ def community_blocks(name, where, up, host, page_label):
            f'<section class="panel" aria-labelledby="aid-h"><h2 id="aid-h">{icon("heart", up, "ico hico")}Ask for help or offer it</h2>'
            f'<p>Mutual aid means neighbors, nonprofits, churches, businesses and leaders covering each other. Tell us what you need or what you can give in {E(where)}: '
            f'a ride, food, a room to meet in, a skill, volunteers, money for a project. We connect people and groups directly and never post your name or contact details without your OK.</p>'
-           f'<p class="cta"><a class="btn" href="{mail(f"Need in {page_label}", "What do you need, and how can we reach you?")}">{icon("mail", up)}I need help</a> '
-           f'<a class="btn line" href="{mail(f"Offer in {page_label}", "What can you offer, and how can we reach you?")}">{icon("share", up)}I can help</a></p></section>')
+           f'<p class="cta"><a class="btn" href="{up}add.html#need">{icon("mail", up)}I need help</a> '
+           f'<a class="btn line" href="{up}add.html#offer">{icon("share", up)}I can help</a></p></section>')
     civic_block = (f'<section class="panel" aria-labelledby="civic-h"><h2 id="civic-h">{icon("council", up, "ico hico")}Who represents {E(where)}</h2>'
                    f'<p>Find your state lawmakers and what is on your ballot, then bring them into the work. Leaders of every party are welcome to connect with the groups here.</p>'
                    f'<ul class="plain">{civic_html}</ul>'
@@ -772,6 +772,32 @@ def build_world():
          intro + search + '<div data-list>' + ''.join(groups) + '</div>')
 
 
+def build_add():
+    kinds = [('business', 'Add a Black-owned business'), ('group', 'Add a group, program or church'),
+             ('need', 'I need help'), ('offer', 'I can help'), ('community', 'Host my community\'s page'),
+             ('story', 'Share a story or accomplishment'), ('fix', 'Fix or remove a listing')]
+    opts = ''.join(f'<option value="{k}">{E(v)}</option>' for k, v in kinds)
+    body = f'''<h1>{icon("share", "", "ico h1ico")}Add to Afromaps</h1>
+<p class="lede">Afromaps is built by the people who use it. Add a business or group, ask for help, offer help, or fix something we got wrong.</p>
+{''.join(f'<span id="{k}"></span>' for k, _ in kinds)}
+<form class="addform panel" data-addform data-to="{E(SITE['email'])}">
+<div class="ctl"><label for="f-kind">What are you doing?</label><select id="f-kind" name="kind">{opts}</select></div>
+<div class="ctl"><label for="f-name">Name of the business, group or person</label><input id="f-name" name="name" required autocomplete="organization"></div>
+<div class="ctl"><label for="f-place">City or neighborhood</label><input id="f-place" name="place" required placeholder="Example: Near East Side, Columbus"></div>
+<div class="ctl"><label for="f-url">Website or social page (if any)</label><input id="f-url" name="url" type="url" placeholder="https://"></div>
+<div class="ctl"><label for="f-details">Details</label><textarea id="f-details" name="details" rows="5" required placeholder="What it is, who it serves, hours, or what you need or can offer"></textarea></div>
+<div class="ctl"><label for="f-contact">How we can reach you</label><input id="f-contact" name="contact" required placeholder="Email or phone (we never post it without your OK)"></div>
+<p><button class="btn" type="submit">{icon("mail", "")}Send</button></p>
+<p class="meta">Sending opens your email app with everything filled in. If nothing opens, email <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
+</form>
+<section class="panel"><h2>What happens next</h2><ol>
+<li>We check businesses and groups against their own website or a public record before they go up.</li>
+<li>For help requests and offers, we connect people directly. Your contact details stay private.</li>
+<li>Listings are always free, and anything posted can be corrected or removed.</li></ol></section>'''
+    page('add.html', 'Add to Afromaps: list a business or group, ask for help, or offer it | Afromaps',
+         'Add a Black-owned business or community group, ask for help, offer help, or fix a listing on Afromaps. Free.', body)
+
+
 def build_about():
     founders = ''.join(
         f'<li><strong><a href="{E(f["url"])}">{E(f["name"])}</a></strong>, {E(f["role"].lower())}, {E(f["about"])}</li>'
@@ -827,7 +853,7 @@ def build_404():
     t = t.replace('href="assets/', 'href="/assets/').replace('src="assets/', 'src="/assets/').replace('href="index.html"', 'href="/"')
     for href, _ in NAV:
         t = t.replace(f'href="{href}"', f'href="/{href}"')
-    t = t.replace('href="about.html"', 'href="/about.html"').replace('"assets/icons.svg', '"/assets/icons.svg')
+    t = t.replace('href="about.html"', 'href="/about.html"').replace('href="add.html"', 'href="/add.html"').replace('"assets/icons.svg', '"/assets/icons.svg')
     p.write_text(t, encoding='utf-8')
 
 
@@ -849,6 +875,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_add()
     build_about()
     build_404()
     build_sitemap()
