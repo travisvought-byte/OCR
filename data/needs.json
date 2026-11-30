@@ -11,6 +11,12 @@
    "label": "Find help",
    "page": "help.html",
    "intro": "Help for you and your family: legal aid and record sealing, health care, housing, business, school, jobs, cannabis laws and veterans' benefits."
+  },
+  {
+   "key": "roots",
+   "label": "Roots",
+   "page": "roots.html",
+   "intro": "Trace your family, find the records, visit the places, and keep the stories. Black history in Ohio runs deep, from Underground Railroad stops and free Black settlements to the neighborhoods people built. Start with your own family."
   }
  ],
  "needs": [
@@ -101,15 +107,6 @@
    "steps": []
   },
   {
-   "key": "culture",
-   "group": "build",
-   "icon": "landmark",
-   "label": "Culture and history",
-   "short": "Museums, theaters, history sites",
-   "blurb": "Places that keep Black history and culture alive in Ohio, from Underground Railroad sites to theaters and arts centers.",
-   "steps": []
-  },
-  {
    "key": "legal",
    "group": "help",
    "icon": "legal",
@@ -179,6 +176,34 @@
    "label": "Veterans",
    "short": "VA benefits, county offices",
    "blurb": "Benefits for veterans and their families.",
+   "steps": []
+  },
+  {
+   "key": "roots",
+   "group": "roots",
+   "icon": "tree",
+   "label": "Family history and genealogy",
+   "short": "Trace your family, find records",
+   "blurb": "Free places and records for tracing Black family history: archives, library genealogy centers, genealogy societies and the federal records that matter most.",
+   "steps": [
+    "Start with yourself. Write down the ancestors you already know on a pedigree chart before you go online. <a href=\"https://www.familysearch.org/en/blog/4-easy-to-follow-steps-for-african-american-genealogy-newbies\">Source</a>",
+    "Interview your oldest living relatives and record what they say. Ask parents, siblings, extended family, and close family friends too. <a href=\"https://blogs.loc.gov/loc/2021/04/african-american-genealogy-searching-for-yesterday/\">Source</a>",
+    "Look for home sources: photos, papers and keepsakes. A family Bible may list births, marriages and deaths. <a href=\"https://blogs.loc.gov/loc/2021/04/african-american-genealogy-searching-for-yesterday/\">Source</a>",
+    "Search the census. The names of all African Americans were not included until 1870. About 10 percent of African Americans were free before then, so check earlier censuses too. <a href=\"https://www.familysearch.org/en/blog/4-easy-to-follow-steps-for-african-american-genealogy-newbies\">Source</a>",
+    "Know the limits of the 1850 and 1860 slave schedules. Enslaved people were usually not named, only counted by number under the slaveholder&#x27;s name. <a href=\"https://www.familysearch.org/en/wiki/United_States_Census_Slave_Schedules\">Source</a>",
+    "Use Freedmen&#x27;s Bureau records. Field office records are rich with names, and marriage records cover 1861 to 1869. Images are online through FamilySearch. <a href=\"https://www.archives.gov/research/african-americans/freedmens-bureau\">Source</a>",
+    "Before 1865, most records about slavery and slaveholders are kept by local and state offices. Property records are usually at the county level. <a href=\"https://www.archives.gov/research/african-americans/slavery-records.html\">Source</a>",
+    "Check newspapers for obituaries, and look at church and cemetery records. <a href=\"https://blogs.loc.gov/loc/2021/04/african-american-genealogy-searching-for-yesterday/\">Source</a>",
+    "For Ohio deaths, the Ohio History Connection holds state death certificates from 1908 through 1970, with a free online index. <a href=\"https://ohiohistory.libguides.com/vital/death\">Source</a>"
+   ]
+  },
+  {
+   "key": "culture",
+   "group": "roots",
+   "icon": "landmark",
+   "label": "History sites, museums and culture",
+   "short": "Museums, history sites, arts",
+   "blurb": "Places that keep Black history and culture alive in Ohio, from Underground Railroad sites to theaters and arts centers.",
    "steps": []
   }
  ]

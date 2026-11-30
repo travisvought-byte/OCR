@@ -32,7 +32,9 @@ E = html.escape
 PAGES = []
 
 # Ohio cities shown on the map and on the Ohio page, with their coordinates (degrees).
-CITY_ALIASES = {'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman']}
+CITY_LEDE = {'adams-county': 'A rural county along the Ohio River in southern Ohio. This page is built around land: farming it, owning it, using it to bring people together, and the help that keeps a rural community going.'}
+
+CITY_ALIASES = {'carthagena': ['mercer county', 'celina'], 'longtown': ['darke county', 'greenville'], 'burlington-macedonia': ['lawrence county', 'macedonia'], 'miami-county': ['piqua', 'rossville', 'troy'], 'rendville': ['perry county'], 'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman']}
 
 CITIES = [
     ('columbus', 'Columbus', 39.9612, -82.9988),
@@ -49,6 +51,12 @@ CITIES = [
     ('mansfield', 'Mansfield', 40.7584, -82.5154),
     ('warren', 'Warren', 41.2376, -80.8184),
     ('hamilton', 'Hamilton', 39.3995, -84.5613),
+    ('adams-county', 'Adams County', 38.7945, -83.5452),
+    ('rendville', 'Rendville', 39.6196106, -82.09023),
+    ('carthagena', 'Carthagena', 40.436611, -84.571015),
+    ('longtown', 'Longtown', 40.07757, -84.7836),
+    ('burlington-macedonia', 'Burlington', 38.439411, -82.52933),
+    ('miami-county', 'Miami County', 40.0395, -84.2033),
     ('wilberforce', 'Wilberforce', 39.7162, -83.8780),
 ]
 
@@ -186,6 +194,90 @@ def finder(label_id):
             '<p class="count" role="status" aria-live="polite" data-count></p></form>')
 
 
+# Pages of Travis's free grant guide (Grants for Real, served at travisvought.com/grants/).
+GRANT_PAGES = [
+    ('ready.html', 'Get ready', 'what a funder checks before it reads your proposal: legal entity, IRS status, Ohio charity registration'),
+    ('sponsor.html', 'No 501(c)(3)?', 'how fiscal sponsorship lets a block club or new group take grants through an established nonprofit'),
+    ('find.html', 'Find grants', 'federal, Ohio, foundation and company money, and how to spot grant scams'),
+    ('funding.html', 'Every way to fund the work', 'grants, donations, events, earned income and the rules that come with each'),
+    ('write.html', 'Write the application', 'what each section is scored on'),
+    ('play.html', 'Practice round', 'run a mock application past a screening desk and review panel'),
+]
+
+
+def grant_block(up, where=None):
+    base = GUIDES['grants'][1]
+    items = ''.join(f'<li><a href="{base}{p}">{E(t)}</a>: {E(d)}</li>' for p, t, d in GRANT_PAGES)
+    lead = (f'Most groups in {E(where)} lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.'
+            if where else 'Most small groups lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.')
+    return (f'<section class="panel" aria-labelledby="grant-h"><h2 id="grant-h">{icon("coins", up, "ico hico")}Before you apply for a grant</h2>'
+            f'<p>{lead} The free grant guide by Afromaps co-founder Travis Vought walks through it, Ohio first:</p>'
+            f'<ul class="plain">{items}</ul></section>')
+
+
+ACCOMPLISHMENTS = load('accomplishments.json')['accomplishments']
+
+
+def accomplishment_cards(items, up=''):
+    return '<div class="cards">' + ''.join(
+        f'<article class="card proud"><h4>{E(a["name"])}</h4><p class="meta">{E(a["place"])}{" · " + E(a["year"]) if a.get("year") else ""}</p>'
+        f'<p>{E(a["text"])}</p><p class="checked"><a href="{E(a["source"])}">Source</a></p></article>' for a in items) + '</div>'
+
+
+def story_cta(up, where):
+    return (f'<p class="cta"><a class="btn line" href="{mail(f"Family story from {where}", "Who is the story about, roughly when, and how can we reach you? We only share it with your OK.")}">'
+            f'{icon("notes", up)}Share your family\'s story</a> <a class="btn line" href="{up}roots.html">{icon("tree", up)}Start tracing your family</a></p>')
+
+
+def history_block(rows, where, up, city_name=None):
+    hist = [r for r in rows if r['need'] in ('culture', 'roots') or 'culture' in r.get('also', []) or 'roots' in r.get('also', [])]
+    names = {where.lower()} | ({city_name.lower()} if city_name else set())
+    proud = [a for a in ACCOMPLISHMENTS if any(n in a['place'].lower() for n in names)]
+    body = ''
+    if proud:
+        body += f'<h3 class="sub">{icon("landmark", up, "ico")}Proud history from {E(city_name or where)}</h3>' + accomplishment_cards(proud, up)
+    if hist:
+        body += (f'<h3 class="sub">{icon("landmark", up, "ico")}History sites and archives</h3><ul class="plain">'
+                 + ''.join(f'<li><a href="{E(r["url"])}">{E(r["name"])}</a>: {E(r["what"])}</li>' for r in hist) + '</ul>')
+    if not body:
+        body = f'<p>We have not listed a history site here yet. Churches, lodges, schools and families hold most of the history of {E(where)}. Help us record it.</p>'
+    return (f'<section class="block" aria-labelledby="hist-h"><h2 id="hist-h">{icon("tree", up, "ico hico")}History here</h2>'
+            f'<p>Who built {E(where)}, what they did, and where to find your own family in the records.</p>{body}{story_cta(up, where)}</section>')
+
+
+STORIES = sorted(load('stories.json')['stories'], key=lambda x: x['date'], reverse=True)
+
+
+def story_cards(items, up=''):
+    return '<div class="cards">' + ''.join(
+        f'<article class="card story"><h4>{E(x["title"])}</h4><p class="meta">{E(x["place"])} · {E(x["date"][:7])}</p>'
+        f'<p>{E(x["summary"])}</p><p><a href="{E(x["url"])}">Read the full story ({E(x["source_name"])})</a></p></article>' for x in items) + '</div>'
+
+
+def stories_block(items, where, up):
+    if not items:
+        return ''
+    return (f'<section class="block" aria-labelledby="news-h"><h2 id="news-h">{icon("rocket", up, "ico hico")}Good news from {E(where)}</h2>'
+            + story_cards(items[:6], up)
+            + f'<p class="cta"><a class="btn line" href="{up}stories.html">{icon("rocket", up)}More stories</a> '
+            f'<a class="btn line" href="{mail(f"Good news from {where}", "What happened, who, and a link if there is one:")}">{icon("mail", up)}Send us good news</a></p></section>')
+
+
+def build_stories():
+    cities = sorted({x['city'] for x in STORIES})
+    sections = ''
+    for key in cities:
+        name = 'Statewide' if key == 'statewide' else dict((k, n) for k, n, *_ in CITIES).get(key, key)
+        part = [x for x in STORIES if x['city'] == key]
+        sections += f'<section aria-labelledby="s-{key}"><h2 id="s-{key}">{E(name)} <span class="count">({len(part)})</span></h2>' + story_cards(part) + '</section>'
+    body = (f'<h1>{icon("rocket", "", "ico h1ico")}Stories and good news</h1>'
+            '<p class="lede">Black Ohioans and their communities building businesses, buying land, raising up neighborhoods and making history. Each story is summarized here and links to the original.</p>'
+            f'<p class="cta"><a class="btn" href="{mail("Good news for Afromaps", "What happened, who, and a link if there is one:")}">{icon("mail")}Send us good news</a></p>'
+            + sections)
+    page('stories.html', 'Stories and good news from Black Ohio communities | Afromaps',
+         'Success stories from Black Ohioans and Black neighborhoods: businesses, land, grants, students, artists and community wins, with links to the original reporting.', body)
+
+
 def need_section(n, up=''):
     cards = records(n['key'])
     also = [r for r in records(n['key'], primary_only=False) if r['need'] != n['key']]
@@ -196,6 +288,8 @@ def need_section(n, up=''):
     if n.get('steps'):
         out += ('<div class="howto"><h3>Where to start</h3><ol class="steps">'
                 + ''.join(f'<li>{s}</li>' for s in n['steps']) + '</ol></div>')
+    if n['key'] == 'fund':
+        out += grant_block(up)
     if n['key'] in GUIDE_NOTES:
         out += f'<p class="guide-note">{icon("share", up)}{GUIDE_NOTES[n["key"]]}</p>'
     for label, rows in (('In Ohio', oh), ('National', us)):
@@ -204,13 +298,13 @@ def need_section(n, up=''):
                     '<div class="cards">' + ''.join(card(r, up, 4) for r in rows) + '</div>')
     if also:
         out += '<p class="also">Also useful here: ' + ' · '.join(
-            f'<a href="{"build" if NEED[r["need"]]["group"] == "build" else "help"}.html#r-{r["id"]}">{E(r["name"])}</a>' for r in also) + '</p>'
+            f'<a href="{NEED[r["need"]]["group"]}.html#r-{r["id"]}">{E(r["name"])}</a>' for r in also) + '</p>'
     return out + '</section>'
 
 
 def section_grid(group, up=''):
     items = ''.join(
-        f'<li><a href="{up}{"build" if group == "build" else "help"}.html#{n["key"]}">'
+        f'<li><a href="{up}{group}.html#{n["key"]}">'
         f'{icon(n["icon"], up, "ico gico")}<strong>{E(n["label"])}</strong><span>{E(n["short"])}</span>'
         f'<span class="n">{len(records(n["key"]))} listings</span></a></li>'
         for n in NEEDS if n['group'] == group)
@@ -237,6 +331,10 @@ def ohio_map(up='', link=True, cls='ohmap'):
             dy = 2.6
         if key == 'warren':
             label_dx, anchor, dy = 2.2, 'start', -1.0
+        if key == 'miami-county':
+            label_dx, anchor, dy = 0, 'middle', -2.4
+        if key == 'longtown':
+            label_dx, anchor, dy = 0, 'middle', 4.6
         if key == 'youngstown':
             label_dx, anchor, dy = 0, 'middle', 4.6
         g = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.6"/>'
@@ -265,7 +363,7 @@ def structured_data(path, title, description, canonical):
     return f'<script type="application/ld+json">{text}</script>'
 
 
-NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('ohio.html', 'Ohio by city'),
+NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
        ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
@@ -337,7 +435,7 @@ def build_home():
 <h1 id="hero-h">Build community. Find help.</h1>
 <p class="lede">A free guide for Black communities: how neighbors organize, own land, fund the work and gather, and where to find legal, health, housing, business and school help.</p>
 <p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(RES['OH'])}</strong> in Ohio</span><span><strong>{len(CITIES)}</strong> Ohio cities</span></p>
-<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="world.html">{icon("map")}World directory</a></p></div>
+<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="world.html">{icon("map")}World directory</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
 
@@ -367,6 +465,15 @@ def build_home():
 <ul class="who">{who}</ul>
 </section>
 
+<section aria-labelledby="roots-home-h" class="roots">
+<h2 id="roots-home-h">{icon("tree", "", "ico hico")}Roots: history and genealogy</h2>
+<p>Know where you come from. Trace your family through the records that matter, visit the places, and remember the Black Ohioans who changed this country.</p>
+{accomplishment_cards(ACCOMPLISHMENTS[:3]) if ACCOMPLISHMENTS else ''}
+<p class="cta"><a class="btn" href="roots.html">{icon("tree")}Start tracing your family</a> {'<a class="btn line" href="roots.html#proud-h">' + icon("landmark") + 'Proud Ohio firsts</a>' if ACCOMPLISHMENTS else ''}</p>
+</section>
+
+{stories_block(STORIES, 'across Ohio', '')}
+
 <section aria-labelledby="cities-h" class="block">
 <h2 id="cities-h">{icon("city", "", "ico hico")}Find your community</h2>
 <p>Every city and neighborhood here has its own page: what is already there, what is missing, and a place for neighbors, nonprofits, churches, businesses and leaders to back each other up. Each one is open for a local host.</p>
@@ -385,17 +492,22 @@ def group_page(group):
     g = next(x for x in GROUPS if x['key'] == group)
     needs = [n for n in NEEDS if n['group'] == group]
     jump = ''.join(f'<li><a href="#{n["key"]}">{icon(n["icon"])}{E(n["label"])}</a></li>' for n in needs)
-    other = 'help' if group == 'build' else 'build'
-    other_label = next(x['label'] for x in GROUPS if x['key'] == other)
+    others = ' and '.join(f'<a href="{x["key"]}.html">{E(x["label"])}</a>' for x in GROUPS if x['key'] != group)
     total = sum(len(records(n['key'])) for n in needs)
-    body = (f'<h1>{icon("organize" if group == "build" else "heart", "", "ico h1ico")}{E(g["label"])}</h1>'
+    body = (f'<h1>{icon({"build": "organize", "help": "heart", "roots": "tree"}[group], "", "ico h1ico")}{E(g["label"] if group != "roots" else "Roots: history and genealogy")}</h1>'
             f'<p class="lede">{E(g["intro"])}</p>'
-            f'<p class="meta">{total} listings, Ohio first, then national. Also see <a href="{other}.html">{E(other_label)}</a>.</p>'
+            f'<p class="meta">{total} listings, Ohio first, then national. Also see {others}.</p>'
             f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
+            + (f'<section class="roots" aria-labelledby="proud-h"><h2 id="proud-h">{icon("landmark", "", "ico hico")}Proud Ohio firsts and accomplishments</h2>'
+               f'<p>Black Ohioans changed the country: in science, the arts, politics, sports, education and the fight for freedom. Remember them, and tell their stories.</p>'
+               + accomplishment_cards(ACCOMPLISHMENTS) + story_cta('', 'Ohio') + '</section>' if group == 'roots' and ACCOMPLISHMENTS else '')
             + finder('finder-h') + '<div data-list>' + ''.join(need_section(n) for n in needs) + '</div>')
     if group == 'build':
         title, desc = ('Build community: organize, own land, fund the work | Afromaps',
                        'How Black communities in Ohio and across the U.S. start groups, own land, find money, gather, lead and join: checked listings and first steps.')
+    elif group == 'roots':
+        title, desc = ('Roots: Black history and genealogy in Ohio | Afromaps',
+                       'Trace Black family history in Ohio and nationwide: free archives, library genealogy centers, the federal records that matter most, and the history sites to visit.')
     else:
         title, desc = ('Find help: legal aid, health, housing, business, school | Afromaps',
                        'Checked help for Black communities in Ohio and nationwide: legal aid and record sealing, health care, housing, Black-owned business, HBCUs and scholarships, jobs and cannabis law.')
@@ -507,8 +619,13 @@ def missing_block(rows, where, up, page_label):
 
 def local_rows(c):
     pats = [re.compile(r'\b' + re.escape(m) + r'\b', re.I) for m in c['match']]
-    return [r for r in city_rows(c['city'])
-            if c['slug'] in r.get('communities', []) or any(p.search(' '.join([r['place'], r['what'], r.get('start', '')])) for p in pats)]
+    ex = [x.lower() for x in c.get('exclude', [])]
+    def hit(r):
+        text = ' '.join([r['place'], r['what'], r.get('start', '')])
+        for x in ex:
+            text = re.sub(re.escape(x), '', text, flags=re.I)
+        return any(p.search(text) for p in pats)
+    return [r for r in city_rows(c['city']) if c['slug'] in r.get('communities', []) or hit(r)]
 
 
 def build_communities():
@@ -524,31 +641,35 @@ def build_communities():
                       f'<section class="block" aria-labelledby="comm-h"><h2 id="comm-h">{icon("pin", up, "ico hico")}Your neighborhood</h2>'
                       f'<p>Want a page for your neighborhood in {E(name)}? <a href="{mail(f"Add a community page in {name}", "Neighborhood name:")}">Ask us to add it</a>.</p></section>')
         body = (f'<h1>{icon("city", up, "ico h1ico")}{E(name)}, Ohio</h1>'
-                f'<p class="lede">The groups, help and places in {E(name)}, what is still missing, and how neighbors, nonprofits and leaders can back each other up.</p>'
-                + comm_block + top
+                f'<p class="lede">{E(CITY_LEDE.get(key, f"The groups, help and places in {name}, what is still missing, and how neighbors, nonprofits and leaders can back each other up."))}</p>'
+                + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
-                + missing_block(rows, name, up, name) + civic)
+                + missing_block(rows, name, up, name) + grant_block(up, name) + civic)
         page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
              f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
     for c in COMMUNITIES:
         city = CITY_NAME[c['city']]
         label = f'{c["name"]}, {city}' if c['kind'] == 'neighborhood' else c['name']
+        if c['kind'] == 'settlement':
+            city = c['name']
         here = local_rows(c)
         allc = city_rows(c['city'])
         top, civic = community_blocks(c['name'], c['name'], up, c.get('host'), label)
         near = ''.join(f'<li><a href="{up}city/{c["city"]}.html#r-{E(r["id"])}">{E(r["name"])}</a> <span class="count">({E(NEED[r["need"]]["label"])})</span></li>' for r in allc if r not in here)
-        kind = {'neighborhood': f'a neighborhood in {city}', 'city': f'a city in the {city} area', 'village': f'a village in the {city} area'}[c['kind']]
+        kind = {'neighborhood': f'a neighborhood in {city}', 'city': f'a city in the {city} area', 'village': f'a village in the {city} area',
+                'township': f'a township in the {city} area', 'settlement': 'a historic Black settlement'}[c['kind']]
         body = (f'<h1>{icon("pin", up, "ico h1ico")}{E(c["name"])}</h1>'
                 f'<p class="lede">The community page for {E(c["name"])}, {E(kind)}, Ohio. It starts with what is already here and grows as neighbors add to it.</p>'
                 + (f'<p class="checked">Why this community has a page: {E(c["why"].rstrip("."))}. <a href="{E(c["why_source"])}">Source</a>.</p>' if c.get('why') and c.get('why_source') else '')
-                + top
+                + history_block(here + allc, c['name'], up, city)
+                + stories_block([x for x in STORIES if c['slug'] in x.get('communities', [])] or [x for x in STORIES if x['city'] == c['city']][:3], c['name'] if any(c['slug'] in x.get('communities', []) for x in STORIES) else city, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Right here in {E(c["name"])}</h2>'
                 + (cards_by_need(here, up) if here else f'<p>Nothing listed inside {E(c["name"])} yet. Churches, block clubs, community centers, gardens, pantries: if it is here, <a href="{mail(f"New listing for {label}")}">tell us</a>.</p>')
                 + '</section>'
                 + f'<section class="block" aria-labelledby="near-h"><h2 id="near-h">{icon("city", up, "ico hico")}Help across {E(city)} ({len(allc) - len(here)})</h2>'
                 f'<p>These serve all of {E(city)}, {E(c["name"])} included. Open the <a href="{up}city/{c["city"]}.html">{E(city)} page</a> for details.</p><ul class="plain cols">{near}</ul></section>'
-                + missing_block(here + allc, c['name'], up, label) + civic)
+                + missing_block(here + allc, c['name'], up, label) + grant_block(up, c['name']) + civic)
         page(f'c/{c["slug"]}.html', f'{label}, Ohio: community page | Afromaps',
              f'Community page for {label}, Ohio: local groups, mutual aid, help across {city}, and how to host this page.', body)
 
@@ -691,6 +812,9 @@ def main():
     build_home()
     group_page('build')
     group_page('help')
+    group_page('roots')
+    if STORIES:
+        build_stories()
     build_ohio()
     build_world()
     build_communities()

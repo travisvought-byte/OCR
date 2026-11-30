@@ -94,7 +94,10 @@
    "match": [
     "Avondale"
    ],
-   "host": null
+   "host": null,
+   "exclude": [
+    "North Avondale"
+   ]
   },
   {
    "slug": "cincinnati-walnut-hills",
@@ -360,7 +363,10 @@
    ],
    "host": null,
    "why": "U.S. Census QuickFacts, Euclid city, Ohio: Black alone 66.9%",
-   "why_source": "https://www.census.gov/quickfacts/fact/table/euclidcityohio/PST045224"
+   "why_source": "https://www.census.gov/quickfacts/fact/table/euclidcityohio/PST045224",
+   "exclude": [
+    "South Euclid"
+   ]
   },
   {
    "slug": "cleveland-lee-harvard",
@@ -401,6 +407,285 @@
    "host": null,
    "why": "City of Mansfield 2019 Consolidated Plan: Black residents are 'most highly concentrated (over 27% Black or African American) in census tracts 6, 7, 17, and 31', and tracts 6 and 7 'are covered under the North End plan'. Richland County RPC 2024 fair housing analysis (2020 Census): Tract 7 is 43.8% Black, Tract 6 is 32.1% (county 9.1%).",
    "why_source": "https://mansfieldohio.gov/wp-content/uploads/2023/02/Con-Plan-2019.pdf"
+  },
+  {
+   "slug": "garfield-heights",
+   "name": "Garfield Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Garfield Heights"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 16,817 of 29,781 residents Black or African American alone (about 56.5%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "richmond-heights",
+   "name": "Richmond Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Richmond Heights"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 6,395 of 10,801 residents Black or African American alone (about 59.2%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "south-euclid",
+   "name": "South Euclid",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "South Euclid"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 11,726 of 21,883 residents Black or African American alone (about 53.6%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "oakwood-village",
+   "name": "Oakwood Village",
+   "city": "cleveland",
+   "kind": "village",
+   "match": [
+    "Oakwood Village"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: Oakwood, 2,281 of 3,572 residents Black or African American alone (about 63.9%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "highland-hills",
+   "name": "Highland Hills",
+   "city": "cleveland",
+   "kind": "village",
+   "match": [
+    "Highland Hills"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 566 of 662 residents Black or African American alone (about 85.5%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "north-randall",
+   "name": "North Randall",
+   "city": "cleveland",
+   "kind": "village",
+   "match": [
+    "North Randall"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 816 of 954 residents Black or African American alone (about 85.5%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "bedford",
+   "name": "Bedford",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Bedford, Cleveland area",
+    "Bedford, Ohio"
+   ],
+   "host": null,
+   "why": "Cuyahoga County Planning Commission, 2020 Census population by race table: 6,882 of 13,149 residents Black or African American alone (about 52.3%)",
+   "why_source": "https://countyplanning.us/resources/census-data/decennial-census/2020-race/"
+  },
+  {
+   "slug": "cleveland-union-miles",
+   "name": "Union-Miles",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Union-Miles",
+    "Union Miles",
+    "Miles Park"
+   ],
+   "host": null,
+   "why": "City of Cleveland, Southeast Side Promise (covers Lee-Harvard, Union-Miles, Lee-Seville and Mount Pleasant): 'the southeast side is home to around 55,000 residents, with over 90% identifying as Black.'",
+   "why_source": "https://clevelandohio.gov/city-hall/office-mayor/mayors-initiatives/southeast-side-promise"
+  },
+  {
+   "slug": "columbus-milo-grogan",
+   "name": "Milo-Grogan",
+   "city": "columbus",
+   "kind": "neighborhood",
+   "match": [
+    "Milo-Grogan",
+    "Milo Grogan"
+   ],
+   "host": null,
+   "why": "Columbus Planning Division community profile: Black alone 71.0% of 2,248 residents (2020); 85.1% in 2010. The 2007 Milo-Grogan Neighborhood Plan reported 87.8% African American (2000 Census).",
+   "why_source": "https://columbus.gov/files/sharedassets/city/v/1/building-and-zoning/bzs-boards-and-commissions/planning-document-library/milo-grogan.pdf"
+  },
+  {
+   "slug": "columbus-livingston-avenue-area",
+   "name": "Livingston Avenue Area (Driving Park, Old Oaks, Hanford Village)",
+   "city": "columbus",
+   "kind": "neighborhood",
+   "match": [
+    "Driving Park",
+    "Old Oaks",
+    "Hanford Village",
+    "Livingston Park"
+   ],
+   "host": null,
+   "why": "Columbus Planning Division community profile for the Livingston Avenue Area: Black alone 74.2% of 5,497 residents (2020); 86.5% in 2010. The Livingston Avenue Area Commission represents Hanford Village, Driving Park, Old Oaks and Livingston Park.",
+   "why_source": "https://columbus.gov/files/sharedassets/city/v/1/building-and-zoning/bzs-boards-and-commissions/planning-document-library/livingston-avenue-area.pdf"
+  },
+  {
+   "slug": "columbus-east-columbus",
+   "name": "East Columbus",
+   "city": "columbus",
+   "kind": "neighborhood",
+   "match": [
+    "East Columbus"
+   ],
+   "host": null,
+   "why": "Columbus Planning Division community profile: Black alone 53.8% of 3,853 residents (2020); 54.3% in 2010. Area is bounded by I-670, Stelzer Road and Bexley per the 2012 East Columbus Neighborhood Plan.",
+   "why_source": "https://columbus.gov/files/sharedassets/city/v/1/building-and-zoning/bzs-boards-and-commissions/planning-document-library/east-columbus.pdf"
+  },
+  {
+   "slug": "urbancrest",
+   "name": "Urbancrest",
+   "city": "columbus",
+   "kind": "village",
+   "match": [
+    "Urbancrest"
+   ],
+   "host": null,
+   "why": "Village of Urbancrest official history: platted in 1890; Samuel and Ella Quinichett were the first African American family to settle the village and built its first home in 1889; the first church met in their home in 1892 and became Union Baptist Church. Incorporated 1948.",
+   "why_source": "https://villageofurbancrestoh.us/History.htm"
+  },
+  {
+   "slug": "rendville",
+   "name": "Rendville",
+   "city": "rendville",
+   "kind": "village",
+   "match": [
+    "Rendville"
+   ],
+   "host": null,
+   "why": "Ohio Historical Marker 11-64 (Ohio History Connection): Rendville, a coal town founded in 1879, elected Ohio's first African American mayor in 1888 and Ohio's first African American woman mayor in 1969. Perry County's official site says the village was established with immigrants and African Americans who worked the mines.",
+   "why_source": "https://remarkableohio.org/marker/11-64-rendville-breaking-the-color-barrier/"
+  },
+  {
+   "slug": "carthagena",
+   "name": "Carthagena (Mercer County)",
+   "city": "carthagena",
+   "kind": "settlement",
+   "match": [
+    "Carthagena"
+   ],
+   "host": null,
+   "why": "Ohio Historical Marker 5-54 (Ohio History Connection): 15 Black families came in 1835 and land was bought in 1837; by 1860 the community had over 100 families and about 600 people, with churches and schools. The marker calls it a remnant of about 70 rural Black settlements in pre-Civil War Ohio.",
+   "why_source": "https://remarkableohio.org/marker/5-54-carthagena-black-cemetery/"
+  },
+  {
+   "slug": "longtown",
+   "name": "Longtown (Greenville Settlement), Darke County",
+   "city": "longtown",
+   "kind": "settlement",
+   "match": [
+    "Longtown",
+    "Greenville Settlement",
+    "Clemens Farmstead"
+   ],
+   "host": null,
+   "why": "National Park Service: Longtown is one of Ohio's earliest Black settlements, founded by James and Sophia Clemens. Ohio Historical Marker 8-19 says the Clemens family helped start the Greenville Settlement, a community of families of color, after buying land in German Township in 1818.",
+   "why_source": "https://www.nps.gov/places/james-and-sophia-clemens-farmstead.htm"
+  },
+  {
+   "slug": "burlington-macedonia",
+   "name": "Macedonia Settlement and Burlington (Lawrence County)",
+   "city": "burlington-macedonia",
+   "kind": "settlement",
+   "match": [
+    "Macedonia Settlement",
+    "Macedonia Ridge",
+    "Burlington 37",
+    "Burlington, Ohio"
+   ],
+   "host": null,
+   "why": "Ohio Historical Marker 9-44 (Ohio History Connection) names the Macedonia Free Black Settlement, whose residents aided freedom seekers. The Macedonia Missionary Baptist Church marker says the church, built with 37 freed people from Virginia, became the religious and social center of the Black community.",
+   "why_source": "https://remarkableohio.org/?p=8339"
+  },
+  {
+   "slug": "cincinnati-winton-hills",
+   "name": "Winton Hills",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Winton Hills"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile: 4,530 of 5,684 residents Black or African American alone (about 80%). City Office of Environment and Sustainability neighborhood profile: Black 91.3%.",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/Winton-Hills.pdf"
+  },
+  {
+   "slug": "cincinnati-kennedy-heights",
+   "name": "Kennedy Heights",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Kennedy Heights"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile: 3,017 of 5,166 residents Black or African American alone (about 58%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/Kennedy-Heights.pdf"
+  },
+  {
+   "slug": "cincinnati-north-fairmount",
+   "name": "North Fairmount",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "North Fairmount"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile (Census Tract 86.01, block groups 1 and 2): 1,181 of 1,590 residents Black or African American alone (about 74%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/North-Fairmount.pdf"
+  },
+  {
+   "slug": "cincinnati-millvale-south-cumminsville",
+   "name": "Millvale and South Cumminsville",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Millvale",
+    "South Cumminsville"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profiles: Millvale 1,700 of 1,965 Black or African American alone (about 87%); South Cumminsville 585 of 702 (about 83%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/Millvale.pdf"
+  },
+  {
+   "slug": "woodlawn",
+   "name": "Woodlawn",
+   "city": "cincinnati",
+   "kind": "village",
+   "match": [
+    "Woodlawn"
+   ],
+   "host": null,
+   "why": "Hamilton County Public Health (WeTHRIVE!) Village of Woodlawn Community Health Assessment 2025: 46.8% of residents non-Hispanic Black (2023). The 2024 WeTHRIVE! data profile shows 58% (2022 data).",
+   "why_source": "https://hamiltoncountyhealth.org/wp-content/uploads/2025/12/Woodlawn_WeTHRIVE-CHA_Final_Updated_7_22.pdf"
+  },
+  {
+   "slug": "rossville-randolph-settlement",
+   "name": "Rossville (Randolph Settlement)",
+   "city": "miami-county",
+   "kind": "settlement",
+   "match": [
+    "Rossville",
+    "Randolph Settlement",
+    "Randolph Freedpeople"
+   ],
+   "host": null,
+   "why": "Ohio historical marker 28-55 (Ohio Historical Society): the 383 people freed by John Randolph's will were turned away from their Mercer County land in 1846, settled north of Piqua and founded the Village of Rossville, with a church, cemetery and school. Ohio History Connection: William Rial bought a Rossville lot in 1857 and the Randolph Settlement was founded there.",
+   "why_source": "https://remarkableohio.org/?p=10279"
   }
  ]
 }

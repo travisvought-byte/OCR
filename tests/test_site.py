@@ -85,8 +85,9 @@ pages = {p: parse(p) for p in paths + ['404.html']}
 symbols = set(re.findall(r'<symbol id="([^"]+)"', (ROOT / 'assets/icons.svg').read_text(encoding='utf-8')))
 
 # 1. Every page has the basics, for search engines and screen readers.
-expected = ({'index.html', 'build.html', 'help.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html', 'world.html'}
+expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html', 'world.html'}
             | {f'world/{build.slug(r["country"])}.html' for r in build.WORLD}
+            | ({'stories.html'} if build.STORIES else set())
             | {f'city/{key}.html' for key, *_ in build.CITIES}
             | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES})
 if set(paths) != expected:
@@ -191,7 +192,7 @@ for r in build.WORLD:
 for area, rows in build.RES.items():
     for r in rows:
         group = build.NEED[r['need']]['group']
-        page_name = 'build.html' if group == 'build' else 'help.html'
+        page_name = f'{group}.html'
         if f'r-{r["id"]}' not in pages[page_name].ids:
             fail(f'{r["id"]} is not on {page_name}')
         if area == 'OH' and not any(i.endswith('-' + r['id']) for i in pages['ohio.html'].ids):
@@ -202,7 +203,7 @@ for n in build.NEEDS:
     if not build.records(n['key']):
         fail(f'section {n["key"]} has no listings')
 order = [n['group'] for n in build.NEEDS]
-if order != sorted(order, key=lambda g: 0 if g == 'build' else 1):
+if order != sorted(order, key=lambda g: {'build': 0, 'help': 1, 'roots': 2}[g]):
     fail('community-building sections must come before the help sections')
 
 # 7. The nonprofit how-to cites a source for every step and the total adds up.
