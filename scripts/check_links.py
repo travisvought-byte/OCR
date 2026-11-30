@@ -32,6 +32,11 @@ def check(url):
         except urllib.error.HTTPError as e:
             if method == 'GET' or e.code not in (403, 405, 400, 429, 501):
                 return url, e.code
+        except urllib.error.URLError as e:
+            if method == 'GET':
+                r = str(getattr(e, 'reason', e))
+                dead = 'Name or service not known' in r or 'No address associated' in r or 'nodename nor servname' in r
+                return url, 'DEAD DOMAIN' if dead else 'URLError: ' + r[:60].replace('|', '/')
         except Exception as e:
             if method == 'GET':
                 return url, type(e).__name__
