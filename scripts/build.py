@@ -441,7 +441,7 @@ def contact_line(up=''):
 
 PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them.')
 
-NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
+NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('near.html', 'Near me'), ('ohio.html', 'Ohio by city'),
        ('states.html', 'States'), ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
@@ -453,16 +453,20 @@ GC_CONFIG = ('window.goatcounter={path:function(p){return "/"+location.hostname.
 SHARED_COUNTER = 'vhg-guide.goatcounter.com' in SITE['counter']
 
 
-def csp():
+TILES = 'https://tile.openstreetmap.org'
+
+
+def csp(tiles=False):
     """Content Security Policy for the meta tag: only this site's own files, the
-    visit counter's script and its endpoint. Styles may be inline (a few bar widths)."""
+    visit counter's script and its endpoint. Styles may be inline (a few bar widths).
+    The Near me page also loads OpenStreetMap's map tiles."""
     origin = re.match(r'https://[^/]+', SITE['counter']).group(0)
     script = ["'self'", 'https://gc.zgo.at']
     if SHARED_COUNTER:
         digest = base64.b64encode(hashlib.sha256(GC_CONFIG.encode('utf-8')).digest()).decode()
         script.append(f"'sha256-{digest}'")
     return ("default-src 'self'; " + f"script-src {' '.join(script)}; " + "style-src 'self' 'unsafe-inline'; "
-            f"img-src 'self' data: {origin}; connect-src 'self' {origin}; font-src 'self'; object-src 'none'; "
+            f"img-src 'self' data: {origin}{' ' + TILES if tiles else ''}; connect-src 'self' {origin}; font-src 'self'; object-src 'none'; "
             "base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
 
 
@@ -482,7 +486,7 @@ def breadcrumbs(path, title, canonical):
     return ''
 
 
-def page(path, title, description, body, noindex=False):
+def page(path, title, description, body, noindex=False, head='', tiles=False):
     up = '../' * path.count('/')
     canonical = SITE['base_url'] + ('' if path == 'index.html' else path)
     nav = ''.join(f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == path else ""}>{E(label)}</a></li>'
@@ -490,7 +494,7 @@ def page(path, title, description, body, noindex=False):
     founders = ' and '.join(person(f) for f in SITE['founders'])
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="{E(csp())}"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="{E(csp(tiles))}"><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(title)}</title>
 <meta name="description" content="{E(description)}">
 <link rel="canonical" href="{E(canonical)}">{'<meta name="robots" content="noindex">' if noindex else ''}
@@ -499,9 +503,9 @@ def page(path, title, description, body, noindex=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130b">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130c">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js" defer></script></head>
+<script src="{up}assets/site.js" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -557,7 +561,7 @@ def build_home():
 <div class="pick-row"><select id="c" name="c"><option value="">Pick a city, neighborhood or town</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
 <p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span><span><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
-<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a></p></div>
+<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="near.html">{icon("pin")}Near me</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
 <div class="kente" aria-hidden="true"></div>
@@ -1103,6 +1107,7 @@ def build_about():
 <li>Each one says when it was last checked. Phone numbers appear only when the organization publishes them.</li>
 <li>Descriptions are written in plain words and leave out anything the source doesn't say. No names of individual staff.</li>
 <li>Some state listings come from the team's other free guides, such as Medicaid, job and disability help, veterans' claims and how to clear a cannabis record. Each one names the guide it came from and keeps that guide's source and check date.</li>
+<li>On the <a href="near.html">Near me</a> map, each listing sits at the center of the city it names, not at its street address. City points come from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), and the map itself from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
 <li>Organizations can ask for a correction or removal at <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>, and we make it.</li>
 </ol>
 <h2 id="contact">Contact</h2>
@@ -1216,6 +1221,64 @@ def build_states():
          f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body)
 
 
+PLACES = load('map/places.json')['places']
+
+
+def near_points():
+    """Every listing that names a city, at that city's center: Ohio from CITIES, other states from
+    data/map/places.json (scripts/geocode_places.py). Statewide and national listings get no point."""
+    cols = ['lat', 'lon', 'name', 'need', 'place', 'tel', 'url', 'page', 'st']
+    rows = []
+    for r in RES['OH']:
+        r = dict(r, area='OH')
+        for key in cities_for(r):
+            c = next((c for c in CITIES if c[0] == key), None)
+            if c:
+                rows.append([c[2], c[3], r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH'])
+    for code in STATE_CODES:
+        for r in RES[code]:
+            for lat, lon, _ in PLACES.get(f'{code}|{r["place"]}', []):
+                rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'states/{STATES[code]["slug"]}.html#r-{r["id"]}', code])
+    rows.sort(key=lambda x: (x[8], x[2].lower()))
+    states = {c: [STATES[c]['name'], f'states/{STATES[c]["slug"]}.html'] for c in STATE_CODES}
+    states['OH'] = ['Ohio', 'ohio.html']
+    needs = {n['key']: [n['label'], n['group']] for n in NEEDS}
+    return {'cols': cols, 'points': rows, 'needs': needs, 'states': states}
+
+
+def build_near():
+    data = near_points()
+    out = ROOT / 'assets' / 'near'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    n = len({(p[2], p[7]) for p in data['points']})
+    opts = ''.join(f'<option value="{c}">{E(v[0])}</option>' for c, v in sorted(data['states'].items(), key=lambda kv: kv[1][0])
+                   if any(p[8] == c for p in data['points']))
+    groups = ''.join(f'<option value="{g}">{E(label)}</option>' for g, label in (('build', 'Build community'), ('help', 'Find help'), ('roots', 'Roots')))
+    body = (f'<h1>{icon("pin", "", "ico h1ico")}Near me</h1>'
+            f'<p class="lede">Groups and help close to you, on one map: {n} listings in the cities they name. '
+            'Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>'
+            '<div class="near-controls">'
+            f'<p class="ctl"><button class="btn" type="button" id="n-loc">{icon("pin")}Use my location</button></p>'
+            f'<p class="ctl"><label for="n-state">State</label><select id="n-state"><option value="">All states</option>{opts}</select></p>'
+            f'<p class="ctl"><label for="n-group">Show</label><select id="n-group"><option value="">Everything</option>{groups}</select></p>'
+            '<p class="ctl grow"><label for="n-q">Search</label><input id="n-q" type="search" placeholder="Try: land trust, legal aid, NAACP"></p></div>'
+            '<p class="note" id="n-status" role="status">Loading the map…</p>'
+            '<div class="near-body"><div id="map" role="region" aria-label="Map of listings"></div>'
+            '<div class="near-list"><h2 id="n-h">Closest listings</h2><ol id="n-list" class="near-items"></ol>'
+            '<p id="n-wide" class="note" hidden></p></div></div>'
+            '<noscript><p>The map needs JavaScript. Every listing is also on the <a href="states.html">state pages</a> and <a href="ohio.html">Ohio by city</a>.</p></noscript>'
+            '<p class="note">Your location stays in your browser: nothing is stored or sent anywhere. Each listing sits at the center of the city it names, not its street address, '
+            'and groups that serve all of a state are on that <a href="states.html">state\'s page</a>. City points: <a href="https://www.geonames.org/">GeoNames</a>. '
+            'Map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>')
+    head = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
+            '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
+            '<script src="assets/near.js?v=20261130" defer></script>')
+    page('near.html', 'Black community groups and help near you, on a map | Afromaps',
+         f'A free map of {n} checked Black community groups and help across the U.S.: share your location or pick a state to see the closest ones.',
+         body, head=head, tiles=True)
+
+
 def build_sitemap():
     urls = ''.join(f'<url><loc>{SITE["base_url"]}{"" if p == "index.html" else p}</loc></url>' for p in PAGES)
     (ROOT / 'sitemap.xml').write_text(
@@ -1246,6 +1309,7 @@ def main():
     build_add()
     build_about()
     build_404()
+    build_near()
     build_sitemap()
     print(f'Built {len(PAGES) + 1} pages from {count_all()} listings.')
 
