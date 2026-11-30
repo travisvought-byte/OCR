@@ -219,3 +219,4 @@ footer p{max-width:none}
 .how3 .num{display:inline-grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--gold);color:#0c2e21;font-weight:800}
 .how3 h3{margin:.4em 0 .2em}
 .hero>*{min-width:0}
+.reg{margin:1.25rem 0 .5rem;font-size:1.05rem}.reg .meta{font-weight:400;font-size:.85rem}.chips .wide a{font-weight:600;border-width:2px}
