@@ -172,7 +172,7 @@ footer p{max-width:none}
 .related{line-height:1.8}
 
 @media (max-width:760px){
- .hero,.split{grid-template-columns:1fr}
+ .hero,.split{grid-template-columns:minmax(0,1fr)}
  .hero-map{max-width:380px}
 }
 @media (max-width:640px){
@@ -206,3 +206,16 @@ footer p{max-width:none}
 .roots h2{margin-top:.6em}
 .roots ul{padding-left:1.2em}
 .roots .cta .btn{margin:4px 6px 4px 0}
+
+/* Landing page */
+.sank{color:var(--gold);width:1.4em;height:1.4em}
+.picker{margin:1.2em 0 .6em;background:#fff;border:2px solid var(--gold);border-radius:10px;padding:12px 14px}
+.picker label{display:block;font-weight:700;margin-bottom:6px}
+.pick-row{display:flex;gap:8px;flex-wrap:wrap}
+.pick-row select{flex:1 1 220px;min-width:0;max-width:100%;width:100%;min-height:46px;font-size:1rem;padding:8px;border-radius:8px;border:1px solid #b9c7bf;background:#fff}
+.kente{height:10px;background:repeating-linear-gradient(90deg,#9a3412 0 36px,#c8911b 36px 72px,#1f6b45 72px 108px,#0c2e21 108px 120px);margin:0 0 1.5em}
+.how3{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.how3 li{background:#fff;border:1px solid #e3d9c8;border-radius:10px;padding:14px 16px;position:relative}
+.how3 .num{display:inline-grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--gold);color:#0c2e21;font-weight:800}
+.how3 h3{margin:.4em 0 .2em}
+.hero>*{min-width:0}
