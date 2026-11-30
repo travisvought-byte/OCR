@@ -1,0 +1,50 @@
+[
+ {
+  "id": "mt-mmrta-record-relief",
+  "name": "Montana Courts: marijuana conviction expungement, resentencing and redesignation",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "The Montana courts' page of forms and instructions to petition for expungement, resentencing or redesignation of a marijuana conviction for conduct that is now legal or now a civil infraction under the Montana Marijuana Regulation and Taxation Act. You file in the court where you were convicted, and a fee waiver may be available.",
+  "who": "People with a Montana marijuana conviction for conduct that is now legal or a civil infraction, whether still serving the sentence or finished with it",
+  "start": "Get a copy of your criminal record from the Montana Department of Justice, then fill out Form A (still serving) or Form B (sentence done) for each conviction and file it with the court that convicted you.",
+  "phone": "",
+  "url": "https://courts.mt.gov/Forms/mmrta",
+  "source": "https://courts.mt.gov/Forms/mmrta",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-legal-services-association",
+  "name": "Montana Legal Services Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "cannabis"
+  ],
+  "what": "Montana's civil legal aid organization. Its April 2026 legal tip explains how a qualifying marijuana conviction can be expunged, resentenced or redesignated, and it takes applications for civil legal help by phone or online.",
+  "who": "Montanans with civil legal problems, including people with a past marijuana conviction",
+  "start": "Read the legal tip, then apply for help by phone or through the Montana Law Help online application.",
+  "phone": "800-666-6899",
+  "url": "https://www.mtlsa.org/",
+  "source": "https://www.mtlsa.org/2026/04/20/expungement-resentencing-or-redesignation-of-a-marijuana-related-conviction-in-montana/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-african-american-heritage-resources",
+  "name": "Montana's African American Heritage Resources Project (Montana Historical Society)",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Montana Historical Society project, built between 2008 and 2016, with story maps, historic property inventories, lesson plans, census information, essays, first-person narratives and photographs on Black history in Montana. The project site was archived in 2026, and the Society's page links to the archived copy.",
+  "who": "Students, teachers, families and researchers looking into Black history and historic places in Montana",
+  "start": "Open the archived project site from the Society's page, or call the Society with research questions.",
+  "phone": "406-444-2694",
+  "url": "https://mths.mt.gov/Shpo/AfricanAmericans/",
+  "source": "https://mths.mt.gov/Shpo/AfricanAmericans/",
+  "checked": "2026-11-30"
+ }
+]

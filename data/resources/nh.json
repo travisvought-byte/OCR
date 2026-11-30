@@ -1,0 +1,50 @@
+[
+ {
+  "id": "nh-black-heritage-trail",
+  "name": "Black Heritage Trail of New Hampshire",
+  "place": "Portsmouth, New Hampshire",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Offers guided and self-guided walking tours, virtual tours and marker sites on Black history across New Hampshire, plus events such as its Juneteenth Celebration, the Black New England Conference and Tea Talks. It also shares classroom materials, a resource library and NH Black History Stories.",
+  "who": "Residents, students and visitors learning New Hampshire's Black history",
+  "start": "Look over upcoming tours and events on the site, or call the Court Street office on weekdays from 10 to 4.",
+  "phone": "603-570-8469",
+  "url": "https://blackheritagetrailnh.org/",
+  "source": "https://blackheritagetrailnh.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-center-for-justice-and-equity",
+  "name": "New Hampshire Center for Justice & Equity",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "Works to elevate and empower people of color in New Hampshire through community building and organizing, public policy, institutional capacity building and investments. Its work covers health, economic development, criminal justice, government, civic engagement and education, and it keeps a resource directory.",
+  "who": "People of color across New Hampshire and the groups working with them",
+  "start": "Look over the resource directory and the Collective Power coalition page, or sign up for the newsletter.",
+  "phone": "603-212-1603",
+  "url": "https://nhcje.org/",
+  "source": "https://nhcje.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-naacp-manchester",
+  "name": "NAACP Manchester Branch",
+  "place": "Manchester, New Hampshire",
+  "need": "join",
+  "also": [
+   "legal"
+  ],
+  "what": "The NAACP's Manchester branch, working for political, educational, social and economic equality. It has committees on education, legal redress, economic justice, environmental justice and health, holds monthly general meetings, and hosts a Freedom Fund Dinner and MLK Day celebrations.",
+  "who": "Manchester-area residents who want to join civil rights work",
+  "start": "Become a member on the site and attend a monthly branch meeting.",
+  "phone": "603-215-7044",
+  "url": "https://naacpmanchesternh.com/",
+  "source": "https://naacpmanchesternh.com/",
+  "checked": "2026-11-30"
+ }
+]

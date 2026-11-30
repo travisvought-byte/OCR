@@ -16,7 +16,7 @@ Founded by Travis Vought and Gerald Moore Jr.
 
 Add an entry to `data/resources/oh.json` (Ohio) or `us.json` (national) with `id`, `name`, `place`, `need` (a key from `needs.json`), optional `also`, `what`, `who`, `start`, optional `phone`, `url`, `source` and `checked` (YYYY-MM-DD). Only list what the organization's own site or a government page says. Then build and test.
 
-Other states each get one file, `data/resources/<st>.json` (for example `ga.json`), in the same format, plus an entry in `data/states.json`. Building makes `states/<state>.html` for every state that has a file, and `states.html` lists them. Add states one at a time, community building first.
+Other states each get one file, `data/resources/<st>.json` (for example `ga.json`), in the same format, plus an entry in `data/states.json`. Building makes `states/<state>.html` for every state that has a file, and `states.html` lists them. Every state and DC now has a file; grow them with community-building listings first.
 
 Listings that apply to everyone (Medicaid, job and disability help, energy bills, veterans' claims, clearing a cannabis record, charity bingo licenses) are copied from the team's other guides into `data/shared/` by `python3 scripts/import_shared.py`, which reads local clones of those repositories. Each copied listing names its guide (`from`) and keeps that guide's source and check date. Rerun it after adding a state, then build.
 

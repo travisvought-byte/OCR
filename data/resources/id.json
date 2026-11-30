@@ -1,0 +1,33 @@
+[
+ {
+  "id": "id-idaho-black-community-alliance",
+  "name": "Idaho Black Community Alliance",
+  "place": "Boise, Idaho",
+  "need": "join",
+  "also": [
+   "shop",
+   "business"
+  ],
+  "what": "A nonprofit working to advance community, culture, business and youth leadership for Black Idahoans. It keeps a directory of Black-owned businesses, holds community and cultural events, and has an ambassador program people can apply to join.",
+  "who": "Black Idahoans, Black business owners and supporters in the Boise area",
+  "start": "Browse the business directory and events calendar on the site, or apply to become an ambassador.",
+  "phone": "208-918-2518",
+  "url": "https://idahobca.org/",
+  "source": "https://idahobca.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "id-idaho-black-history-museum",
+  "name": "Idaho Black History Museum",
+  "place": "Boise, Idaho",
+  "need": "culture",
+  "also": [],
+  "what": "A museum of Black history in Idaho, housed in the former St. Paul Baptist Church building in Julia Davis Park. It is open Tuesdays, Wednesdays and Saturdays from 10 a.m. to 2 p.m.",
+  "who": "Anyone who wants to learn about Black history in Idaho",
+  "start": "Call ahead to confirm hours, then visit; the site's calendar lists current exhibits and events.",
+  "phone": "208-789-2164",
+  "url": "https://www.ibhm.org/",
+  "source": "https://www.ibhm.org/about/",
+  "checked": "2026-11-30"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ak-courtview-marijuana-removal",
+  "name": "Alaska Court System: removing marijuana possession cases from CourtView",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Under Administrative Rule 40(a)(15), the Alaska Court System removes qualifying marijuana possession cases from its public online CourtView index. Qualifying cases should come off automatically, but the court says some may be missed.",
+  "who": "People convicted of possessing less than one ounce of marijuana who were 21 or older at the time and were not convicted of any other charge in the same case",
+  "start": "Look up your case on CourtView; if it still shows, file form TF-810 with the court where the case was filed.",
+  "phone": "",
+  "url": "https://courts.alaska.gov/trialcourts/cvinfo.htm",
+  "source": "https://courts.alaska.gov/trialcourts/cvinfo.htm",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-anchorage-black-owned-businesses",
+  "name": "Visit Anchorage guide to Black-owned businesses",
+  "place": "Anchorage, Alaska",
+  "need": "shop",
+  "also": [],
+  "what": "A Visit Anchorage list of Black-owned businesses in Anchorage, from bakeries and restaurants to an art gallery and a coworking space, last updated in February 2026. It also points to the Alaska Black Business Directory and the yearly Alaska Black Business Expo.",
+  "who": "Anyone who wants to shop, eat or do business with Black-owned businesses in Anchorage",
+  "start": "Read the list and visit or order from the businesses it features.",
+  "phone": "",
+  "url": "https://www.anchorage.net/blog/post/when-in-anchorage-check-out-these-black-owned-businesses/",
+  "source": "https://www.anchorage.net/blog/post/when-in-anchorage-check-out-these-black-owned-businesses/",
+  "checked": "2026-11-30"
+ }
+]

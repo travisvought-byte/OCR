@@ -103,6 +103,10 @@ def state_count(code):
     return len(RES[code]) if code != 'OH' else len(RES['OH'])
 
 
+def all_states():
+    return all(k in STATE_CODES for k in STATES if k != 'OH')
+
+
 def states_label():
     n = 1 + len(STATE_CODES)  # Ohio plus the others
     dc = 'DC' in STATE_CODES
@@ -557,7 +561,7 @@ def build_home():
 <p>Every city and neighborhood here has its own page: what is already there, what is missing, and a place for neighbors, nonprofits, churches, businesses and leaders to back each other up. Each one is open for a local host.</p>
 <h3 class="sub">Ohio cities</h3><ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
 <h3 class="sub">Neighborhoods and towns</h3><ul class="chips">{comms}</ul>
-<h3 class="sub">Beyond Ohio</h3><p>Afromaps is adding states one at a time. Each state page puts community building first, then help.</p>{state_chips()}
+<h3 class="sub">Beyond Ohio</h3><p>Afromaps {"has a page for every state and DC" if all_states() else "is adding states one at a time"}. Each state page puts community building first, then help.</p>{state_chips()}
 </section>
 
 <section class="panel" aria-labelledby="add-h">
@@ -1122,7 +1126,7 @@ def build_state(code):
             f'<p class="lede">Community building first, then help, for Black communities in {E(name)}: groups to join, land and money for the work, and help for families. '
             'Every listing is checked against its own website or a government page.</p>'
             f'<p class="meta">{len(own)} Afromaps listings' + (f' and {len(shared)} from our other free guides' if shared else '')
-            + f'. Afromaps started in Ohio and is adding states one at a time. See <a href="{up}states.html">all states</a> or <a href="{up}ohio.html">Ohio by city</a>.</p>'
+            + f'. Afromaps started in Ohio and {"now covers every state" if all_states() else "is adding states one at a time"}. See <a href="{up}states.html">all states</a> or <a href="{up}ohio.html">Ohio by city</a>.</p>'
             f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
             + '<div data-list>' + sections + '</div>'
@@ -1144,12 +1148,16 @@ def build_states():
                   f'<span>{own} Afromaps listings, plus help from our other guides</span><span class="n">{len(RES[c])} listings</span></a></li>')
     rest = [s['name'] for k, s in STATES.items() if k not in STATE_CODES and k != 'OH']
     body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
-            f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>'
-            f'<ul class="grid build">{items}</ul>'
-            f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
-            f'<p>Not here yet: {E(", ".join(rest))}. National groups serve every state: see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>. '
+            + (f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
+               f'<p class="lede">Afromaps started in Ohio and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
+            + f'<ul class="grid build">{items}</ul>'
+            + (f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
+               f'<p>Not here yet: {E(", ".join(rest))}. ' if rest else
+               f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Help your state grow</h2><p>')
+            + f'National groups serve every state: see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>. '
             f'For veterans, disability help and moms in every state, see the {guide_link("vets")}, {guide_link("mob")} and {guide_link("ymt")}.</p>'
-            f'<p>Want your state next? <a href="{mail("Add my state to Afromaps", "Which state, and groups we should list:")}">Tell us</a>.</p></section>')
+            + (f'<p>Want your state next? <a href="{mail("Add my state to Afromaps", "Which state, and groups we should list:")}">Tell us</a>.</p></section>' if rest else
+               f'<p>Know a group that belongs on your state\'s page? <a href="add.html">Send it to us</a>. Listings are free.</p></section>'))
     page('states.html', 'Afromaps by state: Black community groups and help | Afromaps',
          f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body)
 

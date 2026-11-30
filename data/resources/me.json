@@ -1,0 +1,83 @@
+[
+ {
+  "id": "me-indigo-arts-alliance",
+  "name": "Indigo Arts Alliance",
+  "place": "Portland, Maine",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Unites Black and Brown artists and supports artists of African descent, especially those connected to Maine, by linking them to national and international networks. It runs artist residencies and fellowships, public programs and events from its studios on Cove Street.",
+  "who": "Artists of African descent in Maine and the public who come to its events",
+  "start": "Look over the residency, fellowship and event pages on the site, or call the studio to ask about programs and volunteering.",
+  "phone": "207-272-3113",
+  "url": "https://indigoartsalliance.me/",
+  "source": "https://indigoartsalliance.me/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-somali-bantu-community-association",
+  "name": "Somali Bantu Community Association (Liberation Farms)",
+  "place": "Lewiston and Wales, Maine",
+  "need": "own",
+  "also": [
+   "aid"
+  ],
+  "what": "Serves refugees and immigrants in Maine with client navigation for housing, jobs, childcare, health care and legal migration, plus youth programs and land access. Its Liberation Farms community farming program gives members land and resources to grow culturally relevant, chemical-free food in Wales, Maine.",
+  "who": "Somali Bantu and other refugee and immigrant families in the Lewiston area",
+  "start": "Call the office or read the program pages to ask about client navigation, youth programs or a farm plot.",
+  "phone": "207-784-5556",
+  "url": "https://somalibantumaine.org/",
+  "source": "https://somalibantumaine.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-usm-african-american-collection",
+  "name": "African American Collection of Maine (University of Southern Maine)",
+  "place": "Portland, Maine",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Part of USM's Jean Byers Sampson Center for Diversity in Maine. It holds personal papers and the archives of organizations active in Maine's African American community, mostly from the 20th century to today.",
+  "who": "Families, students and researchers looking into Black history in Maine",
+  "start": "Browse the collection catalog online, then use the Special Collections contact page to plan a visit.",
+  "phone": "",
+  "url": "https://usm.maine.edu/special-collections/research/african-american-collection/",
+  "source": "https://usm.maine.edu/special-collections/research/african-american-collection/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-black-owned-maine",
+  "name": "Black Owned Maine",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "shop",
+   "fund"
+  ],
+  "what": "A Maine nonprofit, founded in 2020 and based in Portland, that works across entrepreneurship, culture and economic justice. Its programs include a Maine business directory, business spotlights, tech cohorts and workshops, funding navigation, capital readiness and community grantmaking.",
+  "who": "Black entrepreneurs in Maine and anyone looking for Black-owned businesses",
+  "start": "Search the Maine business directory, or see the Get Involved page to join as an entrepreneur.",
+  "phone": "",
+  "url": "https://blackownedmaine.com/",
+  "source": "https://blackownedmaine.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "me-courts-marijuana-record-sealing",
+  "name": "Maine Judicial Branch: Sealing Your Criminal Record",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Explains how to ask a court to seal certain marijuana possession and cultivation convictions for crimes committed before January 30, 2017, once at least four years have passed since the whole sentence was finished. Sealing is not automatic: you file a Motion to Seal Criminal History (form CR-218) with the court where you were convicted, and the court holds a hearing.",
+  "who": "People with an older Maine marijuana conviction who meet the eligibility rules on the page",
+  "start": "Read the eligibility rules, then get form CR-218 from the court forms page or any District Court clerk's office and file it where you were convicted.",
+  "phone": "207-822-0792",
+  "url": "https://courts.maine.gov/help/criminal/sealing.html",
+  "source": "https://courts.maine.gov/help/criminal/sealing.html",
+  "checked": "2026-11-30"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "vt-clemmons-family-farm",
+  "name": "Clemmons Family Farm",
+  "place": "Charlotte, Vermont",
+  "need": "own",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "A nonprofit that owns and stewards the historic 138-acre Clemmons Farm as a model for preserving African American-owned land and cultural assets. It hosts arts and culture programs on African American and African diaspora history, gives paid work to Vermont artists, and rents its barn house, lawns and other spaces.",
+  "who": "Vermont artists, including those of the African diaspora, and schools, families and groups",
+  "start": "See the programs and events pages, or leave a message by phone to ask about a visit, a field trip or renting space.",
+  "phone": "765-560-5445",
+  "url": "https://www.clemmonsfamilyfarm.org/",
+  "source": "https://www.clemmonsfamilyfarm.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-african-american-heritage-trail",
+  "name": "Vermont African American Heritage Trail",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [],
+  "what": "A statewide set of museums and cultural sites, presented by the State of Vermont's tourism office, that tell the stories of Black Vermonters through exhibits, films, tours and self-guided visits, from the Underground Railroad and Civil War to today. Roadside markers and a printed brochure help plan a trip.",
+  "who": "Anyone exploring Black history in Vermont",
+  "start": "Pick sites from the trail page and check each site's own hours before you go.",
+  "phone": "",
+  "url": "https://vermontvacation.com/?p=1503",
+  "source": "https://vermontvacation.com/?p=1503",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-rokeby-museum",
+  "name": "Rokeby Museum",
+  "place": "Ferrisburgh, Vermont",
+  "need": "culture",
+  "also": [],
+  "what": "A museum on a nationally significant Underground Railroad site that tells the story of the Robinson family, abolitionists who lived there from 1793 to 1961. It has the Seeking Freedom exhibit, nine historic buildings, trails, school and group programs, and free virtual book discussions in winter.",
+  "who": "Visitors, students and groups learning Underground Railroad history",
+  "start": "Call ahead to confirm access, since the site notes it is open only for special events, school visits and by appointment outside its regular season.",
+  "phone": "802-877-3406",
+  "url": "https://rokeby.org/",
+  "source": "https://rokeby.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-professionals-of-color-network",
+  "name": "Vermont Professionals of Color Network (VT PoC)",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "business",
+   "work"
+  ],
+  "what": "A free network that promotes, supports and affirms Black, Indigenous and People of Color in Vermont, personally and professionally. It keeps a BIPOC business directory, jobs and internships boards, board-seat listings, trainings, networking events and affinity spaces.",
+  "who": "BIPOC professionals, business owners and job seekers in Vermont",
+  "start": "Join free on the site, then look over the business directory, jobs board and events.",
+  "phone": "",
+  "url": "https://vtpoc.net/",
+  "source": "https://vtpoc.net/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-office-of-racial-equity",
+  "name": "Vermont Office of Racial Equity",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A State of Vermont office that helps state agencies advance equity through training, policy guidance and research, and works with all three branches of state government to find disparities. It works with the Racial Equity Advisory Panel and hosts community events, including an annual conference.",
+  "who": "Vermonters who want to follow or take part in the state's racial equity work",
+  "start": "Check the events calendar and the policy and advocacy section on the site.",
+  "phone": "",
+  "url": "https://racialequity.vermont.gov/",
+  "source": "https://racialequity.vermont.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-aalv",
+  "name": "AALV (Association of Africans Living in Vermont)",
+  "place": "Burlington, Vermont",
+  "need": "work",
+  "also": [
+   "legal"
+  ],
+  "what": "Helps new Americans gain independence in their new communities through bridging case management, workforce development, behavioral health awareness, and interpreter and translation services. It also runs a legal services program, a youth program and New Farms for New Americans.",
+  "who": "Refugee and immigrant families in Vermont",
+  "start": "Call the Allen Street office to ask which program fits.",
+  "phone": "802-985-3106",
+  "url": "https://www.aalv-vt.org/",
+  "source": "https://www.aalv-vt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-courts-expungement-sealing",
+  "name": "Vermont Judiciary: Expunging and Sealing Criminal Records",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Explains how to expunge or seal Vermont criminal records by petition. It says a conviction for an offense that is no longer a crime can be expunged once the sentence is finished and restitution and surcharges are paid, and most petitions have no filing fee.",
+  "who": "Vermonters with an old conviction or charge, including for conduct that is no longer a crime",
+  "start": "Get your record, check eligibility on the page, then file a Petition to Expunge (form 200-00129) or Petition to Seal (form 200-00130). Call the Access and Resource Center with questions.",
+  "phone": "802-879-1185",
+  "url": "https://www.vtcourts.gov/criminal/expungement",
+  "source": "https://www.vtcourts.gov/criminal/expungement",
+  "checked": "2026-11-30"
+ }
+]

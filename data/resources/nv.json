@@ -1,0 +1,113 @@
+[
+ {
+  "id": "nv-urban-chamber-of-commerce",
+  "name": "Urban Chamber of Commerce",
+  "place": "Las Vegas, Nevada",
+  "need": "business",
+  "also": [
+   "fund",
+   "shop"
+  ],
+  "what": "A Las Vegas business chamber that runs the Nevada Capital Readiness Program for access to capital and capacity building, with a free Small Business Academy for participants. It also keeps a business directory and runs contracting and money-skills programs.",
+  "who": "Small business owners in the Las Vegas area",
+  "start": "Read the membership benefits page, or follow the Nevada Capital Readiness Program link for help with capital.",
+  "phone": "702-648-6222",
+  "url": "https://urbanchamber.org/",
+  "source": "https://urbanchamber.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-west-las-vegas-arts-center",
+  "name": "West Las Vegas Arts Center",
+  "place": "Las Vegas (Historic West Las Vegas), Nevada",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A City of Las Vegas arts center in the historic West Las Vegas neighborhood with low-cost dance, West African drum, film and theatre classes, Rites of Passage mentoring, a free open mic, Elder's Day and a Kwanzaa celebration. Rooms can be rented for $35 to $100 an hour.",
+  "who": "West Las Vegas families, youth, elders and community groups looking for classes or a place to meet",
+  "start": "Check the class list and rental rates on the city's page; the center is open Wednesday to Saturday, 8:30 a.m. to 6:30 p.m.",
+  "phone": "702-229-2787",
+  "url": "https://www.lasvegasnevada.gov/Residents/Parks-Facilities/West-Las-Vegas-Arts-Center",
+  "source": "https://www.lasvegasnevada.gov/Residents/Parks-Facilities/West-Las-Vegas-Arts-Center",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-pearson-pillars-westside",
+  "name": "Unsung Heroes of the Westside pillars, Pearson Community Center",
+  "place": "Las Vegas (Historic Westside), Nevada",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Clark County public art timeline of 21 illustrated pillars inside the Pearson Community Center that tells the Black history of the Westside, from early landowners and churches to the Las Vegas NAACP, the Moulin Rouge and Black-owned businesses.",
+  "who": "Anyone who wants to learn Historic Westside history, including school groups",
+  "start": "Visit the Pearson Community Center on Carey Avenue to see the pillars.",
+  "phone": "",
+  "url": "https://www.clarkcountynv.gov/government/departments/parks___recreation/services/public_art/projects/unsung-pillars-of-the-westside-a-timeline-of-legacy",
+  "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/services/public_art/projects/unsung-pillars-of-the-westside-a-timeline-of-legacy",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-our-story-inc",
+  "name": "Our Story, Inc.",
+  "place": "Reno, Nevada",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Reno group that shares the history and accomplishments of African Americans in Northern Nevada, with a library section, a Northern Nevada African American Firefighter Museum gallery and pages on Nevada's role in Juneteenth. It also profiles the Northern Nevada Black Cultural Awareness Society, which holds Reno's Martin Luther King Jr. dinner and Juneteenth celebration.",
+  "who": "Anyone researching Black history in Reno and Northern Nevada",
+  "start": "Browse the library and history pages on the site.",
+  "phone": "",
+  "url": "https://ourstoryinc.com/",
+  "source": "https://ourstoryinc.com/northern-nevada-black-cultural-awareness-society",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-naacp-tri-state-conference",
+  "name": "NAACP Tri-State Conference of Idaho-Nevada-Utah",
+  "place": "Las Vegas and Reno, Nevada",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP's regional conference for Idaho, Nevada and Utah. It lists adult branches and youth chapters in Las Vegas and Reno/Sparks and a college chapter at UNLV, and works on economic sustainability, education, health, criminal justice and voting rights.",
+  "who": "Nevadans who want to join the Las Vegas or Reno/Sparks NAACP branch or a youth or college unit",
+  "start": "Find the Las Vegas or Reno/Sparks unit on the conference site and ask about membership.",
+  "phone": "801-250-5088",
+  "url": "https://naacptristateinu.org/",
+  "source": "https://naacptristateinu.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-marijuana-pardon",
+  "name": "Marijuana possession pardon (Nevada State Board of Pardons Commissioners)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "In 2020 Nevada's Pardons Board pardoned everyone convicted in Nevada of possessing one ounce or less of marijuana, not for sale. To get the pardon document, people mail an application with their judgment of conviction or criminal history; there is no cost beyond the criminal history report fee and no lawyer is needed.",
+  "who": "People with an old Nevada conviction for possessing one ounce or less of marijuana",
+  "start": "Get your judgment of conviction from the court, fill out the Application for Marijuana Pardon, and mail both to the Pardons Board in Carson City.",
+  "phone": "775-687-6568",
+  "url": "https://pardons.nv.gov/",
+  "source": "https://pardons.nv.gov/uploadedFiles/pardonsnvgov/content/Home/Features/Marijuana.pdf",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-clark-county-record-sealing",
+  "name": "Sealing of Records, Clark County District Attorney",
+  "place": "Las Vegas (Clark County), Nevada",
+  "need": "legal",
+  "also": [],
+  "what": "The Clark County District Attorney's page explains what a Petition to Seal Records needs, including a current verified criminal history from the Nevada Criminal History Central Repository, and lists common reasons a petition is denied.",
+  "who": "People with Clark County arrests or convictions who want them sealed",
+  "start": "Request your verified criminal history from the Central Repository first, then prepare your petition using the page's checklist.",
+  "phone": "",
+  "url": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/criminal/sealing_of_records/",
+  "source": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/criminal/sealing_of_records/",
+  "checked": "2026-11-30"
+ }
+]

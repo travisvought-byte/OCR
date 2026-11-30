@@ -1,0 +1,78 @@
+[
+ {
+  "id": "ri-black-heritage-society",
+  "name": "Rhode Island Black Heritage Society",
+  "place": "Providence, Rhode Island",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Has collected, preserved and shared the history of people of African heritage in Rhode Island for 50 years, with more than 10,000 artifacts and 500 linear feet of records. It holds exhibitions, talks and gatherings, and runs BirthRiteRI, an outreach program for high school juniors and seniors.",
+  "who": "Anyone in Rhode Island who wants to learn Black history, including high school students",
+  "start": "Check the calendar on the site for upcoming programs.",
+  "phone": "401-343-2620",
+  "url": "https://riblackheritage.org/",
+  "source": "https://riblackheritage.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-equity-leadership-initiative",
+  "name": "Equity Leadership Initiative (Rhode Island Foundation)",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A year-long Rhode Island Foundation program that mentors leaders of color and opens doors for them, building a pipeline of leaders into positions of influence.",
+  "who": "Rhode Island leaders who identify as Black, Hispanic or Latino, Indigenous, Asian or multiracial and work in the public, private or nonprofit sector",
+  "start": "Check the program page for the next application window; the latest cohort it lists is 2023/2024.",
+  "phone": "",
+  "url": "https://www.rifoundation.org/eli",
+  "source": "https://www.rifoundation.org/eli",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-black-business-association",
+  "name": "Rhode Island Black Business Association (RIBBA)",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Supports entrepreneurs, small businesses and job seekers with business development, technical assistance, workforce training, mentorship and youth programs. Its Hub on Smith Street offers coworking and event space.",
+  "who": "Entrepreneurs, small business owners, job seekers and young adults in Rhode Island",
+  "start": "Look over the programs on the site, or call to ask about business coaching and training.",
+  "phone": "401-383-1179",
+  "url": "https://ribba.org/",
+  "source": "https://ribba.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-mbe-certification",
+  "name": "Minority Business Enterprise Compliance Office (Rhode Island)",
+  "place": "Statewide",
+  "need": "business",
+  "also": [],
+  "what": "The state office, in the Division of Equity, Diversity and Inclusion, that certifies minority-owned and women-owned business enterprises and other designations. It also offers enforcement, business assistance and advocacy so these firms can compete for contracts.",
+  "who": "Minority-owned and women-owned businesses in Rhode Island that want state contracts",
+  "start": "Apply for certification online through the office's secure portal, and call with questions.",
+  "phone": "401-574-8606",
+  "url": "https://dedi.ri.gov/division-units/minority-business-enterprise-compliance-office",
+  "source": "https://dedi.ri.gov/division-units/minority-business-enterprise-compliance-office",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-marijuana-possession-expungement",
+  "name": "Marijuana Possession Expungement (Rhode Island Judiciary)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Under the 2022 Cannabis Act, Rhode Island courts automatically expunge eligible marijuana possession charges at no cost; selling, delivering and manufacturing charges are not covered. Anyone who needs it sooner can file a free notice for expedited expungement, handled within five business days.",
+  "who": "People with past marijuana possession charges in Rhode Island courts",
+  "start": "Search the Judiciary Public Portal; if an eligible possession case still shows, file the expedited expungement notice with the court that heard it.",
+  "phone": "",
+  "url": "https://www.courts.ri.gov/Pages/MarijuanaPossessionExpungement.aspx",
+  "source": "https://www.courts.ri.gov/Pages/MarijuanaPossessionExpungement.aspx",
+  "checked": "2026-11-30"
+ }
+]
