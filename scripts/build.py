@@ -163,8 +163,19 @@ def cities_for(r):
     return found or ['elsewhere']
 
 
+def is_business(r):
+    # A single Black-owned business (not a directory): shown compact so long lists stay scannable.
+    return r['need'] == 'shop' and 'Listed as Black-owned' in r['what']
+
+
 def card(r, up='', level=3):
     h = f'h{level}'
+    if is_business(r):
+        kind = r['what'].split('. Listed')[0]
+        text = ' '.join([r['name'], r['place'], r['what']]).lower()
+        return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+                f'<{h}><a href="{E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
+                f'<p>{E(kind)} · {E(r["place"].split(",")[0])}</p></article>')
     area = 'Ohio' if r['area'] == 'OH' else 'National'
     tags = (f'<span class="tag {"oh" if r["area"] == "OH" else "us"}">{area}</span>'
             f'<span class="tag place">{icon("pin", up, "ico tico")}{E(r["place"])}</span>')
