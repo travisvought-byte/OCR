@@ -430,16 +430,39 @@ def build_home():
     cities = ''.join(f'<li><a href="city/{key}.html">{E(name)}</a></li>' for key, name, *_ in CITIES)
     comms = ''.join(f'<li><a href="c/{E(c["slug"])}.html">{E(c["name"])}</a></li>' for c in COMMUNITIES)
     np_total = sum(c['amount'] for c in NONPROFIT['cost'])
+    options = ''.join(f'<option value="city/{key}.html">{E(name)}</option>' for key, name, *_ in CITIES)
+    options += ''.join(f'<option value="c/{E(c["slug"])}.html">{E(c["name"])} ({E(dict((k, n) for k, n, *_ in CITIES).get(c["city"], ""))})</option>' for c in sorted(COMMUNITIES, key=lambda c: c['name']))
     body = f'''<section class="hero" aria-labelledby="hero-h">
-<div class="hero-text"><p class="kicker">{icon("pin")}Ohio, the United States and the world</p>
-<h1 id="hero-h">Build community. Find help.</h1>
-<p class="lede">A free guide for Black communities: how neighbors organize, own land, fund the work and gather, and where to find legal, health, housing, business and school help.</p>
-<p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(RES['OH'])}</strong> in Ohio</span><span><strong>{len(CITIES)}</strong> Ohio cities</span></p>
-<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="world.html">{icon("map")}World directory</a></p></div>
+<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, Ohio first</p>
+<h1 id="hero-h">Build community. Find help. Know your roots.</h1>
+<p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
+<form class="picker" action="ohio.html" onsubmit="var v=this.c.value;if(v){{location.href=v;return false}}">
+<label for="c">Find your community</label>
+<div class="pick-row"><select id="c" name="c" onchange="if(this.value)location.href=this.value"><option value="">Pick a city, neighborhood or town</option>{options}</select>
+<button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
+<p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span></p>
+<p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
+<div class="kente" aria-hidden="true"></div>
 
-<section aria-labelledby="build-h" class="block">
+<section class="how" aria-labelledby="how-h">
+<h2 id="how-h">{icon("community", "", "ico hico")}How Afromaps works</h2>
+<ol class="how3">
+<li><span class="num">1</span><h3>See what is here</h3><p>Every city and neighborhood has a page: the groups, help, history and good news already there, and what is still missing.</p><p><a href="ohio.html">Browse Ohio by city</a></p></li>
+<li><span class="num">2</span><h3>Ask for help or offer it</h3><p>Mutual aid: a ride, food, a room to meet in, a skill, volunteers. We connect neighbors and groups directly, and never post your details without your OK.</p><p><a href="{mail("Need help", "What do you need, where, and how can we reach you?")}">I need help</a> · <a href="{mail("I can help", "What can you offer, where, and how can we reach you?")}">I can help</a></p></li>
+<li><span class="num">3</span><h3>Host your community's page</h3><p>A church, block club, nonprofit, business or group of neighbors can host its community's page for free and grow it into a place to organize. We help build the rest.</p><p><a href="{mail("Host a community page on Afromaps", "Which community, and who you are:")}">Host a page</a></p></li>
+</ol>
+</section>
+
+<section class="panel" aria-labelledby="who-h">
+<h2 id="who-h">I'm…</h2>
+<p>Pick what fits. Some choices open another free guide built for you.</p>
+<ul class="who">{who}</ul>
+</section>
+
+'''
+    body += f'''<section aria-labelledby="build-h" class="block">
 <h2 id="build-h">{icon("organize", "", "ico hico")}Build community</h2>
 <p>{E(GROUPS[0]['intro'])}</p>
 {section_grid("build")}
@@ -458,12 +481,6 @@ def build_home():
 </section>
 
 {roots(2, full=False)}
-
-<section class="panel" aria-labelledby="who-h">
-<h2 id="who-h">I'm…</h2>
-<p>Pick what fits. Some choices open another free guide built for you.</p>
-<ul class="who">{who}</ul>
-</section>
 
 <section aria-labelledby="roots-home-h" class="roots">
 <h2 id="roots-home-h">{icon("tree", "", "ico hico")}Roots: history and genealogy</h2>

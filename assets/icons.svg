@@ -52,4 +52,4 @@
 <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></symbol>
 <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </defs>
-</svg>
+<symbol id="i-sankofa" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M32 56 C18 46 8 36 8 24 C8 15 14 10 21 10 C27 10 31 14 32 19 C33 14 37 10 43 10 C50 10 56 15 56 24 C56 36 46 46 32 56 Z"/><path fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" d="M21 10 C17 16 18 23 24 24 C28 25 29 20 26 18"/><path fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" d="M43 10 C47 16 46 23 40 24 C36 25 35 20 38 18"/><path fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" d="M32 56 L32 61 M26 60 L38 60"/></symbol></svg>
