@@ -1,0 +1,161 @@
+[
+ {
+  "id": "or-urban-league-of-portland",
+  "name": "Urban League of Portland",
+  "place": "Portland, Oregon",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "One of Oregon's oldest civil rights and social service organizations, serving Black communities in Oregon and Southwest Washington since 1945. Its programs cover advocacy and engagement, community health, housing assistance, senior services, workforce development, and youth and education.",
+  "who": "Black residents of Portland and Oregon looking for housing, job, health, senior or youth services, or a way to get involved",
+  "start": "Call the main line or visit the office at 3934 NE MLK Jr. Blvd. to ask which program fits.",
+  "phone": "503-280-2600",
+  "url": "https://ulpdx.org/",
+  "source": "https://ulpdx.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-albina-vision-trust",
+  "name": "Albina Vision Trust",
+  "place": "Portland, Oregon",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A community-driven nonprofit working to buy back land, rebuild community, and reroot Black legacies and futures on 94 acres of Portland's central city along the Willamette River. Its work covers housing, wealth building, education, transportation, clean energy, and the Albina Land Opportunity Fund.",
+  "who": "Black Portlanders and anyone connected to the historic Albina neighborhood",
+  "start": "Use the Stay Connected page on the site for updates and events such as the block party.",
+  "phone": "503-433-9122",
+  "url": "https://albinavision.org/",
+  "source": "https://albinavision.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-black-oregon-land-trust",
+  "name": "Black Oregon Land Trust",
+  "place": "Corbett, Oregon",
+  "need": "own",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit that holds land in trust for community benefit, building shared infrastructure so Black and Indigenous farmers, growers and land stewards can access land and build farming livelihoods.",
+  "who": "Black and Indigenous farmers, growers and land stewards in Oregon",
+  "start": "Read the Our Farms and Programs pages on the site, then call to ask about land access.",
+  "phone": "971-317-8795",
+  "url": "https://www.blackoregonlandtrust.org/",
+  "source": "https://www.blackoregonlandtrust.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-black-food-sovereignty-coalition",
+  "name": "Black Food Sovereignty Coalition",
+  "place": "Portland, Oregon",
+  "need": "aid",
+  "also": [
+   "own"
+  ],
+  "what": "Works so Black and Brown communities take part as owners and leaders in food systems. It runs farms and the Come Thru Market, and its posts describe a free produce market, a free kids' program, and home produce delivery.",
+  "who": "Black and Brown residents and farmers in the Portland area",
+  "start": "Check the site's posts for market dates and farmer recruitment, or use its Contact Us page.",
+  "phone": "",
+  "url": "https://www.blackfoodnw.org/",
+  "source": "https://www.blackfoodnw.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-commission-on-black-affairs",
+  "name": "Oregon Commission on Black Affairs",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A state policy advisory body working toward economic, social, legal and political equality for African American and Black Oregonians. Its priorities are education, jobs and the economy, healthcare, justice and policing, stable families and housing, environmental justice, and civic engagement.",
+  "who": "Black Oregonians who want a voice in state policy or a seat on the commission",
+  "start": "Join a public meeting by Zoom using the registration links on the page, or apply to serve through the member application link.",
+  "phone": "503-910-3090",
+  "url": "https://www.oregon.gov/oac/ocba/pages/index.aspx",
+  "source": "https://www.oregon.gov/oac/ocba/pages/index.aspx",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-oregon-black-pioneers",
+  "name": "Oregon Black Pioneers",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An independent nonprofit historical society, based in Portland, that preserves Oregon's Black history through research, exhibits, education and programs. It offers online and traveling exhibits, K-12 lesson plans and school visits, and tours of Black historic sites around the state.",
+  "who": "Anyone learning Oregon's Black history, plus schools and communities that want an exhibit or speaker",
+  "start": "Browse the online exhibits, or check the site for traveling exhibits and tours near you.",
+  "phone": "503-420-7728",
+  "url": "https://oregonblackpioneers.org/",
+  "source": "https://oregonblackpioneers.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-pcri",
+  "name": "Portland Community Reinvestment Initiatives (PCRI)",
+  "place": "North and Northeast Portland, Oregon",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A nonprofit community development organization that owns more than 700 affordable rental units, mostly in North and Northeast Portland, and runs a homeownership program that helps renters become first-time buyers.",
+  "who": "Low-income families in North and Northeast Portland renting or hoping to buy a first home",
+  "start": "Read about rentals and the Homeownership Program on the site, then call the office.",
+  "phone": "503-288-2923",
+  "url": "https://pcrihome.org/",
+  "source": "https://pcrihome.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-self-enhancement-inc",
+  "name": "Self Enhancement, Inc. (SEI)",
+  "place": "Portland, Oregon",
+  "need": "school",
+  "also": [
+   "housing"
+  ],
+  "what": "Works with Portland's underserved youth and families through in-school, after-school and summer programs, parent engagement, family and community services, housing assistance, and affordable housing development.",
+  "who": "Portland youth and their families",
+  "start": "Look over the program list on the site and call to ask about enrollment.",
+  "phone": "503-249-1721",
+  "url": "https://www.selfenhancement.org/",
+  "source": "https://www.selfenhancement.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-meso",
+  "name": "Micro Enterprise Services of Oregon (MESO)",
+  "place": "Portland, Oregon",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "A nonprofit offering business coaching, education, flexible loans, and matched savings accounts (IDAs) for under-resourced and excluded entrepreneurs.",
+  "who": "Entrepreneurs in the Portland metro area; lending and education also reach businesses across Oregon and SW Washington",
+  "start": "Call or visit the office at 2201 NE Columbia Blvd to ask about coaching, a loan or matched savings.",
+  "phone": "503-841-3351",
+  "url": "https://mesopdx.org/",
+  "source": "https://mesopdx.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "or-marijuana-pardon-set-aside",
+  "name": "Oregon marijuana pardon and set-aside (Oregon Judicial Department)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Oregon's 2022 governor's pardon sealed qualifying state convictions for possessing one ounce or less of marijuana. The courts explain how to get a copy of the sealing order, and people whose marijuana convictions were not pardoned can ask the court for a set-aside.",
+  "who": "People with past Oregon marijuana convictions",
+  "start": "Request a copy of your sealing order through the court's marijuana pardon page; if your conviction wasn't pardoned, apply for a set-aside with the court's forms.",
+  "phone": "",
+  "url": "https://www.courts.oregon.gov/forms/Pages/marijuana-pardon.aspx",
+  "source": "https://www.courts.oregon.gov/forms/Documents/GovernorMarijuanaPardonFAQs.pdf",
+  "checked": "2026-11-30"
+ }
+]

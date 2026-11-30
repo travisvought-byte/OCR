@@ -1,0 +1,141 @@
+[
+ {
+  "id": "ut-project-success-coalition",
+  "name": "Project Success Coalition",
+  "place": "Ogden, Utah",
+  "need": "organize",
+  "also": [
+   "culture",
+   "health"
+  ],
+  "what": "A nonprofit serving Utah's African American community since 1989 with health and wellness, education and cultural arts programs for youth and families. It hosts the Juneteenth Utah Festival and a monthly State of Black Utah gathering of organizations, leaders and residents.",
+  "who": "African American youth, families and community members in Ogden and across Utah",
+  "start": "Come to a State of Black Utah gathering, held the last Friday of each month, or call the office.",
+  "phone": "801-394-0924",
+  "url": "https://projectsuccessinc.org/",
+  "source": "https://projectsuccessinc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-black-roundtable",
+  "name": "Utah Black Roundtable",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "A statewide coalition of people, groups and organizations working on issues that affect Black and African American Utahns, including education, justice, health and economic development. It holds town meetings and panels, runs a Utah Black Voters Matter page, and held a State of Black Utah town hall series in 2026.",
+  "who": "Black Utahns and groups who want to work on policy and community issues",
+  "start": "Fill out the membership form on the site or attend the next town hall.",
+  "phone": "",
+  "url": "https://www.utahblackroundtable.org/",
+  "source": "https://www.utahblackroundtable.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-mlk-human-rights-commission",
+  "name": "Utah Martin Luther King Jr. Human Rights Commission",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A state commission of public, private and nonprofit leaders, set up in 1991 and written into law in 2019, that brings Dr. King's message of nonviolence and civil rights to all Utahns through MLK Day observances, youth events and community projects. Members of the public can apply to serve.",
+  "who": "Utah residents and groups planning MLK Day service or civil rights education",
+  "start": "Use the commission's MLK Day toolkit, or apply for a seat through the state boards site.",
+  "phone": "",
+  "url": "https://multicultural.utah.gov/mlk/",
+  "source": "https://multicultural.utah.gov/mlk/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-naacp-salt-lake",
+  "name": "NAACP Salt Lake Branch",
+  "place": "Salt Lake City, Utah",
+  "need": "join",
+  "also": [],
+  "what": "The NAACP branch for Salt Lake County, with community empowerment programs, scholarships, an annual Dr. Martin Luther King Jr. luncheon and a Freedom Fund banquet. General membership meetings are held the third Tuesday of each month at 6 p.m.",
+  "who": "Salt Lake County residents who want to join civil rights work, and students looking for scholarships",
+  "start": "Attend a general membership meeting on the third Tuesday of the month, or call about membership.",
+  "phone": "801-250-5088",
+  "url": "https://www.naacp-saltlakebranch.org/",
+  "source": "https://www.naacp-saltlakebranch.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-naacp-ogden",
+  "name": "NAACP Ogden Branch",
+  "place": "Ogden, Utah",
+  "need": "join",
+  "also": [
+   "legal"
+  ],
+  "what": "A Northern Utah NAACP branch, founded in 1944, that works on civil rights, housing and job discrimination, and access to education and voting. It takes civil rights complaints and shares an expungement overview and a student loan forgiveness toolkit.",
+  "who": "Northern Utah residents facing discrimination or wanting to join civil rights work",
+  "start": "Use the complaint process on the site if you think your civil rights were violated, or become a member.",
+  "phone": "",
+  "url": "https://naacpogden.org/",
+  "source": "https://naacpogden.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-sema-hadithi-foundation",
+  "name": "Sema Hadithi African American Heritage and Culture Foundation",
+  "place": "West Valley City, Utah",
+  "need": "culture",
+  "also": [],
+  "what": "Researches, preserves and shares African American history and culture in Utah and the Mountain West through exhibits, virtual museum rooms, Black history walking and bus tours, an annual forum and historic site preservation.",
+  "who": "Anyone in Utah who wants to learn Black history, including schools and groups booking tours",
+  "start": "Call or text the foundation to book a Black history tour, or check its events calendar.",
+  "phone": "385-955-0304",
+  "url": "https://semahadithifoundation.org/",
+  "source": "https://semahadithifoundation.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-afro-utah-festival",
+  "name": "Afro Utah Festival (GK Folks Foundation)",
+  "place": "Salt Lake City, Utah",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free yearly festival of Afro heritage with music, dance, food, fashion, art, family activities and workshops, produced by the nonprofit GK Folks Foundation. In 2026 it was held at the Salt Lake City Public Library.",
+  "who": "Families and anyone in Utah who wants to celebrate African and diaspora culture; vendors and performers can apply",
+  "start": "Check the site for next year's date, or apply to take part as a vendor, performer or volunteer.",
+  "phone": "808-237-0543",
+  "url": "https://afroutah.org/",
+  "source": "https://afroutah.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-black-chamber",
+  "name": "Utah Black Chamber",
+  "place": "Salt Lake City, Utah",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "Supports Black-owned businesses in Utah through education, access to capital and partnerships, including events, webinars, financial sponsorships, professional upskilling and a Financial Capacity Program.",
+  "who": "Black business owners and professionals in Utah",
+  "start": "Join as a member on the site or look into the Financial Capacity Program.",
+  "phone": "801-747-9134",
+  "url": "https://www.utahblackchamber.com/",
+  "source": "https://www.utahblackchamber.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-black-physicians-of-utah",
+  "name": "Black Physicians of Utah",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "A community of Black physicians, residents and medical students that holds public health and wellness events, shares health and mental health resources, and links to a healthcare provider directory and a directory of licensed Black therapists in Utah. It also mentors students who want to become doctors.",
+  "who": "Black and underserved Utahns looking for health information or a provider, and aspiring physicians",
+  "start": "Use the provider directory on the site or join an upcoming health talk.",
+  "phone": "",
+  "url": "https://bpou.org/",
+  "source": "https://bpou.org/",
+  "checked": "2026-11-30"
+ }
+]

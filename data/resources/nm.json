@@ -1,0 +1,84 @@
+[
+ {
+  "id": "nm-office-african-american-affairs",
+  "name": "New Mexico Office of African American Affairs",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "business",
+   "health"
+  ],
+  "what": "A state agency that works to expand opportunity and improve quality of life for African Americans in New Mexico through education, economic empowerment, health advocacy, civic participation and cultural preservation.",
+  "who": "Black New Mexicans and community groups across the state",
+  "start": "Use the Let Us Help page on the site, or check its events calendar.",
+  "phone": "866-747-6935",
+  "url": "https://www.oaaa.state.nm.us/",
+  "source": "https://www.oaaa.state.nm.us/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-african-american-performing-arts-center",
+  "name": "African American Performing Arts Center (AAPAC)",
+  "place": "Albuquerque, New Mexico",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Run by the state Office of African American Affairs, the center is a space for celebrating, preserving and advancing African American arts, history and heritage, with an exhibit hall, a theater, events and performances, and space for rent.",
+  "who": "Artists, families and community groups looking for Black arts programs or a place to hold an event",
+  "start": "See the Rental and Booking section of the AAPAC pages, or check upcoming events and performances.",
+  "phone": "866-747-6935",
+  "url": "https://www.oaaa.state.nm.us/aapac-history/",
+  "source": "https://www.oaaa.state.nm.us/aapac-history/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-black-leadership-council",
+  "name": "New Mexico Black Leadership Council",
+  "place": "Albuquerque, New Mexico",
+  "need": "lead",
+  "also": [
+   "organize",
+   "culture"
+  ],
+  "what": "An Albuquerque nonprofit that builds leadership and partnerships for Black New Mexicans. It runs the nonpartisan Black Voters Collaborative, the Chisholm Table coalition of Black-led and other groups, the New Mexico Black History Festival, and reAGENTS for middle schoolers in the International District.",
+  "who": "Black New Mexicans and groups who want to lead, vote, organize or take part in Black cultural events",
+  "start": "Check upcoming events on the site and subscribe to the newsletter.",
+  "phone": "505-407-6784",
+  "url": "https://nmblc.org/",
+  "source": "https://nmblc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-unm-african-american-student-services",
+  "name": "African American Student Services, University of New Mexico",
+  "place": "Albuquerque, New Mexico",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "UNM's office for Black students, with Sankofa peer mentoring, a Summer Bridge Academy, a research fellowship, a scholarships page, a Kwanzaa celebration and the Ujima guide to Black-owned businesses.",
+  "who": "Black students at UNM and students thinking about attending",
+  "start": "Visit the office in Mesa Vista Hall, Room 1130, weekdays 8 a.m. to 5 p.m., or schedule an advisement appointment on the site.",
+  "phone": "505-277-5645",
+  "url": "https://afro.unm.edu/",
+  "source": "https://afro.unm.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-cannabis-automatic-expungement",
+  "name": "Automatic cannabis record expungement (New Mexico Courts)",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "Under New Mexico's Cannabis Regulation Act, records for cannabis conduct that is no longer a crime are expunged automatically. A court rule updated in October 2025 has the Administrative Office of the Courts check for eligible records that were missed and request expedited expungement.",
+  "who": "People with an old New Mexico cannabis arrest or conviction",
+  "start": "Check your record; if an eligible cannabis charge still shows, contact the court that heard the case.",
+  "phone": "",
+  "url": "https://nmcourts.gov/",
+  "source": "https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2025/10/Rule-1-077.1-NMRA.pdf",
+  "checked": "2026-11-30"
+ }
+]

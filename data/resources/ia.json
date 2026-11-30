@@ -1,0 +1,66 @@
+[
+ {
+  "id": "ia-african-american-museum-of-iowa",
+  "name": "African American Museum of Iowa",
+  "place": "Cedar Rapids, Iowa",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Iowa's statewide museum for preserving and teaching African American history and culture in the state. It offers tours, traveling exhibits, research services, an oral history collection, and education programs for youth and adults.",
+  "who": "Anyone who wants to learn Black history in Iowa, including schools, families and researchers",
+  "start": "Check the museum's site for upcoming events and visit details, or ask about a tour or a traveling exhibit.",
+  "phone": "",
+  "url": "https://blackiowa.org/",
+  "source": "https://blackiowa.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-urban-dreams",
+  "name": "Urban Dreams",
+  "place": "Iowa",
+  "need": "aid",
+  "also": [
+   "lead"
+  ],
+  "what": "A nonprofit working since 1985 to remove barriers for underserved and underrepresented people. It runs a food pantry, youth services, free community events such as a car check-up, and voter outreach, including the Brown and Black Presidential Forum.",
+  "who": "Des Moines residents, youth and families who need food or support",
+  "start": "Look on the site for food pantry details and upcoming community events.",
+  "phone": "",
+  "url": "https://www.urbandreams.org/",
+  "source": "https://www.urbandreams.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-jesse-cosby-neighborhood-center",
+  "name": "Jesse Cosby Neighborhood Center",
+  "place": "Waterloo, Iowa",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "what": "A neighborhood center on Mobile Street that helps families and seniors with rent, utilities, food and senior care. It runs a senior center, a food pantry and a community garden.",
+  "who": "Waterloo neighborhood families and seniors who need help with rent, utilities or food",
+  "start": "Call the center Monday through Thursday, 8 a.m. to 3 p.m., to ask about rent, utility or food help.",
+  "phone": "319-234-1793",
+  "url": "https://www.jessecosby.org/",
+  "source": "https://www.jessecosby.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ia-nisaa-african-family-services",
+  "name": "Nisaa African Family Services",
+  "place": "Des Moines, Iowa",
+  "need": "health",
+  "also": [
+   "legal"
+  ],
+  "what": "Gives free, confidential, culturally specific support to African immigrant and refugee survivors of domestic violence, sexual assault and female genital mutilation/cutting in Iowa. Services include crisis intervention, legal support and youth programs.",
+  "who": "African immigrant and refugee survivors of violence in Iowa",
+  "start": "Call the helpline to talk with an advocate.",
+  "phone": "844-269-6203",
+  "url": "https://nisaa-afs.org/",
+  "source": "https://nisaa-afs.org/",
+  "checked": "2026-11-30"
+ }
+]
