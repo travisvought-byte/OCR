@@ -1,0 +1,111 @@
+[
+ {
+  "id": "de-metro-wilmington-urban-league",
+  "name": "Metropolitan Wilmington Urban League",
+  "place": "Wilmington, Delaware",
+  "need": "join",
+  "also": [
+   "organize",
+   "housing"
+  ],
+  "what": "Runs the James H. Gilliam Sr. Fellowship, which trains civic leaders in policy research and coalition building, plus Project Ready for Wilmington-area students, RiseUP! for justice-involved people, and food justice work. With the Delaware State Housing Authority it also offers rental help to prevent eviction.",
+  "who": "Wilmington-area residents, students, and emerging community leaders",
+  "start": "Read the programs page, then call the office (Monday to Friday, 9 to 5) about the program you want.",
+  "phone": "302-622-4300",
+  "url": "https://mwul.org/",
+  "source": "https://mwul.org/programs/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-christina-cultural-arts-center",
+  "name": "Christina Cultural Arts Center",
+  "place": "Wilmington, Delaware",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "An arts center whose mission is to empower underserved communities through arts education, with schools of music, dance, visual art and drama and an early childhood program. Tuition uses a sliding fee scale.",
+  "who": "Children, teens and adults in Wilmington",
+  "start": "Look at class registration on the site, or call the Market Street center.",
+  "phone": "302-652-0101",
+  "url": "https://ccacde.org/",
+  "source": "https://ccacde.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-positively-dover-african-american-festival",
+  "name": "Positively Dover African American Festival (Inner City Cultural League)",
+  "place": "Dover, Delaware",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "The Inner City Cultural League, a nonprofit, organizes this yearly Central Delaware festival celebrating African American heritage and culture. The 2026 festival was held June 27 on Legislative Mall.",
+  "who": "Central Delaware families and local vendors",
+  "start": "Watch the Inner City Cultural League site for the next festival date and vendor registration.",
+  "phone": "302-883-2180",
+  "url": "https://icclarts.org/",
+  "source": "https://icclarts.org/aaf-2026",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-harriet-tubman-byway",
+  "name": "Harriet Tubman Underground Railroad Byway",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [],
+  "what": "A self-guided driving tour of Underground Railroad sites, with 98 miles through Delaware. One stop is the Center for African American Heritage at the Delaware History Museum in Wilmington, home to the Journey to Freedom exhibit.",
+  "who": "Families, students and visitors exploring Delaware's Black history",
+  "start": "Pick stops from the byway site and plan a drive; call the Delaware History Museum (302-655-7161) before visiting the Wilmington stop.",
+  "phone": "410-228-1000",
+  "url": "https://harriettubmanbyway.org/",
+  "source": "https://harriettubmanbyway.org/?p=2415",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-black-chamber-of-commerce",
+  "name": "Delaware Black Chamber of Commerce",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Supports Black-owned businesses throughout Delaware with education, training and advocacy. Programs include a Minority Supplier Diversity Program, Minorities in Construction, Pitch Perfect and a small business accelerator.",
+  "who": "Black business owners and entrepreneurs in Delaware",
+  "start": "Read the program list on the About page, or call the Wilmington office.",
+  "phone": "302-384-7761",
+  "url": "https://debcc.org/",
+  "source": "https://debcc.org/about/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-delaware-state-university",
+  "name": "Delaware State University",
+  "place": "Dover, Delaware",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university founded in 1891, with its main campus in Dover and courses offered in Wilmington and elsewhere in Delaware.",
+  "who": "Students looking at an HBCU in Delaware",
+  "start": "Use the Apply Now page, or request information or a campus visit on the site.",
+  "phone": "302-857-6060",
+  "url": "https://www.desu.edu/",
+  "source": "https://www.desu.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-omc-social-equity",
+  "name": "Delaware Office of the Marijuana Commissioner Social Equity Program",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "business"
+  ],
+  "what": "Opens marijuana business licensing to people with past marijuana convictions and residents of neighborhoods heavily affected by past enforcement. It offers reserved licenses, lower application fees and technical help with applying.",
+  "who": "Delawareans with past marijuana convictions or who live in heavily affected areas",
+  "start": "Read the eligibility rules on the page, then contact the Office of the Marijuana Commissioner about the application process.",
+  "phone": "",
+  "url": "https://omc.delaware.gov/adult/socialEquity/",
+  "source": "https://omc.delaware.gov/adult/socialEquity/",
+  "checked": "2026-11-30"
+ }
+]

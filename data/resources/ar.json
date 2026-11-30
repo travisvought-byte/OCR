@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ar-urban-league-state",
+  "name": "Urban League of the State of Arkansas",
+  "place": "Little Rock, Arkansas",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Works to advance equal opportunity for Arkansans through advocacy, partnerships and programs in justice and civic engagement, housing, education and youth, health, and economic empowerment, including an entrepreneurship program and a job bank.",
+  "who": "Arkansans looking for jobs, business help, youth programs or a way to get involved",
+  "start": "Look at the ULSA Job Bank and program pages on the site, or call the Little Rock office.",
+  "phone": "501-379-1597",
+  "url": "https://ulark.org/",
+  "source": "https://ulark.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-naacp-state-conference",
+  "name": "Arkansas State Conference NAACP",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The state conference of the NAACP, which provides leadership and support for local branches, youth councils and college chapters across Arkansas and advocates for civil rights.",
+  "who": "Arkansans who want to join a local NAACP branch, youth council or college chapter",
+  "start": "Use the Join link on the site and connect with a local unit near you.",
+  "phone": "",
+  "url": "https://ascnaacp.org/",
+  "source": "https://ascnaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-mosaic-templars",
+  "name": "Mosaic Templars Cultural Center",
+  "place": "Little Rock, Arkansas",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "A state museum of African American history and culture in Arkansas, run by the Division of Arkansas Heritage, with the Arkansas Black Hall of Fame gallery, research resources, events and room rentals. Admission is free.",
+  "who": "Anyone, including families, students and people researching Black Arkansas history",
+  "start": "Visit Tuesday through Saturday, 9 a.m. to 5 p.m., or ask about the research services and rentals.",
+  "phone": "501-683-3593",
+  "url": "https://www.arkansasheritage.com/mosaic-templars-cultural-center/mtcc-home",
+  "source": "https://www.arkansasheritage.com/mosaic-templars-cultural-center/mtcc-home",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-central-high-nhs",
+  "name": "Little Rock Central High School National Historic Site",
+  "place": "Little Rock, Arkansas",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service site honoring the Little Rock Nine at the school at the center of the 1957 desegregation crisis, with a visitor center, ranger programs, a commemorative garden and free field trips and teacher workshops.",
+  "who": "Visitors, students, school groups and teachers",
+  "start": "Stop at the visitor center; ranger programs are offered at 1 p.m. and the programs page explains reservations.",
+  "phone": "501-374-1957",
+  "url": "https://www.nps.gov/chsc/index.htm",
+  "source": "https://www.nps.gov/chsc/index.htm",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-uapb-small-farm-program",
+  "name": "UAPB Small Farm Program",
+  "place": "Pine Bluff, Arkansas",
+  "need": "own",
+  "also": [
+   "legal",
+   "business"
+  ],
+  "what": "A University of Arkansas at Pine Bluff extension program that helps small producers use USDA loan, conservation and insurance programs, and offers farm business training, a beginning farmer program, land retention help and an heirs' property program with will clinics and limited free legal consultations.",
+  "who": "Small farmers and landowners in Arkansas, especially those who have not used university or USDA help before",
+  "start": "Fill out the Small Farm Outreach Entrance Questionnaire on the program page, or call the program office.",
+  "phone": "870-575-8161",
+  "url": "https://uapb.edu/academics/safhs/1890-cooperative-extension/small-farm-program/",
+  "source": "https://uapb.edu/academics/safhs/1890-cooperative-extension/small-farm-program/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-black-hall-of-fame-grants",
+  "name": "Arkansas Black Hall of Fame Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "culture"
+  ],
+  "what": "Honors African Americans with Arkansas ties and uses its yearly induction event to fund grants to nonprofits serving African American and other underserved communities, in areas such as education, health and social well-being.",
+  "who": "Arkansas nonprofits serving African American and underserved communities",
+  "start": "Read the grants page on the site; applications are taken through the Arkansas Community Foundation.",
+  "phone": "501-503-1092",
+  "url": "https://www.arblackhalloffame.org/",
+  "source": "https://www.arblackhalloffame.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-minority-health-commission",
+  "name": "Arkansas Minority Health Commission",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "fund"
+  ],
+  "what": "A state commission working to give minority Arkansans equal access to preventive health care. It studies gaps in care, runs a mobile health unit and offers mini-grants.",
+  "who": "Minority Arkansans and community groups working on health",
+  "start": "Call to schedule the mobile health unit or to ask about the next mini-grant cycle.",
+  "phone": "501-686-2720",
+  "url": "https://healthy.arkansas.gov/programs-services/topics/arkansas-minority-health-commission",
+  "source": "https://healthy.arkansas.gov/programs-services/topics/arkansas-minority-health-commission",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-uapb",
+  "name": "University of Arkansas at Pine Bluff",
+  "place": "Pine Bluff, Arkansas",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university in Pine Bluff offering more than 40 degree programs, with schools of agriculture, fisheries and human sciences, arts and sciences, business and management, and education.",
+  "who": "Students seeking a college degree",
+  "start": "Look at the degree programs and apply through the admissions pages on the site.",
+  "phone": "870-575-8000",
+  "url": "https://uapb.edu/",
+  "source": "https://uapb.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-philander-smith",
+  "name": "Philander Smith University",
+  "place": "Little Rock, Arkansas",
+  "need": "school",
+  "also": [],
+  "what": "A private, historically Black university in downtown Little Rock, founded in 1877 and affiliated with the United Methodist Church, offering undergraduate programs, an MBA and health programs. It is the only UNCF member school in Arkansas.",
+  "who": "Students seeking an undergraduate or graduate degree",
+  "start": "Apply through the admissions pages on the site.",
+  "phone": "501-375-9845",
+  "url": "https://www.philander.edu/",
+  "source": "https://www.philander.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-arkansas-baptist-college",
+  "name": "Arkansas Baptist College",
+  "place": "Little Rock, Arkansas",
+  "need": "school",
+  "also": [],
+  "what": "A private, historically Black Baptist liberal arts college in Little Rock with open admission for recent high school graduates, GED holders, transfer students and returning adult learners.",
+  "who": "New, transfer and returning adult students",
+  "start": "Gather a high school transcript or GED, photo ID and a FAFSA, then apply through the Office of Admissions.",
+  "phone": "501-420-1234",
+  "url": "https://www.arkansasbaptist.edu/",
+  "source": "https://www.arkansasbaptist.edu/enrollment/office-of-admissions",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ar-shorter-college",
+  "name": "Shorter College",
+  "place": "North Little Rock, Arkansas",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A private, two-year historically Black college sponsored by the African Methodist Episcopal Church, offering associate degrees, certificates, workforce training and adult education, with open enrollment for high school or GED graduates.",
+  "who": "Students seeking a two-year degree, a certificate or job training",
+  "start": "Apply with a high school diploma or GED through the site.",
+  "phone": "501-374-6305",
+  "url": "https://shortercollege.edu/",
+  "source": "https://shortercollege.edu/shorter-college-history/",
+  "checked": "2026-11-30"
+ }
+]
