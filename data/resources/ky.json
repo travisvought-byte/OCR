@@ -89,5 +89,130 @@
   "url": "https://www.simmonscollegeky.edu/",
   "source": "https://www.simmonscollegeky.edu/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-naacp-state-conference",
+  "name": "NAACP Kentucky State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The Kentucky state conference of the NAACP. It holds a yearly state convention and invites people to volunteer, partner with it, help with its community service work and join the NAACP.",
+  "who": "Kentuckians who want to join or work with the NAACP",
+  "start": "Check the Units page on the site for local branches, then join through the NAACP membership link.",
+  "phone": "833-622-7229",
+  "url": "https://www.kynaacp.org/",
+  "source": "https://www.kynaacp.org/contact-us",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-urban-league-lexington",
+  "name": "Urban League of Lexington-Fayette County",
+  "place": "Lexington, Kentucky",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Lexington's Urban League, founded in 1968, works so African Americans and the disadvantaged achieve equity. It runs affordable housing in Fayette County, education programs and scholarships, free career training, justice and civic programs, and a youth innovation program for high school students.",
+  "who": "African Americans and others in Lexington and Fayette County; the youth program is for 9th to 12th graders in Central Kentucky",
+  "start": "Call or visit 148 Deweese Street and ask about the housing, education, jobs or justice program you need.",
+  "phone": "859-233-1561",
+  "url": "https://www.ullexfay.org/",
+  "source": "https://www.ullexfay.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-100-black-men-louisville",
+  "name": "100 Black Men of Louisville",
+  "place": "Louisville, Kentucky",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "The Louisville chapter of 100 Black Men. Its service program covers education, economic empowerment, health and wellness, and mentoring, and it takes scholarship applications and new members.",
+  "who": "Men in Louisville who want to join and mentor, and young people looking for mentoring or a scholarship",
+  "start": "Read the Mentoring and Scholarship Application pages on the site, or use the Join page to become a member.",
+  "phone": "",
+  "url": "https://100bmol.org/",
+  "source": "https://www.100bmol.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-camp-nelson-national-monument",
+  "name": "Camp Nelson National Monument",
+  "place": "Nicholasville, Kentucky",
+  "need": "culture",
+  "also": [],
+  "what": "A National Park Service site where the U.S. Army ran a recruitment and training center for United States Colored Troops and a refugee camp for their families during the Civil War. Visitors can see the visitor center and museum and the barracks, join ranger-led tours and walk nearly 5 miles of trails.",
+  "who": "Anyone who wants to learn about Black soldiers, refugees and the end of slavery in Kentucky",
+  "start": "Check the current fall and winter hours on the park site, then visit 6614 Old Danville Loop 2 Road.",
+  "phone": "859-881-5716",
+  "url": "https://www.nps.gov/cane/",
+  "source": "https://www.nps.gov/cane/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-change-today-change-tomorrow",
+  "name": "Change Today, Change Tomorrow",
+  "place": "Louisville, Kentucky",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "A Black woman-led Louisville group working on food justice, community engagement and public health. Its Feed the West program gives free healthy groceries three times a week to West End residents, and its Zero Hunger Mobile Market is a grocery store on wheels that takes EBT.",
+  "who": "Louisville's Black community, especially the West End; the site says it never turns anyone away and does not ask for proof of need",
+  "start": "Go to a Feed the West distribution, or check the mobile market calendar on the site.",
+  "phone": "502-512-2160",
+  "url": "https://change-today.org/",
+  "source": "https://change-today.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-black-soil",
+  "name": "Black Soil",
+  "place": "Lexington and statewide, Kentucky",
+  "need": "own",
+  "also": [
+   "aid"
+  ],
+  "what": "A Lexington-based group whose mission is to reconnect Black Kentuckians to their heritage in agriculture. It connects families with Black farmers and producers through farm tours, farm-to-table dinners, workshops and training, marketing help for farmers, and free food distribution pop-ups.",
+  "who": "Black farmers, growers and producers across Kentucky, and families who want to buy from them",
+  "start": "Look at the events and partnerships on the site.",
+  "phone": "",
+  "url": "https://www.blacksoilky.com/",
+  "source": "https://apps.legislature.ky.gov/CommitteeDocuments/345/30810/Black%20Soil%20KY%20Overview.pdf",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-louisville-central-community-centers",
+  "name": "Louisville Central Community Centers",
+  "place": "Louisville, Kentucky (Russell)",
+  "need": "gather",
+  "also": [
+   "work"
+  ],
+  "what": "A community center at 1300 W. Muhammad Ali Blvd. with programs for children and families: early education for infants and preschoolers, out-of-school programs for school-age youth, job help for adults, and money management and homeownership help. It is also building its Old Walnut Street project.",
+  "who": "Families in the Russell neighborhood and west Louisville",
+  "start": "Call or visit the center and ask about child, youth or adult services.",
+  "phone": "502-583-8821",
+  "url": "https://www.lcccnews.org/",
+  "source": "https://www.lcccnews.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-mwbe-certification",
+  "name": "Kentucky Minority and Women Business Enterprise Certification Program",
+  "place": "Statewide",
+  "need": "business",
+  "also": [],
+  "what": "A Finance and Administration Cabinet certification program that encourages growth among Kentucky businesses owned by minorities and women. Certification helps them expand their markets and compete for work in other states that require home-state certification.",
+  "who": "Minority-owned and women-owned businesses in Kentucky",
+  "start": "Read the Am I Eligible? and Application & Instructions pages linked from the program page.",
+  "phone": "502-564-2875",
+  "url": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/minority-and-women-business-enterprise-certification-program/Pages/default.aspx",
+  "source": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/minority-and-women-business-enterprise-certification-program/Pages/default.aspx",
+  "checked": "2026-11-30"
  }
 ]
