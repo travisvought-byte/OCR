@@ -1,0 +1,1692 @@
+{
+"note": "Made by scripts/geocode_places.py from GeoNames city points (CC BY 4.0). Do not edit by hand.",
+"places": {
+"AK|Anchorage, Alaska": [
+[
+61.2181,
+-149.9003,
+"Anchorage"
+]
+],
+"AK|Statewide": [],
+"AL|Alabama Black Belt (Selma, Camden, Linden and nearby)": [
+[
+32.4074,
+-87.0211,
+"Selma"
+]
+],
+"AL|Birmingham, Alabama": [
+[
+33.5207,
+-86.8025,
+"Birmingham"
+]
+],
+"AL|Fairfield, Alabama": [],
+"AL|Huntsville, Alabama": [
+[
+34.7304,
+-86.5859,
+"Huntsville"
+]
+],
+"AL|Mobile, Alabama": [
+[
+30.6944,
+-88.043,
+"Mobile"
+]
+],
+"AL|Mobile, Alabama (Africatown)": [
+[
+30.6944,
+-88.043,
+"Mobile"
+]
+],
+"AL|Montgomery, Alabama": [
+[
+32.3668,
+-86.3,
+"Montgomery"
+]
+],
+"AL|Selma, Lowndes County and Montgomery, Alabama": [
+[
+32.4074,
+-87.0211,
+"Selma"
+],
+[
+32.3668,
+-86.3,
+"Montgomery"
+]
+],
+"AL|Statewide": [],
+"AL|Sumter County, Alabama (near Epes, in the Black Belt)": [],
+"AL|Talladega, Alabama": [
+[
+33.4359,
+-86.1058,
+"Talladega"
+]
+],
+"AL|Tuscaloosa, Alabama": [
+[
+33.2098,
+-87.5692,
+"Tuscaloosa"
+]
+],
+"AL|Tuskegee, Alabama": [],
+"AR|Little Rock, Arkansas": [
+[
+34.7465,
+-92.2896,
+"Little Rock"
+]
+],
+"AR|North Little Rock, Arkansas": [
+[
+34.7695,
+-92.2671,
+"North Little Rock"
+]
+],
+"AR|Pine Bluff, Arkansas": [
+[
+34.2284,
+-92.0032,
+"Pine Bluff"
+]
+],
+"AR|Statewide": [],
+"AZ|Mesa, Arizona (East Valley)": [
+[
+33.4223,
+-111.8226,
+"Mesa"
+]
+],
+"AZ|Phoenix, Arizona": [
+[
+33.4484,
+-112.074,
+"Phoenix"
+]
+],
+"AZ|Statewide": [],
+"AZ|Tucson, Arizona": [
+[
+32.2217,
+-110.9265,
+"Tucson"
+]
+],
+"CA|East Oakland, California": [
+[
+37.8044,
+-122.2708,
+"Oakland"
+]
+],
+"CA|Los Angeles, California": [
+[
+34.0522,
+-118.2437,
+"Los Angeles"
+]
+],
+"CA|Oakland, California": [
+[
+37.8044,
+-122.2708,
+"Oakland"
+]
+],
+"CA|Ontario, California": [
+[
+34.0633,
+-117.6509,
+"Ontario"
+]
+],
+"CA|Sacramento, California": [
+[
+38.5816,
+-121.4944,
+"Sacramento"
+]
+],
+"CA|San Diego, California": [
+[
+32.7157,
+-117.1647,
+"San Diego"
+]
+],
+"CA|South Los Angeles, California": [
+[
+34.0522,
+-118.2437,
+"Los Angeles"
+]
+],
+"CA|Statewide": [],
+"CO|Aurora, Colorado": [
+[
+39.7294,
+-104.8319,
+"Aurora"
+]
+],
+"CO|Colorado Springs, Colorado": [
+[
+38.8339,
+-104.8214,
+"Colorado Springs"
+]
+],
+"CO|Denver, Colorado": [
+[
+39.7392,
+-104.9847,
+"Denver"
+]
+],
+"CO|Statewide": [],
+"CT|Bridgeport, Connecticut": [
+[
+41.1792,
+-73.1894,
+"Bridgeport"
+]
+],
+"CT|Hartford, Connecticut": [
+[
+41.7637,
+-72.6851,
+"Hartford"
+]
+],
+"CT|New Haven, Connecticut": [
+[
+41.3081,
+-72.9282,
+"New Haven"
+]
+],
+"CT|Stamford, Connecticut": [
+[
+41.0534,
+-73.5387,
+"Stamford"
+]
+],
+"CT|Statewide": [],
+"CT|Waterbury, Connecticut": [
+[
+41.5581,
+-73.0515,
+"Waterbury"
+]
+],
+"DC|Statewide": [],
+"DC|Washington, DC": [
+[
+38.8951,
+-77.0364,
+"Washington"
+]
+],
+"DC|Washington, DC (Ward 7)": [
+[
+38.8951,
+-77.0364,
+"Washington"
+]
+],
+"DC|Washington, DC (Ward 8)": [
+[
+38.8951,
+-77.0364,
+"Washington"
+]
+],
+"DE|Dover, Delaware": [
+[
+39.1582,
+-75.5244,
+"Dover"
+]
+],
+"DE|Lewes and Sussex County, Delaware": [],
+"DE|Statewide": [],
+"DE|Wilmington, Delaware": [
+[
+39.746,
+-75.5466,
+"Wilmington"
+]
+],
+"FL|Central Florida": [],
+"FL|Daytona Beach, Florida": [
+[
+29.2108,
+-81.0228,
+"Daytona Beach"
+]
+],
+"FL|Jacksonville, Florida": [
+[
+30.3322,
+-81.6556,
+"Jacksonville"
+]
+],
+"FL|Miami Gardens, Florida": [
+[
+25.942,
+-80.2456,
+"Miami Gardens"
+]
+],
+"FL|Miami, Florida": [
+[
+25.7743,
+-80.1937,
+"Miami"
+]
+],
+"FL|Miami, Florida (Miami-Dade County)": [
+[
+25.7743,
+-80.1937,
+"Miami"
+]
+],
+"FL|Miami, Florida (Overtown)": [
+[
+25.7743,
+-80.1937,
+"Miami"
+]
+],
+"FL|St. Petersburg, Florida": [
+[
+27.7709,
+-82.6793,
+"St. Petersburg"
+]
+],
+"FL|St. Petersburg, Florida (Pinellas County)": [
+[
+27.7709,
+-82.6793,
+"St. Petersburg"
+]
+],
+"FL|Statewide": [],
+"FL|Tallahassee, Florida": [
+[
+30.4383,
+-84.2807,
+"Tallahassee"
+]
+],
+"FL|Tampa, Florida": [
+[
+27.9475,
+-82.4584,
+"Tampa"
+]
+],
+"GA|Atlanta and East Point, Georgia": [
+[
+33.749,
+-84.388,
+"Atlanta"
+]
+],
+"GA|Atlanta, Georgia": [
+[
+33.749,
+-84.388,
+"Atlanta"
+]
+],
+"GA|Atlanta, Georgia (Westside)": [
+[
+33.749,
+-84.388,
+"Atlanta"
+]
+],
+"GA|Atlanta, Georgia (citywide, including the Westside and Southwest Atlanta)": [
+[
+33.749,
+-84.388,
+"Atlanta"
+]
+],
+"GA|Augusta, Georgia": [
+[
+33.471,
+-81.9748,
+"Augusta"
+]
+],
+"GA|East Point (metro Atlanta) and Albany, Georgia": [
+[
+33.6795,
+-84.4394,
+"East Point"
+],
+[
+31.5785,
+-84.1557,
+"Albany"
+]
+],
+"GA|Fort Valley, Georgia": [],
+"GA|Georgia and the Southeast": [],
+"GA|Macon, Georgia": [
+[
+32.8407,
+-83.6324,
+"Macon"
+]
+],
+"GA|Savannah, Georgia": [
+[
+32.0835,
+-81.0998,
+"Savannah"
+]
+],
+"GA|Savannah, Georgia (Pin Point)": [
+[
+32.0835,
+-81.0998,
+"Savannah"
+]
+],
+"GA|Statewide": [],
+"HI|Honolulu, Hawaii": [
+[
+21.3069,
+-157.8583,
+"Honolulu"
+]
+],
+"HI|Oʻahu, Hawaii": [],
+"HI|Statewide": [],
+"IA|Cedar Rapids, Iowa": [
+[
+42.0083,
+-91.6441,
+"Cedar Rapids"
+]
+],
+"IA|Des Moines, Iowa": [
+[
+41.6005,
+-93.6091,
+"Des Moines"
+]
+],
+"IA|Iowa": [],
+"IA|Statewide": [],
+"IA|Waterloo, Iowa": [
+[
+42.4928,
+-92.343,
+"Waterloo"
+]
+],
+"ID|Boise area (Treasure Valley), Idaho": [
+[
+43.6135,
+-116.2035,
+"Boise"
+]
+],
+"ID|Boise, Idaho": [
+[
+43.6135,
+-116.2035,
+"Boise"
+]
+],
+"ID|Statewide": [],
+"IL|Chicago, Illinois": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Chicago, Illinois (Austin, West Side)": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Chicago, Illinois (Englewood, South Side)": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Chicago, Illinois (North Lawndale, West Side)": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Chicago, Illinois (South Side)": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Chicago, Illinois (West Woodlawn)": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
+"IL|Cook County, Illinois": [],
+"IL|East St. Louis, Illinois": [
+[
+38.6245,
+-90.1509,
+"East Saint Louis"
+]
+],
+"IL|Peoria, Illinois": [
+[
+40.6936,
+-89.589,
+"Peoria"
+]
+],
+"IL|Rockford, Illinois": [
+[
+42.2711,
+-89.094,
+"Rockford"
+]
+],
+"IL|Springfield, Illinois": [
+[
+39.8017,
+-89.6437,
+"Springfield"
+]
+],
+"IL|Statewide": [],
+"IN|Fort Wayne, Indiana": [
+[
+41.1306,
+-85.1289,
+"Fort Wayne"
+]
+],
+"IN|Indianapolis, Indiana": [
+[
+39.7684,
+-86.158,
+"Indianapolis"
+]
+],
+"IN|South Bend, Indiana": [
+[
+41.6834,
+-86.25,
+"South Bend"
+]
+],
+"IN|Statewide": [],
+"KS|Kansas City metro": [
+[
+39.1142,
+-94.6275,
+"Kansas City"
+]
+],
+"KS|Nicodemus, Kansas": [],
+"KS|Statewide": [],
+"KS|Topeka, Kansas": [
+[
+39.0483,
+-95.678,
+"Topeka"
+]
+],
+"KS|Wichita, Kansas": [
+[
+37.6922,
+-97.3375,
+"Wichita"
+]
+],
+"KY|Frankfort, Kentucky": [
+[
+38.2009,
+-84.8733,
+"Frankfort"
+]
+],
+"KY|Lexington and statewide, Kentucky": [],
+"KY|Lexington, Kentucky": [
+[
+37.9887,
+-84.4777,
+"Lexington"
+]
+],
+"KY|Louisville, Kentucky": [
+[
+38.2542,
+-85.7594,
+"Louisville"
+]
+],
+"KY|Louisville, Kentucky (Russell)": [
+[
+38.2542,
+-85.7594,
+"Louisville"
+]
+],
+"KY|Nicholasville, Kentucky": [
+[
+37.8806,
+-84.573,
+"Nicholasville"
+]
+],
+"KY|Statewide": [],
+"LA|Baton Rouge, Louisiana": [
+[
+30.4433,
+-91.1875,
+"Baton Rouge"
+]
+],
+"LA|New Orleans, Louisiana": [
+[
+29.9547,
+-90.0751,
+"New Orleans"
+]
+],
+"LA|New Orleans, Louisiana (Lower Ninth Ward)": [
+[
+29.9547,
+-90.0751,
+"New Orleans"
+]
+],
+"LA|Shreveport, Louisiana": [
+[
+32.5251,
+-93.7502,
+"Shreveport"
+]
+],
+"LA|Statewide": [],
+"MA|Boston and Nantucket, Massachusetts": [
+[
+42.3584,
+-71.0598,
+"Boston"
+]
+],
+"MA|Boston, Massachusetts": [
+[
+42.3584,
+-71.0598,
+"Boston"
+]
+],
+"MA|Eastern Massachusetts": [],
+"MA|Roxbury and North Dorchester, Boston, Massachusetts": [
+[
+42.2973,
+-71.0745,
+"Dorchester"
+]
+],
+"MA|Roxbury, Boston, Massachusetts": [
+[
+42.3584,
+-71.0598,
+"Boston"
+]
+],
+"MA|Springfield, Massachusetts": [
+[
+42.1015,
+-72.5898,
+"Springfield"
+]
+],
+"MA|Statewide": [],
+"MA|Western and Central Massachusetts": [],
+"MA|Worcester, Massachusetts": [
+[
+42.2626,
+-71.8023,
+"Worcester"
+]
+],
+"MD|Annapolis, Maryland": [
+[
+38.9786,
+-76.4918,
+"Annapolis"
+]
+],
+"MD|Baltimore, Maryland": [
+[
+39.2904,
+-76.6122,
+"Baltimore"
+]
+],
+"MD|Baltimore, Maryland (Central West Baltimore)": [
+[
+39.2904,
+-76.6122,
+"Baltimore"
+]
+],
+"MD|Baltimore, Maryland (West Baltimore)": [
+[
+39.2904,
+-76.6122,
+"Baltimore"
+]
+],
+"MD|Beltsville (Rossville), Prince George's County, Maryland": [
+[
+39.0348,
+-76.9075,
+"Beltsville"
+]
+],
+"MD|Bowie, Prince George's County, Maryland": [
+[
+38.9428,
+-76.7303,
+"Bowie"
+]
+],
+"MD|Oxon Hill, Prince George's County, Maryland": [
+[
+38.8034,
+-76.9897,
+"Oxon Hill"
+]
+],
+"MD|Princess Anne, Maryland": [],
+"MD|Statewide": [],
+"ME|Lewiston and Wales, Maine": [
+[
+44.1003,
+-70.2148,
+"Lewiston"
+]
+],
+"ME|Portland, Maine": [
+[
+43.6574,
+-70.2589,
+"Portland"
+]
+],
+"ME|Statewide": [],
+"MI|Detroit, Michigan": [
+[
+42.3314,
+-83.0457,
+"Detroit"
+]
+],
+"MI|Flint, Michigan": [
+[
+43.0125,
+-83.6875,
+"Flint"
+]
+],
+"MI|Flint, Michigan (also Detroit)": [
+[
+43.0125,
+-83.6875,
+"Flint"
+]
+],
+"MI|Grand Rapids, Michigan": [
+[
+42.9634,
+-85.6681,
+"Grand Rapids"
+]
+],
+"MI|Grand Rapids, Michigan (Southeast side)": [
+[
+42.9634,
+-85.6681,
+"Grand Rapids"
+]
+],
+"MI|Kalamazoo, Michigan": [
+[
+42.2917,
+-85.5872,
+"Kalamazoo"
+]
+],
+"MI|Lansing, Michigan": [
+[
+42.7325,
+-84.5555,
+"Lansing"
+]
+],
+"MI|Statewide": [],
+"MN|Minneapolis and St. Paul, Minnesota": [
+[
+44.98,
+-93.2638,
+"Minneapolis"
+]
+],
+"MN|Minneapolis, Minnesota": [
+[
+44.98,
+-93.2638,
+"Minneapolis"
+]
+],
+"MN|Minneapolis, Rochester, Willmar and St. Cloud, Minnesota": [
+[
+44.98,
+-93.2638,
+"Minneapolis"
+],
+[
+44.0216,
+-92.4699,
+"Rochester"
+],
+[
+45.1219,
+-95.0433,
+"Willmar"
+],
+[
+45.5608,
+-94.1625,
+"Saint Cloud"
+]
+],
+"MN|St. Paul, Minnesota": [
+[
+44.9444,
+-93.0933,
+"Saint Paul"
+]
+],
+"MN|Statewide": [],
+"MN|Statewide (Minnesota, North Dakota and South Dakota)": [],
+"MO|Ferguson, Missouri": [
+[
+38.7442,
+-90.3054,
+"Ferguson"
+]
+],
+"MO|Jefferson City, Missouri": [
+[
+38.5767,
+-92.1735,
+"Jefferson City"
+]
+],
+"MO|Kansas City, Missouri": [
+[
+39.0997,
+-94.5786,
+"Kansas City"
+]
+],
+"MO|St. Louis, Missouri": [
+[
+38.6273,
+-90.1979,
+"St. Louis"
+]
+],
+"MO|Statewide": [],
+"MS|Clarksdale, Mississippi (Delta)": [
+[
+34.2001,
+-90.5709,
+"Clarksdale"
+]
+],
+"MS|Deep South": [],
+"MS|Holly Springs, Mississippi": [],
+"MS|Indianola, Mississippi": [],
+"MS|Jackson, Mississippi": [
+[
+32.2988,
+-90.1848,
+"Jackson"
+]
+],
+"MS|Jackson, Mississippi (downtown)": [
+[
+32.2988,
+-90.1848,
+"Jackson"
+]
+],
+"MS|Lorman, Mississippi": [],
+"MS|Mississippi (also Arkansas and Louisiana)": [],
+"MS|Mound Bayou and the Mississippi Delta": [],
+"MS|Statewide": [],
+"MS|Sumner, Mississippi (Delta)": [],
+"MS|Tougaloo, Mississippi": [],
+"MT|Missoula, Montana": [
+[
+46.8721,
+-113.994,
+"Missoula"
+]
+],
+"MT|Statewide": [],
+"NC|Asheville, North Carolina": [
+[
+35.6009,
+-82.554,
+"Asheville"
+]
+],
+"NC|Charlotte, North Carolina": [
+[
+35.2271,
+-80.8431,
+"Charlotte"
+]
+],
+"NC|Durham, North Carolina": [
+[
+35.994,
+-78.8986,
+"Durham"
+]
+],
+"NC|Fayetteville, North Carolina": [
+[
+35.0527,
+-78.8784,
+"Fayetteville"
+]
+],
+"NC|Greensboro, North Carolina": [
+[
+36.0726,
+-79.792,
+"Greensboro"
+]
+],
+"NC|Raleigh and Durham, North Carolina": [
+[
+35.7721,
+-78.6386,
+"Raleigh"
+],
+[
+35.994,
+-78.8986,
+"Durham"
+]
+],
+"NC|Raleigh, North Carolina": [
+[
+35.7721,
+-78.6386,
+"Raleigh"
+]
+],
+"NC|Rocky Mount, North Carolina": [
+[
+35.9382,
+-77.7905,
+"Rocky Mount"
+]
+],
+"NC|Statewide": [],
+"NC|Wilmington, North Carolina": [
+[
+34.2356,
+-77.946,
+"Wilmington"
+]
+],
+"NC|Winston-Salem, North Carolina": [
+[
+36.0999,
+-80.2442,
+"Winston-Salem"
+]
+],
+"ND|Grand Forks, North Dakota": [
+[
+47.9253,
+-97.0328,
+"Grand Forks"
+]
+],
+"ND|Statewide": [],
+"ND|Statewide (North Dakota, South Dakota and Minnesota)": [],
+"NE|Lincoln, Nebraska": [
+[
+40.8,
+-96.667,
+"Lincoln"
+]
+],
+"NE|North Omaha, Nebraska": [
+[
+41.2563,
+-95.9404,
+"Omaha"
+]
+],
+"NE|Omaha, Nebraska": [
+[
+41.2563,
+-95.9404,
+"Omaha"
+]
+],
+"NE|Statewide": [],
+"NH|Manchester, New Hampshire": [
+[
+42.9956,
+-71.4548,
+"Manchester"
+]
+],
+"NH|Nashua, New Hampshire": [
+[
+42.7654,
+-71.4676,
+"Nashua"
+]
+],
+"NH|Portsmouth, New Hampshire": [
+[
+43.077,
+-70.7577,
+"Portsmouth"
+]
+],
+"NH|Statewide": [],
+"NJ|Jersey City, New Jersey": [
+[
+40.7282,
+-74.0776,
+"Jersey City"
+]
+],
+"NJ|Newark, New Jersey": [
+[
+40.7357,
+-74.1724,
+"Newark"
+]
+],
+"NJ|Statewide": [],
+"NJ|Statewide (including Newark and Camden)": [],
+"NJ|Trenton, New Jersey": [
+[
+40.2171,
+-74.7429,
+"Trenton"
+]
+],
+"NJ|Trenton, New Jersey (statewide)": [],
+"NM|Albuquerque, New Mexico": [
+[
+35.0845,
+-106.6511,
+"Albuquerque"
+]
+],
+"NM|Statewide": [],
+"NV|Las Vegas (Clark County), Nevada": [
+[
+36.175,
+-115.1372,
+"Las Vegas"
+]
+],
+"NV|Las Vegas (Historic West Las Vegas), Nevada": [
+[
+36.175,
+-115.1372,
+"Las Vegas"
+]
+],
+"NV|Las Vegas (Historic Westside), Nevada": [
+[
+36.175,
+-115.1372,
+"Las Vegas"
+]
+],
+"NV|Las Vegas and Reno, Nevada": [
+[
+36.175,
+-115.1372,
+"Las Vegas"
+],
+[
+39.5296,
+-119.8138,
+"Reno"
+]
+],
+"NV|Las Vegas, Nevada": [
+[
+36.175,
+-115.1372,
+"Las Vegas"
+]
+],
+"NV|Reno, Nevada": [
+[
+39.5296,
+-119.8138,
+"Reno"
+]
+],
+"NV|Statewide": [],
+"NY|Albany, New York": [
+[
+42.6526,
+-73.7562,
+"Albany"
+]
+],
+"NY|Brooklyn, New York City, New York": [
+[
+40.6501,
+-73.9496,
+"Brooklyn"
+]
+],
+"NY|Brooklyn, New York City, New York (Bedford-Stuyvesant)": [
+[
+40.6501,
+-73.9496,
+"Brooklyn"
+]
+],
+"NY|Brooklyn, New York City, New York (Central Brooklyn)": [
+[
+40.6501,
+-73.9496,
+"Brooklyn"
+]
+],
+"NY|Buffalo, New York": [
+[
+42.8865,
+-78.8784,
+"Buffalo"
+]
+],
+"NY|Buffalo, New York (East Side, Masten Avenue)": [
+[
+42.8865,
+-78.8784,
+"Buffalo"
+]
+],
+"NY|Buffalo, New York (Michigan Avenue, East Side)": [
+[
+42.8865,
+-78.8784,
+"Buffalo"
+]
+],
+"NY|Harlem, Brooklyn and Queens, New York": [
+[
+40.8079,
+-73.9454,
+"Harlem"
+]
+],
+"NY|Harlem, New York City, New York": [
+[
+40.8079,
+-73.9454,
+"Harlem"
+]
+],
+"NY|New York City, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
+"NY|Petersburg, New York": [],
+"NY|Rochester, New York (eight-county region)": [
+[
+43.1548,
+-77.6156,
+"Rochester"
+]
+],
+"NY|Statewide": [],
+"NY|Syracuse, New York": [
+[
+43.0481,
+-76.1474,
+"Syracuse"
+]
+],
+"NY|The Bronx, New York City, New York": [
+[
+40.8499,
+-73.8664,
+"The Bronx"
+]
+],
+"OK|Boley, Oklahoma": [],
+"OK|Langston, Oklahoma City and Tulsa, Oklahoma": [
+[
+35.4676,
+-97.5164,
+"Oklahoma City"
+],
+[
+36.154,
+-95.9928,
+"Tulsa"
+]
+],
+"OK|Oklahoma City, Oklahoma": [
+[
+35.4676,
+-97.5164,
+"Oklahoma City"
+]
+],
+"OK|Statewide": [],
+"OK|Tulsa, Oklahoma": [
+[
+36.154,
+-95.9928,
+"Tulsa"
+]
+],
+"OR|Corbett, Oregon": [],
+"OR|North and Northeast Portland, Oregon": [
+[
+45.5234,
+-122.6762,
+"Portland"
+]
+],
+"OR|Portland, Oregon": [
+[
+45.5234,
+-122.6762,
+"Portland"
+]
+],
+"OR|Statewide": [],
+"PA|Cheyney, Pennsylvania": [],
+"PA|Lincoln University, Pennsylvania": [],
+"PA|Philadelphia region, Pennsylvania (also southern New Jersey and northern Delaware)": [
+[
+39.9524,
+-75.1636,
+"Philadelphia"
+]
+],
+"PA|Philadelphia, Pennsylvania": [
+[
+39.9524,
+-75.1636,
+"Philadelphia"
+]
+],
+"PA|Philadelphia, Pennsylvania (Fairhill-Hartranft, North Philadelphia)": [
+[
+39.9524,
+-75.1636,
+"Philadelphia"
+]
+],
+"PA|Philadelphia, Pennsylvania (Germantown)": [
+[
+39.9524,
+-75.1636,
+"Philadelphia"
+]
+],
+"PA|Philadelphia, Pennsylvania (Nicetown, North Philadelphia)": [
+[
+39.9524,
+-75.1636,
+"Philadelphia"
+]
+],
+"PA|Pittsburgh, Pennsylvania": [
+[
+40.4406,
+-79.9959,
+"Pittsburgh"
+]
+],
+"PA|Pittsburgh, Pennsylvania (Homewood)": [
+[
+40.4406,
+-79.9959,
+"Pittsburgh"
+]
+],
+"PA|Statewide": [],
+"RI|Pawtucket, Rhode Island": [
+[
+41.8787,
+-71.3826,
+"Pawtucket"
+]
+],
+"RI|Providence, Rhode Island": [
+[
+41.824,
+-71.4128,
+"Providence"
+]
+],
+"RI|Statewide": [],
+"SC|Beaufort and St. Helena Island, South Carolina": [],
+"SC|Beaufort, South Carolina": [],
+"SC|Charleston and Columbia, South Carolina": [
+[
+32.7763,
+-79.9327,
+"Charleston"
+],
+[
+34.0007,
+-81.0348,
+"Columbia"
+]
+],
+"SC|Charleston, South Carolina": [
+[
+32.7763,
+-79.9327,
+"Charleston"
+]
+],
+"SC|Columbia, South Carolina": [
+[
+34.0007,
+-81.0348,
+"Columbia"
+]
+],
+"SC|Greenville, Anderson and Spartanburg, South Carolina": [
+[
+34.8526,
+-82.394,
+"Greenville"
+],
+[
+34.5034,
+-82.6501,
+"Anderson"
+],
+[
+34.9496,
+-81.9321,
+"Spartanburg"
+]
+],
+"SC|Lowcountry, South Carolina": [],
+"SC|North Charleston, South Carolina (serves the state)": [
+[
+32.8546,
+-79.9748,
+"North Charleston"
+]
+],
+"SC|Orangeburg, South Carolina": [],
+"SC|St. Helena Island, South Carolina": [],
+"SC|St. Helena Island, South Carolina (Sea Islands coast)": [],
+"SC|Statewide": [],
+"SD|Sioux Falls and Aberdeen, South Dakota (33 eastern counties)": [
+[
+43.5437,
+-96.728,
+"Sioux Falls"
+],
+[
+45.4647,
+-98.4865,
+"Aberdeen"
+]
+],
+"SD|Sioux Falls and Rapid City, South Dakota": [
+[
+43.5437,
+-96.728,
+"Sioux Falls"
+],
+[
+44.0805,
+-103.231,
+"Rapid City"
+]
+],
+"SD|Sioux Falls, South Dakota": [
+[
+43.5437,
+-96.728,
+"Sioux Falls"
+]
+],
+"SD|Statewide": [],
+"SD|Statewide (South Dakota, North Dakota and Minnesota)": [],
+"TN|Chattanooga, Tennessee": [
+[
+35.0456,
+-85.3097,
+"Chattanooga"
+]
+],
+"TN|Clarksville, Tennessee": [
+[
+36.5298,
+-87.3594,
+"Clarksville"
+]
+],
+"TN|Jackson, Tennessee": [
+[
+35.6145,
+-88.814,
+"Jackson"
+]
+],
+"TN|Knoxville, Tennessee": [
+[
+35.9606,
+-83.9207,
+"Knoxville"
+]
+],
+"TN|Memphis, Tennessee": [
+[
+35.1495,
+-90.049,
+"Memphis"
+]
+],
+"TN|Memphis, Tennessee (Orange Mound)": [
+[
+35.1495,
+-90.049,
+"Memphis"
+]
+],
+"TN|Memphis, Tennessee (Soulsville)": [
+[
+35.1495,
+-90.049,
+"Memphis"
+]
+],
+"TN|Memphis, Tennessee (South Memphis)": [
+[
+35.1495,
+-90.049,
+"Memphis"
+]
+],
+"TN|Murfreesboro, Tennessee": [
+[
+35.8456,
+-86.3903,
+"Murfreesboro"
+]
+],
+"TN|Nashville, Tennessee": [
+[
+36.1659,
+-86.7844,
+"Nashville"
+]
+],
+"TN|Nashville, Tennessee (intake statewide)": [],
+"TN|Statewide": [],
+"TX|Austin, Texas": [
+[
+30.2672,
+-97.7431,
+"Austin"
+]
+],
+"TX|Austin, Texas (East Austin)": [
+[
+30.2672,
+-97.7431,
+"Austin"
+]
+],
+"TX|Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas": [
+[
+32.7831,
+-96.8067,
+"Dallas"
+]
+],
+"TX|Dallas, Texas": [
+[
+32.7831,
+-96.8067,
+"Dallas"
+]
+],
+"TX|Fort Worth, Texas": [
+[
+32.7254,
+-97.3208,
+"Fort Worth"
+]
+],
+"TX|Houston, Texas": [
+[
+29.7633,
+-95.3633,
+"Houston"
+]
+],
+"TX|Houston, Texas (Fifth Ward)": [
+[
+29.7633,
+-95.3633,
+"Houston"
+]
+],
+"TX|Houston, Texas (Third Ward)": [
+[
+29.7633,
+-95.3633,
+"Houston"
+]
+],
+"TX|Prairie View, Texas": [],
+"TX|San Antonio, Texas": [
+[
+29.4241,
+-98.4936,
+"San Antonio"
+]
+],
+"TX|Statewide": [],
+"UT|Ogden, Utah": [
+[
+41.223,
+-111.9738,
+"Ogden"
+]
+],
+"UT|Salt Lake City, Utah": [
+[
+40.7608,
+-111.8911,
+"Salt Lake City"
+]
+],
+"UT|Statewide": [],
+"UT|West Valley City, Utah": [
+[
+40.6916,
+-112.0011,
+"West Valley City"
+]
+],
+"VA|Fort Monroe, Hampton Roads, Virginia": [
+[
+37.0299,
+-76.3452,
+"Hampton"
+]
+],
+"VA|Hampton, Virginia": [
+[
+37.0299,
+-76.3452,
+"Hampton"
+]
+],
+"VA|Norfolk, Virginia": [
+[
+36.8468,
+-76.2852,
+"Norfolk"
+]
+],
+"VA|Petersburg, Virginia": [
+[
+37.2279,
+-77.4019,
+"Petersburg"
+]
+],
+"VA|Richmond, Virginia": [
+[
+37.5538,
+-77.4603,
+"Richmond"
+]
+],
+"VA|Statewide": [],
+"VT|Burlington, Vermont": [
+[
+44.4759,
+-73.2121,
+"Burlington"
+]
+],
+"VT|Charlotte, Vermont": [],
+"VT|Ferrisburgh, Vermont": [],
+"VT|Statewide": [],
+"WA|Seattle and Federal Way, Washington": [
+[
+47.6062,
+-122.3321,
+"Seattle"
+],
+[
+47.3223,
+-122.3126,
+"Federal Way"
+]
+],
+"WA|Seattle, Washington": [
+[
+47.6062,
+-122.3321,
+"Seattle"
+]
+],
+"WA|Statewide": [],
+"WA|Washington": [],
+"WI|Madison, Wisconsin": [
+[
+43.0731,
+-89.4012,
+"Madison"
+]
+],
+"WI|Milwaukee, Wisconsin": [
+[
+43.0389,
+-87.9065,
+"Milwaukee"
+]
+],
+"WI|Statewide": [],
+"WV|Bluefield, West Virginia": [],
+"WV|Dunbar, West Virginia": [],
+"WV|Huntington, West Virginia": [
+[
+38.4192,
+-82.4451,
+"Huntington"
+]
+],
+"WV|Institute, West Virginia": [],
+"WV|Statewide": [],
+"WY|Cheyenne, Wyoming": [
+[
+41.14,
+-104.8203,
+"Cheyenne"
+]
+],
+"WY|Laramie, Wyoming": [
+[
+41.3114,
+-105.5911,
+"Laramie"
+]
+],
+"WY|Statewide": [],
+"WY|Statewide (also Colorado and Montana)": []
+}
+}
