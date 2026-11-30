@@ -722,13 +722,26 @@ def build_nonprofit():
 
 def build_world():
     countries = sorted({r['country'] for r in WORLD})
-    links = ''.join(f'<li><a href="world/{slug(c)}.html">{E(c)}</a></li>' for c in countries)
+    from collections import Counter
+    WIDE = {'Europe': 'All of Europe', 'Caribbean': 'All of the Caribbean', 'Pan-African': 'All of Africa',
+            'Latin America and the Caribbean': 'All of Latin America'}
+    home = {c: Counter(r['region'] for r in WORLD if r['country'] == c).most_common(1)[0][0] for c in countries}
+    ORDER = ['Africa', 'Caribbean', 'Central America', 'South America', 'North America', 'Europe', 'Middle East', 'Asia', 'Oceania']
+    regions = ORDER + sorted(set(home.values()) - set(ORDER))
+    def chip(c):
+        cls = ' class="wide"' if c in WIDE else ''
+        return f'<li{cls}><a href="world/{slug(c)}.html">{E(WIDE.get(c, c))}</a></li>'
+    links = ''
+    for reg in regions:
+        cs = sorted((c for c in countries if home[c] == reg), key=lambda c: (c not in WIDE, c))
+        if cs:
+            links += f'<h3 class="reg">{E(reg)} <span class="meta">{sum(1 for r in WORLD if home[r["country"]] == reg)} listings</span></h3><ul class="chips">' + ''.join(chip(c) for c in cs) + '</ul>'
     intro = ('<h1>Black community resources around the world</h1>'
              '<p class="lede">Find organizations, programs and places to connect. '
              'Each listing names the country it covers and the language of its source.</p>'
              '<p>For U.S. resources, browse <a href="build.html">Build community</a>, '
              '<a href="help.html">Find help</a> or <a href="ohio.html">Ohio by city</a>.</p>'
-             f'<nav aria-label="Browse by country"><h2>Browse by country</h2><ul class="chips">{links}</ul></nav>'
+             f'<nav aria-label="Browse by region"><h2>Browse by region</h2>{links}</nav>'
              f'<p>Know a Black-led group, legal aid service or community network in your country? '
              f'<a href="{mail("New world listing for Afromaps", "Country, organization name and its website:")}">Suggest it</a>. '
              'We list it once we can check it against its own website.</p>')
