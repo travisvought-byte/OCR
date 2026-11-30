@@ -468,5 +468,2385 @@
   "url": "https://geoportal.cultura.gob.pe/mapa_afroperuano/",
   "language": "Spanish",
   "checked": "2026-11-29"
+ },
+ {
+  "name": "Urgent Action Fund–Africa",
+  "country": "Pan-African",
+  "region": "Africa",
+  "category": "Business and work",
+  "description": "Explore rapid-response grants and technical support for African feminist organizers and women human-rights defenders; confirm eligibility before applying.",
+  "url": "https://www.uaf-africa.org/apply-for-a-grant/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "FEMNET – African Women’s Development and Communication Network",
+  "country": "Pan-African",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Connect with a feminist membership network working across African countries on women’s rights, health, communication and civic participation.",
+  "url": "https://www.femnet.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Network on Legal Aid",
+  "country": "Pan-African",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Use the regional network’s map and directory to find national legal aid providers; contact each provider to confirm services and eligibility.",
+  "url": "https://legal-aid.co.za/african-network-on-legal-aid/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Hope for Future Generations",
+  "country": "Ghana",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community health, education and support programs, including work with people affected by neglected tropical diseases in Ghana.",
+  "url": "https://hffg.org/category/active-project/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Center for Legal Support and Inmates’ Rehabilitation",
+  "country": "Kenya",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Contact this organization about pro-bono legal support, human-rights cases and rehabilitation or reintegration support in Kenya.",
+  "url": "https://www.celsir-africa.org/practice-area/legal-aid-support/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Caribbean Vulnerable Communities Coalition",
+  "country": "Caribbean",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Explore regional community-led health and justice programs for underserved communities; check the coalition’s site for current country coverage and eligibility.",
+  "url": "https://cvccoalition.org/who-we-are/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Jamaica AIDS Support for Life",
+  "country": "Jamaica",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find information about HIV treatment, care, support, testing and outreach services; contact the organization to confirm current locations and availability.",
+  "url": "https://jasforlife.org/what-we-do/treatment/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Jamaicans for Justice",
+  "country": "Jamaica",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Find information on legal assistance for human-rights matters, including support for people affected by gender-based violence.",
+  "url": "https://jamaicansforjustice.org/redress-and-legal-services/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Proceso de Comunidades Negras (PCN)",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a network of Afro-descendant organizations working on ancestral rights, human rights, territorial development, education and community-led change.",
+  "url": "https://renacientes.net/quienes-somos/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Geledés – Instituto da Mulher Negra",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Explore a Brazilian civil-society organization’s work defending Black people and women from racism and sexism through advocacy, education and research.",
+  "url": "https://www.geledes.org.br/sobre-geledes/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "EDUCAFRO",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Explore volunteer-led university preparation, scholarships and education advocacy for Black and low-income students; review current participation options.",
+  "url": "https://site.educafro.org.br/quem-somos/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Mano Amiga de la Costa Chica",
+  "country": "Mexico",
+  "region": "North America",
+  "category": "Community networks and directories",
+  "description": "Explore community workshops and organizing focused on racial justice, health, rights and Afro-Mexican identity, especially for women and girls.",
+  "url": "https://manoamigadelacostachica.org.mx/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Centro de Desarrollo de la Mujer Negra Peruana (CEDEMUNEP)",
+  "country": "Peru",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Learn about a Peruvian organization working against structural racism and ethnic-racial discrimination affecting Afro-Peruvian women and communities.",
+  "url": "https://www.cedemunep.info/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Organizaciones Mundo Afro",
+  "country": "Uruguay",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Explore Afro-Uruguayan community development, anti-racism advocacy, gender equity, housing, education and cultural work.",
+  "url": "https://mundoafro.com.uy/quienes-somos/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Organización de Desarrollo Étnico Comunitario (ODECO)",
+  "country": "Honduras",
+  "region": "Central America",
+  "category": "Rights and civic services",
+  "description": "Explore Afro-Honduran community development, rights advocacy, education, scholarships, community media and civic participation.",
+  "url": "https://odecohn.com/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Garifuna Council of Belize",
+  "country": "Belize",
+  "region": "Central America",
+  "category": "Culture and history",
+  "description": "Connect with a national Garifuna organization working to preserve language and culture and support education, training and community development.",
+  "url": "https://garifuna.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Centro de Mujeres Afrocostarricenses",
+  "country": "Costa Rica",
+  "region": "Central America",
+  "category": "Rights and civic services",
+  "description": "Explore training and programs focused on human rights, political participation, race and gender for Afro-Costa Rican women.",
+  "url": "https://afrodescendientes.org/programas/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "European Network of Women of African Descent",
+  "country": "Europe",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Explore a multi-country network of women of African descent, its member organizations and advocacy projects.",
+  "url": "https://enwad-eu.org/member-organizations",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Black Thrive Global",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "category": "Health and family",
+  "description": "Learn about a Black-led organization working to address mental-health inequalities and support community-centered change in the UK.",
+  "url": "https://blackthrive.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Black Equity Organisation",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "category": "Business and work",
+  "description": "Explore UK programs supporting Black-owned businesses, financial literacy and economic equity.",
+  "url": "https://blackequityorg.com/programmes/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Black Cultural Archives",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "category": "Culture and history",
+  "description": "Explore archives, learning programs, events and exhibitions preserving histories of people of African and Caribbean descent in Britain.",
+  "url": "https://blackculturalarchives.org/learning/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Initiative Schwarze Menschen in Deutschland (ISD)",
+  "country": "Germany",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Connect with a member-based organization by and for Black people in Germany, with empowerment, political education and cultural programming.",
+  "url": "https://isdonline.de/ueber-uns/",
+  "language": "German",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Each One Teach One (EOTO)",
+  "country": "Germany",
+  "region": "Europe",
+  "category": "Education and libraries",
+  "description": "Explore Black community education, empowerment, youth programming, library and archive resources in Berlin.",
+  "url": "https://eoto-archiv.de/",
+  "language": "German",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Maison des Mondes Africains (MansA)",
+  "country": "France",
+  "region": "Europe",
+  "category": "Culture and history",
+  "description": "Visit a Paris cultural venue and platform for contemporary African and Afro-diasporic arts, culture and creative projects.",
+  "url": "https://mansa.fr/en/faq/",
+  "language": "French, English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Afrique Avenir",
+  "country": "France",
+  "region": "Europe",
+  "category": "Health and family",
+  "description": "Explore community outreach and health initiatives serving African and Caribbean communities in France and Europe.",
+  "url": "https://www.afriqueavenir.fr/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "SaMaNe – Saúde das Mães Negras e Racializadas",
+  "country": "Portugal",
+  "region": "Europe",
+  "category": "Health and family",
+  "description": "Find support and information for Black and racialized women during pregnancy, birth and postpartum, including work addressing obstetric violence.",
+  "url": "https://associacaosamane.org/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Cultural Foundation Wien",
+  "country": "Austria",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Explore African and Afro-diasporic community activities, arts, wellbeing and youth or women’s empowerment projects in Vienna.",
+  "url": "https://www.africancultural-foundation.org/",
+  "language": "German, English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Black History Month Belgium",
+  "country": "Belgium",
+  "region": "Europe",
+  "category": "Culture and history",
+  "description": "Explore educational and cultural programming that brings together Black and Afro-descendant communities in Belgium.",
+  "url": "https://blackhistorymonth.be/about/",
+  "language": "French, Dutch, English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Africa Diaspora Network Japan",
+  "country": "Japan",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Explore a membership network connecting Africans and people of African descent in Japan through community, business and cultural activities.",
+  "url": "https://organization.adnjapan.org/en/about/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Legacy Foundation Japan",
+  "country": "Japan",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Explore community support and cultural storytelling for Black residents in Japan, including mental-health and civic-engagement initiatives.",
+  "url": "https://legacyfoundationjapan.com/about/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "FKA MORENA Black Peer Support",
+  "country": "Japan",
+  "region": "Asia",
+  "category": "Health and family",
+  "description": "Join an online peer-support space for Black, Brown and marginalized people living in Japan; see the organization’s page for schedule and current participation details.",
+  "url": "https://www.fkamorena.com/black-peer-support",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Australian Advocacy Centre",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Rights and civic services",
+  "description": "Explore African-led community engagement, policy research, advocacy and programs in Australia.",
+  "url": "https://www.africanaustralianadvocacy.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Australian Legal Network",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Education and libraries",
+  "description": "Connect with a professional network supporting African-Australian lawyers and students through legal education, skills development and student programming.",
+  "url": "https://www.aaln.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Somali Women Development Association",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Contact a community-led Victorian organization about culturally responsive settlement, health, housing, education, family and employment supports.",
+  "url": "https://swdai.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Centre for Family Health Initiative",
+  "country": "Nigeria",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community health and social programs, including maternal and child health, HIV and TB services, WASH, youth support and women’s empowerment.",
+  "url": "https://www.cfhinitiative.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Human Rights Advocacy Centre Ghana",
+  "country": "Ghana",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Contact this Ghanaian organization about pro-bono legal services, public-interest litigation and health or sexual and reproductive rights advocacy.",
+  "url": "https://hracghana.org/what-we-do/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "SEND Sierra Leone",
+  "country": "Sierra Leone",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Explore programs in women’s rights, accountable governance, food security, livelihoods and community development in Sierra Leone.",
+  "url": "https://sendsierraleone.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Community Healthcare Initiative Liberia",
+  "country": "Liberia",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community health and social services, girls’ skills programs, school health clubs and child-rights or WASH outreach.",
+  "url": "https://chciliberia.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Youth Net and Counselling (YONECO)",
+  "country": "Malawi",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find youth and family support, including published child, gender-based violence, youth and substance-use helpline information; confirm current hours and availability with YONECO.",
+  "url": "https://yoneco.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Project Concern Zambia",
+  "country": "Zambia",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore health, education and socioeconomic support programs for children, adolescents and families, including community health outreach.",
+  "url": "https://pcz.org.zm/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Zimbabwe Women Lawyers Association",
+  "country": "Zimbabwe",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find office and help-desk contacts for free legal advice and support for survivors of gender-based violence in several provinces.",
+  "url": "https://zwla.co.zw/about-us/our-offices",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Black Sash Rights Advice",
+  "country": "South Africa",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find rights advice and referrals about social protection and public services, including the organization’s multilingual SashChat service; confirm current availability on its site.",
+  "url": "https://www.blacksash.org.za/black-sash-launches-sashchat-a-multilingual-assistant-that-puts-rights-advice-within-reach-day-or-night/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Initiative Nationale pour le Développement Communautaire (INADEC)",
+  "country": "Côte d’Ivoire",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore current school and community programs in Côte d’Ivoire, including menstrual health, adolescent education and community health work.",
+  "url": "https://www.inadec-rci.org/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ipas Democratic Republic of the Congo",
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore sexual and reproductive health information, provider training and youth programs in the Democratic Republic of the Congo; use official channels to confirm service availability.",
+  "url": "https://ipasrdc.org/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Afrosvenskarnas Riksorganisation",
+  "country": "Sweden",
+  "region": "Europe",
+  "category": "Rights and civic services",
+  "description": "Connect with a national Afro-Swedish organization offering anti-racism education, equal-rights advocacy, history activities and community programs.",
+  "url": "https://afrosvenskarna.se/",
+  "language": "Swedish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Out of Africa Sweden",
+  "country": "Sweden",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Explore community-led cultural and social activities for African-descended children and families in Malmö.",
+  "url": "https://outofafricasweden.org/sv/",
+  "language": "Swedish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Anti-Racism Society Finland (AFARS)",
+  "country": "Finland",
+  "region": "Europe",
+  "category": "Rights and civic services",
+  "description": "Explore anti-racism education, community-organizing training and advocacy led by an African community organization in Finland.",
+  "url": "https://afars.fi/fi/",
+  "language": "Finnish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Africans and African-Europeans Association (AFAES)",
+  "country": "Finland",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Find community events, counselling, career activities and cultural programming for Africans and African-Europeans in Finland.",
+  "url": "https://www.afaes.fi/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Think Africa Finland",
+  "country": "Finland",
+  "region": "Europe",
+  "category": "Business and work",
+  "description": "Explore career mentoring, job-market support, diaspora entrepreneurship and networking programs for people living in Finland.",
+  "url": "https://thinkafrica.fi/programs/think-career-mentorship-programme",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Care ry",
+  "country": "Finland",
+  "region": "Europe",
+  "category": "Health and family",
+  "description": "Find information about wellbeing peer groups, counselling and sexual or reproductive health education for migrant women in Finland.",
+  "url": "https://www.africancare.fi/en/activities-in-finland/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "MiRA Resource Centre for Black, Immigrant and Refugee Women",
+  "country": "Norway",
+  "region": "Europe",
+  "category": "Health and family",
+  "description": "Contact the Oslo centre about legal or psychological counselling and guidance on education, family issues, workplace discrimination and violence; confirm appointment availability.",
+  "url": "https://mirasenteret.no/en/welcome-to-the-mira-centre/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Cultural Institute of Norway",
+  "country": "Norway",
+  "region": "Europe",
+  "category": "Culture and history",
+  "description": "Explore African cultural learning and arts activities, including Afro-dance workshops and classes in Oslo.",
+  "url": "https://cak.no/en/about-us/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Community Rights in Greece",
+  "country": "Greece",
+  "region": "Europe",
+  "category": "Rights and civic services",
+  "description": "Explore rights advocacy, legal assistance and counselling from a grassroots organization founded by Africans in Greece.",
+  "url": "https://community-rg.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "REDANI – Rete della Diaspora Africana Nera in Italia",
+  "country": "Italy",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Connect with an Italian network representing Black African diaspora communities and working on social, cultural, economic and anti-racism issues.",
+  "url": "https://redani.org/chi-siamo-rete-della-diaspora-africana-nera-in-italia/",
+  "language": "Italian",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Afro Fashion Association",
+  "country": "Italy",
+  "region": "Europe",
+  "category": "Business and work",
+  "description": "Explore mentorship, fashion-industry training and business opportunities for designers of African descent.",
+  "url": "https://afrofashion.org/projects/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Diaspora Council of Switzerland",
+  "country": "Switzerland",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Explore a national platform connecting African diaspora communities through integration, education, mentorship, economic empowerment and advocacy.",
+  "url": "https://africancouncil.ch/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "AfroSwissters",
+  "country": "Switzerland",
+  "region": "Europe",
+  "category": "Community networks and directories",
+  "description": "Connect with an Afro-descendant women’s network offering workshops, retreats and career or wellbeing activities.",
+  "url": "https://www.afroswissters.ch/about.html",
+  "language": "English, German, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Bridge of Hope CY",
+  "country": "Cyprus",
+  "region": "Europe",
+  "category": "Migration and settlement",
+  "description": "Explore refugee-led community outreach, counselling, support groups, legal-information events and cultural inclusion activities in Nicosia.",
+  "url": "https://www.bridgeofhopecy.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Nigeria in Diaspora Organization South Korea",
+  "country": "South Korea",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Find newcomer information and community support for Nigerians in South Korea, including welfare, cultural events and professional networking.",
+  "url": "https://nidoskorea.org/public/about",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ugandans In South Korea Association (USKA)",
+  "country": "South Korea",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Explore community support for Ugandans living, studying or working in South Korea, including practical document guidance, jobs and events.",
+  "url": "https://ugkorea.org/about",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "South Africa Taiwan Association of Interexchange",
+  "country": "Taiwan",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Connect with South Africans in Taiwan and explore newcomer, cultural, education, sport and exchange activities.",
+  "url": "https://www.satai.tw/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Somaliland Students Association in Taiwan",
+  "country": "Taiwan",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Find a student association connecting Somaliland students across Taiwan for peer support, academic collaboration and cultural connection.",
+  "url": "https://somaliland.tw/community-desk/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Union of Ugandans in Malaysia",
+  "country": "Malaysia",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Find student and newcomer guidance and community support for Ugandans living, studying or working in Malaysia.",
+  "url": "https://ugandansinmalaysia.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Esan Akugbe Malaysia",
+  "country": "Malaysia",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Connect with an Esan community organization in Malaysia focused on cultural preservation, economic empowerment and child advocacy.",
+  "url": "https://esanakugbemalaysia.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ghanaian Union in Thailand",
+  "country": "Thailand",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Connect with Ghanaians in Thailand and find information on document support, mentorship, professional networking and community events.",
+  "url": "https://gat-th.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Professional Council of New Zealand",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "category": "Business and work",
+  "description": "Explore a national network for African professionals, including mentorship, research and academic networking opportunities.",
+  "url": "https://apcnz.org.nz/apcnz-scholars-network/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Community Council Wellington",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "category": "Community networks and directories",
+  "description": "Connect with an umbrella council uniting African community organizations and supporting community voice and cultural engagement in Wellington.",
+  "url": "https://africancommunity.org.nz/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Pan African New Zealand",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "category": "Community networks and directories",
+  "description": "Explore community development, advocacy, education, training, cultural events and health-information activities from a New Zealand organization.",
+  "url": "https://panafrican.org.nz/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Australian Heart Health Initiative",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Find health education and practical access support for African Australians and people of African descent, including information about medical appointments and healthy living.",
+  "url": "https://aahhi.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Africause Youth & Community Services",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Explore culturally responsive mental-health referrals, youth mentoring, employment pathways, settlement advice and family support in Victoria.",
+  "url": "https://www.africause.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Community Abundance Inc.",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Explore disability, mental-health, family-safety, employment and settlement supports for culturally diverse communities, including African and South Sudanese families in Victoria.",
+  "url": "https://www.communityabundance.org.au/services",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "The Diasporadical Initiative",
+  "country": "Barbados",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore youth programs connecting Barbadian communities with African heritage through education, arts, sustainability and entrepreneurship.",
+  "url": "https://diasporadical.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Over-the-Hill Community Development Foundation",
+  "country": "Bahamas",
+  "region": "Caribbean",
+  "category": "Business and work",
+  "description": "Check for grant opportunities supporting community-led projects in Nassau’s Over-the-Hill area, including work, health, housing, youth and elder programs.",
+  "url": "https://www.overthehillfoundation.com/what-we-do",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "100 Black Men of Grenada",
+  "country": "Grenada",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore mentoring, academic support, computer literacy, entrepreneurship and health or wellness programs for young people in Grenada.",
+  "url": "https://100bmog.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "GrenCHAP",
+  "country": "Grenada",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find information about sexual and reproductive health education, outreach, referrals and community support for marginalized groups in Grenada.",
+  "url": "https://grenchap.org/outreach-support/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Msgr. Patrick Anthony Folk Research Centre",
+  "country": "Saint Lucia",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore research, heritage studies, cultural programming and community events focused on Saint Lucian history and heritage.",
+  "url": "https://folkresearchcentre.org/about-us/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "The Garifuna Heritage Foundation",
+  "country": "Saint Vincent and the Grenadines",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore public education, training and outreach focused on Garifuna heritage, including programs for local youth and diaspora participants.",
+  "url": "https://garifunaresearchcenter.org/programmes/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "NAKS, Organization for Community Work",
+  "country": "Suriname",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore Afro-Surinamese cultural and community programs in youth arts, heritage, language, women’s economic empowerment and public events.",
+  "url": "https://nakssuriname.com/",
+  "language": "Dutch",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Kibii Foundation",
+  "country": "Suriname",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore Maroon arts, education and community-development programs in Moengo, including youth arts training and cultural research.",
+  "url": "https://kibiifoundation.org/en/programs",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "A Marron Kompas Foundation",
+  "country": "Suriname",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Find information about Suriname’s Maroon peoples, languages and cultural traditions and a foundation focused on strengthening communities.",
+  "url": "https://www.amarronkompas.com/en",
+  "language": "English, Dutch",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Antigua and Barbuda Cultural Information System – Precision Centre",
+  "country": "Antigua and Barbuda",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Browse a government cultural repository profile and documentary materials about the Precision Centre’s village-based cultural heritage work.",
+  "url": "https://cpoise.gov.ag/places/precision-centre/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Dominica Division of Culture",
+  "country": "Dominica",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Find government information about community histories, Creole languages, local cultural groups, arts support and heritage programs.",
+  "url": "https://www.divisionofculture.gov.dm/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Saint Kitts and Nevis Diaspora Affairs Unit – Associations",
+  "country": "Saint Kitts and Nevis",
+  "region": "Caribbean",
+  "category": "Community networks and directories",
+  "description": "Browse government-listed diaspora associations connecting Kittitians and Nevisians abroad with cultural, professional and community-development opportunities.",
+  "url": "https://diaspora.gov.kn/associations/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "AFRODES – Asociación Nacional de Afrocolombianos Desplazados",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Afro-Colombian displaced communities can find rights advocacy, legal guidance, psychosocial support, leadership development and cultural programs through this national organization.",
+  "url": "https://afrodescolombia.com/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Centro Afroboliviano para el Desarrollo Integral y Comunitario (CADIC)",
+  "country": "Bolivia",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Explore an Afro-Bolivian community development organization’s work on cultural identity, leadership, education, community projects and political participation.",
+  "url": "https://www.cadic.org.bo/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Consejo Nacional Afroboliviano (CONAFRO)",
+  "country": "Bolivia",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Follow the national representative organization of Afro-Bolivian communities for public community organizing, cultural events and rights advocacy.",
+  "url": "https://www.facebook.com/conafronacional/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Fundación Afroecuatoriana Azúcar",
+  "country": "Ecuador",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Explore Afro-Ecuadorian community education, cultural heritage and youth programs focused on identity and rights.",
+  "url": "https://azucarfundafroec.org/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "AFROOS – Fundación Afrodescendientes Organizados Salvadoreños",
+  "country": "El Salvador",
+  "region": "Central America",
+  "category": "Rights and civic services",
+  "description": "Follow an Afro-Salvadoran organization advocating recognition and visibility for Afro-descendant people in El Salvador and its diaspora.",
+  "url": "https://www.facebook.com/AfroosSv/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Hijos de Livingston",
+  "country": "Guatemala",
+  "region": "Central America",
+  "category": "Culture and history",
+  "description": "Explore Garifuna cultural preservation, education and community programs serving communities in Guatemala and New York.",
+  "url": "https://hijosdelivingston.org/our-work/",
+  "language": "English, Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Cámara de Comercio Afropanameño",
+  "country": "Panama",
+  "region": "Central America",
+  "category": "Business and work",
+  "description": "Explore a national chamber promoting economic, educational, cultural and social development for Afro-descendant communities in Panama.",
+  "url": "https://www.camcapanama.org/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Hijas de Alkebulan",
+  "country": "Panama",
+  "region": "Central America",
+  "category": "Education and libraries",
+  "description": "Explore an Afro-Panamanian antiracist education and mentorship program supporting Afro-descendant youth and women through training and advocacy.",
+  "url": "https://hijasdealkebulan.org/programa-hijas-de-alkebulan/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Sociedad de Amigos del Museo Afroantillano de Panamá (SAMAAP)",
+  "country": "Panama",
+  "region": "Central America",
+  "category": "Culture and history",
+  "description": "Find membership, learning and contact information for a civic nonprofit supporting the Afro-Antillean Museum of Panama.",
+  "url": "https://samaap.com/es/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "ASHANTI PERÚ – Red Peruana de Jóvenes Afrodescendientes",
+  "country": "Peru",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a national Afro-Peruvian youth network offering leadership development, human-rights education and civic participation.",
+  "url": "https://ashantiperu.org/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Consejo Nacional para el Desarrollo de las Comunidades Afrodescendientes de Venezuela (CONADECAFRO)",
+  "country": "Venezuela",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Find information from Venezuela’s national public council coordinating training, research and community programs focused on Afro-Venezuelan identity and participation.",
+  "url": "https://conadecafro.com.ve/quienes-somos/nuestra-institucion/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Migrant Community Center – Anti-Racism Movement",
+  "country": "Lebanon",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Find information and community support for migrant domestic workers in Lebanon, including worker-led learning, skills-building and information services.",
+  "url": "https://armlebanon.org/migrant-community-center/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Mesewat",
+  "country": "Lebanon",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Ethiopian migrant women and domestic workers in Lebanon can contact this worker-led organization about rights information, basic-needs support, referrals and childcare resources.",
+  "url": "https://www.mesewat.org/contact-us/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Migrant Workers’ Action",
+  "country": "Lebanon",
+  "region": "Middle East",
+  "category": "Rights and civic services",
+  "description": "Explore labor-rights information, community organizing and advocacy for migrant domestic workers, including African and Asian workers in Lebanon.",
+  "url": "https://mwaction.org/what-we-do/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Amel Association International – Migrant Worker Support",
+  "country": "Lebanon",
+  "region": "Middle East",
+  "category": "Health and family",
+  "description": "Contact a service provider about health, social, legal, psychosocial and emergency support for migrant workers; confirm eligibility and availability at a nearby center.",
+  "url": "https://amel.org/support-to-migrant-workers/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Tamkeen for Legal Aid and Human Rights",
+  "country": "Jordan",
+  "region": "Middle East",
+  "category": "Rights and civic services",
+  "description": "Find legal and human-rights information for workers and migrants in Jordan, including labor-rights and anti-trafficking support; contact Tamkeen to confirm eligibility.",
+  "url": "https://tamkeen-jo.org/en/about-us",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "From Anatolia to Africa Association (ANDAFDER)",
+  "country": "Türkiye",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Find signposting to qualified legal, health, education, employment and trade professionals for Africans living, studying, working or visiting in Türkiye.",
+  "url": "https://www.andafder.com.tr/en",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Bizim Afrika",
+  "country": "Türkiye",
+  "region": "Middle East",
+  "category": "Community networks and directories",
+  "description": "Explore a community platform for African diaspora gathering, cultural exchange, civic engagement, integration information and dialogue in Türkiye.",
+  "url": "https://bizimafrika.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "UAE African Business Collaborations",
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "category": "Business and work",
+  "description": "Connect with African entrepreneurs, professionals and businesses through market-access, collaboration and networking activities in the UAE.",
+  "url": "https://www.uaeabc.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "HAKI – African Legal Professionals Network",
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "category": "Business and work",
+  "description": "Explore mentorship, professional development, legal updates and career networking for African legal professionals in the UAE.",
+  "url": "https://joinhaki.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "South African Business Council UAE",
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "category": "Business and work",
+  "description": "Find membership and networking information for South Africans and businesses operating in the UAE.",
+  "url": "https://sabco-uae.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Africa Unite Qatar",
+  "country": "Qatar",
+  "region": "Middle East",
+  "category": "Community networks and directories",
+  "description": "Explore a community network for Africans in Qatar, with self-described wellbeing, employment and cultural-integration activities; contact the group to confirm current programs.",
+  "url": "https://africauniteqatar.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Nigerians in the Kingdom of Saudi Arabia",
+  "country": "Saudi Arabia",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Find information for Nigerians in Saudi Arabia about community support, employment, family resources, emergency assistance and legal or documentation guidance; confirm eligibility with the association.",
+  "url": "https://ancksa.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Rwanda Women’s Network",
+  "country": "Rwanda",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find women’s health services and gender-based violence survivor support, including safe spaces and community programs; contact the network to confirm access and availability.",
+  "url": "https://rwandawomensnetwork.org/programs/index",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Namibia Ministry of Justice Legal Aid Directorate",
+  "country": "Namibia",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find information about government legal aid for people who cannot afford a private lawyer in Namibia.",
+  "url": "https://moj.gov.na/legal-aid",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Gambia Committee on Traditional Practices Affecting the Health of Women and Children (GAMCOTRAP)",
+  "country": "The Gambia",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community education and advocacy on gender-based violence, harmful traditional practices, early marriage and sexual or reproductive health.",
+  "url": "https://gamcotrap.org/organisational-profile/main-areas-of-focus/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Amour Social Benin",
+  "country": "Benin",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Explore community activities in Cotonou related to social services, education, health, environment and humanitarian support.",
+  "url": "https://www.amoursocialbeninong.org/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association des Femmes Juristes de Côte d’Ivoire (AFJCI)",
+  "country": "Côte d’Ivoire",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find information about free legal clinics offering legal guidance, referrals and support, especially for women, children and vulnerable people.",
+  "url": "https://afjci.org/a-la-decouverte-des-cliniques-juridiques-de-lafjci/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Panzi Foundation and Hospital – One-Stop Centers",
+  "country": "Democratic Republic of the Congo",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore survivor-centered medical, psychosocial, legal and socioeconomic support through one-stop centers and mobile clinics in the DRC; confirm local access before visiting.",
+  "url": "https://panzifoundation.org/one-stop-centers/",
+  "language": "English, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Lesotho Planned Parenthood Association (LPPA)",
+  "country": "Lesotho",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find information about sexual and reproductive health clinics, youth services, family planning, HIV support and rural outreach in Lesotho.",
+  "url": "https://www.lppa.org.ls/activities/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Botswana Gender-Based Violence Prevention and Support Centre",
+  "country": "Botswana",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Contact the centre about gender-based violence counseling, emergency shelter, clinical support and community education; confirm current availability through its published contacts.",
+  "url": "https://bgbvc.org.bw/news/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Girl Child Rights Mozambique",
+  "country": "Mozambique",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore protection, empowerment and rights programs for women and girls, including safe spaces and referrals to health, police and legal-aid services.",
+  "url": "https://www.gcr.org.mz/en/about/",
+  "language": "English, Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Mosaiko – Instituto para a Cidadania",
+  "country": "Angola",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Explore human-rights information, civic participation and support for local rights groups and community education in Angola.",
+  "url": "https://mosaiko.op.org/quem-somos/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Women’s Light Foundation",
+  "country": "Cameroon",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community programs addressing gender-based violence, girls’ education, sexual and reproductive health, women’s livelihoods and skills development.",
+  "url": "https://womenslight.org/en/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "WELL International Madagascar",
+  "country": "Madagascar",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore public-hospital and community health support, medical supplies, training and outreach programs in Madagascar.",
+  "url": "https://wellinternational-mg.org/en/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Women Entrepreneur Council Mauritius",
+  "country": "Mauritius",
+  "region": "Africa",
+  "category": "Business and work",
+  "description": "Find government mentoring, business-development and networking support for women who are starting or growing enterprises.",
+  "url": "https://nwec.govmu.org/nwec/?page_id=137",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Women NGOs Secretariat of Liberia (WONGOSOL)",
+  "country": "Liberia",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Connect with a network of women-led organizations working on legal information, sexual and reproductive health, gender-based violence prevention and women’s rights.",
+  "url": "https://wongosol.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ende Enat Vulnerable Women and Children Care and Support Association",
+  "country": "Ethiopia",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore local education, psychosocial, health, protection, shelter and livelihood support for vulnerable children and mothers in Jimma and Addis Ababa.",
+  "url": "https://endeenat.org/en/who-we-are",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "J-GEN Sénégal (Women Global Entrepreneurship)",
+  "country": "Senegal",
+  "region": "Africa",
+  "category": "Business and work",
+  "description": "Explore women’s and girls’ rights, gender-based violence prevention, sexual and reproductive health, leadership and economic empowerment programs.",
+  "url": "https://jgen.sn/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Mauritius Family Support Services",
+  "country": "Mauritius",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find government counseling, psychosocial and legal guidance, referrals and domestic-abuse support; the ministry lists a 24-hour helpline and service centers.",
+  "url": "https://gender.govmu.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Lidè Haiti",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore arts-based education, academic support, health and wellness programs for girls and young women in underserved communities in Haiti.",
+  "url": "https://www.lidehaiti.org/",
+  "language": "English, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Fondation pour la Santé Reproductrice et l’Éducation Familiale (FOSREF)",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find sexual and reproductive health, maternal-health, HIV and STI care, youth programs and support for women and girls affected by violence.",
+  "url": "https://www.fosref.org/",
+  "language": "French, English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "GHESKIO",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find information about health care, HIV and tuberculosis services, counseling, maternal and child health support and health-worker training.",
+  "url": "https://gheskio.org/our-services/",
+  "language": "English, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Yspaniola",
+  "country": "Dominican Republic",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore literacy classes, preschool, food support, university scholarships and community programs for children and families in Batey Libertad and Los Mina Sur.",
+  "url": "https://www.yspaniola.org/",
+  "language": "English, Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Legal Aid and Advisory Authority Trinidad and Tobago",
+  "country": "Trinidad and Tobago",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Check eligibility for legal advice and representation in civil, family and other matters, including urgent duty-counsel support.",
+  "url": "https://laaa.org.tt/services/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Women’s Institute for Alternative Development (WINAD)",
+  "country": "Trinidad and Tobago",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Explore leadership and rights programs for women and girls and check whether community legal clinics are currently available.",
+  "url": "https://winad.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Caribbean Centre for Human Rights",
+  "country": "Trinidad and Tobago",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Find human-rights education, legal assistance and advocacy for refugees, migrants and other vulnerable communities in Trinidad and Tobago and the Caribbean.",
+  "url": "https://cchrtt.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Community Legal Aid Programme (CLAP)",
+  "country": "Bahamas",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Find information about free neighborhood legal-aid clinics, legal guidance and help navigating court services; ask whether virtual consultations are available in your area.",
+  "url": "https://clap.org.bs/what-we-do/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "The Crisis Centre Bahamas",
+  "country": "Bahamas",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find crisis counseling, survivor advocacy, legal-aid information and community outreach for people experiencing violence, abuse or personal crisis.",
+  "url": "https://thebahamascrisiscentre.com/our-services/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Antigua and Barbuda Holistic Coalition",
+  "country": "Antigua and Barbuda",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Explore community health-equity, wellness and mental-health education programs and partnerships in Antigua and Barbuda.",
+  "url": "https://www.abholisticcoalition.org/about",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Integrated Health Outreach Inc.",
+  "country": "Antigua and Barbuda",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Explore work related to gender-based violence, women’s economic empowerment, youth, health justice and community resilience.",
+  "url": "https://ihoab.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Saint Lucia Youth Business Trust",
+  "country": "Saint Lucia",
+  "region": "Caribbean",
+  "category": "Business and work",
+  "description": "Explore entrepreneurship training, mentorship and business support for young people and vulnerable or marginalized entrepreneurs.",
+  "url": "https://stluciachamber.org/programs/saint-lucia-youth-business-trust",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Pinelands Creative Workshop",
+  "country": "Barbados",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore Afro-Caribbean arts and heritage programs, academic support, vocational training, youth programs and community development.",
+  "url": "https://www.pcwbb.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Barbados Museum & Historical Society – Education",
+  "country": "Barbados",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Explore history education, community outreach, youth heritage programs and museum learning opportunities.",
+  "url": "https://barbmuse.org.bb/Discover/Education",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Battle of the Drums",
+  "country": "Belize",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore Garifuna music, language and cultural programming through an annual event, school showcases and community activities.",
+  "url": "https://battleofthedrums.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Ugandan Students in India",
+  "country": "India",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Explore a national student network supporting Ugandan students in India through welfare information, university connections, internships and mentoring.",
+  "url": "https://www.ausi.community/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Gambian Students in India (Gam-Ind)",
+  "country": "India",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Connect with Gambian students in India for student welfare, academic and social support, skills development and community activities.",
+  "url": "https://www.gamind.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Liberian Students in India (ALSI)",
+  "country": "India",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Find a student community for Liberians in India offering welfare information, scholarship-safety guidance and representation.",
+  "url": "https://www.alsihub.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Association of Nigerian Students in India (NANSI)",
+  "country": "India",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Connect with Nigerian students in India and explore student representation, mentoring, orientation and welfare information.",
+  "url": "https://nansi.vercel.app/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Students’ Confederation in China (ASCC)",
+  "country": "China",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Find newcomer guidance and information from a national umbrella network for African student associations in China, including student welfare, compliance and community development.",
+  "url": "https://www.asccchina.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Diaspora of Tanzanians in China (DITAC)",
+  "country": "China",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Explore community, education, mentorship, business and cultural networking for Tanzanians living, studying or working in China; confirm current contact details before relying on a service.",
+  "url": "https://ditaccn.org/pages/about.php",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Cameroonians in the Philippines Inc.",
+  "country": "Philippines",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Find newcomer information, community representation and support for Cameroonians in the Philippines through a registered association.",
+  "url": "https://www.acpinc-ph.com/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Nigerians in Diaspora Organization Philippines (NIDOPHIL)",
+  "country": "Philippines",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Connect with Nigerians in the Philippines through community support, representation and cultural or professional networking.",
+  "url": "https://www.nidophils.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Association of Nigerian Students Philippines Zone",
+  "country": "Philippines",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Find student-welfare and community information for Nigerian students in the Philippines; the Nigerian Embassy in Manila publishes official contact and outreach references.",
+  "url": "https://www.nigeria-manila.org/social-events-gallery/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "East African Women’s Foundation",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Explore settlement support, casework, advocacy, health and community programs and economic empowerment for East African women and families in Melbourne.",
+  "url": "https://eastafricanwf.org/our-story/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Women’s and Families Network",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Find multilingual settlement and welfare support, referrals, advocacy, vocational training and wellness programs for women, families, youth and seniors in Victoria.",
+  "url": "https://www.awafn.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Shakti Women’s Refuge Trust / Shakti Community Council",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Find multilingual crisis support, safe housing, counseling and advocacy for women and children affected by domestic or family violence; see the organization’s site for current support channels.",
+  "url": "https://www.shakti.org.nz/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "New Zealand Ethnic Women’s Trust",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "category": "Migration and settlement",
+  "description": "Explore settlement and community support for refugee and migrant women, including African communities, with English classes, health education, playgroups and referrals.",
+  "url": "https://nzethnicwomen.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Instituto Identidades do Brasil (ID_BR) – Education and racial equity programs",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Explore antiracist educator training, mentoring, scholarships and leadership programs supporting Black and Indigenous students and professionals.",
+  "url": "https://www.simaigualdaderacial.com.br/educacao",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "CONAQ – National Coordination of Quilombola Communities",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a national movement representing quilombola communities and working on territorial rights, sustainable development, public policy, education, women’s rights and youth leadership.",
+  "url": "https://conaq.org.br/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Fundação Cultural Palmares – Quilombola Community Certification",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Find the official application route for a community to obtain quilombola self-identification certification, a step toward related public policies and technical assistance.",
+  "url": "https://www.gov.br/pt-br/servicos/obter-certidao-de-autodefinicao-de-comunidade-remanescente-de-quilombo?id=13352&origem=servico",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Odara – Black Women’s Health Program",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Health and family",
+  "description": "Explore a Black feminist institute’s work to improve health-care access for cis and trans Black women and address racism in health services.",
+  "url": "https://institutoodara.org.br/programa/programa-de-saude-das-mulheres-negras/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "CEERT – Antiracist Education Observatory and Resources",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Find free research and practical education resources for educators and school systems working on racial equity and Afro-Brazilian history and culture.",
+  "url": "https://ceert.org.br/educacao",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Feira Preta – Black Entrepreneurship Hub",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Business and work",
+  "description": "Explore training, business acceleration and incubation, and spaces connecting Black businesses with customers and partners.",
+  "url": "https://feirapreta.com.br/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Escola Marielles – Political Formation for Black Women and LGBTQIA+ People",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Explore a political education initiative developing leadership among Black women, LGBTQIA+ people and people from peripheral communities.",
+  "url": "https://www.institutomariellefranco.org/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Respeite o Meu Terreiro – Reporting Religious Racism",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Find the national survey for leaders of Afro-Brazilian religious communities to report racist attacks against terreiros and inform policy responses.",
+  "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/liberdade-religiosa/respeite-meu-terreiro",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Conferencia Nacional de Organizaciones Afrocolombianas (CNOA)",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a national coalition linking Afro-Colombian organizations and supporting collective rights, community memory, civic participation and organizational growth.",
+  "url": "https://convergenciacnoa.org/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Red Nacional de Mujeres Afrocolombianas Kambirí",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Explore leadership education, organizing support and programs for Afro-Colombian women’s social and political participation and economic initiatives.",
+  "url": "https://www.redkambiri.org/servicios/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Fundación ACUA – Afro-descendant Community Projects",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Business and work",
+  "description": "Explore projects supporting Afro-descendant rural communities through cultural heritage, sustainable livelihoods, technical capacity-building and collective rights.",
+  "url": "https://programaacua.org/proyectos/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "México Negro A.C.",
+  "country": "Mexico",
+  "region": "North America",
+  "category": "Community networks and directories",
+  "description": "Connect with an organization convening Afro-Mexican communities around cultural identity, collective rights, public recognition and community organizing.",
+  "url": "https://www.facebook.com/MexicoNegroAc/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Colectivo Afro Michoacán",
+  "country": "Mexico",
+  "region": "North America",
+  "category": "Culture and history",
+  "description": "Explore cultural workshops, dialogue, exhibitions and outreach documenting Afro-descendant memory sites and community history in Michoacán.",
+  "url": "https://www.gob.mx/cultura/prensa/el-colectivo-afro-michoacan-impulsa-el-reconocimiento-afromexicano?idiom=es-MX",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Red de Mujeres Afrolatinoamericanas, Afrocaribeñas y de la Diáspora (RMAAD)",
+  "country": "Latin America and the Caribbean",
+  "region": "Central America",
+  "category": "Community networks and directories",
+  "description": "Connect with a regional network of Afro-Latin American, Afro-Caribbean and diaspora women organizing and advocating against racial discrimination and sexism.",
+  "url": "https://mujeresafro.org/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Active Garífuna and Xinka Cultural Safeguard Locations – Guatemala",
+  "country": "Guatemala",
+  "region": "Central America",
+  "category": "Community networks and directories",
+  "description": "Browse a government dataset identifying active cultural-safeguard sites for Garífuna and Xinka communities, with an October 2026 update.",
+  "url": "https://catalogo.senacyt.gob.gt/dataset/sedes-salvaguarda-xinka-y-garifuna-octubre-2026",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "UNDP – Garífuna Coastal Governance and Resilience Project",
+  "country": "Honduras",
+  "region": "Central America",
+  "category": "Community networks and directories",
+  "description": "Learn about a project strengthening coastal-resource governance and resilience with Garífuna communities in seven municipalities in Honduras.",
+  "url": "https://www.undp.org/es/honduras/noticias/comunidades-garifunas-en-honduras-fortaleceran-la-gobernanza-de-sus-recursos-marino-costeros",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Defensoría del Pueblo de Panamá – Free Complaints Channel",
+  "country": "Panama",
+  "region": "Central America",
+  "category": "Rights and civic services",
+  "description": "Submit a free human-rights complaint, including about discrimination or agency inaction; the government office says no lawyer is required and anonymous complaints are accepted.",
+  "url": "https://www.defensoria.gob.pa/quejas/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Unique Arts Entertainment – Guyana Cultural and Creative Industries Registry",
+  "country": "Guyana",
+  "region": "South America",
+  "category": "Culture and history",
+  "description": "Find a government-listed Afro- and Afro-Caribbean performance group offering traditional and contemporary dance, cultural productions and exchange opportunities.",
+  "url": "https://gncr.mcys.gov.gy/creative/unique-arts-entertainment-2/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Migrant Workers Protection Society (MWPS)",
+  "country": "Bahrain",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Contact the Bahrain nonprofit about rights education, basic-needs assistance, translation, administrative support or repatriation help for low-income expatriate workers, including African migrant workers; confirm eligibility and current intake.",
+  "url": "https://mwpsbahrain.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association des Étudiants et Stagiaires Africains en Tunisie (AESAT)",
+  "country": "Tunisia",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Connect with an association for African students and trainees in Tunisia focused on accompaniment, integration, peer solidarity and student networking; ask about local sections and membership.",
+  "url": "https://www.aesat.org/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "GADEM – Foreigners’ Rights and Legal Assistance",
+  "country": "Morocco",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Contact this migrant-rights association for legal information and advice for non-Moroccan residents, including migrants, refugees and asylum seekers; confirm whether the team can take a case.",
+  "url": "https://www.gadem-asso.org/en/foreigners-rights/",
+  "language": "English, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Migrant-e-s Help Morocco Service Navigator",
+  "country": "Morocco",
+  "region": "Africa",
+  "category": "Migration and settlement",
+  "description": "Search verified health, legal, education, employment and social-support contacts for migrants, refugees and asylum seekers in Morocco; each listed provider sets its own eligibility and intake process.",
+  "url": "https://migranthelp.ma/en/",
+  "language": "English, French, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Caritas Archdiocese of Rabat – Migrant Support Points",
+  "country": "Morocco",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Contact Caritas to locate an active support point for people in vulnerable situations, including migrants; assistance may include health-service accompaniment and help with medical costs where possible.",
+  "url": "https://caritas.ma/services-offerts-dans-les-points-dintervention/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "UNHCR Algeria – Help for Refugees and Asylum-Seekers",
+  "country": "Algeria",
+  "region": "Africa",
+  "category": "Migration and settlement",
+  "description": "Find official contact and partner-service information for registered refugees and asylum seekers in Algeria, including legal assistance, health, psychosocial and protection services; services are free and eligibility applies.",
+  "url": "https://help.unhcr.org/algeria/",
+  "language": "English, French, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "St. Andrew’s Refugee Services (StARS)",
+  "country": "Egypt",
+  "region": "Africa",
+  "category": "Education and libraries",
+  "description": "Find Cairo-based education, child protection, counseling, psychosocial and referral support for refugee children and vulnerable migrant communities; child-specific programs have their own eligibility.",
+  "url": "https://help.unhcr.org/egypt/en/partners/st-andrews-refugee-services-stars/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Hope Learning Centre",
+  "country": "Egypt",
+  "region": "Africa",
+  "category": "Education and libraries",
+  "description": "Contact the Cairo learning centre about school instruction and basic health-care connections for African refugee children; ask about current enrollment, fees and space.",
+  "url": "https://www.africanhopelc.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Tafawol – Refugee-Led Disability and Family Services",
+  "country": "Egypt",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Contact this refugee-led Giza organization about disability and family supports, including school, speech or physiotherapy services and psychosocial or employment-skills programs; ask about referral and enrollment requirements.",
+  "url": "https://tafawol.org/en/services/",
+  "language": "English, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "IOM Libya – Response Information Management System (RIMS)",
+  "country": "Libya",
+  "region": "Africa",
+  "category": "Migration and settlement",
+  "description": "Find IOM appointment and service information for migrants in Libya, including medical referrals, counseling and voluntary-return assistance; IOM says services are free, and current access instructions should be checked on the portal.",
+  "url": "https://ly-rims.iom.int/",
+  "language": "English, Arabic, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Refugees in Libya – Refugees Urgent Support Hotline (RUSH)",
+  "country": "Libya",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find a community-led WhatsApp reporting and referral channel for refugees, asylum seekers and migrants facing abuse, detention, exploitation or urgent vulnerability; it may connect people to legal, medical or humanitarian organizations but cannot guarantee intervention.",
+  "url": "https://www.refugeesinlibya.org/refugees-urgent-support-hotline-rush",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Sawiyan – Community-Led English and Refugee Support",
+  "country": "Jordan",
+  "region": "Middle East",
+  "category": "Education and libraries",
+  "description": "Explore a community-led English program and safe-space activities designed with refugee participants, including Sudanese and Somali communities; contact the organization for current schedules and eligibility.",
+  "url": "https://sawiyan.org/about-the-program",
+  "language": "English, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Collateral Repair Project – Downtown Community Center and Emergency Assistance",
+  "country": "Jordan",
+  "region": "Middle East",
+  "category": "Migration and settlement",
+  "description": "Contact the Amman community center about learning, community activities and emergency aid for eligible refugee and displaced households, including Sudanese and Somali communities; ask the help desk about registration and current intake.",
+  "url": "https://www.collateralrepairproject.org/community-center/downtown-center/",
+  "language": "English, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Nigerians in Shenzhen (NIS) Practical Guide",
+  "country": "China",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Use this member-built Shenzhen guide for first-days essentials, address registration, payments and banking, residence permits, insurance, work or school setup, transport and local support contacts; it also covers nearby Guangzhou.",
+  "url": "https://www.nigeriansinshenzhen.org/guide/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Africa Japan Forum",
+  "country": "Japan",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Explore nonprofit programs supporting people with African roots in Japan, including immigrant and refugee support through partner organizations and activities for African-rooted children and youth.",
+  "url": "https://ajf.gr.jp/english/",
+  "language": "English, Japanese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Kenyans in Japan Association (KIJA)",
+  "country": "Japan",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Find community support, regional representatives, student-affairs contacts, resource information and professional networking for Kenyans in Japan.",
+  "url": "https://www.kija.jp/about",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Foreigners in Korea Support Center (FIKSC)",
+  "country": "South Korea",
+  "region": "Asia",
+  "category": "Migration and settlement",
+  "description": "Request practical settlement, visa, legal, medical, student or employment guidance; the center works with African embassies and African community or student associations in Korea.",
+  "url": "https://www.fiksc.com/",
+  "language": "English, Korean",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "WARESA Taiwan",
+  "country": "Taiwan",
+  "region": "Asia",
+  "category": "Business and work",
+  "description": "Find African professional and student development opportunities, scholarship information, business networking and Taiwan–Africa trade links.",
+  "url": "https://waresa.org/taiwan/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Nigeria Community in Indonesia (NCII)",
+  "country": "Indonesia",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Contact the Nigerian community umbrella in Indonesia for welfare, integration, education, health, housing and social-service support or referrals.",
+  "url": "https://nigeriancommunityinindonesia.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ohaneze Ndigbo Philippines",
+  "country": "Philippines",
+  "region": "Asia",
+  "category": "Community networks and directories",
+  "description": "Connect with the Igbo community in the Philippines for member welfare, community outreach, meetings, cultural activities and mutual support.",
+  "url": "https://ohanezendigbophilippines.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Embassy of Nigeria in Manila – Consular and Citizen Support",
+  "country": "Philippines",
+  "region": "Asia",
+  "category": "Rights and civic services",
+  "description": "Nigerian citizens in the Philippines and Cambodia can find passport, emergency travel-document, attestation and welfare-assistance information from their diplomatic mission.",
+  "url": "https://www.nigeria-manila.org/about-the-embassy/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association of Nigerian Scholars at Chulalongkorn University (ANSCU)",
+  "country": "Thailand",
+  "region": "Asia",
+  "category": "Education and libraries",
+  "description": "Connect with Nigerian scholars at Chulalongkorn University for academic, social and professional support and community orientation in Bangkok.",
+  "url": "https://anscu.org/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "HealthServe Migrant Worker Help Centre",
+  "country": "Singapore",
+  "region": "Asia",
+  "category": "Health and family",
+  "description": "Find affordable medical and mental-health care, casework, social assistance and crisis support for migrant workers in Singapore; services are general rather than African-specific.",
+  "url": "https://healthserve.org.sg/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Great Lakes Agency for Peace and Development (GLAPD) – Migrant Services",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Migration and settlement",
+  "description": "African migrants, refugees and asylum seekers can contact GLAPD for settlement support, including employment and housing guidance, English learning, legal or health information and community integration.",
+  "url": "https://www.glapd.org.au/migrant-services",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Refugee and Migrant Communities Network (RMCN)",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Migration and settlement",
+  "description": "Recently arrived African-Australian and other migrant families in Melbourne can explore settlement guidance, English conversation, housing placement, orientation, referrals and practical support.",
+  "url": "https://rmcn.org.au/services.html",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Ghanaian Australian Women’s Association (GAWA)",
+  "country": "Australia",
+  "region": "Oceania",
+  "category": "Health and family",
+  "description": "Find Australia-wide information for Ghanaian community members about health-system navigation, migration, housing, education, employment, mental-health and domestic-violence support; contact the association to confirm current services.",
+  "url": "https://ghanaianauswomensassoc.org.au/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Algeria 1026 Women’s Violence Support Hotline",
+  "country": "Algeria",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find information about Algeria’s free national hotline for women experiencing violence, including psychological support, legal advice, social services and emergency referrals; verify current hours and access instructions with the responsible ministry.",
+  "url": "https://ads.dz/details_act?id=22&lang=fr",
+  "language": "French, Arabic",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Associação Luz Para Todos – Santa Cruz Medical Program",
+  "country": "Cabo Verde",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore community medical convoys, dental clinics and health education or screenings in Santa Cruz, Cabo Verde.",
+  "url": "https://luzparatodoscv.org/programs/medical",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Mauritius Family Planning & Welfare Association (MFPWA)",
+  "country": "Mauritius",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find information about family-health clinics and confidential sexual or reproductive health care, contraception, HIV or STI testing and counseling in Mauritius.",
+  "url": "https://www.mauritiusfamilyplanning.com/clinics/clinic-services",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Seychelles Association of People Who Used Drugs (SEYPwUD)",
+  "country": "Seychelles",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Connect with a peer-led association supporting people affected by drug use through peer networks, outreach, advocacy and links to health, rehabilitation and social services.",
+  "url": "https://statehouse.gov.sc/news/7233/giving-lived-experience-a-voice-seypwud-officially-launched-in-the-presence-of-president-herminie",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association Nigérienne pour le Bien-être Familial (ANBEF)",
+  "country": "Niger",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find information about family-planning and reproductive-health clinics, youth counseling or education and community-health outreach in Niger.",
+  "url": "https://anbef-niger.org/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "GF2D/CRIFF Legal Assistance",
+  "country": "Togo",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find free legal information or assistance on family matters, civil status, violence, labor and social protection; the organization lists listening centers in several cities in Togo.",
+  "url": "https://www.gf2dcriff.net/index.php/services/services-juridiques/assistance-juridique",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association Burkimbi Help",
+  "country": "Burkina Faso",
+  "region": "Africa",
+  "category": "Community networks and directories",
+  "description": "Find a women’s empowerment association listed by Burkina Faso’s government, with current ministry engagement focused on strengthening its capacity.",
+  "url": "https://gouvernement.gov.bf/actualites/autonomisation-des-femmes-le-ministere-de-la-famille-et-de-la-solidarite-renforce-les-capacites-de-lassociation-burkimbi-help/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association Ba Besa",
+  "country": "Gabon",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find government registry information for a Gabonese association supporting young women’s rights, protection and economic well-being.",
+  "url": "https://sglp.ga/annuaire/210",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Les Amazones du Gabon",
+  "country": "Gabon",
+  "region": "Africa",
+  "category": "Business and work",
+  "description": "Find a government-listed women’s solidarity association supporting economic empowerment through small businesses and trades in Gabon.",
+  "url": "https://sglp.ga/public/annuaire/verify/ASS/2026/00014",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Association des femmes juristes du Congo – Community Legal Clinics",
+  "country": "Republic of the Congo",
+  "region": "Africa",
+  "category": "Rights and civic services",
+  "description": "Find information about community legal clinics launched with government and UN support in several Congolese cities, offering listening, legal guidance, referrals and assistance, especially for women facing violence or discrimination.",
+  "url": "https://www.aci.cg/congo-justice-le-gouvernement-lance-le-projet-des-cliniques-judiciaires-communautaires/",
+  "language": "French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Adré Women’s Centre (Maison des Femmes)",
+  "country": "Chad",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Find information about training, reproductive-health information, psychosocial support and safe gender-based violence reporting for displaced, returnee and host-community women in Adré, Chad.",
+  "url": "https://wcaro.unfpa.org/en/news/eastern-chad-womens-center-opens-lifeline-refugee-and-host-communities",
+  "language": "English, French",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "UNHCR Sudan Services by Location",
+  "country": "Sudan",
+  "region": "Africa",
+  "category": "Migration and settlement",
+  "description": "Use UNHCR’s location-based service finder for refugees and displaced people seeking free or confidential medical care, counseling, legal aid, shelter, gender-based violence support and local contacts.",
+  "url": "https://help.unhcr.org/sudan/services-by-location/",
+  "language": "Arabic, English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Somali Women’s Concern (SSWC)",
+  "country": "Somalia",
+  "region": "Africa",
+  "category": "Health and family",
+  "description": "Explore a Somali women-led organization’s gender-based violence response, psychosocial support, legal aid, child protection, safe-house, WASH and livelihood work; contact the group to confirm current service access.",
+  "url": "https://sswc-som.org/",
+  "language": "English, Somali",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Casa da Igualdade Racial (Salvador)",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Find a Salvador public service center offering access-to-rights support for Black communities and ongoing anti-racism programming.",
+  "url": "https://www.ba.gov.br/sepromi/casa-da-igualdade-racial",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Programa Intersetorial de Mulheres Quilombolas",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Explore a federal program promoting quilombola women’s rights, citizenship, economic autonomy and support for community-led organizations and cooperatives.",
+  "url": "https://www.gov.br/mulheres/pt-br/acesso-a-informacao/acoes-e-programas/programa-intersetorial-de-mulheres-quilombolas",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Articulação de Organizações de Mulheres Negras Brasileiras (AMNB)",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a national network of Black women’s organizations coordinating policy advocacy, racial and gender justice and collective action across Brazil.",
+  "url": "https://amnb.org.br/quem-somos/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Rede de Mulheres Negras do Nordeste",
+  "country": "Brazil",
+  "region": "South America",
+  "category": "Community networks and directories",
+  "description": "Connect with a network of Black women’s organizations across Brazil’s northeast, with regional advocacy and a violence-monitoring observatory.",
+  "url": "https://negrasdonordeste.org.br/",
+  "language": "Portuguese",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Becas URACCAN",
+  "country": "Nicaragua",
+  "region": "Central America",
+  "category": "Education and libraries",
+  "description": "Explore university scholarships for students on Nicaragua’s Caribbean Coast, with priority for Indigenous, Afro-descendant and mestizo youth; aid may include tuition, housing, food, transport and academic support.",
+  "url": "https://www.uraccan.edu.ni/programa-becas/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "BICU Student Scholarships Office",
+  "country": "Nicaragua",
+  "region": "Central America",
+  "category": "Education and libraries",
+  "description": "Find scholarship and student-support information at Bluefields Indian & Caribbean University, serving the multiethnic Caribbean Coast region.",
+  "url": "https://www.bicu.edu.ni/asuntos_estudiantiles/depart_becas",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Enraizando Derechos",
+  "country": "Costa Rica",
+  "region": "Central America",
+  "category": "Education and libraries",
+  "description": "Find information about a UNFPA-supported rights and youth-autonomy training initiative for Afro-descendant adolescents in Limón.",
+  "url": "https://costarica.unfpa.org/es/news/enraizando-derechos-la-iniciativa-que-fortalecera-la-autonomia-de-juventudes",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Trust of Guyana",
+  "country": "Guyana",
+  "region": "South America",
+  "category": "Culture and history",
+  "description": "Explore public heritage research, school education, exhibitions and tours from Guyana’s National Trust, including African heritage sites and monuments.",
+  "url": "https://ntg.gov.gy/",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "National Museums and Gallery Services – Guyana",
+  "country": "Guyana",
+  "region": "South America",
+  "category": "Culture and history",
+  "description": "Find government-run museum exhibitions, educational services and school tours, including information about Guyana’s Museum of African Heritage.",
+  "url": "https://portal.gov.gy/services/national-museums-and-gallery-services",
+  "language": "English",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "CONAPRED Quejas y Orientación",
+  "country": "Mexico",
+  "region": "North America",
+  "category": "Rights and civic services",
+  "description": "Find federal guidance for making a discrimination complaint and seeking free orientation, referral or mediation for suspected racism or other discrimination.",
+  "url": "https://www.conapred.gob.mx/quejas/quejas-y-orientacion",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Casas de la Mujer Indígena y Afromexicana (CAMIA)",
+  "country": "Mexico",
+  "region": "North America",
+  "category": "Health and family",
+  "description": "Explore community-run women’s houses supporting Indigenous and Afro-Mexican women’s rights, participation and access to lives free from violence; check current locations and intake with INPI.",
+  "url": "https://www.inpi.gob.mx/focalizada/2025/probipi/derechos/index.html",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "DALE Futuros",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Find leadership and peacebuilding fellowship opportunities for Afro-descendant and Indigenous youth in several Colombian cities, including scholarships and support for local initiatives.",
+  "url": "https://manosvisibles.org/convocatorias/dale-2026/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "ICETEX Fondo Comunidades Negras",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Education and libraries",
+  "description": "Find official higher-education financing information for Colombian citizens from Black, Afro-Colombian, Raizal or Palenquero communities; forgivability depends on program requirements.",
+  "url": "https://web.icetex.gov.co/es/-/comunidades-negras",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "Colectivo Justicia Racial – Defensa Jurídica y Litigio",
+  "country": "Colombia",
+  "region": "South America",
+  "category": "Rights and civic services",
+  "description": "Contact an Afro-Colombian racial-justice collective for legal guidance and advocacy related to police abuse and racial discrimination; the organization describes free advice and psychosocial support.",
+  "url": "https://justiciaracial.org/trabajamos-por/defensa-juridica-y-litigio/",
+  "language": "Spanish",
+  "checked": "2026-11-29"
+ },
+ {
+  "name": "African Caribbean Institute of Jamaica / Jamaica Memory Bank",
+  "country": "Jamaica",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore research, exhibits, library materials and oral histories on African-Jamaican culture and Jamaica’s social history.",
+  "url": "https://acij-ioj.org.jm/what-we-do/",
+  "language": "English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "AfroKuba",
+  "country": "Cuba",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore research and media documenting Afro-Cuban music, dance, religious traditions and the people who carry them.",
+  "url": "https://www.afrokuba.com/",
+  "language": "Spanish",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Museo Casa de África",
+  "country": "Cuba",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Find information about Havana’s museum of African heritage and its collections on African influences in Cuban culture.",
+  "url": "https://www.cuba.travel/destinos/lahabana/quehacer/cultura",
+  "language": "Spanish",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Taller Salud",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Find community health, women’s rights, violence-prevention and leadership initiatives serving Loíza and Puerto Rico.",
+  "url": "https://www.tallersalud.org/herramientas",
+  "language": "Spanish, English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Concilio de Salud Integral de Loíza",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "category": "Health and family",
+  "description": "Locate primary, dental, mental-health and family-health services at clinics in Loíza and eastern Puerto Rico.",
+  "url": "https://www.concilioloiza.org/localidades",
+  "language": "Spanish",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Corporación Piñones Se Integra (COPI)",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Find Afro-Puerto Rican bomba and plena activities, cultural education and community ecotourism in Piñones.",
+  "url": "https://copipr.com/",
+  "language": "Spanish",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Piñones Aprende y Emprende (PAYE)",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "category": "Community networks and directories",
+  "description": "Find education, family-support, meal and community activities in the Afro-Puerto Rican community of Torrecilla Baja, Loíza.",
+  "url": "https://www.payepr.org/en/",
+  "language": "Spanish, English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Son de Esperanza / Centro Esperanza Loíza",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore Afroboricua music, food and arts experiences that support youth employment and community development in Loíza.",
+  "url": "https://sondeesperanza.org/calendario/",
+  "language": "Spanish, English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Solidarité Fanm Ayisyèn (SOFA)",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Rights and civic services",
+  "description": "Connect with a Haitian women’s organization working on women’s rights, survivor support, advocacy and women’s economic activities.",
+  "url": "https://sofahaiti.org/",
+  "language": "French, Haitian Creole",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Partners in Literacy Haiti",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Find community-library partnerships, Haitian Creole children’s books and early-literacy support for children, families and teachers.",
+  "url": "https://haiti-literacy.org/en",
+  "language": "English, Haitian Creole, French, Spanish",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Haiti Projects Community Education Center",
+  "country": "Haiti",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Find a community library, computer access, literacy and language classes, cultural activities and other learning programs in Fond des Blancs.",
+  "url": "https://www.haitiprojects.org/community-education-center",
+  "language": "English, Haitian Creole, French",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "National Cultural Foundation – Creative Arts Training",
+  "country": "Barbados",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Access free online courses in creative arts, including dance, drama, music, research, fine arts and stage production.",
+  "url": "https://training.ncf.bb/",
+  "language": "English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Institute for Social & Cultural Research, NICH",
+  "country": "Belize",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore Belizean cultural heritage research, living-heritage projects, public history and cultural research opportunities.",
+  "url": "https://nichbelize.org/institute-for-social-cultural-research/",
+  "language": "English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Dominica Youth Development Division",
+  "country": "Dominica",
+  "region": "Caribbean",
+  "category": "Education and libraries",
+  "description": "Find youth centers, skills and leadership training, volunteer programs and entrepreneurship support in Dominica.",
+  "url": "https://ydd.ictu.gov.dm/",
+  "language": "English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Ministry of Culture and Community Development – Culture Division",
+  "country": "Trinidad and Tobago",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Find community cultural camps, music education, heritage programs and support for cultural organizations and artists.",
+  "url": "https://mccd.gov.tt/culture-division/",
+  "language": "English",
+  "checked": "2026-11-30"
+ },
+ {
+  "name": "Art Society of Trinidad and Tobago",
+  "country": "Trinidad and Tobago",
+  "region": "Caribbean",
+  "category": "Culture and history",
+  "description": "Explore public exhibitions, youth programs and artist opportunities at Trinidad and Tobago’s national visual-arts society.",
+  "url": "https://www.artsocietytt.org/",
+  "language": "English",
+  "checked": "2026-11-30"
  }
 ]
