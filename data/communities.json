@@ -1,24 +1,406 @@
 {
  "_note": "Community pages (neighborhoods and towns). city = a CITIES key. match = words that, when found in a listing's place or description, mean the listing is right in this community. host = the local group that has agreed to steward the page (null until one says yes; record who and when).",
  "communities": [
-  {"slug": "columbus-near-east-king-lincoln-bronzeville", "name": "Near East Side and King-Lincoln Bronzeville", "city": "columbus", "kind": "neighborhood", "match": ["King-Lincoln", "Bronzeville", "Near East", "Mount Vernon Avenue", "Mt. Vernon Ave"], "host": null},
-  {"slug": "columbus-linden", "name": "Linden", "city": "columbus", "kind": "neighborhood", "match": ["Linden"], "host": null},
-  {"slug": "cleveland-hough", "name": "Hough", "city": "cleveland", "kind": "neighborhood", "match": ["Hough"], "host": null},
-  {"slug": "cleveland-glenville", "name": "Glenville", "city": "cleveland", "kind": "neighborhood", "match": ["Glenville"], "host": null},
-  {"slug": "cleveland-fairfax", "name": "Fairfax", "city": "cleveland", "kind": "neighborhood", "match": ["Fairfax"], "host": null},
-  {"slug": "cleveland-mount-pleasant", "name": "Mount Pleasant", "city": "cleveland", "kind": "neighborhood", "match": ["Mount Pleasant", "Mt. Pleasant"], "host": null},
-  {"slug": "east-cleveland", "name": "East Cleveland", "city": "cleveland", "kind": "city", "match": ["East Cleveland"], "host": null},
-  {"slug": "warrensville-heights", "name": "Warrensville Heights", "city": "cleveland", "kind": "city", "match": ["Warrensville"], "host": null},
-  {"slug": "cincinnati-avondale", "name": "Avondale", "city": "cincinnati", "kind": "neighborhood", "match": ["Avondale"], "host": null},
-  {"slug": "cincinnati-walnut-hills", "name": "Walnut Hills", "city": "cincinnati", "kind": "neighborhood", "match": ["Walnut Hills"], "host": null},
-  {"slug": "cincinnati-west-end", "name": "West End", "city": "cincinnati", "kind": "neighborhood", "match": ["West End"], "host": null},
-  {"slug": "cincinnati-bond-hill", "name": "Bond Hill", "city": "cincinnati", "kind": "neighborhood", "match": ["Bond Hill"], "host": null},
-  {"slug": "cincinnati-evanston", "name": "Evanston", "city": "cincinnati", "kind": "neighborhood", "match": ["Evanston"], "host": null},
-  {"slug": "lincoln-heights", "name": "Lincoln Heights", "city": "cincinnati", "kind": "village", "match": ["Lincoln Heights"], "host": null},
-  {"slug": "forest-park", "name": "Forest Park", "city": "cincinnati", "kind": "city", "match": ["Forest Park"], "host": null},
-  {"slug": "west-dayton", "name": "West Dayton", "city": "dayton", "kind": "neighborhood", "match": ["West Dayton"], "host": null},
-  {"slug": "trotwood", "name": "Trotwood", "city": "dayton", "kind": "city", "match": ["Trotwood"], "host": null},
-  {"slug": "toledo-junction", "name": "Junction", "city": "toledo", "kind": "neighborhood", "match": ["Junction neighborhood", "Junction Avenue", "Junction Coalition"], "host": null},
-  {"slug": "southwest-springfield", "name": "Southwest Springfield", "city": "springfield", "kind": "neighborhood", "match": ["Southwest Springfield", "South Plum"], "host": null}
+  {
+   "slug": "columbus-near-east-king-lincoln-bronzeville",
+   "name": "Near East Side and King-Lincoln Bronzeville",
+   "city": "columbus",
+   "kind": "neighborhood",
+   "match": [
+    "King-Lincoln",
+    "Bronzeville",
+    "Near East",
+    "Mount Vernon Avenue",
+    "Mt. Vernon Ave"
+   ],
+   "host": null
+  },
+  {
+   "slug": "columbus-linden",
+   "name": "Linden",
+   "city": "columbus",
+   "kind": "neighborhood",
+   "match": [
+    "Linden"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cleveland-hough",
+   "name": "Hough",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Hough"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cleveland-glenville",
+   "name": "Glenville",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Glenville"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cleveland-fairfax",
+   "name": "Fairfax",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Fairfax"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cleveland-mount-pleasant",
+   "name": "Mount Pleasant",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Mount Pleasant",
+    "Mt. Pleasant"
+   ],
+   "host": null
+  },
+  {
+   "slug": "east-cleveland",
+   "name": "East Cleveland",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "East Cleveland"
+   ],
+   "host": null
+  },
+  {
+   "slug": "warrensville-heights",
+   "name": "Warrensville Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Warrensville"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cincinnati-avondale",
+   "name": "Avondale",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Avondale"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cincinnati-walnut-hills",
+   "name": "Walnut Hills",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Walnut Hills"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cincinnati-west-end",
+   "name": "West End",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "West End"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cincinnati-bond-hill",
+   "name": "Bond Hill",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Bond Hill"
+   ],
+   "host": null
+  },
+  {
+   "slug": "cincinnati-evanston",
+   "name": "Evanston",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Evanston"
+   ],
+   "host": null
+  },
+  {
+   "slug": "lincoln-heights",
+   "name": "Lincoln Heights",
+   "city": "cincinnati",
+   "kind": "village",
+   "match": [
+    "Lincoln Heights"
+   ],
+   "host": null
+  },
+  {
+   "slug": "forest-park",
+   "name": "Forest Park",
+   "city": "cincinnati",
+   "kind": "city",
+   "match": [
+    "Forest Park"
+   ],
+   "host": null
+  },
+  {
+   "slug": "west-dayton",
+   "name": "West Dayton",
+   "city": "dayton",
+   "kind": "neighborhood",
+   "match": [
+    "West Dayton"
+   ],
+   "host": null
+  },
+  {
+   "slug": "trotwood",
+   "name": "Trotwood",
+   "city": "dayton",
+   "kind": "city",
+   "match": [
+    "Trotwood"
+   ],
+   "host": null
+  },
+  {
+   "slug": "toledo-junction",
+   "name": "Junction",
+   "city": "toledo",
+   "kind": "neighborhood",
+   "match": [
+    "Junction neighborhood",
+    "Junction Avenue",
+    "Junction Coalition"
+   ],
+   "host": null
+  },
+  {
+   "slug": "southwest-springfield",
+   "name": "Southwest Springfield",
+   "city": "springfield",
+   "kind": "neighborhood",
+   "match": [
+    "Southwest Springfield",
+    "South Plum"
+   ],
+   "host": null
+  },
+  {
+   "slug": "akron-west-akron",
+   "name": "West Akron",
+   "city": "akron",
+   "kind": "neighborhood",
+   "match": [
+    "West Akron",
+    "Vernon Odom",
+    "Maple Valley",
+    "Sherbondy Hill"
+   ],
+   "host": null,
+   "why": "City of Akron West Akron Neighborhood Plan (2024): 75% of residents identify as Black alone (2022), down from 81% in 2010. Covers West Akron and Sherbondy Hill (Mull Ave., Exchange St., Route 59, I-76, Collier Rd.).",
+   "why_source": "https://cms2.revize.com/revize/akronoh/Departments/Planning%20And%20Urban%20Development/Plans%20Reports%20And%20Maps/Neighborhood%20Plans/24%200722%20West%20Akron%20Neighborhood%20Plan%20-%20FINAL%20LR.pdf"
+  },
+  {
+   "slug": "akron-summit-lake",
+   "name": "Summit Lake",
+   "city": "akron",
+   "kind": "neighborhood",
+   "match": [
+    "Summit Lake"
+   ],
+   "host": null,
+   "why": "Summit Lake Choice Neighborhoods Transformation Plan appendix (Akron Metropolitan Housing Authority and City of Akron, Dec 2022): Black or African American 50% of the target neighborhood, census tracts 5053 and 5056 (ACS 2015-2019); 51% in the 2010 Census.",
+   "why_source": "https://static1.squarespace.com/static/5f73759295419c6e2ef2f9d3/t/63bc76f8c280fe4b190c69b5/1673295617071/Summit+Lake+Transformation+Plan+Appendix+Dec+2022-compressed.pdf"
+  },
+  {
+   "slug": "youngstown-east-side",
+   "name": "East Side",
+   "city": "youngstown",
+   "kind": "neighborhood",
+   "match": [
+    "East Side, Youngstown",
+    "Youngstown's East Side",
+    "Lincoln Knolls",
+    "McGuffey"
+   ],
+   "host": null,
+   "why": "Youngstown Housing Strategy (YNDC with City of Youngstown support, 2020): \"Black residents form the majority on most of Youngstown's east side.\" Lincoln Knolls Neighborhood Action Plan (YNDC and City of Youngstown, 2014): 74% African American (2012 Census/ACS).",
+   "why_source": "https://www.yndc.org/sites/default/files/Youngstown Housing Strategy.pdf"
+  },
+  {
+   "slug": "youngstown-greater-glenwood",
+   "name": "Greater Glenwood (South Side)",
+   "city": "youngstown",
+   "kind": "neighborhood",
+   "match": [
+    "Greater Glenwood",
+    "Glenwood Avenue Corridor",
+    "Glenwood Ave., Youngstown",
+    "Glenwood Avenue, Youngstown",
+    "Idora",
+    "Fosterville"
+   ],
+   "host": null,
+   "why": "Greater Glenwood Plan (YNDC, Nov 2026 draft for adoption by the City of Youngstown): Black residents are the largest racial group in each of its neighborhoods (Idora, Indian Village, Newport, Oak Hill, Warren), highest in Warren at 70.8% (2024 5-year ACS). Area: High St. to Midlothian Blvd., Mill Creek MetroParks to Market St.",
+   "why_source": "https://yndc.org/sites/default/files/Greater%20Glenwood%20Plan%202026.11.5-compressed_0.pdf"
+  },
+  {
+   "slug": "canton-southeast",
+   "name": "Southeast Canton",
+   "city": "canton",
+   "kind": "neighborhood",
+   "match": [
+    "Southeast Canton",
+    "SE Canton",
+    "SE, Canton"
+   ],
+   "host": null,
+   "why": "Historically Black. EDA Recompete application posted by the U.S. Economic Development Administration (Stark Economic Development Board, 2023): Route 30 \"tore directly through a thriving Black business district\" in southeast Canton and cleared \"56 acres of primarily Black neighborhoods (known as Madison-Lathrop).\" No current neighborhood-level percentage found.",
+   "why_source": "https://www.eda.gov/sites/default/files/2023-12/Stark_Economic_Development_Board_Inc_Recompete.pdf"
+  },
+  {
+   "slug": "columbus-area-whitehall",
+   "name": "Whitehall",
+   "city": "columbus",
+   "kind": "city",
+   "match": [
+    "Whitehall, Columbus area",
+    "City of Whitehall",
+    "Whitehall, Ohio"
+   ],
+   "host": null,
+   "why": "U.S. Census QuickFacts, Whitehall city, Ohio: Black alone 40.4% (population 20,127 in the 2020 Census)",
+   "why_source": "https://www.census.gov/quickfacts/fact/table/whitehallcityohio/PST045224"
+  },
+  {
+   "slug": "cincinnati-roselawn",
+   "name": "Roselawn",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Roselawn"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile: 5,820 of 7,039 residents Black or African American alone (about 83%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/Roselawn.pdf"
+  },
+  {
+   "slug": "cincinnati-college-hill",
+   "name": "College Hill",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "College Hill"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile: 9,674 of 16,039 residents Black or African American alone (about 60%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/College-Hill.pdf"
+  },
+  {
+   "slug": "cincinnati-mount-airy",
+   "name": "Mount Airy",
+   "city": "cincinnati",
+   "kind": "neighborhood",
+   "match": [
+    "Mount Airy",
+    "Mt. Airy"
+   ],
+   "host": null,
+   "why": "City of Cincinnati 2020 census neighborhood profile: 5,684 of 9,210 residents Black or African American alone (about 62%)",
+   "why_source": "https://www.cincinnati-oh.gov/sites/planning/assets/Census/2020/Mt-Airy.pdf"
+  },
+  {
+   "slug": "maple-heights",
+   "name": "Maple Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Maple Heights"
+   ],
+   "host": null,
+   "why": "U.S. Census QuickFacts, Maple Heights city, Ohio: Black alone 74.1%",
+   "why_source": "https://www.census.gov/quickfacts/fact/table/mapleheightscityohio/PST045223"
+  },
+  {
+   "slug": "bedford-heights",
+   "name": "Bedford Heights",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Bedford Heights"
+   ],
+   "host": null,
+   "why": "U.S. Census QuickFacts, Bedford Heights city, Ohio: Black alone 74.3%",
+   "why_source": "https://www.census.gov/quickfacts/fact/table/bedfordheightscityohio/PST045224"
+  },
+  {
+   "slug": "euclid",
+   "name": "Euclid",
+   "city": "cleveland",
+   "kind": "city",
+   "match": [
+    "Euclid, Cleveland area",
+    "City of Euclid",
+    "Euclid, Ohio",
+    "Euclid, OH"
+   ],
+   "host": null,
+   "why": "U.S. Census QuickFacts, Euclid city, Ohio: Black alone 66.9%",
+   "why_source": "https://www.census.gov/quickfacts/fact/table/euclidcityohio/PST045224"
+  },
+  {
+   "slug": "cleveland-lee-harvard",
+   "name": "Lee-Harvard",
+   "city": "cleveland",
+   "kind": "neighborhood",
+   "match": [
+    "Lee-Harvard",
+    "Lee Harvard",
+    "Harvard-Lee"
+   ],
+   "host": null,
+   "why": "City of Cleveland Lee Harvard Master Plan: 'Lee Harvard is a predominantly Black neighborhood with Black residents representing 89% of the population' (2021, Esri and U.S. Census); historically known as the neighborhood where middle-class Black families could access quality housing",
+   "why_source": "https://planning.clevelandohio.gov/assets/compressed_Final_Lee%20Harvard%20Master%20Plan.pdf"
+  },
+  {
+   "slug": "toledo-englewood",
+   "name": "Englewood",
+   "city": "toledo",
+   "kind": "neighborhood",
+   "match": [
+    "Englewood"
+   ],
+   "host": null,
+   "why": "City of Toledo NRSA application (Oct. 2022): Englewood, bounded by I-75, Dorr St., Detroit Ave. and Monroe St., is an area 'where 80% of the population is Black and African American' (city: about 26.7%). Boundaries from the city's Englewood NRSA page.",
+   "why_source": "https://cdn.toledo.oh.gov/uploads/documents/Toledo-NRSA_Final-Application-10-21-22.pdf"
+  },
+  {
+   "slug": "mansfield-north-end",
+   "name": "North End",
+   "city": "mansfield",
+   "kind": "neighborhood",
+   "match": [
+    "North End",
+    "north end of Mansfield",
+    "Mansfield's North End"
+   ],
+   "host": null,
+   "why": "City of Mansfield 2019 Consolidated Plan: Black residents are 'most highly concentrated (over 27% Black or African American) in census tracts 6, 7, 17, and 31', and tracts 6 and 7 'are covered under the North End plan'. Richland County RPC 2024 fair housing analysis (2020 Census): Tract 7 is 43.8% Black, Tract 6 is 32.1% (county 9.1%).",
+   "why_source": "https://mansfieldohio.gov/wp-content/uploads/2023/02/Con-Plan-2019.pdf"
+  }
  ]
 }
