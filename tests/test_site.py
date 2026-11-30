@@ -85,7 +85,8 @@ pages = {p: parse(p) for p in paths + ['404.html']}
 symbols = set(re.findall(r'<symbol id="([^"]+)"', (ROOT / 'assets/icons.svg').read_text(encoding='utf-8')))
 
 # 1. Every page has the basics, for search engines and screen readers.
-expected = ({'index.html', 'build.html', 'help.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html'}
+expected = ({'index.html', 'build.html', 'help.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html', 'world.html'}
+            | {f'world/{build.slug(r["country"])}.html' for r in build.WORLD}
             | {f'city/{key}.html' for key, *_ in build.CITIES}
             | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES})
 if set(paths) != expected:
@@ -165,6 +166,27 @@ for area, rows in build.RES.items():
         if r.get('phone') and len(re.sub(r'\D', '', r['phone'])) not in (3, 10, 11):
             fail(f'{r["id"]}: phone number looks wrong: {r["phone"]}')
 
+# Global directory cards are accessible without scripts and match their sources.
+world_urls = set()
+country_paths = {}
+for r in build.WORLD:
+    for field in ('name', 'country', 'region', 'category', 'description', 'language', 'checked', 'url'):
+        if not r.get(field):
+            fail(f'World listing missing {field}: {r}')
+    url = r['url']
+    key = (r['country'], url.rstrip('/'))
+    if key in world_urls or urlparse(url).scheme != 'https' or not urlparse(url).netloc:
+        fail(f'Invalid or duplicate official source: {url}')
+    world_urls.add(key)
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', r['checked']):
+        fail(f'Invalid checked date: {r["name"]}')
+    path = f'world/{build.slug(r["country"])}.html'
+    if country_paths.setdefault(path, r['country']) != r['country']:
+        fail(f'Country URL collision: {path}')
+    for target in ('world.html', path):
+        if url not in pages[target].hrefs:
+            fail(f'{target} is missing {url}')
+
 # 5. Every listing is on its section page and every Ohio listing is on the Ohio page.
 for area, rows in build.RES.items():
     for r in rows:
@@ -214,4 +236,4 @@ if problems:
     for m in problems:
         print(' -', m)
     sys.exit(1)
-print(f'All checks passed: {len(pages)} pages, {len(ids)} listings.')
+print(f'All checks passed: {len(pages)} pages, {len(ids) + len(build.WORLD)} listings.')

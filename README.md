@@ -1,6 +1,6 @@
 # Afromaps
 
-A free guide for Black communities, live at https://afromaps.org/. It leads with the tools neighbors use to build community together (starting and running a group, owning land and buildings, funding the work, places to meet, mutual aid, leadership and civic power, organizations to join, culture and history), then the help people need along the way (legal aid and record sealing, health, housing, Black-owned business, school and HBCUs, jobs, cannabis law, veterans). Ohio first, then the whole country.
+A free guide for Black communities, live at https://afromaps.org/. It leads with the tools neighbors use to build community together (starting and running a group, owning land and buildings, funding the work, places to meet, mutual aid, leadership and civic power, organizations to join, culture and history), then the help people need along the way (legal aid and record sealing, health, housing, Black-owned business, school and HBCUs, jobs, cannabis law, veterans). Ohio, U.S. and international resources.
 
 Founded by Travis Vought and Gerald Moore Jr.
 
@@ -15,5 +15,7 @@ Founded by Travis Vought and Gerald Moore Jr.
 ## Adding a listing
 
 Add an entry to `data/resources/oh.json` (Ohio) or `us.json` (national) with `id`, `name`, `place`, `need` (a key from `needs.json`), optional `also`, `what`, `who`, `start`, optional `phone`, `url`, `source` and `checked` (YYYY-MM-DD). Only list what the organization's own site or a government page says. Then build and test.
+
+International listings live in `data/resources/world.json`. Include the country and region served, name, category, description, language of the source page, official HTTPS URL and checked date. Building generates the searchable world directory and a static page for every represented country.
 
 Corrections and new listings: travis@vethomeguard.org.
