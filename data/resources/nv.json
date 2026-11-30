@@ -109,5 +109,54 @@
   "url": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/criminal/sealing_of_records/",
   "source": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/criminal/sealing_of_records/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-black-wall-street-reno",
+  "name": "Black Wall Street Reno",
+  "place": "Reno, Nevada",
+  "need": "aid",
+  "also": [
+   "work",
+   "legal"
+  ],
+  "what": "A Reno nonprofit formed to meet the needs of the Black community, at-risk teens and underserved groups in Reno and Sparks. It runs food assistance, a diaper bank, backpack drives, life skills and job placement help, free bus passes for working people, Narcan training and criminal record sealing courses.",
+  "who": "Black families, at-risk teens and underserved residents of Reno and Sparks",
+  "start": "Look over the programs on the site or call the office line.",
+  "phone": "775-622-3612",
+  "url": "https://blackwallstreetreno.org/",
+  "source": "https://blackwallstreetreno.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-historic-westside-legacy-park",
+  "name": "Historic Westside Legacy Park",
+  "place": "Las Vegas (Historic Westside), Nevada",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A City of Las Vegas park at 1600 Mount Moriah Drive, opened in 2021, that honors past and future leaders of the Historic Westside with a monument, plaques telling each honoree's story, public art, a playground and seating. New honorees are inducted each year, and the public can send nominations online.",
+  "who": "Anyone; Historic Westside residents and families",
+  "start": "Visit between 7 a.m. and 7 p.m., or nominate someone for the next class of honorees through the city page.",
+  "phone": "",
+  "url": "https://lasvegasnevada.gov/Residents/Parks-Facilities/Historic-Westside-Legacy-Park",
+  "source": "https://lasvegasnevada.gov/Residents/Parks-Facilities/Historic-Westside-Legacy-Park",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-las-vegas-nba",
+  "name": "Las Vegas Chapter of the National Bar Association (LVNBA)",
+  "place": "Las Vegas, Nevada",
+  "need": "legal",
+  "also": [
+   "school"
+  ],
+  "what": "The Las Vegas chapter of the National Bar Association, which works for equal justice and civil and constitutional rights, mentors future attorneys, and gives scholarships to law students, including a bar prep scholarship.",
+  "who": "Law students and new attorneys in Southern Nevada",
+  "start": "Read the scholarship page for current deadlines, or call or text the chapter.",
+  "phone": "702-530-6838",
+  "url": "https://www.lasvegasnba.org/",
+  "source": "https://www.lasvegasnba.org/aboutus",
+  "checked": "2026-11-30"
  }
 ]

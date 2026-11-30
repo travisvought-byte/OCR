@@ -65,3 +65,24 @@
       '&body=' + encodeURIComponent(body);
   });
 })();
+
+// Behaviors kept out of the HTML so the Content Security Policy can forbid inline
+// scripts: search boxes don't reload the page, the Ohio picker jumps to the place
+// chosen, and the flyer's button prints.
+(function () {
+  'use strict';
+  Array.prototype.forEach.call(document.querySelectorAll('form[data-finder]'), function (f) {
+    f.addEventListener('submit', function (e) { e.preventDefault(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('form[data-picker]'), function (f) {
+    var sel = f.querySelector('select');
+    if (!sel) return;
+    f.addEventListener('submit', function (e) {
+      if (sel.value) { e.preventDefault(); location.href = sel.value; }
+    });
+    sel.addEventListener('change', function () { if (sel.value) location.href = sel.value; });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+    b.addEventListener('click', function () { window.print(); });
+  });
+})();

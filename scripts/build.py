@@ -6,6 +6,8 @@
 Edit data/, never the built pages: .github/workflows/validate.yml fails if a built page is out of date.
 """
 import html
+import base64
+import hashlib
 import json
 import math
 import re
@@ -241,7 +243,7 @@ def card(r, up='', level=3):
 
 
 def finder(label_id):
-    return (f'<form class="finder" role="search" data-finder aria-labelledby="{label_id}" onsubmit="return false">'
+    return (f'<form class="finder" role="search" data-finder aria-labelledby="{label_id}">'
             f'<h2 id="{label_id}" class="sr">Filter this page</h2>'
             '<div class="ctl grow"><label for="q">Search this page</label>'
             '<input id="q" type="search" autocomplete="off" placeholder="Try: land bank, Toledo, scholarship"></div>'
@@ -444,6 +446,42 @@ NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.ht
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
+# The shared counter (vhg-guide) needs each page path prefixed with the site's
+# host so the guides' visits stay apart; a counter of Afromaps' own does not.
+GC_CONFIG = ('window.goatcounter={path:function(p){return "/"+location.hostname.replace(/^www\\./,"")+p.replace(/[?#].*$/,"")},'
+             'referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};')
+SHARED_COUNTER = 'vhg-guide.goatcounter.com' in SITE['counter']
+
+
+def csp():
+    """Content Security Policy for the meta tag: only this site's own files, the
+    visit counter's script and its endpoint. Styles may be inline (a few bar widths)."""
+    origin = re.match(r'https://[^/]+', SITE['counter']).group(0)
+    script = ["'self'", 'https://gc.zgo.at']
+    if SHARED_COUNTER:
+        digest = base64.b64encode(hashlib.sha256(GC_CONFIG.encode('utf-8')).digest()).decode()
+        script.append(f"'sha256-{digest}'")
+    return ("default-src 'self'; " + f"script-src {' '.join(script)}; " + "style-src 'self' 'unsafe-inline'; "
+            f"img-src 'self' data: {origin}; connect-src 'self' {origin}; font-src 'self'; object-src 'none'; "
+            "base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
+
+
+CRUMBS = {'states/': ('states.html', 'States'), 'city/': ('ohio.html', 'Ohio by city'), 'c/': ('ohio.html', 'Ohio by city'),
+          'world/': ('world.html', 'World')}
+
+
+def breadcrumbs(path, title, canonical):
+    """BreadcrumbList for pages one folder down, so search results can show Home > States > Tennessee."""
+    for prefix, (href, label) in CRUMBS.items():
+        if path.startswith(prefix):
+            items = [('Afromaps', SITE['base_url']), (label, SITE['base_url'] + href), (title.split(' | ')[0], canonical)]
+            data = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(items, 1)]}
+            text = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+            return f'<script type="application/ld+json">{text}</script>'
+    return ''
+
+
 def page(path, title, description, body, noindex=False):
     up = '../' * path.count('/')
     canonical = SITE['base_url'] + ('' if path == 'index.html' else path)
@@ -452,6 +490,7 @@ def page(path, title, description, body, noindex=False):
     founders = ' and '.join(person(f) for f in SITE['founders'])
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{E(csp())}"><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(title)}</title>
 <meta name="description" content="{E(description)}">
 <link rel="canonical" href="{E(canonical)}">{'<meta name="robots" content="noindex">' if noindex else ''}
@@ -459,9 +498,9 @@ def page(path, title, description, body, noindex=False):
 <meta property="og:image" content="{E(SITE['base_url'])}assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Afromaps: Build community. Find help. Know your roots. Free and built by the community. Every dollar stays local.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
-{structured_data(path, title, description, canonical)}
+{structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130b">
-<script>window.goatcounter={{path:function(p){{return "/"+location.hostname.replace(/^www\\./,"")+p.replace(/[?#].*$/,"")}},referrer:function(){{try{{var u=new URL(document.referrer);return u.origin+u.pathname}}catch(e){{return ""}}}}}};</script><script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
+{('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
@@ -513,9 +552,9 @@ def build_home():
 <div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, Ohio first</p>
 <h1 id="hero-h">Build community. Find help. Know your roots.</h1>
 <p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
-<form class="picker" action="ohio.html" onsubmit="var v=this.c.value;if(v){{location.href=v;return false}}">
+<form class="picker" action="ohio.html" data-picker>
 <label for="c">Find your community</label>
-<div class="pick-row"><select id="c" name="c" onchange="if(this.value)location.href=this.value"><option value="">Pick a city, neighborhood or town</option>{options}</select>
+<div class="pick-row"><select id="c" name="c"><option value="">Pick a city, neighborhood or town</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
 <p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span><span><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a></p></div>
@@ -832,7 +871,7 @@ def build_world():
              f'<p>Know a Black-led group, legal aid service or community network in your country? '
              f'<a href="{mail("New world listing for Afromaps", "Country, organization name and its website:")}">Suggest it</a>. '
              'We list it once we can check it against its own website.</p>')
-    search = ('<form class="finder" role="search" data-finder onsubmit="return false">'
+    search = ('<form class="finder" role="search" data-finder>'
               '<div class="ctl grow"><label for="q">Search resources</label>'
               '<input id="q" type="search" placeholder="Country, organization, topic or language"></div>'
               '<p class="count" role="status" data-count></p></form>')
@@ -924,7 +963,7 @@ def build_flyer():
 <p class="fly-pledge"><strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ", 1)[1])}</p>
 <p class="fly-foot">Add your business, group, event or cause free at afromaps.org/add.html</p>
 </div>
-<p class="noprint"><button class="btn" type="button" onclick="window.print()">{icon("papers", "")}Print this flyer</button> Prints on one letter-size page. Post it at churches, barbershops, libraries, rec centers and events.</p>'''
+<p class="noprint"><button class="btn" type="button" data-print>{icon("papers", "")}Print this flyer</button> Prints on one letter-size page. Post it at churches, barbershops, libraries, rec centers and events.</p>'''
     page('flyer.html', 'Afromaps flyer to print and share | Afromaps',
          'A one-page printable Afromaps flyer with a QR code, for churches, barbershops, libraries and community events.', body)
 
@@ -1104,7 +1143,7 @@ def build_404():
 
 def plain_finder(label_id, hint):
     """Search box with no Ohio/National switch, for pages that hold one place."""
-    return (f'<form class="finder" role="search" data-finder aria-labelledby="{label_id}" onsubmit="return false">'
+    return (f'<form class="finder" role="search" data-finder aria-labelledby="{label_id}">'
             f'<h2 id="{label_id}" class="sr">Search this page</h2>'
             '<div class="ctl grow"><label for="q">Search this page</label>'
             f'<input id="q" type="search" autocomplete="off" placeholder="{E(hint)}"></div>'
@@ -1181,6 +1220,7 @@ def build_sitemap():
     urls = ''.join(f'<url><loc>{SITE["base_url"]}{"" if p == "index.html" else p}</loc></url>' for p in PAGES)
     (ROOT / 'sitemap.xml').write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding='utf-8')
+    (ROOT / f"{SITE['indexnow_key']}.txt").write_text(SITE['indexnow_key'], encoding='utf-8')  # IndexNow proves the site is ours
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE["base_url"]}sitemap.xml\n', encoding='utf-8')
 
 
