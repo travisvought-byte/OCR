@@ -1,0 +1,191 @@
+[
+ {
+  "id": "wa-northwest-african-american-museum",
+  "name": "Northwest African American Museum",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum in Seattle's Central District showing African American art, history and culture in the Pacific Northwest, with exhibits, youth and education programs, and community events such as King Day, Juneteenth and an Elders Circle. It also hosts private events.",
+  "who": "Families, students and visitors in the Seattle area",
+  "start": "Visit 2300 S. Massachusetts St. Wednesday through Sunday, 10am to 5pm, or see the events page.",
+  "phone": "206-518-6000",
+  "url": "https://naamnw.org/",
+  "source": "https://naamnw.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-commission-african-american-affairs",
+  "name": "Washington State Commission on African American Affairs",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "The state commission that represents the African American community and advises the Governor, Legislature and state agencies on policy. Its site has a community partner directory by county, education resources and an events calendar.",
+  "who": "Black Washingtonians and the groups that serve them",
+  "start": "Use the community partner directory or events calendar on the site, or read how to join the commission.",
+  "phone": "",
+  "url": "https://caaa.wa.gov/",
+  "source": "https://caaa.wa.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-africatown-community-land-trust",
+  "name": "Africatown Community Land Trust",
+  "place": "Seattle, Washington",
+  "need": "own",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "what": "A land trust that holds land and affordable housing for the Black community in the Central District, including Africatown Plaza and townhomes for homeownership. It also runs a homeownership initiative, business development help, youth tech programs and Black cultural events.",
+  "who": "Black residents, homebuyers, youth and business owners in Seattle's Central District",
+  "start": "Read the programs page and the Homeownership Initiative, then contact the office at 1601 East Yesler Way.",
+  "phone": "",
+  "url": "https://www.africatownlandtrust.org/",
+  "source": "https://www.africatownlandtrust.org/programs/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-black-farmers-collective",
+  "name": "Black Farmers Collective",
+  "place": "Washington",
+  "need": "own",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit building a Black-led food system by stewarding land, running farms such as Yes Farm and Small Axe Farm, and teaching about food systems.",
+  "who": "Black residents who want to grow food, farm or volunteer",
+  "start": "Read the farms and volunteer pages on the site.",
+  "phone": "",
+  "url": "https://www.blackfarmerscollective.com/",
+  "source": "https://www.blackfarmerscollective.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-urban-league-seattle-homeownership",
+  "name": "Urban League of Metropolitan Seattle: Homeownership",
+  "place": "Seattle and Federal Way, Washington",
+  "need": "housing",
+  "also": [
+   "join"
+  ],
+  "what": "Free homebuyer education workshops that meet the state housing finance commission's requirement for down payment assistance, a monthly Home Club with HUD-certified housing counselors, and foreclosure prevention counseling. Workshops are held in Seattle, Federal Way and online, including in Spanish.",
+  "who": "First-time homebuyers and homeowners behind on their mortgage",
+  "start": "Register online for a homebuyer workshop at least 48 hours ahead, or fill out the Home Club intake form.",
+  "phone": "206-461-3792",
+  "url": "https://urbanleague.org/",
+  "source": "https://urbanleague.org/homeownership/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-ethiopian-community-seattle",
+  "name": "Ethiopian Community in Seattle",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [
+   "health",
+   "business"
+  ],
+  "what": "A community organization working toward a healthy Ethiopian and East African community through health, mental health and senior health programs, small business support, education and help with social services. It rents its hall and kitchen.",
+  "who": "Ethiopian and East African residents of the Seattle area",
+  "start": "Visit 8323 Rainier Ave S, Suite A, Monday to Friday, 10am to 5pm, or call.",
+  "phone": "206-325-0304",
+  "url": "https://www.ecseattle.org/",
+  "source": "https://www.ecseattle.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-eritrean-association",
+  "name": "Eritrean Association in Greater Seattle",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "what": "A community organization serving Eritreans in Greater Seattle, with culturally appropriate lunches for seniors, a weekly food pantry, and community events such as its annual festival and Eritrean Independence Day.",
+  "who": "Eritrean families and seniors in the Seattle area",
+  "start": "Visit 1954 S Massachusetts St., Tuesday to Saturday, 9am to 5pm, or call.",
+  "phone": "206-548-6387",
+  "url": "https://www.eritreanassociation.org/",
+  "source": "https://www.eritreanassociation.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-somali-health-board",
+  "name": "Somali Health Board",
+  "place": "Seattle, Washington",
+  "need": "health",
+  "also": [],
+  "what": "A King County group working to reduce health disparities in the Somali community and improve access to care in its own language, through behavioral health, developmental screening, family care and senior health programs and a youth soccer club.",
+  "who": "Somali families in King County",
+  "start": "Call or visit 5907 Martin Luther King Jr Way S to ask about programs.",
+  "phone": "253-277-7563",
+  "url": "https://www.somalihealthboard.org/",
+  "source": "https://www.somalihealthboard.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-byrd-barr-place",
+  "name": "Byrd Barr Place",
+  "place": "Seattle, Washington",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "A Central District organization working so Black individuals and families in Washington can thrive. It runs a food bank called The Market, energy bill assistance, a community connector for referrals and applications, financial coaching, statewide advocacy and the Good Black Birth Initiative.",
+  "who": "Seattle-area residents needing help with food, utilities or money, and Black communities statewide",
+  "start": "Call or visit 722 18th Avenue (historic Firehouse 23) to ask about the food bank or energy assistance.",
+  "phone": "206-812-4940",
+  "url": "https://byrdbarrplace.org/",
+  "source": "https://byrdbarrplace.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-black-future-co-op-fund",
+  "name": "Black Future Co-op Fund",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [],
+  "what": "A Black community-led philanthropy that funds work on generational wealth, health and well-being with Black Washingtonians, including through its We See You grants. It serves Black people across all 39 counties, including immigrants and refugees.",
+  "who": "Black-led groups and communities across Washington",
+  "start": "Read the grants FAQ and We See You grantee pages on the site.",
+  "phone": "",
+  "url": "https://blackfuturewa.org/",
+  "source": "https://blackfuturewa.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-lcb-cannabis-social-equity",
+  "name": "Washington Liquor and Cannabis Board Cannabis Social Equity Program",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "business"
+  ],
+  "what": "The state program that sets aside cannabis licenses for people most affected by the War on Drugs. Applicants need 51% ownership by people who meet two of four criteria, such as living in a disproportionately impacted area or having a cannabis arrest or conviction.",
+  "who": "Washingtonians who meet the social equity applicant criteria",
+  "start": "Read the eligibility criteria on the page; the application window is closed for now, so check back for the next round.",
+  "phone": "",
+  "url": "https://lcb.wa.gov/se/cannabis-social-equity",
+  "source": "https://lcb.wa.gov/se/cannabis-social-equity",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-courts-vacate-cannabis",
+  "name": "Washington Courts: Vacating and Sealing Records Forms",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "The state courts' forms page for vacating and sealing records, including a petition to vacate a cannabis conviction (CrRLJ 09.0800) and its order (CrRLJ 09.0870), plus forms for misdemeanor, felony and juvenile records.",
+  "who": "People in Washington with a cannabis or other conviction they want vacated",
+  "start": "Download the cannabis petition form from the page; call CLEAR for a referral to a lawyer or legal aid program if you need help.",
+  "phone": "888-201-1014",
+  "url": "https://www.courts.wa.gov/forms/?fa=forms.contribute&formid=38",
+  "source": "https://www.courts.wa.gov/forms/?fa=forms.contribute&formid=38",
+  "checked": "2026-11-30"
+ }
+]
