@@ -802,6 +802,29 @@ GOV = re.compile(r'\b(County|Counties|City of|Department|Dept\.|Auditor|USDA|Lan
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
 
+def build_flyer():
+    body = f'''<div class="flyer">
+<p class="fly-kick">{icon("sankofa", "", "ico sank")}Free · Built by the community · Ohio first</p>
+<h1>Afromaps</h1>
+<p class="fly-tag">Build community. Find help. Know your roots.</p>
+<div class="fly-grid">
+<ul class="fly-list">
+<li><strong>Find help</strong> food, housing, health, legal aid, jobs, near you</li>
+<li><strong>Shop Black-owned</strong> hundreds of local businesses by city</li>
+<li><strong>Know your roots</strong> free genealogy tools and Black history sites</li>
+<li><strong>Give local</strong> community causes, events and festivals</li>
+<li><strong>Host your neighborhood's page</strong> free for churches, block clubs and groups</li>
+</ul>
+<div class="fly-qr"><img src="assets/qr-afromaps.svg" alt="QR code for afromaps.org" width="200" height="200"><p><strong>afromaps.org</strong></p></div>
+</div>
+<p class="fly-pledge"><strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ", 1)[1])}</p>
+<p class="fly-foot">Add your business, group, event or cause free at afromaps.org/add.html</p>
+</div>
+<p class="noprint"><button class="btn" type="button" onclick="window.print()">{icon("papers", "")}Print this flyer</button> Prints on one letter-size page. Post it at churches, barbershops, libraries, rec centers and events.</p>'''
+    page('flyer.html', 'Afromaps flyer to print and share | Afromaps',
+         'A one-page printable Afromaps flyer with a QR code, for churches, barbershops, libraries and community events.', body)
+
+
 def build_events():
     names = {k: n for k, n, *_ in CITIES}
     out, last = '', None
@@ -876,7 +899,7 @@ def build_grow():
 </ul></section>
 <section class="panel"><h2>Get help planning it</h2>
 <p>Tell us what you are planning and who you want to reach. We help with the plan, connect you with partners, and highlight your cause here for free.</p>
-<p><a class="btn" href="add.html#group">{icon("share", "")}Tell us about your plan</a> <a class="btn line" href="start-a-nonprofit.html">Start a nonprofit</a> <a class="btn line" href="build.html#fund">Find funding</a></p></section>
+<p><a class="btn" href="add.html#group">{icon("share", "")}Tell us about your plan</a> <a class="btn line" href="start-a-nonprofit.html">Start a nonprofit</a> <a class="btn line" href="build.html#fund">Find funding</a> <a class="btn line" href="flyer.html">Print a flyer</a></p></section>
 <h2>Sources</h2><ol class="sources"><li><a href="https://www.ohioattorneygeneral.gov/Bingo">Ohio Attorney General: Charitable Bingo</a></li><li><a href="https://codes.ohio.gov/ohio-revised-code/section-2915.08">Ohio Revised Code 2915.08: bingo license applications</a></li></ol>
 <p class="meta">This page is general guidance, not legal or tax advice.</p>'''
     page('grow.html', 'Make it work: value propositions, partnerships and events that keep money local | Afromaps',
@@ -919,7 +942,7 @@ def build_about():
 <p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio and grows from there.</p>
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
-<h2 id="money">Where the money goes</h2>
+<p><a class="btn line" href="flyer.html">Print an Afromaps flyer</a> to share in your neighborhood.</p>\n<h2 id="money">Where the money goes</h2>
 <p><strong>{E(PLEDGE)}</strong> Listings are always free.</p>
 {roots(2)}
 <h2 id="lines">Communities, not just counties</h2>
@@ -988,6 +1011,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_flyer()
     build_events()
     build_give()
     build_grow()

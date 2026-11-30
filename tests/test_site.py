@@ -85,7 +85,7 @@ pages = {p: parse(p) for p in paths + ['404.html']}
 symbols = set(re.findall(r'<symbol id="([^"]+)"', (ROOT / 'assets/icons.svg').read_text(encoding='utf-8')))
 
 # 1. Every page has the basics, for search engines and screen readers.
-expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html', 'world.html', 'add.html', 'grow.html', 'give.html', 'events.html'}
+expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html', 'start-a-nonprofit.html', 'about.html', 'world.html', 'add.html', 'grow.html', 'give.html', 'events.html', 'flyer.html'}
             | {f'world/{build.slug(r["country"])}.html' for r in build.WORLD}
             | ({'stories.html'} if build.STORIES else set())
             | {f'city/{key}.html' for key, *_ in build.CITIES}

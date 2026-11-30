@@ -225,3 +225,10 @@ footer p{max-width:none}
 .cards:has(.mini){grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.5rem}
 .pledge{background:#fff7e0;border-left:4px solid #c8102e;padding:.8rem 1rem;border-radius:6px;margin:1.25rem 0}.pledge .ico{vertical-align:-3px;margin-right:.3rem}
 .how3.six{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.flyer{border:3px solid #0f3d2e;border-radius:12px;padding:1.5rem;background:#fff;margin:1rem 0}
+.flyer h1{font-size:3rem;margin:.2rem 0}.fly-kick{font-weight:600;color:#8a1c1c;margin:0}.fly-tag{font-size:1.35rem;margin:.2rem 0 1rem}
+.fly-grid{display:grid;grid-template-columns:1fr auto;gap:1.25rem;align-items:center}.fly-list{list-style:none;padding:0;margin:0}.fly-list li{margin:.5rem 0;font-size:1.05rem}
+.fly-list strong{display:block;font-size:1.15rem;color:#0f3d2e}.fly-qr{text-align:center}.fly-qr img{width:200px;height:200px}
+.fly-pledge{background:#fff7e0;border-left:4px solid #c8102e;padding:.6rem .8rem;margin:1rem 0 .5rem}.fly-foot{font-size:.95rem;margin:0}
+@media (max-width:560px){.fly-grid{grid-template-columns:1fr}.flyer h1{font-size:2.3rem}}
+@media print{body:has(.flyer) .top,body:has(.flyer) footer,.noprint,.kente{display:none}.flyer{border-width:4px;margin:0}.flyer h1{font-size:50pt}.fly-tag{font-size:18pt}.fly-list li{font-size:14pt;margin:.55rem 0}.fly-list strong{font-size:17pt}.fly-qr img{width:2.8in;height:2.8in}.fly-qr p{font-size:16pt}.fly-pledge{font-size:13pt}.fly-grid{grid-template-columns:1fr auto}}
