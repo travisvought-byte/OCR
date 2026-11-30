@@ -374,8 +374,11 @@ def structured_data(path, title, description, canonical):
     return f'<script type="application/ld+json">{text}</script>'
 
 
+PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them. '
+          'Co-founder Travis Vought takes no money from Afromaps.')
+
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
-       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('about.html', 'About')]
+       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('grow.html', 'Make it work'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -457,6 +460,7 @@ def build_home():
 </section>
 <div class="kente" aria-hidden="true"></div>
 
+<p class="pledge">{icon("heart", "", "ico")}<strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ",1)[1])} <a href="about.html#money">How it works</a></p>
 <section class="how" aria-labelledby="how-h">
 <h2 id="how-h">{icon("community", "", "ico hico")}How Afromaps works</h2>
 <ol class="how3">
@@ -783,6 +787,37 @@ def build_world():
          intro + search + '<div data-list>' + ''.join(groups) + '</div>')
 
 
+def build_grow():
+    steps = [
+        ('Name who you serve', 'Pick one group of people, as specific as you can: parents on the East Side, seniors without a car, barbers who want to own their shop. Everything else follows from them.'),
+        ('Name the problem you solve', 'What do they struggle with, in their words? Ask ten of them before you build anything. If nobody describes the problem the way you do, keep listening.'),
+        ('Say why you, and why now', 'That is your value proposition: <em>For [who], we [do what] so they can [result], unlike [what they do today].</em> If you cannot say it in one breath, it is not ready.'),
+        ('Price it so it lasts', 'Add up what one sale or one event really costs, your time included. A price that cannot cover costs is a donation, and you cannot keep giving it.'),
+        ('Find the partner who already has your people', 'A church, a barbershop, a school, a hall. Offer them something they need, like volunteers, a share of what you raise, or a free page here, in return for reaching their crowd.'),
+        ('Count, then tell people', 'Track a few numbers: people served, dollars raised, dollars kept local. Share them. Results bring the next partner and the next grant.'),
+    ]
+    sl = ''.join(f'<li><span class="num">{i}</span><h3>{t}</h3><p>{d}</p></li>' for i, (t, d) in enumerate(steps, 1))
+    body = f'''<h1>{icon("rocket", "", "ico h1ico")}Make it work: plan, partner, and keep the money local</h1>
+<p class="lede">Good ideas fail when nobody can say who they are for or why it matters. This page walks through the basics, from a clear value proposition to events, partnerships and fundraisers that keep money in the neighborhood.</p>
+<p class="pledge">{icon("heart", "", "ico")}<strong>Our promise:</strong> {E(PLEDGE)}</p>
+<h2>Your value proposition in six steps</h2>
+<ol class="how3 six" role="list">{sl}</ol>
+<section class="panel"><h2>Events and activities that raise money and build community</h2>
+<ul>
+<li><strong>Block parties, cookouts and markets.</strong> Bring in Black-owned vendors from the <a href="build.html#shop">Shop Black-owned</a> list and charge a small table fee that goes to a local cause.</li>
+<li><strong>Classes and workshops.</strong> Money, credit, starting a business, family history. Our <a href="roots.html">Roots</a> page has free genealogy tools to build a class around.</li>
+<li><strong>Bingo.</strong> In Ohio, bingo is a regulated activity. A group must count as a charitable organization and hold a license from the Ohio Attorney General's Charitable Law Section. Licenses are applied for each year before January 1. Start at the <a href="https://www.ohioattorneygeneral.gov/Bingo">Attorney General's bingo page</a>, and find halls and sessions near you at <a href="https://ohiobingo.org">Ohio Bingo</a>.</li>
+<li><strong>Raise it together.</strong> Partner with a group that already holds the license, the venue or the crowd, and agree in writing who does what and where the money goes.</li>
+</ul></section>
+<section class="panel"><h2>Get help planning it</h2>
+<p>Tell us what you are planning and who you want to reach. We help with the plan, connect you with partners, and highlight your cause here for free.</p>
+<p><a class="btn" href="add.html#group">{icon("share", "")}Tell us about your plan</a> <a class="btn line" href="start-a-nonprofit.html">Start a nonprofit</a> <a class="btn line" href="build.html#fund">Find funding</a></p></section>
+<h2>Sources</h2><ol class="sources"><li><a href="https://www.ohioattorneygeneral.gov/Bingo">Ohio Attorney General: Charitable Bingo</a></li><li><a href="https://codes.ohio.gov/ohio-revised-code/section-2915.08">Ohio Revised Code 2915.08: bingo license applications</a></li></ol>
+<p class="meta">This page is general guidance, not legal or tax advice.</p>'''
+    page('grow.html', 'Make it work: value propositions, partnerships and events that keep money local | Afromaps',
+         'How to name who you serve, write a value proposition, price it to last, find partners, and run events and licensed bingo that keep money in Black communities.', body)
+
+
 def build_add():
     kinds = [('business', 'Add a Black-owned business'), ('group', 'Add a group, program or church'),
              ('need', 'I need help'), ('offer', 'I can help'), ('community', 'Host my community\'s page'),
@@ -819,6 +854,8 @@ def build_about():
 <p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio and grows from there.</p>
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
+<h2 id="money">Where the money goes</h2>
+<p><strong>{E(PLEDGE)}</strong> Listings are always free.</p>
 {roots(2)}
 <h2 id="lines">Communities, not just counties</h2>
 <p>Black communities in Ohio don't stop at county lines or city limits. A neighborhood, the suburb next to it and the church people drive back to on Sunday are one community, even when three different governments draw lines through it. That's why Afromaps has pages for neighborhoods and towns, not only counties.</p>
@@ -886,6 +923,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_grow()
     build_add()
     build_about()
     build_404()
