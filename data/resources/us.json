@@ -895,5 +895,514 @@
   "url": "https://aahgs.org",
   "source": "https://aahgs.org",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "us-nfha-report-discrimination",
+  "name": "National Fair Housing Alliance (NFHA)",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "A national fair housing organization that works against housing discrimination, holds powerful institutions accountable, and pushes for laws that protect everyone's right to a safe, affordable home. Its contact page links to an online form for reporting housing discrimination.",
+  "who": "Anyone who believes they faced housing discrimination",
+  "start": "Use the Report Housing Discrimination link on the contact page; the general contact form is for general questions only.",
+  "phone": "202-898-1661",
+  "url": "https://nationalfairhousing.org/contact/",
+  "source": "https://nationalfairhousing.org/contact/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-neighborworks-directory",
+  "name": "NeighborWorks America network directory",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [],
+  "what": "A directory of NeighborWorks network organizations, local nonprofits that help with buying a home, down payment assistance, rent relief and more. You search it by address, state or ZIP code.",
+  "who": "Renters, homebuyers and homeowners looking for local nonprofit housing help",
+  "start": "Type your address, state or ZIP into the directory. If none is nearby, the page suggests a HUD-approved housing counseling agency, which you can find by calling 800-569-4287.",
+  "phone": "",
+  "url": "https://www.neighborworks.org/Our-Network/Network-Directory",
+  "source": "https://www.neighborworks.org/Our-Network/Network-Directory",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-3by30-black-homeownership",
+  "name": "3by30: The Black Homeownership Collaborative",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A Homeownership 101 guide for first-time buyers from the Black Homeownership Collaborative, with a five-step buying process, a mortgage calculator, pages to find a homeownership counselor and a real estate professional, and a link to search the more than 2,000 down payment assistance programs in the country.",
+  "who": "Black first-time homebuyers and anyone getting ready to buy a home",
+  "start": "Read the Homeownership 101 steps, then use Find a Homeownership Counselor.",
+  "phone": "",
+  "url": "https://www.3by30.org/",
+  "source": "https://www.3by30.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-cfpb-facing-eviction",
+  "name": "CFPB: What to do if you're facing eviction",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "A Consumer Financial Protection Bureau guide for renters at each stage of an eviction, from catching up on rent and applying for local rent help to answering an eviction lawsuit and asking the court to pause an eviction while a rental assistance application is pending. It points to free legal aid through LawHelp.org and to HUD-approved housing counselors at 800-569-4287.",
+  "who": "Renters who are behind on rent or facing an eviction case",
+  "start": "Read the section that matches where your case is. If you have been sued, respond to the suit and call the court clerk about your hearing date.",
+  "phone": "855-411-2372",
+  "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/",
+  "source": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-operation-hope-homeownership",
+  "name": "Operation HOPE Homeownership Program",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [],
+  "what": "A free first-time homebuyer program with group education led by a Financial Wellbeing Coach, one-on-one sessions with a HUD-certified coach who walks you through the loan process, and connections to banks and other help. Coaches can meet in person or by video or phone.",
+  "who": "First-time homebuyers; finishing the HUD-approved group education class is required",
+  "start": "Sign up with the Get Started Today button on the page or through the HOPE In Hand app.",
+  "phone": "",
+  "url": "https://operationhope.org/programs/homeownership/",
+  "source": "https://operationhope.org/programs/homeownership/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-rebuilding-together",
+  "name": "Rebuilding Together",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [],
+  "what": "A national nonprofit in safe and healthy housing whose local affiliates and nearly 100,000 volunteers complete about 10,000 home rebuild projects. Services and how to apply vary by affiliate.",
+  "who": "Homeowners who need repairs to keep their homes safe; each local affiliate sets its own rules",
+  "start": "Search by state or ZIP code to find your local affiliate, then follow the application steps on its website.",
+  "phone": "",
+  "url": "https://rebuildingtogether.org/find-your-local-affiliate",
+  "source": "https://rebuildingtogether.org/find-your-local-affiliate",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-habitat-for-humanity",
+  "name": "Habitat for Humanity",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "Habitat for Humanity's local affiliates help low- and moderate-income households own a home. Future homeowners build or rehabilitate a home alongside volunteers, complete financial education, and pay an affordable mortgage; applications are handled by the local Habitat.",
+  "who": "Low- and moderate-income households who want to own a home",
+  "start": "Find your local Habitat through the link on the page and ask about its application process.",
+  "phone": "",
+  "url": "https://www.habitat.org/housing-help/apply",
+  "source": "https://www.habitat.org/housing-help/apply",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-fannie-mae-homeview",
+  "name": "HomeView homebuyer education course (Fannie Mae)",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [
+   "school"
+  ],
+  "what": "A free online certificate course for homebuyers, in English and Spanish, covering everything from deciding whether to buy to managing a mortgage after closing. After a short quiz you get a certificate of completion to share with your lender, which the page says meets education requirements for most mortgage products.",
+  "who": "First-time homebuyers",
+  "start": "Start the course online. For questions call 1-800-2FANNIE, option 4, weekdays 8 a.m. to 8 p.m. Eastern.",
+  "phone": "800-232-6643",
+  "url": "https://www.fanniemae.com/education",
+  "source": "https://www.fanniemae.com/education",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-fannie-mae-renters-resource-finder",
+  "name": "Renters Resource Finder (Fannie Mae)",
+  "place": "Nationwide",
+  "need": "housing",
+  "also": [],
+  "what": "A lookup that tells renters whether their apartment building has a Fannie Mae-backed mortgage and what support may then be available, such as personal help from HUD-approved housing counselors and information on federal and state housing assistance.",
+  "who": "Apartment renters facing money trouble",
+  "start": "Enter the main address of your complex, usually the leasing office address, and confirm the result with your landlord or property manager.",
+  "phone": "",
+  "url": "https://yourhome.fanniemae.com/calculators-tools/renters-resource-finder",
+  "source": "https://yourhome.fanniemae.com/calculators-tools/renters-resource-finder",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-enslaved-org",
+  "name": "Enslaved: Peoples of the Historical Slave Trade (Enslaved.org)",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "A searchable database that links records on people who were enslaved, enslavers and others in the historical slave trade, with about 731,000 people records plus events, places and sources, and short life stories.",
+  "who": "Anyone tracing enslaved ancestors or researching slavery records",
+  "start": "Type a name in the search bar or use Advanced Search, then follow the linked people, events and places.",
+  "phone": "",
+  "url": "https://enslaved.org/",
+  "source": "https://enslaved.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-last-seen",
+  "name": "Last Seen: Finding Family After Slavery",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "An open-access collection of more than 3,500 newspaper ads that formerly enslaved people placed to find family members, from the 1830s into the 1900s, drawn from 275 newspapers.",
+  "who": "Families looking for relatives separated by slavery, and teachers",
+  "start": "Use the keyword or advanced search, the mapped ads, or the How to Search guide on the site.",
+  "phone": "",
+  "url": "https://informationwanted.org/",
+  "source": "https://informationwanted.org/about-the-project",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-slavevoyages",
+  "name": "SlaveVoyages: People of the Atlantic Slave Trade",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "Name databases of enslaved people: African Origins, with details on more than 93,000 Africans taken from captured slave ships or African trading sites, and Oceans of Kinfolk, with more than 63,000 enslaved African Americans shipped to New Orleans from other U.S. ports in the 1800s.",
+  "who": "People tracing enslaved ancestors, including those shipped through New Orleans",
+  "start": "Open People of the Atlantic Slave Trade, choose a database, and look through records that give each person's name, age, gender and ports.",
+  "phone": "",
+  "url": "https://www.slavevoyages.org/",
+  "source": "https://legacy.slavevoyages.org/past/database/african-origins",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-nara-freedmans-bank",
+  "name": "National Archives: Freedman's Bank Records",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "A National Archives guide to the Freedman's Savings and Trust Company records, whose depositor signature cards list names, ages, birthplaces, homes and jobs, and often parents, spouses, children, siblings and sometimes former slave owners.",
+  "who": "Families tracing Black ancestors who lived after the Civil War",
+  "start": "Read the guide; the original records are on microfilm at the National Archives, and the page notes a name-searchable database made by the Church of Jesus Christ of Latter-day Saints.",
+  "phone": "866-272-6272",
+  "url": "https://www.archives.gov/research/african-americans/freedmans-bank",
+  "source": "https://www.archives.gov/research/african-americans/freedmans-bank",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-freedom-on-the-move",
+  "name": "Freedom on the Move",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [],
+  "what": "A free, crowdsourced database of newspaper 'runaway' ads about enslaved people in North America who escaped bondage; the ads can include names, skills, family ties, clothing and languages.",
+  "who": "People researching enslaved ancestors and the history of self-liberation",
+  "start": "Open the database from the site and search the ads; volunteers can help through the Contribute page.",
+  "phone": "",
+  "url": "https://freedomonthemove.org/",
+  "source": "https://freedomonthemove.org/project-overview",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-loc-born-in-slavery",
+  "name": "Born in Slavery: Slave Narratives (Library of Congress)",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "About 2,300 first-person accounts of slavery and about 500 photographs of formerly enslaved people, collected in 17 states by the Federal Writers' Project in 1936 to 1938.",
+  "who": "People looking for an ancestor's own words or for formerly enslaved people from a certain state",
+  "start": "Browse the narratives by state, then by the person's last name. The Library notes some dialect transcriptions may be offensive.",
+  "phone": "",
+  "url": "https://www.loc.gov/collections/slave-narratives-from-the-federal-writers-project-1936-to-1938/",
+  "source": "https://www.loc.gov/collections/slave-narratives-from-the-federal-writers-project-1936-to-1938/about-this-collection/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-black-cemetery-network",
+  "name": "Black Cemetery Network",
+  "place": "Nationwide",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A network run by the University of South Florida's Living Heritage Institute that connects people and projects working to save Black cemeteries, with a virtual archive and site directory of African American cemeteries, including neglected and at-risk sites.",
+  "who": "Families, churches and groups researching or caring for a Black cemetery",
+  "start": "Look up cemeteries in the site directory, or use the contact link to join the network.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/",
+  "source": "https://blackcemeterynetwork.org/about",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-eatokra",
+  "name": "EatOkra",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "An app and website for finding verified Black-owned restaurants, eateries, caterers and food trucks, with more than 18,000 food businesses and city guides for over 35 cities. Black-owned food businesses can get listed for free.",
+  "who": "Anyone looking for a Black-owned place to eat, at home or while traveling",
+  "start": "Use Near Me or a City Guide on the website, or get the app for iPhone or Android.",
+  "phone": "",
+  "url": "https://www.eatokra.com/",
+  "source": "https://www.eatokra.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-buyblack-org",
+  "name": "BuyBlack.org",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A directory of Black-owned businesses in the United States with more than 115,000 listings, plus a separate online shop of Black-owned brands.",
+  "who": "Shoppers looking for Black-owned businesses near them or online",
+  "start": "Enter what you need and your location in the search on the home page, or use Browse Businesses.",
+  "phone": "510-800-7241",
+  "url": "https://buyblack.org/",
+  "source": "https://buyblack.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-official-black-wall-street",
+  "name": "Official Black Wall Street (OBWS)",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "An online marketplace for Black-owned brands, with products and services in categories from apparel and beauty to books, home goods and pet supplies, shipped within the United States.",
+  "who": "Online shoppers who want to buy from Black-owned brands",
+  "start": "Search the site or browse the Shop menu by category; it also posts a Black-owned holiday gift guide.",
+  "phone": "",
+  "url": "https://obws.com/",
+  "source": "https://obws.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-naspora",
+  "name": "Naspora (formerly We Buy Black)",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "An online marketplace, formerly WeBuyBlack, that sells everyday products from Black-owned brands, such as toothpaste, laundry detergent, body care, books and jewelry.",
+  "who": "Shoppers who want to switch everyday household buys to Black-owned brands",
+  "start": "Search Black-owned products by name, brand or category, or browse by collection.",
+  "phone": "",
+  "url": "https://naspora.com/",
+  "source": "https://naspora.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-buy-from-a-black-woman",
+  "name": "Buy From a Black Woman Online Directory",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "An online directory of hundreds of businesses owned and operated by Black women, run by a nonprofit that has supported Black women business owners since 2016.",
+  "who": "Shoppers who want to buy from Black women-owned businesses",
+  "start": "Open the Online Directory page and press Discover to browse businesses by category.",
+  "phone": "",
+  "url": "https://www.buyfromablackwoman.org/",
+  "source": "https://buyfromablackwoman.org/online-directory",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-aalbc-black-bookstores",
+  "name": "AALBC Black-Owned Bookstores Directory",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business",
+   "culture"
+  ],
+  "what": "A list kept by AALBC.com (African American Literature Book Club) of nearly 200 Black-owned independent bookstores, sorted by state and city, with each store's address and often its phone and year opened; a few stores outside the U.S. are included.",
+  "who": "Readers who want to buy books from a Black-owned bookstore",
+  "start": "Scroll to your state and city, then open a store's page for details.",
+  "phone": "",
+  "url": "https://aalbc.com/bookstores/readingblack_stores_share.php",
+  "source": "https://aalbc.com/bookstores/readingblack_stores_share.php",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-support-black-owned",
+  "name": "Support Black Owned",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A directory, running since 2013, of more than 8,000 Black-owned businesses in over 50 categories, mostly in the U.S., with reviews and an online marketplace for products, events and offers.",
+  "who": "Shoppers looking for Black-owned businesses by category, state or city",
+  "start": "Use the site search or browse by category, state and city; some features ask you to log in.",
+  "phone": "",
+  "url": "https://www.supportblackowned.com/",
+  "source": "https://www.supportblackowned.com/aboutus",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-black-farmers-index",
+  "name": "Black Farmers Index",
+  "place": "Nationwide",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A free directory of Black farmers, ranchers, fruit and vegetable growers, beekeepers, fisherfolk and other growers, organized by region and state and run by a 501(c)(3) nonprofit.",
+  "who": "People who want to buy food from Black farmers, and buyers looking for growers",
+  "start": "Pick a region, click your state, then look through the alphabetical list of growers.",
+  "phone": "337-357-8321",
+  "url": "https://www.blackfarmersindex.com/",
+  "source": "https://www.blackfarmersindex.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-per-scholas",
+  "name": "Per Scholas",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "Per Scholas offers tuition-free tech job training in IT support, cabling and fiber, data center work, cybersecurity and data analytics, aiming to make learners job-ready in 3 to 4 months. It lists more than 25 campuses across the U.S. and also runs upskilling courses that are free for its alumni and low-cost for other mid-career workers.",
+  "who": "Adults who want to start a career in tech; alumni and mid-career workers who want to move up",
+  "start": "Find your city on the site's locations list and choose Become a Learner to start.",
+  "phone": "718-991-8400",
+  "url": "https://perscholas.org/",
+  "source": "https://perscholas.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-year-up-united",
+  "name": "Year Up United",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [],
+  "what": "Year Up United offers job training and professional skills development with stipend payments, access to corporate internships and a professional mentor. Training is hybrid, mixing in-person and virtual learning.",
+  "who": "Ages 18 to 29 with a high school diploma or GED and no bachelor's degree, low to moderate income, authorized to work in the U.S., living within commuting distance of a Year Up United location and free Monday to Friday",
+  "start": "Apply online to set up a student portal account, then attend a virtual interview. The admissions line is 855-YEARUP1.",
+  "phone": "855-932-7871",
+  "url": "https://www.yearup.org/students/how-it-works",
+  "source": "https://www.yearup.org/students/how-it-works",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-code2040-fellows",
+  "name": "Code2040 Fellows Program",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A 10-month program for Black and Latinx college students who code, with racial equity education, free LeetCode Premium and interview training, workshops, a hackathon, a mentor match and an all-expenses-paid summer summit. The 2025 to 2026 cycle ran September 2025 to July 2026, and its application is closed.",
+  "who": "Students at U.S. colleges and universities who identify as Black and/or Latinx, have coding experience and are looking for tech internships",
+  "start": "Sign up for the Code2040 student newsletter on the page to hear when the next application opens.",
+  "phone": "",
+  "url": "https://programs.code2040.org/pages/fellows",
+  "source": "https://programs.code2040.org/pages/fellows",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-blacks-in-technology",
+  "name": "Blacks In Technology Foundation",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "A community for Black technologists with a free (complimentary) membership tier, job boards, mentorship, virtual and in-person events, discounts on technical training, local chapters and a yearly virtual conference, BITCON.",
+  "who": "Black professionals and students in technology, and their allies",
+  "start": "Join for free from the site's Join page, then look up a chapter near you.",
+  "phone": "",
+  "url": "https://www.blacksintechnology.org/",
+  "source": "https://www.blacksintechnology.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-black-girls-code",
+  "name": "Black Girls Code",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "Black Girls Code runs hands-on workshops in robotics, art and AI for ages 7 to 18, free Code Along coding lessons on YouTube, and Launch, which offers job training, placement help and pathways to internships, apprenticeships and tech careers. Its College & Careers online community is for ages 18 and up.",
+  "who": "Black girls ages 7 to 18, and young women 18 and up starting tech careers",
+  "start": "Use Find a Workshop on the site to see upcoming events, or join the College & Careers Community.",
+  "phone": "",
+  "url": "https://www.wearebgc.org/",
+  "source": "https://www.wearebgc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-careeronestop-reentry-finder",
+  "name": "CareerOneStop ReEntry Program Finder",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "legal"
+  ],
+  "what": "A CareerOneStop search tool that finds local programs offering free job, career, or education and training help to people with criminal records. Programs may offer job search help, resume and application help, interview practice, information on expungement, and referrals for housing, health and documents.",
+  "who": "People with a criminal record who are looking for work or training",
+  "start": "Enter your ZIP code, state, or city and state and click Search.",
+  "phone": "",
+  "url": "https://cloudfront.careeronestop.org/GetMyFuture/Toolkit/find-reentry-programs-help.aspx",
+  "source": "https://cloudfront.careeronestop.org/GetMyFuture/Toolkit/find-reentry-programs-help.aspx",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-naba",
+  "name": "National Association of Black Accountants (NABA)",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A membership association for Black students and professionals in accounting, finance and business, with scholarships, college pipeline programs, a CPA Bound initiative for people working toward a CPA license, local chapters, a résumé upload career center and a 2026 Convention & Expo. Membership is free.",
+  "who": "Black accounting, finance and business students and professionals",
+  "start": "Join for free on the membership page, find a chapter, and upload your résumé to the career center.",
+  "phone": "",
+  "url": "https://nabainc.org/",
+  "source": "https://nabainc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-nsbe-convention",
+  "name": "NSBE Annual Convention and Career Fair",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "The National Society of Black Engineers holds a yearly convention with a career fair, networking and professional development for K-12, college and professional attendees. The 2026 convention ran March 18 to 22 in Baltimore, and NSBE members get discounted event access.",
+  "who": "Black engineering and STEM students, from K-12 through college, and working professionals",
+  "start": "Watch the convention site for the next convention's dates and register; join NSBE first for the member discount.",
+  "phone": "",
+  "url": "https://convention.nsbe.org/welcome",
+  "source": "https://convention.nsbe.org/welcome",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "us-mlt-career-prep",
+  "name": "MLT Career Prep (Management Leadership for Tomorrow)",
+  "place": "Nationwide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A program of 20+ months, from sophomore through senior year of college, for students headed for business or technology careers. It gives one-on-one coaching, a career roadmap, help with resumes, networking and interviews, seminars, and access to hiring organizations for internships and full-time jobs.",
+  "who": "College sophomores graduating fall 2028 through summer 2029 who are U.S. citizens or permanent residents (DACA included) and have lived experience of unequal access to career resources; open to all who meet the criteria",
+  "start": "Apply on the page; the general deadline is December 1, 2026 and the final deadline is January 15, 2027.",
+  "phone": "",
+  "url": "https://mlt.org/career-prep",
+  "source": "https://mlt.org/career-prep",
+  "checked": "2026-11-30"
  }
 ]
