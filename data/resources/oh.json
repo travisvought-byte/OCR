@@ -11300,5 +11300,536 @@
   "url": "https://clevelandmunicipalcourt.org/clerk-of-courts/criminal-traffic-division/forms-library",
   "source": "https://clevelandmunicipalcourt.org/clerk-of-courts/criminal-traffic-division/forms-library",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-akron-black-artist-guild",
+  "name": "Akron Black Artist Guild",
+  "place": "Akron, Ohio",
+  "need": "culture",
+  "also": [
+   "join"
+  ],
+  "what": "A network of Black artists that supports their education and professional development and runs exhibitions, including Outlined in Black. It is planning a Creative Hub on Akron's West Side.",
+  "who": "Black artists, creative entrepreneurs and young people in Akron",
+  "start": "Read about upcoming exhibitions on the site and add yourself to the guild's artist directory.",
+  "phone": "",
+  "url": "https://www.abaguild.org/",
+  "source": "https://www.abaguild.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-akron-ua-law-reentry-clinic",
+  "name": "University of Akron School of Law Re-entry Clinic",
+  "place": "Akron, Ohio",
+  "need": "legal",
+  "also": [
+   "work"
+  ],
+  "what": "Law students supervised by faculty help people seal or expunge records, apply for a Certificate of Qualification for Employment, and apply for a governor's pardon. The expungement clinic serves low-income Akron residents.",
+  "who": "Low-income Akron residents with criminal records",
+  "start": "Call any time and leave a message. Clinic sessions are held at Ohio Means Jobs, 1040 E. Tallmadge Ave.",
+  "phone": "330-972-7751",
+  "url": "https://www.uakron.edu/law/curriculum/clinical-programs/reentry.dot",
+  "source": "https://www.uakron.edu/law/curriculum/clinical-programs/reentry.dot",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-akron-municipal-court-record-sealing",
+  "name": "Akron Municipal Court: Sealing Records",
+  "place": "Akron, Ohio",
+  "need": "legal",
+  "also": [],
+  "what": "The court's page explains how to apply to seal misdemeanor convictions and dismissed cases from Akron Municipal Court, with application packets and filing fees of $100 for a conviction and $75 for a dismissal.",
+  "who": "People with misdemeanor or dismissed cases in Akron Municipal Court",
+  "start": "Download the application packet from the page and file it with the court at 172 S. Broadway St.",
+  "phone": "330-375-2120",
+  "url": "https://akronmunicipalcourt.org/general-info/sealing-information/",
+  "source": "https://akronmunicipalcourt.org/general-info/sealing-information/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-akron-clean-slate-summit-legal-defenders",
+  "name": "Clean Slate Program (Summit Legal Defenders)",
+  "place": "Akron, Ohio (Summit County)",
+  "need": "legal",
+  "also": [],
+  "what": "Helps Summit County residents seal or expunge criminal convictions, including juvenile records, runs a driver's license reinstatement clinic with the University of Akron School of Law, and helps resolve open cases or warrants elsewhere.",
+  "who": "Summit County residents with adult or juvenile records",
+  "start": "Call the Clean Slate line or visit the office at 80 S. Summit St., Monday to Friday, 8 a.m. to 4:30 p.m.",
+  "phone": "330-434-3461",
+  "url": "https://www.summitlegaldefenders.org/cleanslate",
+  "source": "https://www.summitlegaldefenders.org/cleanslate",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-akron-south-street-ministries",
+  "name": "South Street Ministries",
+  "place": "Akron, Ohio",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "what": "A ministry serving South Akron and Summit Lake that runs Firehouse Youth programs, ReDirection reentry services with Restoration House, and The Front Porch community space.",
+  "who": "Youth, returning citizens and neighbors in South Akron and Summit Lake",
+  "start": "Call to ask about youth programs, reentry help or The Front Porch.",
+  "phone": "330-761-1992",
+  "url": "https://southstreetministries.org/",
+  "source": "https://southstreetministries.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-canton-project-rebuild",
+  "name": "Project REBUILD",
+  "place": "Canton, Ohio",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A youth development nonprofit that runs YouthBuild Greater Stark County, mentoring, CCMEP and work readiness programs, and the Downtown Canton Community Garden.",
+  "who": "Young people in Canton and Stark County looking for job training and mentoring",
+  "start": "Use the Apply to YouthBuild link on the site.",
+  "phone": "",
+  "url": "https://projectrebuild.org/",
+  "source": "https://projectrebuild.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-canton-black-assistance-foundation",
+  "name": "Canton Black Assistance Foundation",
+  "place": "Canton, Ohio",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Runs the Breakfast & Books literacy program for children in grades 2 to 5 at seven locations, assessing reading and comprehension, tracking progress monthly and involving parents.",
+  "who": "Canton-area children in grades 2 to 5 and their parents",
+  "start": "Use the contact form on the site to ask about joining Breakfast & Books.",
+  "phone": "",
+  "url": "https://www.cantonblackassistancefoundation.com/",
+  "source": "https://www.cantonblackassistancefoundation.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-hamilton-booker-t-washington-center",
+  "name": "Booker T. Washington Community Center (Great Miami Valley YMCA)",
+  "place": "Hamilton, Ohio",
+  "need": "gather",
+  "also": [],
+  "what": "A Hamilton community center at 1140 S. Front St., run as a Great Miami Valley YMCA location, with an indoor pool and a gymnasium.",
+  "who": "Hamilton residents and families",
+  "start": "Call or visit during branch hours to ask about membership, programs and pool times.",
+  "phone": "513-785-2451",
+  "url": "https://www.gmvymca.org/locations/booker-t-washington-community-center",
+  "source": "https://www.gmvymca.org/locations/booker-t-washington-community-center",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-hamilton-sonny-hill-community-center",
+  "name": "Robert \"Sonny\" Hill Community Center",
+  "place": "Middletown, Ohio",
+  "need": "gather",
+  "also": [],
+  "what": "A City of Middletown community center that went through a $6.7 million renovation and expansion adding a full-sized gym, a family zone and more parking.",
+  "who": "Middletown residents and families",
+  "start": "Contact the City of Middletown for the center's current hours and programs.",
+  "phone": "",
+  "url": "https://cityofmiddletown.org/CivicAlerts.asp?AID=44",
+  "source": "https://cityofmiddletown.org/CivicAlerts.asp?AID=44",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-hamilton-naacp-unit-3186",
+  "name": "NAACP Hamilton/Fairfield/Westchester Branch (Unit 3186)",
+  "place": "Hamilton and Fairfield, Ohio (Butler County)",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP unit for Hamilton, Fairfield and West Chester in Butler County, listed by the NAACP Ohio State Conference.",
+  "who": "Hamilton-area residents who want to join local civil rights work",
+  "start": "Find Unit 3186 on the Ohio State Conference chapter list; no branch website is listed, so ask the state conference how to reach it.",
+  "phone": "",
+  "url": "https://ohnaacp.com/ohio-chapters",
+  "source": "https://ohnaacp.com/ohio-chapters",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-hamilton-17strong-microgrants",
+  "name": "17STRONG Neighborhood Microgrants",
+  "place": "Hamilton, Ohio",
+  "need": "fund",
+  "also": [
+   "organize"
+  ],
+  "what": "Grants of $500 to $2,500 for materials or costs of neighborhood projects that build engagement, beautify the area, improve safety or meet other neighborhood needs in Hamilton's 17 neighborhoods.",
+  "who": "Hamilton residents and groups of neighbors, neighborhood associations, Hamilton City Schools, and 501(c)(3) groups without payroll",
+  "start": "Read the rules on the microgrant page and collect at least 12 household signatures from neighbors where the project will happen; applications close between rounds, so check back for the next one.",
+  "phone": "",
+  "url": "https://www.17stronghamilton.org/",
+  "source": "https://www.17stronghamilton.org/microgrants",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lima-bradfield-community-center",
+  "name": "Bradfield Community Center (Bradfield Community Association)",
+  "place": "Lima, Ohio",
+  "need": "gather",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "A Lima community center offering social, educational, health and recreational programs for youth and seniors, including an after-school program, a Freedom School summer program, GED/ABLE classes, senior wellness, fitness classes and room and gym rentals.",
+  "who": "Lima youth, seniors and families",
+  "start": "Call or stop by 550 S. Collett St. to ask about current programs, classes and room or gym rentals.",
+  "phone": "419-228-7766",
+  "url": "https://www.bradfieldlima.org/",
+  "source": "https://www.bradfieldlima.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lima-naacp-unit-3170",
+  "name": "NAACP Allen County/Lima Branch (Unit 3170)",
+  "place": "Lima, Ohio (Allen County)",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The local NAACP unit for Lima and Allen County, listed by the NAACP Ohio State Conference.",
+  "who": "Lima and Allen County residents who want to join local civil rights work",
+  "start": "Find Unit 3170 on the Ohio State Conference chapter list and use its listed page to reach the branch.",
+  "phone": "",
+  "url": "https://ohnaacp.com/ohio-chapters",
+  "source": "https://ohnaacp.com/ohio-chapters",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lima-allen-county-museum-oral-histories",
+  "name": "Allen County Museum Oral History Collection",
+  "place": "Lima, Ohio (Allen County)",
+  "need": "culture",
+  "also": [],
+  "what": "About 20 recorded interviews about life in Lima and Allen County, with topics including the Black community in Lima and Allen County; the museum is still collecting new stories.",
+  "who": "Families and researchers looking into Lima's Black history, and residents with stories to share",
+  "start": "Open the interview indexes on the page, then contact the museum to listen to a recording or record your own story.",
+  "phone": "419-222-9426",
+  "url": "https://allencountymuseum.org/",
+  "source": "https://allencountymuseum.org/?p=1768",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lorain-toni-morrison-reading-room",
+  "name": "Toni Morrison Reading Room, Lorain Public Library Main Library",
+  "place": "Lorain, Ohio",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A reading room created in 1995 at Toni Morrison's request, with her books, books on African American history and culture, signed early editions, her 1949 Lorain High School yearbook and other items honoring her life in Lorain.",
+  "who": "Anyone; readers, students and visitors",
+  "start": "Visit the Main Library at 351 W. Sixth St. during library hours.",
+  "phone": "440-244-1192",
+  "url": "https://www.lorainpubliclibrary.org/locations-hours/main-library/toni-morrison-room",
+  "source": "https://www.lorainpubliclibrary.org/locations-hours/main-library/toni-morrison-room",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lorain-african-american-community-fund",
+  "name": "African American Community Fund (Community Foundation Lorain County)",
+  "place": "Lorain and Elyria, Ohio (Lorain County)",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "An affiliate fund started in 1989 that gives grants to nonprofits meeting health, social service, education, arts and civic or cultural needs in Lorain County's Black community, and holds scholarship funds for African American students.",
+  "who": "Lorain County nonprofits serving Black residents, and Lorain County African American students",
+  "start": "Nonprofits apply online between Oct. 15 and Nov. 15; students check each scholarship fund's rules on the page.",
+  "phone": "440-984-7390",
+  "url": "https://www.peoplewhocare.org/affiliate-funds/aacf",
+  "source": "https://www.peoplewhocare.org/affiliate-funds/aacf",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lorain-naacp-elyria-unit-3183",
+  "name": "NAACP Elyria Branch (Unit 3183)",
+  "place": "Elyria, Ohio",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP unit for Elyria in Lorain County, listed by the NAACP Ohio State Conference.",
+  "who": "Elyria residents who want to join local civil rights work",
+  "start": "Find Unit 3183 on the Ohio State Conference chapter list and use its listed page to reach the branch.",
+  "phone": "",
+  "url": "https://ohnaacp.com/ohio-chapters",
+  "source": "https://ohnaacp.com/ohio-chapters",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lorain-naacp-lorain-county-unit-3191",
+  "name": "NAACP Lorain County Branch (Unit 3191)",
+  "place": "Lorain, Ohio (Lorain County)",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP unit based in Lorain, listed by the NAACP Ohio State Conference.",
+  "who": "Lorain residents who want to join local civil rights work",
+  "start": "Find Unit 3191 on the Ohio State Conference chapter list; no branch website is listed, so ask the state conference how to reach it.",
+  "phone": "",
+  "url": "https://ohnaacp.com/ohio-chapters",
+  "source": "https://ohnaacp.com/ohio-chapters",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-lorain-save-our-children-elyria",
+  "name": "Save Our Children of Elyria",
+  "place": "Elyria, Ohio",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "An Elyria youth nonprofit that runs an after-school program, the Dream Chasers summer program and Elyria Teens Achieve Success for teens.",
+  "who": "Elyria children and teens",
+  "start": "Download the after-school program application from the site.",
+  "phone": "",
+  "url": "https://www.socelyria.com/",
+  "source": "https://www.socelyria.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-mansfield-necic",
+  "name": "North End Community Improvement Collaborative (NECIC)",
+  "place": "Mansfield, Ohio",
+  "need": "organize",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit working to improve quality of life and the local economy in Mansfield's North End, with a North End Elder Program, a neighborhood Dumpster Day, an urban farm and a monthly Watch the Block meeting.",
+  "who": "North End residents",
+  "start": "Come to the Watch the Block meeting on the second Wednesday of the month at 5 p.m., or call NECIC.",
+  "phone": "419-522-1611",
+  "url": "https://www.necic-ohio.org/",
+  "source": "https://www.necic-ohio.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-mansfield-aali",
+  "name": "African American Leadership Initiative (AALI)",
+  "place": "Mansfield, Ohio (Richland County)",
+  "need": "lead",
+  "also": [
+   "join"
+  ],
+  "what": "A NECIC program that identifies and develops African American leaders in Mansfield and Richland County through a monthly AALI Social, the AALI Speaks speaker series and the AALI Journey leadership webinars.",
+  "who": "African American residents of Mansfield and Richland County who want to grow as leaders",
+  "start": "Join as a member on the page, or register for the free AALI Social held the final Friday of each month.",
+  "phone": "419-522-1611",
+  "url": "https://www.necic-ohio.org/leadership/aali-african-american-leadership-initiative",
+  "source": "https://www.necic-ohio.org/leadership/aali-african-american-leadership-initiative",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-mansfield-north-end-farmers-market",
+  "name": "North End Farmers Market",
+  "place": "Mansfield, Ohio",
+  "need": "aid",
+  "also": [
+   "business"
+  ],
+  "what": "A weekly NECIC market meant to make fresh, local produce easier to get in the North End, held Thursdays 4 to 7 p.m. at 486 Springmill St. from June through September; growers, makers, bakers and food trucks can apply to sell.",
+  "who": "North End residents, and local growers and makers looking for a place to sell",
+  "start": "Shop on Thursdays in season, or fill out the vendor interest form on the market page before the spring deadline.",
+  "phone": "",
+  "url": "https://www.necic-ohio.org/what-we-do/local-food-initiatives/2026-north-end-farmers-market",
+  "source": "https://www.necic-ohio.org/what-we-do/local-food-initiatives/2026-north-end-farmers-market",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-mansfield-necic-staffing",
+  "name": "NECIC Staffing",
+  "place": "Mansfield, Ohio",
+  "need": "work",
+  "also": [],
+  "what": "A staffing service run by NECIC that connects people who need work with local businesses; the Mansfield office is inside GROW by NECIC at 486 Springmill St.",
+  "who": "Mansfield job seekers",
+  "start": "Register online as a job seeker, or walk in Tuesday through Thursday, 10 a.m. to 3 p.m.",
+  "phone": "419-522-1611",
+  "url": "https://www.necicstaffing.org/",
+  "source": "https://www.necicstaffing.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-springfield-oic-clark-county",
+  "name": "OIC of Clark County (Opportunities for Individual Change)",
+  "place": "Springfield, Ohio (Clark County)",
+  "need": "work",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "Clark County's community action agency, founded in Springfield more than 50 years ago out of the Opportunities Industrialization Centers started by civil rights leader Dr. Leon Sullivan; it offers career training, employment services, a high school diploma program and utility bill help.",
+  "who": "Springfield and Clark County job seekers, students and families",
+  "start": "Visit the administrative office at 920 W. Main St. or use the contact page to reach the training, high school or utility help programs.",
+  "phone": "",
+  "url": "https://www.oicofclarkco.org/",
+  "source": "https://oicofclarkco.org/about-oic/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-springfield-ferncliff-black-leaders",
+  "name": "Ferncliff Cemetery & Arboretum: Famous Folks",
+  "place": "Springfield, Ohio",
+  "need": "culture",
+  "also": [],
+  "what": "Ferncliff's Famous Folks pages profile Black leaders buried there, including Springfield's first African American lawyer and its first African American physician, Hattie Moseley, Robert C. Henry, and George and Sarah Gammon.",
+  "who": "Anyone learning Springfield's Black history, and families tracing ancestors",
+  "start": "Read the profiles online, then visit the grounds at 501 W. McCreight Ave. or call to ask about tours.",
+  "phone": "937-322-3491",
+  "url": "https://www.ferncliffcemetery.org/",
+  "source": "https://www.ferncliffcemetery.org/?p=11252",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-toledo-urban-federal-credit-union",
+  "name": "Toledo Urban Federal Credit Union",
+  "place": "Toledo, Ohio",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "A federal credit union with branches on Dorr Street and Monroe Street in Toledo offering loans, online and mobile banking, and financial wellness workshops.",
+  "who": "Toledo residents looking for a local credit union for banking and loans",
+  "start": "Visit the Dorr Street or Monroe Street branch, or call, to ask about opening an account.",
+  "phone": "419-255-8876",
+  "url": "https://toledourban.net/",
+  "source": "https://toledourban.net/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-toledo-neighborworks-toledo-region",
+  "name": "NeighborWorks Toledo Region",
+  "place": "Toledo, Ohio (Lucas County)",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A nonprofit community development corporation offering no-cost financial coaching, homebuyer education and lending, tax filing help, and energy efficiency upgrades for income-eligible homeowners and renters.",
+  "who": "Lucas County families working toward homeownership and financial stability",
+  "start": "Call the 2nd Street office on a weekday to set up financial coaching or homebuyer education.",
+  "phone": "419-691-2900",
+  "url": "https://www.nwtoledo.org/",
+  "source": "https://www.nwtoledo.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-toledo-library-kent-branch",
+  "name": "Toledo Lucas County Public Library, Kent Branch",
+  "place": "Toledo, Ohio",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A library branch at 3101 Collingwood Boulevard with free self-serve meeting rooms for up to 206 people, study rooms, job help and community programs. It houses the Art Tatum African American Resource Center.",
+  "who": "Toledo residents and community groups looking for free meeting space",
+  "start": "Visit the branch or call to ask about using the meeting rooms.",
+  "phone": "419-259-5340",
+  "url": "https://www.toledolibrary.org/locations/kent",
+  "source": "https://www.toledolibrary.org/locations/kent",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-toledo-padua-center",
+  "name": "Padua Center",
+  "place": "Toledo, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "what": "A Christian community center at 1416 Nebraska Avenue, near Junction Avenue, offering programs and activities for children and adults, including volunteer tutoring Monday through Thursday afternoons.",
+  "who": "Children and adults in the neighborhood around Nebraska and Junction avenues",
+  "start": "Call the office to ask about tutoring and current programs.",
+  "phone": "419-241-6465",
+  "url": "https://www.paduacenter.org/",
+  "source": "https://www.paduacenter.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-toledo-kwanzaa-park-neighbors",
+  "name": "Kwanzaa Park Neighbors",
+  "place": "Toledo, Ohio",
+  "need": "organize",
+  "also": [
+   "gather"
+  ],
+  "what": "A neighborhood group for the Kwanzaa Park area, bordered by Dorr, Brown, Campbell and Hawley streets, that meets at the Padua Center on the first Thursday of each month at 6 p.m.",
+  "who": "Residents of Toledo's Kwanzaa Park neighborhood",
+  "start": "Call the Padua Center to confirm the next monthly meeting, then attend.",
+  "phone": "419-241-6465",
+  "url": "https://paduacenter.org/events/kwanzaa-park/",
+  "source": "https://paduacenter.org/events/kwanzaa-park/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-warren-tnp-tangled-titles",
+  "name": "Tangled Titles (Trumbull Neighborhood Partnership)",
+  "place": "Warren, Ohio",
+  "need": "own",
+  "also": [
+   "legal",
+   "housing"
+  ],
+  "what": "Explains how to fix a tangled title, when someone lives in a house but the deed does not list them, caused by no will, an unprobated will, an unfiled transfer-on-death affidavit or a deed error, and the steps to clear it.",
+  "who": "Warren residents living in a home whose deed is not in their name",
+  "start": "Read the page and its FAQ, then call or visit TNP at 736 Mahoning Ave. NW.",
+  "phone": "330-647-6301",
+  "url": "https://tnpwarren.org/tangled-titles/",
+  "source": "https://tnpwarren.org/tangled-titles/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-warren-tnp-grow",
+  "name": "Garden Resources of Warren (GROW)",
+  "place": "Warren, Ohio",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "what": "A Trumbull Neighborhood Partnership program that gives community gardens soil testing, supplies, starter plants and tilling, offers spring mini-grants and a free seed library, and runs the Warren Farmers Market.",
+  "who": "Warren residents and community garden leaders",
+  "start": "Visit the TNP office on Mahoning Ave. NW for the seed library, which opens each March, or ask about pre-season mini-grants.",
+  "phone": "330-647-6301",
+  "url": "https://tnpwarren.org/grow/",
+  "source": "https://tnpwarren.org/grow/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-youngstown-yumadaop",
+  "name": "Youngstown Urban Minority Alcoholism and Drug Abuse Outreach Program (YUMADAOP)",
+  "place": "Youngstown, Ohio",
+  "need": "health",
+  "also": [],
+  "what": "Provides school- and community-based substance misuse prevention for youth ages 7 to 18, an alternative-to-suspension program for students, and re-entry support for youth leaving juvenile court.",
+  "who": "Youngstown-area youth, families and schools",
+  "start": "Call the Florencedale Avenue office to ask about youth programs, or have a school register for YUMADAOP Cares.",
+  "phone": "330-743-2772",
+  "url": "https://yumadaop.com/",
+  "source": "https://yumadaop.com/services-programs/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-youngstown-oak-hill-collaborative",
+  "name": "Oak Hill Collaborative",
+  "place": "Youngstown, Ohio",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A nonprofit at 507 Oak Hill Ave. working to close the digital divide with free computer classes, one-on-one tech help, certificate programs, youth STEM programs, and free technology for adults who complete eight classes.",
+  "who": "Youngstown residents who want computer skills or a home computer",
+  "start": "Call or stop by on a weekday, 9 a.m. to 5 p.m., to sign up for the monthly classes.",
+  "phone": "330-406-0731",
+  "url": "https://www.oakhillcollaborative.org/",
+  "source": "https://www.oakhillcollaborative.org/",
+  "checked": "2026-11-30"
  }
 ]
