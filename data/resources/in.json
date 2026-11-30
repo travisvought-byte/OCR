@@ -1,0 +1,155 @@
+[
+ {
+  "id": "in-indiana-nonprofit-resource-network",
+  "name": "Indiana Nonprofit Resource Network",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "Offers training to Indiana nonprofits statewide: workshops, webinars, board retreats, consulting and coaching on board governance, planning, fundraising and volunteers. It is coordinated by the Indiana Association of United Ways.",
+  "who": "Board members and staff of Indiana nonprofits and new community groups",
+  "start": "Look at the workshop and webinar calendar on the site.",
+  "phone": "",
+  "url": "https://www.inrn.org/",
+  "source": "https://www.inrn.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-kheprw-institute",
+  "name": "Kheprw Institute",
+  "place": "Indianapolis, Indiana",
+  "need": "own",
+  "also": [
+   "fund",
+   "aid"
+  ],
+  "what": "An Indianapolis community organization whose community wealth building work includes the Indianapolis Community Land Trust and the Kheprw Integrated Fund. It also runs food programs, an internship program for young people and community conversations.",
+  "who": "Indianapolis residents",
+  "start": "Call or visit the Boulevard Place center and ask about the land trust, food programs or internships.",
+  "phone": "317-329-4803",
+  "url": "https://www.kheprw.org/",
+  "source": "https://www.kheprw.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-flanner-house",
+  "name": "Flanner House",
+  "place": "Indianapolis, Indiana",
+  "need": "aid",
+  "also": [
+   "gather"
+  ],
+  "what": "A community center on Indianapolis's Northwest side since 1898. It runs Flanner Farms, Cleo's Bodega grocery and cafe, a food justice program, a Center for Working Families, a child development center and a seniors program.",
+  "who": "Families and seniors on the Northwest side of Indianapolis",
+  "start": "Visit Cleo's Bodega or the campus on Dr. Martin Luther King Jr. Street, or use the contact page on the site.",
+  "phone": "",
+  "url": "https://www.flannerhouse.org/",
+  "source": "https://www.flannerhouse.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-icssbm",
+  "name": "Indiana Commission on the Social Status of Black Males",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A state commission that reviews conditions for Black males in Indiana and works to improve them through policy recommendations and community initiatives.",
+  "who": "Black men and boys in Indiana and the groups that serve them",
+  "start": "Check the Events and Public Meetings pages on the site.",
+  "phone": "",
+  "url": "https://www.in.gov/icssbm/",
+  "source": "https://www.in.gov/icssbm/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-indiana-black-expo",
+  "name": "Indiana Black Expo",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "aid"
+  ],
+  "what": "A statewide nonprofit with 12 local chapters, including Indianapolis, Gary, East Chicago, Fort Wayne, South Bend and Evansville. Chapters run scholarships, job opportunities, food and toy drives, and health initiatives.",
+  "who": "African American youth and families across Indiana",
+  "start": "Find your city on the chapters page, or call the Indianapolis office if you don't live near a chapter.",
+  "phone": "317-925-2702",
+  "url": "https://www.indianablackexpo.com/",
+  "source": "https://www.indianablackexpo.com/chapters/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-fort-wayne-urban-league",
+  "name": "Fort Wayne Urban League",
+  "place": "Fort Wayne, Indiana",
+  "need": "join",
+  "also": [
+   "work"
+  ],
+  "what": "Fort Wayne's Urban League, founded in 1920, works on civic engagement, education and employment, and social justice. Programs include an after-school program, Mothers for the Movement and Work Ready.",
+  "who": "African Americans and others in Fort Wayne",
+  "start": "Call or visit the office on S. Hanna St (weekdays 8 to 5), or volunteer or join through the site.",
+  "phone": "260-745-3100",
+  "url": "https://www.fwul.org/",
+  "source": "https://www.fwul.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-freetown-village",
+  "name": "Freetown Village",
+  "place": "Indianapolis, Indiana",
+  "need": "culture",
+  "also": [],
+  "what": "Founded in 1982, it shares the history of African Americans in Indiana through living history, storytelling and performances by the Freetown Village Singers, plus educational programs and youth camps.",
+  "who": "Families, schools and community groups",
+  "start": "Check upcoming performances and the summer camp on the site.",
+  "phone": "317-631-1870",
+  "url": "https://www.freetownvillage.org/",
+  "source": "https://www.freetownvillage.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-civil-rights-heritage-center",
+  "name": "Civil Rights Heritage Center (IU South Bend)",
+  "place": "South Bend, Indiana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "An Indiana University South Bend center that documents the civil rights history of Northern Indiana and runs an oral history program. Its Natatorium, a former segregated public pool, hosts public programs, exhibitions, classes and occasional community meetings.",
+  "who": "South Bend and Michiana residents, students and community groups",
+  "start": "Check the center's page for public programs at the Natatorium.",
+  "phone": "",
+  "url": "https://www.iusb.edu/civil-rights/",
+  "source": "https://www.iusb.edu/civil-rights/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-indiana-legal-help-expungement",
+  "name": "Indiana Legal Help: Expungement",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "Indiana Legal Help's expungement page has forms to seal criminal and non-conviction records, fee waiver forms, an FAQ on filing, and a tool to find free or low-cost legal help by zip code or county.",
+  "who": "Indiana residents who want to seal an arrest or conviction record",
+  "start": "Read the expungement FAQ, then use the zip code tool to find a free clinic near you.",
+  "phone": "",
+  "url": "https://www.indianalegalhelp.org/",
+  "source": "https://indianalegalhelp.org/legal-topic-category/expungement-2/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "in-inhp",
+  "name": "Indianapolis Neighborhood Housing Partnership (INHP)",
+  "place": "Indianapolis, Indiana",
+  "need": "housing",
+  "also": [
+   "fund"
+  ],
+  "what": "Helps Indianapolis residents buy and keep homes with homebuyer classes and advising, down payment assistance, mortgages and home repair loans. It also lends to and gives grants for affordable housing projects.",
+  "who": "Indianapolis renters who want to buy, and homeowners who need repairs",
+  "start": "Sign up for a homebuyer class on the site and ask about down payment assistance.",
+  "phone": "",
+  "url": "https://www.inhp.org/",
+  "source": "https://www.inhp.org/",
+  "checked": "2026-11-29"
+ }
+]

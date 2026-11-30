@@ -1,0 +1,93 @@
+[
+ {
+  "id": "ky-kentucky-nonprofit-network",
+  "name": "Kentucky Nonprofit Network",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "The state association for Kentucky's charitable nonprofits. It offers events, webinars and toolkits, member benefits, policy advocacy, local coalitions and runs Kentucky Gives Day.",
+  "who": "People starting or running a nonprofit in Kentucky",
+  "start": "Browse the events and toolkits on the site, then look at membership.",
+  "phone": "859-963-3203",
+  "url": "https://www.kynonprofits.org/",
+  "source": "https://www.kynonprofits.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-louisville-urban-league",
+  "name": "Louisville Urban League",
+  "place": "Louisville, Kentucky",
+  "need": "join",
+  "also": [
+   "housing",
+   "legal"
+  ],
+  "what": "Louisville's Urban League runs jobs programs, an expungement program, a Center for Housing and Financial Empowerment, youth education, health programs and a Center for Entrepreneurship.",
+  "who": "African Americans and others in the Louisville area, including nearby southern Indiana counties",
+  "start": "Call or visit 1535 West Broadway and ask for the program you need.",
+  "phone": "502-585-4622",
+  "url": "https://lul.org/",
+  "source": "https://lul.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-kentucky-center-african-american-heritage",
+  "name": "Kentucky Center for African American Heritage",
+  "place": "Louisville, Kentucky",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Louisville heritage center for regional African American history, with exhibit tours, events such as a Listening Room Series, artist calls, and space for rent.",
+  "who": "Anyone, including community groups looking for event space",
+  "start": "Visit weekdays 10 to 4 on W. Muhammad Ali Blvd, or ask about renting space.",
+  "phone": "502-583-4100",
+  "url": "https://kcaah.org/",
+  "source": "https://kcaah.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-african-american-heritage-commission",
+  "name": "Kentucky African American Heritage Commission",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "fund"
+  ],
+  "what": "A state commission that promotes awareness of African American history in Kentucky. It gives grants to nonprofits to preserve African American heritage sites and runs a survey of Rosenwald schools.",
+  "who": "Kentucky nonprofits caring for African American historic sites",
+  "start": "Read the grant guidelines on the page; applicants must be 501(c)(3) organizations.",
+  "phone": "",
+  "url": "https://heritage.ky.gov/aa-na/Pages/aa-commission.aspx",
+  "source": "https://heritage.ky.gov/aa-na/Pages/aa-commission.aspx",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-kentucky-state-university",
+  "name": "Kentucky State University",
+  "place": "Frankfort, Kentucky",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university in Frankfort.",
+  "who": "Students looking at an HBCU in Kentucky",
+  "start": "Start with the admissions page on the site.",
+  "phone": "502-597-6000",
+  "url": "https://www.kysu.edu/",
+  "source": "https://www.kysu.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "ky-simmons-college",
+  "name": "Simmons College of Kentucky",
+  "place": "Louisville, Kentucky",
+  "need": "school",
+  "also": [],
+  "what": "Louisville's only historically Black college, on South 7th Street.",
+  "who": "Students looking at an HBCU in Louisville",
+  "start": "Start with admissions on the site.",
+  "phone": "",
+  "url": "https://www.simmonscollegeky.edu/",
+  "source": "https://www.simmonscollegeky.edu/",
+  "checked": "2026-11-29"
+ }
+]

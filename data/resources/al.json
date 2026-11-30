@@ -1,0 +1,194 @@
+[
+ {
+  "id": "al-alabama-association-of-nonprofits",
+  "name": "Alabama Association of Nonprofits",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "A membership organization for Alabama's nonprofits, offering training events, the Nonprofit Executive Leadership Institute, Standards for Excellence accreditation and legislative updates.",
+  "who": "People starting or running a nonprofit in Alabama",
+  "start": "Check the events calendar and membership options on the site.",
+  "phone": "205-963-7969",
+  "url": "https://www.alabamanonprofits.org/",
+  "source": "https://www.alabamanonprofits.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-black-belt-community-foundation",
+  "name": "Black Belt Community Foundation",
+  "place": "Alabama Black Belt (Selma, Camden, Linden and nearby)",
+  "need": "fund",
+  "also": [
+   "health"
+  ],
+  "what": "A community foundation for Alabama's Black Belt that gives arts and community grants and runs Head Start, health outreach (Black Belt H.O.P.E.), storm recovery and racial healing (TRHT) programs, plus two scholarships.",
+  "who": "Community groups, artists, families and students in Alabama's Black Belt",
+  "start": "Read about the Arts and Community grants and scholarships on the site.",
+  "phone": "",
+  "url": "https://www.blackbeltfound.org/",
+  "source": "https://www.blackbeltfound.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-birmingham-land-bank",
+  "name": "Birmingham Land Bank Authority",
+  "place": "Birmingham, Alabama",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Takes in vacant, abandoned and tax-delinquent properties, clears their titles and transfers them to responsible owners, with lot lease, buy-a-property and accelerated homeownership programs.",
+  "who": "Birmingham residents and groups who want to lease, buy or develop a vacant lot or house",
+  "start": "Look over the property programs on the site; office visits are by appointment, weekdays 8 a.m. to 5 p.m.",
+  "phone": "205-254-2117",
+  "url": "https://www.birminghamlandbank.org/",
+  "source": "https://www.birminghamlandbank.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-lsa-heirs-property",
+  "name": "Legal Services Alabama: Heirs Property Help",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "legal"
+  ],
+  "what": "Free civil legal help for low-income Alabamians with heirs property, along with estate and succession planning, a family tree tool and community presentations on land loss.",
+  "who": "Low-income Alabama families with land passed down without a clear title",
+  "start": "Call the intake line (weekdays 8:30 a.m. to 4:30 p.m.) or apply online.",
+  "phone": "866-456-4995",
+  "url": "https://legalservicesalabama.org/",
+  "source": "https://legalservicesalabama.org/heirs-property/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-naacp-alabama",
+  "name": "NAACP Alabama State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP's Alabama State Conference, with 43 active units statewide, working on voting rights, civil rights and community empowerment through committees on civic engagement, emergency response, and labor and industry.",
+  "who": "Alabamians who want to join a local NAACP branch",
+  "start": "Use the Unit Contact Lookup on the units page to find the branch near you.",
+  "phone": "",
+  "url": "https://www.alnaacp.org/",
+  "source": "https://www.alnaacp.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-birmingham-civil-rights-institute",
+  "name": "Birmingham Civil Rights Institute",
+  "place": "Birmingham, Alabama",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A civil rights museum in the Birmingham Civil Rights National Monument, with exhibits, an oral history project, the Legacy Youth Leadership Program and space rentals.",
+  "who": "Families, students, youth and groups",
+  "start": "Plan a visit or ask about group visits and space rentals on the site.",
+  "phone": "205-328-9696",
+  "url": "https://www.bcri.org/",
+  "source": "https://www.bcri.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-legacy-sites",
+  "name": "The Legacy Sites (Equal Justice Initiative)",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [],
+  "what": "A museum, memorial and monument complex in Montgomery, run by the Equal Justice Initiative, that documents the country's history of racial injustice, including the Legacy Museum.",
+  "who": "Families, students and visitors",
+  "start": "Visit Wednesday through Monday, 9 a.m. to 6 p.m.",
+  "phone": "334-386-9100",
+  "url": "https://legacysites.eji.org/",
+  "source": "https://legacysites.eji.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-selma-to-montgomery-trail",
+  "name": "Selma to Montgomery National Historic Trail",
+  "place": "Selma, Lowndes County and Montgomery, Alabama",
+  "need": "culture",
+  "also": [],
+  "what": "A 54-mile National Park Service trail along the route of the 1965 Voting Rights March, with visitor centers in Selma, Lowndes County and Montgomery.",
+  "who": "Families, students and visitors",
+  "start": "Check the park's alerts page, then visit one of the three visitor centers.",
+  "phone": "334-877-1983",
+  "url": "https://www.nps.gov/semo/index.htm",
+  "source": "https://www.nps.gov/semo/index.htm",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-tuskegee-university",
+  "name": "Tuskegee University",
+  "place": "Tuskegee, Alabama",
+  "need": "school",
+  "also": [],
+  "what": "An HBCU in Tuskegee.",
+  "who": "Students applying to college",
+  "start": "Start on the admissions pages of the site.",
+  "phone": "334-727-8011",
+  "url": "https://www.tuskegee.edu/",
+  "source": "https://www.tuskegee.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-alabama-state-university",
+  "name": "Alabama State University",
+  "place": "Montgomery, Alabama",
+  "need": "school",
+  "also": [],
+  "what": "A public university and HBCU in Montgomery.",
+  "who": "Students applying to college or graduate school",
+  "start": "Start on the admissions page.",
+  "phone": "334-229-4800",
+  "url": "https://www.alasu.edu/",
+  "source": "https://www.alasu.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-alabama-am-university",
+  "name": "Alabama A&M University",
+  "place": "Huntsville, Alabama",
+  "need": "school",
+  "also": [],
+  "what": "A public, historically Black, land-grant university in Huntsville with an Alabama Cooperative Extension System office.",
+  "who": "Students applying to college, and families looking for extension programs",
+  "start": "Start on the admissions page.",
+  "phone": "256-372-5000",
+  "url": "https://www.aamu.edu/",
+  "source": "https://www.aamu.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-miles-college",
+  "name": "Miles College",
+  "place": "Fairfield, Alabama",
+  "need": "school",
+  "also": [],
+  "what": "A private liberal arts historically Black college in Fairfield.",
+  "who": "Students applying to college",
+  "start": "Start on the admissions and enrollment page.",
+  "phone": "205-929-1000",
+  "url": "https://www.miles.edu/",
+  "source": "https://www.miles.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "al-talladega-college",
+  "name": "Talladega College",
+  "place": "Talladega, Alabama",
+  "need": "school",
+  "also": [],
+  "what": "Alabama's oldest private historically Black liberal arts college, founded in 1867.",
+  "who": "Students applying to college",
+  "start": "Start on the admissions page.",
+  "phone": "256-761-6100",
+  "url": "https://www.talladega.edu/",
+  "source": "https://www.talladega.edu/",
+  "checked": "2026-11-29"
+ }
+]
