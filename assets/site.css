@@ -220,3 +220,4 @@ footer p{max-width:none}
 .how3 h3{margin:.4em 0 .2em}
 .hero>*{min-width:0}
 .reg{margin:1.25rem 0 .5rem;font-size:1.05rem}.reg .meta{font-weight:400;font-size:.85rem}.chips .wide a{font-weight:600;border-width:2px}
+.addform .ctl{margin-bottom:.9rem}.addform input,.addform select,.addform textarea{width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:.55rem .6rem;border:1px solid #9aa;border-radius:8px;background:#fff}.addform label{display:block;font-weight:600;margin-bottom:.3rem}
