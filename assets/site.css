@@ -232,3 +232,4 @@ footer p{max-width:none}
 .fly-pledge{background:#fff7e0;border-left:4px solid #c8102e;padding:.6rem .8rem;margin:1rem 0 .5rem}.fly-foot{font-size:.95rem;margin:0}
 @media (max-width:560px){.fly-grid{grid-template-columns:1fr}.flyer h1{font-size:2.3rem}}
 @media print{body:has(.flyer) .top,body:has(.flyer) footer,.noprint,.kente{display:none}.flyer{border-width:4px;margin:0}.flyer h1{font-size:50pt}.fly-tag{font-size:18pt}.fly-list li{font-size:14pt;margin:.55rem 0}.fly-list strong{font-size:17pt}.fly-qr img{width:2.8in;height:2.8in}.fly-qr p{font-size:16pt}.fly-pledge{font-size:13pt}.fly-grid{grid-template-columns:1fr auto}}
+.bizpage .kicker{font-weight:600;color:#8a1c1c;margin:0}.bizpage h1{margin:.2rem 0 .4rem}.bizpage .actions .btn{margin:0 .4rem .4rem 0}.bizpage .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.6rem;margin:1rem 0}.bizpage .photos img{width:100%;height:220px;object-fit:cover;border-radius:10px}

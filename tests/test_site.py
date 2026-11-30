@@ -89,7 +89,8 @@ expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html',
             | {f'world/{build.slug(r["country"])}.html' for r in build.WORLD}
             | ({'stories.html'} if build.STORIES else set())
             | {f'city/{key}.html' for key, *_ in build.CITIES}
-            | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES})
+            | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES}
+            | {f'b/{pg["slug"]}.html' for pg in build.BIZ_PAGES})
 if set(paths) != expected:
     fail(f'sitemap lists {sorted(paths)}, expected {sorted(expected)}')
 for name, p in pages.items():

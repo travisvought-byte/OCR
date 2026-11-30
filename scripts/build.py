@@ -174,12 +174,14 @@ def card(r, up='', level=3):
         kind = r['what'].split('. Listed')[0]
         text = ' '.join([r['name'], r['place'], r['what']]).lower()
         return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
-                f'<{h}><a href="{E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
+                f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
                 f'<p>{E(kind)} · {E(r["place"].split(",")[0])}</p></article>')
     area = 'Ohio' if r['area'] == 'OH' else 'National'
     tags = (f'<span class="tag {"oh" if r["area"] == "OH" else "us"}">{area}</span>'
             f'<span class="tag place">{icon("pin", up, "ico tico")}{E(r["place"])}</span>')
     actions = []
+    if r['id'] in PAGE_FOR_LISTING:
+        actions.append(f'<a class="btn" href="{up}b/{PAGE_FOR_LISTING[r["id"]]}.html">{icon("pin", up)}Afromaps page</a>')
     if r.get('phone'):
         actions.append(f'<a class="btn" href="tel:{tel(r["phone"])}">{icon("phone", up)}Call {E(r["phone"])}</a>')
     actions.append(f'<a class="btn line" href="{E(r["url"])}" rel="noopener">{icon("arrow", up)}Website<span class="sr"> for {E(r["name"])}</span></a>')
@@ -256,6 +258,8 @@ def history_block(rows, where, up, city_name=None):
             f'<p>Who built {E(where)}, what they did, and where to find your own family in the records.</p>{body}{story_cta(up, where)}</section>')
 
 
+BIZ_PAGES = load('pages.json')['pages']
+PAGE_FOR_LISTING = {pg['listing_id']: pg['slug'] for pg in BIZ_PAGES if pg.get('listing_id')}
 EVENTS = sorted(load('events.json')['events'], key=lambda x: x['month'])
 STORIES = sorted(load('stories.json')['stories'], key=lambda x: x['date'], reverse=True)
 
@@ -802,6 +806,46 @@ GOV = re.compile(r'\b(County|Counties|City of|Department|Dept\.|Auditor|USDA|Lan
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
 
+SOCIAL = [('website', 'Website'), ('facebook', 'Facebook'), ('instagram', 'Instagram'), ('tiktok', 'TikTok'), ('order', 'Order online'), ('book', 'Book an appointment')]
+
+
+def build_pages():
+    names = {k: n for k, n, *_ in CITIES}
+    for pg in BIZ_PAGES:
+        city = names.get(pg.get('city', ''), '')
+        where = ', '.join(x for x in (pg.get('neighborhood'), city or pg.get('town')) if x)
+        links = ''.join(f'<a class="btn{"" if i == 0 else " line"}" href="{E(pg["links"][k])}" rel="noopener">{E(label)}</a> '
+                        for i, (k, label) in enumerate((k, l) for k, l in SOCIAL if pg.get('links', {}).get(k)))
+        contact = ''
+        if pg.get('phone'):
+            contact += f'<li><strong>Phone:</strong> <a href="tel:{E(re.sub(r"[^0-9+]", "", pg["phone"]))}">{E(pg["phone"])}</a></li>'
+        if pg.get('email'):
+            contact += f'<li><strong>Email:</strong> <a href="mailto:{E(pg["email"])}">{E(pg["email"])}</a></li>'
+        if pg.get('address'):
+            q = E(pg['address']).replace(' ', '+')
+            contact += f'<li><strong>Address:</strong> <a href="https://maps.google.com/?q={q}" rel="noopener">{E(pg["address"])}</a></li>'
+        hours = ''.join(f'<li>{E(h)}</li>' for h in pg.get('hours', []))
+        offers = ''.join(f'<li>{E(o)}</li>' for o in pg.get('offers', []))
+        photos = ''.join(f'<img src="../assets/pages/{E(pg["slug"])}/{E(f)}" alt="{E(pg["name"])}" loading="lazy">' for f in pg.get('photos', []))
+        body = f'''<article class="bizpage">
+<p class="kicker">{E(pg.get("kind", "Black-owned business"))}{(" · " + E(where)) if where else ""}</p>
+<h1>{E(pg["name"])}</h1>
+{f'<p class="lede">{E(pg["tagline"])}</p>' if pg.get("tagline") else ""}
+{f'<p class="actions">{links}</p>' if links else ""}
+{f'<div class="photos">{photos}</div>' if photos else ""}
+<div class="split">
+<section><h2>About</h2>{"".join(f"<p>{E(para)}</p>" for para in pg.get("about", "").split("\n\n") if para.strip())}
+{f'<h3>What we offer</h3><ul>{offers}</ul>' if offers else ""}</section>
+<aside class="panel"><h2>Visit or contact</h2><ul class="plain">{contact}</ul>
+{f'<h3>Hours</h3><ul class="plain">{hours}</ul>' if hours else ""}</aside>
+</div>
+<p class="meta">Details confirmed with the owner on {E(pg["confirmed"])}. {f'<a href="../city/{pg["city"]}.html">More Black-owned businesses and groups in {E(city)}</a>.' if city else ""}</p>
+<p class="meta">This free page is part of <a href="../index.html">Afromaps</a>. Own a Black-owned business, church or community group? <a href="../add.html#page">Get your free page</a>.</p>
+</article>'''
+        desc = (pg.get('tagline') or pg.get('about', ''))[:150]
+        page(f'b/{pg["slug"]}.html', f'{pg["name"]}{(" | " + where) if where else ""} | Afromaps', desc or pg['name'], body)
+
+
 def build_flyer():
     body = f'''<div class="flyer">
 <p class="fly-kick">{icon("sankofa", "", "ico sank")}Free · Built by the community · Ohio first</p>
@@ -907,7 +951,7 @@ def build_grow():
 
 
 def build_add():
-    kinds = [('business', 'Add a Black-owned business'), ('group', 'Add a group, program or church'),
+    kinds = [('page', 'Get a free web page for my business or group'), ('business', 'Add a Black-owned business'), ('group', 'Add a group, program or church'),
              ('need', 'I need help'), ('offer', 'I can help'), ('community', 'Host my community\'s page'),
              ('story', 'Share a story or accomplishment'), ('fix', 'Fix or remove a listing')]
     opts = ''.join(f'<option value="{k}">{E(v)}</option>' for k, v in kinds)
@@ -1011,6 +1055,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_pages()
     build_flyer()
     build_events()
     build_give()
