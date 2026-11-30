@@ -140,5 +140,55 @@
   "url": "https://nebraskajudicial.gov/self-help/criminal-record-rehabilitation",
   "source": "https://nebraskajudicial.gov/self-help/criminal-record-rehabilitation",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ne-i-be-black-girl",
+  "name": "I Be Black Girl",
+  "place": "North Omaha, Nebraska",
+  "need": "organize",
+  "also": [
+   "health",
+   "fund"
+  ],
+  "what": "A North Omaha organization for Black women, femmes and girls that works through community-led investments, economic opportunity, maternal health initiatives and people-power organizing, based at 2306 North 24th Street.",
+  "who": "Black women, femmes and girls in Omaha",
+  "start": "See the initiatives and events on the site, or call.",
+  "phone": "402-819-9906",
+  "url": "https://www.ibbg.org/",
+  "source": "https://www.ibbg.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ne-empowerment-network",
+  "name": "Empowerment Network",
+  "place": "North Omaha, Nebraska",
+  "need": "organize",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "A North Omaha nonprofit that runs collaboratives on jobs (Step-Up Omaha for youth), violence prevention (Omaha 360), cradle-to-career education, Black entrepreneurship with the Revive Black Business Network, and housing under the North Omaha Village Zone Revitalization Plan.",
+  "who": "North Omaha residents, young people looking for jobs, and Black entrepreneurs",
+  "start": "Pick a collaborative on the site, or call the office at 2401 Lake Street.",
+  "phone": "402-502-5153",
+  "url": "https://empoweromaha.com/",
+  "source": "https://empoweromaha.com/collaboratives/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ne-100-black-men-omaha",
+  "name": "100 Black Men of Omaha",
+  "place": "North Omaha, Nebraska",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "A mentoring group for Omaha youth that runs the Leadership Mentoring Academy, the African American History Challenge, Real Men Read at the Educare of Omaha Center, and the JET Cohort for Black male high school students.",
+  "who": "Omaha youth, and adults who want to mentor",
+  "start": "Sign up as a mentor or ask about the youth programs through the site.",
+  "phone": "402-934-7065",
+  "url": "https://100blackmenomaha.org/",
+  "source": "https://100blackmenomaha.org/",
+  "checked": "2026-11-30"
  }
 ]

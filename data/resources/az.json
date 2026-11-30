@@ -129,5 +129,53 @@
   "url": "https://www.azcourts.gov/prop207",
   "source": "https://www.azcourts.gov/prop207",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "az-dunbar-pavilion",
+  "name": "Dunbar Pavilion",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Tucson landmark built in 1918 as the segregated Dunbar School that now preserves the city's African American history and makes room for arts, education, entrepreneurship and community programs. It has an auditorium, offices and a business center, and rents space.",
+  "who": "Anyone in Tucson; groups looking for event or office space",
+  "start": "Check programs and events on the site, or request a rental for the Lander Auditorium.",
+  "phone": "520-791-7795",
+  "url": "https://www.thedunbartucson.org/",
+  "source": "https://www.thedunbartucson.org/about",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "az-blacknet-az",
+  "name": "BlackNet AZ",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "organize"
+  ],
+  "what": "A network for connecting and resourcing Black Arizona that links people and partner organizations working on empowerment, and runs the Juneteenth Family Reunion.",
+  "who": "Black Arizonans and the organizations that serve them",
+  "start": "Join the network, or sign up your organization as a partner, on the site.",
+  "phone": "",
+  "url": "https://blacknetaz.org/",
+  "source": "https://blacknetaz.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "az-east-valley-naacp",
+  "name": "NAACP East Valley Branch",
+  "place": "Mesa, Arizona (East Valley)",
+  "need": "join",
+  "also": [
+   "legal"
+  ],
+  "what": "The NAACP branch for the East Valley of greater Phoenix, serving Mesa, Chandler, Gilbert, Tempe, Scottsdale, Queen Creek, Apache Junction, Fountain Hills and Ahwatukee. It helps people file legal redress complaints about discrimination and holds general membership meetings.",
+  "who": "East Valley residents",
+  "start": "Become a member, or use the legal redress page on the site to report discrimination.",
+  "phone": "480-442-1222",
+  "url": "https://evnaacp.org/",
+  "source": "https://evnaacp.org/",
+  "checked": "2026-11-30"
  }
 ]

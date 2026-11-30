@@ -117,5 +117,53 @@
   "url": "https://www.kjc.ks.gov/legal-forms/expungement-adult",
   "source": "https://www.kjc.ks.gov/legal-forms/expungement-adult",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ks-wichita-african-union",
+  "name": "Wichita African Union",
+  "place": "Wichita, Kansas",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "A Wichita nonprofit serving the African diaspora with college scholarships, mentoring for African newcomer students at Washington Accelerated Learning Elementary, community forums and help settling in, and an annual celebration with scholarship awards.",
+  "who": "Africans and the African diaspora in Wichita, including newcomer students and families",
+  "start": "Read about the scholarship and mentorship programs on the site, or call.",
+  "phone": "316-330-7130",
+  "url": "https://www.wichitaafricanunion.org/",
+  "source": "https://www.wichitaafricanunion.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ks-wichita-naacp",
+  "name": "NAACP Wichita Branch",
+  "place": "Wichita, Kansas",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "Wichita's NAACP branch, with political action and education committees, a Youth Council, and a yearly Freedom Fund Banquet. Membership is open through the site.",
+  "who": "Wichita residents; young people through the Youth Council",
+  "start": "Become a member through the site or check its calendar for events.",
+  "phone": "",
+  "url": "https://wichitaksnaacp.org/",
+  "source": "https://wichitaksnaacp.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ks-black-owned-business-kc",
+  "name": "Black Owned Business Kansas City (BOBKC)",
+  "place": "Kansas City metro",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A nonprofit that backs Black-owned businesses in Kansas City with the BlaKCList directory, a startup accelerator, quarterly networking events, the Kansas City Black Expo, and policy advocacy through a Black Business and Digital Equity Coalition.",
+  "who": "Black business owners and shoppers in the Kansas City area",
+  "start": "Browse the BlaKCList directory or come to a networking event.",
+  "phone": "",
+  "url": "https://bob-kc.com/",
+  "source": "https://bob-kc.com/advocate/",
+  "checked": "2026-11-30"
  }
 ]

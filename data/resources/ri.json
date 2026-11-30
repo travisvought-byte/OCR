@@ -74,5 +74,79 @@
   "url": "https://www.courts.ri.gov/Pages/MarijuanaPossessionExpungement.aspx",
   "source": "https://www.courts.ri.gov/Pages/MarijuanaPossessionExpungement.aspx",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-black-philanthropy-bannister-fund",
+  "name": "Black Philanthropy Bannister Fund (Rhode Island Foundation)",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [],
+  "what": "A Rhode Island Foundation fund giving grants of up to $15,000 to nonprofits that serve low-income Black Rhode Islanders (financial stability, economic empowerment, Black history and culture) and to youth development and mentoring programs for Black youth. The current deadline is December 3, 2026.",
+  "who": "Rhode Island nonprofits, or groups with a fiscal sponsor, serving Black communities",
+  "start": "Read the guidelines on the grant page and apply before the deadline.",
+  "phone": "401-274-4564",
+  "url": "https://rifoundation.org/grant/black-philanthropy-bannister-fund-grants",
+  "source": "https://rifoundation.org/grant/black-philanthropy-bannister-fund-grants",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-mixed-magic-theatre",
+  "name": "Mixed Magic Theatre",
+  "place": "Pawtucket, Rhode Island",
+  "need": "culture",
+  "also": [],
+  "what": "A theatre company that stages plays, a long-running gospel production and readings such as an MLK Day reading of Letter from Birmingham City Jail, and runs a Summer Institute that gives Pawtucket high school students paid production work.",
+  "who": "Audiences across Rhode Island and Pawtucket teens",
+  "start": "See upcoming shows and programs on the site.",
+  "phone": "",
+  "url": "https://mmtri.org/",
+  "source": "https://mmtri.org/?p=1814",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-funda-fest",
+  "name": "Funda Fest (Rhode Island Black Storytellers)",
+  "place": "Providence, Rhode Island",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly festival of storytelling from across the African diaspora run by Rhode Island Black Storytellers. Funda Fest 2027 runs January 20 to 24 with more than 25 performers, a free opening kickoff, and ticketed concerts, a family day and a liar's contest.",
+  "who": "Families and adults across Rhode Island",
+  "start": "See the event list for tickets or a festival pass; the opening kickoff is free.",
+  "phone": "401-563-8998",
+  "url": "https://fundafest.org/all-events/",
+  "source": "https://fundafest.org/all-events/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-providence-neighborhood-associations",
+  "name": "Providence Neighborhood Associations (City of Providence)",
+  "place": "Providence, Rhode Island",
+  "need": "organize",
+  "also": [],
+  "what": "The City of Providence's list of 23 neighborhood associations, including Mount Hope, South Providence and West End, with each group's meeting schedule and how to reach it.",
+  "who": "Providence residents who want to get involved in their neighborhood",
+  "start": "Find your neighborhood on the list and go to its next meeting.",
+  "phone": "401-680-5000",
+  "url": "https://providenceri.gov/community-relations/neighborhood-associations",
+  "source": "https://providenceri.gov/community-relations/neighborhood-associations",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ri-black-block-community-foundation",
+  "name": "The Black Block Community Foundation",
+  "place": "Pawtucket, Rhode Island",
+  "need": "culture",
+  "also": [
+   "business"
+  ],
+  "what": "A BIPOC-led nonprofit in downtown Pawtucket's Black Block Cultural District that promotes the district's shops, restaurants, salons and services, offers guided tours, and runs a small business innovation center and a community association.",
+  "who": "Residents, visitors and small business owners in Pawtucket, with a focus on Black, Indigenous and people of color",
+  "start": "Book a district tour, volunteer or join the association through the site.",
+  "phone": "617-335-5496",
+  "url": "https://www.blackblockcommunityfoundation.org/",
+  "source": "https://www.blackblockcommunityfoundation.org/",
+  "checked": "2026-11-30"
  }
 ]

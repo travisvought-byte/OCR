@@ -139,5 +139,112 @@
   "url": "https://portal.ct.gov/cleanslate/about-the-program",
   "source": "https://portal.ct.gov/cleanslate/about-the-program",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-ebony-horsewomen",
+  "name": "Ebony Horsewomen Equestrian and Therapeutic Center",
+  "place": "Hartford, Connecticut",
+  "need": "gather",
+  "also": [
+   "health",
+   "culture"
+  ],
+  "what": "A Hartford equestrian and therapeutic center beside Keney Park offering riding lessons for ages 5 to adult, after-school, weekend and summer youth programs, and equine-assisted psychotherapy. It opened the Mary Fields Horse and Heritage Museum in October 2025.",
+  "who": "Hartford youth and families, riders of all levels, and mental health professionals",
+  "start": "Register for group or individual lessons, or ask about youth programs, through the site.",
+  "phone": "860-293-2914",
+  "url": "https://ebonyhorsewomen.org/",
+  "source": "https://ebonyhorsewomen.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-artists-collective",
+  "name": "Artists Collective",
+  "place": "Hartford, Connecticut",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "An arts school on Albany Avenue in Hartford offering training in dance, drama, music and visual arts, with students starting as young as about six. It posts a 2025-2026 academic calendar.",
+  "who": "Children, teens and adults in Hartford",
+  "start": "Check the academic calendar and programs on the site, or call to ask about registering.",
+  "phone": "860-527-3205",
+  "url": "https://www.artistscollective.org/",
+  "source": "https://www.artistscollective.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-black-puerto-rican-caucus",
+  "name": "Connecticut Legislative Black and Puerto Rican Caucus",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "The caucus of Black and Latino members of the Connecticut General Assembly. In 2025 it set six legislative pillars: education, workforce growth, criminal justice, housing, health and social services, and financial empowerment and stability.",
+  "who": "Residents who want to follow or weigh in on state policy affecting Black and Latino communities",
+  "start": "Read the caucus mission and agenda, then reach out to your own state legislator about the issues that matter to you.",
+  "phone": "",
+  "url": "https://bprc.wp.cga.ct.gov/mission-statement/",
+  "source": "https://www.housedems.ct.gov/index.php/node/32039",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-waterbury-black-giving-circle",
+  "name": "Waterbury Black Giving Circle",
+  "place": "Waterbury, Connecticut",
+  "need": "fund",
+  "also": [
+   "join"
+  ],
+  "what": "A giving circle run with the Connecticut Community Foundation where members pool money to fund Black-led nonprofits in Waterbury and scholarships for Black Waterbury high school graduates. Its 2026 grants went to youth music, podcasting and mentoring programs.",
+  "who": "Black Waterbury residents who want to give together (members give $365 a year), solidarity donors of any background, and Black-led Waterbury nonprofits",
+  "start": "Join as a circle member or a solidarity member through the giving circle page.",
+  "phone": "203-753-1315",
+  "url": "https://conncf.org/wbgc/",
+  "source": "https://conncf.org/wbgc/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-100-black-men-stamford",
+  "name": "100 Black Men of Stamford",
+  "place": "Stamford, Connecticut",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "A chapter of 100 Black Men of America working on mentorship, health and wellness, education and economic development for African American youth in Fairfield County. It offers scholarships and holds events such as a December 2026 holiday mixer and toy drive.",
+  "who": "African American youth in Stamford and Fairfield County, and men who want to mentor",
+  "start": "Read about the mentoring and scholarship programs on the site and come to a chapter event.",
+  "phone": "",
+  "url": "https://100bmos.com/",
+  "source": "https://100bmos.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-freeman-center",
+  "name": "Mary and Eliza Freeman Center for History and Community",
+  "place": "Bridgeport, Connecticut",
+  "need": "culture",
+  "also": [],
+  "what": "A Bridgeport nonprofit restoring the Mary and Eliza Freeman Houses (about 1848) in the South End, tied to the Little Liberia community, and teaching Connecticut's Black history. Its gallery at 1135 Main Street is free and open to the public.",
+  "who": "Anyone interested in Bridgeport's and Connecticut's Black history",
+  "start": "Check the site for gallery hours; the houses themselves are closed while under restoration.",
+  "phone": "203-612-7769",
+  "url": "https://freemancenterbpt.org/",
+  "source": "https://freemancenterbpt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-new-haven-healthy-start",
+  "name": "New Haven Healthy Start",
+  "place": "New Haven, Connecticut",
+  "need": "health",
+  "also": [],
+  "what": "A Community Foundation for Greater New Haven program serving pregnant women, mothers, fathers and infants in communities with the highest infant mortality rates. It has a fatherhood program, a Black Champions for Health effort and a community consortium that meets every other month.",
+  "who": "Pregnant women, new parents and fathers in Greater New Haven",
+  "start": "Call the Community Foundation and ask for Healthy Start to find out about enrolling.",
+  "phone": "203-777-2386",
+  "url": "https://www.cfgnh.org/leading-on-issues/healthy-families",
+  "source": "https://www.cfgnh.org/leading-on-issues/healthy-families",
+  "checked": "2026-11-30"
  }
 ]

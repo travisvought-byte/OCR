@@ -107,5 +107,69 @@
   "url": "https://omc.delaware.gov/adult/socialEquity/",
   "source": "https://omc.delaware.gov/adult/socialEquity/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "de-black-mothers-in-power",
+  "name": "Black Mothers in Power",
+  "place": "Wilmington, Delaware",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Black-led Wilmington nonprofit working on the gaps in maternal care for Black birthing people in Delaware. Its center on North Washington Street holds doula interest meetings, a Healing Hearts Collective, weekly participatory defense meetings and First Friday hot meals and resources.",
+  "who": "Black mothers, birthing people and families in Wilmington and across Delaware",
+  "start": "Check the events calendar and come to a Doula Interest Meeting or a First Friday at the BMIP Center.",
+  "phone": "215-783-9918",
+  "url": "https://www.blackmothersinpower.org/",
+  "source": "https://www.blackmothersinpower.org/events",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-ella-baker-black-organizers-group",
+  "name": "Ella J. Baker Black Organizers Group (Network Delaware)",
+  "place": "Wilmington, Delaware",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "An eight-session, in-person training in organizing, base building, leadership development and campaign planning for aspiring Black organizers, run by Wilmington-based Network Delaware in spring and fall cohorts of 8 to 10 people.",
+  "who": "Aspiring Black organizers, including African American, Caribbean, African and Afro-Latino people",
+  "start": "Apply through the program page; applications are rolling and include a written form and an in-person interview.",
+  "phone": "302-317-1025",
+  "url": "https://thenetworkde.org/",
+  "source": "https://thenetworkde.org/leadership-development/ella-baker-black-organizers-group",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-community-movement-builders",
+  "name": "Community Movement Builders - Delaware",
+  "place": "Wilmington, Delaware",
+  "need": "lead",
+  "also": [
+   "gather"
+  ],
+  "what": "A Wilmington group centered on Black liberation and self-determination. It holds monthly general meetings, political education nights with free dinner, a free African-centered Freedom Camp, a Saturday school and food sovereignty programs.",
+  "who": "Black residents of Wilmington and neighbors who want to learn and organize",
+  "start": "Come to a general meeting on the third Monday of the month or a political education night; dates are on the events page.",
+  "phone": "",
+  "url": "https://www.cmb-de.org/",
+  "source": "https://www.cmb-de.org/events",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "de-southern-delaware-alliance-for-racial-justice",
+  "name": "Southern Delaware Alliance for Racial Justice",
+  "place": "Lewes and Sussex County, Delaware",
+  "need": "lead",
+  "also": [
+   "shop"
+  ],
+  "what": "A nonpartisan southern Delaware nonprofit that educates and advocates for racial justice. It publishes Black Voices Magazine, runs a scholarship, a youth group, town halls and returning citizens support, keeps a directory of Black-owned businesses in southern Delaware, and promoted a free 2026 Black Summit at Delaware State University.",
+  "who": "Black residents of Sussex County and southern Delaware",
+  "start": "Read about the programs and the Black-owned business directory on the site.",
+  "phone": "",
+  "url": "https://sdarj.org/",
+  "source": "https://sdarj.org/black-summit-2026/",
+  "checked": "2026-11-30"
  }
 ]
