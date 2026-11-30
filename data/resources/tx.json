@@ -1,0 +1,238 @@
+[
+ {
+  "id": "tx-austin-area-urban-league",
+  "name": "Austin Area Urban League",
+  "place": "Austin, Texas",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The Urban League affiliate for Austin and Central Texas, with youth education and mentorship, job training and reentry programs, minor home repairs and health access programs. It is also opening a San Antonio satellite office.",
+  "who": "Austin and Central Texas residents looking for job training, youth programs or home repair help",
+  "start": "Pick a program area on the site and reach out through its contact page.",
+  "phone": "",
+  "url": "https://aaul.org/",
+  "source": "https://aaul.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-houston-area-urban-league",
+  "name": "Houston Area Urban League",
+  "place": "Houston, Texas",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Greater Houston's Urban League affiliate, with programs in education and youth development, workforce training, housing (a HUD-approved housing counseling agency since 1973), health and wellness, social justice and entrepreneurship.",
+  "who": "Greater Houston residents, especially in economically challenged communities",
+  "start": "Call the main office or browse the program pages for housing counseling, job training or small business classes.",
+  "phone": "713-393-8700",
+  "url": "https://www.haul.org/",
+  "source": "https://www.haul.org/about/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-emancipation-park-conservancy",
+  "name": "Emancipation Park Conservancy",
+  "place": "Houston, Texas",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A nonprofit that manages Emancipation Park with the City of Houston and runs family events and programs there, including an oral history project and community conversations.",
+  "who": "Houston families and neighbors looking for free events or a place to gather",
+  "start": "Check the events calendar, or see the Visit page for park rentals.",
+  "phone": "",
+  "url": "https://epconservancy.org/",
+  "source": "https://epconservancy.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-african-american-museum-dallas",
+  "name": "African American Museum, Dallas",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A museum in Fair Park that preserves African American art, artifacts and archives, with exhibitions, educational programs including Freedom Schools, field trips and tours, lectures and space rentals.",
+  "who": "North Texas families, schools and anyone interested in African American history and art",
+  "start": "Call ahead to confirm hours, since the site shows mixed notices about opening.",
+  "phone": "214-389-3196",
+  "url": "https://www.aamdallas.org/",
+  "source": "https://www.aamdallas.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-six-square",
+  "name": "Six Square",
+  "place": "Austin, Texas",
+  "need": "culture",
+  "also": [
+   "business"
+  ],
+  "what": "A nonprofit that celebrates and preserves the arts, culture and history of Central East Austin through exhibits, performances and conversations, and invests in Black artists, musicians and businesses.",
+  "who": "Central East Austin residents, artists and visitors",
+  "start": "Take a district tour or join the newsletter from the site.",
+  "phone": "",
+  "url": "https://sixsquare.org/",
+  "source": "https://sixsquare.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-saaacam",
+  "name": "San Antonio African American Community Archive and Museum (SAAACAM)",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A community archive and museum at La Villita with digital collections, a free lending library, a film club, Green Book civil rights bus tours and other events.",
+  "who": "San Antonio families, educators and anyone researching local Black history",
+  "start": "Visit the museum at La Villita or explore the digital collections; you can also donate items to the archive.",
+  "phone": "210-437-1888",
+  "url": "https://saaacam.org/",
+  "source": "https://saaacam.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-carver-community-cultural-center",
+  "name": "Carver Community Cultural Center",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A San Antonio cultural center whose mission emphasizes African and African American heritage, with a performance season, youth art classes and camps, and theater and civic center rentals.",
+  "who": "San Antonio families, youth and community groups",
+  "start": "See the season lineup, or the rentals page for the Jo Long Theatre and the Little Carver Civic Center.",
+  "phone": "210-207-7211",
+  "url": "https://www.thecarver.org/",
+  "source": "https://www.thecarver.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-texas-organizing-project",
+  "name": "Texas Organizing Project",
+  "place": "Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "A membership organization that organizes Black and Latino communities in Dallas, Harris, Bexar, Fort Bend and Tarrant counties, with campaigns on criminal justice, immigration and health care.",
+  "who": "Black and Latino residents of those counties who want to organize on local issues",
+  "start": "Sign up for updates or use the Take Action page on the site.",
+  "phone": "",
+  "url": "https://organizetexas.org/",
+  "source": "https://organizetexas.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-houston-community-land-trust",
+  "name": "Houston Community Land Trust",
+  "place": "Houston, Texas",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A community land trust that offers Houstonians a path to permanently affordable homeownership, with buyers holding a ground lease on the land.",
+  "who": "Houstonians looking to buy an affordable home",
+  "start": "Read how community land trusts work and check eligibility, then apply online.",
+  "phone": "",
+  "url": "https://houstonclt.org/",
+  "source": "https://houstonclt.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-south-dallas-cultural-center",
+  "name": "South Dallas Cultural Center",
+  "place": "Dallas, Texas",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A City of Dallas arts center offering programs in the performing, literary and visual arts, with an emphasis on the African diaspora.",
+  "who": "Dallas residents, artists and families",
+  "start": "Check the center's page for hours and events; it is at 3400 S. Fitzhugh Avenue.",
+  "phone": "",
+  "url": "https://dallascityhall.com/departments/arts-culture/south-dallas-cultural-center/Pages/default.aspx",
+  "source": "https://dallascityhall.com/departments/arts-culture/south-dallas-cultural-center/Pages/default.aspx",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-dallas-black-chamber",
+  "name": "Dallas Black Chamber of Commerce",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "A chamber that advocates for Black businesses and offers training such as the Black Business Bootcamp, networking, a member directory and small business grant programs.",
+  "who": "Black business owners in North Texas",
+  "start": "Look at the Black Business Bootcamp and membership pages on the site.",
+  "phone": "214-702-6652",
+  "url": "https://www.dbcc.org/",
+  "source": "https://www.dbcc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-fort-worth-metropolitan-black-chamber",
+  "name": "Fort Worth Metropolitan Black Chamber of Commerce",
+  "place": "Fort Worth, Texas",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "A chamber offering membership, a small business development program, bid opportunities, leadership and training programs, and a foundation that gives scholarships and mentorship.",
+  "who": "Business owners, young professionals and students in Fort Worth",
+  "start": "Call or visit the office at 1150 South Freeway, Suite 211, weekdays 9 a.m. to 5 p.m.",
+  "phone": "817-871-6538",
+  "url": "https://www.fwmbcc.org/",
+  "source": "https://www.fwmbcc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-texas-southern-university",
+  "name": "Texas Southern University",
+  "place": "Houston, Texas",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university in Houston with more than 100 programs across 11 schools and colleges.",
+  "who": "Students looking for an HBCU in Houston",
+  "start": "See admissions and financial aid on the site.",
+  "phone": "713-313-7011",
+  "url": "https://www.tsu.edu/",
+  "source": "https://www.tsu.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-prairie-view-am-university",
+  "name": "Prairie View A&M University",
+  "place": "Prairie View, Texas",
+  "need": "school",
+  "also": [],
+  "what": "A public HBCU and the second-oldest public institution of higher education in Texas, offering undergraduate, graduate, pre-college and continuing education programs.",
+  "who": "Students looking for a public HBCU in Texas",
+  "start": "See admissions on the site.",
+  "phone": "936-261-3311",
+  "url": "https://www.pvamu.edu/",
+  "source": "https://www.pvamu.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tx-huston-tillotson-university",
+  "name": "Huston-Tillotson University",
+  "place": "Austin, Texas",
+  "need": "school",
+  "also": [],
+  "what": "A faith-based HBCU in Austin offering liberal arts and STEM programs, from certifications through master's degrees.",
+  "who": "Students looking for an HBCU in Austin",
+  "start": "See admissions on the site.",
+  "phone": "",
+  "url": "https://htu.edu/",
+  "source": "https://htu.edu/",
+  "checked": "2026-11-30"
+ }
+]

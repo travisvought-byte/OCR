@@ -1,0 +1,124 @@
+[
+ {
+  "id": "wv-west-virginia-state-university",
+  "name": "West Virginia State University",
+  "place": "Institute, West Virginia",
+  "need": "school",
+  "also": [],
+  "what": "A public land-grant university that opened in 1891 and is among the first historically Black colleges and universities founded after the Civil War.",
+  "who": "Students looking at an HBCU in West Virginia",
+  "start": "Read the admissions pages on the site or call the main line.",
+  "phone": "304-766-3000",
+  "url": "https://wvstateu.edu/",
+  "source": "https://wvstateu.edu/about/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-bluefield-state-university",
+  "name": "Bluefield State University",
+  "place": "Bluefield, West Virginia",
+  "need": "school",
+  "also": [],
+  "what": "A university in Bluefield that calls itself the only Fulbright HBCU in West Virginia.",
+  "who": "Students looking at an HBCU in southern West Virginia",
+  "start": "Read the admissions pages on the site or call the main line.",
+  "phone": "304-327-4000",
+  "url": "https://bluefieldstate.edu/",
+  "source": "https://bluefieldstate.edu/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-nonprofit-association",
+  "name": "West Virginia Nonprofit Association",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "A statewide association set up in 2012 to build the capacity of West Virginia nonprofits, with memberships, self-paced e-learning courses, regional meetings, a leadership summit, a Day at the Capitol, a job board and guidance on starting a nonprofit.",
+  "who": "People starting or running a nonprofit in West Virginia",
+  "start": "Read the nonprofit startup guidance and events calendar on the site.",
+  "phone": "",
+  "url": "https://wvnpa.org/",
+  "source": "https://wvnpa.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-herbert-henderson-office-minority-affairs",
+  "name": "Herbert Henderson Office of Minority Affairs",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "culture"
+  ],
+  "what": "A state office that serves as an advocate and resource for minority and underserved communities through programs, policy work and community partnerships. It runs the Martin Luther King Jr. State Holiday Commission, with an essay, film and music contest, a poster contest and the Living the Dream Awards.",
+  "who": "Minority and underserved communities across West Virginia, and students entering the MLK contests",
+  "start": "See the MLK commission and contest pages on the site, or call the office in Charleston.",
+  "phone": "304-356-2023",
+  "url": "https://minorityaffairs.wv.gov/",
+  "source": "https://minorityaffairs.wv.gov/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-ad-lewis-community-center",
+  "name": "A.D. Lewis Community Center",
+  "place": "Huntington, West Virginia",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "what": "A city-run community center in the Fairfield neighborhood, built in 1967 next to a pool opened in 1953 for Black residents. It offers afterschool tutoring, youth meals, the CheckM.A.T.E.S. STEM program and field trips, with a public pool, basketball courts, a track, a fitness room and a computer lab.",
+  "who": "Fairfield youth and families in Huntington",
+  "start": "Call the center about the afterschool program and the facilities.",
+  "phone": "304-696-5908",
+  "url": "https://www.cityofhuntington.com/city-government/a.d-lewis-community-center/",
+  "source": "https://www.cityofhuntington.com/city-government/a.d-lewis-community-center/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-celebrating-lives-archives",
+  "name": "Celebrating Lives: African-Americans in West Virginia (West Virginia Archives and History)",
+  "place": "Statewide",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An online exhibit from the state archives of one hundred photographs of African Americans in West Virginia, including Douglass High School in Huntington, the Garnet School in Charleston and the Amanda Johnson Home in Malden.",
+  "who": "Anyone researching Black West Virginia history and families",
+  "start": "Browse the exhibit pages and the African-Americans in West Virginia section of the archives site.",
+  "phone": "",
+  "url": "https://archive.wvculture.org/History/exhibitsonline/celebratinglives/bhm4.html",
+  "source": "https://archive.wvculture.org/History/exhibitsonline/celebratinglives/bhm4.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-kisra",
+  "name": "KISRA (Kanawha Institute for Social Research & Action)",
+  "place": "Dunbar, West Virginia",
+  "need": "work",
+  "also": [
+   "health"
+  ],
+  "what": "A faith-motivated nonprofit started by Ferguson Memorial Baptist Church in 1993. It offers job and reentry programs, behavioral health recovery support, financial fitness and micro business help, and early childhood and afterschool programs.",
+  "who": "Kanawha Valley families, job seekers, people coming home from prison and people in mental health recovery",
+  "start": "Call the Dunbar office to ask which program fits.",
+  "phone": "304-768-8924",
+  "url": "https://kisra.org/",
+  "source": "https://kisra.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-jobs-and-hope-expungement",
+  "name": "Expungement in West Virginia (Jobs & Hope West Virginia)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work"
+  ],
+  "what": "A state program page that explains which dismissed charges and convictions can be expunged in West Virginia, the filing steps and fees, and says Jobs & Hope WV has completed expungements for its participants with Legal Aid of West Virginia.",
+  "who": "West Virginians with a dismissed charge or an eligible conviction",
+  "start": "Get a copy of your record, check the rules on the page, and call Jobs & Hope WV or talk with a lawyer.",
+  "phone": "833-784-1385",
+  "url": "https://jobsandhope.wv.gov/unlocking-a-fresh-start-expungement-of-criminal-records-in-west-virginia",
+  "source": "https://jobsandhope.wv.gov/unlocking-a-fresh-start-expungement-of-criminal-records-in-west-virginia",
+  "checked": "2026-11-30"
+ }
+]
