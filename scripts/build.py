@@ -42,6 +42,7 @@ NONPROFIT = load('howto/nonprofit.json')
 OHIO_MAP = load('map/ohio.json')
 E = html.escape
 PAGES = []
+WRITTEN = set()  # every page this run writes, indexed or not
 
 # Ohio cities shown on the map and on the Ohio page, with their coordinates (degrees).
 CITY_LEDE = {'adams-county': 'A rural county along the Ohio River in southern Ohio. This page is built around land: farming it, owning it, using it to bring people together, and the help that keeps a rural community going.'}
@@ -280,9 +281,9 @@ def grant_block(up, where=None):
 ACCOMPLISHMENTS = load('accomplishments.json')['accomplishments']
 
 
-def accomplishment_cards(items, up=''):
+def accomplishment_cards(items, up='', h=4):
     return '<div class="cards">' + ''.join(
-        f'<article class="card proud"><h4>{E(a["name"])}</h4><p class="meta">{E(a["place"])}{" · " + E(a["year"]) if a.get("year") else ""}</p>'
+        f'<article class="card proud"><h{h}>{E(a["name"])}</h{h}><p class="meta">{E(a["place"])}{" · " + E(a["year"]) if a.get("year") else ""}</p>'
         f'<p>{E(a["text"])}</p><p class="checked"><a href="{E(a["source"])}">Source</a></p></article>' for a in items) + '</div>'
 
 
@@ -313,9 +314,9 @@ EVENTS = sorted(load('events.json')['events'], key=lambda x: x['month'])
 STORIES = sorted(load('stories.json')['stories'], key=lambda x: x['date'], reverse=True)
 
 
-def story_cards(items, up=''):
+def story_cards(items, up='', h=3):
     return '<div class="cards">' + ''.join(
-        f'<article class="card story"><h4>{E(x["title"])}</h4><p class="meta">{E(x["place"])} · {E(x["date"][:7])}</p>'
+        f'<article class="card story"><h{h}>{E(x["title"])}</h{h}><p class="meta">{E(x["place"])} · {E(x["date"][:7])}</p>'
         f'<p>{E(x["summary"])}</p><p><a href="{E(x["url"])}">Read the full story ({E(x["source_name"])})</a></p></article>' for x in items) + '</div>'
 
 
@@ -505,7 +506,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130c">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130d">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -522,6 +523,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
     target = ROOT / path
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(doc, encoding='utf-8')
+    WRITTEN.add(path)
     if not noindex:
         PAGES.append(path)
 
@@ -608,7 +610,7 @@ def build_home():
 <section aria-labelledby="roots-home-h" class="roots">
 <h2 id="roots-home-h">{icon("tree", "", "ico hico")}Roots: history and genealogy</h2>
 <p>Know where you come from. Trace your family through the records that matter, visit the places, and remember the Black Ohioans who changed this country.</p>
-{accomplishment_cards(ACCOMPLISHMENTS[:3]) if ACCOMPLISHMENTS else ''}
+{accomplishment_cards(ACCOMPLISHMENTS[:3], h=3) if ACCOMPLISHMENTS else ''}
 <p class="cta"><a class="btn" href="roots.html">{icon("tree")}Start tracing your family</a> {'<a class="btn line" href="roots.html#proud-h">' + icon("landmark") + 'Proud Ohio firsts</a>' if ACCOMPLISHMENTS else ''}</p>
 </section>
 
@@ -642,7 +644,7 @@ def group_page(group):
             f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + (f'<section class="roots" aria-labelledby="proud-h"><h2 id="proud-h">{icon("landmark", "", "ico hico")}Proud Ohio firsts and accomplishments</h2>'
                f'<p>Black Ohioans changed the country: in science, the arts, politics, sports, education and the fight for freedom. Remember them, and tell their stories.</p>'
-               + accomplishment_cards(ACCOMPLISHMENTS) + story_cta('', 'Ohio') + '</section>' if group == 'roots' and ACCOMPLISHMENTS else '')
+               + accomplishment_cards(ACCOMPLISHMENTS, h=3) + story_cta('', 'Ohio') + '</section>' if group == 'roots' and ACCOMPLISHMENTS else '')
             + finder('finder-h') + '<div data-list>' + ''.join(need_section(n) for n in needs) + '</div>')
     if group == 'build':
         title, desc = ('Build community: organize, own land, fund the work | Afromaps',
@@ -1289,6 +1291,20 @@ def build_sitemap():
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE["base_url"]}sitemap.xml\n', encoding='utf-8')
 
 
+GENERATED_DIRS = ('b', 'c', 'city', 'states', 'world')
+
+
+def remove_stale():
+    """Delete pages in the generated folders that this build no longer makes,
+    such as a country or business taken out of the data, so they stop being served."""
+    for d in GENERATED_DIRS:
+        for f in sorted((ROOT / d).glob('*.html')):
+            rel = f.relative_to(ROOT).as_posix()
+            if rel not in WRITTEN:
+                f.unlink()
+                print(f'Removed stale page {rel}')
+
+
 def main():
     build_home()
     group_page('build')
@@ -1313,6 +1329,7 @@ def main():
     build_404()
     build_near()
     build_sitemap()
+    remove_stale()
     print(f'Built {len(PAGES) + 1} pages from {count_all()} listings.')
 
 

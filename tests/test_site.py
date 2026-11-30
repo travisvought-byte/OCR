@@ -94,6 +94,12 @@ expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html',
             | {'states.html'} | {f'states/{build.STATES[c]["slug"]}.html' for c in build.STATE_CODES})
 if set(paths) != expected:
     fail(f'sitemap lists {sorted(paths)}, expected {sorted(expected)}')
+# No leftover pages: every page in the generated folders is one the build makes.
+for d in build.GENERATED_DIRS:
+    for f in sorted((ROOT / d).glob('*.html')):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel not in expected:
+            fail(f'{rel}: the build no longer makes this page; delete it')
 for name, p in pages.items():
     if p.lang != 'en':
         fail(f'{name}: <html> needs lang="en"')

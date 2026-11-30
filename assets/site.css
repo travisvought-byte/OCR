@@ -44,7 +44,7 @@ p,li,dd{max-width:70ch}
 .top nav a[aria-current]{color:var(--goldlt);text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--gold)}
 .top a:focus-visible{outline-color:var(--gold)}
 
-main{max-width:1132px;margin:auto;padding:26px 16px 40px}
+main{max-width:1132px;margin:auto;padding:26px 16px 40px;overflow-wrap:break-word}
 .lede{font-size:20px}
 .meta{font-size:15.5px;color:var(--mute)}
 .kicker{font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.06em;font-size:15px;margin:0}
@@ -151,6 +151,7 @@ h3.sub .ico{color:var(--green)}
 .card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:10px;padding:4px 18px 10px;display:flex;flex-direction:column;scroll-margin-top:12px}
 .card:target{border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.25)}
 .card h3,.card h4{margin:.7em 0 .2em}
+.card.story h3,.card.proud h3{font-size:19px}
 .card p{margin:.45em 0}
 .card dl{margin:.3em 0}
 .card dt{font-weight:700;font-size:15px;color:var(--green);margin-top:.5em}
