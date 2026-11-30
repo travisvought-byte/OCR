@@ -1,0 +1,254 @@
+[
+ {
+  "id": "nc-center-for-nonprofits",
+  "name": "North Carolina Center for Nonprofits",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "A statewide membership organization that educates, connects and advocates for nonprofits. It offers a Nonprofit Starter Kit, a legal compliance checklist, a resource library and training.",
+  "who": "People starting or running a nonprofit in North Carolina",
+  "start": "Start with the Nonprofit Starter Kit and the training calendar on the site.",
+  "phone": "919-790-1555",
+  "url": "https://www.ncnonprofits.org/",
+  "source": "https://www.ncnonprofits.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-black-family-land-trust",
+  "name": "Black Family Land Trust",
+  "place": "Raleigh and Durham, North Carolina",
+  "need": "own",
+  "also": [],
+  "what": "A conservation land trust that works to protect the land and assets of African American and other historically underserved landowners. Its WRAP program teaches families about heirs property, estate planning, conservation easements and land-use options.",
+  "who": "African American landowners and families who want to keep their land",
+  "start": "Read about the WRAP program on the Our Work page, then call the office.",
+  "phone": "919-683-5263",
+  "url": "https://www.bflt.org/",
+  "source": "https://www.bflt.org/our-work.html",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-ncat-extension-small-farms",
+  "name": "N.C. A&T Cooperative Extension (Small Farms)",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "work"
+  ],
+  "what": "N.C. A&T's extension program gives small and limited-resource farmers training in farming practices and farm business management, with Small Farms Week and field days. Its Small Farms Resource and Innovation Center lists heirs property solutions among its resources.",
+  "who": "Small and limited-resource farmers and farm families in North Carolina",
+  "start": "Call the Cooperative Extension office or look up Small Farms Week on the site.",
+  "phone": "336-285-4671",
+  "url": "https://www.ncat.edu/caes/cooperative-extension/index.php",
+  "source": "https://www.ncat.edu/caes/cooperative-extension/index.php",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-durham-community-land-trustees",
+  "name": "Durham Community Land Trustees",
+  "place": "Durham, North Carolina",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Develops, manages and advocates for permanently affordable housing for low- to moderate-income households in Durham, including Southside and Hayti, East Durham, the West End and Central Durham. It offers both homes to buy and rentals.",
+  "who": "Durham residents with low to moderate incomes looking to rent or buy",
+  "start": "Sign up for a homebuyer session or the rental waitlist on the site.",
+  "phone": "919-490-0063",
+  "url": "https://www.dclt.org/",
+  "source": "https://www.dclt.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-west-side-community-land-trust",
+  "name": "West Side Community Land Trust",
+  "place": "Charlotte, North Carolina",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A neighbor-governed community land trust that provides permanently affordable housing in West Charlotte (zip codes 28208, 28214, 28216 and 28217). Neighbors can join as members, and it books a community event space called People's Porch.",
+  "who": "West Charlotte residents who want to buy a home or have a say in neighborhood land",
+  "start": "Fill out the CLT 101 homebuyer interest form, or join as a member for $20 a year if you live in the four zip codes.",
+  "phone": "980-384-0748",
+  "url": "https://www.westsideclt.org/",
+  "source": "https://www.westsideclt.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-carolina-small-business-development-fund",
+  "name": "Carolina Small Business Development Fund",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "A statewide nonprofit CDFI that lends to start-up and existing businesses and offers business coaching, free online courses and help in Spanish. Offices are in Raleigh, Charlotte and Asheville.",
+  "who": "Small business owners who need a loan or business help",
+  "start": "Request a business consultation through the site; loans begin there.",
+  "phone": "919-803-1437",
+  "url": "https://carolinasmallbusiness.org/",
+  "source": "https://carolinasmallbusiness.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-hayti-heritage-center",
+  "name": "Hayti Heritage Center",
+  "place": "Durham, North Carolina",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A cultural center in Durham, in a former church that has served the community since 1891, that preserves Black culture, supports local artists and hosts community events, classes and a film festival. It rents its venue and offers free artist membership with subsidized studio space.",
+  "who": "Durham residents, artists and community groups",
+  "start": "Check the season calendar, or ask about venue rental and artist membership.",
+  "phone": "919-683-1709",
+  "url": "https://www.hayti.org/",
+  "source": "https://www.hayti.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-black-alliance",
+  "name": "North Carolina Black Alliance",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "Works on policy and economic solutions for Black communities, covering voting rights, justice, health care, education and economic equity. Programs include the Eva Clayton Fellowship, the NC Black Summit, a Black Legal Network and voter protection.",
+  "who": "Black North Carolinians who want to take part in civic life and leadership",
+  "start": "Look at the programs and events pages, or sign up to volunteer.",
+  "phone": "919-891-9788",
+  "url": "https://www.ncblackalliance.org/",
+  "source": "https://www.ncblackalliance.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-naacp-state-conference",
+  "name": "NAACP North Carolina State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The NAACP's North Carolina State Conference educates, advocates, litigates and empowers communities to improve the lives of Black North Carolinians. It posts action alerts, events and a complaint form.",
+  "who": "North Carolinians who want to join civil rights work or report discrimination",
+  "start": "Use the contact page or action alerts on the site to get involved.",
+  "phone": "984-266-2227",
+  "url": "https://www.ncnaacp.org/",
+  "source": "https://www.ncnaacp.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-african-american-heritage-commission",
+  "name": "North Carolina African American Heritage Commission",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [],
+  "what": "A state commission in the Department of Natural and Cultural Resources that preserves and promotes African American history, arts and culture. It runs the NC Civil Rights Trail, the African American Music Trail, the Green Book Project and North Carolina Freedom Park.",
+  "who": "Anyone looking for Black heritage sites, trails and history in North Carolina",
+  "start": "Browse the Places section for heritage sites, or the Civil Rights Trail marker program.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/",
+  "source": "https://aahc.nc.gov/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-gantt-center",
+  "name": "Harvey B. Gantt Center for African-American Arts + Culture",
+  "place": "Charlotte, North Carolina",
+  "need": "culture",
+  "also": [],
+  "what": "A museum of African American art, music, history and culture in Charlotte. It offers exhibitions, family workshops, a teacher institute and free ArtBreak tours.",
+  "who": "Families, students and visitors in the Charlotte area",
+  "start": "Check the hours and current exhibitions on the site before you visit.",
+  "phone": "704-547-3700",
+  "url": "https://www.ganttcenter.org/",
+  "source": "https://www.ganttcenter.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-international-civil-rights-center-museum",
+  "name": "International Civil Rights Center & Museum",
+  "place": "Greensboro, North Carolina",
+  "need": "culture",
+  "also": [],
+  "what": "A museum on South Elm Street in Greensboro that offers on-site and virtual tours, permanent and special exhibits, lectures and workshops. It also rents its venue.",
+  "who": "Visitors, school groups and anyone learning civil rights history",
+  "start": "Book a tour through the Plan Your Visit page.",
+  "phone": "",
+  "url": "https://www.sitinmovement.org/",
+  "source": "https://www.sitinmovement.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-second-chance-alliance",
+  "name": "NC Second Chance Alliance",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work"
+  ],
+  "what": "A statewide coalition of people with criminal records, their families and service providers that publishes a summary of North Carolina expungement eligibility and a county-by-county guide to reentry councils. It does not give one-on-one legal help.",
+  "who": "North Carolinians with a criminal record and their families",
+  "start": "Read the expungement eligibility summary, then find your county's reentry council in the resources section.",
+  "phone": "",
+  "url": "https://www.ncsecondchance.org/",
+  "source": "https://www.ncsecondchance.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-nc-a-and-t",
+  "name": "North Carolina A&T State University",
+  "place": "Greensboro, North Carolina",
+  "need": "school",
+  "also": [],
+  "what": "An HBCU in Greensboro that describes itself as the largest HBCU for the past decade.",
+  "who": "Students looking at HBCUs in North Carolina",
+  "start": "Visit the admissions pages on the site.",
+  "phone": "336-334-7500",
+  "url": "https://www.ncat.edu/",
+  "source": "https://www.ncat.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-north-carolina-central-university",
+  "name": "North Carolina Central University",
+  "place": "Durham, North Carolina",
+  "need": "school",
+  "also": [],
+  "what": "A public university in Durham that describes itself as the nation's first public liberal arts institution for African American students.",
+  "who": "Students looking at HBCUs in North Carolina",
+  "start": "Visit the admissions pages on the site.",
+  "phone": "919-530-6100",
+  "url": "https://www.nccu.edu/",
+  "source": "https://www.nccu.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-winston-salem-state-university",
+  "name": "Winston-Salem State University",
+  "place": "Winston-Salem, North Carolina",
+  "need": "school",
+  "also": [],
+  "what": "A university in Winston-Salem, ranked on its site among the top 10 HBCUs in the U.S.",
+  "who": "Students looking at HBCUs in North Carolina",
+  "start": "Visit the admissions pages on the site.",
+  "phone": "336-750-2000",
+  "url": "https://www.wssu.edu/",
+  "source": "https://www.wssu.edu/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nc-fayetteville-state-university",
+  "name": "Fayetteville State University",
+  "place": "Fayetteville, North Carolina",
+  "need": "school",
+  "also": [],
+  "what": "An HBCU in Fayetteville.",
+  "who": "Students looking at HBCUs in North Carolina",
+  "start": "Visit the admissions pages on the site.",
+  "phone": "",
+  "url": "https://www.uncfsu.edu/",
+  "source": "https://www.uncfsu.edu/",
+  "checked": "2026-11-29"
+ }
+]

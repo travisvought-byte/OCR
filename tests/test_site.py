@@ -90,7 +90,8 @@ expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html',
             | ({'stories.html'} if build.STORIES else set())
             | {f'city/{key}.html' for key, *_ in build.CITIES}
             | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES}
-            | {f'b/{pg["slug"]}.html' for pg in build.BIZ_PAGES})
+            | {f'b/{pg["slug"]}.html' for pg in build.BIZ_PAGES}
+            | {'states.html'} | {f'states/{build.STATES[c]["slug"]}.html' for c in build.STATE_CODES})
 if set(paths) != expected:
     fail(f'sitemap lists {sorted(paths)}, expected {sorted(expected)}')
 for name, p in pages.items():
@@ -189,15 +190,32 @@ for r in build.WORLD:
         if url not in pages[target].hrefs:
             fail(f'{target} is missing {url}')
 
-# 5. Every listing is on its section page and every Ohio listing is on the Ohio page.
+# 5. Every listing is on its section page (Ohio and national) or its state page, and every Ohio listing is on the Ohio page.
 for area, rows in build.RES.items():
     for r in rows:
-        group = build.NEED[r['need']]['group']
-        page_name = f'{group}.html'
+        if area in ('OH', 'US'):
+            page_name = f'{build.NEED[r["need"]]["group"]}.html'
+        else:
+            page_name = f'states/{build.STATES[area]["slug"]}.html'
         if f'r-{r["id"]}' not in pages[page_name].ids:
             fail(f'{r["id"]} is not on {page_name}')
+        if r.get('from'):
+            if r['from'] not in build.GUIDES:
+                fail(f'{r["id"]}: shared from an unknown guide {r["from"]}')
+            if r.get('from_url') and not r['from_url'].startswith('https://'):
+                fail(f'{r["id"]}: from_url is not https')
         if area == 'OH' and not any(i.endswith('-' + r['id']) for i in pages['ohio.html'].ids):
             fail(f'{r["id"]} is not on ohio.html')
+
+# Every state with listings has a page, linked from the states index and the home page.
+for c in build.STATE_CODES:
+    if c not in build.STATES:
+        fail(f'data/resources/{c.lower()}.json has no entry in data/states.json')
+        continue
+    href = f'states/{build.STATES[c]["slug"]}.html'
+    for target in ('states.html', 'index.html'):
+        if href not in pages[target].hrefs:
+            fail(f'{target} does not link {href}')
 
 # 6. Every section has listings, and the community-building sections come first.
 for n in build.NEEDS:

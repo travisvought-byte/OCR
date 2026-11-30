@@ -1,0 +1,250 @@
+[
+ {
+  "id": "mi-michigan-nonprofit-association",
+  "name": "Michigan Nonprofit Association",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "A statewide membership association for Michigan charitable nonprofits. It offers resources and toolkits, events, a nonprofit job center, low-cost tech services and policy advocacy.",
+  "who": "People starting or running a nonprofit in Michigan",
+  "start": "Browse the free resources and events on the site, then look at membership if your group needs more support.",
+  "phone": "517-492-2400",
+  "url": "https://www.mnaonline.org/",
+  "source": "https://www.mnaonline.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-linc-up",
+  "name": "LINC UP",
+  "place": "Grand Rapids, Michigan",
+  "need": "organize",
+  "also": [
+   "housing",
+   "lead"
+  ],
+  "what": "A Grand Rapids community nonprofit that builds affordable housing and offers workforce support, leadership training, local advocacy and neighborhood events such as Rock the Block.",
+  "who": "Grand Rapids residents",
+  "start": "Call or stop by the office on Madison Ave SE (weekdays 9 to 4) to ask about leadership training, housing or workforce help.",
+  "phone": "616-451-9140",
+  "url": "https://www.lincup.org/",
+  "source": "https://www.lincup.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-detroit-land-bank",
+  "name": "Detroit Land Bank Authority",
+  "place": "Detroit, Michigan",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Detroit's land bank returns vacant and abandoned property to use. Residents can buy the vacant side lot next to their home for $100, a neighborhood lot within 500 feet for $250, or homes through auctions, Own It Now and Rehabbed & Ready.",
+  "who": "Detroit residents who want the lot next door, a nearby lot or a home",
+  "start": "Search the property map on the site, then apply through the Side Lots or Neighborhood Lots program.",
+  "phone": "313-974-6869",
+  "url": "https://buildingdetroit.org/",
+  "source": "https://buildingdetroit.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-genesee-county-land-bank",
+  "name": "Genesee County Land Bank",
+  "place": "Flint, Michigan",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A public land bank in Flint that takes in vacant and abandoned property and puts it back to use. It runs a Lots Available program, Renovate Genesee home renovations, homes for sale and a Clean and Green program.",
+  "who": "Flint and Genesee County residents and groups looking for lots or homes",
+  "start": "Use the property search and the applications page on the site, or call the office on S. Saginaw Street.",
+  "phone": "810-257-3088",
+  "url": "https://www.thelandbank.org/",
+  "source": "https://www.thelandbank.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-ingham-county-land-bank",
+  "name": "Ingham County Land Bank",
+  "place": "Lansing, Michigan",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "The land bank for Lansing and Ingham County sells homes, commercial property and vacant land, rents properties and runs a Garden Program.",
+  "who": "Lansing-area residents and neighborhood groups looking for land, a garden plot or a home",
+  "start": "Look through the vacant land and Garden Program sections of the site, or call the office on Turner Street.",
+  "phone": "517-267-5221",
+  "url": "https://www.inghamlandbank.org/",
+  "source": "https://www.inghamlandbank.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-kalamazoo-county-land-bank",
+  "name": "Kalamazoo County Land Bank",
+  "place": "Kalamazoo, Michigan",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "what": "The Kalamazoo County land bank finds new uses for vacant and underused property. It runs Small Developer Training, a Nonprofit Property Transfer Program and a public property search.",
+  "who": "Kalamazoo residents who want to develop property, and local nonprofits seeking property",
+  "start": "Look at Small Developer Training and the property search on the site. The office is open by appointment.",
+  "phone": "269-762-6191",
+  "url": "https://www.kalamazoolandbank.org/",
+  "source": "https://www.kalamazoolandbank.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-dbcfsn",
+  "name": "Detroit Black Community Food Sovereignty Network",
+  "place": "Detroit, Michigan",
+  "need": "aid",
+  "also": [
+   "own"
+  ],
+  "what": "A Detroit network working for food sovereignty and environmental justice in the Black community. It runs D-Town Farm on West Outer Drive and programs such as Food Warriors and a training center.",
+  "who": "Detroit residents who want to grow food, volunteer or learn",
+  "start": "Volunteer at D-Town Farm on a Saturday or Sunday morning in season (mid-March to late November), or become a member through the site.",
+  "phone": "",
+  "url": "https://www.dbcfsn.org/",
+  "source": "https://www.dbcfsn.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-black-leadership-advisory-council",
+  "name": "Michigan Black Leadership Advisory Council",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [],
+  "what": "A state council in the Department of Labor and Economic Opportunity that identifies barriers facing Black Michiganders in education, community safety, health and business and advises the governor. It also serves as a resource for community groups on state programs and funding.",
+  "who": "Black Michiganders and community groups looking for state programs and funding",
+  "start": "Read the council's recommendations report on the page and sign up for its email updates.",
+  "phone": "",
+  "url": "https://www.michigan.gov/blac",
+  "source": "https://www.michigan.gov/blac",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-urban-league-detroit",
+  "name": "Urban League of Detroit & Southeastern Michigan",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "Detroit's Urban League affiliate, whose mission is to help African Americans and other people of color reach their fullest potential. It offers services, membership and annual community events.",
+  "who": "African Americans and other people of color in Detroit and southeast Michigan",
+  "start": "Look at the Our Services page and register, or join as a member.",
+  "phone": "313-832-4600",
+  "url": "https://www.deturbanleague.org/",
+  "source": "https://www.deturbanleague.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-urban-league-west-michigan",
+  "name": "Urban League of West Michigan",
+  "place": "Grand Rapids, Michigan",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The Grand Rapids Urban League offers job recruitment and referral, housing services for renters and homeowners, education support for families and health programs.",
+  "who": "Black residents and families in Grand Rapids and West Michigan",
+  "start": "Call or visit the office on Eastern Avenue SE, or start with the Employment or Housing page on the site.",
+  "phone": "616-245-2207",
+  "url": "https://grurbanleague.org/",
+  "source": "https://grurbanleague.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-charles-h-wright-museum",
+  "name": "Charles H. Wright Museum of African American History",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Detroit's museum of African American history and culture, with exhibitions, tours, events such as Third Thursdays and a Kwanzaa celebration, and the Camp Africa youth program.",
+  "who": "Anyone, including school and community groups",
+  "start": "Plan a visit or book a group tour on the site, and check the events calendar.",
+  "phone": "313-494-5800",
+  "url": "https://www.thewright.org/",
+  "source": "https://www.thewright.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-graahi",
+  "name": "Grand Rapids African American Health Institute",
+  "place": "Grand Rapids, Michigan",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "Works to end health disparities for African Americans in West Michigan through health education and outreach (CPR training, chronic disease programs, Barbershop Talks), research, and healthcare career pathways. Its site has a provider directory and resources on sickle cell and mental health.",
+  "who": "African American residents of Grand Rapids and West Michigan",
+  "start": "Use the provider directory and resource library on the site, or call weekdays 9 to 5.",
+  "phone": "616-331-5831",
+  "url": "https://www.graahi.org/",
+  "source": "https://www.graahi.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-black-mothers-breastfeeding-association",
+  "name": "Black Mothers' Breastfeeding Association",
+  "place": "Detroit, Michigan",
+  "need": "health",
+  "also": [],
+  "what": "A Detroit-rooted nonprofit that supports Black families with peer-led breastfeeding clubs, a breastfeeding peer counselor program, a community-based doula program and doula training.",
+  "who": "Black expectant and new mothers and their families",
+  "start": "Call or use the site to join a breastfeeding club or ask about the doula program.",
+  "phone": "800-313-6141",
+  "url": "https://www.bmbfa.org/",
+  "source": "https://www.bmbfa.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-fair-housing-center-detroit",
+  "name": "Fair Housing Center of Metropolitan Detroit",
+  "place": "Detroit, Michigan",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "Investigates reports of housing discrimination in the Detroit area, including through testing, and helps people decide whether to file a complaint with HUD or the Michigan Department of Civil Rights or find an attorney.",
+  "who": "People in metro Detroit who think they faced housing discrimination",
+  "start": "Call the office (Monday to Thursday 8:30 to 5, Friday to 4) to report what happened.",
+  "phone": "313-579-3247",
+  "url": "https://www.fairhousingdetroit.org/",
+  "source": "https://www.fairhousingdetroit.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-clean-slate",
+  "name": "Michigan Clean Slate (Michigan State Police)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [],
+  "what": "Under Michigan's Clean Slate law, the State Police automatically set aside many eligible convictions without an application: misdemeanors after 7 years and up to two felonies after 10 years, with exclusions such as assaultive crimes and drunk driving.",
+  "who": "Michigan residents with older convictions",
+  "start": "Use the eligibility page linked from this page to see whether your conviction qualifies for an automatic set-aside.",
+  "phone": "",
+  "url": "https://www.michigan.gov/cleanslate",
+  "source": "https://www.michigan.gov/cleanslate",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "mi-cra-social-equity",
+  "name": "Michigan Cannabis Regulatory Agency Social Equity Program",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "business"
+  ],
+  "what": "A state program to help people from communities hit hardest by marijuana prohibition and enforcement take part in the legal cannabis industry. It includes a Social Equity Grant Program, a Joint Ventures Pathway Program and listing as a social equity business.",
+  "who": "People from eligible Michigan communities who want to start or join a cannabis business",
+  "start": "Check the program criteria and map of eligible communities on the page, then apply online.",
+  "phone": "517-284-8599",
+  "url": "https://www.michigan.gov/cra/sections/social-equity-program",
+  "source": "https://www.michigan.gov/cra/sections/social-equity-program",
+  "checked": "2026-11-29"
+ }
+]

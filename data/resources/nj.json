@@ -1,0 +1,185 @@
+[
+ {
+  "id": "nj-naacp-state-conference",
+  "name": "NAACP New Jersey State Conference",
+  "place": "Statewide",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "Connects Black and brown communities across New Jersey to local NAACP branches, youth councils, ACT-SO and ways to take action.",
+  "who": "New Jerseyans who want to join a local branch or youth council",
+  "start": "Use the contact form on the site to get involved or find your branch.",
+  "phone": "609-310-0211",
+  "url": "https://www.naacpnj.org/",
+  "source": "https://www.naacpnj.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-urban-league-essex",
+  "name": "Urban League of Essex County",
+  "place": "Newark, New Jersey",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Offers early childhood education, employment services, financial coaching, a food pantry, housing counseling, youth coding classes, a seniors jobs program and youth reentry programs.",
+  "who": "Newark and Essex County residents",
+  "start": "Call or pick a service on the site.",
+  "phone": "973-624-9535",
+  "url": "https://www.ulec.org/",
+  "source": "https://www.ulec.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-urban-league-hudson",
+  "name": "Urban League of Hudson County",
+  "place": "Jersey City, New Jersey",
+  "need": "join",
+  "also": [
+   "work"
+  ],
+  "what": "Serves Hudson County since 1972 with child care assistance, senior services and counseling, mentoring for youth, workforce development and job placement, and health insurance enrollment.",
+  "who": "Hudson County families, seniors, youth and job seekers",
+  "start": "Call to check which programs are open, such as child care assistance.",
+  "phone": "201-451-8888",
+  "url": "https://www.ulohc.org/",
+  "source": "https://www.ulohc.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-institute-for-social-justice",
+  "name": "New Jersey Institute for Social Justice",
+  "place": "Newark, New Jersey",
+  "need": "lead",
+  "also": [],
+  "what": "A racial and social justice organization working to build wealth, transform justice and expand democratic power for people of color in New Jersey, including voting access and criminal justice reform.",
+  "who": "New Jerseyans who want to take part in advocacy on economic justice, justice reform and voting",
+  "start": "Read the current campaigns on the site and sign up for updates.",
+  "phone": "973-624-9400",
+  "url": "https://www.njisj.org/",
+  "source": "https://www.njisj.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-center-for-nonprofits",
+  "name": "New Jersey Center for Nonprofits",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [],
+  "what": "The statewide resource for New Jersey nonprofits, offering training and workshops, member discounts, an Ask the Center service, policy advocacy and a guide to forming a nonprofit.",
+  "who": "New Jersey nonprofits and people starting one",
+  "start": "Read the Forming a Nonprofit page or browse upcoming workshops.",
+  "phone": "732-227-0800",
+  "url": "https://www.njnonprofits.org/",
+  "source": "https://www.njnonprofits.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-community-capital",
+  "name": "New Jersey Community Capital",
+  "place": "Statewide (including Newark and Camden)",
+  "need": "fund",
+  "also": [
+   "housing"
+  ],
+  "what": "A community development financial institution that invests in neighborhood revitalization so underserved New Jersey communities thrive, with work in Newark, Camden and Essex County.",
+  "who": "Community groups, developers and neighborhoods in underserved New Jersey communities",
+  "start": "Call or read the lending and program pages on the site.",
+  "phone": "732-640-2061",
+  "url": "https://www.newjerseycommunitycapital.org/",
+  "source": "https://www.newjerseycommunitycapital.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-amistad-commission",
+  "name": "New Jersey Amistad Commission",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A state commission in the Department of Education that helps schools teach the African slave trade, slavery in the United States and the contributions of Africans and African Americans, including a summer institute for teachers.",
+  "who": "Teachers, schools and families who want African American history taught in New Jersey schools",
+  "start": "Check the page for public meetings and the teacher summer institute.",
+  "phone": "609-376-3500",
+  "url": "https://www.nj.gov/education/amistad/",
+  "source": "https://www.nj.gov/education/amistad/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-african-american-chamber",
+  "name": "African American Chamber of Commerce of New Jersey",
+  "place": "Trenton, New Jersey (statewide)",
+  "need": "business",
+  "also": [],
+  "what": "A chamber dedicated to economically empowering African American communities and businesses, with training, a bonding program, a pro bono alliance, networking events and a business catalog.",
+  "who": "Black business owners in New Jersey",
+  "start": "Read about membership and upcoming events on the site.",
+  "phone": "609-571-1620",
+  "url": "https://www.aaccnj.com/",
+  "source": "https://www.aaccnj.com/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-volunteer-lawyers-for-justice",
+  "name": "Volunteer Lawyers for Justice",
+  "place": "Newark, New Jersey",
+  "need": "legal",
+  "also": [],
+  "what": "Provides free civil legal help with volunteer lawyers on certain New Jersey matters for people with low incomes. Its site describes record expungement among the cases it has handled.",
+  "who": "New Jersey residents with low incomes",
+  "start": "Apply through the site or call; Spanish help is available at the same number.",
+  "phone": "973-645-1955",
+  "url": "https://www.vljnj.org/",
+  "source": "https://www.vljnj.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-cannabis-social-equity-expungement",
+  "name": "NJ Cannabis Regulatory Commission: social equity and record expungement",
+  "place": "Statewide",
+  "need": "cannabis",
+  "also": [
+   "legal"
+  ],
+  "what": "New Jersey's cannabis regulator says past marijuana charges or convictions cannot disqualify a license applicant, and that state law requires certain marijuana and hashish arrest and conviction records to be expunged. The New Jersey Courts handle expungement.",
+  "who": "People with past marijuana records and would-be cannabis business owners",
+  "start": "Read the social equity questions page, then the priority applications and impact zone pages before applying.",
+  "phone": "",
+  "url": "https://www.nj.gov/cannabis/",
+  "source": "https://www.nj.gov/cannabis/resources/faqs/social-equity",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-fair-share-housing-center",
+  "name": "Fair Share Housing Center",
+  "place": "Statewide",
+  "need": "housing",
+  "also": [],
+  "what": "Lists affordable rentals and homes for sale across New Jersey and fights housing discrimination through legal, policy and community work.",
+  "who": "New Jersey renters and buyers looking for affordable homes",
+  "start": "Search the affordable housing listings on the site.",
+  "phone": "",
+  "url": "https://www.fairsharehousing.org/",
+  "source": "https://www.fairsharehousing.org/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-isles",
+  "name": "Isles",
+  "place": "Trenton, New Jersey",
+  "need": "housing",
+  "also": [
+   "work"
+  ],
+  "what": "A Trenton community development nonprofit offering first-time homebuyer and foreclosure prevention help, healthy-home repairs, financial coaching, job training, community garden support and affordable office and event space.",
+  "who": "Trenton residents, homeowners, buyers, job seekers and community gardeners",
+  "start": "Call or pick a service on the site.",
+  "phone": "609-341-4700",
+  "url": "https://isles.org/",
+  "source": "https://isles.org/",
+  "checked": "2026-11-29"
+ }
+]

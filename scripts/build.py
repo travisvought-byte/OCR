@@ -25,6 +25,16 @@ GROUPS = NEEDS_FILE['groups']
 NEEDS = NEEDS_FILE['needs']
 NEED = {n['key']: n for n in NEEDS}
 RES = {'OH': load('resources/oh.json'), 'US': load('resources/us.json')}
+# States beyond Ohio, one file each, added one at a time (owner direction, November 29, 2026).
+STATES = load('states.json')
+STATE_GUIDES = load('state-guides.json')
+for _p in sorted((DATA / 'resources').glob('*.json')):
+    if _p.stem not in ('oh', 'us', 'world'):
+        RES[_p.stem.upper()] = load(f'resources/{_p.name}')
+# Listings that apply to everyone, copied from the team's other guides by scripts/import_shared.py.
+for _p in sorted((DATA / 'shared').glob('*.json')):
+    RES.setdefault(_p.stem.upper(), []).extend(load(f'shared/{_p.name}'))
+STATE_CODES = sorted((c for c in RES if c not in ('OH', 'US')), key=lambda c: STATES[c]['name'])
 WORLD = load('resources/world.json')
 NONPROFIT = load('howto/nonprofit.json')
 OHIO_MAP = load('map/ohio.json')
@@ -75,6 +85,34 @@ GUIDES = {
 }
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 OCR = 'https://ohioweed.org/ocr'
+
+
+def area_name(code):
+    if code == 'OH':
+        return 'Ohio'
+    if code == 'US':
+        return 'National'
+    return STATES[code].get('short', STATES[code]['name'])
+
+
+def state_href(code, up=''):
+    return f'{up}ohio.html' if code == 'OH' else f'{up}states/{STATES[code]["slug"]}.html'
+
+
+def state_count(code):
+    return len(RES[code]) if code != 'OH' else len(RES['OH'])
+
+
+def states_label():
+    n = 1 + len(STATE_CODES)  # Ohio plus the others
+    dc = 'DC' in STATE_CODES
+    return f'{n - 1} states and DC' if dc else f'{n} states'
+
+
+def state_chips(up=''):
+    items = [f'<li><a href="{up}ohio.html">Ohio</a></li>'] + [
+        f'<li><a href="{state_href(c, up)}">{E(STATES[c]["name"])}</a></li>' for c in STATE_CODES]
+    return '<ul class="chips">' + ''.join(items) + '</ul>'
 
 
 def guide_link(key, text=None):
@@ -176,8 +214,9 @@ def card(r, up='', level=3):
         return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
                 f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
                 f'<p>{E(kind)} · {E(r["place"].split(",")[0])}</p></article>')
-    area = 'Ohio' if r['area'] == 'OH' else 'National'
-    tags = (f'<span class="tag {"oh" if r["area"] == "OH" else "us"}">{area}</span>'
+    area = area_name(r['area'])
+    tcls = {'OH': 'oh', 'US': 'us'}.get(r['area'], 'st')
+    tags = (f'<span class="tag {tcls}">{E(area)}</span>'
             f'<span class="tag place">{icon("pin", up, "ico tico")}{E(r["place"])}</span>')
     actions = []
     if r['id'] in PAGE_FOR_LISTING:
@@ -191,8 +230,10 @@ def card(r, up='', level=3):
             f'<p>{E(r["what"])}</p>'
             f'<dl><dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
             f'<div class="actions">{"".join(actions)}</div>'
-            f'<p class="checked">Checked {E(r["checked"])} · <a href="{E(r["source"])}" rel="noopener">source</a></p>'
-            '</article>')
+            + (f'<p class="checked">Checked {E(r["checked"])} by <a href="{E(r.get("from_url") or GUIDES[r["from"]][1])}">{E(GUIDES[r["from"]][0])}</a> · <a href="{E(r["source"])}" rel="noopener">source</a></p>'
+               if r.get('from') else
+               f'<p class="checked">Checked {E(r["checked"])} · <a href="{E(r["source"])}" rel="noopener">source</a></p>')
+            + '</article>')
 
 
 def finder(label_id):
@@ -383,7 +424,7 @@ PLEDGE = ('Money raised through Afromaps stays in the community where it was rai
           'Co-founder Travis Vought takes no money from Afromaps.')
 
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('ohio.html', 'Ohio by city'),
-       ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
+       ('states.html', 'States'), ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -403,7 +444,7 @@ def page(path, title, description, body, noindex=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#123f2e">
 {structured_data(path, title, description, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261129">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130">
 <script>window.goatcounter={{path:function(p){{return "/"+location.hostname.replace(/^www\\./,"")+p.replace(/[?#].*$/,"")}},referrer:function(){{try{{var u=new URL(document.referrer);return u.origin+u.pathname}}catch(e){{return ""}}}}}};</script><script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -424,7 +465,7 @@ def page(path, title, description, body, noindex=False):
 
 
 def count_all():
-    return len(RES['OH']) + len(RES['US']) + len(WORLD)
+    return sum(len(rows) for rows in RES.values()) + len(WORLD)
 
 
 # ---------- pages ----------
@@ -459,7 +500,7 @@ def build_home():
 <label for="c">Find your community</label>
 <div class="pick-row"><select id="c" name="c" onchange="if(this.value)location.href=this.value"><option value="">Pick a city, neighborhood or town</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
-<p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span></p>
+<p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span><span><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
@@ -516,6 +557,7 @@ def build_home():
 <p>Every city and neighborhood here has its own page: what is already there, what is missing, and a place for neighbors, nonprofits, churches, businesses and leaders to back each other up. Each one is open for a local host.</p>
 <h3 class="sub">Ohio cities</h3><ul class="chips">{cities}<li><a href="ohio.html#statewide">Statewide</a></li></ul>
 <h3 class="sub">Neighborhoods and towns</h3><ul class="chips">{comms}</ul>
+<h3 class="sub">Beyond Ohio</h3><p>Afromaps is adding states one at a time. Each state page puts community building first, then help.</p>{state_chips()}
 </section>
 
 <section class="panel" aria-labelledby="add-h">
@@ -533,7 +575,8 @@ def group_page(group):
     total = sum(len(records(n['key'])) for n in needs)
     body = (f'<h1>{icon({"build": "organize", "help": "heart", "roots": "tree"}[group], "", "ico h1ico")}{E(g["label"] if group != "roots" else "Roots: history and genealogy")}</h1>'
             f'<p class="lede">{E(g["intro"])}</p>'
-            f'<p class="meta">{total} listings, Ohio first, then national. Also see {others}.</p>'
+            f'<p class="meta">{total} listings, Ohio first, then national. Also see {others}.'
+            + (f' Outside Ohio? <a href="states.html">Pick your state</a>.' if group != 'roots' else '') + '</p>'
             f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + (f'<section class="roots" aria-labelledby="proud-h"><h2 id="proud-h">{icon("landmark", "", "ico hico")}Proud Ohio firsts and accomplishments</h2>'
                f'<p>Black Ohioans changed the country: in science, the arts, politics, sports, education and the fight for freedom. Remember them, and tell their stories.</p>'
@@ -1003,10 +1046,12 @@ def build_about():
 <li>Every listing is read from the organization's own website or a government page, and that page is linked as its source.</li>
 <li>Each one says when it was last checked. Phone numbers appear only when the organization publishes them.</li>
 <li>Descriptions are written in plain words and leave out anything the source doesn't say. No names of individual staff.</li>
+<li>Some state listings come from the team's other free guides, such as Medicaid, job and disability help, veterans' claims and how to clear a cannabis record. Each one names the guide it came from and keeps that guide's source and check date.</li>
 <li>Organizations can ask for a correction or removal at <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>, and we make it.</li>
 </ol>
 <h2>What's here now</h2>
 <ul class="plain">{counts}</ul>
+<p>Beyond Ohio: {sum(len(RES[c]) for c in STATE_CODES)} listings in {len(STATE_CODES)} more states and DC, on the <a href="states.html">state pages</a>.</p>
 <h2>Get listed or highlighted</h2>
 <p>Listings are free. Send a group's name and website to <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>. Registered 501(c)(3) nonprofits doing community work can <a href="{E(SITE['featured_request'])}">ask to be highlighted</a>; we check the IRS record and confirm with the group before anything goes up.</p>
 <h2>Other free guides from the same team</h2>
@@ -1024,6 +1069,7 @@ def build_404():
 <li><a href="/build.html">{icon("organize", "/", "ico gico")}<strong>Build community</strong><span>Organize, own land, fund the work</span></a></li>
 <li><a href="/help.html">{icon("heart", "/", "ico gico")}<strong>Find help</strong><span>Legal, health, housing, school</span></a></li>
 <li><a href="/ohio.html">{icon("city", "/", "ico gico")}<strong>Ohio by city</strong><span>Every Ohio listing</span></a></li>
+<li><a href="/states.html">{icon("map", "/", "ico gico")}<strong>States</strong><span>Listings beyond Ohio, state by state</span></a></li>
 <li><a href="/">{icon("map", "/", "ico gico")}<strong>Home</strong><span>Start over</span></a></li>
 </ul>'''
     page('404.html', 'Page not found | Afromaps', 'This page is not on Afromaps.', body, noindex=True)
@@ -1035,6 +1081,77 @@ def build_404():
         t = t.replace(f'href="{href}"', f'href="/{href}"')
     t = t.replace('href="about.html"', 'href="/about.html"').replace('href="add.html"', 'href="/add.html"').replace('"assets/icons.svg', '"/assets/icons.svg')
     p.write_text(t, encoding='utf-8')
+
+
+def plain_finder(label_id, hint):
+    """Search box with no Ohio/National switch, for pages that hold one place."""
+    return (f'<form class="finder" role="search" data-finder aria-labelledby="{label_id}" onsubmit="return false">'
+            f'<h2 id="{label_id}" class="sr">Search this page</h2>'
+            '<div class="ctl grow"><label for="q">Search this page</label>'
+            f'<input id="q" type="search" autocomplete="off" placeholder="{E(hint)}"></div>'
+            '<input type="hidden" name="area" value="all">'
+            '<p class="count" role="status" aria-live="polite" data-count></p></form>')
+
+
+def build_state(code):
+    up = '../'
+    st = STATES[code]
+    name, short = st['name'], st.get('short', st['name'])
+    rows = [dict(r, area=code) for r in RES[code]]
+    own = [r for r in rows if not r.get('from')]
+    shared = [r for r in rows if r.get('from')]
+    jump, sections = '', ''
+    for g in GROUPS:
+        needs = [n for n in NEEDS if n['group'] == g['key']]
+        inner = ''
+        for n in needs:
+            part = sorted([r for r in rows if r['need'] == n['key']], key=lambda r: (bool(r.get('from')), r['name'].lower()))
+            if not part:
+                continue
+            jump += f'<li><a href="#{n["key"]}">{icon(n["icon"], up)}{E(n["label"])} <span class="count">({len(part)})</span></a></li>'
+            inner += (f'<section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h3 class="sub" id="h-{n["key"]}">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3>'
+                      '<div class="cards">' + ''.join(card(r, up, 4) for r in part) + '</div></section>')
+        if inner:
+            gl = {'build': 'Build community', 'help': 'Find help', 'roots': 'Roots: history and genealogy'}[g['key']]
+            gi = {'build': 'organize', 'help': 'heart', 'roots': 'tree'}[g['key']]
+            sections += (f'<section class="need" id="g-{g["key"]}" aria-labelledby="gh-{g["key"]}">'
+                         f'<h2 id="gh-{g["key"]}">{icon(gi, up, "ico hico")}{E(gl)} in {E(short)}</h2>{inner}</section>')
+    links = STATE_GUIDES.get(code, {})
+    more = ''.join(f'<li><a href="{E(u)}">{E(GUIDES[k][0])}: {E(name)}</a> ({E(GUIDES[k][2])})</li>' for k, u in links.items() if k in GUIDES)
+    body = (f'<h1>{icon("map", up, "ico h1ico")}{E(name)}</h1>'
+            f'<p class="lede">Community building first, then help, for Black communities in {E(name)}: groups to join, land and money for the work, and help for families. '
+            'Every listing is checked against its own website or a government page.</p>'
+            f'<p class="meta">{len(own)} Afromaps listings' + (f' and {len(shared)} from our other free guides' if shared else '')
+            + f'. Afromaps started in Ohio and is adding states one at a time. See <a href="{up}states.html">all states</a> or <a href="{up}ohio.html">Ohio by city</a>.</p>'
+            f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
+            + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
+            + '<div data-list>' + sections + '</div>'
+            + (f'<section class="panel" aria-labelledby="more-h"><h2 id="more-h">{icon("share", up, "ico hico")}More for {E(short)} from our other free guides</h2><ul class="plain">{more}</ul></section>' if more else '')
+            + f'<section class="panel" aria-labelledby="nat-h"><h2 id="nat-h">{icon("community", up, "ico hico")}National groups</h2>'
+            f'<p>National organizations serve {E(short)} too: see <a href="{up}build.html">Build community</a> and <a href="{up}help.html">Find help</a>.</p></section>'
+            f'<section class="panel" aria-labelledby="add-h"><h2 id="add-h">{icon("mail", up, "ico hico")}Know a group in {E(short)} that belongs here?</h2>'
+            f'<p><a href="{up}add.html">Send it to us</a> or email <a href="{mail(f"New listing in {name}", "Group name, website, and what it does:")}">{E(SITE["email"])}</a>. Listings are free.</p></section>')
+    page(f'states/{st["slug"]}.html', f'Black community groups and help in {name} | Afromaps',
+         f'Community building and help for Black communities in {name}: {len(rows)} checked listings, from groups to join and land trusts to legal aid, health and school.', body)
+
+
+def build_states():
+    items = (f'<li><a href="ohio.html">{icon("city", "", "ico gico")}<strong>Ohio</strong><span>Our home state, city by city, with neighborhood pages</span>'
+             f'<span class="n">{len(RES["OH"])} listings</span></a></li>')
+    for c in STATE_CODES:
+        own = sum(1 for r in RES[c] if not r.get('from'))
+        items += (f'<li><a href="{state_href(c)}">{icon("map", "", "ico gico")}<strong>{E(STATES[c]["name"])}</strong>'
+                  f'<span>{own} Afromaps listings, plus help from our other guides</span><span class="n">{len(RES[c])} listings</span></a></li>')
+    rest = [s['name'] for k, s in STATES.items() if k not in STATE_CODES and k != 'OH']
+    body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
+            f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>'
+            f'<ul class="grid build">{items}</ul>'
+            f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
+            f'<p>Not here yet: {E(", ".join(rest))}. National groups serve every state: see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>. '
+            f'For veterans, disability help and moms in every state, see the {guide_link("vets")}, {guide_link("mob")} and {guide_link("ymt")}.</p>'
+            f'<p>Want your state next? <a href="{mail("Add my state to Afromaps", "Which state, and groups we should list:")}">Tell us</a>.</p></section>')
+    page('states.html', 'Afromaps by state: Black community groups and help | Afromaps',
+         f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body)
 
 
 def build_sitemap():
@@ -1052,6 +1169,9 @@ def main():
     if STORIES:
         build_stories()
     build_ohio()
+    build_states()
+    for code in STATE_CODES:
+        build_state(code)
     build_world()
     build_communities()
     build_nonprofit()
