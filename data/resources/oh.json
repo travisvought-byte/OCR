@@ -11831,5 +11831,244 @@
   "url": "https://www.oakhillcollaborative.org/",
   "source": "https://www.oakhillcollaborative.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-lancaster-juneteenth",
+  "name": "Lancaster Juneteenth Celebration",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly Juneteenth celebration at the Downtown Gazebo in Lancaster with speakers, food and music, presented by the Black Interest Group of Lancaster, Destination Downtown Lancaster, the Fairfield County Heritage Association and the DEIB Committee of the Lancaster Fairfield County Chamber of Commerce.",
+  "who": "Anyone in Lancaster and Fairfield County",
+  "start": "Check the Destination Downtown Lancaster events calendar; the next listed celebration is Saturday, June 19, 2027, 11 a.m. to 1 p.m.",
+  "phone": "",
+  "url": "https://www.destinationdowntownlancaster.com/events",
+  "source": "https://www.destinationdowntownlancaster.com/events",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-scipio-smith-statue",
+  "name": "Scipio Smith Statue and Scipio Smith Day",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "culture",
+  "also": [],
+  "what": "A life-size bronze statue downtown, next to the Ohio Glass Museum, honoring Scipio Smith, a formerly enslaved man who opened a church with a school in 1825 and became Lancaster's first Black businessman in 1827. The Fairfield County Heritage Association dedicated it on May 29, 2025, and the City of Lancaster marks Scipio Smith Day every May 29.",
+  "who": "Anyone learning Lancaster's Black history",
+  "start": "Visit the statue between the Ohio Glass Museum and The Columbian downtown, and read his story on the Heritage Association's page.",
+  "phone": "",
+  "url": "https://www.fairfieldheritage.com/Scipio-Smith.html",
+  "source": "https://www.fairfieldheritage.com/Scipio-Smith.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-community-action",
+  "name": "Lancaster-Fairfield Community Action Agency",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Runs social services, energy programs, housing programs, Head Start and Early Head Start, and a recycling center from its office at 1743 East Main Street in Lancaster.",
+  "who": "Fairfield County residents with low incomes and families with young children",
+  "start": "Call or visit Monday to Friday, 8 a.m. to 4 p.m.; Head Start and Early Head Start applications are on the site.",
+  "phone": "740-653-4146",
+  "url": "https://www.faircaa.org/home",
+  "source": "https://www.faircaa.org/home",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-legal-help-center",
+  "name": "Fairfield County Legal Help Center (Clerk of Courts with Legal Aid of Southeast and Central Ohio)",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "legal",
+  "also": [
+   "cannabis",
+   "housing"
+  ],
+  "what": "Free, confidential help for self-represented Fairfield County residents at the Hall of Justice: limited legal advice, help with paperwork and preparing for court, notary services, and help with family law, garnishments, foreclosures, protection orders, and expungement and sealing of records.",
+  "who": "Fairfield County residents handling a civil matter or record sealing without a lawyer",
+  "start": "Call for an appointment or walk in Monday, Tuesday, Thursday or Friday, 9 a.m. to noon or 12:30 to 3 p.m., at 224 E. Main Street, Lancaster.",
+  "phone": "740-652-7070",
+  "url": "https://www.fairfieldcountyclerk.com/Legal-Help-Center.html",
+  "source": "https://www.fairfieldcountyclerk.com/Legal-Help-Center.html",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-community-health-center",
+  "name": "Fairfield Community Health Center",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "health",
+  "also": [],
+  "what": "Offers primary, pediatric, women's and behavioral health care, a pharmacy, lab services, a mobile clinic and a walk-in clinic with no appointment needed. It has an income-based sliding fee for patients with little or no insurance and accepts all insurance, including Medicaid and Medicare.",
+  "who": "Fairfield County residents, including people with little or no insurance",
+  "start": "Walk in Monday to Thursday 6 to 8 p.m. or Saturday 9 a.m. to 1 p.m. at 220 East Walnut St., Lancaster, or call to ask about the sliding fee.",
+  "phone": "740-277-6043",
+  "url": "https://www.fchc.org/walk-in-clinic",
+  "source": "https://www.fchc.org/walk-in-clinic",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-ogs-library",
+  "name": "Fairfield County Chapter of the Ohio Genealogical Society Library",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "roots",
+  "also": [],
+  "what": "A genealogy library at 503 Lenwood Drive with WPA grave registration cards and cemetery maps, obituaries, surname files, family histories, Fairfield County court records before 1930, county death certificates from 1908, and patron computers with Ancestry Library Edition, Fold3 and Newspapers.com.",
+  "who": "Anyone tracing family roots in Fairfield County",
+  "start": "Stop in Monday, Tuesday, Wednesday or Friday, 10 a.m. to 4 p.m., or call to set up another time.",
+  "phone": "740-653-2573",
+  "url": "https://www.fairfieldgenealogy.org/fairfield-county-chapter-ogs-library/",
+  "source": "https://www.fairfieldgenealogy.org/fairfield-county-chapter-ogs-library/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-fairfield-county-pickerington-library-meeting-rooms",
+  "name": "Pickerington Public Library meeting rooms",
+  "place": "Pickerington, Ohio (Fairfield County)",
+  "need": "gather",
+  "also": [],
+  "what": "Meeting and conference rooms at the Pickerington Main Library (201 Opportunity Way) and Sycamore Plaza Library (7861 Refugee Road) for civic, cultural, educational, nonprofit and other meetings, free with a Pickerington Public Library card. Some rooms may be unavailable during a heating and cooling upgrade at the Main Library.",
+  "who": "Community groups, nonprofits and residents in the Pickerington area",
+  "start": "Read the meeting room policy and book a room through the library's online reservation system.",
+  "phone": "614-837-4104",
+  "url": "https://pickeringtonlibrary.org/services/meeting-room-reservations/",
+  "source": "https://pickeringtonlibrary.org/services/meeting-room-reservations/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-naacp",
+  "name": "NAACP Sandusky Branch (Unit 3199)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "The Sandusky branch of the NAACP, working on voting, education and career readiness, race and justice, advocacy, an inclusive economy, know-your-rights, environmental justice and health, and inviting members to its events.",
+  "who": "Sandusky and Erie County residents who want to take part in civil rights work",
+  "start": "Read about the branch's work on its site and ask about membership; its mailing address is P.O. Box 926, Sandusky, OH 44870.",
+  "phone": "",
+  "url": "https://www.naacpsandusky.org/",
+  "source": "https://www.naacpsandusky.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-juneteenth-freedom-celebration",
+  "name": "Sandusky Juneteenth Freedom Celebration",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free City of Sandusky celebration on June 19 at the Jackson Street Pier, with music, a drumming presentation, a Black History exhibit walk presented by the Sandusky Library, local vendors and food trucks, community resource tables staffed by health and social service groups, evening speakers and fireworks.",
+  "who": "Anyone in Sandusky and Erie County",
+  "start": "Watch the city's news page in spring for the next schedule; the 2026 festival ran 1 to 8 p.m. with fireworks at 9:30 p.m.",
+  "phone": "419-627-5844",
+  "url": "https://www.cityofsandusky.com/news_detail_T12_R185.php",
+  "source": "https://www.cityofsandusky.com/news_detail_T12_R185.php",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-underground-railroad-sites",
+  "name": "Sandusky Underground Railroad sites (Lake Erie Shores & Islands guide)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "culture",
+  "also": [],
+  "what": "The county visitors bureau's guide to Sandusky's Underground Railroad sites, including Second Baptist Church (founded in 1849 by formerly enslaved and freeborn Black residents and an active station that hid, fed and clothed freedom seekers), the Path to Freedom sculpture in Facer Park, the Follett House, the Rush R. Sloane House, and the Jackson Street Pier on Sandusky Bay.",
+  "who": "Residents, students and visitors learning Sandusky's Underground Railroad history",
+  "start": "Use the guide to plan a self-guided drive, or take the Port to Freedom guided tour that leaves from the Jackson Street Pier.",
+  "phone": "",
+  "url": "https://www.shoresandislands.com/blog/post/journey-to-freedom-exploring-sanduskys-underground-railroad-sites-during-black-history-month/",
+  "source": "https://www.shoresandislands.com/blog/post/journey-to-freedom-exploring-sanduskys-underground-railroad-sites-during-black-history-month/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-maritime-museum",
+  "name": "Maritime Museum of Sandusky",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "culture",
+  "also": [],
+  "what": "A museum of the Sandusky Bay area's maritime history where visitors can learn about Sandusky's role in the Underground Railroad, along with passenger boats, commercial fishing, ice harvesting, boat-building and shipwrecks.",
+  "who": "Families, students and visitors",
+  "start": "Check the museum's site for hours, admission and its programs and events calendar.",
+  "phone": "",
+  "url": "https://www.sanduskymaritime.org/",
+  "source": "https://www.sanduskymaritime.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-library-archives-research-center",
+  "name": "Sandusky Library Archives Research Center",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "roots",
+  "also": [],
+  "what": "Holds photographs, maps, letters, newspapers, historical documents and rare books on the history of Sandusky and Erie County, with reference librarians to help researchers. Obituary copies can be requested in writing for $3 each.",
+  "who": "Anyone tracing family or local history in Sandusky and Erie County",
+  "start": "Visit the library's lower level at 114 W. Adams St. (Monday to Thursday 9 a.m. to 8 p.m., Friday and Saturday 9 a.m. to 5 p.m.) or call and ask for reference.",
+  "phone": "419-625-3834",
+  "url": "https://www.sanduskylib.org/using-the-library/archives-research-center/",
+  "source": "https://www.sanduskylib.org/using-the-library/archives-research-center/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-erie-county-land-bank",
+  "name": "Erie County Land Bank (Erie County Land Reutilization Corporation)",
+  "place": "Erie County, Ohio",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "A community improvement corporation that acquires vacant property in Erie County, works to reduce blight and returns properties to productive use, including transfers to private owners. It also runs demolition and site revitalization projects.",
+  "who": "Erie County residents and groups dealing with vacant or blighted property",
+  "start": "Read the land bank's page and its forms, and call with questions about a property.",
+  "phone": "419-627-7704",
+  "url": "https://www.eriecounty.oh.gov/ErieCountyLandReutilizationCorporation.aspx",
+  "source": "https://www.eriecounty.oh.gov/ErieCountyLandReutilizationCorporation.aspx",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-legal-aid-western-ohio",
+  "name": "Legal Aid of Western Ohio (Sandusky office)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for people who meet income guidelines. Erie County is in its service area and it has a Sandusky office; its self-help center covers housing, families, public benefits, employment, money problems, veterans and more.",
+  "who": "Erie County residents with low incomes who have a civil legal problem",
+  "start": "Apply online any time, call Monday to Friday 9 a.m. to 2 p.m., or walk in at any LAWO office Monday to Friday 9 a.m. to 4:30 p.m.",
+  "phone": "888-534-1432",
+  "url": "https://www.legalaidline.org/apply-for-legal-help/",
+  "source": "https://www.legalaidline.org/apply-for-legal-help/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-community-action-cacehr",
+  "name": "Community Action Commission of Erie, Huron & Richland Counties (CACEHR)",
+  "place": "Erie County, Ohio",
+  "need": "aid",
+  "also": [],
+  "what": "Runs the Home Energy Assistance Program, the Percentage of Income Payment Plan, Winter and Summer Crisis programs, utility fuel funds, Head Start and Early Head Start, and social service programs to help people in need become self-sufficient.",
+  "who": "Erie County households with low incomes and families with young children",
+  "start": "Call the agency to set an appointment for energy help, or apply for Head Start online.",
+  "phone": "419-626-4320",
+  "url": "https://cacehr.org/",
+  "source": "https://cacehr.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-sandusky-erie-county-community-health-center",
+  "name": "Erie County Community Health Center (Erie County Health Department)",
+  "place": "Erie County, Ohio",
+  "need": "health",
+  "also": [],
+  "what": "A health department community health center with an income-based sliding fee discount and payment plans for people without insurance or with limited insurance. It accepts Medicaid and most Medicaid plans and helps people apply for Medicaid; it is not a free clinic.",
+  "who": "Erie County residents with little or no insurance",
+  "start": "Call to schedule an appointment and ask which income documents to bring for the sliding fee.",
+  "phone": "567-867-5174",
+  "url": "https://eriecohealthohio.com/health-center/erie-county-community-health-center-faqs/",
+  "source": "https://eriecohealthohio.com/health-center/erie-county-community-health-center-faqs/",
+  "checked": "2026-11-30"
  }
 ]

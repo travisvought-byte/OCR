@@ -109,5 +109,37 @@
   "url": "https://www.nexuscp.org/open-road-fund/",
   "source": "https://www.nexuscp.org/open-road-fund/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-black-chamber-of-commerce",
+  "name": "South Dakota Black Chamber of Commerce (SDBCC)",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "Part of the South Dakota Business & Cooperative Chamber, it works to advance Black entrepreneurship in South Dakota through advocacy, business and financial education, capital readiness and business connections, and it holds networking events in Sioux Falls.",
+  "who": "Black entrepreneurs and Black-owned businesses in South Dakota",
+  "start": "Join SDBCC through the membership page or reach out through the Connect with the Black Chamber link, then check the events page.",
+  "phone": "605-622-0335",
+  "url": "https://www.sdbcc.org/black-chamber",
+  "source": "https://www.sdbcc.org/black-chamber",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-rapid-city-juneteenth",
+  "name": "Rapid City Juneteenth Celebration (Black Hills Community Theatre)",
+  "place": "Rapid City, South Dakota",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free annual Juneteenth celebration, in its fourth year in 2026, at the Performing Arts Center of Rapid City with fellowship, educational displays on the holiday and local Black history, a community quilt and a theater performance.",
+  "who": "Anyone in the Rapid City and Black Hills area",
+  "start": "Check the Black Hills Community Theatre's Juneteenth page in spring for this year's date and program.",
+  "phone": "",
+  "url": "https://www.bhct.org/juneteenth-2026.html",
+  "source": "https://www.bhct.org/juneteenth-2026.html",
+  "checked": "2026-11-30"
  }
 ]

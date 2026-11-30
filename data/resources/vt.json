@@ -106,5 +106,87 @@
   "url": "https://www.vtcourts.gov/criminal/expungement",
   "source": "https://www.vtcourts.gov/criminal/expungement",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-root-social-justice-center",
+  "name": "The Root Social Justice Center",
+  "place": "Brattleboro, Vermont",
+  "need": "gather",
+  "also": [
+   "aid",
+   "fund"
+  ],
+  "what": "A racial justice organization in Brattleboro that centers Blackness and offers a community space, Youth 4 Change, the Black Prosperity Initiative, a mutual aid support network and a Black Youth Scholarship Fund for Black youth in Windham County.",
+  "who": "Black, Indigenous and people of color in southern Vermont, and community groups needing meeting space",
+  "start": "Check the calendar on the site, or call about the community space at 28 Williams Street.",
+  "phone": "802-451-0509",
+  "url": "https://www.therootsjc.org/",
+  "source": "https://www.therootsjc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-rutland-area-naacp",
+  "name": "Rutland Area Branch NAACP",
+  "place": "Rutland, Vermont",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "An NAACP branch serving Bennington, Rutland and Addison counties that gives education, advocacy and support on racial justice and discrimination. It takes discrimination complaints, hosts a Freedom Fund Brunch and the Rooted Together leadership convening, and keeps an events calendar.",
+  "who": "People in Bennington, Rutland and Addison counties",
+  "start": "Become a member on the site, or use its File a Complaint page.",
+  "phone": "",
+  "url": "https://naacprutland.org/",
+  "source": "https://naacprutland.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-susu-community-farm",
+  "name": "SUSU commUNITY Farm",
+  "place": "Newfane, Vermont",
+  "need": "gather",
+  "also": [
+   "health",
+   "own"
+  ],
+  "what": "A 37-acre Afro-Indigenous farm and sanctuary, described as a living Black archive, that offers healing retreats on paid and sliding-scale terms, workshops, ceremonies, youth workshops and a retreat house called Homeplace.",
+  "who": "Black, Indigenous and people of color, and BIPOC-led groups looking for retreats and gatherings",
+  "start": "Read about retreats and workshops on the site, or call the farm.",
+  "phone": "802-221-3002",
+  "url": "https://susucommunityfarm.org/",
+  "source": "https://susu-communityfarm.squarespace.com/whatwedo",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-racial-justice-alliance",
+  "name": "Vermont Racial Justice Alliance",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "An organization working to dismantle systemic racism through organizing, learning and advocacy, with a mission centered on American Descendants of Slavery. Its programs cover wellness, cultural empowerment, education, policy and racially disaggregated data, and its 2026 Shield Vermont campaign seeks state civil rights protections.",
+  "who": "Black Vermonters and other people of color, and allies who want to take part in advocacy",
+  "start": "Sign up for the newsletter or check the events calendar on the site.",
+  "phone": "",
+  "url": "https://vtracialjusticealliance.org/",
+  "source": "https://vtracialjusticealliance.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "vt-juneteenth-burlington",
+  "name": "Juneteenth Burlington (City of Burlington Office of Racial Equity, Inclusion & Belonging)",
+  "place": "Burlington, Vermont",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Burlington's Juneteenth celebration in City Hall Park and on the Church Street Marketplace, produced by the city's Office of Racial Equity, Inclusion & Belonging. The 2026 celebration ran June 20 under the theme Freedom.",
+  "who": "Anyone in the Burlington area",
+  "start": "Check the page in spring for the schedule, food and volunteer sign-ups.",
+  "phone": "",
+  "url": "https://www.btvreib.com/juneteenth",
+  "source": "https://www.btvreib.com/juneteenth",
+  "checked": "2026-11-30"
  }
 ]

@@ -92,5 +92,37 @@
   "url": "https://www.idaholegalaid.org/",
   "source": "https://www.idaholegalaid.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "id-brown-like-me",
+  "name": "Brown Like Me",
+  "place": "Boise, Idaho (Treasure Valley)",
+  "need": "join",
+  "also": [
+   "culture"
+  ],
+  "what": "A place of belonging for Black youth in the Treasure Valley, with monthly club meetings and other events that build self-esteem, share Black culture and connect youth with Black mentors and peers. It also hosts a forum for parents of Black youth and helps adoptive parents keep ties to their child's culture.",
+  "who": "Black youth in the Boise area and their parents, including adoptive parents",
+  "start": "Look at Clubs for Youth or Get Involved on the site, or use the Contact Us page.",
+  "phone": "",
+  "url": "https://brownlikeme.org/",
+  "source": "https://brownlikeme.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "id-idaho-falls-juneteenth",
+  "name": "Greater Idaho Falls Juneteenth Community Music Festival",
+  "place": "Idaho Falls, Idaho",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free Juneteenth music festival run by the Greater Idaho Falls Juneteenth Organizing Committee with the Eastern Idaho Jazz Society and backed by the City of Idaho Falls. The 2025 festival had live music and community information booths at the Riverwalk Bandstand and a readers theater on Juneteenth history at the Colonial Theater.",
+  "who": "Idaho Falls area residents and families",
+  "start": "Watch the City of Idaho Falls news page in late spring for the June dates.",
+  "phone": "",
+  "url": "https://www.idahofallsidaho.gov/CivicAlerts.asp?AID=2815",
+  "source": "https://www.idahofallsidaho.gov/CivicAlerts.asp?AID=2815",
+  "checked": "2026-11-30"
  }
 ]

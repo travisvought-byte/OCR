@@ -112,5 +112,102 @@
   "url": "https://www.nhla.org/",
   "source": "https://www.nhla.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-seacoast-naacp",
+  "name": "Seacoast NH NAACP",
+  "place": "Portsmouth, New Hampshire",
+  "need": "join",
+  "also": [
+   "school",
+   "lead"
+  ],
+  "what": "An NAACP branch for the New Hampshire seacoast that works for equal rights and against racial discrimination. It takes discrimination complaints with a complaint form, offers a scholarship for local students, and posts local events and Know Your Rights resources.",
+  "who": "People on the New Hampshire seacoast, including students seeking scholarships",
+  "start": "Join or renew membership on the site, or use the complaint form to report discrimination.",
+  "phone": "603-436-6099",
+  "url": "https://www.seacoastnaacp.com/",
+  "source": "https://seacoastnaacp.squarespace.com/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-seacoast-african-american-cultural-center",
+  "name": "Seacoast African American Cultural Center",
+  "place": "Portsmouth, New Hampshire",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A volunteer-run cultural center, now without its own building, that presents exhibits, concerts, educational programs, theater, a book club and continuing education for teachers. For its 25th year it opened exhibits in 2025 at the Portsmouth Historical Society and the Rowland Gallery at Strawbery Banke Museum.",
+  "who": "Seacoast residents, students and teachers",
+  "start": "Check the upcoming events and exhibits pages on the site, or sign up to volunteer.",
+  "phone": "",
+  "url": "https://www.saaccnh.org/",
+  "source": "https://www.saaccnh.org/current-exhibits",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-portsmouth-african-burying-ground",
+  "name": "Portsmouth African Burying Ground Memorial Park",
+  "place": "Portsmouth, New Hampshire",
+  "need": "culture",
+  "also": [],
+  "what": "A city memorial built over an 18th-century African burying ground, with a burial vault holding the remains of 13 people authenticated through DNA testing. A permanent trust supports education and interpretation at the site.",
+  "who": "Anyone visiting downtown Portsmouth",
+  "start": "Visit the memorial on Chestnut Street between Court and State streets.",
+  "phone": "",
+  "url": "https://www.portsmouthnh.gov/node/237433",
+  "source": "https://www.portsmouthnh.gov/node/237433",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-oris-refugee-immigrant-success",
+  "name": "Organization for Refugee and Immigrant Success (ORIS)",
+  "place": "Manchester and Concord, New Hampshire",
+  "need": "aid",
+  "also": [
+   "business",
+   "work"
+  ],
+  "what": "Formed in 2005 by Somali Bantu refugees as the Somali Bantu Community Association, ORIS now offers case management, youth programs, farmer training, refugee resettlement and the Fresh Start Food Hub. It merged with Concord's New American Africans in 2019 and works with people from the Democratic Republic of the Congo, Somalia, Burundi and other countries.",
+  "who": "Refugee and immigrant families in New Hampshire, including new American farmers",
+  "start": "Call the Manchester office at 434 Lake Ave or read the program pages on the site.",
+  "phone": "603-265-8036",
+  "url": "https://refugeesuccess.org/",
+  "source": "https://www.refugeesuccess.org/about-us/our-mission-history/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-business-alliance-people-of-color",
+  "name": "Business Alliance for People of Color (BAPOC)",
+  "place": "Portsmouth, New Hampshire",
+  "need": "business",
+  "also": [
+   "shop",
+   "join"
+  ],
+  "what": "A New Hampshire nonprofit that advocates for, supports and promotes businesses owned by people of color, with mentoring, financial education, small business resources, networking, membership meetings, an annual conference and a searchable member directory.",
+  "who": "Owners of businesses run by people of color in New Hampshire, and shoppers looking for them",
+  "start": "Search the member directory on the site, or join as a paid member to be listed.",
+  "phone": "603-263-4762",
+  "url": "https://bapoc.org/",
+  "source": "https://bapoc.org/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "nh-panther-black-excellence-fund",
+  "name": "NH PANTHER Black Excellence Fund",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "lead"
+  ],
+  "what": "The Plymouth Area Network To Help End Racism gives unrestricted $5,000 community grants to young (under 35) Black and BIPOC people who live or attend school in New Hampshire. A jury of past winners picks the grantees, and 2025 awardees were announced on the page.",
+  "who": "Black and BIPOC people under 35 who live or go to school in New Hampshire",
+  "start": "Watch the page for the next nomination window; you can nominate yourself or, with consent, someone else.",
+  "phone": "",
+  "url": "https://nhpanther.org/ourproject",
+  "source": "https://nhpanther.org/ourproject",
+  "checked": "2026-11-30"
  }
 ]
