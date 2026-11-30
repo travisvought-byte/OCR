@@ -606,8 +606,15 @@ def cards_by_need(rows, up):
     for n in NEEDS:
         part = [r for r in rows if r['need'] == n['key']]
         if part:
-            out += (f'<h3 class="sub">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3><div class="cards">'
-                    + ''.join(card(r, up, 4) for r in part) + '</div>')
+            out += (f'<section><h3 class="sub">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3><div class="cards">'
+                    + ''.join(card(r, up, 4) for r in part) + '</div></section>')
+    if len(rows) > 12:
+        search = (finder('find-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
+                  .replace('<label><input type="radio" name="area" value="OH"> Ohio</label>', '')
+                  .replace('<fieldset class="ctl"><legend>Show</legend><label><input type="radio" name="area" value="all" checked> All</label></fieldset>',
+                           '<input type="hidden" name="area" value="all">')
+                  .replace('Try: land bank, Toledo, scholarship', 'Try: food pantry, barber, bakery, church'))
+        return search + '<div data-list>' + out + '</div>'
     return out
 
 
