@@ -781,5 +781,101 @@
   "url": "https://www.ncbwfortworth.org/",
   "source": "https://www.ncbwfortworth.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-african-american-lawyers-section",
+  "name": "African American Lawyers Section, State Bar of Texas",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "The State Bar of Texas section for African American lawyers, on the NBA affiliate list. It holds a yearly summit with CLE and awards, mentors law students, lists scholarships, and runs pipeline programs such as Law Week.",
+  "who": "Black lawyers and law students in Texas",
+  "start": "Join on the membership page of its website.",
+  "phone": "",
+  "url": "https://www.aalstx.org/",
+  "source": "https://www.aalstx.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-jl-turner-legal-association",
+  "name": "J.L. Turner Legal Association",
+  "place": "Dallas, Texas",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "The African American bar association in Dallas and the city's NBA affiliate. It gives law student scholarships, including a Pipeline to Practice scholarship, pairs students with mentors, and does pro bono and community outreach.",
+  "who": "Black lawyers, judges and law students in Dallas",
+  "start": "Join through the Join Us page on its website.",
+  "phone": "",
+  "url": "https://www.jltla.org/",
+  "source": "https://www.jltla.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-oak-cliff-christian-fcu",
+  "name": "Oak Cliff Christian Federal Credit Union",
+  "place": "Dallas, Texas",
+  "need": "fund",
+  "also": [],
+  "what": "A church-based credit union tied to Oak Cliff Bible Fellowship; the NCUA lists it as a minority depository institution for Black Americans. It offers savings, new and used auto loans, personal and share-secured loans, and online and mobile banking.",
+  "who": "Members, employees, students and family members of Oak Cliff Bible Fellowship and its affiliated ministries.",
+  "start": "Submit the online membership application, or visit 1130 W. Camp Wisdom Road in Dallas (214-672-9180).",
+  "phone": "214-672-9180",
+  "url": "https://occfcu.org/",
+  "source": "https://www.occfcu.org/about-us/membership",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-light-commerce-cu",
+  "name": "Light Commerce Credit Union",
+  "place": "Houston, Texas",
+  "need": "fund",
+  "also": [],
+  "what": "A faith-based credit union opened in 2004 as a ministry of New Light Church; the NCUA lists it as a minority depository institution for Black Americans. It offers membership savings, checking, loans, a Visa credit card, prize-linked Save to Win savings and free credit counseling.",
+  "who": "New Light Church members, A.I.M. pastors, residents and staff of Faith Village Apartments, and relatives and friends of members.",
+  "start": "Open a membership savings account with $35 through Join Today, or call 281-765-1930 to schedule free credit counseling.",
+  "phone": "281-765-1930",
+  "url": "https://lightcommercecu.org/",
+  "source": "https://www.lightcommercecu.org/about",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-nbmbaa-austin-chapter",
+  "name": "National Black MBA Association Austin Chapter",
+  "place": "Austin, Texas",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Holds workshops, panels and networking events, and offers mentoring, scholarships and help for people starting businesses.",
+  "who": "Black business professionals and students in the Austin area.",
+  "start": "Call or text the chapter at 512-813-9323, or use the membership page on its site.",
+  "phone": "512-813-9323",
+  "url": "https://austinblackmba.org/",
+  "source": "https://austinblackmba.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-nbmbaa-houston-chapter",
+  "name": "National Black MBA Association Houston Chapter",
+  "place": "Houston, Texas",
+  "need": "work",
+  "also": [
+   "school",
+   "business"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Runs a scholarship program and banquet, Leaders of Tomorrow, outreach to universities, and entrepreneurship programs.",
+  "who": "Black business professionals and students in the Houston area.",
+  "start": "Join through the Join Today link on the chapter site and watch its events list for member gatherings.",
+  "phone": "",
+  "url": "https://htxblackmba.org/",
+  "source": "https://htxblackmba.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -205,5 +205,22 @@
   "url": "https://www.ncbwde.org/",
   "source": "https://www.ncbwde.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "de-delaware-barristers-association",
+  "name": "Delaware Barristers Association",
+  "place": "Wilmington, Delaware",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Delaware's NBA affiliate for lawyers of color, founded in 1993. It awards the Louis L. Redding Scholarship and a February bar exam scholarship of up to $5,000, and holds the yearly Redding Gala.",
+  "who": "Black and other minority lawyers and law students in Delaware",
+  "start": "Join through its membership page; scholarship details are on its Bar Scholarships page.",
+  "phone": "",
+  "url": "https://www.debarristersassociation.org/",
+  "source": "https://www.debarristersassociation.org/new-2026-feb-bar-scholarship",
+  "checked": "2026-12-01"
  }
 ]

@@ -361,5 +361,89 @@
   "url": "https://www.ncbwstl.org/",
   "source": "https://www.ncbwstl.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-jackson-county-bar-association",
+  "name": "Jackson County Bar Association",
+  "place": "Kansas City, Missouri",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A Kansas City bar association made up mainly of African American attorneys and listed as an NBA affiliate. It awards law student scholarships and offers CLE programs and member job postings.",
+  "who": "Black lawyers and law students in the Kansas City area",
+  "start": "Join or renew through the Join/Renew page on its website.",
+  "phone": "",
+  "url": "https://www.jacksoncountybar.com/",
+  "source": "https://www.jacksoncountybar.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-mound-city-bar-association",
+  "name": "Mound City Bar Association",
+  "place": "St. Louis, Missouri",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A St. Louis bar association organized in 1922 by Black lawyers and an NBA affiliate, open to all lawyers. Its foundation awards law student scholarships, and it offers mentoring and pro bono community service.",
+  "who": "Black lawyers, judges and law students in St. Louis",
+  "start": "Apply online through the membership page, or email membership@moundcitybar.com.",
+  "phone": "",
+  "url": "https://moundcitybar.com/",
+  "source": "https://moundcitybar.com/about.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-st-louis-community-cu",
+  "name": "St. Louis Community Credit Union",
+  "place": "St. Louis, Missouri",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A St. Louis credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, youth accounts, auto and personal loans, mortgages and home equity loans, business loans, share-secured loans and financial wellness resources.",
+  "who": "People who live or work in St. Louis City or St. Louis, St. Charles or Franklin counties in Missouri, or St. Clair, Madison, Monroe or Jersey counties in Illinois, plus their relatives.",
+  "start": "Open a regular savings account online with a $1 deposit, or call 314-534-7610.",
+  "phone": "314-534-7610",
+  "url": "https://www.stlouiscommunity.com/",
+  "source": "https://www.stlouiscommunity.com/accounts/membership",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-kansas-city-cu",
+  "name": "Kansas City Credit Union",
+  "place": "Kansas City, Missouri",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Kansas City credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, auto loans, mortgages, credit cards and commercial loans, plus Zelle and a free credit score tool.",
+  "who": "Anyone who lives, works or worships in Jackson, Cass or Clay County, Missouri, plus staff of partner employers such as the City of Kansas City and University Health.",
+  "start": "Apply online through the Join link, or visit the main branch at 5110 Ararat Drive (816-861-5700).",
+  "phone": "816-861-5700",
+  "url": "https://kansascitycreditunion.com/",
+  "source": "https://kansascitycreditunion.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-nbmbaa-st-louis-chapter",
+  "name": "National Black MBA Association St. Louis Chapter",
+  "place": "St. Louis, Missouri",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Hosts events for members, such as a December 2026 bus tour, and has committees members can join.",
+  "who": "Black business professionals and students in the St. Louis area.",
+  "start": "Email info@blackmbastl.org or read the membership benefits on the chapter's About Us page.",
+  "phone": "",
+  "url": "https://blackmbastl.org/",
+  "source": "https://blackmbastl.org/",
+  "checked": "2026-12-01"
  }
 ]

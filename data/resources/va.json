@@ -505,5 +505,22 @@
   "url": "https://ncbw-rma.org/",
   "source": "https://ncbw-rma.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-old-dominion-bar-association",
+  "name": "Old Dominion Bar Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Virginia's statewide bar association of African American lawyers, founded in the 1940s and listed as an NBA affiliate. Its site has an attorney referrals page, CLE information and judicial news.",
+  "who": "Black lawyers in Virginia, and residents looking for a lawyer",
+  "start": "Use the Attorney Referrals page on its website, or join on the membership page.",
+  "phone": "",
+  "url": "https://www.olddominionbarassociation.com/",
+  "source": "https://www.olddominionbarassociation.com/history",
+  "checked": "2026-12-01"
  }
 ]

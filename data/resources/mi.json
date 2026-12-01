@@ -531,5 +531,39 @@
   "url": "https://labna.nursingnetwork.com/",
   "source": "https://labna.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-d-augustus-straker-bar-association",
+  "name": "D. Augustus Straker Bar Association",
+  "place": "Southfield, Michigan",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "An Oakland County bar association and NBA affiliate working to widen minority participation in the law. It runs a minority bar passage program and a yearly Trailblazers Award and Scholarship Dinner for law students.",
+  "who": "Black and other minority lawyers, judges and law students in Oakland County and metro Detroit",
+  "start": "Use the join link on its home page.",
+  "phone": "",
+  "url": "https://strakerlaw.org/",
+  "source": "https://strakerlaw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-wolverine-bar-association",
+  "name": "Wolverine Bar Association",
+  "place": "Detroit, Michigan",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Detroit's Black bar association, rooted in a 1919 law club, and an NBA affiliate. Its foundation gives law student scholarships and LSAT prep stipends, funds judicial externships and summer clerkships, and it holds the yearly Barristers' Ball.",
+  "who": "Black lawyers, judges and law students in Detroit",
+  "start": "Become a member through the Get Involved page on its website.",
+  "phone": "",
+  "url": "https://www.wolverinebar.org/",
+  "source": "https://www.wolverinebar.org/",
+  "checked": "2026-12-01"
  }
 ]

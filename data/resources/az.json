@@ -194,5 +194,22 @@
   "url": "https://100blackmenofphoenix.com/",
   "source": "https://100blackmenofphoenix.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-arizona-black-bar",
+  "name": "Arizona Black Bar",
+  "place": "Phoenix, Arizona",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Arizona's Black bar association and an NBA affiliate. It holds the yearly Hayzel B. Daniels Scholarship Dinner for law students, offers member benefits, and recruits members to volunteer in a monthly pro bono legal service.",
+  "who": "Black lawyers and law students in Arizona",
+  "start": "Join through the Join page on its website.",
+  "phone": "",
+  "url": "https://arizonablackbar.com/",
+  "source": "https://arizonablackbar.com/",
+  "checked": "2026-12-01"
  }
 ]

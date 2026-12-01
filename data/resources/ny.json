@@ -636,5 +636,39 @@
   "url": "https://ncbwsc.org/",
   "source": "https://ncbwsc.org/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-amistad-long-island-black-bar",
+  "name": "Amistad Long Island Black Bar Association",
+  "place": "Central Islip, New York",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A Long Island bar association for Black lawyers and other lawyers of color, and an NBA affiliate. It hosts CLE programs, a Constance Baker Motley luncheon, Black History Month events and a gala, and keeps a member directory and job board.",
+  "who": "Black lawyers, judges and law students on Long Island",
+  "start": "Apply on its membership page or call 631-316-8870.",
+  "phone": "631-316-8870",
+  "url": "https://www.amistadblackbar.org/",
+  "source": "https://www.amistadblackbar.org/amistad-at-a-glance",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-nbmbaa-metro-new-york-chapter",
+  "name": "National Black MBA Association Metro New York Chapter",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [
+   "join",
+   "business"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Offers a career portal and career coaches, Leaders of Tomorrow mentoring, a speaker and event series, and the yearly NYBlackMBA Fest.",
+  "who": "Black business professionals and students in the New York City area.",
+  "start": "Join through the membership link on the chapter site or email president@nyblackmba.org.",
+  "phone": "",
+  "url": "https://www.nyblackmba.org/",
+  "source": "https://www.nyblackmba.org/",
+  "checked": "2026-12-01"
  }
 ]

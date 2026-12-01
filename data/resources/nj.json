@@ -317,5 +317,22 @@
   "url": "https://ncbwbergenpassaic.org/",
   "source": "https://ncbwbergenpassaic.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-garden-state-bar-association",
+  "name": "Garden State Bar Association",
+  "place": "Newark, New Jersey",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A New Jersey bar association of African American judges, lawyers and law students, listed as an NBA affiliate. It awards law student scholarships at its yearly gala, runs a foundation, and hosts community events such as a Juneteenth movie night.",
+  "who": "Black lawyers, judges and law students in New Jersey",
+  "start": "Join on the Join GSBA page of its website.",
+  "phone": "",
+  "url": "https://www.gardenstatebar.org/",
+  "source": "https://www.gardenstatebar.org/",
+  "checked": "2026-12-01"
  }
 ]

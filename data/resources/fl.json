@@ -710,5 +710,39 @@
   "url": "https://ncbw-wpbchapter.org/",
   "source": "https://ncbw-wpbchapter.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-virgil-hawkins-florida-chapter-nba",
+  "name": "Virgil Hawkins Florida Chapter, National Bar Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Florida's statewide NBA chapter for Black lawyers and law students, with local affiliate chapters. It offers professional development and holds free community legal clinics, such as a May 2026 clinic in Lauderdale Lakes.",
+  "who": "Black lawyers and law students in Florida, and residents seeking legal information at its free clinics",
+  "start": "Join or renew through the membership page on its site, or watch its events page for the next free clinic.",
+  "phone": "",
+  "url": "https://virgilhawkinsnba.com/",
+  "source": "https://vhfcnba.wildapricot.org/event-6643798",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-tj-reddick-bar-association",
+  "name": "T.J. Reddick Bar Association",
+  "place": "Fort Lauderdale, Florida",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Broward County's Black bar association, founded in 1982 and listed as an NBA affiliate. It gives law school and high school scholarships, mentors law students, holds legal-advice clinics, and runs a toy drive and voter registration drives.",
+  "who": "Black lawyers and law students in Broward County, and residents who use its clinics",
+  "start": "Become a member through the membership page on its website.",
+  "phone": "",
+  "url": "https://www.tjreddickbar.com/",
+  "source": "https://tjreddickbar.com/about",
+  "checked": "2026-12-01"
  }
 ]
