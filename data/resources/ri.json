@@ -165,5 +165,22 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-rhode-island-black-film-festival",
+  "name": "Rhode Island Black Film Festival",
+  "place": "Providence, Rhode Island",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "A yearly festival, now in its 10th year, that screens films about the history and culture of people of African descent. The 2027 festival runs April 9-11, with its Beyond the Lens Academy on April 9-10.",
+  "who": "Black filmmakers and audiences in Rhode Island.",
+  "start": "Call 401-996-1166 or check the website for 2027 festival and academy details.",
+  "phone": "401-996-1166",
+  "url": "https://ribff.org/",
+  "source": "https://ribff.org/",
+  "checked": "2026-12-01"
  }
 ]

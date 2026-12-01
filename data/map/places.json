@@ -361,6 +361,13 @@
 "Bridgeport"
 ]
 ],
+"CT|East Hartford, Connecticut": [
+[
+41.7823,
+-72.612,
+"East Hartford"
+]
+],
 "CT|Hartford, Connecticut": [
 [
 41.7637,
@@ -526,6 +533,13 @@
 28.5383,
 -81.3792,
 "Orlando"
+]
+],
+"FL|Palm Bay, Florida": [
+[
+28.0345,
+-80.5887,
+"Palm Bay"
 ]
 ],
 "FL|Palm Beach Gardens, Florida": [
@@ -793,6 +807,13 @@
 42.0083,
 -91.6441,
 "Cedar Rapids"
+]
+],
+"IA|Davenport, Iowa": [
+[
+41.5236,
+-90.5776,
+"Davenport"
 ]
 ],
 "IA|Des Moines, Iowa": [
@@ -1159,6 +1180,7 @@
 ],
 "MA|Eastern Massachusetts": [],
 "MA|Great Barrington, Massachusetts": [],
+"MA|Martha's Vineyard, Massachusetts": [],
 "MA|Medford, Massachusetts": [
 [
 42.4184,
@@ -1802,6 +1824,13 @@
 "NJ|Lawnside, New Jersey": [],
 "NJ|Lyons, New Jersey": [],
 "NJ|Neptune, New Jersey": [],
+"NJ|New Brunswick, New Jersey": [
+[
+40.4862,
+-74.4518,
+"New Brunswick"
+]
+],
 "NJ|Newark, New Jersey": [
 [
 40.7357,
@@ -1816,6 +1845,13 @@
 40.4993,
 -74.399,
 "Piscataway"
+]
+],
+"NJ|Pleasantville, New Jersey": [
+[
+39.3898,
+-74.524,
+"Pleasantville"
 ]
 ],
 "NJ|Red Bank, New Jersey": [],

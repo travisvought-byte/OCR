@@ -498,5 +498,71 @@
   "url": "https://www.williamjames.edu/centers-and-services/haitian-mental-health-network/",
   "source": "https://www.williamjames.edu/centers-and-services/haitian-mental-health-network/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-boston-association-of-black-journalists",
+  "name": "Boston Association of Black Journalists (BABJ)",
+  "place": "Boston, Massachusetts",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Greater Boston's chapter of the National Association of Black Journalists, incorporated in 1989. It hosts panels and mixers, helps members with job leads and growth, and gives scholarships and awards to students.",
+  "who": "Black journalists, PR professionals, newsroom managers and students in Greater Boston",
+  "start": "Use the Become a member page on the chapter's website to join.",
+  "phone": "",
+  "url": "https://bostonblackjournalists.wordpress.com/",
+  "source": "https://bostonblackjournalists.wordpress.com/about-boston-association-of-black-journalists/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-nsbe-boston-professionals",
+  "name": "NSBE Boston Professionals",
+  "place": "Boston, Massachusetts",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Boston chapter of the National Society of Black Engineers, founded in 1988. It offers networking, workshops, mentoring, a job board, and scholarships, and runs hands-on STEM programs for K-12 students.",
+  "who": "Black engineering professionals and students in greater Boston",
+  "start": "Use the Join NSBE Boston page, or attend one of the listed chapter events.",
+  "phone": "",
+  "url": "https://www.nsbeboston.org/",
+  "source": "https://www.nsbeboston.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-marthas-vineyard-african-american-film-festival",
+  "name": "Martha's Vineyard African-American Film Festival",
+  "place": "Martha's Vineyard, Massachusetts",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A summer film festival on Martha's Vineyard, now in its 24th year, that qualifies short films for the Oscars. It is presented by Run&Shoot Filmworks.",
+  "who": "Black filmmakers and film lovers.",
+  "start": "Check the website for the festival itinerary and passes, or submit a film through its FilmFreeway link.",
+  "phone": "",
+  "url": "https://www.mvaaff.com/",
+  "source": "https://www.mvaaff.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-front-porch-arts-collective",
+  "name": "The Front Porch Arts Collective",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Boston's Black theatre company, making Black-centered productions and working to train the next generation of artists of color. Its 2026/2027 season includes The Waterfall.",
+  "who": "Black theatre artists and audiences in Greater Boston.",
+  "start": "Buy tickets through the season listings on the website.",
+  "phone": "",
+  "url": "https://www.frontporcharts.org/",
+  "source": "https://www.frontporcharts.org/",
+  "checked": "2026-12-01"
  }
 ]

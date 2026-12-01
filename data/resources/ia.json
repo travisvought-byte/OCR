@@ -242,5 +242,37 @@
   "url": "https://www.akaizo.org/",
   "source": "https://www.akaizo.org/community-outreach/local-programs",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-pulling-focus-black-film-festival",
+  "name": "Pulling Focus Black Film Festival of the Quad Cities",
+  "place": "Davenport, Iowa",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly film festival held each June around Juneteenth that screens films about Black life and the Black diaspora in Davenport and Rock Island. The Azubuike African American Council for the Arts started it in 2023.",
+  "who": "Black filmmakers and film fans in the Quad Cities.",
+  "start": "Check the website for the June 10-13, 2027 festival schedule and venues.",
+  "phone": "",
+  "url": "https://www.pullingfocusfilmfestival.com/",
+  "source": "https://www.pullingfocusfilmfestival.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-pyramid-theatre-company",
+  "name": "Pyramid Theatre Company",
+  "place": "Des Moines, Iowa",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Calls itself Iowa's only Black theatre and stages plays that showcase Black artists and give new Black voices a stage.",
+  "who": "Black artists and theatre audiences in central Iowa.",
+  "start": "Check the current season and auditions pages on the website.",
+  "phone": "",
+  "url": "https://pyramidtheatre.org/",
+  "source": "https://pyramidtheatre.org/",
+  "checked": "2026-12-01"
  }
 ]

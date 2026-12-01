@@ -874,5 +874,21 @@
   "url": "https://www.lifeafterrelease.org/",
   "source": "https://www.lifeafterrelease.org/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-arena-players",
+  "name": "Arena Players",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Calls itself the oldest African American community theater in the country, with a 2026-2027 season and a youth theatre program (Youtheatre). Shows are at the BCCC Liberty Heights campus while its building is renovated.",
+  "who": "Theatre-goers, actors and young people in Baltimore.",
+  "start": "Call 410-728-6500 or check the 2026-2027 season page on the website.",
+  "phone": "410-728-6500",
+  "url": "https://arenaplayersinc.com/",
+  "source": "https://arenaplayersinc.com/",
+  "checked": "2026-12-01"
  }
 ]

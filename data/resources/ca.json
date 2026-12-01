@@ -1230,5 +1230,21 @@
   "url": "https://sisterweb.org/",
   "source": "https://sisterweb.org/our-story",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-pan-african-film-festival",
+  "name": "Pan African Film & Arts Festival (PAFF)",
+  "place": "Los Angeles, California",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A large Black film and arts festival held each February for Black History Month, founded in 1992. The 2027 festival runs February 15-21 at theaters in Culver City and Los Angeles.",
+  "who": "Black filmmakers, artists and film fans.",
+  "start": "Buy passes or tickets through the website for the February 2027 festival.",
+  "phone": "",
+  "url": "https://www.paff.org/",
+  "source": "https://www.paff.org/",
+  "checked": "2026-12-01"
  }
 ]

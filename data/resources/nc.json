@@ -944,5 +944,53 @@
   "url": "https://darknessrisingproject.org/",
   "source": "https://darknessrisingproject.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-clt-area-association-of-black-journalists",
+  "name": "CLT Area Association of Black Journalists (CAABJ)",
+  "place": "Charlotte, North Carolina",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "The Charlotte-area affiliate chapter of the National Association of Black Journalists. It holds regular member meetings and community events and keeps a member area and board directory online.",
+  "who": "Black journalists, media workers and students in the Charlotte area",
+  "start": "Fill out the Join CAABJ registration on the chapter's website; student memberships are offered too.",
+  "phone": "",
+  "url": "https://caabj.org/",
+  "source": "https://caabj.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nsbe-charlotte-professionals",
+  "name": "NSBE Charlotte Professionals Chapter",
+  "place": "Charlotte, North Carolina",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Charlotte chapter of the National Society of Black Engineers. Its site lists a STEM Fair, A Walk For Education, and scholarships and awards.",
+  "who": "Black engineers and STEM professionals in the Charlotte area",
+  "start": "Fill out the membership application on the chapter's site.",
+  "phone": "",
+  "url": "https://www.nsbecharlotte.org/",
+  "source": "https://www.nsbecharlotte.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-north-carolina-black-repertory-company",
+  "name": "North Carolina Black Repertory Company",
+  "place": "Winston-Salem, North Carolina",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "North Carolina's first professional Black theatre company, staging Black theatre classics and running the International Black Theatre Festival (next in summer 2028). Its next play, Preach, Preacher, runs March 27 to April 11, 2027.",
+  "who": "Theatre-goers and Black theatre artists.",
+  "start": "Call 336-723-2266 or check the website for tickets.",
+  "phone": "336-723-2266",
+  "url": "https://www.ncblackrep.org/",
+  "source": "https://www.ncblackrep.org/",
+  "checked": "2026-12-01"
  }
 ]
