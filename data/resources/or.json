@@ -399,5 +399,38 @@
   "url": "https://www.brownhope.org/",
   "source": "https://www.brownhope.org/programs/black-resilience-fund",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-cascade-festival-of-african-films",
+  "name": "Cascade Festival of African Films (Portland Community College)",
+  "place": "Portland, Oregon",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly festival, hosted by Portland Community College, that shows films about Africa made by Africans. The 36th festival ran February 6 to March 7, 2026.",
+  "who": "Anyone curious about African film and cultures.",
+  "start": "Look at the current festival page on the website for films, dates and venues.",
+  "phone": "",
+  "url": "https://www.africanfilmfestival.org/",
+  "source": "https://www.africanfilmfestival.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-passinart-theatre-company",
+  "name": "PassinArt: A Theatre Company",
+  "place": "Portland, Oregon",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "An African American producing theatre company based at the Albina Arts Center, with a 2026-27 season themed Healing, Justice, and Joy that includes Black Nativity. It also runs a youth theatre camp and a summer youth program.",
+  "who": "Black theatre artists, youth and audiences in Portland.",
+  "start": "Call the office at 503-235-8079 or get show tickets on the website.",
+  "phone": "503-235-8079",
+  "url": "https://passinart.org/",
+  "source": "https://passinart.org/",
+  "checked": "2026-12-01"
  }
 ]

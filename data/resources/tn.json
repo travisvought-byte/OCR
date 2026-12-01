@@ -782,5 +782,21 @@
   "url": "https://www.nareb-memphis.com/",
   "source": "https://www.nareb-memphis.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-hattiloo-theatre",
+  "name": "Hattiloo Theatre",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A freestanding Black repertory theatre in Memphis, with shows running from December 2026 into January 2027, including Black Nativity.",
+  "who": "Theatre-goers and Black artists in the Mid-South.",
+  "start": "Buy tickets through the website or visit the theatre at 37 Cooper St.",
+  "phone": "",
+  "url": "https://www.hattiloo.org/",
+  "source": "https://www.hattiloo.org/",
+  "checked": "2026-12-01"
  }
 ]

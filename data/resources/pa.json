@@ -665,5 +665,37 @@
   "url": "https://www.sisterspgh.org/",
   "source": "https://www.sisterspgh.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-pittsburgh-black-media-federation",
+  "name": "Pittsburgh Black Media Federation (PBMF)",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "A regional group of Black journalists, communications workers and students working since 1973. It runs a youth journalism workshop, a media internship, a fellowship, an essay contest and the Robert L. Vann Media Awards.",
+  "who": "Black journalists, communicators and students in the Pittsburgh region",
+  "start": "Call 412-947-0840 or use the Join or Renew Membership link on the website.",
+  "phone": "412-947-0840",
+  "url": "https://pbmf.org/",
+  "source": "https://pbmf.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-philadanco",
+  "name": "PHILADANCO! The Philadelphia Dance Company",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A professional dance company whose mission includes keeping African American dance traditions alive, with training companies and a School of Dance Arts. Its event calendar lists 2026 performances.",
+  "who": "Dancers, dance students and audiences in Philadelphia.",
+  "start": "See the events calendar for shows, or the School of Dance Arts page for classes.",
+  "phone": "",
+  "url": "https://philadanco.org/",
+  "source": "https://philadanco.org/",
+  "checked": "2026-12-01"
  }
 ]

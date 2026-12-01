@@ -305,5 +305,21 @@
   "url": "https://www.etachisigma.com/",
   "source": "https://www.etachisigma.com/corine-j-green-scholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-las-vegas-black-film-festival",
+  "name": "Las Vegas Black Film Festival",
+  "place": "Las Vegas, Nevada",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly festival for independent films written, produced or directed by African Americans, or with an African American in the lead. The 14th festival is set for April 22-25, 2027.",
+  "who": "Black independent filmmakers and movie fans.",
+  "start": "Visit the website to submit a film or watch for 2027 festival passes.",
+  "phone": "",
+  "url": "https://www.lasvegasblackfilmfestival.com/",
+  "source": "https://www.lasvegasblackfilmfestival.com/",
+  "checked": "2026-12-01"
  }
 ]

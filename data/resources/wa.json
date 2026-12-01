@@ -513,5 +513,22 @@
   "url": "https://www.bpccg.org/",
   "source": "https://www.bpccg.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-seattle-black-film-festival",
+  "name": "Seattle Black Film Festival (LANGSTON)",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "LANGSTON is a Seattle nonprofit for Black arts and culture that runs the Seattle Black Film Festival, which has a 2026 festival page. It also offers classes, a book club and other community events.",
+  "who": "Black artists and audiences in Seattle.",
+  "start": "See the festival page on LANGSTON's website, or visit the office at 104 17th Ave South, weekdays 10 a.m. to 2 p.m.",
+  "phone": "",
+  "url": "https://www.langstonseattle.org/",
+  "source": "https://www.langstonseattle.org/home-black-arts-culture/sbff/",
+  "checked": "2026-12-01"
  }
 ]

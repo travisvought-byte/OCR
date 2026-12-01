@@ -328,5 +328,21 @@
   "url": "https://www.brotherjeff.com/",
   "source": "https://www.brotherjeff.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-cleo-parker-robinson-dance",
+  "name": "Cleo Parker Robinson Dance",
+  "place": "Denver, Colorado",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A Denver dance company whose ensemble tells stories of the African diaspora, with a yearly season of shows such as Legacy 2027. It also runs an Academy of Dance with classes.",
+  "who": "Dancers of all ages and dance audiences in Denver.",
+  "start": "Call 303-295-1759 or use the Classes page to sign up for the academy.",
+  "phone": "303-295-1759",
+  "url": "https://cleoparkerdance.org/",
+  "source": "https://www.cleoparkerdance.org/tickets",
+  "checked": "2026-12-01"
  }
 ]

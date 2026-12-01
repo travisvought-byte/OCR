@@ -754,5 +754,21 @@
   "url": "https://www.nobleneworleans.org/",
   "source": "https://www.nobleneworleans.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-anthony-bean-community-theater",
+  "name": "Anthony Bean Community Theater & Acting School",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A New Orleans community theater and acting school that works to preserve and celebrate the Black American experience. It teaches acting classes for children, teens and adults, with new classes starting January 4, 2027, plus a summer camp and after-school programs.",
+  "who": "Children, teens and adults in New Orleans who want to act or see local theater.",
+  "start": "Call 504-862-7529 or sign up for classes or summer camp on the website.",
+  "phone": "504-862-7529",
+  "url": "https://anthonybeantheater.com/",
+  "source": "https://anthonybeantheater.com/",
+  "checked": "2026-12-01"
  }
 ]

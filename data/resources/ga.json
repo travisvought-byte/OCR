@@ -1254,5 +1254,38 @@
   "url": "https://www.womenontherisega.org/",
   "source": "https://www.womenontherisega.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-nsbe-atlanta-professionals",
+  "name": "NSBE Atlanta Professionals",
+  "place": "Atlanta, Georgia",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Metro Atlanta chapter of the National Society of Black Engineers. It holds professional development seminars, networking, and monthly general body meetings, offers scholarships, and runs an NSBE Jr. program for young students.",
+  "who": "Black engineers and STEM professionals in metro Atlanta",
+  "start": "Join or renew through the chapter's membership application, or come to a general body meeting.",
+  "phone": "",
+  "url": "https://www.nsbeatlantaprofessionals.org/",
+  "source": "https://www.nsbeatlantaprofessionals.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-true-colors-theatre-company",
+  "name": "Kenny Leon's True Colors Theatre Company",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "An Atlanta theatre that celebrates the tradition of Black storytelling, marking its 25th anniversary with Blood Knot in March 2027. Its Next Narrative Monologue Competition gives students coaching and mentorship.",
+  "who": "Theatre-goers and young performers in Atlanta.",
+  "start": "Buy tickets on the website or call 404-532-1901.",
+  "phone": "404-532-1901",
+  "url": "https://truecolorstheatre.org/",
+  "source": "https://truecolorstheatre.org/",
+  "checked": "2026-12-01"
  }
 ]

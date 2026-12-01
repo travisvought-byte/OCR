@@ -659,5 +659,22 @@
   "url": "https://detroitpeoplesfoodcoop.com/",
   "source": "https://detroitpeoplesfoodcoop.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-detroit-nabj",
+  "name": "Detroit Chapter, National Association of Black Journalists (Detroit NABJ)",
+  "place": "Detroit, Michigan",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Metro Detroit's NABJ chapter, founded in 1982. It mentors new journalists, holds skills and networking events, presses newsrooms to hire and keep Black journalists, and awards yearly student scholarships.",
+  "who": "Black journalists and journalism students in Metro Detroit",
+  "start": "Apply for Detroit NABJ membership through the membership page on the chapter's website.",
+  "phone": "",
+  "url": "https://detroitnabj.org/",
+  "source": "https://detroitnabj.org/",
+  "checked": "2026-12-01"
  }
 ]

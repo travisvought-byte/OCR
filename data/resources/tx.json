@@ -1243,5 +1243,54 @@
   "url": "https://www.shadesofblueproject.org/",
   "source": "https://www.shadesofblueproject.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-houston-association-of-black-journalists",
+  "name": "Houston Association of Black Journalists (HABJ)",
+  "place": "Houston, Texas",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Houston affiliate of the National Association of Black Journalists, started in 1986. It runs member events and networking, posts news and job leads, and gives a yearly scholarship to local students in journalism and related fields.",
+  "who": "Black journalists, PR professionals, professors and journalism students in Greater Houston",
+  "start": "Pick a student, professional or lifetime membership on the chapter's website and register online.",
+  "phone": "",
+  "url": "https://habj.net/",
+  "source": "https://habj.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-nsbe-professionals-of-north-texas",
+  "name": "NSBE Professionals of North Texas",
+  "place": "Fort Worth, Texas",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Fort Worth-based professional chapter of the National Society of Black Engineers, separate from the Dallas/Fort Worth chapter. Members work through membership, social, fundraising, programs, and communications committees.",
+  "who": "Black engineers and STEM professionals in North Texas",
+  "start": "Use the Join page on the chapter's site to become a member.",
+  "phone": "",
+  "url": "https://www.nsbenorthtexas.org/",
+  "source": "https://www.nsbenorthtexas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-the-ensemble-theatre",
+  "name": "The Ensemble Theatre",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A Houston theatre, active since 1976, that highlights African American theatre, with a 2026-27 season that includes Purpose and A Motown Christmas. It also runs a Young Performers Program and touring education shows.",
+  "who": "Theatre-goers and young performers in Houston.",
+  "start": "Call the box office at 713-520-0055 or buy tickets on the website.",
+  "phone": "713-520-0055",
+  "url": "https://ensemblehouston.com/",
+  "source": "https://ensemblehouston.com/",
+  "checked": "2026-12-01"
  }
 ]

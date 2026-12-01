@@ -325,5 +325,21 @@
   "url": "https://arizonarealtistgroup.com/",
   "source": "https://arizonarealtistgroup.com/arizona-realtist-events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-black-theatre-troupe",
+  "name": "Black Theatre Troupe",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Phoenix theatre company, running since 1970, whose plays and musicals put an emphasis on Black culture and the African American experience. Its 57th season (2026-27) includes Black Nativity and Jubilee.",
+  "who": "Theatre-goers and Black and multiethnic performers in the Phoenix area.",
+  "start": "Buy tickets or a flex pass on the box office page, or call the office at 602-258-8128.",
+  "phone": "602-258-8128",
+  "url": "https://www.blacktheatretroupe.org/",
+  "source": "https://www.blacktheatretroupe.org/box-office",
+  "checked": "2026-12-01"
  }
 ]
