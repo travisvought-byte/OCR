@@ -938,5 +938,37 @@
   "url": "https://nyabpsi.org/",
   "source": "https://nyabpsi.org/events/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-sankofa-reproductive-health-healing-center",
+  "name": "Sankofa Reproductive Health and Healing Center",
+  "place": "Syracuse, New York",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A Syracuse center that centers Black families. It offers full-spectrum doula care, breastfeeding support, yoga, reproductive wellness counseling, and doula trainings.",
+  "who": "Black families in Syracuse",
+  "start": "Call 315-920-2787 or visit the center at Cafe Sankofa on South Salina Street.",
+  "phone": "315-920-2787",
+  "url": "https://www.sankofaheals.com/",
+  "source": "https://www.sankofaheals.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-sober-black-girls-club",
+  "name": "Sober Black Girls Club",
+  "place": "New York, New York",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "what": "Nonprofit collective for Black women, femmes and non-binary people who are sober, in recovery or thinking about it. It holds weekly online support meetings, workshops and a retreat.",
+  "who": "Black women, femmes and non-binary people",
+  "start": "Fill out the Become a Member form or register for a meeting on the website.",
+  "phone": "332-529-1171",
+  "url": "https://www.soberblackgirlsclub.org/",
+  "source": "https://www.soberblackgirlsclub.org/",
+  "checked": "2026-12-01"
  }
 ]

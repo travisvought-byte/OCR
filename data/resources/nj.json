@@ -533,5 +533,38 @@
   "url": "https://noblenj.org/",
   "source": "https://noblenj.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-perinatal-health-equity-initiative",
+  "name": "Perinatal Health Equity Initiative",
+  "place": "East Orange, New Jersey",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A maternal health group whose programs are built by and for Black women. It offers lactation help from certified staff, a doula support program, a blood pressure cuff program, a free peer breastfeeding group, classes, and referrals for baby items and other needs.",
+  "who": "Black mothers and birthing families in New Jersey",
+  "start": "Call 862-298-2812 or email info@perinatalequity.org to ask which program fits you.",
+  "phone": "862-298-2812",
+  "url": "https://www.perinatalequity.org/",
+  "source": "https://www.perinatalequity.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-ncat-new-jersey-alumni-chapter",
+  "name": "New Jersey Alumni Chapter, N.C. A&T State University",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "New Jersey chapter of North Carolina A&T's alumni association. It gives four $1,000 scholarships a year to A&T students from New Jersey and hosts socials and game watch parties.",
+  "who": "N.C. A&T alumni and New Jersey students at A&T",
+  "start": "Email the chapter at njaggiealumni@gmail.com to ask about its yearly scholarships, or pay dues through the join link on its page.",
+  "phone": "",
+  "url": "https://ncatsualumni.org/new-jersey-alumni-chapter-of-north-carolina-at-state-university/",
+  "source": "https://ncatsualumni.org/new-jersey-alumni-chapter-of-north-carolina-at-state-university/",
+  "checked": "2026-12-01"
  }
 ]

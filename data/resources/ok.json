@@ -292,5 +292,22 @@
   "url": "https://sgrhotulsaalumnae.com/",
   "source": "https://sgrhotulsaalumnae.com/scholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-oklahoma-birth-equity-initiative",
+  "name": "Oklahoma Birth Equity Initiative",
+  "place": "Tulsa, Oklahoma",
+  "need": "health",
+  "also": [
+   "aid",
+   "work"
+  ],
+  "what": "Formerly Tulsa Birth Equity Initiative. It provides free community doula care to eligible Black, Native, Latine, teen and justice-impacted families in Tulsa County, trains community doulas, and runs Queens Village Tulsa for Black women.",
+  "who": "Black and other priority families in Tulsa County",
+  "start": "Apply through the referral form on the Doula Care Services page before 30 weeks of pregnancy.",
+  "phone": "",
+  "url": "https://www.okbirthequity.org/",
+  "source": "https://www.okbirthequity.org/doula-services-for-expecting-families",
+  "checked": "2026-12-01"
  }
 ]

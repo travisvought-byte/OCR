@@ -337,5 +337,51 @@
   "url": "https://takingownershippdx.org/",
   "source": "https://takingownershippdx.org",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-the-miracles-club",
+  "name": "The Miracles Club",
+  "place": "Portland, Oregon",
+  "need": "health",
+  "also": [
+   "housing"
+  ],
+  "what": "Black, peer-led recovery center for people working to stop or cut back on alcohol and drug use. It offers recovery mentors with lived experience, meetings, sober housing and community events.",
+  "who": "People in recovery, with a focus on communities of color",
+  "start": "Call or stop by the center on NE MLK Jr Blvd during open hours to ask about meetings or a recovery mentor.",
+  "phone": "503-249-8559",
+  "url": "https://www.miraclesclub.org/",
+  "source": "https://www.miraclesclub.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-imani-center",
+  "name": "Imani Center (Central City Concern)",
+  "place": "Portland, Oregon",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "Behavioral health program built by and for Black and African American people, offering mental health care, outpatient addiction treatment, counseling, peer support and help with housing and jobs. It says it does not turn people away for lack of insurance or inability to pay.",
+  "who": "Black and African American adults",
+  "start": "Call the outreach and referral line to ask about getting started.",
+  "phone": "503-572-4921",
+  "url": "https://centralcityconcern.org/recovery-location/imani-center/",
+  "source": "https://centralcityconcern.org/recovery-location/imani-center/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-avel-gordly-center-for-healing",
+  "name": "OHSU Avel Gordly Center for Healing",
+  "place": "Portland, Oregon",
+  "need": "health",
+  "also": [],
+  "what": "Mental health clinic offering Afro-centric, culturally specific care, including therapy for individuals, couples, families and groups, psychiatric evaluation and medication management.",
+  "who": "Children, adults and families, with an Afro-centric focus",
+  "start": "Call the new patient line to ask about an appointment.",
+  "phone": "503-418-5311",
+  "url": "https://www.ohsu.edu/brain-institute/ohsu-avel-gordly-center-healing-portland",
+  "source": "https://www.ohsu.edu/brain-institute/ohsu-avel-gordly-center-healing-portland",
+  "checked": "2026-12-01"
  }
 ]

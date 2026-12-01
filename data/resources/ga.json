@@ -1190,5 +1190,52 @@
   "url": "https://www.bcdiatlanta.org/",
   "source": "https://www.bcdiatlanta.org/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-georgia-black-doula-network",
+  "name": "Georgia Black Doula Network",
+  "place": "Hampton, Georgia",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A Black woman-owned network and directory of Black and Indigenous birth workers across Georgia. Families can search it to find a doula, and it runs trainings for people entering doula work.",
+  "who": "Georgia families seeking a Black doula, and Black birth workers",
+  "start": "Search the doula directory on the network's site, or email info@gabdn.org.",
+  "phone": "",
+  "url": "https://gabdn.org/",
+  "source": "https://gabdn.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-center-for-black-womens-wellness",
+  "name": "Center for Black Women's Wellness",
+  "place": "Atlanta, Georgia",
+  "need": "health",
+  "also": [],
+  "what": "An Atlanta center for the health of Black women and their families. Its maternal and child health program runs Atlanta Healthy Start, with home visits, education, peer groups and referrals for pregnant and postpartum families.",
+  "who": "Black women and families in Atlanta and Fulton County",
+  "start": "Call 404-688-9202 and ask about the Atlanta Healthy Start program.",
+  "phone": "404-688-9202",
+  "url": "https://www.cbww.org/",
+  "source": "https://www.cbww.org/programs/maternal-child-health/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-national-black-doulas-association",
+  "name": "National Black Doulas Association",
+  "place": "Snellville, Georgia",
+  "need": "health",
+  "also": [
+   "work",
+   "join"
+  ],
+  "what": "A national association for Black and BIPOC doulas. It keeps a directory families can use to find a doula, and offers doula training, certification, membership, mentoring and scholarships.",
+  "who": "Families seeking a Black doula, and doulas of color",
+  "start": "Use the Find Your Doula directory on the site, or look at its upcoming trainings.",
+  "phone": "",
+  "url": "https://www.blackdoulas.org/",
+  "source": "https://www.blackdoulas.org/",
+  "checked": "2026-12-01"
  }
 ]

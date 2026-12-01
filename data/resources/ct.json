@@ -411,5 +411,53 @@
   "url": "https://dsthartford.com/",
   "source": "https://www.dsthartford.com/mlkbreakfast",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-lucindas-house",
+  "name": "Lucinda's House",
+  "place": "Windsor, Connecticut",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "what": "A maternal health group built around supporting Black women. It offers prenatal and postpartum consultation and care through a nurse-midwife collective, and hosts Kitchen Tables talks on maternal health.",
+  "who": "Black women and other women of color in Connecticut",
+  "start": "Fill out the request form on the Contact page, or email info@lucindashouse.org.",
+  "phone": "",
+  "url": "https://lucindashouse.org/",
+  "source": "https://lucindashouse.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-earths-natural-touch",
+  "name": "Earth's Natural Touch: Birth Care & Beyond",
+  "place": "Bridgeport, Connecticut",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A Black-owned nonprofit doula training group and collective. It runs a long-form doula training, a peer lactation counselor certificate, and equity trainings, and its doulas support births in person and online.",
+  "who": "Black families and people training to become doulas",
+  "start": "Review the training programs on the site and apply for the next cohort.",
+  "phone": "",
+  "url": "https://earthsnaturaltouch.com/",
+  "source": "https://earthsnaturaltouch.com/professional-trainings",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-community-healing-network",
+  "name": "Community Healing Network",
+  "place": "New Haven, Connecticut",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "what": "Nonprofit focused on the emotional health of Black families and communities. It runs Emotional Emancipation Circles, community healing days and other group programs.",
+  "who": "Black families and communities",
+  "start": "Visit the website to find an upcoming circle or program and sign up for its newsletter.",
+  "phone": "",
+  "url": "https://communityhealingnet.org/",
+  "source": "https://communityhealingnet.org/",
+  "checked": "2026-12-01"
  }
 ]

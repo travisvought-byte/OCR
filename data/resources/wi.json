@@ -392,5 +392,35 @@
   "url": "https://www.mmabse.org/",
   "source": "https://www.mmabse.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-african-american-breastfeeding-network",
+  "name": "African American Breastfeeding Network",
+  "place": "Milwaukee, Wisconsin",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A Milwaukee nonprofit focused on breastfeeding for Black families. It offers one-on-one visits with a breastfeeding specialist, breastfeeding classes, the WeRISE doula care program, and workshops for people becoming doulas.",
+  "who": "Black parents and families in Milwaukee",
+  "start": "Call 414-207-6728 or book a visit or class through the network's website.",
+  "phone": "414-207-6728",
+  "url": "https://aabnetwork.org/",
+  "source": "https://aabnetwork.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-empathy-mental-health",
+  "name": "EMPATHY Mental Health",
+  "place": "Milwaukee, Wisconsin",
+  "need": "health",
+  "also": [],
+  "what": "African American-led mental health provider started by Black physicians, therapists, case managers and pastors. It offers assessment, treatment and recovery care with a trauma-informed approach.",
+  "who": "Adults 18 and older in Milwaukee",
+  "start": "Use the Contact Us page on the website to reach the team.",
+  "phone": "",
+  "url": "https://empathymh.org/",
+  "source": "https://empathymh.org/",
+  "checked": "2026-12-01"
  }
 ]
