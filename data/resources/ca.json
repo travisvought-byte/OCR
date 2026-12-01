@@ -488,5 +488,90 @@
   "url": "https://nbna.org/chapters/silicon-valley-national-black-nurses-association/",
   "source": "https://nbna.org/chapters/silicon-valley-national-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-long-beach",
+  "name": "100 Black Men of Long Beach",
+  "place": "Long Beach, California",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Long Beach chapter offering mentoring, education, scholarships, health and economic programs. Its website is being rebuilt.",
+  "who": "Black youth in Long Beach and men who want to mentor",
+  "start": "Email info@100blackmenlbc.com; the office address is 701 Pine Ave. #130, Long Beach, CA 90813.",
+  "phone": "",
+  "url": "https://100blackmenlbc.com/",
+  "source": "https://100blackmenlbc.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-orange-county",
+  "name": "100 Black Men of Orange County",
+  "place": "Irvine, California",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Orange County chapter running the Passport to the Future education program, mentoring, economic development, and health and wellness.",
+  "who": "Black youth in Orange County and men who want to mentor",
+  "start": "Use the Membership page or the contact form on its website.",
+  "phone": "",
+  "url": "https://www.100bmoc.org/",
+  "source": "https://www.100bmoc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-bay-area",
+  "name": "100 Black Men of the Bay Area",
+  "place": "Oakland, California",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Oakland chapter with Rising 100 and Junior 100 mentoring, scholarships, help paying for mental health care, and economic programs. It holds a yearly scholarship gala.",
+  "who": "Black youth and families in the Bay Area",
+  "start": "Call 510-763-3661, visit 1807 Martin Luther King Jr. Way, Oakland, or use Become a Member on its website.",
+  "phone": "510-763-3661",
+  "url": "https://100blackmenba.org/",
+  "source": "https://100blackmenba.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-capitol-city-black-nurses-association",
+  "name": "Capitol City Black Nurses Association",
+  "place": "Sacramento, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Sacramento NBNA chapter with scholarships for nursing students, a yearly gala, and a Breaking Down Barriers to Nursing day that introduces high school students to the field.",
+  "who": "Black nurses, nursing students and Sacramento youth",
+  "start": "Call 916-248-0853, email capitolcitybna@gmail.com, or use the membership page on its website.",
+  "phone": "916-248-0853",
+  "url": "https://ccbna.org/",
+  "source": "https://ccbna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-san-diego-black-nurses-association",
+  "name": "San Diego Black Nurses Association",
+  "place": "San Diego, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "San Diego NBNA chapter, active since 1976, with scholarships from pre-licensure to PhD, mentoring, continuing education and community service events.",
+  "who": "Black nurses, nursing students and San Diego communities",
+  "start": "Email info@sdblacknurses.org, write to PO Box 740088, San Diego, CA 92174, or use the membership page on its website.",
+  "phone": "",
+  "url": "https://sdblacknurses.org/",
+  "source": "https://sdblacknurses.org/",
+  "checked": "2026-12-01"
  }
 ]

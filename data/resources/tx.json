@@ -646,5 +646,106 @@
   "url": "https://www.wileyc.edu/",
   "source": "https://www.wileyc.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-100-black-men-metro-houston",
+  "name": "100 Black Men of Metropolitan Houston",
+  "place": "Houston, Texas",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Houston chapter offering mentoring, academic support and scholarships (about $10,000 a year), plus health and wellness and economic programs.",
+  "who": "Black youth in Houston and men who want to mentor",
+  "start": "Use the Become a Member or Become a Mentee page on its website.",
+  "phone": "",
+  "url": "https://100bmoh.org/",
+  "source": "https://100bmoh.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-100-black-men-greater-beaumont",
+  "name": "100 Black Men of Greater Beaumont",
+  "place": "Beaumont, Texas",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Beaumont chapter running a Saturday Leadership Academy for middle and high school boys, the Four for the Future program, and a Collegiate 100 group at Lamar University.",
+  "who": "Black boys in grades 6-12 in the Beaumont area, and men who want to mentor",
+  "start": "Fill out the Join Us form on its website, email office@100bmgb.org, or visit 700 North St., Suite 105, Beaumont, TX 77701.",
+  "phone": "",
+  "url": "https://www.100bmgb.org/",
+  "source": "https://www.100bmgb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-100-black-men-austin",
+  "name": "100 Black Men of Austin",
+  "place": "Austin, Texas",
+  "need": "join",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "Austin chapter, active since 1995, offering mentoring, education and money-skills programs including financial literacy and STEM career paths.",
+  "who": "Black youth in the Austin area and men who want to mentor",
+  "start": "Use the Join page on its website to express interest or apply, or email membership@100blackmenaustin.org.",
+  "phone": "",
+  "url": "https://100blackmenaustin.org/",
+  "source": "https://100blackmenaustin.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-bna-greater-houston",
+  "name": "Black Nurses Association of Greater Houston",
+  "place": "Houston, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Houston NBNA chapter, started in 1978, that speaks up for better health care access for Black communities. It takes part in the All of Us research program and offers a 2026 scholarship application.",
+  "who": "Black nurses, nursing students and Houston communities",
+  "start": "Go to the Membership/Scholarship page on its website, or send a note through its contact page.",
+  "phone": "",
+  "url": "https://bnagh.org/",
+  "source": "https://bnagh.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-greater-east-texas-black-nurses-association",
+  "name": "Greater East Texas Black Nurses Association",
+  "place": "Tyler, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "East Texas NBNA chapter working on health promotion, disease prevention and public health education, with a yearly scholarship and an awards dinner.",
+  "who": "Black nurses, nursing students and East Texas communities",
+  "start": "Use Become a Member on its website, email getbna34@gmail.com, or write to PO Box 7378, Tyler, TX 75711.",
+  "phone": "",
+  "url": "https://getbna.com/",
+  "source": "https://getbna.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-metroplex-black-nurses-association",
+  "name": "Metroplex Black Nurses Association",
+  "place": "Dallas, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Dallas NBNA chapter promoting healthy habits through community service, with nursing scholarships, mentoring, student programs and health policy work.",
+  "who": "Black nurses, nursing students and Dallas communities",
+  "start": "Call 972-863-0503, email metroplexbnapresident@gmail.com, or use the membership page on its website.",
+  "phone": "972-863-0503",
+  "url": "https://www.metroplexbna-dallas.com/",
+  "source": "https://www.metroplexbna-dallas.com/",
+  "checked": "2026-12-01"
  }
 ]

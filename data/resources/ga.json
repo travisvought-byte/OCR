@@ -655,5 +655,39 @@
   "url": "https://www.paine.edu/",
   "source": "https://www.paine.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-columbus-georgia-metro-black-nurses-association",
+  "name": "Columbus Georgia Metro Black Nurses Association",
+  "place": "Columbus, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Columbus, Georgia NBNA chapter, chartered in 1983, offering chapter membership and continuing education for local nurses.",
+  "who": "Black nurses and nursing students in the Columbus, Georgia area",
+  "start": "Use the chapter membership application or contact form on its website, or email cbnassociation@gmail.com.",
+  "phone": "",
+  "url": "https://cgmbna.nursingnetwork.com/",
+  "source": "https://cgmbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-concerned-black-nurses-csra",
+  "name": "Concerned Black Nurses of the Central Savannah River Area",
+  "place": "Augusta, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Augusta-area NBNA chapter with scholarships, including its Adopt-A-Nurse support, mentoring, and a yearly holistic wellness expo.",
+  "who": "Black nurses, nursing students and CSRA communities",
+  "start": "Email cbnofcsra@gmail.com, write to PO Box 204228, Martinez, GA 30917, or use the membership page on its website.",
+  "phone": "",
+  "url": "https://cnofcsra.nbna.org/",
+  "source": "https://cnofcsra.nbna.org/",
+  "checked": "2026-12-01"
  }
 ]

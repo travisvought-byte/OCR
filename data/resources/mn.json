@@ -307,5 +307,22 @@
   "url": "https://www.minnesotablackchamber.org/",
   "source": "https://www.minnesotablackchamber.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-100-black-men-twin-cities",
+  "name": "100 Black Men of the Twin Cities",
+  "place": "Twin Cities, Minnesota",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Twin Cities chapter formed in 2020 offering youth mentoring, education, health and wellness, financial literacy and business skills. Members must be 21 or older and pass a background check.",
+  "who": "Black youth in the Twin Cities and men who want to mentor",
+  "start": "Fill out the interest form on its website or email info@100BMTC.org.",
+  "phone": "",
+  "url": "https://www.100bmtc.org/",
+  "source": "https://www.100bmtc.org/",
+  "checked": "2026-12-01"
  }
 ]

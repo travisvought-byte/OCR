@@ -564,5 +564,56 @@
   "url": "https://nbna.org/chapters/chesapeake-bay-black-nurses-association/",
   "source": "https://nbna.org/chapters/chesapeake-bay-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-100-black-men-prince-georges",
+  "name": "100 Black Men of Prince George's County",
+  "place": "Largo, Maryland",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Prince George's County chapter running a Saturday Leadership Academy, Pathways to Success, Collegiate 100, scholarships, and a golf program for fitness.",
+  "who": "Black youth in Prince George's County and men who want to mentor",
+  "start": "Use the Application for Membership page on its website or email info@100princegeorges.org.",
+  "phone": "",
+  "url": "https://www.100princegeorges.org/",
+  "source": "https://www.100princegeorges.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-black-nurses-southern-maryland",
+  "name": "Black Nurses of Southern Maryland",
+  "place": "Southern Maryland, Maryland",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Southern Maryland NBNA chapter working on health equity, with scholarships, mentoring, nursing education and community service such as road cleanups.",
+  "who": "Black nurses and nursing students in Southern Maryland",
+  "start": "Call 240-326-3839, email bnsmdchapter@gmail.com, or use the membership page on its website.",
+  "phone": "240-326-3839",
+  "url": "https://bnsmd.nbna.org/",
+  "source": "https://bnsmd.nbna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-bna-baltimore",
+  "name": "Black Nurses Association of Baltimore",
+  "place": "Baltimore, Maryland",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Baltimore NBNA chapter, started in 1974, offering free blood pressure, diabetes and cholesterol screenings, a nurse mentoring pipeline and continuing education workshops.",
+  "who": "Black nurses, nursing students and Baltimore residents",
+  "start": "Use the Become a Member or contact page on its website, or email contact@bnab.org.",
+  "phone": "",
+  "url": "https://bnab.org/",
+  "source": "https://bnab.org/",
+  "checked": "2026-12-01"
  }
 ]

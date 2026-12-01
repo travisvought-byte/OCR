@@ -420,5 +420,39 @@
   "url": "https://wp.vul.edu/",
   "source": "https://wp.vul.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-100-black-men-virginia-peninsula",
+  "name": "100 Black Men of Virginia Peninsula",
+  "place": "Hampton, Virginia",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Virginia Peninsula chapter with mentoring, education, health and economic programs. It has awarded more than 300 scholarships and holds a yearly gala.",
+  "who": "Black youth on the Virginia Peninsula and men who want to mentor",
+  "start": "Send a note through the contact page on its website.",
+  "phone": "",
+  "url": "https://100blackmenva.org/",
+  "source": "https://100blackmenva.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-central-virginia-black-nurses-association",
+  "name": "Central Virginia Black Nurses Association",
+  "place": "Richmond, Virginia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Richmond-area NBNA chapter that holds a yearly scholarship and awards luncheon, offers continuing education, and works to cut health gaps in Black communities.",
+  "who": "Black nurses and nursing students in central Virginia",
+  "start": "Join or renew through the membership page on its website, use its contact form, or email cvcnbna2024@gmail.com.",
+  "phone": "",
+  "url": "https://bnacv.nursingnetwork.com/",
+  "source": "https://bnacv.nursingnetwork.com/",
+  "checked": "2026-12-01"
  }
 ]

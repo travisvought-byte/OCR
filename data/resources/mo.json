@@ -310,5 +310,39 @@
   "url": "https://nbna.org/chapters/mid-missouri-black-nurses-association/",
   "source": "https://nbna.org/chapters/mid-missouri-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-bna-greater-st-louis",
+  "name": "Black Nurses Association of Greater St. Louis",
+  "place": "St. Louis, Missouri",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "St. Louis-area NBNA chapter that runs community health fairs with mammogram sign-ups, a Black maternal health team, a free summer youth institute, mentoring and scholarships.",
+  "who": "Black nurses, students and St. Louis-area families",
+  "start": "Call 314-643-6144, email bnagreaterstlouis@gmail.com, or use the membership page on its website.",
+  "phone": "314-643-6144",
+  "url": "https://bna-stlouis.org/",
+  "source": "https://bna-stlouis.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-greater-kansas-city-black-nurses-association",
+  "name": "Greater Kansas City Black Nurses Association",
+  "place": "Kansas City, Missouri",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Kansas City NBNA chapter that runs a breast cancer walk with free mammograms, back-to-school and men's health screenings, the Mattie J. Eley scholarship, and mentoring for student nurses.",
+  "who": "Black nurses, student nurses and Kansas City families",
+  "start": "Call 816-405-1274, email gkcbna@gmail.com, or come to a monthly meeting on the third Saturday at 10:30 a.m.",
+  "phone": "816-405-1274",
+  "url": "https://gkcbna.org/",
+  "source": "https://gkcbna.org/",
+  "checked": "2026-12-01"
  }
 ]

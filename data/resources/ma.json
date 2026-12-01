@@ -302,5 +302,39 @@
   "url": "https://www.oneunited.com/",
   "source": "https://www.oneunited.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-new-england-regional-black-nurses-association",
+  "name": "New England Regional Black Nurses Association",
+  "place": "Boston, Massachusetts",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Regional NBNA chapter founded in 1980 with scholarships from LPN to advanced practice, a yearly spring conference, and advocacy on heart disease, asthma and cancer.",
+  "who": "Black nurses and nursing students in New England",
+  "start": "Email nerbna72@gmail.com, write to PO Box 525, Randolph, MA 02368, or use the membership page on its website.",
+  "phone": "",
+  "url": "https://www.nerbna.org/",
+  "source": "https://www.nerbna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-western-massachusetts-black-nurses-association",
+  "name": "Western Massachusetts Black Nurses Association",
+  "place": "Springfield, Massachusetts",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Western Massachusetts NBNA chapter founded in 1994 with a nursing student scholarship and health events such as a heart health wellness day.",
+  "who": "Black nurses and nursing students in western Massachusetts",
+  "start": "Fill out the membership application or the contact form on its website.",
+  "phone": "",
+  "url": "https://wmbna.nursingnetwork.com/",
+  "source": "https://wmbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
  }
 ]
