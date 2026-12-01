@@ -422,5 +422,39 @@
   "url": "https://empathymh.org/",
   "source": "https://empathymh.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-urban-triage",
+  "name": "Urban Triage",
+  "place": "Madison, Wisconsin",
+  "need": "aid",
+  "also": [
+   "housing",
+   "organize"
+  ],
+  "what": "A Black-led Madison nonprofit offering housing navigation, homelessness prevention and rehousing support, drop-in hours, free produce distributions and community pop-ups. It reports having paid rent and utility help for many households.",
+  "who": "Black and other marginalized families in Dane County facing housing trouble; others welcome",
+  "start": "Fill out the support request form on its Resources page or call the office.",
+  "phone": "608-299-4128",
+  "url": "https://www.urbantriage.org/",
+  "source": "https://www.urbantriage.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-nehemiah-center",
+  "name": "Nehemiah Center for Urban Leadership Development",
+  "place": "Madison, Wisconsin",
+  "need": "aid",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A Madison nonprofit rooted in the African American community whose Reentry and Justice work helps men leaving jail or prison with transitional housing, job placement and coaching from staff who have been through reentry.",
+  "who": "Men returning to Dane County from jail or prison, many of them African American.",
+  "start": "Call 608-257-2453 or visit 633 W. Badger Road to ask about reentry services.",
+  "phone": "608-257-2453",
+  "url": "https://nehemiah.org/",
+  "source": "https://nehemiah.org/nehemiah-programs/justice-reconciliation/",
+  "checked": "2026-12-01"
  }
 ]
