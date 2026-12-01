@@ -1292,5 +1292,53 @@
   "url": "https://ensemblehouston.com/",
   "source": "https://ensemblehouston.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-jubilee-theatre",
+  "name": "Jubilee Theatre",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Downtown Fort Worth theater that has staged works about the African American experience since 1981, including holiday shows and cabarets.",
+  "who": "Fort Worth and Dallas-area theatergoers",
+  "start": "Buy tickets or a season flex pass on the website, or call the box office at 817-338-4411.",
+  "phone": "817-338-4411",
+  "url": "https://www.jubileetheatre.org/",
+  "source": "https://www.jubileetheatre.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-denton-black-film-festival",
+  "name": "Denton Black Film Festival",
+  "place": "Denton, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Large yearly festival of film and other storytelling that centers Black culture, backed by a year-round institute; the next in-person festival is January 27-31, 2027.",
+  "who": "Black filmmakers, artists and audiences in North Texas",
+  "start": "Submit a film, volunteer or get tickets through the website.",
+  "phone": "469-573-0799",
+  "url": "https://dentonbff.com/",
+  "source": "https://dentonbff.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-san-antonio-black-international-film-festival",
+  "name": "San Antonio Black International Film Festival",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Festival started in 2018 that shows films on the Black experience across the diaspora and supports filmmakers of African descent; the 2026 festival ran October 2-4.",
+  "who": "Filmmakers of African descent and San Antonio audiences",
+  "start": "Check the website for the schedule, tickets and student matinees.",
+  "phone": "",
+  "url": "https://www.sabiff.tv/",
+  "source": "https://www.sabiff.tv/",
+  "checked": "2026-12-01"
  }
 ]

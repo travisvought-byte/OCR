@@ -770,5 +770,22 @@
   "url": "https://anthonybeantheater.com/",
   "source": "https://anthonybeantheater.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-black-film-festival-of-new-orleans",
+  "name": "Black Film Festival of New Orleans",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "gather",
+   "fund"
+  ],
+  "what": "Multi-day New Orleans festival for independent filmmakers across the diaspora, with a filmmaker development program and grants for local creatives.",
+  "who": "Independent Black filmmakers and New Orleans audiences",
+  "start": "Join the newsletter on the website for festival dates, the Level Up program and grant news.",
+  "phone": "",
+  "url": "https://bffno.com/",
+  "source": "https://bffno.com/",
+  "checked": "2026-12-01"
  }
 ]

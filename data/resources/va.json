@@ -771,5 +771,21 @@
   "url": "https://noblecvcvirginia.com/",
   "source": "https://noblecvcvirginia.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-virginia-black-film-festival",
+  "name": "Virginia Black Film Festival",
+  "place": "Williamsburg, Virginia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Yearly festival honoring Black cinema with screenings, awards, and learning and networking events at the Kimball Theatre; the next festival is February 25-28, 2027.",
+  "who": "Filmmakers, students and fans of Black film",
+  "start": "Buy tickets or submit a film through the links on the website.",
+  "phone": "",
+  "url": "https://virginiablackfilmfestival.com/",
+  "source": "https://virginiablackfilmfestival.com/schedule-2026",
+  "checked": "2026-12-01"
  }
 ]

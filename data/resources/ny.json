@@ -1003,5 +1003,21 @@
   "url": "https://www.equalityforflatbush.org/",
   "source": "https://www.equalityforflatbush.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-ujima-company",
+  "name": "Ujima Company (Ujima Theatre)",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Buffalo theater rooted in African American theater traditions, now in its 48th season, that also stages work from other cultures of color.",
+  "who": "Buffalo audiences and theater artists",
+  "start": "Buy season or single tickets on the website, or call the box office at 716-322-5178.",
+  "phone": "716-322-5178",
+  "url": "https://www.ujimacoinc.org/",
+  "source": "https://www.ujimacoinc.org/",
+  "checked": "2026-12-01"
  }
 ]

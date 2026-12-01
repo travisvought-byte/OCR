@@ -1092,5 +1092,21 @@
   "url": "https://westcoastblacktheatre.org/",
   "source": "https://westcoastblacktheatre.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-black-art-and-film-festival",
+  "name": "Black Art & Film Festival",
+  "place": "St. Petersburg, Florida",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Five-day festival of film, theater and visual art that lifts up Black filmmakers and artists, with workshops, panels and mixers; next set for February 17-21, 2027.",
+  "who": "Black filmmakers, artists and audiences",
+  "start": "Submit film or art, or sign up to volunteer, through the website.",
+  "phone": "",
+  "url": "https://www.blackartandfilmfestival.com/",
+  "source": "https://www.blackartandfilmfestival.com/",
+  "checked": "2026-12-01"
  }
 ]
