@@ -911,5 +911,21 @@
   "url": "https://mpmalejeune10.org/About-Us",
   "source": "https://mpmalejeune10.org/About-Us",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-asheville-buncombe-clt",
+  "name": "Asheville-Buncombe Community Land Trust",
+  "place": "Asheville, North Carolina",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A community land trust that builds homes that stay affordable for good, with buyers owning the house and leasing the land. It walks buyers through the purchase.",
+  "who": "Lower- and moderate-income buyers, with a focus on Asheville's historically Black neighborhoods",
+  "start": "Register for a homeownership orientation from the Homeownership page, or email info@abclt.org.",
+  "phone": "",
+  "url": "https://abclt.org/",
+  "source": "https://abclt.org/",
+  "checked": "2026-12-01"
  }
 ]

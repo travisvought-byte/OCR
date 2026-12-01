@@ -912,5 +912,38 @@
   "url": "https://scdaicares.com/",
   "source": "https://scdaicares.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-noble-chicago-metropolitan-chapter",
+  "name": "NOBLE Chicago Metropolitan Chapter",
+  "place": "Chicago, Illinois",
+  "need": "school",
+  "also": [
+   "lead",
+   "join"
+  ],
+  "what": "Chicago chapter of the National Organization of Black Law Enforcement Executives. It offers the Areanah Preston Scholarship for African American women headed into law enforcement or criminal justice, plus youth mentoring and a traffic safety program.",
+  "who": "African American women students and Chicago-area youth.",
+  "start": "Apply for the Areanah Preston Scholarship on the chapter's site between January 1 and April 15.",
+  "phone": "",
+  "url": "https://noblechicago.org/",
+  "source": "https://noblechicago.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-noble-northern-illinois-chapter",
+  "name": "NOBLE Northern Illinois Chapter",
+  "place": "Aurora, Illinois",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Chicago-suburbs chapter of the National Organization of Black Law Enforcement Executives. Members give Law and You presentations to groups on request, run a yearly coat drive, and raise money for the Chief Bill Powell Criminal Justice Scholarship.",
+  "who": "Schools, youth groups and community groups in Chicago's suburbs.",
+  "start": "Request a Law and You presentation for your group through the form on the chapter's home page.",
+  "phone": "",
+  "url": "https://noblenic.org/",
+  "source": "https://noblenic.org/",
+  "checked": "2026-12-01"
  }
 ]

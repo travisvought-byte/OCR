@@ -402,5 +402,51 @@
   "url": "https://www.wwrealtist.org/",
   "source": "https://www.wwrealtist.org/our-story",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-black-home-initiative",
+  "name": "Black Home Initiative",
+  "place": "Seattle, Washington",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A regional effort working to add 1,500 new Black homeowners in Washington by the end of 2028. It points buyers to housing counselors, homebuyer classes and down payment programs.",
+  "who": "Black families who want to buy a home in South King, North Pierce and Thurston counties",
+  "start": "Call the Washington homeownership hotline listed on the site to be matched with a counselor or homebuyer class.",
+  "phone": "877-894-4663",
+  "url": "https://blackhomeinitiative.org/",
+  "source": "https://blackhomeinitiative.org/explore",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-red-tailed-hawks-flying-club",
+  "name": "Red-Tailed Hawks Flying Club (Black Pilots of America, Washington Chapter)",
+  "place": "Mukilteo, Washington",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Washington chapter of Black Pilots of America that gets young people into aviation and STEM through day camps, an aerospace science camp, the FLY flight lessons program and two youth scholarships.",
+  "who": "Students in grades 6 to 12 in the Puget Sound area",
+  "start": "Check the Aviation Day Camp page for the next session and register a student through its sign-up form; the 2026 camp at Boeing Field took up to 60 students.",
+  "phone": "",
+  "url": "https://redtailedhawksflyingclub.org/",
+  "source": "https://redtailedhawksflyingclub.org/rth-aviation-day-camp/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-bcdi-seattle",
+  "name": "Black Child Development Institute - Seattle",
+  "place": "Seattle, Washington",
+  "need": "school",
+  "also": [],
+  "what": "Seattle affiliate of the National Black Child Development Institute. Its Reading Project helps Black families build children's reading skills, and it recruits volunteer literacy tutors and raises money for children's home libraries.",
+  "who": "Black children and families in Seattle",
+  "start": "Join the chapter's monthly meeting on Zoom, held the third Saturday at 12:30 p.m., or ask about the Reading Project for your family.",
+  "phone": "206-860-4048",
+  "url": "https://bcdiseattle.org/",
+  "source": "https://bcdiseattle.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -343,5 +343,21 @@
   "url": "https://www.pisigmasgrho.org/",
   "source": "https://www.pisigmasgrho.org/scholorships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-rebound-inc",
+  "name": "REBOUND, Inc.",
+  "place": "Louisville, Kentucky",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A community housing development organization, working with the Louisville Urban League, that builds and sells affordable homes in Louisville's historic urban neighborhoods and has provided affordable housing in Black communities. Buyers can get down payment help on its homes, homebuyer classes and counseling, and short-term apartments while they save.",
+  "who": "Low- and moderate-income families buying a first home in Louisville",
+  "start": "Call or email the West Market Street office to ask about homes for sale and the homebuyer course.",
+  "phone": "502-566-3416",
+  "url": "https://www.reboundinc.org/partner-services",
+  "source": "https://www.reboundinc.org/partner-services",
+  "checked": "2026-12-01"
  }
 ]
