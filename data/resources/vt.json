@@ -205,5 +205,21 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-naacp-windham-county-branch",
+  "name": "Windham County NAACP",
+  "place": "Brattleboro, Vermont",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds community events, talks and briefings on racial justice, health equity and money matters, with a health justice committee and an online form to ask the branch for support.",
+  "who": "People of color and allies in Windham County, Vermont.",
+  "start": "Join through the membership page on the site, or check the events page for the next gathering.",
+  "phone": "",
+  "url": "https://windhamnaacp.org/",
+  "source": "https://windhamnaacp.org/",
+  "checked": "2026-12-01"
  }
 ]

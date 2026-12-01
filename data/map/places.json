@@ -16,6 +16,13 @@
 "Selma"
 ]
 ],
+"AL|Athens, Alabama": [
+[
+34.8024,
+-86.9722,
+"Athens"
+]
+],
 "AL|Auburn, Alabama": [
 [
 32.6099,
@@ -445,11 +452,25 @@
 "Hartford"
 ]
 ],
+"CT|Middletown, Connecticut": [
+[
+41.5623,
+-72.6506,
+"Middletown"
+]
+],
 "CT|New Haven, Connecticut": [
 [
 41.3081,
 -72.9282,
 "New Haven"
+]
+],
+"CT|Norwalk, Connecticut": [
+[
+41.1176,
+-73.4079,
+"Norwalk"
 ]
 ],
 "CT|Stamford, Connecticut": [
@@ -472,6 +493,13 @@
 41.762,
 -72.742,
 "West Hartford"
+]
+],
+"CT|Willimantic, Connecticut": [
+[
+41.7107,
+-72.2081,
+"Willimantic"
 ]
 ],
 "CT|Windsor, Connecticut": [
@@ -518,6 +546,13 @@
 ]
 ],
 "DE|Lewes and Sussex County, Delaware": [],
+"DE|Newark, Delaware": [
+[
+39.6837,
+-75.7497,
+"Newark"
+]
+],
 "DE|Statewide": [],
 "DE|Wilmington, Delaware": [
 [
@@ -556,6 +591,13 @@
 "Fort Lauderdale"
 ]
 ],
+"FL|Fort Walton Beach, Florida": [
+[
+30.4206,
+-86.6171,
+"Fort Walton Beach"
+]
+],
 "FL|Gainesville, Florida": [
 [
 29.6516,
@@ -568,6 +610,20 @@
 30.3322,
 -81.6556,
 "Jacksonville"
+]
+],
+"FL|Kissimmee, Florida": [
+[
+28.3047,
+-81.4167,
+"Kissimmee"
+]
+],
+"FL|Leesburg, Florida": [
+[
+28.8108,
+-81.8779,
+"Leesburg"
 ]
 ],
 "FL|Miami Gardens, Florida": [
@@ -678,6 +734,13 @@
 ]
 ],
 "FL|Statewide": [],
+"FL|Stuart, Florida": [
+[
+27.1975,
+-80.2528,
+"Stuart"
+]
+],
 "FL|Tallahassee, Florida": [
 [
 30.4383,
@@ -815,6 +878,13 @@
 "LaGrange"
 ]
 ],
+"GA|Lawrenceville, Georgia": [
+[
+33.9562,
+-83.988,
+"Lawrenceville"
+]
+],
 "GA|Loganville, Georgia": [],
 "GA|Macon, Georgia": [
 [
@@ -903,6 +973,13 @@
 "HI|Mililani, Hawaii": [],
 "HI|Oʻahu, Hawaii": [],
 "HI|Statewide": [],
+"IA|Ames, Iowa": [
+[
+42.0347,
+-93.6199,
+"Ames"
+]
+],
 "IA|Cedar Rapids, Iowa": [
 [
 42.0083,
@@ -1987,6 +2064,13 @@
 "Asbury Park"
 ]
 ],
+"NJ|Atlantic City, New Jersey": [
+[
+39.3642,
+-74.4231,
+"Atlantic City"
+]
+],
 "NJ|Bergen County, New Jersey": [],
 "NJ|East Brunswick, New Jersey": [
 [
@@ -2019,6 +2103,13 @@
 ],
 "NJ|Lawnside, New Jersey": [],
 "NJ|Lyons, New Jersey": [],
+"NJ|Montclair, New Jersey": [
+[
+40.8259,
+-74.209,
+"Montclair"
+]
+],
 "NJ|Neptune, New Jersey": [],
 "NJ|New Brunswick, New Jersey": [
 [
@@ -2398,6 +2489,13 @@
 ]
 ],
 "OR|Corbett, Oregon": [],
+"OR|Eugene, Oregon": [
+[
+44.0521,
+-123.0867,
+"Eugene"
+]
+],
 "OR|North and Northeast Portland, Oregon": [
 [
 45.5234,
@@ -2727,6 +2825,13 @@
 "Abilene"
 ]
 ],
+"TX|Arlington, Texas": [
+[
+32.7357,
+-97.1081,
+"Arlington"
+]
+],
 "TX|Austin, Texas": [
 [
 30.2672,
@@ -2747,6 +2852,14 @@
 30.0861,
 -94.1018,
 "Beaumont"
+]
+],
+"TX|Collin County, Texas": [],
+"TX|Coppell, Texas": [
+[
+32.9546,
+-97.015,
+"Coppell"
 ]
 ],
 "TX|Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas": [

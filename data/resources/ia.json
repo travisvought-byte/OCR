@@ -325,5 +325,55 @@
   "url": "https://www.mwphglia.org/",
   "source": "https://www.mwphglia.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-naacp-cedar-rapids-branch",
+  "name": "NAACP Cedar Rapids Branch #4013",
+  "place": "Cedar Rapids, Iowa",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that holds a general meeting every third Tuesday, shares community events and issue updates, and takes discrimination complaints through its website.",
+  "who": "Black residents and allies in Cedar Rapids and nearby towns.",
+  "start": "Go to a third-Tuesday general meeting, or sign up on the Join Now page.",
+  "phone": "",
+  "url": "https://naacpcr.org/",
+  "source": "https://naacpcr.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-naacp-ames-branch",
+  "name": "Ames Iowa NAACP (Branch 4120)",
+  "place": "Ames, Iowa",
+  "need": "organize",
+  "also": [
+   "legal",
+   "gather"
+  ],
+  "what": "Local NAACP branch that hosts a yearly Freedom Fund banquet and a Juneteenth celebration, pushes voting and advocacy, and has an online page for filing a complaint.",
+  "who": "Black residents and allies in the Ames area.",
+  "start": "Check the calendar page for upcoming events, or use the File A Complaint page to report discrimination.",
+  "phone": "",
+  "url": "https://www.amesianaacp.org/",
+  "source": "https://www.amesianaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-naacp-des-moines-branch",
+  "name": "NAACP Des Moines Branch",
+  "place": "Des Moines, Iowa",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly branch meetings, committees, nonpartisan voter work, scholarships, a youth leadership award, legal redress help and a Black business directory.",
+  "who": "Black residents and allies in the Des Moines area.",
+  "start": "Use the Join button on the site, then RSVP for a branch meeting or sign up for a committee.",
+  "phone": "",
+  "url": "https://www.naacpdesmoines.org/",
+  "source": "https://www.naacpdesmoines.org/",
+  "checked": "2026-12-01"
  }
 ]

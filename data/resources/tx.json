@@ -1471,5 +1471,103 @@
   "url": "https://www.naacpaustin.com/",
   "source": "https://www.naacpaustin.com/branch-activities.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-naacp-dallas-branch",
+  "name": "Dallas NAACP Branch 6169",
+  "place": "Dallas, Texas",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds a monthly membership meeting in Dallas and runs youth and scholarship programs alongside its civil rights work.",
+  "who": "Black residents and allies in Dallas.",
+  "start": "Attend the monthly meeting on the third Tuesday at 6:30 pm at the Thurgood Marshall Recreation Center, as posted on the events page.",
+  "phone": "",
+  "url": "https://www.dallasnaacpbranch6169.com/",
+  "source": "https://www.dallasnaacpbranch6169.com/events-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-naacp-dfw-metro-branch",
+  "name": "DFW Metro NAACP",
+  "place": "Coppell, Texas",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "NAACP branch for Coppell, Lewisville, Carrollton, Flower Mound and Grapevine, with committees on political action, education, economic opportunity, health, criminal justice, legal redress, veterans affairs and a youth council.",
+  "who": "Black residents and allies in the northwest Dallas-Fort Worth suburbs.",
+  "start": "Open the Memberships page on the site to join, and pick the committees you want to hear from.",
+  "phone": "",
+  "url": "https://dfwmetronaacp.org/",
+  "source": "https://dfwmetronaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-naacp-san-antonio-branch",
+  "name": "San Antonio Branch NAACP",
+  "place": "San Antonio, Texas",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with a monthly online meeting, working committees and an online form to report a civil rights complaint.",
+  "who": "Black residents and allies in San Antonio.",
+  "start": "Join the monthly meeting on Zoom, held the second Thursday at 7 pm, or file a complaint through the site's form.",
+  "phone": "",
+  "url": "https://www.sanantoniotxnaacp.org/",
+  "source": "https://www.sanantoniotxnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-naacp-fort-worth-tarrant-county-branch",
+  "name": "NAACP Fort Worth and Tarrant County Branch",
+  "place": "Fort Worth, Texas",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that awards student scholarships, hosts a Freedom Fund luncheon and takes civil rights complaints through a File a Complaint page.",
+  "who": "Black residents and allies in Fort Worth and Tarrant County.",
+  "start": "Sign up through the new member registration page, or call the branch office.",
+  "phone": "817-332-8919",
+  "url": "https://naacpfwtc.org/",
+  "source": "https://naacpfwtc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-arlington-black-chamber",
+  "name": "Arlington Black Chamber of Commerce",
+  "place": "Arlington, Texas",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "An independent group of Arlington business professionals that hosts general meetings, mixers and Power Networking Brunches, including one for military members and veterans, with membership levels from small nonprofits up to corporate sponsors.",
+  "who": "Black business owners and professionals in Arlington and the wider Dallas-Fort Worth area",
+  "start": "Use the contact form on the website to ask about membership or the next meeting and mixer.",
+  "phone": "",
+  "url": "https://arlingtonblackchamber.org/",
+  "source": "https://arlingtonblackchamber.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-collin-county-black-chamber",
+  "name": "Collin County Black Chamber of Commerce",
+  "place": "Collin County, Texas",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "A chamber for Black-owned businesses across Collin County, including Plano, Frisco, McKinney and Allen, with a searchable member directory, member perks, business opportunity listings, networking events and a charitable foundation.",
+  "who": "Black business owners in Collin County",
+  "start": "Join through the website's membership page or check the events page for the next gathering.",
+  "phone": "",
+  "url": "https://ccblackchamber.org/",
+  "source": "https://www.ccblackchamber.org/events",
+  "checked": "2026-12-01"
  }
 ]

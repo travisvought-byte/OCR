@@ -537,5 +537,56 @@
   "url": "https://www.100blackmenmadison.org/",
   "source": "https://www.100blackmenmadison.org/programs",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-naacp-racine-branch",
+  "name": "NAACP Racine Branch",
+  "place": "Racine, Wisconsin",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that holds meetings and events, gives education grants to students, and takes discrimination complaints through an online form.",
+  "who": "Black residents and allies in Racine.",
+  "start": "Use the Contact/Join Us page to become a member, or the Complaints page to file a complaint.",
+  "phone": "",
+  "url": "https://naacpracine.org/",
+  "source": "https://naacpracine.org/complaints.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-naacp-milwaukee-branch",
+  "name": "NAACP Milwaukee Branch (NAACP MKE)",
+  "place": "Milwaukee, Wisconsin",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch working on civil rights and legal advocacy, education equity and health and environmental justice, with two named scholarships, a Freedom Fund dinner and an online discrimination complaint form.",
+  "who": "Black residents and allies in Milwaukee.",
+  "start": "Use the Become a Member page, or file a Complaint of Discrimination through the site.",
+  "phone": "414-562-1000",
+  "url": "https://www.naacpmke.org/",
+  "source": "https://www.naacpmke.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-naacp-dane-county-branch",
+  "name": "NAACP Dane County Branch",
+  "place": "Madison, Wisconsin",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings on Zoom, committees, a youth council and ACT-SO, voting rights work, a Freedom Fund dinner and a File a Complaint page for legal redress.",
+  "who": "Black residents and allies in Madison and across Dane County.",
+  "start": "Join on the membership page, then attend a general membership meeting listed on the Meetings and Events page.",
+  "phone": "",
+  "url": "https://www.naacpofdaneco.org/",
+  "source": "https://www.naacpofdaneco.org/",
+  "checked": "2026-12-01"
  }
 ]

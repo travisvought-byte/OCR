@@ -541,5 +541,21 @@
   "url": "https://www.mwstringergl.org/",
   "source": "https://www.mwstringergl.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-naacp-jackson-city-branch",
+  "name": "Jackson City Branch NAACP",
+  "place": "Jackson, Mississippi",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds monthly membership meetings, shares voter information, honors community members and has a way to report a concern to the branch.",
+  "who": "Black residents and allies in Jackson.",
+  "start": "Attend a monthly membership meeting listed on the site, or use the Report a Concern link.",
+  "phone": "",
+  "url": "https://www.jacksoncitynaacp.org/",
+  "source": "https://www.jacksoncitynaacp.org/",
+  "checked": "2026-12-01"
  }
 ]
