@@ -1445,5 +1445,123 @@
   "url": "https://www.hellajuneteenth.com/",
   "source": "https://www.hellajuneteenth.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncnw-view-park-section",
+  "name": "View Park Section, National Council of Negro Women",
+  "place": "Los Angeles, California",
+  "need": "organize",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "A Los Angeles NCNW section. It runs The Learning Hub, a volunteer reading program for students who are behind, the Save Ourselves Sisters program, and a yearly Purple Hat Affair high tea.",
+  "who": "Black women, families and students in Los Angeles",
+  "start": "Call the section or open the Membership Info page on its site.",
+  "phone": "310-866-2914",
+  "url": "https://www.ncnwviewparkla.com/",
+  "source": "https://www.ncnwviewparkla.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncnw-san-gabriel-valley-section",
+  "name": "San Gabriel Valley Section, National Council of Negro Women",
+  "place": "La Puente, California",
+  "need": "organize",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "An NCNW section chartered in La Puente in 1990, serving parts of Los Angeles, Riverside and San Bernardino counties. It raises money for scholarships, youth development and community service, and runs a grocery program.",
+  "who": "Women of African descent and their families in the San Gabriel Valley",
+  "start": "Call the section or use the Become a Member page on its site.",
+  "phone": "909-598-5539",
+  "url": "https://www.sgvncnw.com/",
+  "source": "https://www.sgvncnw.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncnw-los-angeles-section",
+  "name": "Los Angeles Section, National Council of Negro Women",
+  "place": "Los Angeles, California",
+  "need": "organize",
+  "also": [
+   "gather",
+   "health"
+  ],
+  "what": "The Los Angeles NCNW section. It holds a yearly Harambee Prayer Breakfast and Black Family Reunion, and its health committee works on health care access, breast cancer, maternal health and mental health.",
+  "who": "Black women and families in Los Angeles",
+  "start": "Call 800-854-7795, extension 802, or see the Membership page on the section's site.",
+  "phone": "",
+  "url": "https://www.ncnwlosangeles.org/",
+  "source": "https://www.ncnwlosangeles.org/4-pillars-of-ncnw.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncnw-sacramento-valley-section",
+  "name": "Sacramento Valley Section, National Council of Negro Women",
+  "place": "Sacramento, California",
+  "need": "organize",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Sacramento's NCNW section. Its Sisters Care program teaches Black pregnant and new mothers about pregnancy-related risks, it does vaccine education through Good Health WINS, and it has a youth section and STEM work.",
+  "who": "Black women, mothers and youth in the Sacramento area",
+  "start": "Call the section or fill out the membership information form on its site.",
+  "phone": "916-491-6850",
+  "url": "https://svs-ncnw.org/",
+  "source": "https://svs-ncnw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncbw-los-angeles-chapter",
+  "name": "National Coalition of 100 Black Women, Los Angeles Chapter",
+  "place": "Los Angeles, California",
+  "need": "lead",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Los Angeles chapter working for Black women and girls through programs on money and business, education, health and wellness, public policy and scholarships.",
+  "who": "Black women and girls in Los Angeles",
+  "start": "Read the membership page on the chapter's site to learn how to join.",
+  "phone": "",
+  "url": "https://100blackwomenla.org/",
+  "source": "https://100blackwomenla.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-ncbw-orange-county-chapter",
+  "name": "National Coalition of 100 Black Women, Orange County Chapter",
+  "place": "Irvine, California",
+  "need": "lead",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Orange County chapter advocating for Black women and girls through education, money and business, health and wellness, and public policy work, with a yearly gala that raises scholarship funds.",
+  "who": "Black women and girls in Orange County",
+  "start": "Open the Prospective Members page on the chapter's site, or call the chapter office.",
+  "phone": "949-551-4096",
+  "url": "https://nc100bwoc.org/",
+  "source": "https://nc100bwoc.org/annual-gala/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-stentorians-of-los-angeles-county",
+  "name": "Stentorians of Los Angeles County",
+  "place": "Los Angeles, California",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Association of African American members of the Los Angeles County Fire Department, with membership, community engagement, events and retiree support.",
+  "who": "African American LA County firefighters and retirees",
+  "start": "Call the association or visit 1409 W. Vernon Ave. in Los Angeles.",
+  "phone": "323-296-4690",
+  "url": "https://lacountystentorians.org/",
+  "source": "https://lacountystentorians.org/",
+  "checked": "2026-12-01"
  }
 ]

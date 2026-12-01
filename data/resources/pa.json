@@ -809,5 +809,38 @@
   "url": "https://www.steelonice.com/",
   "source": "https://www.steelonice.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-ncnw-delaware-valley-section",
+  "name": "Delaware Valley Section, National Council of Negro Women",
+  "place": "Elkins Park, Pennsylvania",
+  "need": "organize",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "An NCNW section chartered in 2020 for Bucks, Chester, Delaware, Montgomery and Philadelphia counties. It focuses on STEAM learning for youth, financial literacy and entrepreneurship, health, and civic engagement, and hosts online talks.",
+  "who": "Black women and families in the Philadelphia region",
+  "start": "Open the Become A Member page on the section's site, or sign up for one of its online talks on the Events page.",
+  "phone": "",
+  "url": "https://www.delawarevalleyncnw.org/",
+  "source": "https://www.delawarevalleyncnw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-jack-and-jill-montco-chapter",
+  "name": "Jack and Jill of America, MontCo Chapter",
+  "place": "Montgomery County, Pennsylvania",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "Montgomery County chapter of Jack and Jill of America. It hosts a heart health and sickle cell blood drive in Willow Grove, collects books by Black authors for Blessing House in Norristown, and gathers Thanksgiving food for a church pantry.",
+  "who": "Families and neighbors in Montgomery County, Pennsylvania",
+  "start": "Check the chapter's community service page for the next blood drive or donation drive.",
+  "phone": "",
+  "url": "https://jackandjillmontco.org/",
+  "source": "https://jackandjillmontco.org/community-service/",
+  "checked": "2026-12-01"
  }
 ]

@@ -464,5 +464,38 @@
   "url": "https://www.juneteenthmuncie.com/",
   "source": "https://www.juneteenthmuncie.com/aboutjuneteenth",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "in-ncbw-indianapolis-chapter",
+  "name": "National Coalition of 100 Black Women, Indianapolis Chapter",
+  "place": "Indianapolis, Indiana",
+  "need": "lead",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "Local chapter that speaks up for Black women and girls and builds leadership in health, education and money matters, with a girls' academy and yearly events such as a summer soiree.",
+  "who": "Black women and girls in the Indianapolis area",
+  "start": "Call the chapter office or open the Take Action page on its site to get involved.",
+  "phone": "317-324-8403",
+  "url": "https://www.ncbwindy.org/",
+  "source": "https://www.ncbwindy.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-indianapolis-black-firefighters-association",
+  "name": "Indianapolis Black Firefighters Association",
+  "place": "Indianapolis, Indiana",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "A nonprofit of Black firefighters that has served Indianapolis since 1992, with a history and museum section, community events and an anniversary gala.",
+  "who": "Black firefighters and the Indianapolis community",
+  "start": "Call the association or stop by its office at 1201 East 46th Street.",
+  "phone": "463-312-1998",
+  "url": "https://www.indybfa.org/",
+  "source": "https://www.indybfa.org/",
+  "checked": "2026-12-01"
  }
 ]

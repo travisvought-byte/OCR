@@ -725,5 +725,22 @@
   "url": "https://www.lansingjuneteenthcelebration.org/",
   "source": "https://www.lansingjuneteenthcelebration.org/parade",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-ncnw-detroit-section",
+  "name": "Detroit Section, National Council of Negro Women",
+  "place": "Detroit, Michigan",
+  "need": "organize",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Detroit's NCNW section. It holds monthly member meetings and public forums on cancer awareness, human trafficking, retirement planning, and voting and civics.",
+  "who": "Black women and families in metro Detroit",
+  "start": "Come to a monthly general membership meeting (often at the MSU Detroit Center), call the section, or see its Membership page.",
+  "phone": "313-986-1462",
+  "url": "https://www.ncnwdetroit.org/",
+  "source": "https://www.ncnwdetroit.org/past-events/",
+  "checked": "2026-12-01"
  }
 ]

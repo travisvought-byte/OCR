@@ -492,5 +492,22 @@
   "url": "https://www.palantetheater.org/filmfestguide",
   "source": "https://www.palantetheater.org/filmfestguide",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-firebirds-society-of-greater-new-haven",
+  "name": "Firebirds Society of Greater New Haven",
+  "place": "New Haven, Connecticut",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "New Haven firefighters' society tied to the International Association of Black Professional Fire Fighters; it gives scholarships, including one for EMT training, and holds community events.",
+  "who": "Black firefighters and New Haven-area students",
+  "start": "Check the scholarship pages or use the Become a Firebird link on the website.",
+  "phone": "",
+  "url": "https://www.newhavenfirebirds.com/",
+  "source": "https://www.newhavenfirebirds.com/",
+  "checked": "2026-12-01"
  }
 ]

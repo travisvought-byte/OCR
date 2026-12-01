@@ -1373,5 +1373,86 @@
   "url": "https://texasskirangers.org/",
   "source": "https://texasskirangers.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-jack-and-jill-northeast-dallas-chapter",
+  "name": "Jack and Jill of America, Northeast Dallas Chapter",
+  "place": "Dallas, Texas",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "North Texas chapter of Jack and Jill of America. Its families keep Little Free Libraries stocked, help with Red Cross blood drives and sickle cell education, and volunteer at food pantries and back-to-school events in Garland, Rowlett and nearby towns.",
+  "who": "Children and families in northeast Dallas and nearby suburbs",
+  "start": "Look at the chapter's community service page for its partner food pantries, blood drives and library sites.",
+  "phone": "",
+  "url": "https://jjnortheastdallas.ning.com/",
+  "source": "https://jjnortheastdallas.ning.com/CommunityService",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-austin-black-firefighters-association",
+  "name": "Austin Black Firefighters Association",
+  "place": "Austin, Texas",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Austin chapter of the IABPFF South Central Region offering mentoring, interview prep, scholarships and a yearly Austin Firefighters Ball.",
+  "who": "Black firefighters and people aiming for fire careers in Austin",
+  "start": "Call or email the association, or see its Employment and Scholarship pages.",
+  "phone": "512-815-3290",
+  "url": "https://aaaffa.org/",
+  "source": "https://aaaffa.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-prairie-view-trail-ride-association",
+  "name": "Prairie View Trail Ride Association",
+  "place": "Humble, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Trail ride group founded in 1957 to preserve Black Western heritage; it leads a yearly ride to the Houston Livestock Show and Rodeo and supports a youth riding club.",
+  "who": "Riders and families who love Black Western heritage",
+  "start": "See the Annual Ride page on the website or call the association.",
+  "phone": "281-406-0828",
+  "url": "https://pvtra.org/",
+  "source": "https://pvtra.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-black-cowboy-museum",
+  "name": "The Black Cowboy Museum",
+  "place": "Rosenberg, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Museum founded by Larry Callies that tells the story of Black cowboys such as Bass Reeves, Nat Love and Bill Pickett, with guided tours and rodeo and banquet events.",
+  "who": "Visitors, school groups and families",
+  "start": "Visit 1104 3rd St, Tuesday to Saturday 10 am to 4 pm; call ahead since hours can change.",
+  "phone": "281-787-3308",
+  "url": "https://www.blackcowboymuseum.com/",
+  "source": "https://www.blackcowboymuseum.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-black-professional-cowboys-and-cowgirls-association",
+  "name": "Black Professional Cowboys and Cowgirls Association",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Houston-area nonprofit that highlights African American cowboys and cowgirls and funds college scholarships, with a Heritage Day event and an honors program.",
+  "who": "African American cowboy community and college-bound students",
+  "start": "See the Scholarship page or get Heritage Day tickets on the website.",
+  "phone": "281-328-7893",
+  "url": "https://bpcca.com/",
+  "source": "https://bpcca.com/about/",
+  "checked": "2026-12-01"
  }
 ]

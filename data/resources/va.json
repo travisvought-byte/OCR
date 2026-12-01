@@ -787,5 +787,56 @@
   "url": "https://virginiablackfilmfestival.com/",
   "source": "https://virginiablackfilmfestival.com/schedule-2026",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-ncnw-richmond-section",
+  "name": "Richmond Section, National Council of Negro Women",
+  "place": "Richmond, Virginia",
+  "need": "organize",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Richmond's NCNW section. It runs a health fair, Good Health Wins and wellness programs, blood drives, youth Black history programs and voter postcard work.",
+  "who": "Black women and families in the Richmond area",
+  "start": "Join online through the section's Membership page (national membership is required), or call the section.",
+  "phone": "804-847-3747",
+  "url": "https://www.ncnw-rva.com/",
+  "source": "https://www.ncnw-rva.com/membership",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-ncbw-southeastern-virginia-chapter",
+  "name": "National Coalition of 100 Black Women, Southeastern Virginia Chapter",
+  "place": "Hampton, Virginia",
+  "need": "lead",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "New chapter, chartered in May 2026, working for Black women and girls on health access, mentoring and STEAM learning, money skills and business, plus voter education and civic action.",
+  "who": "Black women and girls in southeastern Virginia",
+  "start": "Read the membership page on the chapter's site to learn how to join.",
+  "phone": "",
+  "url": "https://ncbw-seva.org/",
+  "source": "https://ncbw-seva.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-nanbpwc-northern-virginia-club",
+  "name": "Northern Virginia Business and Professional Women's Club (NANBPWC)",
+  "place": "Centreville, Virginia",
+  "need": "business",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Northern Virginia club of the national Black business and professional women's network, with service programs, scholarship programs and member events such as Sister Talk roundtables.",
+  "who": "Black business and professional women in Northern Virginia",
+  "start": "Use the Join Us or Membership link on the club's site, or RSVP for an upcoming roundtable.",
+  "phone": "",
+  "url": "https://www.novabpw.org/",
+  "source": "https://www.novabpw.org/",
+  "checked": "2026-12-01"
  }
 ]

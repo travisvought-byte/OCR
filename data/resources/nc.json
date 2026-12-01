@@ -1026,5 +1026,22 @@
   "url": "https://majortaylorccnc.org/",
   "source": "https://majortaylorccnc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nanbpwc-greensboro-club",
+  "name": "NANBPWC Greensboro Club",
+  "place": "Greensboro, North Carolina",
+  "need": "business",
+  "also": [
+   "lead",
+   "join"
+  ],
+  "what": "Greensboro club of the national network of African American business and professional women, chartered in 1979, doing community service and youth work built on leadership, entrepreneurship, technology and service.",
+  "who": "African American business and professional women in Greensboro",
+  "start": "See the membership page on the club's site to learn how to join.",
+  "phone": "",
+  "url": "https://gsonanbpwc.org/",
+  "source": "https://gsonanbpwc.org/",
+  "checked": "2026-12-01"
  }
 ]
