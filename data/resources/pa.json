@@ -776,5 +776,38 @@
   "url": "https://www.blackpearlco.org/",
   "source": "https://www.blackpearlco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-blazers-ski-club",
+  "name": "Blazers Ski Club",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A ski club founded in 1978 by African American skiers and a chapter of the National Brotherhood of Snowsports. It runs ski trips and social outings, plus Epic 4 Everyone, a five-Sunday learn-to-ski and snowboard program for grades 6 to 12 that is low or no cost for families in need.",
+  "who": "Skiers, snowboarders and middle and high school students in the Philadelphia area",
+  "start": "Come to a general meeting (second Tuesday, September to June, at the Underground Railroad Museum at Historic Belmont Mansion), or pay dues online and email in the application.",
+  "phone": "",
+  "url": "https://www.blazersskiclub.org/",
+  "source": "https://www.blazersskiclub.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-steel-on-ice-ski-club",
+  "name": "Steel on Ice Ski Club",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "A Pittsburgh ski, social and travel club and a National Brotherhood of Skiers member. It runs local ski days, a learn-to-ski day, NBS trips, and biking, golf and social events off the slopes.",
+  "who": "Skiers, snowboarders and beginners in the Pittsburgh area",
+  "start": "Join online through the club's membership page, or call the club hotline.",
+  "phone": "412-339-0585",
+  "url": "https://www.steelonice.com/",
+  "source": "https://www.steelonice.com/",
+  "checked": "2026-12-01"
  }
 ]

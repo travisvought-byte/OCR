@@ -1094,5 +1094,39 @@
   "url": "https://aacmchicago.org/",
   "source": "https://aacmchicago.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-sno-gophers-ski-club",
+  "name": "Sno-Gophers Ski Club",
+  "place": "Chicago, Illinois",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Chicago ski club founded in 1965 that describes itself as the third-oldest Black ski club in the country and travels with National Brotherhood of Skiers clubs. It runs ski trips, monthly meetings, a junior program and year-round outings like bowling, biking and camping.",
+  "who": "Black skiers, families and young skiers in Chicago",
+  "start": "Come to a general meeting on the third Tuesday at 7 PM at 10201 S. Cottage Grove (2nd floor), or fill out the membership application on the website.",
+  "phone": "",
+  "url": "https://www.snogophers.org/",
+  "source": "https://www.snogophers.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-chicago-prairie-tennis-club",
+  "name": "Chicago Prairie Tennis Club",
+  "place": "Chicago, Illinois",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Bronzeville tennis club started in 1912 by Black founders, which calls itself the oldest African American tennis club in the U.S. It offers memberships, court time, classes for juniors and adults, and hosts the yearly Tri-City Tournament.",
+  "who": "Tennis players in Chicago, juniors and adults",
+  "start": "Visit the club at 3211 S. Ellis Ave. during its June to October season, or check the membership and classes pages on its site.",
+  "phone": "",
+  "url": "https://cptctennis.com/",
+  "source": "https://cptctennis.com/",
+  "checked": "2026-12-01"
  }
 ]

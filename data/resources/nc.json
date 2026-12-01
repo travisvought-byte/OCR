@@ -1025,5 +1025,22 @@
   "url": "https://charlotteblackfilmfestival.com/",
   "source": "https://charlotteblackfilmfestival.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-major-taylor-cycling-club-of-north-carolina",
+  "name": "Major Taylor Cycling Club of North Carolina",
+  "place": "Greensboro, North Carolina",
+  "need": "gather",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "A member-led cycling club started in 2021, with group rides in Raleigh, Durham, Charlotte and beyond. Its signature event is on Durham's Black Wall Street, and it hosted the 2026 Major Taylor national convention.",
+  "who": "Cyclists across North Carolina who honor Black cycling history",
+  "start": "Use the Join or renew link on the club's website and sign up for its mailing list.",
+  "phone": "",
+  "url": "https://majortaylorccnc.org/",
+  "source": "https://majortaylorccnc.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -12305,5 +12305,22 @@
   "url": "https://juneteenthcincinnati.org/",
   "source": "https://juneteenthcincinnati.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-corbeau-snowsports",
+  "name": "Corbeau Snowsports",
+  "place": "Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A volunteer-run Black ski club in Cincinnati, founded in 1985 and a National Brotherhood of Skiers chapter. It runs a winter trip calendar to resorts near and far, beginner lessons on skis or snowboards for all ages, and youth programs.",
+  "who": "Black skiers, snowboarders, families and beginners in Greater Cincinnati",
+  "start": "Use the Membership - Join link on the club's website.",
+  "phone": "",
+  "url": "https://www.corbeausnowsports.com/",
+  "source": "https://www.corbeausnowsports.com/",
+  "checked": "2026-12-01"
  }
 ]

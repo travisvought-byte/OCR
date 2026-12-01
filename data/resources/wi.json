@@ -489,5 +489,21 @@
   "url": "https://www.ko-thi.org/",
   "source": "https://www.ko-thi.org/news-and-updates-1",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-ebony-ice",
+  "name": "Ebony Ice, Inc.",
+  "place": "Milwaukee, Wisconsin",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "A nonprofit snow sports club and branch of the National Brotherhood of Snowsports. It runs seasonal ski and snowboard trips, a learn-to-ski and snowboard program, and year-round outings like biking, hiking and kayaking, and it backs athletes of color in competitive snow sports.",
+  "who": "Skiers, snowboarders and beginners of color in the Milwaukee area",
+  "start": "Sign up for the club's snow season through its website.",
+  "phone": "",
+  "url": "https://ebonyice.clubexpress.com/",
+  "source": "https://ebonyice.clubexpress.com/",
+  "checked": "2026-12-01"
  }
 ]

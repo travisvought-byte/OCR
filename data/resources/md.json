@@ -906,5 +906,38 @@
   "url": "https://bibff.com/",
   "source": "https://bibff.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-black-kids-swim",
+  "name": "Black Kids Swim",
+  "place": "Prince George's County, Maryland",
+  "need": "gather",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "A nonprofit working to raise Black participation in competitive swimming. It offers swim scholarships, a cultural swim skills clinic, an open-water swim exchange with Africa and support for swim families.",
+  "who": "Black swimmers and their families",
+  "start": "Join the newsletter or the parents' Facebook group, or reach out through the Contact us page.",
+  "phone": "",
+  "url": "https://blackkidsswim.com/",
+  "source": "https://blackkidsswim.com/programs/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-wake-robin-golf-club",
+  "name": "Wake-Robin Golf Club",
+  "place": "Lanham, Maryland",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "Founded in 1937, it is the oldest African American women's golf club in the U.S. It holds outings such as its yearly Friends and Family Day and has a scholarship program.",
+  "who": "Black women golfers in Maryland and the D.C. area",
+  "start": "Use the Join Us page on the club's site to ask about membership, or come to its Friends and Family Day golf outing.",
+  "phone": "",
+  "url": "https://wake-robingolf.org/",
+  "source": "https://wake-robingolf.org/",
+  "checked": "2026-12-01"
  }
 ]

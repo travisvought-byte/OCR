@@ -337,5 +337,22 @@
   "url": "https://www.juneteenthnevada.org/",
   "source": "https://www.juneteenthnevada.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-northern-nevada-black-cultural-awareness-society",
+  "name": "Northern Nevada Black Cultural Awareness Society",
+  "place": "Reno, Nevada",
+  "need": "gather",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "A Reno nonprofit founded in 1988 that promotes Black cultural awareness, education and unity in the Truckee Meadows. It holds a Juneteenth festival and an MLK birthday gala (the 39th is January 18, 2027), plus essay contests, scholarships and monthly forums.",
+  "who": "Black residents of Reno, Sparks and Northern Nevada",
+  "start": "See the Events page for the next gathering, or volunteer or partner through the site.",
+  "phone": "",
+  "url": "https://nnbcas.com/",
+  "source": "https://nnbcas.com/events/",
+  "checked": "2026-12-01"
  }
 ]

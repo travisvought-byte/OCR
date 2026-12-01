@@ -814,5 +814,70 @@
   "url": "https://www.ibffevents.com/",
   "source": "https://www.ibffevents.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-major-taylor-memphis",
+  "name": "Major Taylor Memphis Cycling Club",
+  "place": "Memphis, Tennessee",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "what": "A Memphis cycling club named for Major Taylor, the pioneering African American cyclist. It hosts a yearly Juneteenth Freedom Ride weekend; the fifth was held in June 2025.",
+  "who": "Cyclists in the Memphis area",
+  "start": "Visit the club's website for ride news, including the Juneteenth Freedom Ride.",
+  "phone": "",
+  "url": "https://majortaylormemphis.com/",
+  "source": "https://majortaylormemphis.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-ted-rhodes-foundation",
+  "name": "Ted Rhodes Foundation",
+  "place": "Nashville, Tennessee",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "what": "A nonprofit that keeps alive the legacy of Black golf pioneer Ted Rhodes. It runs a yearly charity golf classic in Nashville and junior and adult golf clinics, junior championships and a junior tour in several cities.",
+  "who": "Young minority golfers and adults new to golf",
+  "start": "Sign up for the 57th Ted Rhodes Charity Golf Classic (September 12 to 13, 2026, Nashville) or for a junior golf clinic through the foundation's site.",
+  "phone": "",
+  "url": "https://tedrhodes.org/",
+  "source": "https://tedrhodes.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-memphis-juneteenth-festival",
+  "name": "Memphis Juneteenth Festival",
+  "place": "Memphis, Tennessee",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A free yearly festival honoring the African American community and the end of slavery, with music, dance and theater, a political round table, a fun run-walk, a luncheon and food trucks. The 33rd annual festival was June 5-6, 2026, at Medical District Park.",
+  "who": "Memphis families and the African American community",
+  "start": "Check the site for next year's dates and sign-ups for the kids' talent search, car show and vendors.",
+  "phone": "",
+  "url": "https://memphisjuneteenth.com/",
+  "source": "https://memphisjuneteenth.com/about/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-juneteenth615",
+  "name": "Juneteenth615",
+  "place": "Nashville, Tennessee",
+  "need": "gather",
+  "also": [
+   "shop",
+   "culture"
+  ],
+  "what": "Nashville's Juneteenth celebration, credited on its site to the African American Cultural Alliance, with a history program, a restaurant week, a food-truck finale backing Black-owned businesses, fireworks with live music and a kids' zone. The site lists its 2026 sponsors.",
+  "who": "Nashville families and Black-owned businesses",
+  "start": "Use the site to RSVP, volunteer, vend or submit an event.",
+  "phone": "",
+  "url": "https://www.juneteenth615.com/",
+  "source": "https://www.juneteenth615.com/",
+  "checked": "2026-12-01"
  }
 ]

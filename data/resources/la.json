@@ -787,5 +787,22 @@
   "url": "https://bffno.com/",
   "source": "https://bffno.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-new-orleans-juneteenth-festival",
+  "name": "New Orleans Juneteenth Festival (Louisiana Afro-Indigenous Society)",
+  "place": "New Orleans, Louisiana",
+  "need": "gather",
+  "also": [
+   "culture",
+   "business"
+  ],
+  "what": "A nonprofit festival started in 2020 to look at liberation in the Black community, now with a free June festival in Louis Armstrong Park, an economic summit, a freedom gala and music fests, with a parade and pageant planned for 2027.",
+  "who": "Black New Orleanians and festival-goers",
+  "start": "Check the site for festival dates, or register as a vendor, parade entry or member.",
+  "phone": "",
+  "url": "https://www.nolajuneteenthfestival.org/",
+  "source": "https://www.nolajuneteenthfestival.org/about",
+  "checked": "2026-12-01"
  }
 ]

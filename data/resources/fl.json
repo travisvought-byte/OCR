@@ -1125,5 +1125,22 @@
   "url": "https://www.drjowensacademyoffineartsinc.org/",
   "source": "https://www.drjowensacademyoffineartsinc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-unicorns-of-diving",
+  "name": "Unicorns of Diving",
+  "place": "Tampa, Florida",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Black scuba diving club started in 2018 and a charter club of the National Association of Black Scuba Divers. It runs dive trips, training, conservation and service projects, and its Swim With Mona program teaches kids and adults to swim.",
+  "who": "Black and BIPOC divers and swimmers",
+  "start": "Use the Become a Unicorn page to compare memberships, or sign up for email updates.",
+  "phone": "",
+  "url": "https://unicornsofdiving.com/",
+  "source": "https://unicornsofdiving.com/",
+  "checked": "2026-12-01"
  }
 ]

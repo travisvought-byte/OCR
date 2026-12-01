@@ -291,5 +291,22 @@
   "url": "https://www.worldiniowa.org/",
   "source": "https://www.worldiniowa.org/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-quad-city-juneteenth-festival",
+  "name": "Quad City Juneteenth Festival (Friends of MLK)",
+  "place": "Davenport, Iowa",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "Friends of MLK, a Davenport nonprofit, holds a yearly downtown Juneteenth festival to celebrate Black and African American culture and history, with a history tent and vendors; the 2026 festival was June 20 on 2nd Street. It also runs an MLK interpretive center and a winter gala.",
+  "who": "Quad Cities residents and families",
+  "start": "Call 563-570-5927 or use the site to volunteer, vend or sponsor.",
+  "phone": "563-570-5927",
+  "url": "https://www.fomlk.com/",
+  "source": "https://www.fomlk.com/",
+  "checked": "2026-12-01"
  }
 ]

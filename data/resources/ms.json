@@ -507,5 +507,22 @@
   "url": "https://footprintfarmsms.com/",
   "source": "https://footprintfarmsms.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-black-natchez-freedom-season",
+  "name": "Black Natchez Freedom Season",
+  "place": "Natchez, Mississippi",
+  "need": "gather",
+  "also": [
+   "roots",
+   "culture"
+  ],
+  "what": "BlackNatchez.org shares the city's Black history and runs Freedom Season each summer, a 2026 series tying together Juneteenth, the Fourth of July and Julyteenth, which marks Union troops reaching Natchez on July 13, 1863. It also points visitors to the Black History Trail and local museum.",
+  "who": "Residents and visitors exploring Black Natchez history",
+  "start": "Read the Freedom Season page for this year's events and partner sites.",
+  "phone": "",
+  "url": "https://www.blacknatchez.org/",
+  "source": "https://blacknatchez.org/freedomseason",
+  "checked": "2026-12-01"
  }
 ]

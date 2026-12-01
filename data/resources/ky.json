@@ -389,5 +389,22 @@
   "url": "https://www.soulfeastweek.com/",
   "source": "https://www.soulfeastweek.com/soulteenth",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-major-taylor-louisville",
+  "name": "Major Taylor Louisville (Iron Cycling Club)",
+  "place": "Louisville, Kentucky",
+  "need": "gather",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "A Louisville cycling club in the Major Taylor Association network that aims to grow and support the Black cycling experience. It keeps a ride and event calendar for members and guests.",
+  "who": "Cyclists in the Louisville area, with a focus on Black riders",
+  "start": "Use the Join Us page on the club's website, then check its ride calendar.",
+  "phone": "",
+  "url": "https://majortaylorlouisville.com/",
+  "source": "https://majortaylorlouisville.com/",
+  "checked": "2026-12-01"
  }
 ]

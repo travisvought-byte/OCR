@@ -681,5 +681,39 @@
   "url": "https://www.heritagesignaturechorale.org/",
   "source": "https://www.heritagesignaturechorale.org/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-black-ski-inc",
+  "name": "Black Ski, Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Washington-area ski club active since 1972. It offers ski and snowboard trips, monthly member meetings, a holiday party and other year-round outings, and a youth program that helps young members get on the snow.",
+  "who": "Skiers, snowboarders and families in the DC region",
+  "start": "Use the Join us now link on the club's website, then join a monthly general body meeting on Zoom.",
+  "phone": "",
+  "url": "https://www.blackskiinc.org/",
+  "source": "https://blackskiinc.wildapricot.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-underwater-adventure-seekers",
+  "name": "Underwater Adventure Seekers",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Calls itself the oldest African American scuba diving club in the world and the founding club of the National Association of Black Scuba Divers. It offers dive training and certification for recreational divers.",
+  "who": "African American divers and people learning to dive in the DC area",
+  "start": "Use the Contact page or the subscribe form on the website to ask about training and dives.",
+  "phone": "",
+  "url": "https://uasdivers.org/",
+  "source": "https://uasdivers.org/",
+  "checked": "2026-12-01"
  }
 ]
