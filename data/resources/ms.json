@@ -444,5 +444,38 @@
   "url": "https://www.lefleursbluff.com/",
   "source": "https://www.lefleursbluff.com/scholarships/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-jackson-alumni-kappa-alpha-psi",
+  "name": "Jackson (MS) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Jackson, Mississippi",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "Kappa Alpha Psi's graduate chapter for the Jackson metro area, serving since 1941. Its Kappa League gives young men in grades 9 to 12 leadership training, service work and exposure to college and careers, and it holds community events such as a holiday reading day.",
+  "who": "Young men in grades 9 to 12 in the Jackson area.",
+  "start": "Contact the chapter through its website to ask about signing a young man up for Kappa League.",
+  "phone": "",
+  "url": "https://janupes.com",
+  "source": "https://janupes.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-mississippi-sickle-cell-foundation",
+  "name": "Mississippi Sickle Cell Foundation",
+  "place": "Jackson, Mississippi",
+  "need": "health",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "A Jackson nonprofit for Mississippi families living with sickle cell disease. It runs Camp Sickle Cell Stars for children and a teen retreat, offers scholarships, help with social services and moving into adult care, and holds volunteer and fundraising events.",
+  "who": "Mississippi children, teens and adults living with sickle cell disease, and their families",
+  "start": "Call the Jackson office or see the Get Help section of its website for camp, scholarship and support details.",
+  "phone": "601-366-5874",
+  "url": "https://www.mssicklecellfoundation.org/",
+  "source": "https://www.mssicklecellfoundation.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -731,5 +731,56 @@
   "url": "https://www.nashvillelinks.org/",
   "source": "https://www.nashvillelinks.org/ivanettadavisscholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-nareb-nashville",
+  "name": "NAREB Nashville Realtist",
+  "place": "Nashville, Tennessee",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Nashville chapter of the Black real estate professionals' network, aiming to grow Black homeownership and help its members' businesses. Its site has a Find a Realtist directory and guides to careers as an agent, loan officer, appraiser or inspector.",
+  "who": "Nashville homebuyers and Black real estate professionals",
+  "start": "Use the Find a Realtist directory on its site to look up a member agent.",
+  "phone": "",
+  "url": "https://www.narebnashville.com/",
+  "source": "https://www.narebnashville.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-nareb-greater-chattanooga",
+  "name": "NAREB Greater Chattanooga Realtist",
+  "place": "Chattanooga, Tennessee",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Chattanooga chapter of the National Association of Real Estate Brokers, set up in 2021 to raise homeownership and help families keep their homes. Its site has Black homeownership and community resource pages and an events calendar.",
+  "who": "Chattanooga families and Black real estate professionals",
+  "start": "Read the Black Homeownership page on its site, then check its Calendar of Events.",
+  "phone": "",
+  "url": "https://narebchattanooga.com/",
+  "source": "https://narebchattanooga.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-nareb-memphis",
+  "name": "NAREB Memphis Realtist",
+  "place": "Memphis, Tennessee",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Memphis chapter of the National Association of Real Estate Brokers, founded in 1969, promoting homeownership under the Realtist banner of democracy in housing. It holds Realtist Week, mixers and other events through the year.",
+  "who": "Memphis homebuyers and Black real estate professionals",
+  "start": "Check the Events menu on its site for the next Realtist Week or mixer, or call the chapter.",
+  "phone": "901-496-7653",
+  "url": "https://www.nareb-memphis.com/",
+  "source": "https://www.nareb-memphis.com/",
+  "checked": "2026-12-01"
  }
 ]

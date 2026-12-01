@@ -308,5 +308,22 @@
   "url": "https://aractai.org/",
   "source": "https://aractai.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-arizona-realtist",
+  "name": "Arizona Realtist Professional Group",
+  "place": "Phoenix, Arizona",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Arizona chapter of the National Association of Real Estate Brokers, working on fair housing and family wealth through homeownership. Its site lists a free HUD homebuying class and points to down payment help resources.",
+  "who": "First-time homebuyers and minority real estate professionals in Arizona",
+  "start": "Register for its free HUD homebuying class from the Classes and Events page on its site.",
+  "phone": "",
+  "url": "https://arizonarealtistgroup.com/",
+  "source": "https://arizonarealtistgroup.com/arizona-realtist-events",
+  "checked": "2026-12-01"
  }
 ]

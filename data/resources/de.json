@@ -253,5 +253,51 @@
   "url": "https://gammathetalambda.org/",
   "source": "https://gammathetalambda.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "de-aka-zeta-omega",
+  "name": "Zeta Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Wilmington, Delaware",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Wilmington graduate chapter of Alpha Kappa Alpha, first chartered in 1922. Its programs include a Youth Leadership Institute, a debutante program, scholarships and a childhood hunger backpack effort, and it keeps a Black-owned business directory.",
+  "who": "Wilmington-area youth and families",
+  "start": "Watch the chapter's site for its next scholarship round (closed for now) and public events, or write to it through the contact details there.",
+  "phone": "",
+  "url": "https://akazetaomega.org/",
+  "source": "https://akazetaomega.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "de-wilmington-alumni-kappa-alpha-psi",
+  "name": "Wilmington (DE) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Wilmington, Delaware",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Kappa Alpha Psi's graduate chapter in Wilmington, chartered in 1947 and based at the Achievement Center on Vandever Avenue. Its Guide Right program gives young people educational and career guidance, and it also lists community service, senior and veterans programs.",
+  "who": "Young people and families in the Wilmington area.",
+  "start": "Contact the chapter through its website, or come to a public event such as its Crimson & Cream gala, with tickets sold on the site.",
+  "phone": "",
+  "url": "https://wilmingtonkappas.com/",
+  "source": "https://wilmingtonkappas.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "de-tova-community-health",
+  "name": "TOVA Community Health",
+  "place": "Wilmington, Delaware",
+  "need": "health",
+  "also": [],
+  "what": "A Wilmington nonprofit that gives care and outreach to people living with long-term health conditions, with a program for sickle cell disease and trait. It is a member group of the national sickle cell association and hosts a yearly sickle cell awareness run and walk.",
+  "who": "Delaware residents living with sickle cell disease or trait",
+  "start": "Call the office or use the contact section on its website to ask about its sickle cell program.",
+  "phone": "302-429-5870",
+  "url": "https://tovacommunityhealth.org/",
+  "source": "https://tovacommunityhealth.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -436,5 +436,53 @@
   "url": "https://aahgs-ne.org/",
   "source": "https://aahgs-ne.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-epsilon-gamma-lambda-alpha-phi-alpha",
+  "name": "Epsilon Gamma Lambda Chapter, Alpha Phi Alpha Fraternity (Boston Alphas)",
+  "place": "Boston, Massachusetts",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "Boston's alumni chapter of Alpha Phi Alpha, chartered in 1949. Its Edward W. Brooke III Educational Foundation gives yearly college scholarships of $2,000 to $5,000 to minority young men, and the chapter holds public events.",
+  "who": "Minority young men headed to a four-year college",
+  "start": "Download the application packet from the chapter's scholarship page; the 2025-26 deadline is April 17, 2026.",
+  "phone": "",
+  "url": "https://www.bostonalphas.net/",
+  "source": "https://www.bostonalphas.net/scholarship",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-boston-alumni-kappa-alpha-psi",
+  "name": "Boston (MA) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Boston, Massachusetts",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "Kappa Alpha Psi's graduate chapter for Greater Boston, chartered in 1950. Its Kappa League is a leadership and mentoring program for young men in grades 8 to 12.",
+  "who": "Young men in grades 8 to 12 in Greater Boston.",
+  "start": "Email the chapter through its website to ask about signing a young man up for Kappa League.",
+  "phone": "",
+  "url": "https://bac1950.pages.dev/",
+  "source": "https://bac1950.pages.dev/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-massachusetts-sickle-cell-association",
+  "name": "Massachusetts Sickle Cell Association",
+  "place": "Dorchester, Massachusetts",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "A Dorchester group, formerly the Greater Boston Sickle Cell Disease Association, for people with sickle cell disease and their loved ones. It offers support meetings, a peer network, mentoring, on-call chaplain support, community workshops, training for school staff, and a yearly scholarship award.",
+  "who": "Massachusetts people and families affected by sickle cell disease or trait",
+  "start": "Call the office, or see its Programs and Services page for support meetings and the scholarship application.",
+  "phone": "617-825-4595",
+  "url": "https://sicklecellhope.org/",
+  "source": "https://sicklecellhope.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -240,5 +240,38 @@
   "url": "https://portlandlinksinc.org/",
   "source": "https://portlandlinksinc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-oregon-realtist",
+  "name": "Oregon Realtist (Oregon NAREB)",
+  "place": "Portland, Oregon",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "The Oregon local board of the National Association of Real Estate Brokers, a network of Black and minority real estate professionals working to raise Black and minority homeownership in the state. It holds networking and education events for members and the community.",
+  "who": "Homebuyers and Black real estate professionals in Oregon",
+  "start": "Call or email the board using the contact details on its website to ask about connecting with a member Realtist.",
+  "phone": "503-568-1378",
+  "url": "https://oregonrealtist.wildapricot.org/",
+  "source": "https://oregonrealtist.wildapricot.org/event-5852711",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-sickle-cell-anemia-foundation-oregon",
+  "name": "Sickle Cell Anemia Foundation of Oregon",
+  "place": "Portland, Oregon",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Portland nonprofit serving people with sickle cell disease or trait across Oregon, Washington, Idaho and Alaska. It offers peer and youth support groups, parent education, patient advocacy, referrals for free testing and genetic counseling, limited winter heating help, and holiday events.",
+  "who": "Northwest families and adults living with sickle cell disease or trait",
+  "start": "Use the Contact Us page or the event sign-up forms on its website.",
+  "phone": "",
+  "url": "https://www.sicklecelloregon.org/",
+  "source": "https://www.sicklecelloregon.org/",
+  "checked": "2026-12-01"
  }
 ]

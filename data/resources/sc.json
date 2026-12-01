@@ -709,5 +709,38 @@
   "url": "https://www.gglapa.org/",
   "source": "https://www.gglapa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-james-r-clark-sickle-cell-foundation",
+  "name": "James R. Clark Memorial Sickle Cell Foundation",
+  "place": "Columbia, South Carolina",
+  "need": "health",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "what": "A United Way agency serving sickle cell clients and families in 15 Midlands and Upstate counties. It offers nurse case management, newborn follow-up and genetic screening and counseling, support groups for adults and parents, help with utility bills and rides to medical visits, school and community education, and a yearly scholarship.",
+  "who": "South Carolina Midlands and Upstate families living with sickle cell disease",
+  "start": "Call the foundation to ask about case management or emergency help.",
+  "phone": "803-765-9916",
+  "url": "https://www.jamesrclarksicklecell.org/",
+  "source": "https://jamesrclark.squarespace.com/services",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-ld-barksdale-sickle-cell-foundation",
+  "name": "L.D. Barksdale Sickle Cell Anemia Foundation",
+  "place": "Spartanburg, South Carolina",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Spartanburg nonprofit serving South Carolina families since 1974. It offers free sickle cell trait testing and counseling, guidance for patients and caregivers, a monthly support group, family education events, and limited emergency help with medicine and utility costs.",
+  "who": "Upstate South Carolina people and families affected by sickle cell disease or trait",
+  "start": "Call the foundation to set up free trait testing or ask about the monthly support group.",
+  "phone": "864-582-9420",
+  "url": "https://ldbarksdalesc.org/",
+  "source": "https://ldbarksdalesc.org/",
+  "checked": "2026-12-01"
  }
 ]
