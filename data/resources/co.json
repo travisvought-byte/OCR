@@ -234,5 +234,52 @@
   "url": "https://www.coloradospringslinksinc.org/",
   "source": "https://www.coloradospringslinksinc.org/welcome-1",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-sgrho-theta-zeta-sigma",
+  "name": "Theta Zeta Sigma Alumnae Chapter, Sigma Gamma Rho Sorority",
+  "place": "Aurora, Colorado",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Aurora-area graduate chapter of Sigma Gamma Rho. It holds a yearly youth symposium, a RHOER program for girls 12 to 18, and community charity walks.",
+  "who": "Aurora and Denver-area young people and families",
+  "start": "Check the chapter's events page and RSVP for its next youth symposium or RHOER gathering.",
+  "phone": "",
+  "url": "https://www.thetazetasigmachapter.org/",
+  "source": "https://www.thetazetasigmachapter.org/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "co-dst-denver-alumnae",
+  "name": "Denver Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Denver, Colorado",
+  "need": "health",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "what": "Denver chapter of the Black sorority. It holds community blood drives and World AIDS Day events, runs seasonal clothing and toiletry drives, offers scholarships and youth programs, and keeps a list of Black-owned restaurants.",
+  "who": "Denver-area residents and students",
+  "start": "Give at the chapter's community blood drive or drop items at its winter drive; dates are posted on its home page.",
+  "phone": "",
+  "url": "https://denverdeltas.org/",
+  "source": "https://denverdeltas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "co-dst-colorado-springs-alumnae",
+  "name": "Colorado Springs Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Colorado Springs, Colorado",
+  "need": "school",
+  "also": [],
+  "what": "Colorado Springs chapter of the Black sorority, chartered in 1969. It offers scholarships, runs Delta Academy for middle-school girls, and holds a yearly Hats Off Luncheon.",
+  "who": "Colorado Springs students and families",
+  "start": "See the Scholarships page on the chapter's site, or contact the chapter there about Delta Academy.",
+  "phone": "",
+  "url": "https://www.csac-dst.org/",
+  "source": "https://www.csac-dst.org/",
+  "checked": "2026-12-01"
  }
 ]

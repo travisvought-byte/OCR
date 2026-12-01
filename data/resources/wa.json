@@ -336,5 +336,37 @@
   "url": "https://www.greaterseattlelinks.org/",
   "source": "https://www.greaterseattlelinks.org/scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-sgrho-delta-psi-sigma",
+  "name": "Delta Psi Sigma (Seattle Alumnae) Chapter, Sigma Gamma Rho Sorority",
+  "place": "Seattle, Washington",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Seattle graduate chapter of Sigma Gamma Rho. It awards a memorial scholarship to Seattle-area high school students and runs youth groups for girls 8 to 18, backed by its own foundation.",
+  "who": "Seattle-area students and girls ages 8-18",
+  "start": "Use the contact form on the chapter's site to ask about its scholarship or its youth groups for girls.",
+  "phone": "",
+  "url": "https://www.seattlesgrho.com/",
+  "source": "https://www.seattlesgrho.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-sgrho-zeta-phi-sigma",
+  "name": "Zeta Phi Sigma Alumnae Chapter, Sigma Gamma Rho Sorority",
+  "place": "Tacoma, Washington",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Tacoma graduate chapter of Sigma Gamma Rho. It gives annual scholarships, backpacks and school supplies, swim clinics and a youth symposium, and runs a diaper bank for families at Joint Base Lewis-McChord.",
+  "who": "Tacoma-area students and families",
+  "start": "See the chapter's scholarship page for its annual awards, or check its events page for upcoming community events.",
+  "phone": "",
+  "url": "https://www.tacomasgrho.org/",
+  "source": "https://www.tacomasgrho.org/",
+  "checked": "2026-12-01"
  }
 ]

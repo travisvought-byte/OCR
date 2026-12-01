@@ -244,5 +244,69 @@
   "url": "https://www.phoenixlinksinc.org/",
   "source": "https://www.phoenixlinksinc.org/leadership-in-action",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-phoenix-alumni-kappa-alpha-psi",
+  "name": "Phoenix Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Phoenix, Arizona",
+  "need": "lead",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "what": "Alumni chapter of Kappa Alpha Psi that runs a Kappa League mentoring program for young men with a yearly scholarship and awards showcase, plus a free family cookout and a backpack and school supply giveaway.",
+  "who": "Young men, students and families in metro Phoenix",
+  "start": "Check the chapter's website for its next BackPAC Giveaway or Kappa Kookout, or ask there about Kappa League.",
+  "phone": "",
+  "url": "https://phoenixkappas.com/",
+  "source": "https://phoenixkappas.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-tucson-sierra-vista-alumni-kappa-alpha-psi",
+  "name": "Tucson-Sierra Vista Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Tucson, Arizona",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "Southern Arizona alumni chapter of Kappa Alpha Psi whose Kappa League and Guide Right work offers youth mentoring, college prep help such as FAFSA awareness, and STEM activities.",
+  "who": "Youth and families in Tucson and Sierra Vista",
+  "start": "Email the chapter through its contact page to ask about joining a child in its Kappa League program.",
+  "phone": "",
+  "url": "https://tsvalumni.com/",
+  "source": "https://tsvalumni.com/kappa-league-guide-right/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-dst-west-valley-alumnae",
+  "name": "Arizona West Valley Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Avondale, Arizona",
+  "need": "school",
+  "also": [],
+  "what": "Chapter of the Black sorority serving the West Valley outside Phoenix, from Glendale and Peoria to Buckeye and Surprise. It runs youth programs, gives scholarships, and does community service with local partners.",
+  "who": "West Valley students and families",
+  "start": "Check the Educational Development page on the chapter's site for the next youth program application, or reach it through its Contact Us page.",
+  "phone": "",
+  "url": "https://dstazwestvalleyalumnae.org/",
+  "source": "https://dstazwestvalleyalumnae.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-archer-ragsdale-tuskegee-airmen",
+  "name": "Archer-Ragsdale Arizona Chapter, Tuskegee Airmen Inc.",
+  "place": "Glendale, Arizona",
+  "need": "veterans",
+  "also": [
+   "roots",
+   "school"
+  ],
+  "what": "Arizona chapter of Tuskegee Airmen Inc. that keeps the Tuskegee Airmen story alive, runs youth programs and a scholarship fund, and shares Arizona's Black aviation history through talks and a book.",
+  "who": "Students, veterans and anyone interested in Tuskegee Airmen history in Arizona",
+  "start": "Check the chapter's Scholarships page for the next application deadline, or request a speaker through its Speakers Bureau page.",
+  "phone": "",
+  "url": "https://aractai.org/",
+  "source": "https://aractai.org/",
+  "checked": "2026-12-01"
  }
 ]

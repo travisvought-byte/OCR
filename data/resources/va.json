@@ -690,5 +690,70 @@
   "url": "https://www.petersburgvalinks.com/",
   "source": "https://www.petersburgvalinks.com/programs-scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-omicron-omega-iota-phi-theta",
+  "name": "Omicron Omega Chapter, Iota Phi Theta Fraternity (Richmond)",
+  "place": "Richmond, Virginia",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Richmond's alumni chapter of Iota Phi Theta, chartered in 1984. It offers a book scholarship, supports an endowment at Virginia State University, and runs a back-to-school supply drive through its nonprofit arm.",
+  "who": "Richmond-area students and families.",
+  "start": "Use the Connect page on the chapter's website to ask about the book scholarship or the supply drive.",
+  "phone": "",
+  "url": "https://www.rvaiotas.org/",
+  "source": "https://www.rvaiotas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-beta-alpha-omega-iota-phi-theta",
+  "name": "Beta Alpha Omega Chapter, Iota Phi Theta Fraternity (Northern Virginia Iotas)",
+  "place": "Lorton, Virginia",
+  "need": "school",
+  "also": [
+   "organize",
+   "health"
+  ],
+  "what": "The Northern Virginia alumni chapter of Iota Phi Theta. Each year it gives two scholarships to young men graduating from high school, and it runs voter education work, including a podcast, plus health partnerships and St. Jude fundraising.",
+  "who": "Male high school seniors in Northern Virginia counties.",
+  "start": "Apply for the class-of-2026 scholarships on the chapter's Scholarships page.",
+  "phone": "571-762-2079",
+  "url": "https://www.novaiotas.org/",
+  "source": "https://www.novaiotas.org/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-aka-lambda-kappa-omega",
+  "name": "Lambda Kappa Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Fairfax, Virginia",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Fairfax County graduate chapter of Alpha Kappa Alpha. Its foundation has given more than $200,000 in college and medical school scholarships, and the chapter runs education and health programs in the county.",
+  "who": "Fairfax County students and residents",
+  "start": "Email the chapter at the address on its site to ask about scholarships and upcoming community events.",
+  "phone": "",
+  "url": "https://lambdakappaomega.wildapricot.org/",
+  "source": "https://lambdakappaomega.wildapricot.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-howard-baugh-tuskegee-airmen",
+  "name": "Howard Baugh Chapter, Tuskegee Airmen Inc.",
+  "place": "Petersburg, Virginia",
+  "need": "veterans",
+  "also": [
+   "school"
+  ],
+  "what": "Petersburg chapter that honors the World War II Tuskegee Airmen, helps Virginia youth pay for college through scholarships, and offers a speakers bureau.",
+  "who": "Virginia students and the Petersburg-area community",
+  "start": "Use the chapter's Contact page to ask about scholarships, or check its Events page for the next meeting.",
+  "phone": "",
+  "url": "https://www.hbc-tai.org/",
+  "source": "https://www.hbc-tai.org/",
+  "checked": "2026-12-01"
  }
 ]

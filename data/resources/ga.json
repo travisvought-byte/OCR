@@ -1107,5 +1107,22 @@
   "url": "https://athenslinksinc.org/",
   "source": "https://athenslinksinc.org/scholarship/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-atlanta-chapter-tuskegee-airmen",
+  "name": "Atlanta Chapter, Tuskegee Airmen Inc.",
+  "place": "Atlanta, Georgia",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Atlanta chapter, incorporated in 1976, that carries on the Tuskegee Airmen legacy through a youth S.T.R.E.A.M. program, aviation career awareness, scholarships and a Veterans Day event.",
+  "who": "Young people, families and veterans in metro Atlanta",
+  "start": "Apply for the Youth S.T.R.E.A.M. program from the Youth Programs menu, or visit the Membership page; membership is open to veterans and civilians.",
+  "phone": "",
+  "url": "https://atlantatai.org/",
+  "source": "https://atlantatai.org/",
+  "checked": "2026-12-01"
  }
 ]

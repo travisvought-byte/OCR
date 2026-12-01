@@ -214,5 +214,37 @@
   "url": "https://www.tulsalinks.org/",
   "source": "https://www.tulsalinks.org/scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-dst-oklahoma-city-alumnae",
+  "name": "Oklahoma City Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Oklahoma City chapter of the Black sorority, chartered in 1938. It mentors middle-school girls through Delta Academy (STEAM, leadership, service) and teen girls through Delta GEMS.",
+  "who": "Oklahoma City girls ages 11 to 18",
+  "start": "Apply online for Delta Academy (grades 6 to 8) or Delta GEMS (ages 14 to 18) using the forms on the chapter's site.",
+  "phone": "",
+  "url": "https://www.dstokcalumnae.org/",
+  "source": "https://www.dstokcalumnae.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-dst-tulsa-alumnae",
+  "name": "Tulsa Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Tulsa, Oklahoma",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Tulsa chapter of the Black sorority. It awards yearly scholarships to college-bound high school seniors and runs Delta Academy and Delta GEMS for girls in grades 6 to 12.",
+  "who": "Tulsa high school seniors and girls in grades 6 to 12",
+  "start": "Download the yearly scholarship application from the chapter's site, or watch the site for the next Delta Academy and Delta GEMS sign-up.",
+  "phone": "",
+  "url": "https://dsttulsaalumnae.org/",
+  "source": "https://dsttulsaalumnae.org/",
+  "checked": "2026-12-01"
  }
 ]

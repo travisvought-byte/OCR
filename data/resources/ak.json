@@ -142,5 +142,22 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-dst-alaska-alumnae",
+  "name": "Alaska Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Anchorage, Alaska",
+  "need": "school",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "Anchorage chapter of the Black sorority, chartered in 1959. It runs youth programs for girls and boys, offers a scholarship, supports breast cancer and women's runs, and makes advocacy trips to Juneau.",
+  "who": "Anchorage-area youth and families",
+  "start": "Use the scholarship application page on the chapter's site, or contact the chapter there about Delta Academy, EMBODI or Delta GEMS for a child aged 11 to 18.",
+  "phone": "",
+  "url": "https://www.dstalaskaalumnae.org/",
+  "source": "https://www.dstalaskaalumnae.org/",
+  "checked": "2026-12-01"
  }
 ]

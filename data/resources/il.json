@@ -878,5 +878,22 @@
   "url": "https://chicagoillinks.org/",
   "source": "https://chicagoillinks.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-chicago-dodo-tuskegee-airmen",
+  "name": "Chicago \"DODO\" Chapter, Tuskegee Airmen Inc.",
+  "place": "Chicago, Illinois",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Chicago chapter that runs aviation career education, STEM and mentoring, youth drone training, scholarships and an annual Bessie Coleman flyover, and lists resources for veterans.",
+  "who": "Chicago-area youth interested in aviation and aerospace, and veterans",
+  "start": "Choose a youth program from the Programs menu on the chapter's site, or use the Join link at the top of the page.",
+  "phone": "",
+  "url": "https://taichicago.org/",
+  "source": "https://taichicago.org/",
+  "checked": "2026-12-01"
  }
 ]

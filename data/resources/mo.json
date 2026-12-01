@@ -509,5 +509,54 @@
   "url": "https://www.gkclinksinc.org/",
   "source": "https://www.gkclinksinc.org/scholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-beta-omega-omega-psi-phi",
+  "name": "Beta Omega Chapter, Omega Psi Phi Fraternity",
+  "place": "Kansas City, Missouri",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Kansas City graduate chapter of Omega Psi Phi, chartered in 1922, that offers yearly scholarships for high school seniors and runs a high school essay contest and a Talent Hunt.",
+  "who": "High school students in the Kansas City area",
+  "start": "Have a high school senior fill out the chapter's online scholarship application before its spring deadline.",
+  "phone": "816-520-0203",
+  "url": "https://www.betaomega1922.com/beta-omega-chapter",
+  "source": "https://www.betaomega1922.com/programs/2026-scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-dst-kansas-city-alumnae",
+  "name": "Kansas City (Missouri) Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Kansas City, Missouri",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Kansas City chapter of the Black sorority. It runs Delta GEMS, Delta Academy and EMBODI for youth, offers a scholarship, and holds public events such as a free Black mental health forum.",
+  "who": "Kansas City youth and families",
+  "start": "Register for one of the chapter's free public events, or see the Programs page on its site about Delta GEMS, Delta Academy and EMBODI.",
+  "phone": "",
+  "url": "https://dstkcmo.org/",
+  "source": "https://dstkcmo.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-hugh-j-white-tuskegee-airmen",
+  "name": "Hugh J. White Chapter, Tuskegee Airmen Inc.",
+  "place": "St. Louis, Missouri",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "St. Louis chapter that preserves the history of Black World War II pilots and support crews, backs a youth aerospace and STEM academy, has held drone pilot classes, and promotes scholarships for high school seniors.",
+  "who": "Students, families and veterans in the St. Louis area",
+  "start": "Read the chapter's Scholarship page for the current senior scholarship, or download the membership form from its home page.",
+  "phone": "",
+  "url": "https://tuskegeeairmenstl.com/",
+  "source": "https://tuskegeeairmenstl.com/",
+  "checked": "2026-12-01"
  }
 ]

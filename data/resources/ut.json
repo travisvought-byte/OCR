@@ -252,5 +252,21 @@
   "url": "https://www.redemptionbank.com/",
   "source": "https://www.redemptionbank.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-dst-greater-salt-lake-alumnae",
+  "name": "Greater Salt Lake Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Salt Lake City, Utah",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Utah chapter of the Black sorority, chartered in 1988. It mentors girls ages 11 to 18 through Delta Academy and Delta GEMS, with a focus on self-esteem, STEM and school success.",
+  "who": "Girls and families in the Salt Lake and Ogden area",
+  "start": "Sign up for the chapter's community newsletter on its site to hear about youth program openings and public events.",
+  "phone": "",
+  "url": "https://utahdst.org/",
+  "source": "https://utahdst.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -210,5 +210,37 @@
   "url": "https://nbna.org/chapters/iowa-black-nurses-association/",
   "source": "https://nbna.org/chapters/iowa-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-zeta-kappa-lambda-education-foundation",
+  "name": "Zeta Kappa Lambda Education Foundation (Alpha Phi Alpha Fraternity)",
+  "place": "Johnston, Iowa",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "The education nonprofit set up by the Zeta Kappa Lambda alumni chapter of Alpha Phi Alpha. It funds the chapter's youth programs, awards college scholarships to high school seniors, and hosts an annual Black and Gold scholarship ball.",
+  "who": "High school seniors accepted to college.",
+  "start": "Check the scholarships page for the next application window; the 2026 round closed in April.",
+  "phone": "",
+  "url": "https://www.zkl06.org/",
+  "source": "https://www.zkl06.org/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-aka-iota-zeta-omega",
+  "name": "Iota Zeta Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Des Moines, Iowa",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Des Moines graduate chapter of Alpha Kappa Alpha. It runs the Ivy AKAdemy leadership workshops and Scholarship Cotillion for high schoolers, and a yearly MLK Day expungement clinic with Iowa Legal Aid.",
+  "who": "Des Moines-area teens in grades 9-12, and Iowans clearing old records",
+  "start": "Apply for the Ivy AKAdemy and Scholarship Cotillion through the form on the chapter's local programs page.",
+  "phone": "",
+  "url": "https://www.akaizo.org/",
+  "source": "https://www.akaizo.org/community-outreach/local-programs",
+  "checked": "2026-12-01"
  }
 ]
