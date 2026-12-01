@@ -1436,5 +1436,80 @@
   "url": "https://www.nabsw.org/",
   "source": "https://www.nabsw.org/memberships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "us-national-black-midwives-alliance",
+  "name": "National Black Midwives Alliance",
+  "place": "Nationwide",
+  "need": "health",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "A national alliance that advocates for Black midwives. It supports Black student midwives with scholarships, mentoring and webinars, and holds a national conference.",
+  "who": "Black midwives, student midwives and the families they serve",
+  "start": "Visit the alliance's site to learn about membership and the student scholarship.",
+  "phone": "",
+  "url": "https://blackmidwivesalliance.org/",
+  "source": "https://blackmidwivesalliance.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-sisters-in-loss",
+  "name": "Sisters in Loss",
+  "place": "Nationwide",
+  "need": "health",
+  "also": [],
+  "what": "A maternal health education group for Black women who have lived through pregnancy loss, infant loss or infertility. It runs a free weekly online grief support group, a podcast and an online community.",
+  "who": "Black women and families grieving a pregnancy or infant loss",
+  "start": "Sign up for the free Thursday night online support group from the site.",
+  "phone": "",
+  "url": "https://sistersinloss.com/",
+  "source": "https://sistersinloss.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-chocolate-milk-cafe",
+  "name": "Chocolate Milk Cafe",
+  "place": "Nationwide",
+  "need": "health",
+  "also": [],
+  "what": "A peer-led breastfeeding support group for families of the African Diaspora, with chapters in several states. Monthly meetings are free and led by trained facilitators.",
+  "who": "Black families who breastfeed or provide human milk",
+  "start": "Find a chapter meeting through the site or the Contact Us page.",
+  "phone": "",
+  "url": "https://chocolatemilkcafe.org/",
+  "source": "https://chocolatemilkcafe.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-black-girls-breastfeeding-club",
+  "name": "Black Girls' Breastfeeding Club",
+  "place": "Nationwide",
+  "need": "health",
+  "also": [],
+  "what": "An online hub of breastfeeding information and encouragement centered on Black mothers. It shares resources, including on Black maternal mental health, and keeps a directory of support groups.",
+  "who": "Black breastfeeding mothers",
+  "start": "Browse the Support Group Directory on the site to find a group near you.",
+  "phone": "",
+  "url": "https://www.blackgirlsbreastfeedingclub.com/",
+  "source": "https://www.blackgirlsbreastfeedingclub.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-sista-midwife-productions",
+  "name": "Sista Midwife Productions",
+  "place": "Nationwide",
+  "need": "health",
+  "also": [
+   "work"
+  ],
+  "what": "A birth advocacy training and consulting group focused on Black birth workers and better births for Black women. It trains new doulas and links to directories for finding a Black doula or Black midwife.",
+  "who": "Black families and people entering birth work",
+  "start": "Use the Find a Black Doula or Find a Black Midwife links on the site, or look at the doula training.",
+  "phone": "",
+  "url": "https://www.sistamidwife.com/",
+  "source": "https://www.sistamidwife.com/",
+  "checked": "2026-12-01"
  }
 ]

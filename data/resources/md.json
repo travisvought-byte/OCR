@@ -810,5 +810,21 @@
   "url": "https://realestatebrokersofbaltimore.com/",
   "source": "https://realestatebrokersofbaltimore.com/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-bloom-collective",
+  "name": "The Bloom Collective",
+  "place": "Baltimore, Maryland",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A perinatal wellness center started by Black women birth workers. It offers birth and postpartum doula care, childbirth classes and lactation help on a free to sliding-scale basis, plus a mutual aid program with diapers, wipes and groceries.",
+  "who": "Black, Latine and Indigenous families in Baltimore",
+  "start": "Call 443-961-4990 or book a discovery call through the collective's site.",
+  "phone": "443-961-4990",
+  "url": "https://bloominbaltimore.com/",
+  "source": "https://bloominbaltimore.com/what-we-do-2/",
+  "checked": "2026-12-01"
  }
 ]

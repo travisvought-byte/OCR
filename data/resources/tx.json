@@ -1227,5 +1227,21 @@
   "url": "https://tabse.net/",
   "source": "https://tabse.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-shades-of-blue-project",
+  "name": "The Shades of Blue Project",
+  "place": "Houston, Texas",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Houston group focused on the mental health of Black mothers and birthing people. It runs support groups, some online, gives prenatal and postpartum care packages for basic needs, and holds events such as Black Maternal Mental Health Week.",
+  "who": "Black mothers before, during and after childbirth",
+  "start": "Join a support group from the Support page, or send a request through the Services form.",
+  "phone": "",
+  "url": "https://www.shadesofblueproject.org/",
+  "source": "https://www.shadesofblueproject.org/",
+  "checked": "2026-12-01"
  }
 ]

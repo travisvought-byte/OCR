@@ -927,5 +927,22 @@
   "url": "https://abclt.org/",
   "source": "https://abclt.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-darkness-rising-project",
+  "name": "Darkness RISING Project",
+  "place": "Raleigh, North Carolina",
+  "need": "health",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "what": "Nonprofit that uses music and the arts to support healing in the Black community. It offers free wellness workshops, help finding a Black therapist, funded therapy for people of color leaving the justice system, and an annual arts and mental health block party.",
+  "who": "Black community members, youth and adults",
+  "start": "Use the Get a Black Therapist or REBUILD link on the website, or sign up for the free resource packet.",
+  "phone": "",
+  "url": "https://darknessrisingproject.org/",
+  "source": "https://darknessrisingproject.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -448,5 +448,21 @@
   "url": "https://bcdiseattle.org/",
   "source": "https://bcdiseattle.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-therapy-fund-foundation",
+  "name": "Therapy Fund Foundation",
+  "place": "Seattle, Washington",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "Nonprofit that pays for free therapy for Black community members facing money hardship, with a directory of vetted clinicians. It also runs youth and family programs and trains Black behavioral health workers.",
+  "who": "Black community members in Washington",
+  "start": "Fill out the Free Therapy Fund application or intake form on the website.",
+  "phone": "",
+  "url": "https://therapyfundfoundation.org/",
+  "source": "https://therapyfundfoundation.org/",
+  "checked": "2026-12-01"
  }
 ]
