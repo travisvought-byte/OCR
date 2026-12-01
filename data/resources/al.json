@@ -811,5 +811,38 @@
   "url": "https://ala-lawyers.org/",
   "source": "https://ala-lawyers.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-nsbe-montgomery-professionals",
+  "name": "NSBE Montgomery Professionals",
+  "place": "Montgomery, Alabama",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It runs NSBE Jr. mentoring and STEM activities for K-12 students, a free yearly Engineering Day at the Park, scholarships for River Region students, and career and networking programs.",
+  "who": "Black engineering professionals and students in the Montgomery area, plus K-12 youth",
+  "start": "Join through the membership page on the chapter's site or reach out on its Contact page.",
+  "phone": "",
+  "url": "https://www.nsbe-mp.org/",
+  "source": "https://www.nsbe-mp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-nsbe-north-alabama-professionals",
+  "name": "North Alabama NSBE Professionals",
+  "place": "Huntsville, Alabama",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It holds general body meetings for members and awards STEM scholarships to students in North Alabama.",
+  "who": "Black engineering professionals and students in North Alabama",
+  "start": "Attend a general body meeting listed on the chapter's site or fill out its membership form.",
+  "phone": "",
+  "url": "https://www.nsbe-northalabamaae.com/",
+  "source": "https://www.nsbe-northalabamaae.com/",
+  "checked": "2026-12-01"
  }
 ]

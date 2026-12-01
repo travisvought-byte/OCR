@@ -648,5 +648,39 @@
   "url": "https://www.rdublackmba.org/",
   "source": "https://www.rdublackmba.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-old-north-state-medical-society",
+  "name": "Old North State Medical Society",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "North Carolina's statewide society of Black physicians, listed by the NMA as its state affiliate. It holds two yearly conferences, runs youth mentoring and a speakers bureau, and shares health information on vaccines, mental health, Medicaid and HIV.",
+  "who": "Black physicians, medical students and young people across North Carolina.",
+  "start": "Use the Become A Member page on its site.",
+  "phone": "",
+  "url": "https://onsms.org/",
+  "source": "https://onsms.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nsbe-research-triangle-professionals",
+  "name": "NSBE Research Triangle Professionals (NSBE RTP)",
+  "place": "Durham, North Carolina",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It offers professional, college and NSBE Jr. memberships, learning resources for younger students, job listings and volunteer opportunities.",
+  "who": "Black engineering professionals and students in the Raleigh-Durham area, plus K-12 youth",
+  "start": "Join through the professionals membership page on the chapter's site or email pr@nsbertp.org.",
+  "phone": "",
+  "url": "https://www.nsbertp.org/",
+  "source": "https://www.nsbertp.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -324,5 +324,55 @@
   "url": "https://www.100bmtc.org/",
   "source": "https://www.100bmtc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-bdpa-twin-cities",
+  "name": "BDPA Twin Cities",
+  "place": "Saint Paul, Minnesota",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the national BDPA (formerly Black Data Processing Associates). It teaches young people to code, from Scratch for grades 3-6 to Python and web development for grades 6-12, fields a high school coding competition team, and adds career exploration with mentors and guest speakers.",
+  "who": "Black tech professionals and students in the Twin Cities, plus youth in grades 3-12",
+  "start": "Sign a young person up on the youth registration page of the chapter's site, or use its volunteer page to teach or mentor.",
+  "phone": "",
+  "url": "https://www.bdpatc.org/",
+  "source": "https://www.bdpatc.org/mission-and-vision",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-bdpa-southern-minnesota",
+  "name": "BDPA Southern Minnesota",
+  "place": "Rochester, Minnesota",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the national BDPA (formerly Black Data Processing Associates) based in Rochester. Its main program trains high school students for the national High School Computer Competition, and it also gives scholarships and offers mentoring and career resources to members.",
+  "who": "Black tech professionals and students in southern Minnesota, plus high school students",
+  "start": "Use the contact form or membership page on the chapter's site to join or ask about the youth coding program.",
+  "phone": "",
+  "url": "https://www.bdpasmn.org/",
+  "source": "https://www.bdpasmn.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-nsbe-twin-cities-professionals-chapter",
+  "name": "NSBE Twin Cities Professionals Chapter (NSBE TCPC)",
+  "place": "Minneapolis, Minnesota",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It offers scholarships, a job board and member resume database, and member events such as a charity golf tournament.",
+  "who": "Black engineering professionals and students in the Twin Cities",
+  "start": "Use the membership page on the chapter's site.",
+  "phone": "",
+  "url": "https://www.nsbetcpc.org/",
+  "source": "https://www.nsbetcpc.org/",
+  "checked": "2026-12-01"
  }
 ]

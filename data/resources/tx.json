@@ -877,5 +877,73 @@
   "url": "https://htxblackmba.org/",
   "source": "https://htxblackmba.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-cv-roman-medical-society",
+  "name": "C.V. Roman Medical Society",
+  "place": "Dallas, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The Dallas-Fort Worth chapter of the National Medical Association for Black physicians. It gives medical student scholarships, mentors students, and runs community engagement programs.",
+  "who": "Black physicians and medical students in Dallas-Fort Worth.",
+  "start": "Use the Become a Member page on its site.",
+  "phone": "",
+  "url": "https://nmadfw.org/",
+  "source": "https://nmadfw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-houston-medical-forum",
+  "name": "Houston Medical Forum",
+  "place": "Houston, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Houston society of physicians of African descent, listed by the NMA as a local affiliate. It mentors, gives a medical student scholarship, does community outreach, and keeps a Find a Doctor directory.",
+  "who": "Black physicians and medical students in greater Houston, and people looking for a Black doctor.",
+  "start": "Use the Become a Member page on its site, or its Find a Doctor directory to look for a physician.",
+  "phone": "",
+  "url": "https://houstonmedicalforum.org/",
+  "source": "https://houstonmedicalforum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-nsbe-dallas-fort-worth",
+  "name": "NSBE Dallas/Ft. Worth Chapter (NSBE DFW)",
+  "place": "Dallas, Texas",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers for the Dallas-Fort Worth area. It offers professional development, mentoring and career placement help, college and pre-college programs, community service, and scholarships for students.",
+  "who": "Black engineering professionals and students in Dallas-Fort Worth, plus pre-college youth",
+  "start": "Register as a member through the Join Now button on the chapter's site.",
+  "phone": "",
+  "url": "https://www.nsbedfw.org/",
+  "source": "https://www.nsbedfw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-nsbe-houston-professionals",
+  "name": "NSBE Houston Professionals",
+  "place": "Houston, Texas",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It runs Fresh Start STEM workshops for grades 3-12 each spring and fall, awards scholarships to STEM students, and offers professional development, NSBE Jr. and college programs.",
+  "who": "Black engineering professionals and students in the Houston area, plus youth in grades 3-12",
+  "start": "Join through the Join NSBE HP page on the chapter's site or attend a general body meeting it lists.",
+  "phone": "",
+  "url": "https://www.nsbehouston.org/",
+  "source": "https://www.nsbehouston.org/",
+  "checked": "2026-12-01"
  }
 ]

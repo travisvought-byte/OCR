@@ -522,5 +522,22 @@
   "url": "https://www.olddominionbarassociation.com/",
   "source": "https://www.olddominionbarassociation.com/history",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-greater-norfolk-medical-society",
+  "name": "Greater Norfolk Medical Society",
+  "place": "Chesapeake, Virginia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Norfolk-area society of Black physicians that won the NMA's 2025 Small Local Society Award. It offers scholarships and mentoring, health forums under its Passport To Good Health effort, and student events such as a career day and So You Want To Be A Doctor.",
+  "who": "Black physicians, students and residents in the Norfolk and Hampton Roads area.",
+  "start": "See the membership page on its site.",
+  "phone": "",
+  "url": "https://gnmsshr.com/",
+  "source": "https://gnmsshr.com/",
+  "checked": "2026-12-01"
  }
 ]

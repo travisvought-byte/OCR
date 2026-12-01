@@ -465,6 +465,13 @@
 "Orlando"
 ]
 ],
+"FL|Palm Beach Gardens, Florida": [
+[
+26.8234,
+-80.1386,
+"Palm Beach Gardens"
+]
+],
 "FL|Pensacola, Florida": [
 [
 30.4213,
@@ -477,6 +484,13 @@
 26.1342,
 -80.2318,
 "Plantation"
+]
+],
+"FL|Sarasota, Florida": [
+[
+27.3364,
+-82.5306,
+"Sarasota"
 ]
 ],
 "FL|South Palm Beach County, Florida": [],
@@ -1227,6 +1241,20 @@
 "Saint Cloud"
 ]
 ],
+"MN|Rochester, Minnesota": [
+[
+44.0216,
+-92.4699,
+"Rochester"
+]
+],
+"MN|Saint Paul, Minnesota": [
+[
+44.9444,
+-93.0933,
+"Saint Paul"
+]
+],
 "MN|St. Paul, Minnesota": [
 [
 44.9444,
@@ -1723,6 +1751,7 @@
 "Jamaica"
 ]
 ],
+"NY|New Hyde Park, New York": [],
 "NY|New York City, New York": [
 [
 40.7143,

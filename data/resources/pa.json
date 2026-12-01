@@ -488,5 +488,38 @@
   "url": "https://www.nbmbaa-philly.org/",
   "source": "https://www.nbmbaa-philly.org/upcoming-events.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-medical-society-of-eastern-pennsylvania",
+  "name": "Medical Society of Eastern Pennsylvania",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The Greater Philadelphia affiliate of the National Medical Association for Black physicians. It runs an MCAT prep bootcamp, a career awareness program and a scholarship, supports residents, and hosts a health radio show and a lecture series.",
+  "who": "Black physicians, residents, medical students and premed students in the Philadelphia area.",
+  "start": "Use the membership page on its site, or look there for its MCAT bootcamp and scholarship.",
+  "phone": "",
+  "url": "https://blackdoctorsphiladelphia.com/",
+  "source": "https://blackdoctorsphiladelphia.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-nsbe-greater-philadelphia-professionals",
+  "name": "NSBE Greater Philadelphia Professionals Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. Its site shares the chapter's mission, events calendar and scholarship banquet, and signs up new members.",
+  "who": "Black engineering professionals and students in the Philadelphia area",
+  "start": "Use the Become a Member page on the chapter's site.",
+  "phone": "",
+  "url": "https://www.nsbephilly.org/",
+  "source": "https://www.nsbephilly.org/",
+  "checked": "2026-12-01"
  }
 ]

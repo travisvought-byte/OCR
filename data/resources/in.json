@@ -285,5 +285,22 @@
   "url": "https://www.ncbwnwi.org/",
   "source": "https://www.ncbwnwi.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "in-aesculapian-medical-society",
+  "name": "Aesculapian Medical Society",
+  "place": "Indianapolis, Indiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "One of the oldest NMA chapters, this Indianapolis society of Black physicians offers mentorship, continuing education and student scholarships, and holds community programs such as a women's health Wellness Wednesday.",
+  "who": "Black physicians, health students and residents in Indianapolis.",
+  "start": "Call 317-697-7157 or pick a level on the membership page of its site.",
+  "phone": "317-697-7157",
+  "url": "https://www.aesculapianmedicalsociety.org/",
+  "source": "https://www.aesculapianmedicalsociety.org/",
+  "checked": "2026-12-01"
  }
 ]

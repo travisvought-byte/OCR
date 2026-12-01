@@ -744,5 +744,73 @@
   "url": "https://www.tjreddickbar.com/",
   "source": "https://tjreddickbar.com/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-bay-area-medical-association",
+  "name": "Bay Area Medical Association",
+  "place": "Tampa, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "The Tampa Bay affiliate of the National Medical Association, a nonprofit that brings Black physicians together across specialties. It offers doctors networking and resources and works on community health and health equity with local partners.",
+  "who": "Black physicians in the Tampa Bay area.",
+  "start": "Use the membership page on its site.",
+  "phone": "",
+  "url": "https://bamadocs.org/",
+  "source": "https://bamadocs.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-gulf-coast-medical-society",
+  "name": "Gulf Coast Medical Society",
+  "place": "Sarasota, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "An NMA constituent society for Black physicians on Florida's Gulf Coast. It offers members mentoring and networking, and works on care, education, career exposure and youth development for underserved communities.",
+  "who": "Black physicians and young people interested in health careers in the Sarasota area.",
+  "start": "Call 941-444-9987 or see the membership page on its site.",
+  "phone": "941-444-9987",
+  "url": "https://www.gulfcoastmedicalsociety.org/",
+  "source": "https://www.gulfcoastmedicalsociety.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-t-leroy-jefferson-medical-society",
+  "name": "T. Leroy Jefferson Medical Society",
+  "place": "Palm Beach Gardens, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Palm Beach County society of Black physicians, part of the NMA and named its 2024 Large Society of the Year. It holds health fairs and community health education, and offers mentoring, scholarships and a health careers symposium for students.",
+  "who": "Black physicians, students and residents in Palm Beach County.",
+  "start": "Call 561-318-0814 or use the Join/Renew page on its site.",
+  "phone": "561-318-0814",
+  "url": "https://www.tljmedicalsociety.org/",
+  "source": "https://www.tljmedicalsociety.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-nsbe-central-florida-professionals",
+  "name": "NSBE Central Florida Professionals",
+  "place": "Orlando, Florida",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It offers professional development and networking, advises college chapters, runs NSBE Jr. STEM outreach and robotics for K-12 students, and pairs UCF students with professional mentors.",
+  "who": "Black engineering professionals and students in Central Florida, plus K-12 youth",
+  "start": "Attend a general body meeting listed on the chapter's site or use its Join Now button.",
+  "phone": "",
+  "url": "https://www.nsbecfp.org/",
+  "source": "https://www.nsbecfp.org/",
+  "checked": "2026-12-01"
  }
 ]

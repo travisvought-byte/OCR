@@ -447,5 +447,39 @@
   "url": "https://wabjdc.org/",
   "source": "https://wabjdc.org/about-wabj",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-medico-chirurgical-society",
+  "name": "Medico-Chirurgical Society of DC (Med-Chi)",
+  "place": "Washington, District of Columbia",
+  "need": "health",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Founded in 1872, Med-Chi is Washington's society of Black physicians and a local NMA affiliate. It supports Black doctors and speaks up for fair access to care and more Black representation in medicine.",
+  "who": "Black physicians and medical students in Washington, DC.",
+  "start": "Join or renew through the membership page on its site.",
+  "phone": "",
+  "url": "https://www.medchidc.org/",
+  "source": "https://www.medchidc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-nsbe-dc-professionals",
+  "name": "NSBE DC Professionals",
+  "place": "Washington, District of Columbia",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers for the DC area. It runs a K-12 Pre-College Initiative, mentoring for college STEM students, professional development and leadership training, and scholarships for high school seniors and college students.",
+  "who": "Black engineering professionals and students in the DC region, plus K-12 youth",
+  "start": "Join or renew through the membership page on the chapter's site or email info@nsbedc.org.",
+  "phone": "",
+  "url": "https://nsbedc.org/",
+  "source": "https://nsbedc.org/",
+  "checked": "2026-12-01"
  }
 ]

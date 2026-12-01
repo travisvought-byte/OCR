@@ -186,5 +186,22 @@
   "url": "https://www.cosblackchamber.com/",
   "source": "https://business.cosblackchamber.com/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-mile-high-medical-society",
+  "name": "Mile High Medical Society",
+  "place": "Denver, Colorado",
+  "need": "health",
+  "also": [
+   "school",
+   "lead"
+  ],
+  "what": "The Denver chapter of the National Medical Association for Black physicians. It mentors students, funds a scholarship for Black students at the University of Colorado School of Medicine, and holds high school career exploration events.",
+  "who": "Black physicians, medical students and students thinking about medicine in the Denver area.",
+  "start": "Reach the society through the Contact Us page on its site.",
+  "phone": "",
+  "url": "https://www.milehighmedicalsociety.org/",
+  "source": "https://www.milehighmedicalsociety.org/",
+  "checked": "2026-12-01"
  }
 ]

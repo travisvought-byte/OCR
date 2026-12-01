@@ -511,5 +511,22 @@
   "url": "https://www.pdfcu.org/",
   "source": "https://www.pdfcu.org/our-history",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-palmetto-medical-dental-pharmaceutical-association",
+  "name": "Palmetto Medical, Dental & Pharmaceutical Association",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "South Carolina's association of Black physicians, dentists and pharmacists, and the state part of the NMA. It supports and speaks for its members and posts health education on topics like colorectal cancer and children's dental health.",
+  "who": "Black physicians, dentists, pharmacists and health students in South Carolina.",
+  "start": "Join through the members page on its site; students and residents join free.",
+  "phone": "",
+  "url": "https://www.pmdpa.org/",
+  "source": "https://www.pmdpa.org/",
+  "checked": "2026-12-01"
  }
 ]

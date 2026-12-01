@@ -824,5 +824,22 @@
   "url": "https://aabj.org/",
   "source": "https://aabj.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-georgia-state-medical-association",
+  "name": "Georgia State Medical Association",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The Georgia state affiliate of the National Medical Association, made up of Black physicians. It holds a yearly convention with continuing education, gives medical student scholarships, runs a mentorship program, and shares consumer health education on topics like cancer, heart disease and immunizations.",
+  "who": "Black physicians and medical students across Georgia.",
+  "start": "Call 404-752-1564 or use the membership and dues page on its site.",
+  "phone": "404-752-1564",
+  "url": "https://gsmanet.org/",
+  "source": "https://gsmanet.org/",
+  "checked": "2026-12-01"
  }
 ]
