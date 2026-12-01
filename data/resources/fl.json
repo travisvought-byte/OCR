@@ -659,5 +659,56 @@
   "url": "https://pbcbna.nursingnetwork.com/",
   "source": "https://pbcbna.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-ncbw-south-palm-beach",
+  "name": "National Coalition of 100 Black Women, South Palm Beach County Chapter",
+  "place": "South Palm Beach County, Florida",
+  "need": "join",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "Chapter for southern Palm Beach County focused on wellness, learning, wealth building and public policy, with a Sisternomics money event.",
+  "who": "Black women and girls in southern Palm Beach County",
+  "start": "Apply through the membership page or email info@ncbwspbc.org.",
+  "phone": "",
+  "url": "https://www.ncbw100spbc.org/",
+  "source": "https://www.ncbw100spbc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-ncbw-tampa-bay",
+  "name": "National Coalition of 100 Black Women, Tampa Bay Area Chapter",
+  "place": "Tampa, Florida",
+  "need": "join",
+  "also": [
+   "lead",
+   "school"
+  ],
+  "what": "Holds a yearly 100 Girls Summit and Goal Getters events for girls, gives scholarships, and works on health, education, money and leadership.",
+  "who": "Black women and girls in the Tampa Bay area",
+  "start": "See the membership page, or write to P.O. Box 11981, Tampa, FL 33680.",
+  "phone": "",
+  "url": "https://www.nc100bwtampabay.org/",
+  "source": "https://www.nc100bwtampabay.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-ncbw-west-palm-beach",
+  "name": "National Coalition of 100 Black Women, West Palm Beach Chapter",
+  "place": "West Palm Beach, Florida",
+  "need": "join",
+  "also": [
+   "lead",
+   "health"
+  ],
+  "what": "Chapter active for about 28 years. It works on economic empowerment, education and mentoring, leadership, health and public policy.",
+  "who": "Black women and girls in the West Palm Beach area",
+  "start": "Use the Become a Member page or email info@ncbw-wpbchapter.org.",
+  "phone": "",
+  "url": "https://ncbw-wpbchapter.org/",
+  "source": "https://ncbw-wpbchapter.org/",
+  "checked": "2026-12-01"
  }
 ]

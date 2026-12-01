@@ -1404,5 +1404,37 @@
   "url": "https://mlt.org/career-prep",
   "source": "https://mlt.org/career-prep",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "us-national-black-child-development-institute",
+  "name": "National Black Child Development Institute (NBCDI) and its Local Village Network",
+  "place": "Nationwide",
+  "need": "aid",
+  "also": [
+   "school"
+  ],
+  "what": "National nonprofit for Black children and their families. It pushes for early learning and Head Start, works on infant and maternal health and family child care, publishes research for parents and educators, and links people to volunteer local villages in several metro areas.",
+  "who": "Black children, parents and early educators",
+  "start": "Open the Local Village Network page to see which villages are active near you, or call the national office at 202-833-2220.",
+  "phone": "202-833-2220",
+  "url": "https://www.nbcdi.org/",
+  "source": "https://www.nbcdi.org/strength-in-community-our-national-village-network/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-national-association-of-black-social-workers",
+  "name": "National Association of Black Social Workers (NABSW)",
+  "place": "Nationwide",
+  "need": "join",
+  "also": [
+   "aid"
+  ],
+  "what": "Member group for Black social workers and human service workers that advocates for Black families and communities and holds a yearly national conference. Its local chapters, including student chapters at HBCUs and other colleges, cover about 30 states and DC.",
+  "who": "Black social workers, students and the communities they serve",
+  "start": "Use the national Join a Chapter page to pick the chapter nearest you, or call the national office at 202-678-4570 on weekdays, 9 to 5 Eastern.",
+  "phone": "202-678-4570",
+  "url": "https://www.nabsw.org/",
+  "source": "https://www.nabsw.org/memberships",
+  "checked": "2026-12-01"
  }
 ]

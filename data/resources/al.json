@@ -760,5 +760,39 @@
   "url": "https://stillman.edu/",
   "source": "https://stillman.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-ncbw-central-alabama",
+  "name": "National Coalition of 100 Black Women, Central Alabama Chapter",
+  "place": "Hoover, Alabama",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Local chapter of a national advocacy group for Black women. It runs a yearly scholarship and awards brunch and has held health lunch-and-learns in the Birmingham area.",
+  "who": "Black women and girls in central Alabama",
+  "start": "Open the membership page on the chapter site or email info@ncbwcentral-al.org.",
+  "phone": "",
+  "url": "https://ncbwcentral-al.org/",
+  "source": "https://ncbwcentral-al.org/news-events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-ncbw-greater-huntsville",
+  "name": "National Coalition of 100 Black Women, Greater Huntsville Area Chapter",
+  "place": "Huntsville, Alabama",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "North Alabama chapter that mentors girls through its Because I Am A Girl program, gives scholarships, and works on health and money skills for Black women.",
+  "who": "Black women and girls in North Alabama",
+  "start": "Read the prospective members page, or write to P.O. Box 22554, Huntsville, AL 35814.",
+  "phone": "",
+  "url": "https://nc100bwghac.org/",
+  "source": "https://nc100bwghac.org/",
+  "checked": "2026-12-01"
  }
 ]

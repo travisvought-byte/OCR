@@ -39,6 +39,13 @@
 "Gadsden"
 ]
 ],
+"AL|Hoover, Alabama": [
+[
+33.4054,
+-86.8114,
+"Hoover"
+]
+],
 "AL|Huntsville, Alabama": [
 [
 34.7304,
@@ -444,6 +451,7 @@
 "Plantation"
 ]
 ],
+"FL|South Palm Beach County, Florida": [],
 "FL|St. Petersburg, Florida": [
 [
 27.7709,
@@ -528,6 +536,13 @@
 32.461,
 -84.9877,
 "Columbus"
+]
+],
+"GA|Decatur, Georgia": [
+[
+33.7748,
+-84.2963,
+"Decatur"
 ]
 ],
 "GA|Dublin, Georgia": [
@@ -1045,6 +1060,7 @@
 "Suitland"
 ]
 ],
+"MD|Upper Marlboro, Maryland": [],
 "ME|Bangor, Maine": [
 [
 44.7988,
@@ -1440,6 +1456,7 @@
 ]
 ],
 "NH|Statewide": [],
+"NJ|Bergen County, New Jersey": [],
 "NJ|East Brunswick, New Jersey": [
 [
 40.4279,
@@ -1646,6 +1663,13 @@
 40.8079,
 -73.9454,
 "Harlem"
+]
+],
+"NY|Islip, New York": [
+[
+40.7298,
+-73.2104,
+"Islip"
 ]
 ],
 "NY|Jamaica (Queens), New York": [
@@ -2204,6 +2228,13 @@
 "Alexandria"
 ]
 ],
+"VA|Arlington, Virginia": [
+[
+38.881,
+-77.1043,
+"Arlington"
+]
+],
 "VA|Charlottesville, Virginia": [
 [
 38.0293,
@@ -2218,6 +2249,7 @@
 "Chesapeake"
 ]
 ],
+"VA|Dumfries, Virginia": [],
 "VA|Fort Monroe, Hampton Roads, Virginia": [
 [
 37.0299,

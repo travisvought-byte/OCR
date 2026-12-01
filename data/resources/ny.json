@@ -602,5 +602,39 @@
   "url": "https://www.suffolkcountybna.com/",
   "source": "https://www.suffolkcountybna.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-ncbw-manhattan",
+  "name": "National Coalition of 100 Black Women, Manhattan Chapter",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [
+   "health",
+   "lead"
+  ],
+  "what": "Chartered in 1992. It holds community days, a money-skills series, health talks, school-plan help for parents, and voting-rights advocacy.",
+  "who": "Black women and girls in New York City",
+  "start": "Call 929-630-2669 or see the prospective members page.",
+  "phone": "929-630-2669",
+  "url": "https://www.ncbwmanhattan.org/",
+  "source": "https://www.ncbwmanhattan.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-ncbw-suffolk",
+  "name": "NCBW Suffolk County Chapter",
+  "place": "Islip, New York",
+  "need": "join",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "Suffolk County chapter of the National Coalition of 100 Black Women, running health fairs, cancer and obesity awareness, money workshops, an HBCU college fair, scholarships and girls' programs.",
+  "who": "Black women and girls in Suffolk County",
+  "start": "Call 631-620-8489 or email ncbwscinfo@gmail.com.",
+  "phone": "631-620-8489",
+  "url": "https://ncbwsc.org/",
+  "source": "https://ncbwsc.org/events",
+  "checked": "2026-12-01"
  }
 ]
