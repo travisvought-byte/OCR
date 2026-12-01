@@ -810,5 +810,39 @@
   "url": "https://thurgoodmarshallbarassociation.org/",
   "source": "https://thurgoodmarshallbarassociation.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-charles-r-drew-medical-society",
+  "name": "Charles R. Drew Medical Society",
+  "place": "Los Angeles, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The Los Angeles affiliate of the National Medical Association, a society of Black physicians. It holds monthly member meetings, runs mentorship forums, and gives a yearly medical student scholarship.",
+  "who": "Black physicians and medical students in Los Angeles.",
+  "start": "Use the Join CRDMS page on its site, or check its medical student scholarship (2026 deadline December 17).",
+  "phone": "",
+  "url": "https://www.drewmedicalsociety.org/",
+  "source": "https://www.drewmedicalsociety.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-sinkler-miller-medical-association",
+  "name": "Sinkler Miller Medical Association",
+  "place": "Oakland, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Bay Area society of Black physicians, listed by the NMA as a local affiliate. It mentors future doctors through scholarships and a Future Physician Academy, and does advocacy and community health education.",
+  "who": "Black physicians and medical students in the East Bay and wider Bay Area.",
+  "start": "Call 510-675-7899 or use the membership page on its site.",
+  "phone": "510-675-7899",
+  "url": "https://sinklermiller.org/",
+  "source": "https://sinklermiller.org/about/",
+  "checked": "2026-12-01"
  }
 ]

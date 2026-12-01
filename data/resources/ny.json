@@ -687,5 +687,56 @@
   "url": "https://www.nyabj.org/",
   "source": "https://nyabj.org/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-manhattan-central-medical-society",
+  "name": "Manhattan Central Medical Society",
+  "place": "New York, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A Harlem-based local affiliate of the National Medical Association for Black physicians. It holds regular meetings and health talks, such as a lecture on GLP-1 drugs and diabetes care, and raises awareness of issues like suicide among Black men.",
+  "who": "Black physicians in Manhattan.",
+  "start": "See the membership dues page on its site.",
+  "phone": "",
+  "url": "https://mcmsnma.org/",
+  "source": "https://mcmsnma.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-mccune-smith-cordice-medical-society",
+  "name": "McCune Smith Cordice Medical Society",
+  "place": "New Hyde Park, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Long Island society of minority physicians in the NMA's Region 1. It offers networking, webinars and continuing education, and helps medical students and residents with residency guidance and mentor connections.",
+  "who": "Black and minority physicians, residents and medical students on Long Island.",
+  "start": "Join or renew through the membership plans page on its site.",
+  "phone": "",
+  "url": "https://www.mcscmedsociety.org/",
+  "source": "https://www.mcscmedsociety.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-nsbe-nyc-professionals",
+  "name": "NSBE NYC Professionals",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It offers mentoring for college students and young adults, professional and technical workshops, networking mixers, a pre-college initiative, scholarships and the Black Tech Honors awards.",
+  "who": "Black engineering and tech professionals and students in New York City",
+  "start": "Call 646-854-6641 or sign up through the membership page on the chapter's site.",
+  "phone": "646-854-6641",
+  "url": "https://nsbenyc.org/",
+  "source": "https://nsbenyc.org/",
+  "checked": "2026-12-01"
  }
 ]

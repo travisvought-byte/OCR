@@ -574,5 +574,38 @@
   "url": "https://ncbwmetrobr.org/",
   "source": "https://ncbwmetrobr.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-new-orleans-medical-association",
+  "name": "New Orleans Medical Association",
+  "place": "New Orleans, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The New Orleans metro chapter of the National Medical Association, serving physicians of African descent and their patients. It holds member meetings, mixers with medical student groups, and community health events, including talks on colon cancer screening and maternal health.",
+  "who": "Black physicians, medical students and residents in the New Orleans area.",
+  "start": "Email the chapter through the Contact Us link on its site to ask about membership.",
+  "phone": "",
+  "url": "https://www.mynoma.org/",
+  "source": "https://www.mynoma.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-nsbe-nola-professionals",
+  "name": "NSBE NOLA Professionals",
+  "place": "New Orleans, Louisiana",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers in New Orleans. It holds general body meetings and a Louisiana gala night for members.",
+  "who": "Black engineering professionals in the New Orleans area",
+  "start": "Email info@nsbenola.org or attend a general body meeting listed on the chapter's site.",
+  "phone": "",
+  "url": "https://www.nsbenola.org/",
+  "source": "https://www.nsbenola.org/",
+  "checked": "2026-12-01"
  }
 ]

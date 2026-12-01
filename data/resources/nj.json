@@ -351,5 +351,39 @@
   "url": "https://community.nabainc.org/northernnewjersey/home",
   "source": "https://community.nabainc.org/northernnewjersey/home",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-new-jersey-medical-association",
+  "name": "New Jersey Medical Association",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The New Jersey state society of the National Medical Association, a voice for Black physicians. It runs a scholarship essay contest and gala, posts health education articles, and advocates for health equity.",
+  "who": "Black physicians and students in New Jersey.",
+  "start": "Use the Become a Member page on its site.",
+  "phone": "",
+  "url": "https://njnma.org/",
+  "source": "https://njnma.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-bdpa-new-jersey",
+  "name": "BDPA New Jersey",
+  "place": "Newark, New Jersey",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the national BDPA (formerly Black Data Processing Associates) serving northern and central New Jersey. It trains middle and high school students in web, app and database skills on Saturdays from February to June for a coding competition, and hosts a Families in Technology Day at NJIT in Newark.",
+  "who": "Black tech professionals and students in northern and central New Jersey, plus middle and high school students",
+  "start": "Use the membership page on the chapter's site to join or ask about the Saturday student coding sessions.",
+  "phone": "",
+  "url": "https://bdpanj.org/",
+  "source": "https://bdpanj.org/",
+  "checked": "2026-12-01"
  }
 ]

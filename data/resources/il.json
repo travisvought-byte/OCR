@@ -677,5 +677,39 @@
   "url": "https://nabjchicago.org/",
   "source": "https://nabjchicago.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-cook-county-physicians-association",
+  "name": "Cook County Physicians Association",
+  "place": "Chicago, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A local NMA chapter for Black physicians in the Chicago area. It has awarded about 120 medical student scholarships, holds a yearly mentorship mixer, and does community health outreach such as blood drives and World AIDS Day education.",
+  "who": "Black physicians, medical students and residents in the Chicago area.",
+  "start": "Join through the membership page linked from its site.",
+  "phone": "",
+  "url": "https://ccpachicago.org/",
+  "source": "https://ccpachicago.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-nsbe-chicago-professionals",
+  "name": "NSBE Chicago Professionals",
+  "place": "Chicago, Illinois",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It runs K-12 programs such as an Engineers Week Expo and Engineering Explorers, offers scholarships to college students, and organizes volunteer and networking events.",
+  "who": "Black engineering professionals and students in the Chicago area, plus K-12 youth",
+  "start": "Use the Become a Member page on the chapter's site.",
+  "phone": "",
+  "url": "https://www.chicagonsbe.org/",
+  "source": "https://www.chicagonsbe.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -617,5 +617,22 @@
   "url": "https://www.nbmbaamemphis.org/",
   "source": "https://www.nbmbaamemphis.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-bdpa-memphis",
+  "name": "BDPA Memphis",
+  "place": "Memphis, Tennessee",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the national BDPA (formerly Black Data Processing Associates). It holds hackathons and coding competitions and offers mentoring, coaching, training, networking and help with internships and first jobs.",
+  "who": "Black tech professionals and students in the Memphis area",
+  "start": "Attend the membership orientation held the third Saturday of each month, or join through the Apply link on the chapter's site.",
+  "phone": "",
+  "url": "https://bdpamemphis.org/",
+  "source": "https://bdpamemphis.org/",
+  "checked": "2026-12-01"
  }
 ]

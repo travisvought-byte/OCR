@@ -294,5 +294,56 @@
   "url": "https://rkbna.nbna.org/",
   "source": "https://rkbna.nbna.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-cream-city-medical-society",
+  "name": "Cream City Medical Society",
+  "place": "Milwaukee, Wisconsin",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A charter chapter of the National Medical Association, founded in Milwaukee in 1927 for Black physicians. It runs a scholarship program and is marking its centennial with a gala.",
+  "who": "Black physicians and medical students in the Milwaukee area.",
+  "start": "See the membership page on its site; scholarship details are posted there too.",
+  "phone": "",
+  "url": "https://www.ccmsmke.org/",
+  "source": "https://www.ccmsmke.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-bdpa-milwaukee-chapter",
+  "name": "BDPA Milwaukee Chapter",
+  "place": "Milwaukee, Wisconsin",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the national BDPA (formerly Black Data Processing Associates). It runs a free, months-long High School Coding Competition program that teaches web, programming and database skills, and posts applications for its coming seasons.",
+  "who": "Black tech professionals and students in the Milwaukee area, plus high school students",
+  "start": "Email info@bdpamke.org or use the membership page on the chapter's site; students apply to the coding program there.",
+  "phone": "",
+  "url": "https://www.bdpamke.org/",
+  "source": "https://www.bdpamke.org/challenge-page/d89c2222-6f4f-401f-ad1c-4dcb56da1b2b",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-nsbe-milwaukee-area-professionals",
+  "name": "NSBE Milwaukee Area Professionals",
+  "place": "Milwaukee, Wisconsin",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local professional chapter of the National Society of Black Engineers. It gives scholarships to high school and college students in engineering, sends professionals into high school classrooms to talk about STEM careers, and runs a hydroponics STEM program.",
+  "who": "Black engineering professionals and students in the Milwaukee area, plus high school students",
+  "start": "Use the membership page on the chapter's site or email nsbemac@gmail.com.",
+  "phone": "",
+  "url": "https://www.nsbe-milwaukee.org/",
+  "source": "https://www.nsbe-milwaukee.org/",
+  "checked": "2026-12-01"
  }
 ]
