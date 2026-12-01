@@ -700,5 +700,36 @@
   "url": "https://aahgs.org/nashville",
   "source": "https://aahgs.org/nashville",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-links-memphis-chapter",
+  "name": "The Links, Incorporated, Memphis Chapter",
+  "place": "Memphis, Tennessee",
+  "need": "school",
+  "also": [
+   "health",
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It runs the It's a Girl's Life mentoring program for preteen and teen girls, a free Black Family Wellness Expo with health screenings each March, and a youth poetry contest with the National Civil Rights Museum.",
+  "who": "Memphis girls, high school students and Black families",
+  "start": "Reach the chapter through the contact section of its website about mentoring or the next wellness expo.",
+  "phone": "",
+  "url": "https://www.memphis-linksinc.org/",
+  "source": "https://www.memphis-linksinc.org/services-to-youth",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-links-nashville-chapter",
+  "name": "The Links, Incorporated, Nashville Chapter",
+  "place": "Nashville, Tennessee",
+  "need": "school",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. Its Ivanetta Davis Scholarship gives three $2,500 awards to Black women headed to or enrolled in four-year colleges.",
+  "who": "Black women students in the Nashville metro counties",
+  "start": "Apply through the scholarship page; the 2026 deadline was February 28, 2026.",
+  "phone": "",
+  "url": "https://www.nashvillelinks.org/",
+  "source": "https://www.nashvillelinks.org/ivanettadavisscholarship",
+  "checked": "2026-12-01"
  }
 ]

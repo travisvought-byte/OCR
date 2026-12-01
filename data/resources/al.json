@@ -945,5 +945,22 @@
   "url": "https://www.hsvbig.org/",
   "source": "https://www.hsvbig.org/big-events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-links-birmingham-chapter",
+  "name": "The Links, Incorporated, Birmingham Chapter",
+  "place": "Birmingham, Alabama",
+  "need": "health",
+  "also": [
+   "culture",
+   "aid"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It hosts a Family Wellness Expo and a yearly Walk for Healthy Living, an art exhibition, and Linking to Lift, a food security effort.",
+  "who": "Birmingham families and neighbors",
+  "start": "See the chapter's community service events page for dates, such as the Walk for Healthy Living at Legion Field.",
+  "phone": "",
+  "url": "https://bhamlinksinc.org/",
+  "source": "https://bhamlinksinc.org/community-service",
+  "checked": "2026-12-01"
  }
 ]

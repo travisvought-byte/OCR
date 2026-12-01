@@ -216,5 +216,22 @@
   "url": "https://www.aahgs.org/kansas",
   "source": "https://www.aahgs.org/kansas",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-links-topeka-chapter",
+  "name": "The Links, Incorporated, Topeka Chapter",
+  "place": "Topeka, Kansas",
+  "need": "school",
+  "also": [
+   "culture",
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It gives scholarships to graduating high school seniors of African descent, helps send local youth to the free AileyCamp dance camp, and hosts an African American Read-In and a Black Family Wellness Expo.",
+  "who": "High school seniors, youth and families in Topeka and Shawnee County",
+  "start": "Check the chapter's news page for the yearly scholarship (the 2026 deadline was April 1) and upcoming community events.",
+  "phone": "",
+  "url": "https://www.topekalinksinc.org/",
+  "source": "https://www.topekalinksinc.org/news-from-the-topeka-chapter-of-the-links-inc",
+  "checked": "2026-12-01"
  }
 ]

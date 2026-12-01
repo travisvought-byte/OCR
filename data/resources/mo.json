@@ -462,5 +462,52 @@
   "url": "https://community.nabainc.org/stlouis/home",
   "source": "https://community.nabainc.org/stlouis/home",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-links-st-louis-chapter",
+  "name": "The Links, Incorporated, St. Louis Chapter",
+  "place": "St. Louis, Missouri",
+  "need": "health",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers a free Kidney Health Awareness Course on kidney disease risks and works in youth, arts and health programs.",
+  "who": "St. Louis residents who want to protect their kidney health",
+  "start": "Take the free Kidney Health Awareness Course linked from the chapter's website.",
+  "phone": "",
+  "url": "https://stllinks.org/",
+  "source": "https://stllinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-links-archway-chapter",
+  "name": "The Links, Incorporated, Archway Chapter",
+  "place": "St. Louis, Missouri",
+  "need": "school",
+  "also": [
+   "health",
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers community service scholarships, health screenings and symposiums, and art events with the St. Louis Art Museum.",
+  "who": "St. Louis-area students and families",
+  "start": "Read the application information on the chapter's scholarship pages.",
+  "phone": "",
+  "url": "https://www.archwaylinks.org/",
+  "source": "https://www.archwaylinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-links-greater-kansas-city-chapter",
+  "name": "The Links, Incorporated, Greater Kansas City Chapter",
+  "place": "Kansas City, Missouri",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers renewable scholarships to African American high school seniors in the Kansas City area and a continuing college scholarship, and runs the ARTFUSION KC arts program.",
+  "who": "African American high school seniors and college students in metro Kansas City",
+  "start": "Apply through the chapter's scholarship page; the 2027 applications are due March 1, 2027.",
+  "phone": "",
+  "url": "https://www.gkclinksinc.org/",
+  "source": "https://www.gkclinksinc.org/scholarship",
+  "checked": "2026-12-01"
  }
 ]

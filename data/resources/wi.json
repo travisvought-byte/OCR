@@ -345,5 +345,21 @@
   "url": "https://www.nsbe-milwaukee.org/",
   "source": "https://www.nsbe-milwaukee.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-links-madison-metropolitan-chapter",
+  "name": "The Links, Incorporated, Madison Metropolitan Chapter",
+  "place": "Madison, Wisconsin",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It awards scholarships to local high school students and runs a Black K.A.R.E. kidney health effort.",
+  "who": "High school students in the Madison and Beloit areas",
+  "start": "Use the 2026-2027 scholarship application linked from the chapter's scholarships page.",
+  "phone": "",
+  "url": "https://madisonlinksinc.org/",
+  "source": "https://madisonlinksinc.org/scholarships/",
+  "checked": "2026-12-01"
  }
 ]

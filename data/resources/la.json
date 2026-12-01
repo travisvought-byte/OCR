@@ -690,5 +690,37 @@
   "url": "https://jubileejustice.com/",
   "source": "https://jubileejustice.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-links-new-orleans-chapter",
+  "name": "The Links, Incorporated, New Orleans Chapter",
+  "place": "New Orleans, Louisiana",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers scholarships to high school seniors and college students, and has hosted an HBCU art showcase and voter registration at local schools.",
+  "who": "High school seniors and college students in New Orleans",
+  "start": "Download the application for your group from the chapter's scholarship page; 2026 applications were due March 23, 2026.",
+  "phone": "",
+  "url": "https://neworleanslinks.org/",
+  "source": "https://neworleanslinks.org/2017-new-orleans-links-scholarship/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-links-shreveport-chapter",
+  "name": "The Links, Incorporated, Shreveport Chapter",
+  "place": "Shreveport, Louisiana",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It hosts a Black Family Wellness health expo with Ochsner LSU, kidney health education, and the Girls of Essence mentoring program at local elementary schools.",
+  "who": "Families and girls in the Shreveport-Bossier area",
+  "start": "See the programs and scholarship pages on the chapter's site, or email the chapter.",
+  "phone": "",
+  "url": "https://shreveportlinks.org/",
+  "source": "https://shreveportlinks.org/",
+  "checked": "2026-12-01"
  }
 ]

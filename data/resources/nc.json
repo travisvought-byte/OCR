@@ -780,5 +780,54 @@
   "url": "https://www.aahgs.org/sandhills",
   "source": "https://www.aahgs.org/sandhills",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-links-charlotte-chapter",
+  "name": "The Links, Incorporated, Charlotte Chapter",
+  "place": "Charlotte, North Carolina",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It has given educational scholarships since 1958, from $1,000 to $40,000, and runs youth arts outings and voter education at local schools.",
+  "who": "College-bound students in the Charlotte area",
+  "start": "Open the scholarship page for the application and newsletter sign-up; the 2026 round closed April 10.",
+  "phone": "",
+  "url": "https://www.charlottelinksinc.org/",
+  "source": "https://www.charlottelinksinc.org/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-links-crown-jewels-chapter",
+  "name": "The Links, Incorporated, Crown Jewels Chapter",
+  "place": "Charlotte, North Carolina",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It awards scholarships at its yearly Crowning Achievements event and hosts a Black Family Wellness Day.",
+  "who": "Charlotte-area students and families",
+  "start": "See the chapter's scholarships page for details.",
+  "phone": "",
+  "url": "https://www.crownjewelslinksinc.org/",
+  "source": "https://www.crownjewelslinksinc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-links-raleigh-chapter",
+  "name": "The Links, Incorporated, Raleigh Chapter",
+  "place": "Raleigh, North Carolina",
+  "need": "health",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers free mammogram screenings with WakeMed and a free Black Family Wellness Expo, and lists arts and school events such as the Raleigh Film & Art Festival.",
+  "who": "Women, families and students in Raleigh",
+  "start": "Check the chapter's home page for the next free screening or wellness expo, or write through its contact link.",
+  "phone": "",
+  "url": "https://www.raleighlinksinc.org/",
+  "source": "https://www.raleighlinksinc.org/",
+  "checked": "2026-12-01"
  }
 ]
