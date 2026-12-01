@@ -1010,5 +1010,55 @@
   "url": "https://deeplyrooteddancetheater.org/",
   "source": "https://deeplyrooteddancetheater.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-black-ensemble-theater",
+  "name": "Black Ensemble Theater",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Chicago theater that stages musicals and plays about Black artists and history, with a Black Playwrights Initiative, youth job training and school programs.",
+  "who": "Chicago audiences, Black playwrights and young people",
+  "start": "See the current season on the website or call the box office at 773-769-4451.",
+  "phone": "773-769-4451",
+  "url": "https://blackensembletheater.org/",
+  "source": "https://blackensembletheater.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-eta-creative-arts-foundation",
+  "name": "ETA Creative Arts Foundation",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "South Side theater that presents plays rooted in Black culture, including a yearly holiday show, and runs a performing arts school and summer camp.",
+  "who": "Chicago families, students and theatergoers",
+  "start": "Check the website for shows and school or camp sign-ups, or call 773-752-3955.",
+  "phone": "773-752-3955",
+  "url": "https://www.etacreativearts.org/",
+  "source": "https://www.etacreativearts.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-black-alphabet-film-festival",
+  "name": "Black Alphabet Film Festival",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Black LGBTQ+ film festival run since 2013 by Black Alphabet, a Chicago Black arts nonprofit, with fall screenings in Chicago and other cities.",
+  "who": "Black LGBTQ+ filmmakers, artists and audiences",
+  "start": "Watch the website for the 2027 call for films, which it says opens in late 2026.",
+  "phone": "",
+  "url": "https://www.blackalphabet.org/",
+  "source": "https://www.blackalphabet.org/film-festival",
+  "checked": "2026-12-01"
  }
 ]

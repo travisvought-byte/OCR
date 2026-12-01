@@ -416,5 +416,21 @@
   "url": "https://www.garyblackfilmfest.org/",
   "source": "https://www.garyblackfilmfest.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "in-urban-musical-theatre",
+  "name": "Urban Musical Theatre",
+  "place": "Indianapolis, Indiana",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Black-led musical theater company that celebrates Black storytelling, with holiday shows, a theatre camp, job training and workshops for performers.",
+  "who": "Black and Brown performers and audiences in Indiana",
+  "start": "See upcoming shows, camp and audition details on the website.",
+  "phone": "",
+  "url": "https://ipacindy.org/",
+  "source": "https://ipacindy.org/",
+  "checked": "2026-12-01"
  }
 ]

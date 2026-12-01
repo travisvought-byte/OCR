@@ -1246,5 +1246,37 @@
   "url": "https://www.paff.org/",
   "source": "https://www.paff.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-san-francisco-black-film-festival",
+  "name": "San Francisco Black Film Festival",
+  "place": "San Francisco, California",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Festival celebrating African American cinema and the wider African diaspora since 1998; the 2026 festival ran June 18-21.",
+  "who": "Black filmmakers and film lovers in the Bay Area",
+  "start": "Check the website for festival dates and special events.",
+  "phone": "",
+  "url": "https://www.sfbff.org/",
+  "source": "https://www.sfbff.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-lorraine-hansberry-theatre",
+  "name": "Lorraine Hansberry Theatre",
+  "place": "San Francisco, California",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Long-running San Francisco theater making work by, for and about Black people, with a yearly season, holiday shows and a New Black Voices series.",
+  "who": "Bay Area audiences and Black theater artists",
+  "start": "See the current season and tickets on the website.",
+  "phone": "",
+  "url": "https://www.lhtsf.org/",
+  "source": "https://www.lhtsf.org/",
+  "checked": "2026-12-01"
  }
 ]

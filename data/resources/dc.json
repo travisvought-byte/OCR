@@ -615,5 +615,21 @@
   "url": "https://www.noblewmc.org/",
   "source": "https://www.noblewmc.org/the-law-your-community/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-the-essential-theatre",
+  "name": "The Essential Theatre",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Professional DC theater that produces work reflecting the African American experience, with programs for young audiences and women writers.",
+  "who": "DC audiences, young people and theater artists",
+  "start": "Check the website for current shows and ticket links.",
+  "phone": "",
+  "url": "https://www.theessentialtheatre.org/",
+  "source": "https://www.theessentialtheatre.org/",
+  "checked": "2026-12-01"
  }
 ]

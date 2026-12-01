@@ -530,5 +530,37 @@
   "url": "https://www.langstonseattle.org/",
   "source": "https://www.langstonseattle.org/home-black-arts-culture/sbff/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-the-mahogany-project",
+  "name": "The Mahogany Project",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Arts group founded in 2006 that produces plays and shows by artists of the African diaspora, giving a stage to local and global Black stories.",
+  "who": "Black artists and audiences in Seattle",
+  "start": "Check the website for upcoming shows and youth programs.",
+  "phone": "",
+  "url": "https://www.mahoganyproject.org/",
+  "source": "https://www.mahoganyproject.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-central-district-forum-for-arts-and-ideas",
+  "name": "Central District Forum for Arts & Ideas (CD Forum)",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Seattle arts nonprofit led by Black women, femmes and nonbinary people that presents Black artists through theater, dance, film and community events at the Langston Hughes Performing Arts Institute.",
+  "who": "Black artists and communities in Seattle",
+  "start": "See the events page for upcoming shows and community gatherings, or call 206-323-4032.",
+  "phone": "206-323-4032",
+  "url": "https://cdforum.org/",
+  "source": "https://cdforum.org/events-2-1",
+  "checked": "2026-12-01"
  }
 ]

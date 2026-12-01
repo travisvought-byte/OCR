@@ -992,5 +992,38 @@
   "url": "https://www.ncblackrep.org/",
   "source": "https://www.ncblackrep.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-hayti-heritage-film-festival",
+  "name": "Hayti Heritage Film Festival",
+  "place": "Durham, North Carolina",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Yearly Durham festival that celebrates Black film as a time to gather; the 2026 festival ran March 4-7.",
+  "who": "Black film lovers and filmmakers in and around Durham",
+  "start": "Check the website for the next festival's dates, passes and lodging tips.",
+  "phone": "",
+  "url": "https://haytifilms.org/",
+  "source": "https://haytifilms.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-charlotte-black-film-festival",
+  "name": "Charlotte Black Film Festival",
+  "place": "Charlotte, North Carolina",
+  "need": "culture",
+  "also": [
+   "school",
+   "fund"
+  ],
+  "what": "Yearly celebration of Black cinema that backs independent Black storytellers, with masterclasses, a youth mentorship program, a production assistant bootcamp and small film grants.",
+  "who": "Independent Black filmmakers, young creatives and film fans",
+  "start": "Submit a film for the April 30-May 8, 2027 festival or see the programs on the website.",
+  "phone": "888-378-0068",
+  "url": "https://charlotteblackfilmfestival.com/",
+  "source": "https://charlotteblackfilmfestival.com/",
+  "checked": "2026-12-01"
  }
 ]

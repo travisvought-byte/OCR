@@ -1287,5 +1287,21 @@
   "url": "https://truecolorstheatre.org/",
   "source": "https://truecolorstheatre.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-ballethnic-dance-company",
+  "name": "Ballethnic Dance Company",
+  "place": "East Point, Georgia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Black ballet company that blends ballet with African dance, known for its yearly Urban Nutcracker, with an academy, a youth ensemble and a training program for young men.",
+  "who": "Black and Brown dancers, students and families in metro Atlanta",
+  "start": "Register for academy classes or get Urban Nutcracker tickets on the website, or call 404-762-1416.",
+  "phone": "404-762-1416",
+  "url": "https://ballethnic.org/",
+  "source": "https://ballethnic.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -697,5 +697,52 @@
   "url": "https://philadanco.org/",
   "source": "https://philadanco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-blackstar-projects",
+  "name": "BlackStar Projects (BlackStar Film Festival)",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "Philadelphia media arts group behind the yearly BlackStar Film Festival, with a year-long filmmaker fellowship, a seminar, a microcinema and a film journal for Black, Brown and Indigenous artists.",
+  "who": "Black, Brown and Indigenous filmmakers and film lovers",
+  "start": "Check the website for festival news, microcinema screenings and the next seminar.",
+  "phone": "",
+  "url": "https://blackstarprojects.org/",
+  "source": "https://blackstarprojects.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-bushfire-theatre",
+  "name": "Bushfire Theatre of Performing Arts",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "West Philadelphia theater that advances African American playwrights and performers, staging plays on the African American experience and offering adult and youth classes.",
+  "who": "Philadelphia audiences, playwrights and actors",
+  "start": "Check the website for the season, or call 215-747-9230 about tickets and classes.",
+  "phone": "215-747-9230",
+  "url": "https://www.bushfiretheatre.org/",
+  "source": "https://www.bushfiretheatre.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-demaskus",
+  "name": "DEMASKUS",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "culture",
+  "also": [],
+  "what": "Black-led Pittsburgh collective that makes theater, music, film and education work centered on stories of the African diaspora.",
+  "who": "Pittsburgh audiences and Black artists",
+  "start": "Check the website for upcoming productions and readings.",
+  "phone": "",
+  "url": "https://www.demaskus.com/",
+  "source": "https://www.demaskus.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -890,5 +890,21 @@
   "url": "https://arenaplayersinc.com/",
   "source": "https://arenaplayersinc.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-baltimore-international-black-film-festival",
+  "name": "Baltimore International Black Film Festival",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Yearly Baltimore festival of Black film, with features and documentaries on Black history and life; the 13th edition ran October 8-12, 2026.",
+  "who": "Black filmmakers and audiences in Baltimore",
+  "start": "Check the website for screenings, tickets, membership and volunteer options.",
+  "phone": "",
+  "url": "https://bibff.com/",
+  "source": "https://bibff.com/",
+  "checked": "2026-12-01"
  }
 ]
