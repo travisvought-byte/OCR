@@ -211,6 +211,13 @@
 "Los Angeles"
 ]
 ],
+"CA|Newport Beach, California": [
+[
+33.6189,
+-117.929,
+"Newport Beach"
+]
+],
 "CA|Oakland, California": [
 [
 37.8044,
@@ -223,6 +230,20 @@
 34.0633,
 -117.6509,
 "Ontario"
+]
+],
+"CA|Pasadena, California": [
+[
+34.1478,
+-118.1445,
+"Pasadena"
+]
+],
+"CA|Riverside, California": [
+[
+33.9534,
+-117.3962,
+"Riverside"
 ]
 ],
 "CA|Sacramento, California": [
@@ -1502,6 +1523,7 @@
 "Newark"
 ]
 ],
+"NJ|Northern New Jersey": [],
 "NJ|Sewell, New Jersey": [
 [
 39.7665,

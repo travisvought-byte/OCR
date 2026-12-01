@@ -643,5 +643,39 @@
   "url": "https://www.chicagochapternbmbaa.org/",
   "source": "https://www.chicagochapternbmbaa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naba-chicago-chapter",
+  "name": "National Association of Black Accountants, Chicago Chapter",
+  "place": "Chicago, Illinois",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of NABA. Runs a Fall Day for business students with mock interviews, workshops and a career fair, plus networking mixers, visits with corporate partners, community service and a high school program.",
+  "who": "Black accounting and finance professionals and students in the Chicago area.",
+  "start": "Sign up on the chapter's join page, or reach the chapter through its Contact Us page.",
+  "phone": "",
+  "url": "https://community.nabainc.org/chicago/home",
+  "source": "https://community.nabainc.org/chicago/home",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-nabj-chicago",
+  "name": "NABJ Chicago (National Association of Black Journalists Chicago Chapter)",
+  "place": "Chicago, Illinois",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Chicago chapter of the National Association of Black Journalists, with more than 400 members. It offers mentoring, workshops and leadership training, four $5,000 scholarships a year for Chicagoland journalism students, and a paid sports journalism internship.",
+  "who": "Black journalists, media professionals and students in the Chicago area.",
+  "start": "Use the Become a Member page on the site to join, or email secretary@nabjchicago.org.",
+  "phone": "",
+  "url": "https://nabjchicago.org/",
+  "source": "https://nabjchicago.org/",
+  "checked": "2026-12-01"
  }
 ]

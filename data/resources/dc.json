@@ -430,5 +430,22 @@
   "url": "https://www.dcblackmbaa.org/",
   "source": "https://www.dcblackmbaa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-washington-association-of-black-journalists",
+  "name": "Washington Association of Black Journalists (WABJ)",
+  "place": "Washington, District of Columbia",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "D.C.-area chapter of the National Association of Black Journalists, founded in 1975. It offers skills training and career programs, networking events, webinars, scholarships and an Urban Journalism Workshop for high school students.",
+  "who": "Black journalists, journalism professors, PR professionals and student journalists in the D.C. metro area.",
+  "start": "Join online through the Join WABJ link on the site, or email info@wabjdc.org.",
+  "phone": "",
+  "url": "https://wabjdc.org/",
+  "source": "https://wabjdc.org/about-wabj",
+  "checked": "2026-12-01"
  }
 ]
