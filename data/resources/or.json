@@ -432,5 +432,22 @@
   "url": "https://passinart.org/",
   "source": "https://passinart.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-albina-music-trust",
+  "name": "Albina Music Trust",
+  "place": "Portland, Oregon",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "Community archive that saves and shares the Black music history of Portland's Albina neighborhood. It hosts concerts, walking tours, film screenings and panels, and reissues music on its own label.",
+  "who": "Musicians, families and anyone curious about Portland's Black music history",
+  "start": "See the events page; the Brown Branch Big Band plays December 14-15, 2026.",
+  "phone": "",
+  "url": "https://www.albinamusictrust.org/",
+  "source": "https://www.albinamusictrust.org/events",
+  "checked": "2026-12-01"
  }
 ]

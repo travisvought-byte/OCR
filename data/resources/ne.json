@@ -238,5 +238,21 @@
   "url": "https://dstomaha.org/",
   "source": "https://dstomaha.org/programs/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-omaha-freedom-festival",
+  "name": "Omaha Freedom Festival (Freedomtainment)",
+  "place": "Omaha, Nebraska",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Juneteenth celebration in North Omaha presented by Freedomtainment, with a daytime festival at Miller Park and an evening concert on the riverfront. The next festival is set for June 19, 2027.",
+  "who": "North Omaha neighbors and families",
+  "start": "Check the site for 2027 festival details, or call 531-772-0842.",
+  "phone": "531-772-0842",
+  "url": "https://omahafreedomfestival.com/",
+  "source": "https://omahafreedomfestival.com/",
+  "checked": "2026-12-01"
  }
 ]

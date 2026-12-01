@@ -342,5 +342,38 @@
   "url": "https://www.blackqueertulsa.org/",
   "source": "https://www.blackqueertulsa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-tulsa-juneteenth",
+  "name": "Tulsa Juneteenth Festival (Tulsa Juneteenth Inc.)",
+  "place": "Tulsa, Oklahoma",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "Yearly Juneteenth festival run by Tulsa Juneteenth Inc. that honors the history of Greenwood, Black Wall Street and North Tulsa. The 2026 festival brought music, vendors and family activities to the Greenwood area, alongside a Juneteenth 5K.",
+  "who": "Tulsa families and visitors",
+  "start": "Check the site for next year's festival, or email info@tulsajuneteenth.org.",
+  "phone": "",
+  "url": "https://www.tulsajuneteenth.org/",
+  "source": "https://www.tulsajuneteenth.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-norman-juneteenth",
+  "name": "Norman Juneteenth Festival",
+  "place": "Norman, Oklahoma",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Family-friendly, educational celebration of Black culture and African American history run by the Norman Juneteenth Committee with the city parks department and a local nonprofit. Its 7th annual festival was held at Reaves Park, and the committee is preparing the 2027 lineup.",
+  "who": "Norman families",
+  "start": "Check the site for the 2027 lineup and volunteer sign-up, or email NormanJuneteenth@gmail.com.",
+  "phone": "",
+  "url": "https://normanjuneteenth.com/",
+  "source": "https://normanjuneteenth.com/",
+  "checked": "2026-12-01"
  }
 ]

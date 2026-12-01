@@ -564,5 +564,22 @@
   "url": "https://www.frontporcharts.org/",
   "source": "https://www.frontporcharts.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-castle-of-our-skins",
+  "name": "Castle of our Skins",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "Black arts group that puts on concerts and classroom programs celebrating Black composers and performers, past and present. It also sells scores and teaching guides.",
+  "who": "Concertgoers, students, families and teachers in Greater Boston",
+  "start": "Check the events list on the site; December 2026 dates include Awareness in Sound and a Teaching Artist Showcase.",
+  "phone": "857-506-1517",
+  "url": "https://www.castleskins.org/",
+  "source": "https://www.castleskins.org/",
+  "checked": "2026-12-01"
  }
 ]

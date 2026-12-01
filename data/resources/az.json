@@ -341,5 +341,39 @@
   "url": "https://www.blacktheatretroupe.org/",
   "source": "https://www.blacktheatretroupe.org/box-office",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-african-american-museum-of-southern-arizona",
+  "name": "African American Museum of Southern Arizona (AAMSAZ)",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots",
+   "school"
+  ],
+  "what": "Museum that collects and preserves Black life and history in Southern Arizona, with exhibits, guided tours and school visits.",
+  "who": "Anyone, including schools and groups",
+  "start": "Visit the museum in the University of Arizona Student Union or use the contact page to book a tour.",
+  "phone": "520-326-1850",
+  "url": "https://www.aamsaz.org/",
+  "source": "https://www.aamsaz.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-black-family-genealogy-historical-society",
+  "name": "Black Family Genealogy and History Society (BFGHS)",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots",
+   "join"
+  ],
+  "what": "Nonprofit society that promotes family history research among African Americans, with research workshops and an annual meeting.",
+  "who": "African Americans tracing their family history",
+  "start": "Look at the society's calendar online and attend one of its research workshops.",
+  "phone": "",
+  "url": "https://www.bfghs.org/",
+  "source": "https://www.bfghs.org/",
+  "checked": "2026-12-01"
  }
 ]

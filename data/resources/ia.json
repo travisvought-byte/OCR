@@ -274,5 +274,22 @@
   "url": "https://pyramidtheatre.org/",
   "source": "https://pyramidtheatre.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-ill-make-me-a-world-in-iowa",
+  "name": "I'll Make Me a World in Iowa (IMMAWII)",
+  "place": "Des Moines, Iowa",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "Yearly festival of African American arts, history and heritage, with performances, a film showing, heritage awards and an education day for students.",
+  "who": "Black Iowans, families and students",
+  "start": "Check the festival schedule on the website and plan to attend the February celebration day.",
+  "phone": "",
+  "url": "https://www.worldiniowa.org/",
+  "source": "https://www.worldiniowa.org/about",
+  "checked": "2026-12-01"
  }
 ]

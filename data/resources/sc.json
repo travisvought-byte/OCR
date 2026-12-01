@@ -742,5 +742,21 @@
   "url": "https://ldbarksdalesc.org/",
   "source": "https://ldbarksdalesc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-colour-of-music-festival",
+  "name": "Colour of Music Festival",
+  "place": "Charleston, South Carolina",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Classical music festival based in Charleston that showcases Black composers and performers in chamber, vocal, organ and orchestra concerts, with education and community programs.",
+  "who": "Classical music audiences and students",
+  "start": "Check the event list on the site for concert dates and tickets; recent festival runs were in February in Charleston and North Charleston.",
+  "phone": "",
+  "url": "https://www.colourofmusic.org/",
+  "source": "https://www.colourofmusic.org/about-the-festival",
+  "checked": "2026-12-01"
  }
 ]

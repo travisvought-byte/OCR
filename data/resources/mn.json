@@ -503,5 +503,38 @@
   "url": "https://www.ujamaaplace.org/",
   "source": "https://www.ujamaaplace.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-walker-west-music-academy",
+  "name": "Walker West Music Academy",
+  "place": "St. Paul, Minnesota",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Community music school in the Rondo neighborhood, rooted in the African American cultural experience. It offers lessons on many instruments, jazz and string ensembles, early childhood and senior programs, and a monthly jazz jam.",
+  "who": "Children, teens and adults of all ages",
+  "start": "Sign up for a free trial lesson, or come to the jazz jam on the third Thursday of the month.",
+  "phone": "651-224-2929",
+  "url": "https://walkerwest.org/",
+  "source": "https://walkerwest.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-anika-foundation-juneteenth",
+  "name": "Juneteenth: A Family Celebration (The Anika Foundation)",
+  "place": "Saint Paul, Minnesota",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "The Anika Foundation holds a family Juneteenth celebration at the Minnesota State Capitol that honors ancestors and cultural heritage; it also runs Black Parents Empowered and Juneteenth economic programs. The 2027 celebration is planned for June at the Capitol, with the date to be set.",
+  "who": "Twin Cities families",
+  "start": "Check the event page for the 2027 date and details.",
+  "phone": "",
+  "url": "https://www.theanikafoundation.org/",
+  "source": "https://www.theanikafoundation.org/event-details/juneteenth-a-fmily-celebration-2027",
+  "checked": "2026-12-01"
  }
 ]
