@@ -246,5 +246,37 @@
   "url": "https://dsttulsaalumnae.org/",
   "source": "https://dsttulsaalumnae.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-aka-alpha-chi-omega",
+  "name": "Alpha Chi Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Tulsa, Oklahoma",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "what": "Tulsa graduate chapter of Alpha Kappa Alpha, founded in 1931. It holds a Breast Cancer Awareness Walk and a spring benefit evening, The Pearl Soiree, whose proceeds go to its family and youth programs.",
+  "who": "Tulsa-area families and youth",
+  "start": "Check the chapter's site for its next public fundraiser, such as the Breast Cancer Awareness Walk or The Pearl Soiree, and register there.",
+  "phone": "",
+  "url": "https://akaaco.com/",
+  "source": "https://www.akaaco.com/the-pearl-soiree",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-supporters-families-sickle-cell",
+  "name": "Supporters of Families with Sickle Cell Disease",
+  "place": "Tulsa, Oklahoma",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "Oklahoma's community sickle cell group, with offices in Tulsa and Oklahoma City. It offers family support and care coordination, emergency kits, guides for parents, schools and ER visits, a 5K and other community events, and advocacy.",
+  "who": "Oklahoma families and adults living with sickle cell disease",
+  "start": "Call the Tulsa office or visit its website for resources and upcoming events.",
+  "phone": "918-619-6174",
+  "url": "https://sicklecelloklahoma.org/",
+  "source": "https://sicklecelloklahoma.org/",
+  "checked": "2026-12-01"
  }
 ]

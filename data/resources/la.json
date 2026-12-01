@@ -722,5 +722,21 @@
   "url": "https://shreveportlinks.org/",
   "source": "https://shreveportlinks.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-sickle-cell-association-south-louisiana",
+  "name": "Sickle Cell Association of South Louisiana",
+  "place": "Baton Rouge, Louisiana",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Baton Rouge nonprofit serving people with sickle cell disease and their families in south Louisiana. It offers care coordination with insurance help, an emergency health care assistance program, monthly support groups for patients, parents and caregivers, public workshops, and a yearly run.",
+  "who": "South Louisiana people living with sickle cell disease, and their caregivers",
+  "start": "Call the Baton Rouge office or visit its website to ask about care coordination and support groups.",
+  "phone": "225-346-8434",
+  "url": "https://www.scasl.org/",
+  "source": "https://www.scasl.org/",
+  "checked": "2026-12-01"
  }
 ]

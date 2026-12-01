@@ -887,5 +887,39 @@
   "url": "https://www.nyctai.org/",
   "source": "https://www.nyctai.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-nabmw-brooklyn-chapter",
+  "name": "National Association of Black Military Women, Brooklyn Chapter",
+  "place": "Brooklyn, New York",
+  "need": "veterans",
+  "also": [
+   "roots",
+   "join"
+  ],
+  "what": "Chapter of a national group of Black women who serve or have served in the armed forces. It collects and preserves their stories, raises scholarship money and takes part in veterans events such as Memorial Day flag placement at Cypress Hills National Cemetery.",
+  "who": "Black women veterans and service members.",
+  "start": "Use the Want to Join link on the chapter's site, or watch its events page for public veterans events.",
+  "phone": "",
+  "url": "https://www.nabmwbkchapter.com/",
+  "source": "https://www.nabmwbkchapter.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-nabmw-new-york-city-chapter",
+  "name": "National Association of Black Military Women, New York City Chapter",
+  "place": "New York, New York",
+  "need": "veterans",
+  "also": [
+   "roots",
+   "join"
+  ],
+  "what": "Chapter of a national group of Black women who serve or have served in the armed forces, working to record their history. Its site lists a Heart of a Hero scholarship, veterans resources, and Memorial Day and Women Veterans Day events.",
+  "who": "Women who are veterans or current members of the U.S. armed forces.",
+  "start": "Visit the chapter's site for its scholarship page, veterans resources and membership details.",
+  "phone": "",
+  "url": "https://www.nycnabmw.org/",
+  "source": "https://www.nycnabmw.org/",
+  "checked": "2026-12-01"
  }
 ]

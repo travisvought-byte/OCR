@@ -404,5 +404,38 @@
   "url": "https://msplinks.org/",
   "source": "https://msplinks.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-dst-minneapolis-st-paul-alumnae",
+  "name": "Minneapolis-St. Paul Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Minneapolis-St. Paul, Minnesota",
+  "need": "school",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "Twin Cities alumnae chapter of Delta Sigma Theta. It runs Delta Academy for middle schoolers and Delta GEMS for high schoolers, offers the Vernetta Wilson Memorial Scholarship, and has health and civic programs plus a Black-owned business directory.",
+  "who": "Twin Cities middle and high school students",
+  "start": "Sign a student up for Delta Academy or Delta GEMS; the site lists a youth program orientation on December 12, 2026 in St. Paul.",
+  "phone": "",
+  "url": "https://dstmsp.org/",
+  "source": "https://dstmsp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-sickle-cell-foundation-of-minnesota",
+  "name": "Sickle Cell Foundation of Minnesota",
+  "place": "Minneapolis, Minnesota",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A Minneapolis patient advocacy group for people with sickle cell disease or trait. It offers patient assistance programs, health education classes, help with self-advocacy and Social Security questions, and community events.",
+  "who": "Minnesotans living with sickle cell disease or trait, and their families",
+  "start": "Call the foundation or visit its patient assistance page.",
+  "phone": "612-444-1727",
+  "url": "https://www.sicklecellmn.org/",
+  "source": "https://www.sicklecellmn.org/",
+  "checked": "2026-12-01"
  }
 ]

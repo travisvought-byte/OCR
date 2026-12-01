@@ -265,5 +265,53 @@
   "url": "https://www.kynbmbaa.org/",
   "source": "https://www.kynbmbaa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-dst-louisville-alumnae",
+  "name": "Louisville Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Louisville, Kentucky",
+  "need": "school",
+  "also": [
+   "organize",
+   "business"
+  ],
+  "what": "Delta Sigma Theta alumnae chapter serving Louisville and Southern Indiana. It offers scholarships and youth programs (Delta Academy, GEMS and EMBODI), holds candidate and parent forums, and promotes Black-owned businesses.",
+  "who": "Louisville and Southern Indiana youth and families",
+  "start": "Look over the scholarship and youth program pages on the chapter's site, or check its events calendar for its next public program.",
+  "phone": "",
+  "url": "https://dstlouisville.org/",
+  "source": "https://dstlouisville.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-louisville-alumni-kappa-alpha-psi",
+  "name": "Louisville (KY) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Louisville, Kentucky",
+  "need": "lead",
+  "also": [],
+  "what": "Kappa Alpha Psi's graduate chapter in Louisville, chartered in 1920. Its site lists a Louisville Kappa League program for young men and a chapter foundation, and it holds a yearly Charter Day celebration that is open to everyone.",
+  "who": "Young men and the wider Louisville community.",
+  "start": "Reach the chapter through the Contact Us page on its site, or come to its next Charter Day celebration, which is open to all.",
+  "phone": "",
+  "url": "https://derbycitynupes.com/",
+  "source": "https://derbycitynupes.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-nareb-lexington",
+  "name": "NAREB Lexington (Central Kentucky Realtist)",
+  "place": "Lexington, Kentucky",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Lexington chapter of the Black real estate professionals' network, pushing for Black homeownership and family wealth in Central Kentucky. It hosts a yearly Community Wealth Summit during Realtist Week and offers career talks for students curious about real estate.",
+  "who": "Central Kentucky families and Black real estate professionals",
+  "start": "Check the Calendar page on its site for the next community event, or send a note through its contact form.",
+  "phone": "",
+  "url": "https://nareb-lex.org/",
+  "source": "https://nareb-lex.org/",
+  "checked": "2026-12-01"
  }
 ]

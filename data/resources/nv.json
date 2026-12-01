@@ -272,5 +272,22 @@
   "url": "https://www.dstlvac.org/",
   "source": "https://www.dstlvac.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-bridging-the-gap-adult-sickle-cell",
+  "name": "Bridging the Gap: Adult Sickle Cell Foundation of Nevada",
+  "place": "Las Vegas, Nevada",
+  "need": "health",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "A Las Vegas nonprofit for adults with sickle cell disease and their families. It runs a monthly online support group, a program for adults moving into adult care, a college scholarship for students with sickle cell, and help with transportation.",
+  "who": "Adults in Nevada living with sickle cell disease, and their families",
+  "start": "Call during office hours (Tuesday to Saturday) or use the support request form on its website.",
+  "phone": "702-273-6751",
+  "url": "https://www.btgadultsicklecell.org/",
+  "source": "https://www.btgadultsicklecell.org/",
+  "checked": "2026-12-01"
  }
 ]

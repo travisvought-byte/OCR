@@ -252,5 +252,55 @@
   "url": "https://littlerocklinks.org/",
   "source": "https://littlerocklinks.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-pi-lambda-alpha-phi-alpha",
+  "name": "Pi Lambda Chapter, Alpha Phi Alpha Fraternity (Little Rock)",
+  "place": "Little Rock, Arkansas",
+  "need": "school",
+  "also": [
+   "organize"
+  ],
+  "what": "Little Rock's alumni chapter of Alpha Phi Alpha, started in 1926. It runs mentoring for young Black men, college-going and voter programs, a debutante program, and a yearly banquet that honors scholarship winners.",
+  "who": "Youth and families in the Little Rock area",
+  "start": "Email the chapter through its website to ask about its youth programs or its next scholarship banquet.",
+  "phone": "",
+  "url": "https://www.pilambda1906.org/",
+  "source": "https://www.pilambda1906.org/about-us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-aka-beta-pi-omega",
+  "name": "Beta Pi Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Little Rock, Arkansas",
+  "need": "aid",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Little Rock graduate chapter of Alpha Kappa Alpha, organized in 1937. Members serve a monthly community meal with a local church, hold clothing and hygiene kit drives, and fund student scholarships through an annual Ivy Ball.",
+  "who": "Greater Little Rock residents and students",
+  "start": "See the chapter's Community Impact page for its meal and drive projects, or contact it through its site about scholarships.",
+  "phone": "",
+  "url": "https://www.betapiomega.com/",
+  "source": "https://www.betapiomega.com/community-impact",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-dst-little-rock-alumnae",
+  "name": "Little Rock Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Little Rock, Arkansas",
+  "need": "school",
+  "also": [
+   "health",
+   "organize"
+  ],
+  "what": "Delta Sigma Theta alumnae chapter for greater Little Rock, with roots in 1942. It has given scholarships to local youth since its start and does community service in areas such as physical and mental health and political awareness.",
+  "who": "Greater Little Rock youth and families",
+  "start": "Contact the chapter through its site to ask about its scholarships and upcoming public events.",
+  "phone": "",
+  "url": "https://www.lralumnaedst.org/",
+  "source": "https://lralumnaedst.org/presidents-messege",
+  "checked": "2026-12-01"
  }
 ]

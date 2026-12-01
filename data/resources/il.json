@@ -895,5 +895,22 @@
   "url": "https://taichicago.org/",
   "source": "https://taichicago.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-sickle-cell-disease-association-illinois",
+  "name": "Sickle Cell Disease Association of Illinois",
+  "place": "Chicago, Illinois",
+  "need": "health",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "A Chicago nonprofit founded in 1971, with an office in Peoria, serving Illinois families living with sickle cell disease. It runs support groups for adults, men and caregivers, newborn screening follow-up and testing, a summer camp, scholarships and school support, and help for families looking into gene therapy, including childcare and parking costs.",
+  "who": "Illinois children, adults and caregivers affected by sickle cell disease or trait",
+  "start": "Call the Chicago office or join one of its support groups listed on its website.",
+  "phone": "773-526-5016",
+  "url": "https://scdaicares.com/",
+  "source": "https://scdaicares.com/",
+  "checked": "2026-12-01"
  }
 ]

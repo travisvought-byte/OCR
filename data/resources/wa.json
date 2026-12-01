@@ -368,5 +368,39 @@
   "url": "https://www.tacomasgrho.org/",
   "source": "https://www.tacomasgrho.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-buffalo-soldiers-museum-tacoma",
+  "name": "Buffalo Soldiers Museum (Tacoma)",
+  "place": "Tacoma, Washington",
+  "need": "roots",
+  "also": [
+   "veterans",
+   "school"
+  ],
+  "what": "Museum started in 2005 that keeps the story of the Buffalo Soldiers from 1866 to 1944, with a focus on Washington State. It offers free two-hour student tours, a summer learning program and story time for young children.",
+  "who": "Students, teachers, families and anyone interested in Black military history.",
+  "start": "Teachers can see the museum's educational programs page to set up a free class tour for grades 5, 8 or 11 (Monday, Tuesday or Thursday during the school year).",
+  "phone": "",
+  "url": "https://buffalosoldierstacoma.org/the-museum",
+  "source": "https://buffalosoldierstacoma.org/educational-programs",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-western-washington-realtist",
+  "name": "Western Washington Realtist",
+  "place": "Seattle, Washington",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Seattle-area local board of the National Association of Real Estate Brokers, chartered in 2010, that pushes for Black homeownership in Washington through advocacy and community events. Its site shows photos from recent community days and galas.",
+  "who": "Western Washington homebuyers and Black real estate professionals",
+  "start": "Use the Get in Touch page on its site to reach the board.",
+  "phone": "",
+  "url": "https://www.wwrealtist.org/",
+  "source": "https://www.wwrealtist.org/our-story",
+  "checked": "2026-12-01"
  }
 ]

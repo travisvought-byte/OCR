@@ -484,5 +484,21 @@
   "url": "https://www.northjerseylinks.org/",
   "source": "https://www.northjerseylinks.org/scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-alpha-alpha-lambda-alpha-phi-alpha",
+  "name": "Alpha Alpha Lambda Chapter, Alpha Phi Alpha Fraternity (Brick City Alphas)",
+  "place": "Newark, New Jersey",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "Newark's alumni chapter of Alpha Phi Alpha, founded in 1926. Its Alpha Academy mentors young men in grades 8 to 12 across Essex County with college prep, tutoring, career guidance and cultural outings.",
+  "who": "Young men in grades 8 to 12 in Essex County",
+  "start": "Email the Alpha Academy contact listed on the chapter's website to ask about signing a young man up.",
+  "phone": "",
+  "url": "https://www.brickcityalphas.org/",
+  "source": "https://brickcityalphas.org/alpha-academy",
+  "checked": "2026-12-01"
  }
 ]

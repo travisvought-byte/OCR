@@ -1159,5 +1159,56 @@
   "url": "https://www.sactai.com/",
   "source": "https://www.sactai.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-north-texas-association-of-realtist",
+  "name": "North Texas Association of Realtist",
+  "place": "Plano, Texas",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Local board of the National Association of Real Estate Brokers for the northern Dallas-Fort Worth area, formed in 2018 to promote fair housing and help people become homeowners. It meets monthly in Plano and posts its events online.",
+  "who": "North Dallas-area homebuyers and Black real estate professionals",
+  "start": "Check its home page for upcoming events in Plano and nearby towns.",
+  "phone": "",
+  "url": "https://narebnorthtexas.org/",
+  "source": "https://narebnorthtexas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-houston-black-real-estate-association",
+  "name": "Houston Black Real Estate Association (HBREA)",
+  "place": "Houston, Texas",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Houston chapter of the National Association of Real Estate Brokers, founded in 1949, working to grow wealth in Black communities through homeownership and investment. It lists financial literacy and pathways to homeownership among its goals and has a member listing on its site.",
+  "who": "Houston homebuyers and Black real estate professionals",
+  "start": "Browse the member listings on its site to find a Realtist, or check its Events page.",
+  "phone": "713-551-8619",
+  "url": "https://hbreahouston.org/",
+  "source": "https://hbreahouston.org/about/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-sabrep",
+  "name": "San Antonio Black Real Estate Professionals (SABREP)",
+  "place": "San Antonio, Texas",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "San Antonio chapter of the National Association of Real Estate Brokers, helping African American and other minority families build wealth through homeownership. It runs workshops and Realtist Week events and keeps a member directory.",
+  "who": "San Antonio homebuyers and Black real estate professionals",
+  "start": "Use the Directory on its site to find a member Realtist.",
+  "phone": "",
+  "url": "https://sabrep.org/",
+  "source": "https://sabrep.org/",
+  "checked": "2026-12-01"
  }
 ]

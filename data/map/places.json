@@ -695,6 +695,13 @@
 ]
 ],
 "GA|Madison, Georgia": [],
+"GA|Marietta, Georgia": [
+[
+33.9526,
+-84.5499,
+"Marietta"
+]
+],
 "GA|Portal, Georgia": [],
 "GA|Redan, Georgia": [
 [
@@ -1114,6 +1121,13 @@
 "Concord"
 ]
 ],
+"MA|Dorchester, Massachusetts": [
+[
+42.2973,
+-71.0745,
+"Dorchester"
+]
+],
 "MA|Eastern Massachusetts": [],
 "MA|Great Barrington, Massachusetts": [],
 "MA|Medford, Massachusetts": [
@@ -1417,6 +1431,13 @@
 "Saint Cloud"
 ]
 ],
+"MN|Minneapolis-St. Paul, Minnesota": [
+[
+44.98,
+-93.2638,
+"Minneapolis"
+]
+],
 "MN|Rochester, Minnesota": [
 [
 44.0216,
@@ -1593,6 +1614,13 @@
 36.0726,
 -79.792,
 "Greensboro"
+]
+],
+"NC|Jacksonville, North Carolina": [
+[
+34.754,
+-77.4302,
+"Jacksonville"
 ]
 ],
 "NC|Oxford, North Carolina": [],
@@ -2476,6 +2504,13 @@
 29.6186,
 -95.5377,
 "Missouri City"
+]
+],
+"TX|Plano, Texas": [
+[
+33.0198,
+-96.6989,
+"Plano"
 ]
 ],
 "TX|Port Arthur, Texas": [

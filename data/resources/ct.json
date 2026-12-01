@@ -364,5 +364,38 @@
   "url": "https://www.farmingtonvalleylinks.org/",
   "source": "https://www.farmingtonvalleylinks.org/scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-hartford-alumni-kappa-alpha-psi",
+  "name": "Hartford (CT) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Hartford, Connecticut",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Kappa Alpha Psi's graduate chapter for Greater Hartford since 1950. It gives a one-time freshman-year scholarship to young men from area high schools headed to college or trade school, and runs Kappa League and a young men's leadership conference.",
+  "who": "Young men graduating from high schools in the Hartford region.",
+  "start": "Apply for the chapter's scholarship through its scholarship page; the 2026 round closed April 24, so watch for the next one.",
+  "phone": "",
+  "url": "https://hartfordnupes.com",
+  "source": "https://www.hartfordnupes.com/scholarship",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-scdaa-connecticut-michelles-house",
+  "name": "Sickle Cell Disease Association of America, Connecticut (Michelle's House)",
+  "place": "New Haven, Connecticut",
+  "need": "health",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "Connecticut's member group of the national sickle cell association, based at Michelle's House in New Haven with a second center in Hartford. It offers tutoring for students with sickle cell, a teen ambassador program, job readiness training, group trips, awareness programs, and a yearly walk, run and bike event.",
+  "who": "Connecticut children, teens and adults living with sickle cell disease or trait, and their families",
+  "start": "Call Michelle's House in New Haven or visit its website to ask about tutoring and other programs.",
+  "phone": "203-859-5355",
+  "url": "https://www.scdaact.org/",
+  "source": "https://www.scdaact.org/",
+  "checked": "2026-12-01"
  }
 ]

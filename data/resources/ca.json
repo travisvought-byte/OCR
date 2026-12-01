@@ -1084,5 +1084,87 @@
   "url": "https://www.sacalphas.org/",
   "source": "https://www.sacalphas.org/scholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-san-diego-buffalo-soldiers-cavalry",
+  "name": "San Diego Chapter, Buffalo Soldiers 9th & 10th (Horse) Cavalry Association",
+  "place": "San Diego, California",
+  "need": "roots",
+  "also": [
+   "veterans"
+  ],
+  "what": "Local chapter of the national Buffalo Soldiers association that keeps the history of the 9th and 10th Cavalry regiments alive. Members appear at community events such as Wreaths Across America, the Bill Pickett Rodeo and MLK celebrations.",
+  "who": "Anyone interested in Buffalo Soldier history, including veterans and families.",
+  "start": "Sign up for the chapter's mailing list on its website to hear about monthly meetings and events.",
+  "phone": "",
+  "url": "https://sandiegobuffalosoldiers.org/home",
+  "source": "https://sandiegobuffalosoldiers.org/home",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-consolidated-board-of-realtist",
+  "name": "Consolidated Board of Realtist",
+  "place": "Los Angeles, California",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Los Angeles local board of the National Association of Real Estate Brokers that works with fair housing and civil rights groups and lenders to grow homeownership for African American and other minority families. Its site shares the yearly State of Housing in Black America report.",
+  "who": "Los Angeles homebuyers and Black real estate professionals",
+  "start": "Use the Find a Realtist link on its site to look up a member agent, or check its Events page.",
+  "phone": "",
+  "url": "https://consolidatedboardofrealtist.com/",
+  "source": "https://consolidatedboardofrealtist.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-sacramento-realtist-association",
+  "name": "Sacramento Realtist Association",
+  "place": "Sacramento, California",
+  "need": "housing",
+  "also": [
+   "business"
+  ],
+  "what": "A minority real estate trade group in the Sacramento region, tied to the national and state Realtist associations and built on equal housing opportunity. Its site has a Find a Realtist page and membership information.",
+  "who": "Sacramento-area homebuyers and minority real estate professionals",
+  "start": "Call the association or try the Find a Realtist page on its site to reach a member agent.",
+  "phone": "916-601-7653",
+  "url": "https://sacramentorealtist.com/",
+  "source": "https://sacramentorealtist.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-nareb-san-diego",
+  "name": "NAREB San Diego",
+  "place": "San Diego, California",
+  "need": "housing",
+  "also": [
+   "business"
+  ],
+  "what": "San Diego chapter of the Black real estate professionals' network, working to improve the economic standing of its members and the minority communities they serve. Its site shares Black homeownership data and an events list.",
+  "who": "San Diego homebuyers and Black real estate professionals",
+  "start": "Call the chapter or check the Events page on its site for upcoming gatherings.",
+  "phone": "619-459-7800",
+  "url": "https://www.narebsandiego.org/",
+  "source": "https://www.narebsandiego.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-long-beach-realtist-association",
+  "name": "Long Beach Realtist Association",
+  "place": "Long Beach, California",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Long Beach local board of the National Association of Real Estate Brokers, focused on homeownership as a way to build family wealth for African American and other underserved communities. It runs mixers, workshops and lunch-and-learns and was named the state Realtist board of the year for 2025.",
+  "who": "Long Beach homebuyers and Black real estate professionals",
+  "start": "Call or email the association's Long Beach office to ask about its next workshop or a member Realtist.",
+  "phone": "310-981-6032",
+  "url": "https://www.longbeachrealtist.org/",
+  "source": "https://www.longbeachrealtist.org/",
+  "checked": "2026-12-01"
  }
 ]
