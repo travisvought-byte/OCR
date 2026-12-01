@@ -549,5 +549,39 @@
   "url": "https://memphisbna.nursingnetwork.com/",
   "source": "https://memphisbna.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-ncbw-chattanooga",
+  "name": "National Coalition of 100 Black Women, Chattanooga Chapter",
+  "place": "Chattanooga, Tennessee",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Chapter of about 30 years that runs mentoring programs and a scholarship, works on health and money issues, and posts yearly reports.",
+  "who": "Black women and girls in the Chattanooga area",
+  "start": "Call 423-698-0029 or use the contact page.",
+  "phone": "423-698-0029",
+  "url": "https://www.ncbw-chattanooga.org/",
+  "source": "https://www.ncbw-chattanooga.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-ncbw-memphis",
+  "name": "National Coalition of 100 Black Women, Memphis Chapter",
+  "place": "Memphis, Tennessee",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Memphis chapter of more than 40 years with a children's book fair, a scholarship and heart-health events.",
+  "who": "Black women and girls in Memphis",
+  "start": "Read the prospective members page or use the contact page.",
+  "phone": "",
+  "url": "https://www.memphisncbw.org/",
+  "source": "https://www.memphisncbw.org/",
+  "checked": "2026-12-01"
  }
 ]

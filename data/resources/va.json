@@ -454,5 +454,56 @@
   "url": "https://bnacv.nursingnetwork.com/",
   "source": "https://bnacv.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-ncbw-northern-virginia",
+  "name": "National Coalition of 100 Black Women, Northern Virginia Chapter",
+  "place": "Arlington, Virginia",
+  "need": "join",
+  "also": [
+   "school",
+   "lead"
+  ],
+  "what": "Gives yearly scholarships, holds the Eboné Image Awards, and works on health, economic empowerment and civic engagement.",
+  "who": "Black women and girls in Northern Virginia",
+  "start": "Call 571-358-4568 or use the contact page.",
+  "phone": "571-358-4568",
+  "url": "https://ncbwnova.org/",
+  "source": "https://ncbwnova.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-ncbw-prince-william",
+  "name": "National Coalition of 100 Black Women, Prince William County Chapter",
+  "place": "Dumfries, Virginia",
+  "need": "join",
+  "also": [
+   "health",
+   "lead"
+  ],
+  "what": "Offers free oral health screenings, estate planning and wealth workshops, voter outreach and a yearly gala.",
+  "who": "Black women and girls in Prince William County",
+  "start": "Call 571-330-0946 or email info@ncbwpwcc.org.",
+  "phone": "571-330-0946",
+  "url": "https://www.ncbwpwcc.org/",
+  "source": "https://www.ncbwpwcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-ncbw-richmond",
+  "name": "National Coalition of 100 Black Women, Richmond Metropolitan Area Chapter",
+  "place": "Richmond, Virginia",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Chartered in 2015. It gives scholarships and focuses on women and girls of color facing poverty, mental illness and domestic violence.",
+  "who": "Black women and girls in the Richmond area",
+  "start": "See the membership page or email ncbwrmac@ncbw-rma.org.",
+  "phone": "",
+  "url": "https://ncbw-rma.org/",
+  "source": "https://ncbw-rma.org/",
+  "checked": "2026-12-01"
  }
 ]

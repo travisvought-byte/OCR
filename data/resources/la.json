@@ -540,5 +540,39 @@
   "url": "https://sbna.nursingnetwork.com/",
   "source": "https://sbna.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-ncbw-greater-new-orleans",
+  "name": "National Coalition of 100 Black Women, Greater New Orleans Chapter",
+  "place": "New Orleans, Louisiana",
+  "need": "join",
+  "also": [
+   "school",
+   "lead"
+  ],
+  "what": "New Orleans chapter that runs a yearly scholarship, a gala, and community projects for Black women and girls.",
+  "who": "Black women and girls in greater New Orleans",
+  "start": "Use the membership or contact page on the chapter site.",
+  "phone": "",
+  "url": "https://nc100bw-nola.org/",
+  "source": "https://nc100bw-nola.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-ncbw-baton-rouge",
+  "name": "National Coalition of 100 Black Women, Metropolitan Baton Rouge Chapter",
+  "place": "Baton Rouge, Louisiana",
+  "need": "join",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "Named a model chapter in 2025. It runs Bee Healthy 100 wellness events, scholarships, money classes, voter education and a mentoring program.",
+  "who": "Black women and girls in the Baton Rouge area",
+  "start": "Apply through the membership page or email info@ncbwmetrobr.org.",
+  "phone": "",
+  "url": "https://ncbwmetrobr.org/",
+  "source": "https://ncbwmetrobr.org/",
+  "checked": "2026-12-01"
  }
 ]

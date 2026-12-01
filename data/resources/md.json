@@ -615,5 +615,39 @@
   "url": "https://bnab.org/",
   "source": "https://bnab.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-ncbw-prince-georges",
+  "name": "National Coalition of 100 Black Women, Prince George's County Chapter",
+  "place": "Upper Marlboro, Maryland",
+  "need": "join",
+  "also": [
+   "health",
+   "lead"
+  ],
+  "what": "County chapter working on health awareness, education and mentoring, economic empowerment and state legislation; a model chapter for 2025-2026.",
+  "who": "Black women and girls in Prince George's County",
+  "start": "Visit the membership page or email info@ncbwpgc.net.",
+  "phone": "",
+  "url": "https://www.ncbwpgc.net/",
+  "source": "https://www.ncbwpgc.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-ncbw-southern-maryland",
+  "name": "National Coalition of 100 Black Women, Southern Maryland Chapter",
+  "place": "Southern Maryland, Maryland",
+  "need": "join",
+  "also": [
+   "lead",
+   "health"
+  ],
+  "what": "Newer chapter, founded in 2023, that mentors young Black women and girls, holds health and wealth-building events, and runs a yearly legislative day.",
+  "who": "Black women and girls in Southern Maryland",
+  "start": "Use the Join Us contact form or email info@ncbwsmc.org.",
+  "phone": "",
+  "url": "https://www.ncbwsmc.org/",
+  "source": "https://www.ncbwsmc.org/",
+  "checked": "2026-12-01"
  }
 ]

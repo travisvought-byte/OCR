@@ -747,5 +747,39 @@
   "url": "https://www.metroplexbna-dallas.com/",
   "source": "https://www.metroplexbna-dallas.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-ncbw-dallas",
+  "name": "National Coalition of 100 Black Women, Dallas Metropolitan Chapter",
+  "place": "Dallas, Texas",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Mentors girls through its Metamorphosis program, gives scholarships to high school seniors, works with Dallas ISD on AVID, and runs health equity and money efforts.",
+  "who": "Black women and girls in the Dallas area",
+  "start": "Visit the membership page or email membership@ncbwdallas.org.",
+  "phone": "",
+  "url": "https://www.ncbwdallas.org/",
+  "source": "https://www.ncbwdallas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-ncbw-fort-worth",
+  "name": "National Coalition of 100 Black Women, Fort Worth Metropolitan Chapter",
+  "place": "Fort Worth, Texas",
+  "need": "join",
+  "also": [
+   "lead",
+   "school"
+  ],
+  "what": "Works on voter education, getting more Black women into office, policy alerts and a scholarship, plus health and money focus areas.",
+  "who": "Black women and girls in the Fort Worth area",
+  "start": "Read the prospective members page, or write to 7101 Bryant Irvin Road #34304, Fort Worth, TX 76162.",
+  "phone": "",
+  "url": "https://www.ncbwfortworth.org/",
+  "source": "https://www.ncbwfortworth.org/",
+  "checked": "2026-12-01"
  }
 ]
