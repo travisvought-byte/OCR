@@ -192,5 +192,38 @@
   "url": "https://snbnalv.org/",
   "source": "https://snbnalv.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-bubs-bookstore",
+  "name": "Bub's Bookstore",
+  "place": "Carson City, Nevada",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Locally owned bookstore in historic downtown Carson City, listed in AALBC's Black-owned bookstore directory. Sells new books and takes pre-orders, runs book clubs and community events, and lets groups reserve a room.",
+  "who": "Readers and book clubs in the Carson City area",
+  "start": "Visit 110 S Curry St, open Monday to Thursday 10:30am to 7pm, Friday and Saturday 10:30am to 9pm, and Sunday 11am to 5pm per its site.",
+  "phone": "775-881-8246",
+  "url": "https://bubsbookstore.com/",
+  "source": "https://bubsbookstore.com/about/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-rd-talley-books",
+  "name": "R.D. Talley Books",
+  "place": "Las Vegas, Nevada",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Bookstore and small publisher inside Fashion Show Las Vegas, listed in AALBC's Black-owned bookstore directory as serving readers of African American literature. Sells books and merchandise in the store and online, built around reading, writing and fellowship.",
+  "who": "Readers and families in Las Vegas",
+  "start": "Visit the store on the second floor of Fashion Show Las Vegas near Dillard's (3200 Las Vegas Blvd S, Suite 2650), open Monday to Thursday 10am to 8pm, Friday and Saturday 10am to 9pm, and Sunday 10am to 7pm per its site.",
+  "phone": "725-248-8213",
+  "url": "https://www.rdtalleybooks.com/",
+  "source": "https://www.rdtalleybooks.com/locations",
+  "checked": "2026-12-01"
  }
 ]

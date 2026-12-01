@@ -1012,5 +1012,37 @@
   "url": "https://www.thedockbookshop.com",
   "source": "https://www.thedockbookshop.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-university-museum-texas-southern",
+  "name": "University Museum at Texas Southern University",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Free museum at Texas Southern with African art, a permanent collection, John Biggers murals in Hannah Hall, and changing shows such as an exhibition on HBCU history opening January 10, 2027.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 3100 Cleburne Street (Fairchild Building), Tuesday to Saturday 10 a.m. to 2 p.m.; entry is free and parking is $10 (it is closed while the next exhibition is installed).",
+  "phone": "713-313-7145",
+  "url": "https://www.umusetsu.org/",
+  "source": "https://www.umusetsu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-calaboose-african-american-history-museum",
+  "name": "Calaboose African American History Museum",
+  "place": "San Marcos, Texas",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Museum on Black history in San Marcos and Hays County, with exhibits on Black service members, the Colored School and the Negro USO, audio stories, a holiday toy drive and the Eddie Durham Fest.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 200 W. Martin Luther King Dr., Wednesday to Saturday 10 a.m. to 2 p.m., or call for an appointment.",
+  "phone": "512-393-8421",
+  "url": "https://www.calaboosemuseum.org/",
+  "source": "https://www.calaboosemuseum.org/",
+  "checked": "2026-12-01"
  }
 ]

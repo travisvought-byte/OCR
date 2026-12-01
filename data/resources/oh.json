@@ -12092,5 +12092,21 @@
   "url": "https://thirdspacereadingroom.com/",
   "source": "https://thirdspacereadingroom.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-little-africa-food-coop",
+  "name": "Little Africa Food Co-op",
+  "place": "Cleveland, Ohio",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "what": "A community-owned grocery store and buying club in Cleveland. A $150 lifetime membership brings member pricing and a vote; the co-op also holds a Monday farmers market from May to September and a paid elder-and-youth orchard program.",
+  "who": "Cleveland neighborhoods with little access to affordable healthy food",
+  "start": "Call 216-253-7337 or create a member account on its website.",
+  "phone": "216-253-7337",
+  "url": "https://littleafricafco.com/",
+  "source": "https://littleafricafco.com/",
+  "checked": "2026-12-01"
  }
 ]

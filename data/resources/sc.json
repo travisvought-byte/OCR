@@ -528,5 +528,103 @@
   "url": "https://www.pmdpa.org/",
   "source": "https://www.pmdpa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-south-carolina-civil-rights-museum",
+  "name": "South Carolina Civil Rights Museum",
+  "place": "Orangeburg, South Carolina",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Museum on South Carolina's civil rights movement, with exhibits, virtual reality tours, programs, lesson plans and a student and teacher guide.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 803-531-1662 to plan a visit to 1865 Lake Drive.",
+  "phone": "803-531-1662",
+  "url": "https://www.southcarolinacivilrightsmuseum.com/",
+  "source": "https://www.southcarolinacivilrightsmuseum.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-old-slave-mart-museum",
+  "name": "Old Slave Mart Museum",
+  "place": "Charleston, South Carolina",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Museum in an 1859 building that served as a slave auction gallery, with history panels, artifacts and a recorded interview with a formerly enslaved person.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 6 Chalmers Street, Monday to Saturday 9 a.m. to 5 p.m.; admission is $8 for adults, $5 for ages 7 to 12 and students, and free under 7.",
+  "phone": "843-958-6467",
+  "url": "https://www.oldslavemartmuseum.com/",
+  "source": "https://www.oldslavemartmuseum.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-ip-stanback-museum-planetarium",
+  "name": "I.P. Stanback Museum & Planetarium (SC State University)",
+  "place": "Orangeburg, South Carolina",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Museum at South Carolina State University with African and African American art in two galleries, an 82-seat planetarium with full-dome shows, a NASA educator resource center and a film series.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit the SC State campus at 300 College Street NE; check its site for gallery hours and planetarium shows.",
+  "phone": "",
+  "url": "https://scsu.edu/stanback_museum/index.php",
+  "source": "https://scsu.edu/stanback_museum/index.php",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-clemson-area-african-american-museum",
+  "name": "Clemson Area African American Museum",
+  "place": "Clemson, South Carolina",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Museum on local African American history in Clemson and Pickens County, with exhibits and community events such as Black History Month and Juneteenth celebrations.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 214 Butler Street, Tuesday to Friday 10 a.m. to 4 p.m.",
+  "phone": "",
+  "url": "https://www.caaam.org/",
+  "source": "https://www.caaam.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-historic-mitchelville-freedom-park",
+  "name": "Historic Mitchelville Freedom Park",
+  "place": "Hilton Head Island, South Carolina",
+  "need": "roots",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Park preserving the site of Mitchelville, with signs for self-guided walks, a Praise House exhibit, guided tours, PreK-12 lesson plans and events such as Juneteenth.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 40 Harriet Tubman Way, open daily 6 a.m. to 9 p.m.; call to reserve a guided tour.",
+  "phone": "843-255-7301",
+  "url": "https://exploremitchelville.org/",
+  "source": "https://exploremitchelville.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-turning-page-bookshop",
+  "name": "Turning Page Bookshop",
+  "place": "Goose Creek, South Carolina",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Black-owned bookshop near Charleston that says it is the only Black-owned brick-and-mortar bookstore in South Carolina. Carries books for all ages and local authors, and hosts book clubs, author signings and children's story time, with coffee and tea.",
+  "who": "Readers and families in the Charleston area",
+  "start": "Visit 205 North Goose Creek Blvd, Suite 115, open Tuesday to Thursday 11am to 5pm and Friday and Saturday 11am to 7pm; its site says a new location is coming, so check the address first.",
+  "phone": "",
+  "url": "https://turningpagebookshop.com/",
+  "source": "https://turningpagebookshop.com/about-us",
+  "checked": "2026-12-01"
  }
 ]

@@ -573,5 +573,72 @@
   "url": "https://harambeebooks.org",
   "source": "https://harambeebooks.org",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-robert-russa-moton-museum",
+  "name": "Robert Russa Moton Museum",
+  "place": "Farmville, Virginia",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Civil rights museum with galleries, guided civil rights tours, school and group tours, events and a teacher institute.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 900 Griffin Blvd., Monday to Saturday noon to 4 p.m.; admission is free, and groups of 5 or more should call ahead.",
+  "phone": "434-315-8775",
+  "url": "https://motonmuseum.org/",
+  "source": "https://motonmuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-alexandria-black-history-museum",
+  "name": "Alexandria Black History Museum",
+  "place": "Alexandria, Virginia",
+  "need": "roots",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "City museum of Black history with changing exhibits, the Watson Reading Room of more than 4,000 items, student tours, lesson plans and programs for MLK Day, Juneteenth and Kwanzaa.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 902 Wythe Street, Thursday and Friday 11 a.m. to 4 p.m., Saturday 11 a.m. to 5 p.m., or Sunday 1 to 5 p.m.",
+  "phone": "703-746-4356",
+  "url": "https://www.alexandriava.gov/BlackHistory",
+  "source": "https://www.alexandriava.gov/BlackHistory",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-hampton-university-museum",
+  "name": "Hampton University Museum",
+  "place": "Hampton, Virginia",
+  "need": "culture",
+  "also": [
+   "roots",
+   "school"
+  ],
+  "what": "Museum at Hampton University with African, Native American and African American collections, changing exhibitions, archives, children's programs and a yearly holiday and Kwanzaa marketplace.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 200 William R. Harvey Way, Monday to Friday 8 a.m. to 5 p.m. or Saturday 9 a.m. to 4 p.m.; tickets are $20 for adults and $10 for ages 6 to 17.",
+  "phone": "757-727-5308",
+  "url": "https://home.hamptonu.edu/msm",
+  "source": "https://home.hamptonu.edu/msm",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-happily-natural-day",
+  "name": "Happily Natural Day (The Natural Festival)",
+  "place": "Richmond, Virginia",
+  "need": "organize",
+  "also": [
+   "gather",
+   "work"
+  ],
+  "what": "An African-centered festival and food-justice group in Central Virginia. It hosts a yearly summer festival, tends the five-acre Sankofa Community Orchard in Southside Richmond, and runs a 12-week Central Virginia Urban Farmer Fellowship.",
+  "who": "Black and Brown communities in Central Virginia",
+  "start": "Apply for the Urban Farmer Fellowship or sign up to volunteer through its website.",
+  "phone": "",
+  "url": "https://thenaturalfestival.com/",
+  "source": "https://thenaturalfestival.com/",
+  "checked": "2026-12-01"
  }
 ]

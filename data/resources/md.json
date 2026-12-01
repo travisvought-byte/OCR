@@ -699,5 +699,55 @@
   "url": "https://www.mahoganybooks.com/",
   "source": "https://www.mahoganybooks.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-sandy-spring-slave-museum",
+  "name": "Sandy Spring Slave Museum and African Art Gallery",
+  "place": "Sandy Spring, Maryland",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Museum and gallery on African American heritage, the Underground Railroad and African art, with guided tours, school field trips, speakers, genealogy help and a heritage trail map.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 18524 Brooke Road on Saturday or Sunday 11 a.m. to 4 p.m., or call to book a weekday visit.",
+  "phone": "301-774-4066",
+  "url": "https://www.sandyspringslavemuseum.org/",
+  "source": "https://www.sandyspringslavemuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-driskell-center",
+  "name": "David C. Driskell Center (University of Maryland)",
+  "place": "College Park, Maryland",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "University center for Black artists and their work, with exhibitions, visiting artist talks, an archive, a library and an art collection.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 1214 Cole Student Activities Building on the College Park campus; current exhibitions and events are listed on its site.",
+  "phone": "301-314-2615",
+  "url": "https://driskellcenter.umd.edu/",
+  "source": "https://driskellcenter.umd.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-black-church-food-security-network",
+  "name": "Black Church Food Security Network",
+  "place": "Baltimore, Maryland",
+  "need": "organize",
+  "also": [
+   "health",
+   "gather"
+  ],
+  "what": "A national network of Black churches organizing around food, health and wealth, based in Baltimore. It pairs member churches with Black farmers for produce shares, helps churches host farmers markets and grow gardens, and runs Black farm tours.",
+  "who": "Black churches, Black farmers and their neighbors",
+  "start": "Fill out the church membership or volunteer form on its website.",
+  "phone": "",
+  "url": "https://blackchurchfoodsecurity.net/",
+  "source": "https://blackchurchfoodsecurity.net/",
+  "checked": "2026-12-01"
  }
 ]

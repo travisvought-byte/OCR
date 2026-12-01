@@ -698,5 +698,53 @@
   "url": "https://bodyandsoulncstore.com",
   "source": "https://bodyandsoulncstore.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-washington-waterfront-underground-railroad-museum",
+  "name": "Washington Waterfront Underground Railroad Museum",
+  "place": "Washington, North Carolina",
+  "need": "roots",
+  "also": [],
+  "what": "Small volunteer-run museum in a caboose with a picture history of slavery and escape in Washington and Beaufort County; it is part of the National Park Service Network to Freedom.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 252-947-1487 to check that it is open before visiting 142 W. Main Street.",
+  "phone": "252-947-1487",
+  "url": "https://www.downtownwashingtonnc.com/museum",
+  "source": "https://www.downtownwashingtonnc.com/museum",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-sonja-haynes-stone-center",
+  "name": "Sonja Haynes Stone Center for Black Culture and History (UNC)",
+  "place": "Chapel Hill, North Carolina",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "University center for Black culture and history with an art gallery, a library and public programs in the arts, research and outreach.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 150 South Road on the UNC campus, Monday to Friday 8 a.m. to 10 p.m.",
+  "phone": "919-962-9001",
+  "url": "https://stonecenter.unc.edu/",
+  "source": "https://stonecenter.unc.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-operation-spring-plant",
+  "name": "Operation Spring Plant",
+  "place": "Oxford, North Carolina",
+  "need": "own",
+  "also": [
+   "business",
+   "organize"
+  ],
+  "what": "A North Carolina nonprofit that backs small and minority farmers. It offers technical and financial help, cooperative development, land access and marketing support, youth and women's farm programs, a demonstration farm, and a yearly Small Farmer Conference.",
+  "who": "Small, beginning and minority farmers, landowners, women, veterans and youth",
+  "start": "Call 252-431-5568 or attend its annual Small Farmer Conference.",
+  "phone": "252-431-5568",
+  "url": "https://operationspringplant.org/",
+  "source": "https://operationspringplant.org/",
+  "checked": "2026-12-01"
  }
 ]

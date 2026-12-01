@@ -844,5 +844,90 @@
   "url": "https://www.nsbe-northalabamaae.com/",
   "source": "https://www.nsbe-northalabamaae.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-tuskegee-university-legacy-museum",
+  "name": "Tuskegee University Legacy Museum",
+  "place": "Tuskegee, Alabama",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Campus museum with exhibits on the U.S. Public Health Service syphilis study and the HeLa cells story, restored dioramas from the 1940 Negro Exposition, and changing shows from the university's art collections.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 1200 W. Montgomery Rd., Monday to Friday 10 a.m. to 4 p.m. (free admission, $5 donation suggested); get a campus pass first at Public Safety, 1103 W. Montgomery Rd., and book ahead for groups of 20 or more.",
+  "phone": "334-724-4485",
+  "url": "https://www.tuskegee.edu/libraries/Legacy-Museum.html",
+  "source": "https://www.tuskegee.edu/libraries/Legacy-Museum.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-gw-carver-interpretive-museum",
+  "name": "G.W. Carver Interpretive Museum",
+  "place": "Dothan, Alabama",
+  "need": "roots",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "Community museum on African American contributions, with exhibits on George Washington Carver's lab and legacy and on Black inventors, plus guided and mural tours, a lecture series and field trips.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 305 North Foster Street, Wednesday to Saturday 10:30 a.m. to 4 p.m. (Tuesday by appointment).",
+  "phone": "334-712-0933",
+  "url": "https://www.gwcarvermuseum.com/",
+  "source": "https://www.gwcarvermuseum.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-fountain-heights-farms-cooperative",
+  "name": "Fountain Heights Farms Cooperative",
+  "place": "Birmingham, Alabama",
+  "need": "own",
+  "also": [
+   "organize",
+   "work"
+  ],
+  "what": "A community urban farm cooperative in Birmingham's Fountain Heights neighborhood. It runs a CSA that takes EBT and Double Bucks, a free farm stand with no proof of need, hands-on growing and food-preserving workshops, and a farmer apprenticeship.",
+  "who": "Fountain Heights neighbors and new and small farmers",
+  "start": "Stop by the farm stand, or reach the co-op through the contact page on its website.",
+  "phone": "",
+  "url": "https://fountainheightsfarms.com/",
+  "source": "https://fountainheightsfarms.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-natures-garden-victory-peace",
+  "name": "Nature's Garden for Victory & Peace (NGVP)",
+  "place": "Tuskegee, Alabama",
+  "need": "own",
+  "also": [
+   "organize",
+   "gather"
+  ],
+  "what": "A land-based community development group in Tuskegee built on a community land trust. It offers land stewardship and organic farming training, a women's sister circle, arts and intergenerational programs, and a yearly Healing Arts in Nature festival.",
+  "who": "Tuskegee-area women, youth, elders and neighbors",
+  "start": "See upcoming events on its website or sign up to volunteer.",
+  "phone": "",
+  "url": "https://ngvp.org/",
+  "source": "https://ngvp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-alabama-state-association-of-cooperatives",
+  "name": "Alabama State Association of Cooperatives (ASAC)",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "business",
+   "organize"
+  ],
+  "what": "Alabama's state association of farm cooperatives, founded in 1972 and the state link to the Federation of Southern Cooperatives, based in Epes. It offers free outreach and technical help, heirs' property and estate planning help, forestry management, and workshops on topics like beekeeping and goat care.",
+  "who": "Alabama farmers, forest landowners, families and member co-ops",
+  "start": "Call 205-652-9676 to ask about services or membership.",
+  "phone": "205-652-9676",
+  "url": "https://alabamastateassociation.coop/",
+  "source": "https://alabamastateassociation.coop/",
+  "checked": "2026-12-01"
  }
 ]

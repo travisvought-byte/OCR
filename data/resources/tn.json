@@ -667,5 +667,21 @@
   "url": "https://www.thebottomknox.com/",
   "source": "https://www.thebottomknox.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-blues-hall-of-fame-museum",
+  "name": "Blues Hall of Fame Museum (The Blues Foundation)",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Museum honoring blues musicians inducted into the Blues Hall of Fame, with exhibits including a hologram display and a Blues in the Schools program.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 421 South Main Street; winter hours through March 1, 2027 are Monday to Friday 10 a.m. to 5 p.m.",
+  "phone": "901-527-2583",
+  "url": "https://blues.org/",
+  "source": "https://blues.org/",
+  "checked": "2026-12-01"
  }
 ]

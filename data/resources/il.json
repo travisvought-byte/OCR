@@ -779,5 +779,88 @@
   "url": "https://www.beyondthebook.online/",
   "source": "https://www.beyondthebook.online/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-springfield-central-illinois-african-american-history-museum",
+  "name": "Springfield and Central Illinois African American History Museum",
+  "place": "Springfield, Illinois",
+  "need": "roots",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Museum of Black history in central Illinois with exhibits, oral histories, a webinar archive and a community space; it reopened in 2025.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 1440 Monument Avenue, Tuesday to Saturday noon to 4 p.m.; there is no set fee, but donations are encouraged.",
+  "phone": "217-391-6323",
+  "url": "https://spiaahm.org/",
+  "source": "https://spiaahm.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-bronzeville-childrens-museum",
+  "name": "Bronzeville Children's Museum",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "school",
+   "roots"
+  ],
+  "what": "Children's museum with hands-on guided tours for ages 4 to 9 on Black inventors, healthy eating and STEAM, a pretend grocery store, and school group visits.",
+  "who": "Children ages 4 to 9, families and schools",
+  "start": "Visit 9301 S. Stony Island Ave., Wednesday to Saturday, for a tour at 10, 11, noon or 1 (last tour 2 p.m.); admission is $10 per person, and groups book by phone.",
+  "phone": "773-721-9301",
+  "url": "https://www.bronzevillechildrensmuseum.com/",
+  "source": "https://www.bronzevillechildrensmuseum.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-african-american-museum-of-performing-arts",
+  "name": "African American Museum of Performing Arts (AAMPA)",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Museum in development that celebrates Black performing artists through master classes and a fellowship for emerging artists, profiles of stage legends, talks on art and identity, and community events.",
+  "who": "Artists, performers, families and students",
+  "start": "Sign up on its site for upcoming programs and events; its museum space is still being built.",
+  "phone": "",
+  "url": "https://www.aampamuseum.org/",
+  "source": "https://www.aampamuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-grow-greater-englewood",
+  "name": "Grow Greater Englewood",
+  "place": "Chicago, Illinois",
+  "need": "organize",
+  "also": [
+   "own",
+   "gather"
+  ],
+  "what": "An Englewood nonprofit building a local food economy and resident control of vacant land. It supports a network of urban farms led by Black and Brown farmers, holds the Englewood Village Market on select Saturdays from June to October, and backs a community land trust.",
+  "who": "Greater Englewood residents and Black and Brown farmers",
+  "start": "Check the community calendar on its website or fill out its volunteer form.",
+  "phone": "",
+  "url": "https://growgreater.org/",
+  "source": "https://growgreater.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-southside-food-coop",
+  "name": "SouthSide Food Co-op",
+  "place": "Chicago, Illinois",
+  "need": "own",
+  "also": [
+   "organize"
+  ],
+  "what": "A Black-led, community-owned grocery co-op forming on Chicago's South Side. Owner shares cost $100 at once or $10 a month and bring a vote and store discounts once it opens; it also holds events and takes volunteers.",
+  "who": "South Side Chicago residents, especially Black neighborhoods",
+  "start": "Buy an owner share on its Membership page or call 312-715-7001.",
+  "phone": "312-715-7001",
+  "url": "https://southsidefoodcoop.com/",
+  "source": "https://southsidefoodcoop.com/",
+  "checked": "2026-12-01"
  }
 ]

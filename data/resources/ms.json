@@ -381,5 +381,54 @@
   "url": "https://100bmog.org/",
   "source": "https://100bmog.org/contact-us",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-ida-b-wells-barnett-museum",
+  "name": "Ida B. Wells-Barnett Museum and Cultural Center of African American History",
+  "place": "Holly Springs, Mississippi",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Museum in the Spires Bolling House, where Ida B. Wells-Barnett was born, with displays on African American history, tours and a yearly birthday celebration.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 662-579-5747 to schedule a tour at 220 North Randolph Street; visits are by appointment during listed hours (Monday to Friday 10 a.m. to 5 p.m., Saturday noon to 5 p.m.).",
+  "phone": "662-252-3232",
+  "url": "https://idabwellsmuseum.org/",
+  "source": "https://idabwellsmuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-international-museum-of-muslim-cultures",
+  "name": "International Museum of Muslim Cultures",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum on Islamic history and cultures, including an exhibit on the manuscripts and written culture of Timbuktu in West Africa, plus programs and a yearly Islamic Heritage Month festival.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 201 E. Pascagoula St. (Mississippi Arts Center), Tuesday to Thursday and Saturday 10 a.m. to 5 p.m., or Friday 10 a.m. to 1 p.m.; tickets are sold on its site.",
+  "phone": "601-960-0440",
+  "url": "https://muslimmuseum.org/",
+  "source": "https://muslimmuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-margaret-walker-center",
+  "name": "Margaret Walker Center (Jackson State University)",
+  "place": "Jackson, Mississippi",
+  "need": "roots",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "Archive and museum at Jackson State holding the papers of writer Margaret Walker and nearly 1,000 oral history interviews, with a free gallery on Walker's life and the COFO Civil Rights Education Center for tours.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 601-979-3935 for current hours; Ayer Hall is closed for renovation, so visits and tours run from the COFO Civil Rights Education Center and Gallery 1.",
+  "phone": "601-979-3935",
+  "url": "https://www.jsums.edu/margaretwalkercenter/",
+  "source": "https://www.jsums.edu/margaretwalkercenter/",
+  "checked": "2026-12-01"
  }
 ]

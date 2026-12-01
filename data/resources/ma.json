@@ -386,5 +386,38 @@
   "url": "https://www.frugalbookstore.net",
   "source": "https://www.frugalbookstore.net",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-robbins-house",
+  "name": "The Robbins House",
+  "place": "Concord, Massachusetts",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "African American and antislavery interpretive center in the home of early generations of free Black residents, with group tours and a Black Heritage Trail of markers and audio stories around Concord.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 320 Monument Street, open daily 10:30 a.m. to 4:30 p.m. from April through October; admission is free and no reservation is needed.",
+  "phone": "978-219-4569",
+  "url": "https://robbinshouse.org/",
+  "source": "https://robbinshouse.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-du-bois-freedom-center",
+  "name": "W.E.B. Du Bois Center for Freedom and Democracy",
+  "place": "Great Barrington, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "Museum and living memorial to W.E.B. Du Bois in the former Clinton A.M.E. Zion Church in his hometown, with guided tours, a scholars lecture series, civic programs and internships.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 309 Main Street on a weekday (walk-ins welcome, Saturdays by appointment), or book a guided tour on its site.",
+  "phone": "",
+  "url": "https://www.duboisfreedomcenter.org/",
+  "source": "https://www.duboisfreedomcenter.org/",
+  "checked": "2026-12-01"
  }
 ]
