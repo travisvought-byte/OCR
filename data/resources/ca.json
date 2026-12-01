@@ -1051,5 +1051,38 @@
   "url": "https://www.sanjoselinks.org/",
   "source": "https://www.sanjoselinks.org/scholarship-announcement/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-gamma-phi-lambda-alpha-phi-alpha",
+  "name": "Gamma Phi Lambda Chapter, Alpha Phi Alpha Fraternity (Bay Area Alphas)",
+  "place": "Berkeley, California",
+  "need": "school",
+  "also": [
+   "organize",
+   "lead"
+  ],
+  "what": "The Oakland-Berkeley alumni chapter of Alpha Phi Alpha, chartered in 1947. It runs Alpha Academy, a three-year mentoring and college-prep program for Black high school sophomores, a yearly tech conference in Oakland for young men of color, and voter education.",
+  "who": "East Bay Black high school students and young men.",
+  "start": "Ask about Alpha Academy through the Contact page on the chapter's website.",
+  "phone": "",
+  "url": "https://www.bayareaalphas.com/",
+  "source": "https://www.bayareaalphas.com/programs",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-zeta-beta-lambda-alpha-phi-alpha",
+  "name": "Zeta Beta Lambda Chapter, Alpha Phi Alpha Fraternity (Sacramento)",
+  "place": "Sacramento, California",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Sacramento's alumni chapter of Alpha Phi Alpha, chartered in 1954. It awards yearly educational scholarships, runs an Alpha Academy program and takes part in community service projects.",
+  "who": "Sacramento-area students.",
+  "start": "Apply through the 2027 scholarship application on the chapter's Scholarship page.",
+  "phone": "",
+  "url": "https://www.sacalphas.org/",
+  "source": "https://www.sacalphas.org/scholarship",
+  "checked": "2026-12-01"
  }
 ]

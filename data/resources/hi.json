@@ -177,5 +177,36 @@
   "url": "https://nbna.org/chapters/honolulu-black-nurses-association-inc/",
   "source": "https://nbna.org/chapters/honolulu-black-nurses-association-inc/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-aka-lambda-chi-omega",
+  "name": "Lambda Chi Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Honolulu, Hawaii",
+  "need": "school",
+  "also": [],
+  "what": "Hawaii's graduate chapter of Alpha Kappa Alpha. It gives yearly scholarships to O'ahu high school graduates, including one for students going to an HBCU.",
+  "who": "O'ahu high school seniors and their families",
+  "start": "Check the chapter's scholarships page for the next application round (the 2026 round closed in March 2026).",
+  "phone": "",
+  "url": "https://www.hawaiiaka1908.com/",
+  "source": "https://www.hawaiiaka1908.com/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-honolulu-alumni-kappa-alpha-psi",
+  "name": "Honolulu (HI) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Honolulu, Hawaii",
+  "need": "school",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "what": "Local alumni chapter of Kappa Alpha Psi that awards its own student scholarship and does community service, such as school reading visits, holiday toy donations to a children's hospital and an MLK parade presence.",
+  "who": "Students and families on Oahu",
+  "start": "Apply for the chapter's HAC Scholarship through the form on its website.",
+  "phone": "",
+  "url": "https://honolulukappas.com/",
+  "source": "https://honolulukappas.com/",
+  "checked": "2026-12-01"
  }
 ]

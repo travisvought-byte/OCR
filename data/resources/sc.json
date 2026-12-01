@@ -675,5 +675,39 @@
   "url": "https://www.spartanburgsclinks.org/",
   "source": "https://www.spartanburgsclinks.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-alpha-psi-lambda-alpha-phi-alpha",
+  "name": "Alpha Psi Lambda Chapter, Alpha Phi Alpha Fraternity (Columbia)",
+  "place": "Columbia, South Carolina",
+  "need": "school",
+  "also": [
+   "lead",
+   "aid"
+  ],
+  "what": "Columbia's alumni chapter of Alpha Phi Alpha, chartered in 1935. It runs two youth mentoring programs, a Dr. Martin Luther King Dream Keepers Scholarship and a youth forum for young men, plus service projects such as neighborhood cleanups.",
+  "who": "Columbia-area youth and neighborhoods.",
+  "start": "See the Chapter Programs page on its website to ask about mentoring or the Dream Keepers Scholarship.",
+  "phone": "",
+  "url": "https://www.capitalcityalphassc.com/",
+  "source": "https://www.capitalcityalphassc.com/about-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-gamma-gamma-lambda-alpha-phi-alpha",
+  "name": "Gamma Gamma Lambda Chapter, Alpha Phi Alpha Fraternity (Greenville)",
+  "place": "Greenville, South Carolina",
+  "need": "school",
+  "also": [
+   "lead",
+   "organize"
+  ],
+  "what": "Greenville's alumni chapter of Alpha Phi Alpha. It holds a yearly MLK Scholarship Celebration, runs Project Alpha seminars and an Alpha Gents mentoring effort for young men, and has a voter program.",
+  "who": "Upstate South Carolina students and young men.",
+  "start": "Read the scholarship page or RSVP for the next Project Alpha seminar listed on the chapter's website.",
+  "phone": "864-441-9067",
+  "url": "https://www.gglapa.org/",
+  "source": "https://www.gglapa.org/",
+  "checked": "2026-12-01"
  }
 ]

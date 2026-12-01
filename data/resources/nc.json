@@ -829,5 +829,70 @@
   "url": "https://www.raleighlinksinc.org/",
   "source": "https://www.raleighlinksinc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nu-omega-iota-phi-theta",
+  "name": "Nu Omega Chapter, Iota Phi Theta Fraternity (Gate City Iotas)",
+  "place": "Greensboro, North Carolina",
+  "need": "health",
+  "also": [
+   "aid",
+   "school"
+  ],
+  "what": "The Greensboro-area alumni chapter of Iota Phi Theta. Its men's health work includes Papas and Ponytails, a yearly father-daughter event in High Point, and it also runs a winter coat drive for children and a scholarship.",
+  "who": "Fathers, daughters and families in the Piedmont Triad.",
+  "start": "Sign up for Papas and Ponytails or check the Events page on the chapter's website.",
+  "phone": "",
+  "url": "https://gatecityiotas.org/",
+  "source": "https://gatecityiotas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-alpha-epsilon-omega-iota-phi-theta",
+  "name": "Alpha Epsilon Omega Chapter, Iota Phi Theta Fraternity (Triangle Iotas)",
+  "place": "Durham, North Carolina",
+  "need": "organize",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "The Raleigh-Durham-Chapel Hill alumni chapter of Iota Phi Theta. It runs a voter education series and police-community forums, mentors children at Burton Elementary in Durham, and in 2026 started an education fund for health education, scholarships and money skills.",
+  "who": "Triangle-area voters, students and families.",
+  "start": "Read the Voter Education Series page or reach the chapter through the contact page on its website.",
+  "phone": "",
+  "url": "https://www.triangleiotas.org/",
+  "source": "https://www.triangleiotas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-aka-phi-omega",
+  "name": "Phi Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Winston-Salem, North Carolina",
+  "need": "school",
+  "also": [],
+  "what": "Winston-Salem graduate chapter of Alpha Kappa Alpha, chartered in 1924. It awards yearly scholarships to college-bound young women finishing high school, with a larger award for those going to an HBCU.",
+  "who": "College-bound high school seniors in Winston-Salem and Forsyth County",
+  "start": "Check the chapter's scholarships page for the annual awards, and its events page for public fundraisers.",
+  "phone": "",
+  "url": "https://www.phiomegaaka.com/",
+  "source": "https://www.phiomegaaka.com/copy-of-programs-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-wilson-v-eagleson-tuskegee-airmen",
+  "name": "Wilson V. Eagleson Chapter, Tuskegee Airmen Inc.",
+  "place": "Goldsboro, North Carolina",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Goldsboro chapter, founded in 1999, that introduces young people to aviation and science through programs such as Wright Flight and gives yearly scholarships and awards.",
+  "who": "Eastern North Carolina youth and supporters of the Tuskegee Airmen legacy",
+  "start": "Download the membership application from the chapter's site, or use its Contact Us page to ask about youth programs.",
+  "phone": "",
+  "url": "https://tuskegeeair-nc.org/",
+  "source": "https://tuskegeeair-nc.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -548,5 +548,22 @@
   "url": "https://dreamingoutloud.org/",
   "source": "https://dreamingoutloud.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-east-coast-chapter-tuskegee-airmen",
+  "name": "East Coast Chapter, Tuskegee Airmen Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Chapter for the DC, Maryland and Northern Virginia area that runs a Youth in Aviation program, shares Tuskegee Airmen history and biographies, offers grants, and sends speakers to schools and civic groups.",
+  "who": "Young people interested in aviation and the wider DC-area community",
+  "start": "See the Membership, Meetings & Directions page to attend a chapter meeting, or request a speaker from the Programs menu.",
+  "phone": "",
+  "url": "https://ecctai.org/",
+  "source": "https://ecctai.org/",
+  "checked": "2026-12-01"
  }
 ]

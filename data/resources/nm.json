@@ -197,5 +197,22 @@
   "url": "https://bnanmep.nbna.org/",
   "source": "https://bnanmep.nbna.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-fig-newton-tuskegee-airmen",
+  "name": "Gen. Lloyd W. \"Fig\" Newton Chapter, Tuskegee Airmen Inc.",
+  "place": "Albuquerque, New Mexico",
+  "need": "veterans",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Albuquerque chapter that honors the Tuskegee Airmen legacy and runs free summer aviation and space camps that introduce young people to flying, rocketry and aerospace careers.",
+  "who": "Young people ages 12 to 18 and supporters of the Tuskegee Airmen legacy in New Mexico",
+  "start": "Open the Youth Summer Camps page to register for the next free camp, or use the Become a Member link on the home page.",
+  "phone": "",
+  "url": "https://tai-albuquerque.org/",
+  "source": "https://tai-albuquerque.org/youth-summer-camps",
+  "checked": "2026-12-01"
  }
 ]

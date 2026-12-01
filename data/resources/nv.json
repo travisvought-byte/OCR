@@ -241,5 +241,36 @@
   "url": "https://thelinksinclv.org/",
   "source": "https://thelinksinclv.org/past-events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-las-vegas-alumni-kappa-alpha-psi",
+  "name": "Las Vegas (NV) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Las Vegas, Nevada",
+  "need": "lead",
+  "also": [
+   "school",
+   "aid"
+  ],
+  "what": "Alumni chapter of Kappa Alpha Psi that has run the Las Vegas Kappa League since 1989, giving young men leadership, school and career guidance, alongside community service events.",
+  "who": "Young men in grades 6 to 12 and their families",
+  "start": "Use the Kappa League contact form on the chapter's website to ask about signing a son up.",
+  "phone": "",
+  "url": "https://lasvegasnupes.com/",
+  "source": "https://lasvegasnupes.com/kappa-league-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-dst-las-vegas-alumnae",
+  "name": "Las Vegas Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Las Vegas, Nevada",
+  "need": "school",
+  "also": [],
+  "what": "Nevada's oldest chapter of the Black sorority, chartered in 1966. It runs a Delta Scholars scholarship, Delta Academy for middle-school girls, and community events such as the city's MLK parade.",
+  "who": "Las Vegas students and families",
+  "start": "See the Delta Scholars and Delta Academy pages on the chapter's site, or contact the chapter through its home page.",
+  "phone": "",
+  "url": "https://www.dstlvac.org/",
+  "source": "https://www.dstlvac.org/",
+  "checked": "2026-12-01"
  }
 ]
