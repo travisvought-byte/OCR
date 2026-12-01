@@ -169,5 +169,22 @@
   "url": "https://www.visitcos.com/blog/black-owned-businesses",
   "source": "https://www.visitcos.com/blog/black-owned-businesses",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "co-colorado-springs-black-chamber",
+  "name": "Colorado Springs Black Chamber of Commerce",
+  "place": "Colorado Springs, Colorado",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Colorado Springs chamber with a member directory, deals, job postings, a business accelerator course and regional networking events.",
+  "who": "Black and minority business owners in Colorado Springs",
+  "start": "Use Join Today on the site or attend an event on the chamber calendar.",
+  "phone": "719-301-1737",
+  "url": "https://www.cosblackchamber.com/",
+  "source": "https://business.cosblackchamber.com/events",
+  "checked": "2026-12-01"
  }
 ]

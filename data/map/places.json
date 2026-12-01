@@ -23,6 +23,7 @@
 "Birmingham"
 ]
 ],
+"AL|Demopolis, Alabama": [],
 "AL|Fairfield, Alabama": [],
 "AL|Huntsville, Alabama": [
 [
@@ -50,6 +51,14 @@
 32.3668,
 -86.3,
 "Montgomery"
+]
+],
+"AL|Normal, Alabama": [],
+"AL|Phenix City, Alabama": [
+[
+32.471,
+-85.0008,
+"Phenix City"
 ]
 ],
 "AL|Selma, Lowndes County and Montgomery, Alabama": [
@@ -125,6 +134,13 @@
 "Tucson"
 ]
 ],
+"CA|Duarte, California": [
+[
+34.1394,
+-117.9773,
+"Duarte"
+]
+],
 "CA|East Oakland, California": [
 [
 37.8044,
@@ -165,6 +181,27 @@
 32.7157,
 -117.1647,
 "San Diego"
+]
+],
+"CA|San Francisco, California": [
+[
+37.7749,
+-122.4194,
+"San Francisco"
+]
+],
+"CA|San Jose, California": [
+[
+37.3394,
+-121.895,
+"San Jose"
+]
+],
+"CA|Santa Rosa, California": [
+[
+38.4405,
+-122.7144,
+"Santa Rosa"
 ]
 ],
 "CA|South Los Angeles, California": [
@@ -255,6 +292,13 @@
 "Washington"
 ]
 ],
+"DC|Washington, District of Columbia": [
+[
+38.8951,
+-77.0364,
+"Washington"
+]
+],
 "DE|Dover, Delaware": [
 [
 39.1582,
@@ -272,11 +316,26 @@
 ]
 ],
 "FL|Central Florida": [],
+"FL|Cocoa, Florida": [
+[
+28.3861,
+-80.742,
+"Cocoa"
+]
+],
 "FL|Daytona Beach, Florida": [
 [
 29.2108,
 -81.0228,
 "Daytona Beach"
+]
+],
+"FL|Eatonville, Florida": [],
+"FL|Fort Lauderdale, Florida": [
+[
+26.1223,
+-80.1434,
+"Fort Lauderdale"
 ]
 ],
 "FL|Jacksonville, Florida": [
@@ -314,6 +373,20 @@
 "Miami"
 ]
 ],
+"FL|Orlando, Florida": [
+[
+28.5383,
+-81.3792,
+"Orlando"
+]
+],
+"FL|Pensacola, Florida": [
+[
+30.4213,
+-87.2169,
+"Pensacola"
+]
+],
 "FL|St. Petersburg, Florida": [
 [
 27.7709,
@@ -341,6 +414,13 @@
 27.9475,
 -82.4584,
 "Tampa"
+]
+],
+"FL|West Palm Beach, Florida": [
+[
+26.7153,
+-80.0534,
+"West Palm Beach"
 ]
 ],
 "GA|Atlanta and East Point, Georgia": [
@@ -414,6 +494,7 @@
 ]
 ],
 "GA|Statewide": [],
+"GA|Toccoa, Georgia": [],
 "HI|Honolulu, Hawaii": [
 [
 21.3069,
@@ -438,6 +519,7 @@
 ]
 ],
 "IA|Iowa": [],
+"IA|Paton, Iowa": [],
 "IA|Statewide": [],
 "IA|Waterloo, Iowa": [
 [
@@ -475,6 +557,20 @@
 ]
 ],
 "ID|Statewide": [],
+"IL|Alton, Illinois": [
+[
+38.8906,
+-90.1843,
+"Alton"
+]
+],
+"IL|Aurora, Illinois": [
+[
+41.7606,
+-88.3201,
+"Aurora"
+]
+],
 "IL|Chicago, Illinois": [
 [
 41.85,
@@ -547,11 +643,25 @@
 ]
 ],
 "IL|Statewide": [],
+"IN|Evansville, Indiana": [
+[
+37.9748,
+-87.5559,
+"Evansville"
+]
+],
 "IN|Fort Wayne, Indiana": [
 [
 41.1306,
 -85.1289,
 "Fort Wayne"
+]
+],
+"IN|Gary, Indiana": [
+[
+41.5934,
+-87.3464,
+"Gary"
 ]
 ],
 "IN|Indianapolis, Indiana": [
@@ -650,6 +760,7 @@
 "New Orleans"
 ]
 ],
+"LA|Plaquemine, Louisiana": [],
 "LA|Shreveport, Louisiana": [
 [
 32.5251,
@@ -752,8 +863,29 @@
 "Oxon Hill"
 ]
 ],
+"MD|Pikesville, Maryland": [
+[
+39.3743,
+-76.7225,
+"Pikesville"
+]
+],
 "MD|Princess Anne, Maryland": [],
+"MD|Silver Spring, Maryland": [
+[
+38.9907,
+-77.0261,
+"Silver Spring"
+]
+],
 "MD|Statewide": [],
+"MD|Suitland, Maryland": [
+[
+38.8487,
+-76.9239,
+"Suitland"
+]
+],
 "ME|Bangor, Maine": [
 [
 44.7988,
@@ -830,6 +962,13 @@
 42.7325,
 -84.5555,
 "Lansing"
+]
+],
+"MI|Muskegon, Michigan": [
+[
+43.2342,
+-86.2484,
+"Muskegon"
 ]
 ],
 "MI|Statewide": [],
@@ -915,6 +1054,13 @@
 ]
 ],
 "MS|Deep South": [],
+"MS|Hattiesburg, Mississippi": [
+[
+31.3271,
+-89.2903,
+"Hattiesburg"
+]
+],
 "MS|Holly Springs, Mississippi": [],
 "MS|Indianola, Mississippi": [],
 "MS|Jackson, Mississippi": [
@@ -1102,6 +1248,13 @@
 ]
 ],
 "NH|Statewide": [],
+"NJ|Elizabeth, New Jersey": [
+[
+40.664,
+-74.2107,
+"Elizabeth"
+]
+],
 "NJ|Jersey City, New Jersey": [
 [
 40.7282,
@@ -1189,6 +1342,20 @@
 "Albany"
 ]
 ],
+"NY|Binghamton, New York": [
+[
+42.0987,
+-75.918,
+"Binghamton"
+]
+],
+"NY|Brooklyn, New York": [
+[
+40.6501,
+-73.9496,
+"Brooklyn"
+]
+],
 "NY|Brooklyn, New York City, New York": [
 [
 40.6501,
@@ -1231,6 +1398,13 @@
 "Buffalo"
 ]
 ],
+"NY|Garden City, New York": [
+[
+40.7268,
+-73.6343,
+"Garden City"
+]
+],
 "NY|Harlem, Brooklyn and Queens, New York": [
 [
 40.8079,
@@ -1245,6 +1419,13 @@
 "Harlem"
 ]
 ],
+"NY|Jamaica (Queens), New York": [
+[
+40.6915,
+-73.8057,
+"Jamaica"
+]
+],
 "NY|New York City, New York": [
 [
 40.7143,
@@ -1252,7 +1433,22 @@
 "New York City"
 ]
 ],
+"NY|New York, New York": [],
 "NY|Petersburg, New York": [],
+"NY|Plainview, New York": [
+[
+40.7765,
+-73.4673,
+"Plainview"
+]
+],
+"NY|Rochester, New York": [
+[
+43.1548,
+-77.6156,
+"Rochester"
+]
+],
 "NY|Rochester, New York (eight-county region)": [
 [
 43.1548,
@@ -1273,6 +1469,13 @@
 40.8499,
 -73.8664,
 "The Bronx"
+]
+],
+"NY|White Plains, New York": [
+[
+41.034,
+-73.7629,
+"White Plains"
 ]
 ],
 "OK|Boley, Oklahoma": [],
@@ -1320,6 +1523,7 @@
 ],
 "OR|Statewide": [],
 "PA|Cheyney, Pennsylvania": [],
+"PA|Farrell, Pennsylvania": [],
 "PA|Lincoln University, Pennsylvania": [],
 "PA|Philadelphia region, Pennsylvania (also southern New Jersey and northern Delaware)": [
 [
@@ -1555,6 +1759,13 @@
 ],
 "TN|Nashville, Tennessee (intake statewide)": [],
 "TN|Statewide": [],
+"TX|Abilene, Texas": [
+[
+32.4487,
+-99.7331,
+"Abilene"
+]
+],
 "TX|Austin, Texas": [
 [
 30.2672,
@@ -1581,6 +1792,13 @@
 32.7831,
 -96.8067,
 "Dallas"
+]
+],
+"TX|Denton, Texas": [
+[
+33.2148,
+-97.1331,
+"Denton"
 ]
 ],
 "TX|Fort Worth, Texas": [
@@ -1611,6 +1829,13 @@
 "Houston"
 ]
 ],
+"TX|Irving, Texas": [
+[
+32.814,
+-96.9489,
+"Irving"
+]
+],
 "TX|Prairie View, Texas": [],
 "TX|San Antonio, Texas": [
 [
@@ -1620,6 +1845,13 @@
 ]
 ],
 "TX|Statewide": [],
+"UT|Holladay, Utah": [
+[
+40.6688,
+-111.8247,
+"Holladay"
+]
+],
 "UT|Ogden, Utah": [
 [
 41.223,
@@ -1657,6 +1889,13 @@
 "West Valley City"
 ]
 ],
+"VA|Alexandria, Virginia": [
+[
+38.8048,
+-77.0469,
+"Alexandria"
+]
+],
 "VA|Fort Monroe, Hampton Roads, Virginia": [
 [
 37.0299,
@@ -1669,6 +1908,13 @@
 37.0299,
 -76.3452,
 "Hampton"
+]
+],
+"VA|McLean, Virginia": [
+[
+38.9343,
+-77.1775,
+"McLean"
 ]
 ],
 "VA|Norfolk, Virginia": [
@@ -1692,6 +1938,7 @@
 "Richmond"
 ]
 ],
+"VA|South Chesterfield, Virginia": [],
 "VA|Statewide": [],
 "VT|Brattleboro, Vermont": [],
 "VT|Burlington, Vermont": [
@@ -1712,6 +1959,13 @@
 ]
 ],
 "VT|Statewide": [],
+"WA|Richland, Washington": [
+[
+46.2857,
+-119.2845,
+"Richland"
+]
+],
 "WA|Seattle and Federal Way, Washington": [
 [
 47.6062,
@@ -1732,7 +1986,21 @@
 ]
 ],
 "WA|Statewide": [],
+"WA|Tacoma, Washington": [
+[
+47.2529,
+-122.4443,
+"Tacoma"
+]
+],
 "WA|Washington": [],
+"WI|Kenosha, Wisconsin": [
+[
+42.5847,
+-87.8212,
+"Kenosha"
+]
+],
 "WI|Madison, Wisconsin": [
 [
 43.0731,

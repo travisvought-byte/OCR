@@ -171,5 +171,22 @@
   "url": "https://sdarj.org/",
   "source": "https://sdarj.org/black-summit-2026/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "de-naacp-delaware-state-conference",
+  "name": "Delaware NAACP State Conference of Branches",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Delaware's local branches. It coordinates work on voting, schools, criminal justice and economic fairness.",
+  "who": "Black residents across Delaware",
+  "start": "It has no website of its own; write to P.O. Box 986, Georgetown, DE 19947, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
  }
 ]

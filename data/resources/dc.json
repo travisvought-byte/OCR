@@ -261,5 +261,72 @@
   "url": "https://www.mamatotovillage.org/",
   "source": "https://www.mamatotovillage.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "dc-greater-washington-black-chamber",
+  "name": "Greater Washington DC Black Chamber of Commerce",
+  "place": "Washington, District of Columbia",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Membership chamber for Black-owned businesses in the DC region, with committees on workforce, tech and AI, real estate and policy, plus member spotlights, trade missions and a job board.",
+  "who": "Black business owners in the DC metro area",
+  "start": "Fill out the Become a Member application on the site or call the office on 12th Street NW.",
+  "phone": "202-560-5629",
+  "url": "https://www.gwbcc.org/",
+  "source": "https://www.gwbcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-city-first-bank",
+  "name": "City First Bank",
+  "place": "Washington, District of Columbia",
+  "need": "fund",
+  "also": [
+   "business",
+   "own"
+  ],
+  "what": "A mission-driven bank the FDIC lists as Black-led (majority African American board serving a minority community), with branches in DC and Los Angeles. It offers business and personal checking and savings, term loans, commercial real estate and SBA loans, and lending for affordable housing.",
+  "who": "Open to the public; focused on low- and moderate-income communities, businesses and nonprofits",
+  "start": "Call general inquiries at 800-319-5846 or find a branch on the bank's website.",
+  "phone": "800-319-5846",
+  "url": "https://www.cityfirstbank.com/",
+  "source": "https://www.cityfirstbank.com/contact-us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-phi-beta-sigma-fcu",
+  "name": "Phi Beta Sigma Federal Credit Union",
+  "place": "Washington, District of Columbia",
+  "need": "fund",
+  "also": [
+   "join"
+  ],
+  "what": "A credit union run for the Phi Beta Sigma and Zeta Phi Beta family; the NCUA lists it as a minority depository institution for Black Americans. It offers share savings accounts and loans for education, home repairs, weddings, debt consolidation and personal needs.",
+  "who": "Members of Phi Beta Sigma and Zeta Phi Beta, their families, chapters and regions",
+  "start": "Call 202-726-2285 during evening office hours (Monday to Thursday) to open a share account.",
+  "phone": "202-726-2285",
+  "url": "https://pbsfcu.org/",
+  "source": "https://pbsfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-labor-credit-union",
+  "name": "Labor Credit Union (Department of Labor FCU)",
+  "place": "Washington, District of Columbia",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Washington credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, home loans, auto and personal loans, credit cards and business accounts.",
+  "who": "Labor Department and partner employees, plus anyone who lives, works, worships or studies in DC, Prince George's or Montgomery County, and family of members",
+  "start": "Check the Who Can Join page and open a membership with a $5 deposit, or call 202-789-2901.",
+  "phone": "202-789-2901",
+  "url": "https://dolfcu.org/",
+  "source": "https://dolfcu.org/eligibility/",
+  "checked": "2026-12-01"
  }
 ]

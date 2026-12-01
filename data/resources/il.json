@@ -373,5 +373,107 @@
   "url": "https://lessiebatesdavis.org/",
   "source": "https://lessiebatesdavis.org/about-us/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "il-quad-county-urban-league",
+  "name": "Quad County Urban League",
+  "place": "Aurora, Illinois",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Aurora affiliate founded in 1975 with job training and placement, an economic empowerment center, youth education, homeownership and money classes, help enrolling in health coverage, and one-on-one case management.",
+  "who": "Aurora-area residents",
+  "start": "Call or visit 1685 N. Farnsworth Ave. in Aurora to meet with a case manager.",
+  "phone": "630-851-2203",
+  "url": "https://www.qcul.org/",
+  "source": "https://www.qcul.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-madison-county-urban-league",
+  "name": "Madison County Urban League",
+  "place": "Alton, Illinois",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Alton-based affiliate with job training and employment help, housing counseling, emergency help with rent, utilities and prescriptions, credit counseling and youth programs; it also has a Granite City office.",
+  "who": "Madison County, Illinois residents",
+  "start": "Call or visit 408 East Broadway in Alton for an intake with an outreach specialist.",
+  "phone": "618-463-1906",
+  "url": "https://ulmadisonco.org/",
+  "source": "https://ulmadisonco.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-illinois-state-conference",
+  "name": "Illinois State Conference NAACP",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Illinois branches and youth units. Its site has a discrimination complaint form, a membership form, a list of branches, and voting news.",
+  "who": "Black residents across Illinois",
+  "start": "Call 815-932-0858 or download the complaint or membership form from its website.",
+  "phone": "815-932-0858",
+  "url": "https://illinoisnaacp.org/",
+  "source": "https://illinoisnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-chatham-business-association",
+  "name": "Chatham Business Association",
+  "place": "Chicago, Illinois",
+  "need": "business",
+  "also": [
+   "fund",
+   "join"
+  ],
+  "what": "South Side small business resource center offering microloans, technical training, help with City of Chicago certifications and corridor services for Chatham and Auburn Gresham.",
+  "who": "Small businesses in Chatham, Auburn Gresham and the South Side",
+  "start": "Call or visit 800 E. 78th St. to ask about lending or training, or apply to become a member.",
+  "phone": "773-994-5006",
+  "url": "https://cbaworks.org/",
+  "source": "https://cbaworks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-illinois-state-black-chamber",
+  "name": "Illinois State Black Chamber of Commerce",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "join",
+   "organize"
+  ],
+  "what": "Statewide Black chamber offering advocacy, networking, certification support, a small business growth tour and an annual convention and lobby day.",
+  "who": "Black business owners across Illinois",
+  "start": "Join through the membership page or register for the annual convention; mail goes to a Peoria P.O. box.",
+  "phone": "309-740-4430",
+  "url": "https://www.ilbcc.org/",
+  "source": "https://www.ilbcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-gn-bank",
+  "name": "GN Bank",
+  "place": "Chicago, Illinois",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Chicago savings bank the FDIC lists as Black-owned. It offers checking, high-yield savings, CDs, loans and online banking for people and businesses.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Open an account through gnbank.net or visit the Chicago office.",
+  "phone": "",
+  "url": "https://www.gnbank.net/",
+  "source": "https://www.gnbank.net/",
+  "checked": "2026-12-01"
  }
 ]

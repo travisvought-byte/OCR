@@ -143,5 +143,22 @@
   "url": "https://honolulumuseum.org/honolulu-african-american-film-festival-2026-sxs2",
   "source": "https://honolulumuseum.org/honolulu-african-american-film-festival-2026-sxs2",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "hi-naacp-california-hawaii-state-conference",
+  "name": "NAACP California Hawaii State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for California and Hawaii, including the Honolulu branch. It takes positions on bills, works on voting rights and holds a yearly convention.",
+  "who": "Black residents and NAACP members in Hawaii",
+  "start": "Use the Join Us form or Branch Roster on its website to reach the Hawaii branch.",
+  "phone": "",
+  "url": "https://cahinaacp.org/",
+  "source": "https://cahinaacp.org/",
+  "checked": "2026-12-01"
  }
 ]

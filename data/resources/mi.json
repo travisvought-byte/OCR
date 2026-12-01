@@ -328,5 +328,72 @@
   "url": "https://detroitjustice.org/",
   "source": "https://detroitjustice.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mi-naacp-michigan-state-conference",
+  "name": "NAACP Michigan State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body that supports Michigan's branches, youth councils and college chapters. It has a report-discrimination page, voter information and state and federal advocacy.",
+  "who": "Black residents across Michigan",
+  "start": "Call 313-835-9671 (Tuesday to Friday) or visit 8220 Second Avenue, Detroit.",
+  "phone": "313-835-9671",
+  "url": "https://www.minaacp.org/",
+  "source": "https://www.minaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-first-independence-bank",
+  "name": "First Independence Bank",
+  "place": "Detroit, Michigan",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Detroit bank the FDIC lists as Black-owned. It offers personal checking, business accounts, mortgages and down payment assistance programs.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Open an account through the bank's website or visit a Detroit branch.",
+  "phone": "",
+  "url": "https://www.firstindependence.com/",
+  "source": "https://www.firstindependence.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-one-detroit-cu",
+  "name": "One Detroit Credit Union",
+  "place": "Detroit, Michigan",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Detroit credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, IRAs, mortgages, auto and personal loans, credit builder loans, business services and financial counseling.",
+  "who": "Detroit-area residents; see the Become a Member page for details",
+  "start": "Call 313-965-8640 or use Become a Member on the website.",
+  "phone": "313-965-8640",
+  "url": "https://onedetroitcu.org/",
+  "source": "https://onedetroitcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-michigan-coastal-cu",
+  "name": "Michigan Coastal Credit Union",
+  "place": "Muskegon, Michigan",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Muskegon credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, youth accounts, auto loans, home loans and Visa credit cards.",
+  "who": "People in the Muskegon area; see the Who Can Join page",
+  "start": "Call 231-777-3620 or check the Who Can Join page.",
+  "phone": "231-777-3620",
+  "url": "https://michigancoastal.com/",
+  "source": "https://michigancoastal.com/",
+  "checked": "2026-12-01"
  }
 ]

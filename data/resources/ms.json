@@ -248,5 +248,73 @@
   "url": "https://www.deltabluesmuseum.org/",
   "source": "https://www.deltabluesmuseum.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ms-mississippi-urban-league",
+  "name": "Mississippi Urban League",
+  "place": "Jackson, Mississippi",
+  "need": "join",
+  "also": [
+   "health",
+   "aid"
+  ],
+  "what": "Jackson affiliate focused on health equity, education and economic empowerment, with a matched-savings (IDA) program, a mothers' forum, a seniors program and a food pantry run with UMMC.",
+  "who": "Jackson-area families and seniors",
+  "start": "Call or visit 2548 Livingston Road; young adults can join through the Young Professionals membership page.",
+  "phone": "601-987-6783",
+  "url": "https://www.msul.org/",
+  "source": "https://www.msul.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-naacp-mississippi-state-conference",
+  "name": "NAACP Mississippi State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for more than 100 local units in most Mississippi counties. It holds a yearly convention and works on voting and justice issues.",
+  "who": "Black residents across Mississippi",
+  "start": "Visit or write to 1072 W. Lynch Street, Suite 10, Jackson, MS 39203, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-grand-bank-for-savings",
+  "name": "Grand Bank for Savings, FSB (Grand.bank)",
+  "place": "Hattiesburg, Mississippi",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Hattiesburg savings bank the FDIC lists as Black-owned. It offers checking, savings, money market, CDs, a credit builder plan, home loans (including ITIN loans and down payment help) and business accounts.",
+  "who": "Open to the public; accounts can be opened online",
+  "start": "Open an account online at grand.bank.",
+  "phone": "",
+  "url": "https://www.grand.bank/",
+  "source": "https://www.grand.bank/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-members-exchange-cu",
+  "name": "Members Exchange Credit Union",
+  "place": "Jackson, Mississippi",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A central Mississippi credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, IRAs, auto, home, personal and student loans, credit cards, business accounts and financial counseling.",
+  "who": "People in central Mississippi; see Become a Member",
+  "start": "Use Become a Member on the website or visit a branch in Jackson, Byram or Pearl.",
+  "phone": "",
+  "url": "https://mecuanywhere.com/",
+  "source": "https://mecuanywhere.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -252,5 +252,173 @@
   "url": "https://www.cannabis.ca.gov/resources/equity/state-and-local-equity-programs/",
   "source": "https://www.cannabis.ca.gov/resources/equity/state-and-local-equity-programs/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ca-urban-league-greater-sf-bay-area",
+  "name": "Urban League of the Greater San Francisco Bay Area",
+  "place": "Oakland, California",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Bay Area affiliate of the National Urban League with job training and career coaching, help for small business owners and new leaders, youth education, and homebuying and money workshops.",
+  "who": "Black and underserved Bay Area residents",
+  "start": "Become a member through the membership page on its website, or check its events page for upcoming workshops.",
+  "phone": "",
+  "url": "https://www.ulbayarea.org/",
+  "source": "https://www.ulbayarea.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-black-business-association-la",
+  "name": "Black Business Association",
+  "place": "Los Angeles, California",
+  "need": "business",
+  "also": [
+   "join",
+   "shop"
+  ],
+  "what": "Los Angeles association advancing Black businesses through advocacy, programs and events such as the Black Business Day Expo and Salute to Black Women.",
+  "who": "Black business owners in Los Angeles",
+  "start": "See the membership page to join, or apply as a vendor for the Black Business Day Expo.",
+  "phone": "",
+  "url": "https://www.bbala.org/",
+  "source": "https://www.bbala.org/events/black-business-day",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-greater-la-aacc",
+  "name": "Greater Los Angeles African American Chamber of Commerce",
+  "place": "Los Angeles, California",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "LA chamber offering advocacy, a business evolution program, contractor boot camps, an education fund and an annual economic awards gala.",
+  "who": "African American business owners in Greater Los Angeles",
+  "start": "Fill out the New Member Application or call the Goldleaf Circle office.",
+  "phone": "323-292-1297",
+  "url": "https://glaaacc.org/",
+  "source": "https://business.glaaacc.org/events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-oakland-aacc",
+  "name": "Oakland African American Chamber of Commerce",
+  "place": "Oakland, California",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Oakland chamber offering technical workshops on capital and taxes, supplier diversity events, advocacy on permits and contracting, and Black-owned business certification help.",
+  "who": "African American business owners in Oakland and the East Bay",
+  "start": "Join through the membership portal or come to a monthly Meet and Greet; the office is in Preservation Park.",
+  "phone": "510-268-1600",
+  "url": "https://oaacc.org/home/",
+  "source": "https://oaacc.org/home/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-san-francisco-aacc",
+  "name": "San Francisco African American Chamber of Commerce",
+  "place": "San Francisco, California",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "SF chamber with a Black-owned business directory, procurement alerts, advocacy, a business institute and yearly Juneteenth and Black Business Month events; dues run $300 to $1,600.",
+  "who": "Black business owners in San Francisco",
+  "start": "Join through the membership page or call the Bayshore Boulevard office.",
+  "phone": "415-749-6400",
+  "url": "https://www.sfaacc.org/",
+  "source": "https://www.sfaacc.org/august-2026-announcements",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-capital-black-chamber",
+  "name": "Capital Black Chamber of Commerce",
+  "place": "Sacramento, California",
+  "need": "business",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Sacramento's Black chamber since 1984, with a young leadership program, tech inclusion work, contract and job listings, workshops and a State of Black Wealth event.",
+  "who": "Black business owners and professionals in the Sacramento region",
+  "start": "Apply through Become a Member or call the chamber; the office is on Freeport Blvd.",
+  "phone": "916-231-0416",
+  "url": "https://capitalblackchamber.org/",
+  "source": "https://capitalblackchamber.org/events/annual-installation-awards-event/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-north-bay-black-chamber",
+  "name": "North Bay Black Chamber of Commerce",
+  "place": "Santa Rosa, California",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "North Bay chamber offering consulting, networking, marketing help and workshops, including a State of Black Businesses summit; individual plans are about $150 a year and students join free.",
+  "who": "Black business owners in Sonoma County and the North Bay",
+  "start": "Fill out the online membership application or call the Santa Rosa office.",
+  "phone": "707-623-2701",
+  "url": "https://www.nbbcc.org/",
+  "source": "https://www.nbbcc.org/event-details/state-of-the-black-businesses",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-silicon-valley-black-chamber",
+  "name": "Silicon Valley Black Chamber of Commerce",
+  "place": "San Jose, California",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "San Jose chamber building economic opportunity for African American and minority businesses, with events, a member directory, a weekly radio show and an education foundation.",
+  "who": "African American and minority business owners in Silicon Valley",
+  "start": "Submit the membership application on the site or call the chamber.",
+  "phone": "408-288-8806",
+  "url": "https://blackchamber.com/",
+  "source": "https://blackchamber.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-san-diego-county-black-chamber",
+  "name": "County of San Diego Black Chamber of Commerce",
+  "place": "San Diego, California",
+  "need": "business",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "San Diego chamber running a business accelerator, digital literacy, emerging entrepreneur and emerging leader programs, a job board and a yearly fundraiser gala.",
+  "who": "Black and underserved business owners in San Diego County",
+  "start": "Click Join Now on the site or call the chamber office on Euclid Ave.",
+  "phone": "619-269-9400",
+  "url": "https://sdblackchamber.org/",
+  "source": "https://sdblackchamber.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-southern-california-black-chamber",
+  "name": "Southern California Black Chamber of Commerce",
+  "place": "Duarte, California",
+  "need": "business",
+  "also": [
+   "join",
+   "culture"
+  ],
+  "what": "Regional Black chamber with local chapters that hold mixers and workshops, plus an MLK parade, gala and prayer breakfast each January in the Inland Empire.",
+  "who": "Black business owners across Southern California",
+  "start": "Fill out the Become a Member form or attend a chapter mixer listed on the site.",
+  "phone": "888-466-7408",
+  "url": "https://www.blackchamberofcommerce.org/",
+  "source": "https://blackchamberofcommerce.org/mlk-parade-copy/",
+  "checked": "2026-12-01"
  }
 ]

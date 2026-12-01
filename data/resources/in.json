@@ -151,5 +151,89 @@
   "url": "https://www.inhp.org/",
   "source": "https://www.inhp.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "in-urban-league-northwest-indiana",
+  "name": "Urban League of Northwest Indiana",
+  "place": "Gary, Indiana",
+  "need": "join",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "Gary affiliate with college and career workshops, scholarships and a yearly scholarship fair, leadership training, job resources, and auxiliaries including a block club federation and Young Professionals.",
+  "who": "Northwest Indiana residents",
+  "start": "Call or visit 3101 Broadway in Gary, or check its annual events page for the next gathering.",
+  "phone": "219-887-9621",
+  "url": "https://www.urbanleagueofnwi.org/",
+  "source": "https://www.urbanleagueofnwi.org/donate",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-naacp-indiana-state-conference",
+  "name": "NAACP Indiana State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Indiana's local branches. It holds a yearly state conference and pushes on voting, schools and justice issues.",
+  "who": "Black residents across Indiana",
+  "start": "It has no current website; write to P.O. Box 64715, Gary, IN 46401, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-indy-black-chamber",
+  "name": "Indy Black Chamber of Commerce",
+  "place": "Indianapolis, Indiana",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Chamber helping Black and minority businesses grow, with a free business assessment, a microenterprise business navigator, wealth-building classes and a list of loan and grant openings.",
+  "who": "Black and minority business owners in Indianapolis",
+  "start": "Book the free business assessment or use the Join Now page, or visit the office at 2126 N. Meridian St.",
+  "phone": "833-439-4222",
+  "url": "https://indybcc.org/",
+  "source": "https://indybcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-memorial-cdc-evansville",
+  "name": "Memorial Community Development Corporation",
+  "place": "Evansville, Indiana",
+  "need": "aid",
+  "also": [
+   "housing",
+   "school"
+  ],
+  "what": "Church-rooted community group running child care, after-school and summer youth programs, family case management, affordable housing and economic development.",
+  "who": "Children and families in Evansville's center city",
+  "start": "Call the main office to ask about child care, youth programs or housing.",
+  "phone": "812-423-2500",
+  "url": "https://www.memorialcdc.org/",
+  "source": "https://www.memorialcdc.org/about-us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-urban-beginnings-choice-fcu",
+  "name": "Urban Beginnings Choice Federal Credit Union",
+  "place": "Fort Wayne, Indiana",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A small Fort Wayne community credit union the NCUA lists as a minority depository institution for Black Americans. It offers savings, auto and personal loans, credit cards and free financial literacy classes.",
+  "who": "Local residents and businesses; see Become A Member on the website",
+  "start": "Call 260-456-1802 or visit 1830 Wayne Trace in Fort Wayne.",
+  "phone": "260-456-1802",
+  "url": "https://ubc-fcu.org/",
+  "source": "https://ubc-fcu.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -371,5 +371,89 @@
   "url": "https://citycouncil.atlantaga.gov/other/npu-by-neighborhood/neighborhood-planning-unit",
   "source": "https://citycouncil.atlantaga.gov/other/npu-by-neighborhood/neighborhood-planning-unit",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ga-georgia-naacp-state-conference",
+  "name": "Georgia NAACP State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Georgia. It takes discrimination complaints, runs youth and ACT-SO programs, a food and needs help program, and a yearly state convention.",
+  "who": "Black residents across Georgia",
+  "start": "Call the office at 404-577-8977 or use the File a Complaint and Become a Member links on its site.",
+  "phone": "404-577-8977",
+  "url": "https://www.georgianaacp.org/",
+  "source": "https://www.georgianaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-greater-savannah-black-chamber",
+  "name": "Greater Savannah Black Chamber of Commerce",
+  "place": "Savannah, Georgia",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Savannah Black chamber with monthly mixers, workshops, a Black business expo, links to regional capital and a revitalization grant program for small businesses.",
+  "who": "Black business owners and professionals in the Savannah area",
+  "start": "Choose a business or corporate membership on the Become a Member page or email the chamber.",
+  "phone": "",
+  "url": "https://gsbcc.org/",
+  "source": "https://gsbcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-carver-state-bank",
+  "name": "Carver State Bank",
+  "place": "Savannah, Georgia",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Savannah bank the FDIC lists as Black-owned. It offers personal and business checking and savings, CDs, IRAs, personal loans, business loans and home financing.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call the local branch line at 912-447-4200 or visit a Savannah branch.",
+  "phone": "912-447-4200",
+  "url": "https://www.carverstatebank.com/",
+  "source": "https://www.carverstatebank.com/contact-us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-citizens-trust-bank",
+  "name": "Citizens Trust Bank",
+  "place": "Atlanta, Georgia",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "An Atlanta bank founded in 1921 that the FDIC lists as Black-owned. It offers checking, savings, CDs, mortgages, personal and auto loans, and small business and commercial loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 678-406-4000 during business hours or find a branch on the bank's website.",
+  "phone": "678-406-4000",
+  "url": "https://www.ctbconnect.com/",
+  "source": "https://www.ctbconnect.com/contact-us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-omega-psi-phi-fcu",
+  "name": "Omega Psi Phi Fraternity Federal Credit Union",
+  "place": "Toccoa, Georgia",
+  "need": "fund",
+  "also": [
+   "join"
+  ],
+  "what": "A credit union serving the Omega Psi Phi fraternity; the NCUA lists it as a minority depository institution for Black Americans. It offers checking, money market, auto, debt consolidation, life membership and chapter loans, credit cards and financial counseling.",
+  "who": "Omega Psi Phi members, their families and fraternity employees",
+  "start": "Call 800-426-6342 (1-800-42-OMEGA) or use the Join Credit Union form online.",
+  "phone": "800-426-6342",
+  "url": "https://oppffcu.com/",
+  "source": "https://oppffcu.com/",
+  "checked": "2026-12-01"
  }
 ]

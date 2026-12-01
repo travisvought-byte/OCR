@@ -11890,5 +11890,38 @@
   "url": "https://eriecohealthohio.com/health-center/erie-county-community-health-center-faqs/",
   "source": "https://eriecohealthohio.com/health-center/erie-county-community-health-center-faqs/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "oh-warsaw-federal-savings",
+  "name": "Warsaw Federal Savings and Loan Association",
+  "place": "Cincinnati, Ohio",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A depositor-owned Cincinnati savings and loan that the FDIC lists as Black-led (majority African American board serving a minority community). It offers checking, savings, CDs, mortgages, home equity and business lending.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Visit the main office at 3533 Warsaw Avenue in Cincinnati.",
+  "phone": "",
+  "url": "https://www.warsawfederal.bank/",
+  "source": "https://www.warsawfederal.bank/locations",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-adelphi-bank",
+  "name": "Adelphi Bank",
+  "place": "Columbus, Ohio",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "A new Columbus bank the FDIC lists as Black-led (majority African American board serving a minority community). It offers checking, savings, CDs, personal loans, credit cards, business accounts and commercial loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 614-362-5494 or visit 800 East Long Street in Columbus.",
+  "phone": "614-362-5494",
+  "url": "https://www.adelphibank.com/",
+  "source": "https://www.adelphibank.com/",
+  "checked": "2026-12-01"
  }
 ]

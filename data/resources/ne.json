@@ -190,5 +190,39 @@
   "url": "https://100blackmenomaha.org/",
   "source": "https://100blackmenomaha.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ne-naacp-iowa-nebraska-state-conference",
+  "name": "NAACP Iowa-Nebraska State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Iowa and Nebraska. Its site has a discrimination complaint page, legal resource help, voting guides and a list of branches.",
+  "who": "Black residents and NAACP members in Nebraska",
+  "start": "Call 515-288-7171, or use the Discrimination Complaint and Membership pages on its site; the office is at 1620 Pleasant Street, Suite 210, Des Moines.",
+  "phone": "515-288-7171",
+  "url": "https://www.iowanebraskanaacp.org/",
+  "source": "https://www.iowanebraskanaacp.org/membership-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-midlands-african-chamber",
+  "name": "Midlands African Chamber",
+  "place": "Omaha, Nebraska",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Omaha chamber serving Black businesses with an accelerator, the Pitch Black conference, a contractors network, a members emergency fund and scholarships.",
+  "who": "Black business owners and young professionals in Nebraska and the Midwest",
+  "start": "Pick a plan through Join MAC or attend an upcoming event listed on the home page.",
+  "phone": "402-881-0343",
+  "url": "https://midlandsafricanchamber.com/",
+  "source": "https://midlandsafricanchamber.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -124,5 +124,22 @@
   "url": "https://www.idahofallsidaho.gov/CivicAlerts.asp?AID=2815",
   "source": "https://www.idahofallsidaho.gov/CivicAlerts.asp?AID=2815",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "id-naacp-tri-state-conference",
+  "name": "NAACP Tri-State Conference of Idaho-Nevada-Utah",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Idaho, Nevada and Utah. Its site lists the branches, college chapters and youth units in each state.",
+  "who": "Black residents and NAACP members in Idaho",
+  "start": "Write to P.O. Box 26622, Salt Lake City, UT 84126, or reach a local branch listed on its site.",
+  "phone": "",
+  "url": "https://naacptristateinu.org/",
+  "source": "https://naacptristateinu.org/",
+  "checked": "2026-12-01"
  }
 ]

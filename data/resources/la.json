@@ -291,5 +291,86 @@
   "url": "https://www.xula.edu/",
   "source": "https://www.xula.edu/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "la-naacp-louisiana-state-conference",
+  "name": "NAACP Louisiana State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for more than 30 Louisiana branches and youth and college units. It speaks out on redistricting and voting rights.",
+  "who": "Black residents across Louisiana",
+  "start": "Write or visit 3313 Government Street, Baton Rouge, LA 70806, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-shreveport-bossier-aacc",
+  "name": "Shreveport-Bossier African American Chamber of Commerce",
+  "place": "Shreveport, Louisiana",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Chamber offering mentoring, networking, a Black business expo and block party, CEO talks, and a Rise Grant of up to $5,000 for eligible small businesses.",
+  "who": "African American business owners in Shreveport-Bossier",
+  "start": "Become a member through the Join the Chamber link or call the office on Jewella Ave.",
+  "phone": "318-220-9098",
+  "url": "https://sbaacc.org/",
+  "source": "https://sbaacc.org/events/ceo-talks-2/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-liberty-bank-and-trust",
+  "name": "Liberty Bank and Trust Company",
+  "place": "New Orleans, Louisiana",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A New Orleans bank the FDIC lists as Black-owned, serving communities for over 50 years. It offers checking, savings, CDs, mortgages, personal and auto loans, and business loans including SBA loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call the customer care center at 800-883-3943 or find a branch on the bank's locations page.",
+  "phone": "800-883-3943",
+  "url": "https://www.libertybank.net/",
+  "source": "https://www.libertybank.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-southern-teachers-parents-fcu",
+  "name": "Southern Teachers & Parents Federal Credit Union",
+  "place": "Baton Rouge, Louisiana",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A Baton Rouge credit union tied to the Southern University community, with a branch in Thibodaux; the NCUA lists it as a minority depository institution for Black Americans. It offers checking, savings, youth savings, loans and online banking.",
+  "who": "The Southern University community and other eligible groups; see the Membership page",
+  "start": "Start a membership application on the credit union's website.",
+  "phone": "",
+  "url": "https://stpfcu.com/",
+  "source": "https://stpfcu.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-iberville-fcu",
+  "name": "Iberville Federal Credit Union",
+  "place": "Plaquemine, Louisiana",
+  "need": "fund",
+  "also": [],
+  "what": "A Plaquemine credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, share certificates, auto, signature and share-secured loans, and a car buying service.",
+  "who": "People in its field of membership around Iberville Parish; see Become a Member",
+  "start": "Call 225-687-4836 or visit 57920 Fort Street in Plaquemine.",
+  "phone": "225-687-4836",
+  "url": "https://ibervillefcu.org/",
+  "source": "https://ibervillefcu.org/",
+  "checked": "2026-12-01"
  }
 ]

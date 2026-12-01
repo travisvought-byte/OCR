@@ -438,5 +438,131 @@
   "url": "https://mabcc.org",
   "source": "https://mabcc.org",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "al-commonwealth-national-bank",
+  "name": "Commonwealth National Bank",
+  "place": "Mobile, Alabama",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Mobile bank the FDIC lists as Black-owned, opened in 1976. It offers checking, savings, CDs, consumer loans, mortgages (including FHA, VA and USDA) and business checking and loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 251-476-5938 or visit the main office at 2214 St. Stephens Road in Mobile.",
+  "phone": "251-476-5938",
+  "url": "https://www.ecommonwealthbank.com/",
+  "source": "https://www.ecommonwealthbank.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-bhm-bank",
+  "name": "BHM Bank",
+  "place": "Birmingham, Alabama",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "A new mission-driven Birmingham bank the FDIC lists as Black-owned. It offers personal and small business checking, savings, money market accounts and CDs.",
+  "who": "Open to the public: individuals and small businesses",
+  "start": "Call 205-558-4600 or visit 2170 Highland Avenue, Suite 150, in Birmingham.",
+  "phone": "205-558-4600",
+  "url": "https://bhm.bank/",
+  "source": "https://bhm.bank/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-gulf-coast-fcu",
+  "name": "Gulf Coast Federal Credit Union",
+  "place": "Mobile, Alabama",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Mobile credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, auto, personal, student and home equity loans, credit cards and a free car buying service.",
+  "who": "The Mobile County community; see the Join page",
+  "start": "Call 251-438-7464 or visit the main branch at 1001 Springhill Avenue in Mobile.",
+  "phone": "251-438-7464",
+  "url": "https://gulfcoastfcu.org/",
+  "source": "https://gulfcoastfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-bridgeway-cu",
+  "name": "Bridgeway Credit Union",
+  "place": "Phenix City, Alabama",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Phenix City credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, mortgages, HELOCs, auto and credit builder loans, credit cards and business loans.",
+  "who": "People in its field of membership around Russell County, Alabama and nearby Georgia counties; see the Field of Membership page",
+  "start": "Call 334-291-3000 or check the Field of Membership page to join.",
+  "phone": "334-291-3000",
+  "url": "https://bridgewaycu.org/",
+  "source": "https://bridgewaycu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-councill-fcu",
+  "name": "Councill Federal Credit Union (Alabama A&M)",
+  "place": "Normal, Alabama",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "Alabama's only HBCU credit union, chartered at Alabama A&M in 1954; the NCUA lists it as a minority depository institution for Black Americans. It offers savings, loans and financial services to the campus community.",
+  "who": "Alabama A&M and J. F. Drake State employees and students, and student organizations",
+  "start": "Call 256-372-5705 to open an account.",
+  "phone": "256-372-5705",
+  "url": "https://www.aamu.edu/about/affiliate-entities/councill-credit-union/",
+  "source": "https://www.aamu.edu/about/inside-aamu/news/students-faculty-and-staff-can-enjoy-exclusive-benefits-from-the-only-hbcu-credit-union-in-alabama.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-sixth-avenue-baptist-fcu",
+  "name": "Sixth Avenue Baptist Federal Credit Union",
+  "place": "Birmingham, Alabama",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Birmingham church credit union born in the civil rights era; the NCUA lists it as a minority depository institution for Black Americans. It offers savings, a Christmas club, and signature, vehicle and mortgage loans.",
+  "who": "Members of Sixth Avenue Baptist Church",
+  "start": "Call 205-322-6654 or visit 1101 Martin Luther King Drive, weekdays 9 to 4:30.",
+  "phone": "205-322-6654",
+  "url": "https://sixthavebaptistfcu.org/",
+  "source": "https://sixthavebaptistfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-tvh-fcu",
+  "name": "TVH Federal Credit Union",
+  "place": "Tuskegee, Alabama",
+  "need": "fund",
+  "also": [],
+  "what": "A Tuskegee credit union founded in 1949 that the NCUA lists as a minority depository institution for Black Americans. It offers deposit accounts with online opening, and signature, secured and car loans.",
+  "who": "People in the greater Tuskegee area",
+  "start": "Call 334-727-4176 or visit 2400 Hospital Road, Building 90, in Tuskegee.",
+  "phone": "334-727-4176",
+  "url": "https://tvhfcu.org/",
+  "source": "https://tvhfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-demopolis-fcu",
+  "name": "Demopolis Federal Credit Union",
+  "place": "Demopolis, Alabama",
+  "need": "fund",
+  "also": [],
+  "what": "A small Black Belt credit union the NCUA lists as a minority depository institution for Black Americans. It offers share savings, share draft checking, and personal, vehicle and secured loans.",
+  "who": "People in its field of membership; see How to Join on the website",
+  "start": "Call 334-289-4686 or visit 106 E. Washington Street in Demopolis.",
+  "phone": "334-289-4686",
+  "url": "https://demopolisfcu.com/",
+  "source": "https://demopolisfcu.com/",
+  "checked": "2026-12-01"
  }
 ]
