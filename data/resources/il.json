@@ -711,5 +711,73 @@
   "url": "https://www.chicagonsbe.org/",
   "source": "https://www.chicagonsbe.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-call-and-response-books",
+  "name": "Call & Response Books",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Black woman-owned neighborhood bookshop in Hyde Park centered on voices of the global majority, with fiction, poetry, children's and young readers' books, Spanish-language titles and events.",
+  "who": "Readers and families on Chicago's South Side",
+  "start": "Visit 1390 E Hyde Park Blvd (entrance on Dorchester), open Tuesday to Sunday and closed Mondays per its site.",
+  "phone": "773-217-8565",
+  "url": "https://www.callandresponsechi.com",
+  "source": "https://www.callandresponsechi.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-afriware-books",
+  "name": "Afriware Books",
+  "place": "Oak Park, Illinois",
+  "need": "culture",
+  "also": [
+   "shop",
+   "school"
+  ],
+  "what": "Black-owned mobile bookstore and resource center operating since 1993, with books on African history, Black heritage and civil rights. Offers in-person events, a podcast, and book fairs for schools and clubs.",
+  "who": "Readers, schools and families in Chicago's western suburbs",
+  "start": "Call 708-223-8081 to set up a pickup or visit by appointment at 137 N. Oak Park Ave, Suite 207.",
+  "phone": "708-223-8081",
+  "url": "https://afriwarebooks.com",
+  "source": "https://afriwarebooks.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-burst-into-books",
+  "name": "Burst Into Books",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Chicago literacy nonprofit listed in AALBC's Black-owned bookstore directory. Serves children up to 18 with book giveaways, writing workshops, a book club, family events, a literary festival and an online bookstore.",
+  "who": "Children, teens and families in Chicago",
+  "start": "Call 872-702-4998 or check its website to join a workshop, family event or the literary festival.",
+  "phone": "872-702-4998",
+  "url": "https://www.burstintobooks.org",
+  "source": "https://www.burstintobooks.org",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-beyond-the-book",
+  "name": "Beyond the Book",
+  "place": "Homewood, Illinois",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Independent bookstore listed in AALBC's Black-owned bookstore directory, with a monthly book club, writing contest, publishing services, a youth chess club, and recording and event space.",
+  "who": "Readers, writers and youth in Chicago's south suburbs",
+  "start": "Visit 18063 Dixie Highway or call 708-701-3653 to ask about the book club and youth chess club.",
+  "phone": "708-701-3653",
+  "url": "https://www.beyondthebook.online/",
+  "source": "https://www.beyondthebook.online/",
+  "checked": "2026-12-01"
  }
 ]

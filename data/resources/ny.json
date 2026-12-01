@@ -738,5 +738,39 @@
   "url": "https://nsbenyc.org/",
   "source": "https://nsbenyc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-cafe-con-libros",
+  "name": "Cafe con Libros",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Afro-Latine woman- and veteran-owned bookstore and cafe listed in AALBC's Black-owned bookstore directory. Sells new and signed books including children's titles, serves coffee and tea, holds events and rents its space.",
+  "who": "Readers and families in Brooklyn",
+  "start": "Visit 724 Prospect Place; it is open weekends 10am to 5pm and most weekday mornings per its site.",
+  "phone": "929-327-9373",
+  "url": "https://cafeconlibrosbk.com",
+  "source": "https://cafeconlibrosbk.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-adanne",
+  "name": "Adanne",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Brooklyn shop listed in AALBC's Black-owned bookstore directory, selling books and literary tees honoring writers such as James Baldwin, bell hooks and Octavia Butler, with a craft studio that runs workshops.",
+  "who": "Readers and makers in Brooklyn",
+  "start": "Visit 115 Ralph Avenue, open Thursday to Saturday 11am to 7pm and Sunday noon to 6pm per its site.",
+  "phone": "",
+  "url": "https://adanne.co",
+  "source": "https://adanne.co",
+  "checked": "2026-12-01"
  }
 ]

@@ -12058,5 +12058,39 @@
   "url": "https://nbmbaadayton.org/",
   "source": "https://nbmbaadayton.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-cincinnati-medical-association",
+  "name": "Cincinnati Medical Association",
+  "place": "Cincinnati, Ohio",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A society of African American physicians, started in 1925 as a local branch of the National Medical Association. It works to improve care in underserved Greater Cincinnati neighborhoods, speaks up on health access with policymakers, and offers scholarships for future Black doctors who plan to serve Ohio's underserved communities.",
+  "who": "Black physicians and future doctors in Greater Cincinnati and the Tri-State area",
+  "start": "Read the membership page on its website, or email the association through its contact page.",
+  "phone": "",
+  "url": "https://cincymedassoc.squarespace.com/",
+  "source": "https://cincymedassoc.squarespace.com/about",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-thirdspace-reading-room",
+  "name": "ThirdSpace Reading Room",
+  "place": "Cleveland, Ohio",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Black-owned bookstore in Cleveland with books by Black authors, a Black liberation literature collection and a children's section. Rents its community space and lists events and memberships.",
+  "who": "Readers and families in Cleveland",
+  "start": "Visit 1464 E. 105th St., open Tuesday to Saturday 10am to 6pm and Sunday noon to 6pm per its site.",
+  "phone": "440-753-1275",
+  "url": "https://thirdspacereadingroom.com/",
+  "source": "https://thirdspacereadingroom.com/",
+  "checked": "2026-12-01"
  }
 ]

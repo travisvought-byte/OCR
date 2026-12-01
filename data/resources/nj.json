@@ -385,5 +385,22 @@
   "url": "https://bdpanj.org/",
   "source": "https://bdpanj.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-source-of-knowledge",
+  "name": "Source of Knowledge",
+  "place": "Newark, New Jersey",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Describes itself as a Black community center in the heart of Newark. Sells Black literature and children's books, features local authors, and lists events.",
+  "who": "Readers and families in Newark",
+  "start": "Call 973-824-2556 for hours before visiting 867 Broad Street.",
+  "phone": "973-824-2556",
+  "url": "https://sourceofknowledgebookstore.com",
+  "source": "https://sourceofknowledgebookstore.com",
+  "checked": "2026-12-01"
  }
 ]

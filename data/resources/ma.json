@@ -370,5 +370,21 @@
   "url": "https://www.massblackwomenattys.org/",
   "source": "https://massblackwomenattys.org/about-us.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-frugal-bookstore",
+  "name": "Frugal Bookstore",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Roxbury bookstore listed in AALBC's Black-owned bookstore directory, open for more than 20 years. Sells discounted books for children, teens and adults, promotes literacy, and posts upcoming events.",
+  "who": "Readers and families in Roxbury and Boston",
+  "start": "Call 617-541-1722; the store is open Monday to Friday 10am to 6pm and Saturday 10am to 5pm per its site.",
+  "phone": "617-541-1722",
+  "url": "https://www.frugalbookstore.net",
+  "source": "https://www.frugalbookstore.net",
+  "checked": "2026-12-01"
  }
 ]

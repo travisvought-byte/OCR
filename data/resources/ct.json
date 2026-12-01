@@ -331,5 +331,22 @@
   "url": "https://community.nabainc.org/hartford/home",
   "source": "https://community.nabainc.org/hartford/home",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-kindred-thoughts-bookstore",
+  "name": "Kindred Thoughts Bookstore",
+  "place": "Bridgeport, Connecticut",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Bridgeport bookstore listed in AALBC's Black-owned bookstore directory, carrying Black history and fiction titles and children's books. Hosts book clubs, author events and silent reading Sundays.",
+  "who": "Readers and families in Bridgeport",
+  "start": "Visit 1001 Main Street, Suite 7, open Tuesday to Thursday 11am to 5pm and Friday to Saturday 11am to 6pm per its site.",
+  "phone": "475-282-9050",
+  "url": "https://www.kindredthoughts.shop",
+  "source": "https://www.kindredthoughts.shop",
+  "checked": "2026-12-01"
  }
 ]

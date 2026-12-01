@@ -844,5 +844,71 @@
   "url": "https://sinklermiller.org/",
   "source": "https://sinklermiller.org/about/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-marcus-books",
+  "name": "Marcus Books",
+  "place": "Oakland, California",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Calls itself the nation's oldest Black-owned independent bookstore. Sells books by and about Black people, including children's and young adult titles, history, poetry and classics, and lists store events.",
+  "who": "Readers and families in Oakland and the Bay Area",
+  "start": "Check the hours and directions page on its website, then visit the Oakland store.",
+  "phone": "",
+  "url": "https://www.marcusbooks.com",
+  "source": "https://www.marcusbooks.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-malik-books",
+  "name": "Malik Books",
+  "place": "Los Angeles, California",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Black-owned bookstore with shops in the Baldwin Hills Crenshaw Mall and Westfield Culver City. Sells books by Black authors and children's and young adult books, hosts book signings, author conversations and meet-and-greets, and runs a bookmobile.",
+  "who": "Readers and families in Los Angeles",
+  "start": "Visit the Baldwin Hills Crenshaw Mall store at 3650 W. Martin Luther King Jr. Blvd, Suite 245, open seven days a week per its site.",
+  "phone": "323-389-8040",
+  "url": "https://malikbooks.com",
+  "source": "https://malikbooks.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-shades-of-afrika",
+  "name": "Shades of Afrika",
+  "place": "Long Beach, California",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Long Beach shop listed in AALBC's Black-owned bookstore directory, selling Black history and culture books, children's and educational books, DVDs, art, gifts and body care, with many Black-made products.",
+  "who": "Readers and families in Long Beach",
+  "start": "Visit 1001 E. 4th Street, open Tuesday to Sunday, noon to 5pm per its site.",
+  "phone": "",
+  "url": "https://www.shadesofafrika.com/",
+  "source": "https://www.shadesofafrika.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-underground-books-sacramento",
+  "name": "Underground Books",
+  "place": "Sacramento, California",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Oak Park bookstore listed in AALBC's Black-owned bookstore directory, now run as a nonprofit by St. HOPE at its 40 Acres Cultural Center. Features Black authors and a children's section, and hosts author talks, a speaker series, film screenings and community events.",
+  "who": "Readers and families in Sacramento's Oak Park neighborhood",
+  "start": "Visit 2814 35th Street, open Monday to Saturday 11am to 6pm and Sunday noon to 5pm per its site.",
+  "phone": "916-737-3333",
+  "url": "https://www.underground-books.com",
+  "source": "https://www.sthope.org/underground-books-home",
+  "checked": "2026-12-01"
  }
 ]

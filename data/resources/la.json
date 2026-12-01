@@ -607,5 +607,39 @@
   "url": "https://www.nsbenola.org/",
   "source": "https://www.nsbenola.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-community-book-center",
+  "name": "Community Book Center",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Calls itself the oldest Black-owned bookstore in the New Orleans area. Sells African-centered books for adults and children plus art, fabric, jewelry and gifts, and hosts author events and community discussions.",
+  "who": "Readers and families in New Orleans",
+  "start": "Visit 2523 Bayou Road, open Tuesday to Saturday 10am to 6pm per its site.",
+  "phone": "504-948-7323",
+  "url": "https://www.cbcreads.com",
+  "source": "https://www.cbcreads.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-baldwin-and-co",
+  "name": "Baldwin & Co.",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Bookstore, cafe and gathering place listed in AALBC's Black-owned bookstore directory. Hosts author talks, Saturday children's story time, a monthly book club on Black authors and Night School lectures, and rents space for private events.",
+  "who": "Readers and families in New Orleans",
+  "start": "Visit 1030 Elysian Fields Ave, open daily 7am to 6pm per its site.",
+  "phone": "",
+  "url": "https://www.baldwinandcobooks.com",
+  "source": "https://www.baldwinandcobooks.com",
+  "checked": "2026-12-01"
  }
 ]

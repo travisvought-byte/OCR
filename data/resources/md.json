@@ -682,5 +682,22 @@
   "url": "https://www.nsbebaltimore.org/",
   "source": "https://www.nsbebaltimore.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-mahoganybooks",
+  "name": "MahoganyBooks",
+  "place": "Oxon Hill, Maryland",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Bookstore at National Harbor listed in AALBC's Black-owned bookstore directory, focused on African American fiction and nonfiction from an unapologetically Black perspective. Offers children's and young adult books, reading lists, the Black Books Matter book club and events.",
+  "who": "Readers and families in Prince George's County and the DC area",
+  "start": "Visit the store at 121 American Way, National Harbor, or join the Black Books Matter book club through its website.",
+  "phone": "",
+  "url": "https://www.mahoganybooks.com/",
+  "source": "https://www.mahoganybooks.com/",
+  "checked": "2026-12-01"
  }
 ]

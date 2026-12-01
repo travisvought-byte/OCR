@@ -565,5 +565,22 @@
   "url": "https://www.wolverinebar.org/",
   "source": "https://www.wolverinebar.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-black-stone-bookstore",
+  "name": "Black Stone Bookstore & Cultural Center",
+  "place": "Ypsilanti, Michigan",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Bookstore and cultural center listed in AALBC's Black-owned bookstore directory, featuring Black authors and illustrators, children's books, book signings, launch events and memberships; community members can ask to host events there.",
+  "who": "Readers and families in Ypsilanti and Washtenaw County",
+  "start": "Visit 214 W. Michigan Avenue, open Monday to Saturday 11am to 7pm per its site.",
+  "phone": "734-961-7376",
+  "url": "https://www.blackstonebookstore.com",
+  "source": "https://www.blackstonebookstore.com",
+  "checked": "2026-12-01"
  }
 ]
