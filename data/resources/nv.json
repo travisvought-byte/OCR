@@ -321,5 +321,21 @@
   "url": "https://www.lasvegasblackfilmfestival.com/",
   "source": "https://www.lasvegasblackfilmfestival.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-juneteenth-nevada",
+  "name": "Juneteenth Nevada (National Juneteenth Observance Foundation Nevada)",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Nevada's statewide Juneteenth foundation, part of the national Juneteenth observance network, working to lift up Black heritage and culture. It holds Juneteenth flag raisings and celebrations and runs the Miss Juneteenth Nevada scholarship program and a youth arts and academics camp.",
+  "who": "Black families, youth and the wider community in Nevada",
+  "start": "Look at the 2026 Juneteenth and events pages on the site, then call the office line to ask about the next flag raising or youth program.",
+  "phone": "888-509-6563",
+  "url": "https://www.juneteenthnevada.org/",
+  "source": "https://www.juneteenthnevada.org/",
+  "checked": "2026-12-01"
  }
 ]

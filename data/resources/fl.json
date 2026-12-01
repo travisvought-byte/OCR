@@ -1108,5 +1108,22 @@
   "url": "https://www.blackartandfilmfestival.com/",
   "source": "https://www.blackartandfilmfestival.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-dr-j-owens-academy-of-fine-arts",
+  "name": "Dr. J. Owens Academy of Fine Arts (Sankofa Chorale)",
+  "place": "Winter Haven, Florida",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Nonprofit music school in Polk County teaching piano, organ, violin, drums, voice and conducting to low-income youth and adults. Its Sankofa Chorale sings spirituals, gospel and jazz to honor African American culture.",
+  "who": "Low-income youth and adults in Polk County",
+  "start": "Use the contact details on the site to ask about lessons or about singing with the Sankofa Chorale.",
+  "phone": "",
+  "url": "https://www.drjowensacademyoffineartsinc.org/",
+  "source": "https://www.drjowensacademyoffineartsinc.org/",
+  "checked": "2026-12-01"
  }
 ]

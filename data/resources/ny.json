@@ -1019,5 +1019,54 @@
   "url": "https://www.ujimacoinc.org/",
   "source": "https://www.ujimacoinc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-opera-ebony",
+  "name": "Opera Ebony",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Black opera company started in New York City in 1974. It stages operas and concerts, holds masterclasses, and runs the Benjamin Matthews Vocal Competition for singers.",
+  "who": "Opera singers and audiences",
+  "start": "Watch the site for its February 2027 American Spirituals concert and the 2027 vocal competition.",
+  "phone": "917-397-6006",
+  "url": "https://www.operaebony.org/",
+  "source": "https://www.operaebony.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-harlem-chamber-players",
+  "name": "The Harlem Chamber Players",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "Chamber music group that brings classical concerts to Harlem and nearby areas, including a yearly Black History Month concert and programs of music by Black and Latinx composers. It also plays school concerts and youth showcases.",
+  "who": "Harlem residents, students and concert audiences",
+  "start": "Check the season list on the site for the next concert near you.",
+  "phone": "",
+  "url": "https://harlemchamberplayers.org/",
+  "source": "https://harlemchamberplayers.org/past-performances",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-david-i-martin-music-guild",
+  "name": "David I. Martin Music Guild (NANM New York branch)",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "join"
+  ],
+  "what": "New York branch of the National Association of Negro Musicians, which supports Black American music through concerts, scholarships, workshops and a yearly convention. The site has its history, officers and membership forms.",
+  "who": "Musicians and music teachers in New York",
+  "start": "Use the join or renew membership page on the site.",
+  "phone": "",
+  "url": "https://www.dimmgnyc.com/",
+  "source": "https://www.dimmgnyc.com/",
+  "checked": "2026-12-01"
  }
 ]

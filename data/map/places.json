@@ -615,6 +615,13 @@
 "West Palm Beach"
 ]
 ],
+"FL|Winter Haven, Florida": [
+[
+28.0222,
+-81.7329,
+"Winter Haven"
+]
+],
 "FL|Winter Park, Florida": [
 [
 28.6,
@@ -1025,6 +1032,13 @@
 "Merrillville"
 ]
 ],
+"IN|Muncie, Indiana": [
+[
+40.1934,
+-85.3864,
+"Muncie"
+]
+],
 "IN|South Bend, Indiana": [
 [
 41.6834,
@@ -1364,6 +1378,13 @@
 42.2776,
 -83.7409,
 "Ann Arbor"
+]
+],
+"MI|Battle Creek, Michigan": [
+[
+42.3173,
+-85.1782,
+"Battle Creek"
 ]
 ],
 "MI|Berrien Springs, Michigan": [],
@@ -2135,6 +2156,13 @@
 36.154,
 -95.9928,
 "Tulsa"
+]
+],
+"OK|Norman, Oklahoma": [
+[
+35.2226,
+-97.4395,
+"Norman"
 ]
 ],
 "OK|Oklahoma City, Oklahoma": [

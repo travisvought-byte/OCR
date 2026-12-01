@@ -344,5 +344,21 @@
   "url": "https://cleoparkerdance.org/",
   "source": "https://www.cleoparkerdance.org/tickets",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-colorado-association-of-black-journalists",
+  "name": "Colorado Association of Black Journalists (CABJ)",
+  "place": "Denver, Colorado",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Colorado chapter of the National Association of Black Journalists, offering training, career support, advocacy and networking. Holds monthly meetings, a gala and community events.",
+  "who": "Black journalists, media workers and journalism students in Colorado.",
+  "start": "Join through the membership page or come to a monthly meeting.",
+  "phone": "",
+  "url": "https://www.cabj5280.org/",
+  "source": "https://www.cabj5280.org/events",
+  "checked": "2026-12-01"
  }
 ]

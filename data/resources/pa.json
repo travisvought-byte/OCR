@@ -744,5 +744,37 @@
   "url": "https://www.demaskus.com/",
   "source": "https://www.demaskus.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-steel-smiling",
+  "name": "Steel Smiling",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "health",
+  "also": [
+   "gather"
+  ],
+  "what": "Pittsburgh nonprofit that connects Black residents with mental health support through education, advocacy and community events. Runs Steel Healing support groups and healing circles with wellness navigation, plus the Beams to Bridges learning cohort.",
+  "who": "Black community members in the Pittsburgh area.",
+  "start": "Call or check the events calendar for an upcoming workshop or gathering.",
+  "phone": "412-390-5545",
+  "url": "https://www.steelsmilingpgh.org/",
+  "source": "https://www.steelsmilingpgh.org/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-black-pearl-chamber-orchestra",
+  "name": "Black Pearl Chamber Orchestra",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Chamber orchestra founded by conductor Jeri Lynne Johnson. It gives concerts, runs a Black Women Composers Initiative, and offers open rehearsals and conducting programs.",
+  "who": "Concert audiences in the Philadelphia area",
+  "start": "Check the performances page; the next listed concert is Handel's Messiah on December 20, 2026.",
+  "phone": "",
+  "url": "https://www.blackpearlco.org/",
+  "source": "https://www.blackpearlco.org/",
+  "checked": "2026-12-01"
  }
 ]

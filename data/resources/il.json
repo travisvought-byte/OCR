@@ -1060,5 +1060,39 @@
   "url": "https://www.blackalphabet.org/",
   "source": "https://www.blackalphabet.org/film-festival",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-chicago-music-association",
+  "name": "Chicago Music Association",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Nonprofit that promotes music by African American musicians and composers. It gives scholarships to music students, offers free public programs, and holds a DIY Messiah sing-along.",
+  "who": "Musicians, music students and music lovers in Chicago",
+  "start": "Check the events page, or join through the membership page.",
+  "phone": "773-340-1155",
+  "url": "https://www.chicagomusicassociation.org/",
+  "source": "https://www.chicagomusicassociation.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-aacm-chicago",
+  "name": "Association for the Advancement of Creative Musicians (AACM)",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Collective of composers and musicians founded in Chicago in 1965 that celebrates what it calls Great Black Music. It puts on concerts and runs the AACM School of Music, with free classes in instruments, theory and history.",
+  "who": "Musicians, composers and young music students",
+  "start": "Check the events page on the site for school class times and concerts.",
+  "phone": "",
+  "url": "https://aacmchicago.org/",
+  "source": "https://aacmchicago.org/",
+  "checked": "2026-12-01"
  }
 ]

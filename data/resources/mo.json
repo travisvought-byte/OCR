@@ -608,5 +608,39 @@
   "url": "https://www.theblackrep.org/",
   "source": "https://www.theblackrep.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-american-jazz-museum",
+  "name": "American Jazz Museum",
+  "place": "Kansas City, Missouri",
+  "need": "culture",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Jazz museum in the historic 18th & Vine district with exhibits on Charlie Parker, Duke Ellington and Ella Fitzgerald, live music in the Blue Room, and a Jazz Academy for middle and high school students.",
+  "who": "Visitors, music fans and middle and high school students",
+  "start": "Visit the museum at 1616 E 18th St, or register a student for Jazz Academy spring classes that start in February.",
+  "phone": "",
+  "url": "https://www.americanjazzmuseum.org/",
+  "source": "https://www.americanjazzmuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-juneteenthkc",
+  "name": "JuneteenthKC",
+  "place": "Kansas City, Missouri",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "Kansas City nonprofit that celebrates emancipation and teaches African American history, carrying on the city's Juneteenth tradition begun in 1980 by the founder of the Black Archives of Mid-America. It runs a cultural parade, a two-day heritage festival in the 18th & Vine Jazz District, the Miss JuneteenthKC pageant and monthly First Fridays.",
+  "who": "Kansas City families and visitors",
+  "start": "Check the site for festival and First Fridays dates, or call 816-673-0004 for festival and vendor information.",
+  "phone": "816-673-0004",
+  "url": "https://juneteenthkc.com/",
+  "source": "https://juneteenthkc.com/",
+  "checked": "2026-12-01"
  }
 ]

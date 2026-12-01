@@ -1303,5 +1303,21 @@
   "url": "https://ballethnic.org/",
   "source": "https://ballethnic.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-orchestra-noir",
+  "name": "Orchestra Noir",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Atlanta orchestra of African American musicians that mixes classical music with hip-hop, R&B and soul to celebrate Black musical excellence. It tours and does community residencies.",
+  "who": "Concert audiences",
+  "start": "See the concerts page for tour dates; 2027 stops include Huntsville, Jacksonville, Birmingham, Charlotte and New Haven.",
+  "phone": "",
+  "url": "https://www.orchestranoir.com/",
+  "source": "https://www.orchestranoir.com/concerts",
+  "checked": "2026-12-01"
  }
 ]

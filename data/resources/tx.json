@@ -1340,5 +1340,22 @@
   "url": "https://www.sabiff.tv/",
   "source": "https://www.sabiff.tv/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-dallas-metroplex-musicians-association",
+  "name": "Dallas Metroplex Musicians' Association (NANM Dallas branch)",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local branch of the National Association of Negro Musicians. It holds a yearly sacred choral music workshop and concert, a hymn festival and a festival of Negro spirituals, and gives scholarships to young musicians.",
+  "who": "Singers, church musicians and music students in the Dallas area",
+  "start": "Check the events list on the site; string players can apply for the 2027 NANM scholarship competition by January 15, 2027.",
+  "phone": "682-587-9646",
+  "url": "https://www.dallasnanm.com/",
+  "source": "https://www.dallasnanm.com/",
+  "checked": "2026-12-01"
  }
 ]

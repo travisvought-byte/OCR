@@ -432,5 +432,37 @@
   "url": "https://ipacindy.org/",
   "source": "https://ipacindy.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "in-indy-juneteenth",
+  "name": "Indy Juneteenth",
+  "place": "Indianapolis, Indiana",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Indianapolis nonprofit that grew from a 2016 backyard gathering into a citywide Juneteenth parade and festival. It also runs year-round programs, including Miss Indy Juneteenth and a STEM experience for young Black innovators.",
+  "who": "Indianapolis families and youth",
+  "start": "Check the site for upcoming events, or email info@indyjuneteenth.org.",
+  "phone": "",
+  "url": "https://www.indyjuneteenth.org/",
+  "source": "https://www.indyjuneteenth.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-juneteenth-muncie",
+  "name": "Juneteenth Muncie",
+  "place": "Muncie, Indiana",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Volunteer committee that promotes African American history and culture in Muncie through education and community events. Its yearly Juneteenth celebration was held June 20, 2026, at McCulloch Park.",
+  "who": "Muncie families and neighbors",
+  "start": "Check the site for next year's celebration, or email june19muncie@gmail.com.",
+  "phone": "",
+  "url": "https://www.juneteenthmuncie.com/",
+  "source": "https://www.juneteenthmuncie.com/aboutjuneteenth",
+  "checked": "2026-12-01"
  }
 ]

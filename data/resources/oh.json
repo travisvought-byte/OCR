@@ -12256,5 +12256,54 @@
   "url": "https://www.cincinnatiblacktheatre.org/",
   "source": "https://www.cincinnatiblacktheatre.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-peel-dem-layers-back",
+  "name": "Peel Dem Layers Back",
+  "place": "Cleveland, Ohio",
+  "need": "health",
+  "also": [
+   "culture"
+  ],
+  "what": "Cleveland nonprofit that uses hip-hop culture and relaxed group hangouts to give Black men and boys tools for mental wellness. Runs Holding Space talk groups for Black men and trains professionals to lead mental health talks with Black male youth.",
+  "who": "Black men and boys, and people who work with them.",
+  "start": "Email info@pdlb.org or use the services request link on the site.",
+  "phone": "",
+  "url": "https://www.pdlb.org/",
+  "source": "https://www.pdlb.org/about",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-juneteenth-ohio-festival",
+  "name": "Juneteenth Ohio Festival",
+  "place": "Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Weekend festival in downtown Columbus that celebrates Juneteenth as African American Independence Day, with family activities, food and history. The next festival is June 19 and 20, 2027, at 303 W. Broad Street.",
+  "who": "Central Ohio families",
+  "start": "Call 614-258-4633, or see the site for volunteer and sponsor information.",
+  "phone": "614-258-4633",
+  "url": "https://www.juneteenthohio.com/",
+  "source": "https://www.juneteenthohio.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-juneteenth-cincinnati",
+  "name": "Juneteenth Cincinnati",
+  "place": "Cincinnati, Ohio",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "Nonprofit that has produced Cincinnati's yearly Juneteenth festival since 1988, marking the end of slavery with history and African diaspora programming. The 40th annual festival in Eden Park is set for June 19 and 20, 2027.",
+  "who": "Greater Cincinnati families",
+  "start": "Call 513-631-7289, or check the site for festival and vendor details.",
+  "phone": "513-631-7289",
+  "url": "https://juneteenthcincinnati.org/",
+  "source": "https://juneteenthcincinnati.org/",
+  "checked": "2026-12-01"
  }
 ]

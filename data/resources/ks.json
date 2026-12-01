@@ -277,5 +277,21 @@
   "url": "https://www.kansasassociationofblackpsychology.org/",
   "source": "https://www.kansasassociationofblackpsychology.org/membership.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-juneteenthict",
+  "name": "JuneteenthICT (CORE of Wichita)",
+  "place": "Wichita, Kansas",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Wichita's multi-day Juneteenth celebration, run by the nonprofit CORE (Community Operations Recovery Empowerment). The 2026 program ran June 13 to 21 with a parade, a main festival at Historic McAdams Park and a mini Black arts festival.",
+  "who": "Wichita families and youth",
+  "start": "Read the JuneteenthICT schedule page on the site for next year's events.",
+  "phone": "",
+  "url": "https://www.coreofwichita.org/",
+  "source": "https://www.coreofwichita.org/juneteenthictschedule",
+  "checked": "2026-12-01"
  }
 ]

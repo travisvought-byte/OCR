@@ -631,5 +631,55 @@
   "url": "https://www.theessentialtheatre.org/",
   "source": "https://www.theessentialtheatre.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-step-afrika",
+  "name": "Step Afrika!",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Professional dance company devoted to the tradition of stepping, which tours shows nationally. Also runs arts education, including in-school programs and a summer stepping program.",
+  "who": "Audiences, students and schools.",
+  "start": "See upcoming shows on the performances page or look into its arts education programs.",
+  "phone": "",
+  "url": "https://www.stepafrika.org/",
+  "source": "https://www.stepafrika.org/events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-ben-holt-memorial-branch-nanm",
+  "name": "Ben Holt Memorial Branch, National Association of Negro Musicians (NANM DC)",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Washington branch of the National Association of Negro Musicians. It works to build public appreciation of African American music, presents concerts and scholarship competitions, and has adult and youth members.",
+  "who": "Musicians, music students and music lovers in the DC area",
+  "start": "Look at the upcoming events page, and use the membership link to join as an adult or youth member.",
+  "phone": "",
+  "url": "https://www.dcnanm.org/",
+  "source": "https://www.dcnanm.org/upcoming",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-heritage-signature-chorale",
+  "name": "Heritage Signature Chorale",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Choir founded in 2000 by Stanley J. Thurston to keep African American choral music, especially spirituals, alive at a high level. It now also has a smaller Chamber Singers group.",
+  "who": "Singers and choral music audiences",
+  "start": "See the audition page on the site to sing with the chorale, or watch for its 2026-27 season concerts.",
+  "phone": "",
+  "url": "https://www.heritagesignaturechorale.org/",
+  "source": "https://www.heritagesignaturechorale.org/about",
+  "checked": "2026-12-01"
  }
 ]
