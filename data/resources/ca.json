@@ -910,5 +910,55 @@
   "url": "https://www.underground-books.com",
   "source": "https://www.sthope.org/underground-books-home",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-museum-of-the-african-diaspora",
+  "name": "Museum of the African Diaspora (MoAD)",
+  "place": "San Francisco, California",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Contemporary art museum for artists of the African diaspora, with changing exhibitions, community programs, an emerging artists program, and classroom and teen programs.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 685 Mission St., Tuesday to Sunday 11 a.m. to 5 p.m. (Thursday noon to 8 p.m., closed Monday); admission is free on the second Saturday of each month.",
+  "phone": "",
+  "url": "https://www.moadsf.org/",
+  "source": "https://www.moadsf.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-farms-to-grow",
+  "name": "Farms to Grow, Inc.",
+  "place": "Oakland, California",
+  "need": "own",
+  "also": [
+   "business",
+   "organize"
+  ],
+  "what": "An Oakland nonprofit, founded in 2004, that gives Black and other BIPOC farmers technical help, resources and access to city markets. It runs the Freedom Farmers Market, Harvest Bags produce boxes and small-farm workshops, and works on farm policy.",
+  "who": "Black and BIPOC farmers, and Bay Area shoppers",
+  "start": "Call 510-379-8600 or shop the Freedom Farmers Market.",
+  "phone": "510-379-8600",
+  "url": "https://farmstogrow.org/",
+  "source": "https://farmstogrow.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-yisrael-family-farm",
+  "name": "Yisrael Family Farm",
+  "place": "Sacramento, California",
+  "need": "own",
+  "also": [
+   "business",
+   "gather"
+  ],
+  "what": "A family-run urban farm in Sacramento working to improve food access in its neighborhood. It offers the Liberated Harvest CSA, farm tours, classes and gatherings, an Urban Roots Initiative, and handmade herbal goods.",
+  "who": "Sacramento neighbors facing limited food access",
+  "start": "Join the Liberated Harvest CSA or book a farm visit on its website, or call 916-238-8490.",
+  "phone": "916-238-8490",
+  "url": "https://yisraelfamilyfarmshop.net/",
+  "source": "https://yisraelfamilyfarmshop.net/",
+  "checked": "2026-12-01"
  }
 ]

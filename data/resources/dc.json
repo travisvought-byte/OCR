@@ -515,5 +515,38 @@
   "url": "https://sankofa.com",
   "source": "https://sankofa.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-african-american-civil-war-museum",
+  "name": "African American Civil War Museum",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Museum on the United States Colored Troops, with exhibits, a searchable database of USCT soldiers, a descendants program for families tracing Civil War ancestors, field trips and Juneteenth events.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 1925 Vermont Ave. NW, Monday to Saturday 10 a.m. to 5 p.m.; it has been reopening after renovation, so check its site before you go.",
+  "phone": "202-667-2667",
+  "url": "https://www.afroamcivilwar.org/",
+  "source": "https://www.afroamcivilwar.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-dreaming-out-loud",
+  "name": "Dreaming Out Loud",
+  "place": "Washington, District of Columbia",
+  "need": "organize",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "A DC food-system nonprofit that creates income and jobs in underserved neighborhoods. It runs a market and cafe on Marion Barry Avenue, CSA produce boxes, farmers markets and a farm and food hub, and posts job openings and volunteer shifts.",
+  "who": "Marginalized DC-area communities, local farmers and food entrepreneurs",
+  "start": "Visit the Marion Barry Avenue Market & Cafe or sign up for a volunteer shift on its website.",
+  "phone": "",
+  "url": "https://dreamingoutloud.org/",
+  "source": "https://dreamingoutloud.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -926,5 +926,153 @@
   "url": "https://booksandbrew.net/",
   "source": "https://booksandbrew.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-spelman-college-museum-of-fine-art",
+  "name": "Spelman College Museum of Fine Art",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Art museum centered on Black women artists, with exhibitions of painting, sculpture, photography and film by artists such as Elizabeth Catlett and Faith Ringgold, plus tours and public programs.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit the campus galleries (GPS address 440 Westview Drive), Wednesday to Saturday noon to 5 p.m.; the museum is free, with a $5 donation suggested.",
+  "phone": "404-270-5607",
+  "url": "https://www.spelman.edu/about-us/museum-of-fine-art",
+  "source": "https://www.spelman.edu/about-us/museum-of-fine-art",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-morgan-county-african-american-museum",
+  "name": "Morgan County African-American Museum",
+  "place": "Madison, Georgia",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Museum in the circa-1895 Horace Moore House that collects and shares African American history and art, with tours, a scholarship fund and a yearly gala.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 156 Academy Street, Tuesday to Friday 10 a.m. to 4 p.m., or the first and third Saturday noon to 4 p.m.; admission is $5 for adults and $3 for children.",
+  "phone": "706-342-9191",
+  "url": "https://mcaam.org/",
+  "source": "https://mcaam.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-clark-atlanta-university-art-museum",
+  "name": "Clark Atlanta University Art Museum",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "University art museum in historic Trevor Arnett Hall with changing exhibitions and public programs; the space is wheelchair accessible.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Book a visit by appointment; the museum is on the second level of Trevor Arnett Hall on the Clark Atlanta campus, with deck parking at 191 Mildred Street.",
+  "phone": "",
+  "url": "https://www.cau.edu/art-museum/",
+  "source": "https://www.cau.edu/art-museum/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-willow-hill-heritage-renaissance-center",
+  "name": "Willow Hill Heritage & Renaissance Center",
+  "place": "Portal, Georgia",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Heritage center with a museum, exhibits on Bulloch County's Black soldiers who died in World War I and on Black funeral directors, a cemetery tour project, archives and community events.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 912-865-7154 to book a museum tour (by appointment) at 4235 Willow Hill Road.",
+  "phone": "912-865-7154",
+  "url": "https://whhrc.org/",
+  "source": "https://whhrc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-herndon-home-museum",
+  "name": "Herndon Home Museum",
+  "place": "Atlanta, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "National Historic Landmark home designed by Adrienne Herndon; guided tours cover the Herndon family's story and Alonzo Herndon's founding of Atlanta Life Insurance.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 587 University Place NW on Tuesday, Thursday, Friday or Saturday 9 a.m. to 5 p.m.; every visit is a guided tour, $15 general or $12 for children, students, military and seniors.",
+  "phone": "404-581-9813",
+  "url": "https://www.herndon.foundation/",
+  "source": "https://www.herndon.foundation/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-gangstas-to-growers",
+  "name": "Gangstas to Growers",
+  "place": "Atlanta, Georgia",
+  "need": "work",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "An Atlanta social enterprise that trains young people in farming, work skills and business and helps them form worker-owned cooperatives. Graduates run the Sweet Sol Cooperative, which grows ingredients for and sells a hot sauce that supports Black-owned farms.",
+  "who": "At-risk and formerly incarcerated young people in Atlanta",
+  "start": "Reach the program through the contact page on its website.",
+  "phone": "",
+  "url": "https://gangstastogrowers.com/",
+  "source": "https://gangstastogrowers.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-habesha-inc",
+  "name": "HABESHA, Inc.",
+  "place": "Redan, Georgia",
+  "need": "organize",
+  "also": [
+   "work"
+  ],
+  "what": "A Pan-African nonprofit in metro Atlanta that builds leadership in youth and families through cultural education, sustainable farming, green jobs training and entrepreneurship. Programs include Black To Our Roots, Sustainable Seeds and Urban Green Jobs.",
+  "who": "Youth and families of African descent",
+  "start": "Call 678-439-7538 or check the events page on its website.",
+  "phone": "678-439-7538",
+  "url": "https://habeshainc.org/",
+  "source": "https://habeshainc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-mystic-roots-foundation",
+  "name": "Mystic Roots Foundation",
+  "place": "Sapelo Island, Georgia",
+  "need": "own",
+  "also": [
+   "organize",
+   "business"
+  ],
+  "what": "A nonprofit on Sapelo Island working on land reclamation, Black agrarianism and local food. It runs a heritage farm project, mutual aid, health and wellness work, and the Hogg Hummock Artisan Market.",
+  "who": "Sapelo Island community members and local makers",
+  "start": "Send a message through the contact form on its website.",
+  "phone": "",
+  "url": "https://mysticrootsfoundation.com/",
+  "source": "https://mysticrootsfoundation.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-on-da-farm",
+  "name": "On Da Farm",
+  "place": "East Point, Georgia",
+  "need": "own",
+  "also": [
+   "business",
+   "gather"
+  ],
+  "what": "An Atlanta-area farm group focused on sustainable growing, education and culture. It holds a Saturday Fresh Market at Oyun Botanical Gardens, runs Farm the Future Academy growing workshops, and hosts BobFest.",
+  "who": "Atlanta-area growers, shoppers and volunteers",
+  "start": "Visit the Saturday Fresh Market (11 a.m. to 6 p.m.) at 3353 Washington Rd in East Point.",
+  "phone": "",
+  "url": "https://ondafarm.com/",
+  "source": "https://ondafarm.com/",
+  "checked": "2026-12-01"
  }
 ]

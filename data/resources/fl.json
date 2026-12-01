@@ -845,5 +845,120 @@
   "url": "https://www.abetterlifebookstore.org",
   "source": "https://www.abetterlifebookstore.org",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-meek-eaton-black-archives",
+  "name": "Meek-Eaton Black Archives Research Center & Museum (FAMU)",
+  "place": "Tallahassee, Florida",
+  "need": "roots",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "Florida A&M University's archive and museum of Black history, with galleries, an African collection, rare books, manuscripts, photographs and recordings, and archive tours.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 1601 S. Martin Luther King Jr. Blvd., Monday to Friday 10 a.m. to 4 p.m.",
+  "phone": "",
+  "url": "https://www.famu.edu/academics/libraries/meek-eaton-black-archives-research-center-and-museum/",
+  "source": "https://www.famu.edu/academics/libraries/meek-eaton-black-archives-research-center-and-museum/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-lb-brown-house-museum",
+  "name": "L.B. Brown House Museum",
+  "place": "Bartow, Florida",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Preserved two-story, nine-room house built in 1892 with Victorian details, shown on guided tours, with local history pages and a yearly Heritage Festival.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 863-330-3122 to schedule a guided tour of the house at 470 L.B. Brown Avenue.",
+  "phone": "863-330-3122",
+  "url": "https://www.lbbrown.com/",
+  "source": "https://www.lbbrown.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-miami-black-police-precinct-museum",
+  "name": "Historic Black Police Precinct & Courthouse Museum",
+  "place": "Miami, Florida",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Museum in Miami's historic Black police precinct and courthouse building, with permanent and changing exhibits such as The First Five, guided tours, learning resources and events like MLK Day programs.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 480 NW 11th Street; book a guided tour through its website.",
+  "phone": "",
+  "url": "https://historicalblackprecinct.org/",
+  "source": "https://historicalblackprecinct.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-lincolnville-museum",
+  "name": "Lincolnville Museum and Cultural Center",
+  "place": "St. Augustine, Florida",
+  "need": "roots",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "Museum telling about 450 years of Black history in St. Augustine from a local view, with exhibits, virtual tours, group visits and community events.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 102 M.L. King Avenue, Tuesday to Saturday 10:30 a.m. to 4:30 p.m., or Sunday and Monday 1 to 4:30 p.m.",
+  "phone": "904-824-1191",
+  "url": "https://www.lincolnvillemuseum.org/",
+  "source": "https://www.lincolnvillemuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-miami-mocaad",
+  "name": "Miami Museum of Contemporary Art of the African Diaspora (MoCAAD)",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Museum without a permanent building that brings art of the African diaspora to Miami through mobile and augmented reality exhibitions, interactive murals with oral histories, a digital artist library and workshops.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Explore its online exhibitions and mural map, or sign up on its site for events around Miami.",
+  "phone": "",
+  "url": "https://www.miamimocaad.org/",
+  "source": "https://www.miamimocaad.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-howard-thurman-home",
+  "name": "Howard Thurman Historic Home",
+  "place": "Daytona Beach, Florida",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Historic home of Howard Thurman with guided tours on his spiritual and intellectual work and the roots of the civil rights movement, plus workshops, seminars and a yearly birthday celebration.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 614 Whitehall Street for a tour, Wednesday to Saturday noon to 5 p.m.; walk-ins are welcome.",
+  "phone": "386-258-7514",
+  "url": "https://www.howardthurmanhome.com/",
+  "source": "https://www.howardthurmanhome.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-african-american-museum-cultural-center-palm-coast",
+  "name": "African American Museum and Cultural Center of Florida (African American Cultural Society)",
+  "place": "Palm Coast, Florida",
+  "need": "culture",
+  "also": [
+   "roots",
+   "school"
+  ],
+  "what": "Museum and cultural center run by the African American Cultural Society, with school programs, public lectures, youth programs, teacher resources and community events such as Kwanzaa.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 386-447-7030 for museum hours, or visit 4422 U.S. Route 1.",
+  "phone": "386-447-7030",
+  "url": "https://aacspalmcoast.org/",
+  "source": "https://aacspalmcoast.org/",
+  "checked": "2026-12-01"
  }
 ]

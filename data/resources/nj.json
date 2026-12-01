@@ -402,5 +402,71 @@
   "url": "https://sourceofknowledgebookstore.com",
   "source": "https://sourceofknowledgebookstore.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-peter-mott-house",
+  "name": "Peter Mott House",
+  "place": "Lawnside, New Jersey",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Restored home of a mid-1800s freedom fighter who sheltered people escaping slavery on the Underground Railroad, with tours, events and learning materials.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Drop in on a Saturday from noon to 3 p.m. at 26 Kings Court, or request a group tour (5 or more) on its site.",
+  "phone": "856-546-8850",
+  "url": "https://www.petermotthouse.org/",
+  "source": "https://www.petermotthouse.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-stoutsburg-sourland-african-american-museum",
+  "name": "Stoutsburg Sourland African American Museum",
+  "place": "Skillman, New Jersey",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Museum at the historic Mt. Zion AME Church telling the story of the African American families who founded communities in the Sourland region, with volunteer docents, programs and gathering space.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 609-466-3103 for open hours before visiting 189 Hollow Road.",
+  "phone": "609-466-3103",
+  "url": "https://www.ssaamuseum.org/",
+  "source": "https://www.ssaamuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-african-american-heritage-museum-of-southern-nj",
+  "name": "African American Heritage Museum of Southern New Jersey",
+  "place": "Newtonville, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Museum with sites in Newtonville and Atlantic City showing collections on generations of African American life and work by local artists, plus school and community programs and field trips.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 661 Jackson Road in Newtonville, Monday to Friday 10 a.m. to 3 p.m., or the Atlantic City gallery at 2200 Fairmount Avenue, Wednesday to Sunday 11 a.m. to 5 p.m. (requested donation $3 adults, $2 students).",
+  "phone": "609-704-5495",
+  "url": "https://www.aahmsnj.org/",
+  "source": "https://www.aahmsnj.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-t-thomas-fortune-cultural-center",
+  "name": "T. Thomas Fortune Cultural Center",
+  "place": "Red Bank, New Jersey",
+  "need": "roots",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "Museum at the home of T. Thomas Fortune with an exhibit on the Black press, walking and school tours, a youth program, training for teachers and a podcast.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 94 Drs. James Parker Blvd., Saturday or Sunday 1 to 5 p.m. ($12 suggested donation, $5 seniors and children); school tours run Thursday and Friday.",
+  "phone": "732-383-5483",
+  "url": "https://www.tthomasfortuneculturalcenter.org/",
+  "source": "https://www.tthomasfortuneculturalcenter.org/",
+  "checked": "2026-12-01"
  }
 ]

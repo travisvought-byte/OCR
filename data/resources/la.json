@@ -641,5 +641,54 @@
   "url": "https://www.baldwinandcobooks.com",
   "source": "https://www.baldwinandcobooks.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-river-road-african-american-museum",
+  "name": "River Road African American Museum",
+  "place": "Donaldsonville, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Museum on Black history in Louisiana's River Parishes, covering Reconstruction-era leaders, education, medicine and business, with tours, public programs and cultural events.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 406 Charles Street, Wednesday to Sunday 10 a.m. to 5 p.m.",
+  "phone": "",
+  "url": "https://www.riverroadaam.org/",
+  "source": "https://www.riverroadaam.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-whitney-plantation",
+  "name": "Whitney Plantation",
+  "place": "Wallace, Louisiana",
+  "need": "roots",
+  "also": [
+   "school"
+  ],
+  "what": "Museum on a former plantation that focuses on the history and legacy of slavery, with more than a dozen historic buildings, guided and self-guided tours, education programs and a yearly Ancestral Blessing Ceremony.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Visit 5099 Louisiana Hwy 18, 9:30 a.m. to 4:30 p.m. (last entry 3 p.m., closed Tuesdays); buy tickets on its website.",
+  "phone": "225-265-3300",
+  "url": "https://www.whitneyplantation.org/",
+  "source": "https://www.whitneyplantation.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-jubilee-justice",
+  "name": "Jubilee Justice",
+  "place": "Alexandria, Louisiana",
+  "need": "own",
+  "also": [
+   "organize",
+   "business"
+  ],
+  "what": "A Louisiana group working to heal injustice tied to land, race and money. It runs a 17-acre Black-owned certified organic farm with Friday farm-day shopping and a rice project that teaches farmers the System of Rice Intensification.",
+  "who": "Black farmers, new growers and local shoppers in Central Louisiana",
+  "start": "Shop a Friday farm day (9 a.m. to 2 p.m.) or call 318-500-1596.",
+  "phone": "318-500-1596",
+  "url": "https://jubileejustice.com/",
+  "source": "https://jubileejustice.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -31,6 +31,13 @@
 ]
 ],
 "AL|Demopolis, Alabama": [],
+"AL|Dothan, Alabama": [
+[
+31.2232,
+-85.3905,
+"Dothan"
+]
+],
 "AL|Fairfield, Alabama": [],
 "AL|Gadsden, Alabama": [
 [
@@ -393,6 +400,13 @@
 "Wilmington"
 ]
 ],
+"FL|Bartow, Florida": [
+[
+27.8964,
+-81.8431,
+"Bartow"
+]
+],
 "FL|Central Florida": [],
 "FL|Cocoa, Florida": [
 [
@@ -472,6 +486,13 @@
 "Palm Beach Gardens"
 ]
 ],
+"FL|Palm Coast, Florida": [
+[
+29.585,
+-81.2078,
+"Palm Coast"
+]
+],
 "FL|Pensacola, Florida": [
 [
 30.4213,
@@ -494,6 +515,7 @@
 ]
 ],
 "FL|South Palm Beach County, Florida": [],
+"FL|St. Augustine, Florida": [],
 "FL|St. Petersburg, Florida": [
 [
 27.7709,
@@ -606,6 +628,13 @@
 "Albany"
 ]
 ],
+"GA|East Point, Georgia": [
+[
+33.6795,
+-84.4394,
+"East Point"
+]
+],
 "GA|Fort Valley, Georgia": [],
 "GA|Georgia and the Southeast": [],
 "GA|Hampton, Georgia": [],
@@ -623,6 +652,15 @@
 "Macon"
 ]
 ],
+"GA|Madison, Georgia": [],
+"GA|Portal, Georgia": [],
+"GA|Redan, Georgia": [
+[
+33.7454,
+-84.1316,
+"Redan"
+]
+],
 "GA|Roswell, Georgia": [
 [
 34.0232,
@@ -630,6 +668,7 @@
 "Roswell"
 ]
 ],
+"GA|Sapelo Island, Georgia": [],
 "GA|Savannah, Georgia": [
 [
 32.0835,
@@ -963,6 +1002,7 @@
 "Baton Rouge"
 ]
 ],
+"LA|Donaldsonville, Louisiana": [],
 "LA|Grambling, Louisiana": [],
 "LA|Lafayette, Louisiana": [
 [
@@ -996,6 +1036,7 @@
 ],
 "LA|Statewide": [],
 "LA|Thibodaux, Louisiana": [],
+"LA|Wallace, Louisiana": [],
 "MA|Boston and Nantucket, Massachusetts": [
 [
 42.3584,
@@ -1010,7 +1051,15 @@
 "Boston"
 ]
 ],
+"MA|Concord, Massachusetts": [
+[
+42.4604,
+-71.349,
+"Concord"
+]
+],
 "MA|Eastern Massachusetts": [],
+"MA|Great Barrington, Massachusetts": [],
 "MA|Roxbury and North Dorchester, Boston, Massachusetts": [
 [
 42.2973,
@@ -1090,6 +1139,13 @@
 "Bowie"
 ]
 ],
+"MD|College Park, Maryland": [
+[
+38.9807,
+-76.9369,
+"College Park"
+]
+],
 "MD|Denton, Maryland": [],
 "MD|Largo, Maryland": [],
 "MD|North Potomac, Maryland": [
@@ -1121,6 +1177,7 @@
 ]
 ],
 "MD|Princess Anne, Maryland": [],
+"MD|Sandy Spring, Maryland": [],
 "MD|Silver Spring, Maryland": [
 [
 38.9907,
@@ -1412,6 +1469,13 @@
 ]
 ],
 "NC|Central North Carolina, North Carolina": [],
+"NC|Chapel Hill, North Carolina": [
+[
+35.9132,
+-79.0558,
+"Chapel Hill"
+]
+],
 "NC|Charlotte, North Carolina": [
 [
 35.2271,
@@ -1447,6 +1511,7 @@
 "Greensboro"
 ]
 ],
+"NC|Oxford, North Carolina": [],
 "NC|Raleigh and Durham, North Carolina": [
 [
 35.7721,
@@ -1481,6 +1546,7 @@
 ]
 ],
 "NC|Statewide": [],
+"NC|Washington, North Carolina": [],
 "NC|Wilmington, North Carolina": [
 [
 34.2356,
@@ -1584,6 +1650,7 @@
 "Jersey City"
 ]
 ],
+"NJ|Lawnside, New Jersey": [],
 "NJ|Lyons, New Jersey": [],
 "NJ|Neptune, New Jersey": [],
 "NJ|Newark, New Jersey": [
@@ -1593,7 +1660,9 @@
 "Newark"
 ]
 ],
+"NJ|Newtonville, New Jersey": [],
 "NJ|Northern New Jersey": [],
+"NJ|Red Bank, New Jersey": [],
 "NJ|Sewell, New Jersey": [
 [
 39.7665,
@@ -1601,6 +1670,7 @@
 "Sewell"
 ]
 ],
+"NJ|Skillman, New Jersey": [],
 "NJ|Somerset, New Jersey": [
 [
 40.4976,
@@ -1633,6 +1703,13 @@
 ]
 ],
 "NM|Statewide": [],
+"NV|Carson City, Nevada": [
+[
+39.1638,
+-119.7674,
+"Carson City"
+]
+],
 "NV|Las Vegas (Clark County), Nevada": [
 [
 36.175,
@@ -1758,6 +1835,7 @@
 "Central Islip"
 ]
 ],
+"NY|Flushing, New York": [],
 "NY|Garden City, New York": [
 [
 40.7268,
@@ -1793,6 +1871,7 @@
 "Jamaica"
 ]
 ],
+"NY|Mid-Hudson Valley, New York": [],
 "NY|New Hyde Park, New York": [],
 "NY|New York City, New York": [
 [
@@ -1950,6 +2029,7 @@
 ]
 ],
 "PA|Statewide": [],
+"PA|Susquehanna County, Pennsylvania": [],
 "RI|Pawtucket, Rhode Island": [
 [
 41.8787,
@@ -1986,6 +2066,13 @@
 "Charleston"
 ]
 ],
+"SC|Clemson, South Carolina": [
+[
+34.6834,
+-82.8374,
+"Clemson"
+]
+],
 "SC|Columbia, South Carolina": [
 [
 34.0007,
@@ -1999,6 +2086,13 @@
 34.1954,
 -79.7626,
 "Florence"
+]
+],
+"SC|Goose Creek, South Carolina": [
+[
+32.981,
+-80.0326,
+"Goose Creek"
 ]
 ],
 "SC|Greenville, Anderson and Spartanburg, South Carolina": [
@@ -2023,6 +2117,13 @@
 34.8526,
 -82.394,
 "Greenville"
+]
+],
+"SC|Hilton Head Island, South Carolina": [
+[
+32.1938,
+-80.7382,
+"Hilton Head Island"
 ]
 ],
 "SC|Lowcountry, South Carolina": [],
@@ -2291,6 +2392,13 @@
 "San Antonio"
 ]
 ],
+"TX|San Marcos, Texas": [
+[
+29.8833,
+-97.9414,
+"San Marcos"
+]
+],
 "TX|Statewide": [],
 "TX|Terrell, Texas": [
 [
@@ -2379,6 +2487,7 @@
 ]
 ],
 "VA|Dumfries, Virginia": [],
+"VA|Farmville, Virginia": [],
 "VA|Fort Monroe, Hampton Roads, Virginia": [
 [
 37.0299,

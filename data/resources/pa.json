@@ -537,5 +537,21 @@
   "url": "https://tinybookspgh.com",
   "source": "https://tinybookspgh.com",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-dennis-farm",
+  "name": "The Dennis Farm",
+  "place": "Susquehanna County, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "National Register-listed 153-acre farm first settled in 1793 by the family of Prince Perkins, free African Americans, and later the Dennis family; the land trust runs heritage and Underground Railroad tours and a yearly symposium, and plans a farmhouse museum.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Join one of the trust's scheduled tours or its yearly symposium; dates are posted on its site.",
+  "phone": "",
+  "url": "https://thedennisfarm.org/",
+  "source": "https://thedennisfarm.org/",
+  "checked": "2026-12-01"
  }
 ]

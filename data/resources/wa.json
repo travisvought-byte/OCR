@@ -272,5 +272,55 @@
   "url": "https://lmba.net/",
   "source": "https://lmba.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-black-heritage-society-of-washington-state",
+  "name": "Black Heritage Society of Washington State",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "gather"
+  ],
+  "what": "Society that collects and shares the history of Black Washingtonians, with archives, family legacy collections, oral histories, a traveling exhibit and public events.",
+  "who": "Visitors, families, students and researchers",
+  "start": "Call 206-324-1126, extension 190, to set an appointment to see the collections at 5933 6th Ave. S.",
+  "phone": "206-324-1126",
+  "url": "https://www.bhswa.org/wordpress/",
+  "source": "https://www.bhswa.org/wordpress/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-estelitas-library",
+  "name": "Estelita's Library",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "gather",
+   "school"
+  ],
+  "what": "Social justice community library, online bookstore and gathering space, listed in AALBC's Black-owned bookstore directory. Opens library and event space in the Central District and on Beacon Hill, sells books through Bookshop.org, runs a mutual aid station and hosts a Saturday math academy for kids.",
+  "who": "Readers, families and organizers in Seattle",
+  "start": "Check the events calendar on its site for open hours, then visit 241 Martin Luther King Jr Way S (Central District) or 2901 17th Ave S (Beacon Hill).",
+  "phone": "",
+  "url": "https://estelitaslibrary.org/",
+  "source": "https://estelitaslibrary.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-hilltop-urban-gardens",
+  "name": "Hilltop Urban Gardens",
+  "place": "Tacoma, Washington",
+  "need": "organize",
+  "also": [
+   "own",
+   "health"
+  ],
+  "what": "A community-led Afro-Indigenous justice group in Tacoma centered on urban farming and food justice, with traditional wellness and cultural programs. It runs farm and garden sites and community projects.",
+  "who": "Black residents and other underserved Tacoma communities, including youth, LGBTQ and immigrant neighbors",
+  "start": "Reach the group through the contact page on its website.",
+  "phone": "",
+  "url": "https://hilltopurbangardens.org/",
+  "source": "https://hilltopurbangardens.org/",
+  "checked": "2026-12-01"
  }
 ]
