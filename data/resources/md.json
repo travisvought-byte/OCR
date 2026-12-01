@@ -379,5 +379,139 @@
   "url": "https://kintehaley.org/",
   "source": "https://kintehaley.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "md-naacp-maryland-state-conference",
+  "name": "NAACP Maryland State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Maryland's local branches. It coordinates civil rights work across the state and has an environmental and climate justice committee.",
+  "who": "Black residents across Maryland",
+  "start": "It has no website of its own; write to P.O. Box 9702, Arnold, MD 21012, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-greater-baltimore-black-chamber",
+  "name": "Greater Baltimore Black Chamber of Commerce",
+  "place": "Pikesville, Maryland",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Black chamber for central Maryland that runs SNAP employment and training workshops, legislative updates, business resources and member events.",
+  "who": "Black business owners and job seekers in the Baltimore region",
+  "start": "Register for the current SNAP E&T workshop session or use the Join Us membership application on the site.",
+  "phone": "",
+  "url": "https://greaterbaltimoreblackchamber.org/",
+  "source": "https://greaterbaltimoreblackchamber.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-maryland-black-chamber",
+  "name": "Maryland Black Chamber of Commerce",
+  "place": "Silver Spring, Maryland",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Statewide-reaching chamber for Black-owned businesses offering networking, a Level Up training program, help with government contracts and weekly newsletters; dues start around $150 a year.",
+  "who": "Black-owned businesses across Maryland",
+  "start": "Pick a membership level on the Join Now page or attend one of the posted orientation or member meetings.",
+  "phone": "",
+  "url": "https://www.marylandbcc.org/",
+  "source": "https://www.marylandbcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-harbor-bank-of-maryland",
+  "name": "The Harbor Bank of Maryland",
+  "place": "Baltimore, Maryland",
+  "need": "fund",
+  "also": [
+   "business",
+   "own"
+  ],
+  "what": "A Baltimore bank the FDIC lists as a minority depository institution with a majority African American board serving a minority community. It offers checking, CDs, online banking, business banking and commercial loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 410-528-1800 or visit the main office at 25 W. Fayette Street in Baltimore.",
+  "phone": "410-528-1800",
+  "url": "https://www.theharborbank.com/",
+  "source": "https://www.theharborbank.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-andrews-fcu",
+  "name": "Andrews Federal Credit Union",
+  "place": "Suitland, Maryland",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A large credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, mortgages, home equity, auto and personal loans, and business checking and loans.",
+  "who": "Military and DoD families, DC residents, partner employers, family of members, and anyone who joins the American Consumer Council",
+  "start": "Apply on the membership page or call 800-487-5500.",
+  "phone": "800-487-5500",
+  "url": "https://www.andrewsfcu.org/",
+  "source": "https://www.andrewsfcu.org/membership",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-mecu-baltimore",
+  "name": "MECU (Municipal Employees Credit Union of Baltimore)",
+  "place": "Baltimore, Maryland",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Baltimore credit union the NCUA lists as a minority depository institution for Black Americans. It offers rewards checking, auto loans, home loans with first-time buyer discounts, and business products.",
+  "who": "Anyone who lives, works, worships or studies in Baltimore City, employees of 300+ partner companies, and family or housemates of members",
+  "start": "Open an account through the Become a Member page.",
+  "phone": "",
+  "url": "https://www.mecu.com/",
+  "source": "https://www.mecu.com/Why-MECU/Join-Us/Become-a-Member",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-securityplus-fcu",
+  "name": "Securityplus Federal Credit Union",
+  "place": "Baltimore, Maryland",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Baltimore-area credit union the NCUA lists as a minority depository institution for Black Americans. It offers savings and checking, loans and digital banking with free credit monitoring.",
+  "who": "People who live, work, worship or study in Baltimore City, select employer groups, family of members, and American Consumer Council members",
+  "start": "Use the Become a member button on the website to apply with a $5 savings deposit.",
+  "phone": "",
+  "url": "https://www.securityplusfcu.org/",
+  "source": "https://www.securityplusfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-none-suffer-lack-fcu",
+  "name": "None Suffer Lack Federal Credit Union",
+  "place": "Suitland, Maryland",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A church-based credit union the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, mortgages, auto and personal loans.",
+  "who": "Members of From the Heart Church Ministries and their families nationwide",
+  "start": "Call 301-899-0300 or visit 4929 Allentown Road in Suitland.",
+  "phone": "301-899-0300",
+  "url": "https://nslfcu.org/",
+  "source": "https://nslfcu.org/",
+  "checked": "2026-12-01"
  }
 ]

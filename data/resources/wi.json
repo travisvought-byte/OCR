@@ -175,5 +175,90 @@
   "url": "https://www.legalaction.org/",
   "source": "https://www.legalaction.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "wi-urban-league-racine-kenosha",
+  "name": "Urban League of Racine and Kenosha",
+  "place": "Kenosha, Wisconsin",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Affiliate with offices in Kenosha and Racine, offering youth programs, job training and entrepreneurship help, health and senior programs, housing work and advocacy.",
+  "who": "Racine and Kenosha residents",
+  "start": "Join on the Become a Member page, or visit the Kenosha office at 1418 68th Street or the Racine office at 718 N. Memorial Dr.",
+  "phone": "",
+  "url": "https://www.ulrk.org/",
+  "source": "https://www.ulrk.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-naacp-wisconsin-state-conference",
+  "name": "NAACP Wisconsin State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Wisconsin branches such as Milwaukee, Dane County, Racine and Beloit. It runs voter turnout drives and civil rights advocacy.",
+  "who": "Black residents across Wisconsin",
+  "start": "It has no website of its own; write to P.O. Box 45102, Madison, WI 53744, or email naacpwi@hotmail.com, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-madison-black-chamber",
+  "name": "Madison Black Chamber of Commerce",
+  "place": "Madison, Wisconsin",
+  "need": "business",
+  "also": [
+   "join",
+   "shop"
+  ],
+  "what": "Madison chamber for Black-owned businesses running Madison Black Restaurant Week, a Holiday Black Bazaar, a leadership series and a business directory.",
+  "who": "Black business owners in the Madison area",
+  "start": "Click Become a Member or stop by the Black Business HUB at 2352 S. Park Street.",
+  "phone": "608-729-1238",
+  "url": "https://www.madisonblackchamber.com/",
+  "source": "https://mbrw.madisonblackchamber.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-wisconsin-black-chamber",
+  "name": "Wisconsin Black Chamber of Commerce",
+  "place": "Milwaukee, Wisconsin",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Milwaukee-based chamber with monthly networking and pitch competitions, a lending program and workshops, youth STEM programs and a yearly gala.",
+  "who": "Black entrepreneurs in Wisconsin",
+  "start": "Complete the basic member survey on the site ($100) or come to the 3rd Thursday networking night.",
+  "phone": "414-306-6460",
+  "url": "https://www.twbcc.com/",
+  "source": "https://www.twbcc.com/event-widget-pro/calendar-of-events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-columbia-savings-and-loan",
+  "name": "Columbia Savings and Loan Association",
+  "place": "Milwaukee, Wisconsin",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Milwaukee savings and loan serving the community since 1924; the FDIC lists it as Black-led and it calls itself Wisconsin's only Black-owned bank. It offers home mortgages, commercial property loans and savings.",
+  "who": "Open to the public, with a focus on minority home buyers and savers",
+  "start": "Call 414-374-0486 or visit 2020 W. Fond du Lac Avenue in Milwaukee.",
+  "phone": "414-374-0486",
+  "url": "https://columbiasavingsandloans.com/",
+  "source": "https://columbiasavingsandloans.com/",
+  "checked": "2026-12-01"
  }
 ]

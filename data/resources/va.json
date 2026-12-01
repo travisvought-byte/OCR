@@ -236,5 +236,122 @@
   "url": "https://www.nps.gov/fomr/index.htm",
   "source": "https://www.nps.gov/fomr/index.htm",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "va-northern-virginia-urban-league",
+  "name": "Northern Virginia Urban League",
+  "place": "Alexandria, Virginia",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Alexandria-based affiliate with education, employment, financial wellness, health and housing programs, plus civic engagement work.",
+  "who": "Northern Virginia residents",
+  "start": "Join through the Become a Member page, or check its news page for the next meeting.",
+  "phone": "",
+  "url": "https://nvul.org/",
+  "source": "https://nvul.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-central-virginia-aacc",
+  "name": "Central Virginia African American Chamber of Commerce",
+  "place": "Richmond, Virginia",
+  "need": "business",
+  "also": [
+   "join",
+   "shop"
+  ],
+  "what": "Richmond-area chamber running the Black Business Accelerator Program, a Black-owned business directory and holiday shopping guide, a job board and member benefits.",
+  "who": "African American business owners in Central Virginia",
+  "start": "Apply to join through the Membership Application or call the Paragon Place office.",
+  "phone": "804-823-7745",
+  "url": "https://www.cvaacc.org/",
+  "source": "https://www.cvaacc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-black-brand-hampton-roads",
+  "name": "Black BRAND (Hampton Roads Black Chamber of Commerce)",
+  "place": "Norfolk, Virginia",
+  "need": "business",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Hampton Roads Black chamber with an accelerator, a women's leadership track, a community business academy and the yearly Black Diamond Summit.",
+  "who": "Black entrepreneurs and professionals in Hampton Roads",
+  "start": "Choose a program on the Join page or call the East Main Street office in Norfolk.",
+  "phone": "757-288-7400",
+  "url": "https://blackbrand.biz/",
+  "source": "https://blackbrand.biz/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-northern-virginia-black-chamber",
+  "name": "Northern Virginia Black Chamber of Commerce",
+  "place": "McLean, Virginia",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Chamber for Black businesses in Northern Virginia with committees, a young professionals group, a podcast, grant and funding listings, a job board and an accelerator.",
+  "who": "Black business owners and professionals in Northern Virginia",
+  "start": "Explore membership levels and click Get Started on the site, or call the McLean office.",
+  "phone": "703-442-4472",
+  "url": "https://www.northernvirginiabcc.org/",
+  "source": "https://www.northernvirginiabcc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-virginia-black-chamber",
+  "name": "Virginia Black Chamber of Commerce",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Statewide Black chamber headquartered in Fredericksburg offering workshops, an accelerator, a women's network, a government contracting conference, Kiva loan help and the Virginia Black Business Directory.",
+  "who": "Black-owned businesses across Virginia",
+  "start": "Apply through the Join the Chamber page; members are listed in the Virginia Black Business Directory.",
+  "phone": "",
+  "url": "https://www.vablackchamberofcommerce.org/",
+  "source": "https://www.vablackchamberofcommerce.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-rva-financial-fcu",
+  "name": "RVA Financial Federal Credit Union",
+  "place": "Richmond, Virginia",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Richmond credit union founded in 1950 that the NCUA lists as a minority depository institution for Black Americans. It offers checking, savings, certificates, IRAs, home loans, auto and personal loans, credit builder loans and credit cards.",
+  "who": "Richmond-area residents; check eligibility with the Become a Member form",
+  "start": "Call 804-359-8754 or visit 1700 Robin Hood Road in Richmond.",
+  "phone": "804-359-8754",
+  "url": "https://rvafinancial.com/",
+  "source": "https://rvafinancial.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-virginia-state-university-fcu",
+  "name": "Virginia State University Federal Credit Union",
+  "place": "South Chesterfield, Virginia",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "The credit union of Virginia State University, an HBCU; the NCUA lists it as a minority depository institution for Black Americans. It offers checking, savings, auto, personal and student loans, credit cards and financial education.",
+  "who": "The Virginia State University community; see the Join Us page",
+  "start": "Call 804-526-6708 or visit 3401 Boisseau Street in South Chesterfield.",
+  "phone": "804-526-6708",
+  "url": "https://vsufcu.org/",
+  "source": "https://vsufcu.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -165,5 +165,22 @@
   "url": "https://bob-kc.com/",
   "source": "https://bob-kc.com/advocate/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ks-kansas-naacp-state-conference",
+  "name": "Kansas State Conference of NAACP Branches",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Kansas branches. It takes discrimination complaints through its own form and lists state agencies that handle complaints.",
+  "who": "Black residents across Kansas",
+  "start": "Call 866-591-1196 or file the complaint form on its website.",
+  "phone": "866-591-1196",
+  "url": "https://kansasnaacp.org/",
+  "source": "https://kansasnaacp.org/contact/",
+  "checked": "2026-12-01"
  }
 ]

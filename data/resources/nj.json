@@ -181,5 +181,22 @@
   "url": "https://isles.org/",
   "source": "https://isles.org/",
   "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-urban-league-union-county",
+  "name": "Urban League of Union County",
+  "place": "Elizabeth, New Jersey",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Elizabeth affiliate founded in 1944 with housing and community development, a reentry program, a youth mental health program and youth entrepreneurship, plus Guild and Young Professionals groups.",
+  "who": "Union County residents",
+  "start": "Become a member or volunteer through its website, or call the Elizabeth office.",
+  "phone": "908-351-7200",
+  "url": "https://uloucnj.org/",
+  "source": "https://uloucnj.org/",
+  "checked": "2026-12-01"
  }
 ]

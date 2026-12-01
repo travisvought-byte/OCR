@@ -242,5 +242,39 @@
   "url": "https://www.archcitydefenders.org/",
   "source": "https://www.archcitydefenders.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mo-missouri-naacp-state-conference",
+  "name": "Missouri State Conference of the NAACP",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for more than 35 Missouri units. It takes discrimination complaints, tracks bills at the Capitol, and has sued over voting and redistricting.",
+  "who": "Black residents across Missouri",
+  "start": "Call 573-203-5204, file a complaint on its site, or join on its membership page.",
+  "phone": "573-203-5204",
+  "url": "https://monaacp.org/",
+  "source": "https://monaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-heartland-black-chamber-kc",
+  "name": "Heartland Black Chamber of Commerce",
+  "place": "Kansas City, Missouri",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Greater Kansas City Black chamber serving Kansas, Missouri, Iowa and Nebraska with advocacy, networking events, a podcast and radio spot, and an industry member directory.",
+  "who": "Black business owners in the Kansas City region and nearby states",
+  "start": "Use the Join Now application or call the main line; offices are in Kansas City, Missouri and Kansas City, Kansas.",
+  "phone": "913-948-7680",
+  "url": "https://heartlandblackchamber.com/",
+  "source": "https://heartlandblackchamber.com/contact/",
+  "checked": "2026-12-01"
  }
 ]

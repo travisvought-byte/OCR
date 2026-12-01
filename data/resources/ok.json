@@ -166,5 +166,39 @@
   "url": "https://blacktechstreet.ai/",
   "source": "https://blacktechstreet.ai/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ok-naacp-oklahoma-state-conference",
+  "name": "NAACP Oklahoma State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Oklahoma's local branches. It has challenged a state anti-protest law in court and pushed back on voter roll purges.",
+  "who": "Black residents across Oklahoma",
+  "start": "Write to P.O. Box 11024, Oklahoma City, OK 73136, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-first-security-bank-and-trust",
+  "name": "First Security Bank and Trust Company",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "fund",
+  "also": [
+   "business",
+   "own"
+  ],
+  "what": "An Oklahoma City bank the FDIC lists as Black-owned; it calls itself Oklahoma's only Black-owned bank. It offers small business and start-up banking, personal banking, home mortgages and real estate investment loans.",
+  "who": "Open to the public: individuals, entrepreneurs and businesses",
+  "start": "Call 405-424-4341 or visit 1541 NE 23rd Street in Oklahoma City for a free consultation.",
+  "phone": "405-424-4341",
+  "url": "https://www.fsbokc.com/",
+  "source": "https://www.fsbokc.com/",
+  "checked": "2026-12-01"
  }
 ]

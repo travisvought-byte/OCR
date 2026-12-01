@@ -218,5 +218,39 @@
   "url": "https://culturelearningcenter.org/",
   "source": "https://culturelearningcenter.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ut-naacp-tri-state-conference",
+  "name": "NAACP Tri-State Conference of Idaho-Nevada-Utah",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Idaho, Nevada and Utah. Its site lists the branches, college chapters and youth units in each state.",
+  "who": "Black residents and NAACP members in Utah",
+  "start": "Write to P.O. Box 26622, Salt Lake City, UT 84126, or reach a local branch listed on its site.",
+  "phone": "",
+  "url": "https://naacptristateinu.org/",
+  "source": "https://naacptristateinu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-redemption-bank",
+  "name": "Redemption Bank",
+  "place": "Holladay, Utah",
+  "need": "fund",
+  "also": [
+   "business",
+   "own"
+  ],
+  "what": "A Salt Lake area bank the FDIC lists as Black-owned. It offers personal and business banking, online and mobile banking, and construction loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 801-272-4275 or visit 2020 East Murray Holladay Road in Holladay.",
+  "phone": "801-272-4275",
+  "url": "https://www.redemptionbank.com/",
+  "source": "https://www.redemptionbank.com/",
+  "checked": "2026-12-01"
  }
 ]

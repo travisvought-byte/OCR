@@ -331,5 +331,39 @@
   "url": "https://www.bcbcc.org/",
   "source": "https://www.bcbcc.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "sc-columbia-urban-league",
+  "name": "Columbia Urban League",
+  "place": "Columbia, South Carolina",
+  "need": "join",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "Columbia affiliate with a college internship program, summer jobs, job readiness, parent education support, youth programs and scholarships.",
+  "who": "Columbia-area youth, students and families",
+  "start": "Call or visit 1400 Barnwell Street, or use the Get Involved page to volunteer.",
+  "phone": "803-799-8150",
+  "url": "https://culsc.org/",
+  "source": "https://culsc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-optus-bank",
+  "name": "Optus Bank",
+  "place": "Columbia, South Carolina",
+  "need": "fund",
+  "also": [
+   "business",
+   "own"
+  ],
+  "what": "A Columbia bank the FDIC lists as Black-owned. It offers personal and business checking, savings, CDs, IRAs, personal loans and business loans.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call customer service at 803-733-8100 or visit 1501 Gervais Street in Columbia.",
+  "phone": "803-733-8100",
+  "url": "https://www.optus.bank/",
+  "source": "https://www.optus.bank/",
+  "checked": "2026-12-01"
  }
 ]

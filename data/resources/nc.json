@@ -482,5 +482,22 @@
   "url": "https://shawu.edu/",
   "source": "https://shawu.edu/admissions-aid/undergraduate-admissions",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nc-mf-bank",
+  "name": "M&F Bank (Mechanics and Farmers Bank)",
+  "place": "Durham, North Carolina",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A Durham bank the FDIC lists as Black-owned, and a certified CDFI. It offers checking, savings, CDs, mortgages and business lending, with branches in Durham, Raleigh, Charlotte, Greensboro and Winston-Salem.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call the corporate office at 919-687-7800 or visit a branch listed on the bank's locations page.",
+  "phone": "919-687-7800",
+  "url": "https://www.mfbonline.com/",
+  "source": "https://mfbonline.com/locations",
+  "checked": "2026-12-01"
  }
 ]

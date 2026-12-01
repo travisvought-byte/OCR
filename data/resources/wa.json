@@ -187,5 +187,56 @@
   "url": "https://www.courts.wa.gov/forms/?fa=forms.contribute&formid=38",
   "source": "https://www.courts.wa.gov/forms/?fa=forms.contribute&formid=38",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "wa-tacoma-urban-league",
+  "name": "Tacoma Urban League",
+  "place": "Tacoma, Washington",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Tacoma affiliate working on youth development and education, jobs and economic empowerment, health, housing and civic engagement.",
+  "who": "Tacoma-area residents",
+  "start": "Call or visit 2550 S Yakima Ave on weekdays from 9 to 5, or sign up on the volunteer page.",
+  "phone": "253-383-2007",
+  "url": "https://www.thetacomaurbanleague.org/",
+  "source": "https://www.thetacomaurbanleague.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-naacp-alaska-oregon-washington",
+  "name": "NAACP Alaska Oregon Washington State-Area Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Alaska, Oregon and Washington. It ties together local branches, youth councils and college chapters across all three states and speaks for them on civil rights policy.",
+  "who": "Black residents and NAACP members in Washington",
+  "start": "It has no website of its own; write to P.O. Box 4144, Renton, WA 98057, or email president.aowsac@gmail.com (both listed on the national NAACP directory).",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-washington-aacc",
+  "name": "Washington African American Chamber of Commerce",
+  "place": "Richland, Washington",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Tri-Cities-based chamber offering grants, microloans, one-on-one coaching, technical help, scholarships and monthly Business After Hours, with statewide members meeting online.",
+  "who": "Black and minority business owners in the Tri-Cities and across Washington",
+  "start": "Use Join the WAACOC on the site or book a business info session through the services page.",
+  "phone": "",
+  "url": "https://waacoc.com/",
+  "source": "https://waacoc.com/",
+  "checked": "2026-12-01"
  }
 ]

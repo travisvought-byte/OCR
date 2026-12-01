@@ -352,5 +352,188 @@
   "url": "https://www.racf.org/grant/black-giving-collective/",
   "source": "https://www.racf.org/grant/black-giving-collective/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ny-urban-league-rochester",
+  "name": "Urban League of Rochester",
+  "place": "Rochester, New York",
+  "need": "join",
+  "also": [
+   "business",
+   "work"
+  ],
+  "what": "Rochester affiliate running more than 30 programs, including workforce training, a community business academy, homeownership help, youth education, family services and racial equity advocacy.",
+  "who": "Rochester-area residents",
+  "start": "Become a member online, or call or visit 265 North Clinton Avenue.",
+  "phone": "585-325-6530",
+  "url": "https://www.urbanleagueroc.org/",
+  "source": "https://www.urbanleagueroc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-urban-league-long-island",
+  "name": "Urban League of Long Island",
+  "place": "Plainview, New York",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Long Island affiliate with free job training, small business support, youth life-skills and career programs, homebuying and foreclosure guidance, help for veterans and two volunteer networking groups.",
+  "who": "Long Island residents and families",
+  "start": "Call the office or join through the membership page; adults can also join one of its volunteer networking groups.",
+  "phone": "516-402-3511",
+  "url": "https://urbanleagueoflongisland.org/",
+  "source": "https://urbanleagueoflongisland.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-broome-county-urban-league",
+  "name": "Broome County Urban League",
+  "place": "Binghamton, New York",
+  "need": "join",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "Binghamton affiliate with after-school and summer youth programs (including an inclusion program for children with special needs), tutoring, tech classes, job help, family support and food and clothing help.",
+  "who": "Broome County families and youth",
+  "start": "Call 607-723-7303, extension 101, for an appointment; staff aim to call back within one business day.",
+  "phone": "607-723-7303",
+  "url": "https://bcul.org/",
+  "source": "https://bcul.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-urban-league-westchester-county",
+  "name": "Urban League of Westchester County",
+  "place": "White Plains, New York",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "White Plains affiliate with education, job, entrepreneurship, health and justice programs, scholarships, and satellite offices around the county.",
+  "who": "Westchester County residents",
+  "start": "Call or visit 61 Mitchell Place in White Plains, or see the Get Involved page on its website.",
+  "phone": "914-428-6300",
+  "url": "https://www.ulwc.org/",
+  "source": "https://www.ulwc.org/contact",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-long-island-aacc",
+  "name": "Long Island African American Chamber of Commerce",
+  "place": "Garden City, New York",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "Chamber focused on economic growth for small businesses of African ancestry, with a small business solution center, help with MWBE certification, committees and a member directory.",
+  "who": "African American business owners on Long Island and nearby boroughs",
+  "start": "Use the Join LIAACC page or email the chamber; the office is at 1225 Franklin Ave in Garden City.",
+  "phone": "",
+  "url": "https://liaacc.org/",
+  "source": "https://liaacc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-albany-black-chamber",
+  "name": "Albany Black Chamber of Commerce",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Capital Region Black chamber running a business development series, networking events, annual chamber events and venue rental for members.",
+  "who": "Black business owners in the Albany area",
+  "start": "Come to a membership mixer or call the office at 141 Washington Ave (entrance on Dove Street).",
+  "phone": "518-451-9999",
+  "url": "https://www.albanyblackchamber.org/",
+  "source": "https://www.albanyblackchamber.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-harlem-entrepreneurial-fund",
+  "name": "Harlem Entrepreneurial Fund",
+  "place": "New York, New York",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "Community lender offering small business loans, lines of credit and SBA microloans, plus free advising and courses through its parent, Harlem Commonwealth Council.",
+  "who": "Small businesses in Harlem, Upper Manhattan, the Bronx and Queens",
+  "start": "Run the two-minute Funding Navigator on the site, email a loan inquiry, or walk in at 361 West 125th Street.",
+  "phone": "212-749-0900",
+  "url": "https://www.hefnyc.org/",
+  "source": "https://www.hefnyc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-greater-jamaica-development-corp",
+  "name": "Greater Jamaica Development Corporation",
+  "place": "Jamaica (Queens), New York",
+  "need": "business",
+  "also": [
+   "fund",
+   "gather"
+  ],
+  "what": "Long-running Southeast Queens development group with a small business loan fund, technical help, an MWBE accelerator, restaurant grants, coworking space and community events.",
+  "who": "Residents and small businesses in Jamaica and Southeast Queens",
+  "start": "Check the Business Services pages for loans and grants, or call the office at 90-04 161st Street.",
+  "phone": "718-291-0282",
+  "url": "https://gjdc.org/",
+  "source": "https://gjdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-abyssinian-baptist-church-fcu",
+  "name": "Abyssinian Baptist Church Federal Credit Union",
+  "place": "New York, New York",
+  "need": "fund",
+  "also": [
+   "own",
+   "school"
+  ],
+  "what": "A Harlem church credit union founded in 1940; the NCUA lists it as a minority depository institution for Black Americans. It offers savings clubs, car, personal, student and home down payment loans, a free check program and financial counseling.",
+  "who": "Members of Abyssinian Baptist Church",
+  "start": "Call 212-862-5959 or visit 132 Odell Clark Place on Tuesday or Thursday morning or after Sunday service.",
+  "phone": "212-862-5959",
+  "url": "https://abyssinianfcu.org/",
+  "source": "https://abyssinianfcu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-st-philips-church-fcu",
+  "name": "St. Philip's Church Federal Credit Union",
+  "place": "New York, New York",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Harlem church credit union founded in 1951 when Black residents were shut out of banks; the NCUA lists it as a minority depository institution for Black Americans. It offers savings accounts and low-rate loans.",
+  "who": "St. Philip's Church members and anyone looking for affordable banking",
+  "start": "Visit the credit union at St. Philip's Church in Harlem on Wednesday evening (5:30 to 7:30) or Sunday (noon to 2).",
+  "phone": "",
+  "url": "https://www.stphilipsharlem.org/low-interest-community-bank",
+  "source": "https://www.stphilipsharlem.org/low-interest-community-bank",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-concord-fcu",
+  "name": "Concord Federal Credit Union",
+  "place": "Brooklyn, New York",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "A Bedford-Stuyvesant credit union chartered by Concord Baptist Church in 1951 to fight redlining; the NCUA lists it as a minority depository institution for Black Americans. It offers savings, holiday and vacation clubs, personal and empowerment loans, and financial education.",
+  "who": "Concord church members, nearby churches and community groups; see the Join page",
+  "start": "Call 718-622-0623 (Tuesday to Thursday, 11 to 2) or visit 833 Marcy Avenue in Brooklyn.",
+  "phone": "718-622-0623",
+  "url": "https://concordfcu.org/",
+  "source": "https://concordfcu.org/",
+  "checked": "2026-12-01"
  }
 ]

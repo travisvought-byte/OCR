@@ -246,5 +246,39 @@
   "url": "https://www.cfgnh.org/leading-on-issues/healthy-families",
   "source": "https://www.cfgnh.org/leading-on-issues/healthy-families",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ct-urban-league-southern-connecticut",
+  "name": "Urban League of Southern Connecticut",
+  "place": "Stamford, Connecticut",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Stamford affiliate serving the area since 1969, with job training toward recognized credentials, homebuyer education, foreclosure prevention, credit counseling, an entrepreneurship center and reentry support.",
+  "who": "Residents of southwestern Fairfield County",
+  "start": "Call the Stamford office to sign up for a class or counseling, or look over the training and event calendar on its website.",
+  "phone": "203-327-5810",
+  "url": "https://www.ulsc.org/",
+  "source": "https://ulsc.org/about-3",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-naacp-connecticut-state-conference",
+  "name": "NAACP Connecticut State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body that links Connecticut's local branches. It posts news and events, speaks to lawmakers on policing and voting, and runs community events.",
+  "who": "Black residents across Connecticut",
+  "start": "Call 860-523-9962 or visit the office at 2074 Park Street, 2nd Floor, Hartford, and join through the membership link on its site.",
+  "phone": "860-523-9962",
+  "url": "https://ctnaacp.org/",
+  "source": "https://ctnaacp.org/",
+  "checked": "2026-12-01"
  }
 ]

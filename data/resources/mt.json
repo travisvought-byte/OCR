@@ -127,5 +127,22 @@
   "url": "https://www.montana.edu/studentcommons/programs_events/Juneteenth.html",
   "source": "https://www.montana.edu/studentcommons/programs_events/Juneteenth.html",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "mt-naacp-co-mt-wy-state-conference",
+  "name": "NAACP Colorado, Montana and Wyoming State Conference (Rocky Mountain NAACP)",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Colorado, Montana and Wyoming. Its site has a legal redress page, a list of local units and a meeting calendar.",
+  "who": "Black residents and NAACP members in Montana",
+  "start": "Use the contact options on its website or email President@rmnaacp.org to find the nearest unit.",
+  "phone": "",
+  "url": "https://rmnaacp.org/",
+  "source": "https://rmnaacp.org/",
+  "checked": "2026-12-01"
  }
 ]

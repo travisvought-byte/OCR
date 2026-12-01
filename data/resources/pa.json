@@ -336,5 +336,72 @@
   "url": "https://hcvpgh.org/",
   "source": "https://hcvpgh.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "pa-shenango-valley-urban-league",
+  "name": "Shenango Valley Urban League",
+  "place": "Farrell, Pennsylvania",
+  "need": "join",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Farrell affiliate with youth, education, housing and life-readiness, employment and human relations programs.",
+  "who": "Shenango Valley residents",
+  "start": "Call or visit 601 Indiana Ave. in Farrell on weekdays from 8 to 4, or join through the membership page.",
+  "phone": "724-981-5310",
+  "url": "https://www.svurbanleague.org/",
+  "source": "https://www.svurbanleague.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-naacp-pennsylvania-state-conference",
+  "name": "NAACP Pennsylvania State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Pennsylvania's branches, founded in 1934. It works on voting, school funding and policing.",
+  "who": "Black residents across Pennsylvania",
+  "start": "Write to P.O. Box 1503, Levittown, PA 19058, or email naacppastate@gmail.com, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-united-bank-of-philadelphia",
+  "name": "United Bank of Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "fund",
+  "also": [
+   "business"
+  ],
+  "what": "A Philadelphia bank the FDIC lists as Black-owned. It offers personal and business checking and savings, and loans for small businesses.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 215-351-4600 or open an account online.",
+  "phone": "215-351-4600",
+  "url": "https://www.ubphila.com/",
+  "source": "https://www.ubphila.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-hill-district-fcu",
+  "name": "Hill District Federal Credit Union",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "A member-owned credit union serving Pittsburgh's historic Hill District since 1970; the NCUA lists it as a minority depository institution for Black Americans. It offers banking, loans and mortgages.",
+  "who": "Hill District and Pittsburgh community members; see the website to join",
+  "start": "Visit hilldistrictfcu.org to become a member.",
+  "phone": "",
+  "url": "https://hilldistrictfcu.org/",
+  "source": "https://hilldistrictfcu.org/",
+  "checked": "2026-12-01"
  }
 ]

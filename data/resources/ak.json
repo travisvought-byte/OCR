@@ -125,5 +125,22 @@
   "url": "https://sites.google.com/view/somalicommunitiesak/about",
   "source": "https://sites.google.com/view/somalicommunitiesak/events",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ak-naacp-alaska-oregon-washington",
+  "name": "NAACP Alaska Oregon Washington State-Area Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Alaska, Oregon and Washington. It ties together local branches, youth councils and college chapters across all three states and speaks for them on civil rights policy.",
+  "who": "Black residents and NAACP members in Alaska",
+  "start": "It has no website of its own; write to P.O. Box 4144, Renton, WA 98057, or email president.aowsac@gmail.com (both listed on the national NAACP directory).",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
  }
 ]

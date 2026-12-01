@@ -465,5 +465,56 @@
   "url": "https://www.lanecollege.edu/",
   "source": "https://www.lanecollege.edu/admissions/apply-to-lane",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-memphis-urban-league",
+  "name": "Memphis Urban League",
+  "place": "Memphis, Tennessee",
+  "need": "join",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "Memphis affiliate with construction job training, career readiness, digital skills classes for seniors, youth programs, a business accelerator and financial literacy.",
+  "who": "Memphis youth, seniors and job seekers",
+  "start": "Become a member or volunteer through its website, or call or visit 413 N. Cleveland Street.",
+  "phone": "901-272-2491",
+  "url": "https://memul.org/",
+  "source": "https://memul.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-naacp-tennessee-state-conference",
+  "name": "NAACP Tennessee State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Tennessee's branches and youth units. It speaks for them before state agencies and takes complaints through an online form.",
+  "who": "Black residents across Tennessee",
+  "start": "Call 731-660-5580 or use the File a Complaint link on its site; the office is at 27 Brentshire Square, Suite A, Jackson.",
+  "phone": "731-660-5580",
+  "url": "https://www.tnnaacp.org/",
+  "source": "https://www.tnnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-citizens-savings-bank-and-trust",
+  "name": "Citizens Savings Bank and Trust Company (Citizens Bank)",
+  "place": "Nashville, Tennessee",
+  "need": "fund",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "The FDIC lists this Nashville bank as Black-owned. It offers personal and business checking, savings, CDs, IRAs, personal loans and home mortgage services.",
+  "who": "Open to the public: individuals and businesses",
+  "start": "Call 615-327-9787 or visit the main office at 2013 Jefferson Street in Nashville.",
+  "phone": "615-327-9787",
+  "url": "https://www.bankcbn.com/",
+  "source": "https://www.bankcbn.com/",
+  "checked": "2026-12-01"
  }
 ]

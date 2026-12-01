@@ -141,5 +141,22 @@
   "url": "https://www.bhct.org/juneteenth-2026.html",
   "source": "https://www.bhct.org/juneteenth-2026.html",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "sd-naacp-minnesota-dakotas",
+  "name": "Minnesota NAACP (Minnesota-Dakotas Area State Conference)",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The NAACP's state-level body for Minnesota, North Dakota and South Dakota. It links the local branches across the three states and speaks for them on civil rights.",
+  "who": "Black residents and NAACP members in South Dakota",
+  "start": "It has no website of its own; write to P.O. Box 6472, Rochester, MN 55903, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
  }
 ]

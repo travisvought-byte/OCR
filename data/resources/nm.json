@@ -163,5 +163,22 @@
   "url": "https://www.newmexicolegalaid.org/",
   "source": "https://www.newmexicolegalaid.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nm-naacp-new-mexico-state-conference",
+  "name": "NAACP New Mexico State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for New Mexico's local branches. It holds a yearly state conference that moves between towns.",
+  "who": "Black residents across New Mexico",
+  "start": "It has no website of its own; write to P.O. Box 645, Carlsbad, NM 88221, or email nmnaacp@yahoo.com, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
  }
 ]

@@ -287,5 +287,241 @@
   "url": "https://www.ulfls.org/",
   "source": "https://www.ulfls.org/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "fl-central-florida-urban-league",
+  "name": "Central Florida Urban League",
+  "place": "Orlando, Florida",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Orlando affiliate working to end generational poverty through education, jobs and entrepreneurship, with employment counseling, computer training, job referrals and placement for youth and adults.",
+  "who": "Youth and adults in Central Florida",
+  "start": "Call the Orlando office listed in the National Urban League directory to ask about current programs; its own website has a newsletter sign-up.",
+  "phone": "407-841-7654",
+  "url": "https://www.cful.org/",
+  "source": "https://nul.org/affiliate-ceos?page=1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-tallahassee-urban-league",
+  "name": "Tallahassee Urban League",
+  "place": "Tallahassee, Florida",
+  "need": "join",
+  "also": [
+   "housing",
+   "aid"
+  ],
+  "what": "Tallahassee affiliate founded in 1969, offering homebuyer workshops, home repair help for lower-income owners, a food pantry, youth crime prevention, help for crime victims, health care navigation and the Taylor House Museum.",
+  "who": "Tallahassee-area residents and families",
+  "start": "Call or visit the office at 923 Old Bainbridge Road; volunteers can sign up through its website.",
+  "phone": "850-222-6111",
+  "url": "https://tallyurbanleague.org/",
+  "source": "https://tallyurbanleague.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-urban-league-hillsborough-county",
+  "name": "Urban League of Hillsborough County",
+  "place": "Tampa, Florida",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Tampa affiliate that is rebuilding its standing in the National Urban League network; it works for economic equity for Black and minority residents through education and skills training.",
+  "who": "Black and minority residents of Hillsborough County",
+  "start": "Call the Tampa office at 1250 Ray Charles Blvd, or join through the membership page on its website.",
+  "phone": "813-892-8528",
+  "url": "https://ulhc.org/",
+  "source": "https://ulhc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-urban-league-broward-county",
+  "name": "Urban League of Broward County",
+  "place": "Fort Lauderdale, Florida",
+  "need": "join",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "Fort Lauderdale affiliate with education, job training, a Center for Working Families, entrepreneurship coaching, housing, health and community justice programs, plus a Young Professionals network.",
+  "who": "Broward County residents and families",
+  "start": "Visit or call the office at 560 NW 27th Avenue, or join the Young Professionals or sign up to volunteer on its website.",
+  "phone": "954-584-0777",
+  "url": "https://www.ulbroward.org/",
+  "source": "https://www.ulbroward.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-urban-league-palm-beach-treasure-coast",
+  "name": "Urban League of Palm Beach County and Treasure Coast",
+  "place": "West Palm Beach, Florida",
+  "need": "join",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "West Palm Beach affiliate, now also serving the Treasure Coast, with youth and education programs, an entrepreneurship center, housing and homebuyer counseling, senior and tech job programs and health equity work.",
+  "who": "Palm Beach County and Treasure Coast residents",
+  "start": "Call or visit 1700 N. Australian Avenue on weekdays from 9 to 5, or join its Guild or Young Professionals through the website.",
+  "phone": "561-833-1461",
+  "url": "https://ulpbctc.org/",
+  "source": "https://ulpbctc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-florida-state-conference",
+  "name": "NAACP Florida State Conference",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The statewide NAACP body for Florida's branches and youth units. It holds an annual state convention and takes part in court fights over voting maps.",
+  "who": "Black residents across Florida",
+  "start": "Write to P.O. Box 101060, Fort Lauderdale, FL 33310, or email flanaacp@aol.com, as listed on the national NAACP directory.",
+  "phone": "",
+  "url": "https://naacp.org/state-conferences",
+  "source": "https://naacp.org/state-conferences",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-broward-county-black-chamber",
+  "name": "Broward County Black Chamber of Commerce",
+  "place": "Fort Lauderdale, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Black chamber in Broward County running monthly member meetups, a Black business expo, government contracting bootcamps, a wealth forum and procurement and job listings.",
+  "who": "Black business owners in Broward County",
+  "start": "Apply through Join Today or come to the first-Friday member meeting listed on the calendar.",
+  "phone": "954-419-6557",
+  "url": "https://www.browardcountyblackchamberofcommerce.com/",
+  "source": "https://members.browardcountyblackchamberofcommerce.com/chamber-events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-miami-dade-chamber",
+  "name": "Miami-Dade Chamber of Commerce",
+  "place": "Miami, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Chamber founded in 1974 whose stated vision is thriving Black businesses; it offers one-on-one consulting, free workshops on capital and procurement, events and office rentals.",
+  "who": "Small, minority and Black business owners in Miami-Dade",
+  "start": "Call or visit the office at 6401 NW 15th Ave to book technical help, or join online.",
+  "phone": "305-751-8648",
+  "url": "https://m-dcc.org/",
+  "source": "https://m-dcc.org/missionandvision",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-big-bend-minority-chamber",
+  "name": "Big Bend Minority Chamber of Commerce",
+  "place": "Tallahassee, Florida",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "Minority business chamber for Leon, Gadsden, Franklin, Jefferson and Wakulla counties focused on advocacy, training and economic opportunity, with a member directory and job postings.",
+  "who": "Minority-owned businesses in the Tallahassee region",
+  "start": "Fill out the new member application through Join Now or call the Park Avenue office.",
+  "phone": "850-577-0789",
+  "url": "https://mybbmc.org/",
+  "source": "https://mybbmc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-capital-city-chamber",
+  "name": "Capital City Chamber of Commerce",
+  "place": "Tallahassee, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "Tallahassee chamber for underserved small businesses offering workshops, a Co.STARTERS cohort with the FAMU Innovation Center, a revolving loan fund and banking-access help.",
+  "who": "Underserved small business owners in Tallahassee",
+  "start": "Join through the Join the Chamber page or call the Railroad Avenue office to ask about the next cohort.",
+  "phone": "850-692-3406",
+  "url": "https://www.ccctally.com/",
+  "source": "https://www.ccctally.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-space-coast-black-chamber",
+  "name": "Space Coast Black Chamber of Commerce",
+  "place": "Cocoa, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Brevard County Black chamber hosting monthly member roundtables, Culture and Commerce networking nights, SBA contracting sessions and a yearly Legacy Awards.",
+  "who": "Black business owners on Florida's Space Coast",
+  "start": "Pick a plan on the Join the Chamber page or register for an upcoming event on the events page.",
+  "phone": "321-294-3225",
+  "url": "https://www.spacecoastblackchamber.com/",
+  "source": "https://www.spacecoastblackchamber.com/scbccevents",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-gulf-coast-minority-chamber",
+  "name": "Gulf Coast Minority Chamber of Commerce",
+  "place": "Pensacola, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Pensacola chamber, formerly the Gulf Coast African American Chamber, holding monthly Business After Hours, a supplier development exchange and an annual meeting, and keeping a minority-owned business list.",
+  "who": "Minority and Black business owners in the Pensacola area",
+  "start": "Attend a monthly Business After Hours at DeVilliers Square or use the Join Us page.",
+  "phone": "850-438-3993",
+  "url": "https://gcmcc.info/",
+  "source": "https://gcmcc.info/Events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-famu-fcu",
+  "name": "FAMU Federal Credit Union",
+  "place": "Tallahassee, Florida",
+  "need": "fund",
+  "also": [
+   "business",
+   "school"
+  ],
+  "what": "The credit union tied to Florida A&M University; the NCUA lists it as a minority depository institution for Black Americans. It offers checking, savings, money market, auto, personal and home equity loans, mortgages, and SmartSteps microloans for small businesses.",
+  "who": "The FAMU community and other eligible groups; see Join Now",
+  "start": "Call 850-222-4541 or visit 1610 South Monroe Street in Tallahassee.",
+  "phone": "850-222-4541",
+  "url": "https://famufcu.com/",
+  "source": "https://famufcu.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-unity-of-eatonville-fcu",
+  "name": "Unity of Eatonville Federal Credit Union",
+  "place": "Eatonville, Florida",
+  "need": "fund",
+  "also": [
+   "own"
+  ],
+  "what": "The first federally insured financial institution in historic Eatonville, sponsored by Macedonia Missionary Baptist Church; the NCUA lists it as a minority depository institution for Black Americans. It offers savings, certificates, auto, personal, micro and credit builder loans.",
+  "who": "People who live, work, worship or study in Eatonville, and Macedonia church members and families",
+  "start": "Call 407-637-5657 or visit 323 E. Kennedy Boulevard, Suite G, in Eatonville.",
+  "phone": "407-637-5657",
+  "url": "https://unityofeatonvillefcu.com/",
+  "source": "https://unityofeatonvillefcu.com/",
+  "checked": "2026-12-01"
  }
 ]
