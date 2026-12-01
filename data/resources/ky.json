@@ -313,5 +313,35 @@
   "url": "https://nareb-lex.org/",
   "source": "https://nareb-lex.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-dst-lexington-alumnae",
+  "name": "Lexington (KY) Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Lexington, Kentucky",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "Delta Sigma Theta graduate chapter for Central and Southeast Kentucky. It runs Delta Academy and Delta GEMS for girls, offers several scholarships, and holds community service days.",
+  "who": "Girls ages 11 to 18 and students in Central Kentucky",
+  "start": "See the youth programs page for Delta Academy, Delta GEMS and scholarship details, then contact the chapter through its site.",
+  "phone": "",
+  "url": "https://dstlexky.org/",
+  "source": "https://www.dstlexky.org/youth-programs",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-sgrho-pi-sigma",
+  "name": "Pi Sigma Alumnae Chapter, Sigma Gamma Rho Sorority",
+  "place": "Louisville, Kentucky",
+  "need": "school",
+  "also": [],
+  "what": "Louisville alumnae chapter of Sigma Gamma Rho, with roots going back to 1926. It raises money for its scholarships through a yearly pre-Derby scholarship event that the public can attend.",
+  "who": "Louisville students and community members",
+  "start": "Get a ticket to its spring scholarship event, or reach the chapter through the contact page on its site.",
+  "phone": "",
+  "url": "https://www.pisigmasgrho.org/",
+  "source": "https://www.pisigmasgrho.org/scholorships",
+  "checked": "2026-12-01"
  }
 ]

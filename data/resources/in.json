@@ -351,5 +351,37 @@
   "url": "https://indykappa.com/",
   "source": "https://indykappa.com/Guide-Right",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "in-zeta-iota-zeta",
+  "name": "Iota Zeta Chapter, Zeta Phi Beta Sorority",
+  "place": "Indianapolis, Indiana",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Indianapolis chapter of Zeta Phi Beta, chartered in 1931. It offers two scholarships for minority young women finishing high school in the Indianapolis area and runs a program for healthy babies.",
+  "who": "Indianapolis high school seniors and families",
+  "start": "Graduating seniors can apply for the Carolyn Cain or Estella Caldwell scholarship; the scholarship page lists the yearly deadline.",
+  "phone": "",
+  "url": "https://iotazeta1920.org/Home",
+  "source": "https://iotazeta1920.org/scholarship",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "in-indiana-alliance-black-school-educators",
+  "name": "Indiana Alliance of Black School Educators (INABSE)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Indiana's state affiliate of the National Alliance of Black School Educators. Its site has a membership section, an events calendar, and news on the NABSE regional and national conferences.",
+  "who": "Black educators and supporters of Black students in Indiana",
+  "start": "Open the Memberships page on its site to join, or write to the contact email listed there.",
+  "phone": "",
+  "url": "https://inabse.org/",
+  "source": "https://inabse.org/",
+  "checked": "2026-12-01"
  }
 ]

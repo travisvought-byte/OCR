@@ -1026,5 +1026,22 @@
   "url": "https://narebsf.com/",
   "source": "https://narebsf.com/south-florida-board-of-realtist/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-pinellas-county-association-of-realtists",
+  "name": "Pinellas County Association of Realtists",
+  "place": "St. Petersburg, Florida",
+  "need": "housing",
+  "also": [
+   "own",
+   "business"
+  ],
+  "what": "Pinellas County chapter of NAREB, the Black real estate professionals' group. It hosts a free family homeownership resource day, credit-to-closing homebuyer workshops, and classes for agents.",
+  "who": "Pinellas County residents and real estate professionals",
+  "start": "Check the events page for its next homebuyer workshop or community day.",
+  "phone": "",
+  "url": "https://www.realtistsofpinellas.com/",
+  "source": "https://www.realtistsofpinellas.com/events",
+  "checked": "2026-12-01"
  }
 ]
