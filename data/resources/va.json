@@ -539,5 +539,39 @@
   "url": "https://gnmsshr.com/",
   "source": "https://gnmsshr.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-resist-booksellers",
+  "name": "Resist Booksellers",
+  "place": "Petersburg, Virginia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Community-focused, independent, Black-owned bookstore in historic downtown Petersburg. Hosts author events and book tours, the Resist Booksellers Book Club and the Black Men Read Book Club, and offers memberships and signed books.",
+  "who": "Readers in Petersburg and the Tri-Cities area",
+  "start": "Visit 233 N. Sycamore Street, open Wednesday to Saturday noon to 6pm and Sunday 11am to 5pm per its site.",
+  "phone": "804-805-8721",
+  "url": "https://resistbooksellers.com",
+  "source": "https://resistbooksellers.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-harambee-books-and-artworks",
+  "name": "Harambee Books & Artworks",
+  "place": "Alexandria, Virginia",
+  "need": "culture",
+  "also": [
+   "shop",
+   "school"
+  ],
+  "what": "Bookstore and art gallery listed in AALBC's Black-owned bookstore directory, focused on books, art and apparel about people of African descent. Runs the Barbershop Readers literacy program for young boys, the Ujamaa Book Festival, author events and custom framing.",
+  "who": "Readers, families and art buyers in Alexandria and Northern Virginia",
+  "start": "Call 703-299-2591 to confirm hours before visiting 1022 Pendleton Street.",
+  "phone": "703-299-2591",
+  "url": "https://harambeebooks.org",
+  "source": "https://harambeebooks.org",
+  "checked": "2026-12-01"
  }
 ]

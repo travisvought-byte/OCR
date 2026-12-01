@@ -374,5 +374,21 @@
   "url": "https://www.nsbetcpc.org/",
   "source": "https://www.nsbetcpc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-minds-eye-comics",
+  "name": "Mind's Eye Comics",
+  "place": "Saint Paul, Minnesota",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Comic shop listed in AALBC's Black-owned bookstore directory, now located in Saint Paul's St. Anthony Park area. Sells comics, manga, graphic novels, books, games and collectibles.",
+  "who": "Comic and graphic novel readers in the Twin Cities",
+  "start": "Visit 2228 Carter Ave, open Monday to Saturday 11am to 7pm and Sunday noon to 5pm per its site.",
+  "phone": "",
+  "url": "https://mindseyecomics.com/",
+  "source": "https://mindseyecomics.com/",
+  "checked": "2026-12-01"
  }
 ]

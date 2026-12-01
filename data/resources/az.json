@@ -211,5 +211,22 @@
   "url": "https://arizonablackbar.com/",
   "source": "https://arizonablackbar.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-grassrootz-bookstore",
+  "name": "Grassrootz Bookstore",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Black- and activist-owned bookstore in Phoenix's Eastlake Park area with Black history, politics, poetry and art titles. Runs book clubs such as Hey Sis Reads, a youth reading program, events and a cafe, and takes requests to use its space.",
+  "who": "Readers, families and community groups in Phoenix",
+  "start": "Visit 1145 E Washington St, Suite 200, open 9am to 5pm seven days a week per its site.",
+  "phone": "480-442-0293",
+  "url": "https://grassrootzbookstore.com/",
+  "source": "https://grassrootzbookstore.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -841,5 +841,90 @@
   "url": "https://gsmanet.org/",
   "source": "https://gsmanet.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-44th-and-3rd-bookseller",
+  "name": "44th & 3rd Bookseller",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "West End bookstore listed in AALBC's Black-owned bookstore directory, selling books by and about Black authors and subjects, children's books and audiobooks, and hosting events.",
+  "who": "Readers and families in Atlanta",
+  "start": "Visit Entra West End, 451 Lee Street SW, Unit B, open Tuesday to Saturday noon to 7pm and Sunday noon to 5pm per its site.",
+  "phone": "678-692-6519",
+  "url": "https://www.44thand3rdbookseller.com",
+  "source": "https://www.44thand3rdbookseller.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-darkly-rooted-books",
+  "name": "Darkly Rooted Books",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "New Atlanta bookstore listed in AALBC's Black-owned bookstore directory, focused on science fiction, fantasy and horror by global majority authors, with book clubs and workshops.",
+  "who": "Genre fiction readers in Atlanta",
+  "start": "Visit 839 Joseph E. Boone Blvd, Suite E103, open Wednesday to Saturday 11am to 6pm and Sunday 11am to 5pm per its site.",
+  "phone": "404-518-5080",
+  "url": "https://darklyrooted.com",
+  "source": "https://darklyrooted.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-akoma-coffee-and-books",
+  "name": "Akoma Coffee & Books",
+  "place": "Stonecrest, Georgia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Black-owned bookstore, coffee house and gathering place with Black-focused titles, children's and young adult books, African-centered history and rare books. Holds storytime and other events.",
+  "who": "Readers and families in Stonecrest and east DeKalb County",
+  "start": "Visit 8020 Mall Parkway, Suite 1010 (inside Privi), open seven days a week per its site.",
+  "phone": "",
+  "url": "https://visitakoma.com/",
+  "source": "https://visitakoma.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-the-listening-tree",
+  "name": "The Listening Tree",
+  "place": "Decatur, Georgia",
+  "need": "culture",
+  "also": [
+   "school",
+   "shop"
+  ],
+  "what": "Children's learning center and bookstore listed in AALBC's Black-owned bookstore directory. Sells children's books, games and puzzles, including many by and about Black people, and runs a kids' book club, school book fairs, and youth and parent entrepreneur programs.",
+  "who": "Children, parents and schools in the Atlanta area",
+  "start": "Look up the youth entrepreneur program or kids' book club on its website and contact the store to enroll.",
+  "phone": "",
+  "url": "https://listeningtreebooks.com/",
+  "source": "https://listeningtreebooks.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-books-and-brew",
+  "name": "Books & Brew",
+  "place": "Tucker, Georgia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Bookstore serving food, beer and wine, listed in AALBC's Black-owned bookstore directory. Hosts a book club, book launches, open mic poetry and game nights.",
+  "who": "Adult readers in the Tucker area",
+  "start": "Visit 4316 Lawrenceville Highway, Suite 110; it is open Wednesday through Sunday and closed Monday and Tuesday per its site.",
+  "phone": "404-583-6858",
+  "url": "https://booksandbrew.net/",
+  "source": "https://booksandbrew.net/",
+  "checked": "2026-12-01"
  }
 ]

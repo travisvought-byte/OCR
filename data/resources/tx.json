@@ -945,5 +945,72 @@
   "url": "https://www.nsbehouston.org/",
   "source": "https://www.nsbehouston.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-kindred-stories",
+  "name": "Kindred Stories",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Houston bookstore listed in AALBC's Black-owned bookstore directory that calls itself a space and community for exploring Black authors. Sells Black fiction, nonfiction and children's books and artisan goods, and hosts author talks, book clubs and community programs.",
+  "who": "Readers and families in Houston",
+  "start": "Visit 2310 Elgin Street, #2, or check its events page for the next author talk or book club.",
+  "phone": "",
+  "url": "https://kindredstorieshtx.com",
+  "source": "https://kindredstorieshtx.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-class-bookstore",
+  "name": "CLASS Bookstore",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Black-owned bookstore in Houston with an online shop, events, a members program and a newsletter, tied to its Make It Happen Foundation.",
+  "who": "Readers in Houston",
+  "start": "Visit 3803 Sampson St, Suite C, open Thursday to Sunday per the hours on its site.",
+  "phone": "",
+  "url": "https://www.classbookstore.com/",
+  "source": "https://www.classbookstore.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-the-book-readers-venue",
+  "name": "The Book Readers Venue",
+  "place": "Humble, Texas",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Black, woman- and veteran-owned independent bookstore focused on romance and romantic suspense, especially by independent and Black authors, plus children's and young adult books. Hosts author events, signings and reading challenges.",
+  "who": "Readers and families in the Humble and north Houston area",
+  "start": "Visit 802 1st St. E., Suite 200, open Friday to Sunday per its site.",
+  "phone": "346-471-4249",
+  "url": "https://www.thebookreadersvenue.com",
+  "source": "https://the-book-readers-venue.myshopify.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-the-dock-bookshop",
+  "name": "The Dock Bookshop",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Fort Worth bookstore listed in AALBC's Black-owned bookstore directory, with Black history and African American titles, children's and teen lists, book clubs and memberships. Holds in-store events including author talks, a weekly Tuesday open mic and African drumming.",
+  "who": "Readers and families in Fort Worth",
+  "start": "Check the events calendar on its website and come to an in-store event such as the Tuesday open mic.",
+  "phone": "",
+  "url": "https://www.thedockbookshop.com",
+  "source": "https://www.thedockbookshop.com",
+  "checked": "2026-12-01"
  }
 ]

@@ -812,5 +812,38 @@
   "url": "https://www.nsbecfp.org/",
   "source": "https://www.nsbecfp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-roots-bookstore",
+  "name": "Roots Bookstore",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Calls itself South Florida's Black-owned bookstore in historic Liberty City. Offers Black literature, children's and young adult books, local authors, community programs, events, memberships and an on-site cafe, and takes book donations.",
+  "who": "Readers and families in Miami",
+  "start": "Visit 6610 NW 15th Ave, open Tuesday to Saturday 8am to 6pm per its site.",
+  "phone": "",
+  "url": "https://rootsbookstore.com/",
+  "source": "https://rootsbookstore.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-a-better-life-bookstore",
+  "name": "A Better Life Bookstore",
+  "place": "Daytona Beach, Florida",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Christian bookstore listed in AALBC's Black-owned bookstore directory, with a Black authors section, children's and teen books, Bibles, devotionals and gifts, and an events page.",
+  "who": "Readers and families in the Daytona Beach area",
+  "start": "Call 386-226-1122 for hours before visiting 869 Derbyshire Road.",
+  "phone": "386-226-1122",
+  "url": "https://www.abetterlifebookstore.org",
+  "source": "https://www.abetterlifebookstore.org",
+  "checked": "2026-12-01"
  }
 ]

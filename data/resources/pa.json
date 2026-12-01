@@ -521,5 +521,21 @@
   "url": "https://www.nsbephilly.org/",
   "source": "https://www.nsbephilly.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-the-tiny-bookstore",
+  "name": "The Tiny Bookstore",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Small bookstore in Pines Plaza, Ross Township, listed in AALBC's Black-owned bookstore directory. Sells new and bargain books, kids' books, gifts and toys, and takes special orders.",
+  "who": "Readers and families in the Pittsburgh area",
+  "start": "Call or text 412-585-2651 for hours before visiting 1130 Perry Highway, Suite 106.",
+  "phone": "412-585-2651",
+  "url": "https://tinybookspgh.com",
+  "source": "https://tinybookspgh.com",
+  "checked": "2026-12-01"
  }
 ]

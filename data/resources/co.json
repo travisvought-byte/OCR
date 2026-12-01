@@ -203,5 +203,22 @@
   "url": "https://www.milehighmedicalsociety.org/",
   "source": "https://www.milehighmedicalsociety.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-shop-at-matter",
+  "name": "Shop at MATTER",
+  "place": "Denver, Colorado",
+  "need": "culture",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "Black- and woman-owned shop of the MATTER design studio, listed in AALBC's Black-owned bookstore directory. Sells books alongside stationery, prints, games and fine art, and hosts monthly author talks with book signings.",
+  "who": "Readers and design lovers in Denver",
+  "start": "Visit 2114 Market Street, open 11am to 6pm daily and until 8pm on Thursdays per its site.",
+  "phone": "",
+  "url": "https://www.shopatmatter.com/",
+  "source": "https://www.shopatmatter.com/",
+  "checked": "2026-12-01"
  }
 ]

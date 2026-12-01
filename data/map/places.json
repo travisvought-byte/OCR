@@ -645,7 +645,21 @@
 ]
 ],
 "GA|Statewide": [],
+"GA|Stonecrest, Georgia": [
+[
+33.7085,
+-84.1349,
+"Stonecrest"
+]
+],
 "GA|Toccoa, Georgia": [],
+"GA|Tucker, Georgia": [
+[
+33.8546,
+-84.2171,
+"Tucker"
+]
+],
 "GA|Waycross, Georgia": [],
 "HI|Aiea, Hawaii": [],
 "HI|Honolulu, Hawaii": [
@@ -786,6 +800,20 @@
 38.6245,
 -90.1509,
 "East Saint Louis"
+]
+],
+"IL|Homewood, Illinois": [
+[
+41.5573,
+-87.6656,
+"Homewood"
+]
+],
+"IL|Oak Park, Illinois": [
+[
+41.885,
+-87.7845,
+"Oak Park"
 ]
 ],
 "IL|Peoria, Illinois": [
@@ -1071,6 +1099,13 @@
 "North Potomac"
 ]
 ],
+"MD|Oxon Hill, Maryland": [
+[
+38.8034,
+-76.9897,
+"Oxon Hill"
+]
+],
 "MD|Oxon Hill, Prince George's County, Maryland": [
 [
 38.8034,
@@ -1205,6 +1240,13 @@
 ],
 "MI|Statewide": [],
 "MI|West Michigan, Michigan": [],
+"MI|Ypsilanti, Michigan": [
+[
+42.2411,
+-83.613,
+"Ypsilanti"
+]
+],
 "MN|Minneapolis and St. Paul, Minnesota": [
 [
 44.98,
@@ -2204,6 +2246,13 @@
 29.7633,
 -95.3633,
 "Houston"
+]
+],
+"TX|Humble, Texas": [
+[
+29.9988,
+-95.2622,
+"Humble"
 ]
 ],
 "TX|Irving, Texas": [

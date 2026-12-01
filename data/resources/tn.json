@@ -634,5 +634,38 @@
   "url": "https://bdpamemphis.org/",
   "source": "https://bdpamemphis.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-alkebu-lan-images",
+  "name": "Alkebu-Lan Images",
+  "place": "Nashville, Tennessee",
+  "need": "culture",
+  "also": [
+   "shop"
+  ],
+  "what": "Calls itself Nashville's only Black-owned bookstore. Sells books by Black authors, African art and imports, apparel and health and beauty items, fills bulk orders for schools and libraries, and lists author events.",
+  "who": "Readers, families and schools in Nashville",
+  "start": "Call 615-321-4111 for hours before visiting 2721 Jefferson Street.",
+  "phone": "615-321-4111",
+  "url": "https://alkebulanimages.com/",
+  "source": "https://alkebulanimages.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-the-bottom",
+  "name": "The Bottom",
+  "place": "Knoxville, Tennessee",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Nonprofit Black-affirming bookshop and multi-use community space with book clubs, a book subscription, children's books through LitKidz, author talks, and arts programs such as ceramics, sewing and concerts.",
+  "who": "Black residents, readers and families in Knoxville",
+  "start": "Visit 2340 E Magnolia Ave, open Tuesday to Saturday 11am to 6pm per its site.",
+  "phone": "865-444-5915",
+  "url": "https://www.thebottomknox.com/",
+  "source": "https://www.thebottomknox.com/",
+  "checked": "2026-12-01"
  }
 ]

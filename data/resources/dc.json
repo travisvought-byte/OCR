@@ -481,5 +481,39 @@
   "url": "https://nsbedc.org/",
   "source": "https://nsbedc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-loyalty-bookstores",
+  "name": "Loyalty Bookstores",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Petworth bookstore listed in AALBC's Black-owned bookstore directory. Hosts author events, several book clubs, story hours and a craft club, and keeps a preorder list of books by BIPOC authors.",
+  "who": "Readers and families in Washington, DC",
+  "start": "Visit 4203 9th St NW; it is open every day except Monday per its site.",
+  "phone": "202-726-0380",
+  "url": "https://www.loyaltybookstores.com",
+  "source": "https://www.loyaltybookstores.com",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-sankofa-video-books-cafe",
+  "name": "Sankofa Video Books & Cafe",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "Black-owned bookstore and cafe with Black history, Black arts and children's to young adult books, plus films by Haile Gerima. Holds book clubs, film screenings and live events.",
+  "who": "Readers, film lovers and families in Washington, DC",
+  "start": "Visit 2714 Georgia Ave NW; the bookstore is open 10am to 6pm and the cafe 8am to 6pm per its listed hours.",
+  "phone": "202-234-4755",
+  "url": "https://sankofa.com",
+  "source": "https://sankofa.com",
+  "checked": "2026-12-01"
  }
 ]
