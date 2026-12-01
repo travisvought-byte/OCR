@@ -1074,5 +1074,38 @@
   "url": "https://gcoesphanc.org/",
   "source": "https://gcoesphanc.org/forms/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-winston-salem-black-chamber",
+  "name": "Winston-Salem Black Chamber of Commerce",
+  "place": "Winston-Salem, North Carolina",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "A chamber for Black-owned businesses in Winston-Salem offering one-on-one growth consultations, guidance on HUB and MWBE certification, monthly meetings and networking, and training series such as Level Up on leadership, marketing and money management, plus a member directory.",
+  "who": "Black business owners and entrepreneurs in the Winston-Salem area",
+  "start": "Call the office on South Martin Luther King Jr. Drive or use the membership page to join and set up a consultation.",
+  "phone": "336-817-0557",
+  "url": "https://www.wsbcc.org/",
+  "source": "https://www.wsbcc.org/news",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-black-chamber-of-raleigh",
+  "name": "Black Chamber of Raleigh",
+  "place": "Raleigh, North Carolina",
+  "need": "business",
+  "also": [
+   "gather",
+   "fund"
+  ],
+  "what": "A Raleigh chamber backing Black-owned businesses and professionals with workshops, networking events, policy advocacy, an annual gala, a business directory and ribbon cuttings, plus a small financial coaching grant for startups.",
+  "who": "Black entrepreneurs, business owners and professionals in Raleigh",
+  "start": "Visit the website to choose a membership tier or sign up for an event on the calendar.",
+  "phone": "",
+  "url": "https://blackchamberraleigh.com/",
+  "source": "https://helix-trumpet-zhfk.squarespace.com/bcr-gala",
+  "checked": "2026-12-01"
  }
 ]

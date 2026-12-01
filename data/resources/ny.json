@@ -1183,5 +1183,22 @@
   "url": "https://www.oesegcny.org/",
   "source": "https://www.oesegcny.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-100-black-men-new-york",
+  "name": "One Hundred Black Men of New York",
+  "place": "New York, New York",
+  "need": "school",
+  "also": [
+   "fund",
+   "health"
+  ],
+  "what": "Long-running Harlem-based group offering mentoring, scholarships and education programs, health outreach, hunger relief and economic empowerment work, with a yearly gala and golf outing.",
+  "who": "Black youth, families and communities in New York City",
+  "start": "Call the office or stop by the Harlem office on Frederick Douglass Boulevard.",
+  "phone": "212-777-7070",
+  "url": "https://ohbm.org/",
+  "source": "https://ohbm.org/",
+  "checked": "2026-12-01"
  }
 ]

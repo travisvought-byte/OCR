@@ -683,5 +683,54 @@
   "url": "https://www.mwphglnj.com/",
   "source": "https://www.mwphglnj.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-naacp-montclair-branch",
+  "name": "Montclair NAACP",
+  "place": "Montclair, New Jersey",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings, standing committees, a scholarship, voting site information, housing and immigrant rights resources, and a page for filing a complaint.",
+  "who": "Black residents and allies in Montclair.",
+  "start": "Join a monthly general membership meeting or sign up for a committee through the site.",
+  "phone": "",
+  "url": "https://www.montclairnaacp.org/",
+  "source": "https://www.montclairnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-naacp-trenton-branch",
+  "name": "Trenton Branch NAACP",
+  "place": "Trenton, New Jersey",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch for Mercer County that organizes around race and justice, education, health and an inclusive economy, with a citizen guide to local government.",
+  "who": "Black residents and allies in Trenton and Mercer County.",
+  "start": "Use the Join the Movement or Membership page on the site to become a member.",
+  "phone": "",
+  "url": "https://www.trentonbranchnaacp.org/",
+  "source": "https://www.trentonbranchnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-naacp-atlantic-city-branch",
+  "name": "NAACP Atlantic City Branch",
+  "place": "Atlantic City, New Jersey",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly general meetings, voter registration and voter protection work, candidate forums, community education seminars and an annual Freedom Fund gala.",
+  "who": "Black residents and allies in Atlantic City and nearby towns.",
+  "start": "Check the events page for the next general meeting, or call the branch.",
+  "phone": "609-464-2883",
+  "url": "https://www.naacpac.org/",
+  "source": "https://www.naacpac.org/",
+  "checked": "2026-12-01"
  }
 ]

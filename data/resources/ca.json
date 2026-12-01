@@ -1731,5 +1731,88 @@
   "url": "https://rafikicoalition.org/",
   "source": "https://rafikicoalition.org/event/rafiki-kwanzaa-celebration/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-sacramento",
+  "name": "100 Black Men of Sacramento",
+  "place": "Sacramento, California",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Local chapter of 100 Black Men of America built around mentoring, with a semester mentoring program for middle and high school students and a yearly youth and parents conference.",
+  "who": "Middle and high school students and their parents in the Sacramento area",
+  "start": "Sign up through the Mentoring for Success enrollment on the chapter's site, or call the chapter.",
+  "phone": "916-287-7012",
+  "url": "https://100blackmensac.org/",
+  "source": "https://100blackmensac.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-silicon-valley",
+  "name": "100 Black Men of Silicon Valley",
+  "place": "San Jose, California",
+  "need": "school",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Santa Clara County chapter offering one-on-one mentoring, a youth leadership academy, a robotics program, financial literacy and health education, plus family events such as a summer cookout.",
+  "who": "Black youth and families in Santa Clara County",
+  "start": "Look over the programs page to enroll a young person, or use the Become a Member page to volunteer as a mentor.",
+  "phone": "888-855-1147",
+  "url": "https://100bmsv.org/",
+  "source": "https://100bmsv.org/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-inland-empire",
+  "name": "100 Black Men of the Inland Empire",
+  "place": "Riverside, California",
+  "need": "school",
+  "also": [
+   "fund",
+   "health"
+  ],
+  "what": "Mentoring group serving cities across the Inland Empire, with mentoring, scholarships, a young men's symposium and community cleanups, organized around health, education and economic goals.",
+  "who": "Black youth and families in the Inland Empire",
+  "start": "Visit the mentee and scholarship pages on the chapter's site, or check its events page for the next symposium or cleanup.",
+  "phone": "",
+  "url": "https://100bmie.org/",
+  "source": "https://100bmie.org/events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-100-black-men-los-angeles",
+  "name": "100 Black Men of Los Angeles",
+  "place": "Los Angeles, California",
+  "need": "school",
+  "also": [
+   "fund",
+   "health"
+  ],
+  "what": "Runs the Young Black Scholars academic program and a yearly college scholarship fair, plus mentoring for boys and girls, investing, entrepreneurship, tech training and health and wellness programs.",
+  "who": "Black students and youth in Los Angeles",
+  "start": "Check the events page for the Young Black Scholars kickoff and scholarship fair, or use the Get Involved link on the site.",
+  "phone": "",
+  "url": "https://100bmla.net/",
+  "source": "https://www.100bmla.net/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-fresno-metro-black-chamber",
+  "name": "Fresno Metro Black Chamber of Commerce",
+  "place": "Fresno, California",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "A Fresno chamber giving Black business owners technical help and one-on-one consultations, programs such as Betting Big, Evolv3 and the Money $enter, a resource library, and events including a women of color business symposium and an economic awareness conference.",
+  "who": "Black entrepreneurs and business owners in the Fresno area",
+  "start": "Call the Fulton Street office or book a one-on-one consultation through the website.",
+  "phone": "559-441-7929",
+  "url": "https://fmbcc.com/",
+  "source": "https://fmbcc.com/events/prospher-women-of-color-business-symposium/",
+  "checked": "2026-12-01"
  }
 ]

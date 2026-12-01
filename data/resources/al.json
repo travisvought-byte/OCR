@@ -1012,5 +1012,37 @@
   "url": "https://mwphglofal.org/",
   "source": "https://mwphglofal.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-naacp-metro-birmingham-branch",
+  "name": "Metro Birmingham Branch NAACP",
+  "place": "Birmingham, Alabama",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that meets monthly, runs working committees and helps people register to vote.",
+  "who": "Black residents and allies in the Birmingham area.",
+  "start": "Attend the monthly meeting on the third Saturday at 1:30 pm, or become a member through the site.",
+  "phone": "",
+  "url": "https://www.naacpbirmingham.org/",
+  "source": "https://www.naacpbirmingham.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-naacp-limestone-county-branch",
+  "name": "Limestone County Branch NAACP 5039",
+  "place": "Athens, Alabama",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with committees on criminal justice, economic development, education, health, legal redress, political action and veterans affairs, plus Women in the NAACP, Youth Works and a scholarship program.",
+  "who": "Black residents and allies in Limestone County.",
+  "start": "Use the Join the Movement membership page on the site, or check the events page.",
+  "phone": "",
+  "url": "https://www.limestonecountyalnaacp.org/",
+  "source": "https://limestonecountyalnaacp.squarespace.com/leadership",
+  "checked": "2026-12-01"
  }
 ]

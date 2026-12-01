@@ -526,5 +526,54 @@
   "url": "https://mwphgl-ct.org/",
   "source": "https://mwphgl-ct.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-naacp-middlesex-county-branch",
+  "name": "Middlesex County NAACP (Unit 2018-B)",
+  "place": "Middletown, Connecticut",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch serving the towns of Middlesex County, with general body meetings, committees, an annual Freedom Fund banquet and yearly reports on its work.",
+  "who": "Black residents and allies in Middletown and the other Middlesex County towns.",
+  "start": "Fill out the membership form on the Join page, or email the branch through the site for the next meeting.",
+  "phone": "",
+  "url": "https://www.middlesexctnaacp.org/",
+  "source": "https://www.middlesexctnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-naacp-windham-willimantic-branch",
+  "name": "Windham-Willimantic CT NAACP (#2016B)",
+  "place": "Willimantic, Connecticut",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with a set branch meeting schedule, committees on education, health, economic development, legal redress, environmental justice and political action, and a youth council.",
+  "who": "Black residents and allies in the Windham and Willimantic area.",
+  "start": "Check the branch meeting schedule page and sign up on the Become a Member page.",
+  "phone": "860-230-6911",
+  "url": "https://windhamctnaacp.org/",
+  "source": "https://windhamctnaacp.org/leadership/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-naacp-norwalk-branch",
+  "name": "Norwalk Branch NAACP",
+  "place": "Norwalk, Connecticut",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that hosts an annual Freedom Fund banquet, has a fair housing page and takes discrimination complaints through an online form.",
+  "who": "Black residents and allies in Norwalk.",
+  "start": "Join with the online membership form, or use the Complaint Form page to report a problem.",
+  "phone": "203-857-9940",
+  "url": "https://www.norwalkbranchnaacp.org/",
+  "source": "https://www.norwalkbranchnaacp.org/",
+  "checked": "2026-12-01"
  }
 ]

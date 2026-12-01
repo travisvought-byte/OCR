@@ -352,5 +352,21 @@
   "url": "https://www.mwphglar.com/",
   "source": "https://www.mwphglar.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-naacp-little-rock-branch",
+  "name": "Little Rock Branch NAACP 6019-B",
+  "place": "Little Rock, Arkansas",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with about two dozen committees, voter registration drives, the ACT-SO youth competition and an MLK marade.",
+  "who": "Black residents and allies in Little Rock.",
+  "start": "Join through the branch's membership page and choose a committee, or call the office.",
+  "phone": "501-376-7399",
+  "url": "https://www.lrnaacp.org/",
+  "source": "https://www.lrnaacp.org/join",
+  "checked": "2026-12-01"
  }
 ]

@@ -1208,5 +1208,183 @@
   "url": "https://mwuglflorida.org/",
   "source": "https://mwuglflorida.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-miami-dade-branch",
+  "name": "Miami-Dade Branch NAACP",
+  "place": "Opa-locka, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with standing committees and community events such as an MLK breakfast.",
+  "who": "Black residents and allies in Miami-Dade County.",
+  "start": "Become a member through the join link on the site, or call the branch.",
+  "phone": "305-209-5930",
+  "url": "https://miamidadenaacp.com/",
+  "source": "https://miamidadenaacp.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-hillsborough-county-branch",
+  "name": "Hillsborough County Branch NAACP",
+  "place": "Tampa, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with general membership meetings, the ACT-SO youth competition, a Freedom Fund event and an Empowerment Center with a business directory.",
+  "who": "Black residents and allies in Hillsborough County.",
+  "start": "Attend a general membership meeting listed on the site, or call the branch.",
+  "phone": "813-234-8683",
+  "url": "https://www.naacphillsborough.org/",
+  "source": "https://www.naacphillsborough.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-alachua-county-branch",
+  "name": "Alachua County Branch NAACP 5086-B",
+  "place": "Gainesville, Florida",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with committees on criminal justice, housing, education, health, political action, legal redress, climate justice and young adults, plus an online complaint form.",
+  "who": "Black residents and allies in Alachua County.",
+  "start": "Join or renew through the membership link on the site, or use the complaint form to report a concern.",
+  "phone": "352-363-4483",
+  "url": "https://www.naacpacb.org/",
+  "source": "https://www.naacpacb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-flagler-county-branch",
+  "name": "Flagler County Branch NAACP 5147",
+  "place": "Palm Coast, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with a youth council, a yearly membership drive and reminders to check your voter registration.",
+  "who": "Black residents and allies in Flagler County.",
+  "start": "Use the Join Now page or the printable membership form, or call the branch.",
+  "phone": "386-446-7822",
+  "url": "https://www.fcbnaacp.org/",
+  "source": "https://www.fcbnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-orange-county-branch",
+  "name": "Orange County Branch NAACP",
+  "place": "Orlando, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds general membership meetings and runs political action, housing and health committees, with a focus on voter awareness and rides to the polls.",
+  "who": "Black residents and allies in Orange County.",
+  "start": "Become a member on the membership page and attend a general membership meeting.",
+  "phone": "",
+  "url": "https://www.orangecountynaacp.org/",
+  "source": "https://www.orangecountynaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-osceola-county-branch",
+  "name": "Osceola County Branch NAACP 5121",
+  "place": "Kissimmee, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly meetings, Women in the NAACP, free weekly tutoring and committees on legal redress, education, health, political action and youth and college work.",
+  "who": "Black residents and allies in Osceola County.",
+  "start": "Attend the branch meeting on the second Tuesday, in person or on Zoom, or call the branch.",
+  "phone": "321-236-1232",
+  "url": "https://www.osceolanaacp.org/",
+  "source": "https://www.osceolanaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-st-petersburg-branch",
+  "name": "St. Petersburg Branch NAACP 5130",
+  "place": "St. Petersburg, Florida",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch for St. Petersburg and lower Pinellas County that works on voting rights, runs YouthWorks and ACT-SO for young people, hosts a Freedom Fund banquet and takes complaints through an online form.",
+  "who": "Black residents and allies in St. Petersburg and lower Pinellas County.",
+  "start": "Fill out the Become a Member form on the site, or file a complaint through the branch complaint form.",
+  "phone": "",
+  "url": "https://www.naacpstpetersburg.net/",
+  "source": "https://www.naacpstpetersburg.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-martin-county-branch",
+  "name": "Martin County Branch NAACP 5085",
+  "place": "Stuart, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with an office in Stuart where people can register to vote, and guidance on voting by mail.",
+  "who": "Black residents and allies in Martin County.",
+  "start": "Join through the Join the NAACP button on the site, or call the branch.",
+  "phone": "772-600-5784",
+  "url": "https://www.martincountynaacp.org/",
+  "source": "https://www.martincountynaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-okaloosa-county-branch",
+  "name": "Okaloosa County Branch NAACP",
+  "place": "Fort Walton Beach, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that has run a community command center with voter registration tools, vote-by-mail applications and ballot information, and holds a Freedom Fund banquet.",
+  "who": "Black residents and allies in Okaloosa County.",
+  "start": "Become a member through the membership page on the site.",
+  "phone": "",
+  "url": "https://www.naacp-okaloosa.org/",
+  "source": "https://www.naacp-okaloosa.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-naacp-tri-city-branch",
+  "name": "Tri-City Branch NAACP 5140",
+  "place": "Leesburg, Florida",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with an office on Beecher Street that holds branch meetings and elections, community services and events, and working committees.",
+  "who": "Black residents and allies in the Leesburg area.",
+  "start": "Call the branch or check the events and calendar pages for the next branch meeting.",
+  "phone": "352-269-6444",
+  "url": "https://www.tricityflnaacp.com/",
+  "source": "https://www.tricityflnaacp.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-african-american-chamber-central-florida",
+  "name": "African American Chamber of Commerce of Central Florida",
+  "place": "Orlando, Florida",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "An Orlando-based chamber serving Black businesses across six Central Florida counties, focused on advocacy, access to capital, contracting and entrepreneur training, with the Accelerate Central Florida program, a yearly business conference, awards events and a member directory.",
+  "who": "Black-owned businesses in Brevard, Lake, Orange, Osceola, Seminole and Volusia counties",
+  "start": "Call the Parramore Avenue office or see the membership levels page, then attend a new member orientation.",
+  "phone": "407-420-4870",
+  "url": "https://www.blackcommerce.org/",
+  "source": "https://www.blackcommerce.org/",
+  "checked": "2026-12-01"
  }
 ]

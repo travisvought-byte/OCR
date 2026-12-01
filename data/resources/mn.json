@@ -553,5 +553,54 @@
   "url": "https://major-taylor-minnesota.squarespace.com/",
   "source": "https://major-taylor-minnesota.squarespace.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-naacp-rochester-branch",
+  "name": "NAACP Rochester Minnesota Branch",
+  "place": "Rochester, Minnesota",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that runs an education scholarship, ACT-SO and a youth program, hosts Juneteenth and Freedom Fund events, and keeps a list of local Black-owned and minority businesses.",
+  "who": "Black residents and allies in Rochester.",
+  "start": "Sign up on the Become a Member page or the volunteer page on the site.",
+  "phone": "",
+  "url": "https://www.naacprochestermn.org/",
+  "source": "https://www.naacprochestermn.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-naacp-saint-paul-branch",
+  "name": "Saint Paul NAACP",
+  "place": "Saint Paul, Minnesota",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings (with a Zoom option), committees, youth and college memberships, voter information and a request form for help from the branch.",
+  "who": "Black residents and allies in Saint Paul.",
+  "start": "Attend a general membership meeting on the third Thursday, or join on the Become A Member page.",
+  "phone": "651-649-0520",
+  "url": "https://www.naacp-stpaul.org/",
+  "source": "https://www.naacp-stpaul.org/contact",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-naacp-minneapolis-branch",
+  "name": "Minneapolis NAACP",
+  "place": "Minneapolis, Minnesota",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with committees and community engagement events, plus a community intake form and a complaint form for people facing discrimination.",
+  "who": "Black residents and allies in Minneapolis.",
+  "start": "Use the community intake form on the contact page, or follow the Become A Member link to join.",
+  "phone": "",
+  "url": "https://naacpmpls.com/",
+  "source": "https://naacpmpls.com/contact-us/",
+  "checked": "2026-12-01"
  }
 ]

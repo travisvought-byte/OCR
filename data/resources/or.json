@@ -466,5 +466,55 @@
   "url": "https://www.mwphgloridmt.org/",
   "source": "https://www.mwphgloridmt.org/members-2",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-naacp-portland-branch-1120",
+  "name": "NAACP Portland Branch 1120",
+  "place": "Portland, Oregon",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings and working committees on housing, economic development, political action, health, education and climate justice.",
+  "who": "Black residents and allies in the Portland area.",
+  "start": "Attend a monthly general membership meeting listed on the site, or join a committee meeting.",
+  "phone": "",
+  "url": "https://www.pdxnaacp.org/",
+  "source": "https://www.pdxnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-naacp-eugene-springfield-branch",
+  "name": "NAACP Eugene-Springfield Branch #1119",
+  "place": "Eugene, Oregon",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly general meetings, committees, youth programs, voting rights work, a food pantry and community health workers, and a legal redress inquiry form.",
+  "who": "Black residents and allies in Eugene, Springfield and Lane County.",
+  "start": "Come to a monthly general membership meeting or sign up on the Become a Member page.",
+  "phone": "541-484-1119",
+  "url": "https://www.naacplanecounty.org/",
+  "source": "https://www.naacplanecounty.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-black-american-chamber-of-commerce",
+  "name": "Black American Chamber of Commerce",
+  "place": "Portland, Oregon",
+  "need": "business",
+  "also": [
+   "gather",
+   "work"
+  ],
+  "what": "A Portland-based chamber for Black-owned businesses across Oregon, with networking events, low-cost workshops on topics like bookkeeping, contracts and financial readiness, technical help, and Black Bids, a free board listing contracts, jobs and businesses.",
+  "who": "Black business owners and entrepreneurs in Oregon",
+  "start": "Visit the membership page to join, or call to set up an appointment at the downtown Portland office.",
+  "phone": "503-564-8933",
+  "url": "https://blackamericanchamber.org/",
+  "source": "https://blackamericanchamber.org/",
+  "checked": "2026-12-01"
  }
 ]

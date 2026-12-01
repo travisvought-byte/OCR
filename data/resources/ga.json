@@ -1419,5 +1419,72 @@
   "url": "https://www.giwayenmata.org",
   "source": "https://www.giwayenmata.org/event-details/kwanzaa-freshii-2-0",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-naacp-dekalb-county-branch",
+  "name": "DeKalb County Branch NAACP #5192",
+  "place": "Decatur, Georgia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with general meetings, standing committees on housing, health, education, criminal justice and political action, Women in the NAACP, youth work and an online discrimination complaint form.",
+  "who": "Black residents and allies in DeKalb County.",
+  "start": "Register for the next general meeting on the home page, join through the Join the Fight page, or file a complaint online.",
+  "phone": "404-241-8006",
+  "url": "https://naacpdekalb.org/",
+  "source": "https://naacpdekalb.org/programs/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-dekalb",
+  "name": "100 Black Men of DeKalb County",
+  "place": "Decatur, Georgia",
+  "need": "school",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Mentoring group for DeKalb County youth with a leadership academy for ages 14 to 20, scholarships and college prep, a health and fitness academy, travel abroad and financial literacy events.",
+  "who": "Young people and families in DeKalb County",
+  "start": "Check the events page for the next breakfast or holiday event, or use the Get Involved page to sign up a young person.",
+  "phone": "",
+  "url": "https://100bmod.org/",
+  "source": "https://100bmod.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-augusta",
+  "name": "100 Black Men of Augusta",
+  "place": "Augusta, Georgia",
+  "need": "school",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "Runs a Saturday Academy every 2nd and 4th Saturday from August to May with mentoring, tutoring, SAT and ACT prep, STEM workshops, fitness and money lessons, plus a cyber and STEM program and parent coaching.",
+  "who": "Students from elementary school through college, and their families, in the Augusta area",
+  "start": "Call the chapter or fill out the mentee application on its site.",
+  "phone": "706-496-7354",
+  "url": "https://100blackmenofaugusta.org/",
+  "source": "https://100blackmenofaugusta.org/programs/saturday-academy/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-gwinnett-county-black-chamber",
+  "name": "Gwinnett County Black Chamber of Commerce",
+  "place": "Lawrenceville, Georgia",
+  "need": "business",
+  "also": [
+   "gather"
+  ],
+  "what": "A Gwinnett County chamber for Black-owned businesses with free monthly meetings, educational workshops, supplier-readiness help, membership tiers with marketing perks, a buy-Black campaign and an upcoming youth entrepreneur program.",
+  "who": "Black business owners in Gwinnett County",
+  "start": "Register for the free monthly meeting held on the third Wednesday, or join through the membership page.",
+  "phone": "",
+  "url": "https://blackchambergwinnett.com/",
+  "source": "https://blackchambergwinnett.com/",
+  "checked": "2026-12-01"
  }
 ]

@@ -384,5 +384,38 @@
   "url": "https://www.mwphglnv.com/",
   "source": "https://www.mwphglnv.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-naacp-las-vegas-branch",
+  "name": "NAACP Las Vegas Branch #1111",
+  "place": "Las Vegas, Nevada",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with committees on criminal justice, housing, environmental justice, labor, health and economic development, plus voter turnout work, scholarships, ACT-SO for youth and a page for submitting complaints.",
+  "who": "Black residents and allies in the Las Vegas area.",
+  "start": "Join on the membership page, then attend a new member orientation or a general membership meeting.",
+  "phone": "702-638-1300",
+  "url": "https://www.naacplasvegas.org/",
+  "source": "https://www.naacplasvegas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-naacp-reno-sparks-branch",
+  "name": "Reno-Sparks NAACP (Branch #1112)",
+  "place": "Reno, Nevada",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds general membership meetings on the second Thursday of each month, in person in Reno or on Zoom, and hosts a Freedom Fund gala.",
+  "who": "Black residents and other people of color in the Reno-Sparks area.",
+  "start": "Sign up on the membership page, or join a second-Thursday meeting in person or by Zoom.",
+  "phone": "775-322-2992",
+  "url": "https://www.renosparksnaacp.org/",
+  "source": "https://www.renosparksnaacp.org/",
+  "checked": "2026-12-01"
  }
 ]
