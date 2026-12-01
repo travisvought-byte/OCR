@@ -1045,13 +1045,13 @@ def build_grow():
 <ul>
 <li><strong>Block parties, cookouts and markets.</strong> Bring in Black-owned vendors from the <a href="build.html#shop">Shop Black-owned</a> list and charge a small table fee that goes to a local cause.</li>
 <li><strong>Classes and workshops.</strong> Money, credit, starting a business, family history. Our <a href="roots.html">Roots</a> page has free genealogy tools to build a class around.</li>
-<li><strong>Bingo.</strong> In Ohio, bingo is a regulated activity. A group must count as a charitable organization and hold a license from the Ohio Attorney General's Charitable Law Section. Licenses are applied for each year before January 1. Start at the <a href="https://www.ohioattorneygeneral.gov/Bingo">Attorney General's bingo page</a>, and find halls and sessions near you at <a href="https://ohiobingo.org">Ohio Bingo</a>.</li>
+<li><strong>Bingo.</strong> In Ohio, bingo is a regulated activity. A group must count as a charitable organization and hold a license from the Ohio Attorney General's Charitable Law Section. Licenses are applied for each year before January 1. Start at the <a href="https://charitable.ohioago.gov/Charitable-Bingo">Attorney General's bingo page</a>, and find halls and sessions near you at <a href="https://ohiobingo.org">Ohio Bingo</a>.</li>
 <li><strong>Raise it together.</strong> Partner with a group that already holds the license, the venue or the crowd, and agree in writing who does what and where the money goes.</li>
 </ul></section>
 <section class="panel"><h2>Get help planning it</h2>
 <p>Tell us what you are planning and who you want to reach. We help with the plan, connect you with partners, and highlight your cause here for free.</p>
 <p><a class="btn" href="add.html#group">{icon("share", "")}Tell us about your plan</a> <a class="btn line" href="start-a-nonprofit.html">Start a nonprofit</a> <a class="btn line" href="build.html#fund">Find funding</a> <a class="btn line" href="flyer.html">Print a flyer</a></p></section>
-<h2>Sources</h2><ol class="sources"><li><a href="https://www.ohioattorneygeneral.gov/Bingo">Ohio Attorney General: Charitable Bingo</a></li><li><a href="https://codes.ohio.gov/ohio-revised-code/section-2915.08">Ohio Revised Code 2915.08: bingo license applications</a></li></ol>
+<h2>Sources</h2><ol class="sources"><li><a href="https://charitable.ohioago.gov/Charitable-Bingo">Ohio Attorney General: Charitable Bingo</a></li><li><a href="https://codes.ohio.gov/ohio-revised-code/section-2915.08">Ohio Revised Code 2915.08: bingo license applications</a></li></ol>
 <p class="meta">This page is general guidance, not legal or tax advice.</p>'''
     page('grow.html', 'Make it work: value propositions, partnerships and events that keep money local | Afromaps',
          'How to name who you serve, write a value proposition, price it to last, find partners, and run events and licensed bingo that keep money in Black communities.', body)
