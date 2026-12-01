@@ -743,5 +743,72 @@
   "url": "https://www.labmba.org/",
   "source": "https://www.labmba.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-nabj-los-angeles",
+  "name": "NABJ Los Angeles (NABJLA)",
+  "place": "Pasadena, California",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Los Angeles chapter of the National Association of Black Journalists. It hosts workshops, mixers, a Black Women and Men in Media series and an annual soiree, and awards yearly scholarships to college students.",
+  "who": "Working journalists, freelancers, media educators and communications professionals in the Los Angeles area.",
+  "start": "Sign up through the Join Today link on the home page, then check the events list for the next meeting or mixer.",
+  "phone": "",
+  "url": "https://nabjla.com/",
+  "source": "https://nabjla.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-nabj-sacramento",
+  "name": "NABJ Sacramento",
+  "place": "Sacramento, California",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Sacramento chapter of the National Association of Black Journalists. It runs member meetings, skills workshops, training and mentoring, speaks up for its members, and hosts events such as its Media Makers Masquerade Ball.",
+  "who": "Journalists, PR workers, content creators, media educators and students in the Greater Sacramento region.",
+  "start": "Choose a membership level on the site (professional $50, media-related $40, student $20) and join online.",
+  "phone": "",
+  "url": "https://nabjs.org/",
+  "source": "https://nabjs.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-richard-t-fields-bar-association",
+  "name": "Richard T. Fields Bar Association",
+  "place": "Riverside, California",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Inland Empire affiliate of the National Bar Association and the California Association of Black Lawyers. It runs CLE classes, judicial mixers, a yearly career workshop with mock interviews, bar study scholarships, and SOAR, which helps young people handle encounters with police.",
+  "who": "African American lawyers and law students in the Inland Empire, from West Covina to Indio.",
+  "start": "Use the Become a Member button on the site, or email rtfieldsba@gmail.com.",
+  "phone": "",
+  "url": "https://rtfbarassociation.org/",
+  "source": "https://rtfbarassociation.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-thurgood-marshall-bar-association",
+  "name": "Thurgood Marshall Bar Association (TMBA)",
+  "place": "Newport Beach, California",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Orange County bar group that connects the Black legal community. It offers MCLE programs, a bar exam scholarship, a law student ambassador program and an annual awards and installation gala.",
+  "who": "Black lawyers and law students in Orange County.",
+  "start": "Join through the Join TMBA page on the site, or attend an upcoming MCLE program or the yearly gala.",
+  "phone": "",
+  "url": "https://thurgoodmarshallbarassociation.org/",
+  "source": "https://thurgoodmarshallbarassociation.org/",
+  "checked": "2026-12-01"
  }
 ]

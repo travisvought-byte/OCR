@@ -791,5 +791,38 @@
   "url": "https://www.atlbmba.org/",
   "source": "https://www.atlbmba.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-naba-atlanta-chapter",
+  "name": "National Association of Black Accountants, Atlanta Chapter",
+  "place": "Atlanta, Georgia",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local chapter of NABA. Hosts career talks for accounting professionals and a Black Tech Gala, and keeps a chapter job board.",
+  "who": "Black accounting and finance professionals and students in metro Atlanta.",
+  "start": "Sign up on the chapter's join page, or reach the chapter through its Contact Us page.",
+  "phone": "",
+  "url": "https://community.nabainc.org/atlanta/home",
+  "source": "https://community.nabainc.org/atlanta/home",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-atlanta-association-of-black-journalists",
+  "name": "Atlanta Association of Black Journalists (AABJ)",
+  "place": "Atlanta, Georgia",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Metro Atlanta chapter of the National Association of Black Journalists and one of its oldest, marking 50 years in 2026. It supports journalists at every career stage and offers the Steen Miles journalism and communications scholarship.",
+  "who": "Black journalists and communicators in metro Atlanta, from students to veterans of the field.",
+  "start": "Read the Why Join? page on the site, then sign up through Get Involved.",
+  "phone": "",
+  "url": "https://aabj.org/",
+  "source": "https://aabj.org/",
+  "checked": "2026-12-01"
  }
 ]

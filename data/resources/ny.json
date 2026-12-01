@@ -670,5 +670,22 @@
   "url": "https://www.nyblackmba.org/",
   "source": "https://www.nyblackmba.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-new-york-association-of-black-journalists",
+  "name": "New York Association of Black Journalists (NYABJ)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [
+   "join",
+   "culture"
+  ],
+  "what": "Greater New York chapter of the National Association of Black Journalists, founded in 1976. It gives Black media workers a professional community, with member events and mixers, a podcast and support for telling stories of the African diaspora.",
+  "who": "Reporters, editors, broadcast, digital, photo and PR professionals, students and academics in the New York area.",
+  "start": "Create an account on the site and join through its Membership page, or RSVP for an upcoming mixer.",
+  "phone": "",
+  "url": "https://www.nyabj.org/",
+  "source": "https://nyabj.org/about",
+  "checked": "2026-12-01"
  }
 ]
