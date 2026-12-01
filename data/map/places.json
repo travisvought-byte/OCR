@@ -552,6 +552,13 @@
 "West Palm Beach"
 ]
 ],
+"FL|Winter Park, Florida": [
+[
+28.6,
+-81.3392,
+"Winter Park"
+]
+],
 "GA|Albany, Georgia": [
 [
 31.5785,
@@ -1060,6 +1067,13 @@
 ],
 "MA|Eastern Massachusetts": [],
 "MA|Great Barrington, Massachusetts": [],
+"MA|Medford, Massachusetts": [
+[
+42.4184,
+-71.1062,
+"Medford"
+]
+],
 "MA|Roxbury and North Dorchester, Boston, Massachusetts": [
 [
 42.2973,
@@ -2126,6 +2140,7 @@
 "Hilton Head Island"
 ]
 ],
+"SC|Hollywood, South Carolina": [],
 "SC|Lowcountry, South Carolina": [],
 "SC|North Charleston, South Carolina (serves the state)": [
 [
@@ -2285,6 +2300,7 @@
 "Austin"
 ]
 ],
+"TX|Bastrop, Texas": [],
 "TX|Beaumont, Texas": [
 [
 30.0861,

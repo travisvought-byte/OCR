@@ -626,5 +626,22 @@
   "url": "https://turningpagebookshop.com/",
   "source": "https://turningpagebookshop.com/about-us",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-aahgs-lowcountry-gullah-geechee-chapter",
+  "name": "AAHGS South Carolina Lowcountry and Gullah Geechee Chapter",
+  "place": "Hollywood, South Carolina",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "South Carolina's AAHGS chapter, a Black genealogy society chartered in 2024 to help people research African American ancestry in the Lowcountry and Gullah Geechee region. It meets monthly online with speakers.",
+  "who": "People tracing Black and Gullah Geechee family history in the South Carolina Lowcountry.",
+  "start": "Join a virtual meeting on the fourth Sunday at 6 p.m.; email SCGullahGeechee@aahgs.org for the link.",
+  "phone": "",
+  "url": "https://aahgs.org/sc-lowcountry",
+  "source": "https://aahgs.org/sc-lowcountry",
+  "checked": "2026-12-01"
  }
 ]
