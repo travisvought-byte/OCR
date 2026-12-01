@@ -420,5 +420,73 @@
   "url": "https://www.blackchamberofcommerce.org/",
   "source": "https://blackchamberofcommerce.org/mlk-parade-copy/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-bay-area-black-nurses-association",
+  "name": "Bay Area Black Nurses Association",
+  "place": "Oakland, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Oakland chapter that has worked for decades to bring Black students into nursing schools. It runs mentoring and scholarship programs and a community outreach committee.",
+  "who": "Black nurses, nursing students and East Bay residents",
+  "start": "Call the office on weekdays or use the Become a Member page on its website.",
+  "phone": "833-422-2627",
+  "url": "https://bayareablacknursesassociation.org/",
+  "source": "https://bayareablacknursesassociation.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-central-valley-black-nurses-association",
+  "name": "Central Valley Black Nurses Association",
+  "place": "Fresno, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2016, connecting Black nurses in the Fresno and Central Valley area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Fresno and Central Valley area",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/central-valley-black-nurses-association/",
+  "source": "https://nbna.org/chapters/central-valley-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-greater-inland-empire-black-nurses-association",
+  "name": "Greater Inland Empire Black Nurses Association",
+  "place": "Corona, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2020, connecting Black nurses in the Inland Empire. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Inland Empire",
+  "start": "No chapter website yet: email greaterinlandempirebna@gmail.com or use the phone on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/greater-inland-empire-black-nurses-association/",
+  "source": "https://nbna.org/chapters/greater-inland-empire-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-silicon-valley-black-nurses-association",
+  "name": "Silicon Valley Black Nurses Association",
+  "place": "Silicon Valley, California",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2025, bringing Black nurses in Silicon Valley together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Silicon Valley",
+  "start": "No chapter website yet: email SiliconValleyBNA@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/silicon-valley-national-black-nurses-association/",
+  "source": "https://nbna.org/chapters/silicon-valley-national-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

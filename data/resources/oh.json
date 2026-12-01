@@ -11923,5 +11923,39 @@
   "url": "https://www.adelphibank.com/",
   "source": "https://www.adelphibank.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-akron-black-nurses-association",
+  "name": "Akron Black Nurses Association",
+  "place": "Akron, Ohio",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "One of the oldest NBNA chapters, started in 1971, working for better health care access for people of color. Its site lists scholarship information, a community health model and regular member meetings.",
+  "who": "Black nurses and nursing students in the Akron area",
+  "start": "Use the Join Now and Contact Us pages on its chapter site, or write to PO Box 22028, Akron, OH 44302.",
+  "phone": "",
+  "url": "https://abna.nursingnetwork.com/",
+  "source": "https://abna.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-stark-county-black-nurses-association",
+  "name": "Stark County Black Nurses Association",
+  "place": "Canton, Ohio",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2021, connecting Black nurses in Stark County. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Stark County",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/stark-county-bna/",
+  "source": "https://nbna.org/chapters/stark-county-bna/",
+  "checked": "2026-12-01"
  }
 ]

@@ -276,5 +276,39 @@
   "url": "https://heartlandblackchamber.com/",
   "source": "https://heartlandblackchamber.com/contact/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-100-black-men-st-louis",
+  "name": "100 Black Men of Metropolitan St. Louis",
+  "place": "St. Louis, Missouri",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "St. Louis chapter built on mentoring, education, health and money skills, with youth events like health days, aviation day and an essay contest.",
+  "who": "Black youth and men in the St. Louis region",
+  "start": "Read the membership process page on the chapter site, or call 314-367-7778.",
+  "phone": "314-367-7778",
+  "url": "https://www.100blackmenstl.com/",
+  "source": "https://www.100blackmenstl.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-mid-missouri-black-nurses-association",
+  "name": "Mid-Missouri Black Nurses Association",
+  "place": "Jefferson City, Missouri",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2018, connecting Black nurses in mid-Missouri. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in mid-Missouri",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/mid-missouri-black-nurses-association/",
+  "source": "https://nbna.org/chapters/mid-missouri-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

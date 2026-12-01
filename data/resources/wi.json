@@ -260,5 +260,22 @@
   "url": "https://columbiasavingsandloans.com/",
   "source": "https://columbiasavingsandloans.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-milwaukee-chapter-black-nurses-association",
+  "name": "Milwaukee Chapter Black Nurses Association",
+  "place": "Milwaukee, Wisconsin",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1980, connecting Black nurses in the Milwaukee area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Milwaukee area",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/milwaukee-chapter-black-nurses-association-inc/",
+  "source": "https://nbna.org/chapters/milwaukee-chapter-black-nurses-association-inc/",
+  "checked": "2026-12-01"
  }
 ]

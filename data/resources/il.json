@@ -475,5 +475,73 @@
   "url": "https://www.gnbank.net/",
   "source": "https://www.gnbank.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-black-nurses-association-of-central-illinois",
+  "name": "Black Nurses Association of Central Illinois",
+  "place": "Bloomington, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "NBNA chapter focused on growing nurses and mentoring students. It runs a Junior Health Science Academy that introduces junior high students to health careers and speaks up for community health needs.",
+  "who": "Black nurses, nursing students and young people in central Illinois",
+  "start": "Use the membership and Contact Us pages on its chapter site, or write to PO Box 742, Bloomington, IL 61702.",
+  "phone": "",
+  "url": "https://bnacic.nursingnetwork.com/",
+  "source": "https://bnacic.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-alliance-of-black-nurses-association-of-illinois",
+  "name": "Alliance of Black Nurses Association of Illinois",
+  "place": "Chicago, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2019, connecting Black nurses in the Chicago area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Chicago area",
+  "start": "No chapter website yet: email abnurses19@yahoo.com or call the number on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/alliance-of-bna-of-illinois/",
+  "source": "https://nbna.org/chapters/alliance-of-bna-of-illinois/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-illinois-south-suburban-black-nurses-association",
+  "name": "Illinois South Suburban National Black Nurses Association",
+  "place": "Chicago South Suburbs, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2018, connecting Black nurses in Chicago's south suburbs. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Chicago's south suburbs",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/illinois-south-suburban-national-black-nurses-association/",
+  "source": "https://nbna.org/chapters/illinois-south-suburban-national-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-north-shore-black-nurses-association",
+  "name": "North Shore Black Nurses Association",
+  "place": "Waukegan, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2018, connecting Black nurses in the North Shore and Waukegan area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the North Shore and Waukegan area",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/north-shore-black-nurses-association/",
+  "source": "https://nbna.org/chapters/north-shore-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

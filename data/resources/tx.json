@@ -499,5 +499,152 @@
   "url": "https://www.unitybanktexas.com/",
   "source": "https://www.unitybanktexas.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-fort-bend-county-black-nurses-association",
+  "name": "Fort Bend County Black Nurses Association",
+  "place": "Missouri City, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2001, connecting Black nurses in Fort Bend County. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Fort Bend County",
+  "start": "No chapter website yet: email 01fbcbna@nbna.org or use the phone on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/fort-bend-county-black-nurses-association/",
+  "source": "https://nbna.org/chapters/fort-bend-county-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-galveston-county-gulf-coast-black-nurses-association",
+  "name": "Galveston County Gulf Coast Black Nurses Association",
+  "place": "Galveston, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1998, connecting Black nurses in Galveston County. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Galveston County",
+  "start": "No chapter website yet: write to PO Box 2044, Galveston, TX 77553, or use the phone and email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/galveston-county-gulf-coast-bna/",
+  "source": "https://nbna.org/chapters/galveston-county-gulf-coast-bna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-southeast-texas-black-nurses-association",
+  "name": "Southeast Texas Black Nurses Association",
+  "place": "Port Arthur, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2004, connecting Black nurses in the Port Arthur area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Port Arthur area",
+  "start": "No chapter website yet: write to PO Box 4196, Port Arthur, TX 77641, or use the phone and email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/southeast-texas-black-nurses-association/",
+  "source": "https://nbna.org/chapters/southeast-texas-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-jarvis-christian-university",
+  "name": "Jarvis Christian University",
+  "place": "Hawkins, Texas",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A private HBCU tied to the Christian Church (Disciples of Christ). It offers associate, bachelor's and master's programs, online classes and workforce training.",
+  "who": "College students and adult learners in East Texas",
+  "start": "Book a campus tour with the online tour picker, or call the university.",
+  "phone": "903-730-4890",
+  "url": "https://www.jarvis.edu/",
+  "source": "https://www.jarvis.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-paul-quinn-college",
+  "name": "Paul Quinn College",
+  "place": "Dallas, Texas",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A private HBCU and the oldest in Texas. It is the first urban work college in the nation, so students work while they study and graduate with less debt.",
+  "who": "College students in Dallas and beyond",
+  "start": "Plan a trip from the Visit Us page, or call the college.",
+  "phone": "214-376-1000",
+  "url": "https://paulquinn.edu/",
+  "source": "https://paulquinn.edu/contact-us/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-southwestern-christian-college",
+  "name": "Southwestern Christian College",
+  "place": "Terrell, Texas",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A small, private, faith-based HBCU offering associate degrees and a bachelor's in religious studies, plus online classes and campus housing.",
+  "who": "College students seeking a Christian setting",
+  "start": "Read the How to Enroll page and apply online, or call the college.",
+  "phone": "972-524-3341",
+  "url": "https://www.swcc.edu/",
+  "source": "https://www.swcc.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-st-philips-college",
+  "name": "St. Philip's College",
+  "place": "San Antonio, Texas",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public college in the Alamo Colleges District that is both an HBCU and a Hispanic-Serving Institution. It offers associate degrees, trades like automotive and plumbing, and a bachelor's in cybersecurity.",
+  "who": "Students and workers in San Antonio",
+  "start": "Follow the How to Apply steps online, or call the student hotline (toll-free 844-202-5266).",
+  "phone": "210-212-5266",
+  "url": "https://www.alamo.edu/spc/",
+  "source": "https://www.alamo.edu/spc/about-spc/contact-us/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-texas-college",
+  "name": "Texas College",
+  "place": "Tyler, Texas",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private HBCU founded in 1894 by the CME Church. It offers 12 bachelor's and two associate programs, plus band, choir, Greek life and esports.",
+  "who": "College students in East Texas",
+  "start": "Go to the Prospective Students page to apply, or call the main line.",
+  "phone": "903-593-8311",
+  "url": "https://www.texascollege.edu/",
+  "source": "https://www.texascollege.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-wiley-university",
+  "name": "Wiley University",
+  "place": "Marshall, Texas",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private United Methodist HBCU and one of the oldest west of the Mississippi. It is home to the Great Debaters forensics society.",
+  "who": "College students and families",
+  "start": "Book a campus tour from the Campus Tours page, or call the university.",
+  "phone": "903-927-3300",
+  "url": "https://www.wileyc.edu/",
+  "source": "https://www.wileyc.edu/",
+  "checked": "2026-12-01"
  }
 ]

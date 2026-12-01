@@ -499,5 +499,86 @@
   "url": "https://www.mfbonline.com/",
   "source": "https://mfbonline.com/locations",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-100-black-men-cape-fear",
+  "name": "100 Black Men of the Cape Fear Region",
+  "place": "Fayetteville, North Carolina",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Fayetteville chapter teaching mentoring, leadership and life skills to young people, with a scholarships program.",
+  "who": "Black youth in the Cape Fear region and men who want to mentor",
+  "start": "Download the membership application from the chapter site or use its contact page.",
+  "phone": "",
+  "url": "https://www.100blackmencf.com/",
+  "source": "https://www.100blackmencf.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-100-black-men-coastal-nc",
+  "name": "100 Black Men of Coastal North Carolina",
+  "place": "Wilmington, North Carolina",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Wilmington chapter mentoring in local schools, running a Saturday academy for grades 8 to 12 with SAT prep, awarding scholarships and holding a health summit.",
+  "who": "Black youth in New Hanover, Brunswick and Pender counties",
+  "start": "Use the Join link on the chapter site; it lists a $50 application fee and yearly dues.",
+  "phone": "",
+  "url": "https://100bmcoastalnc.org/",
+  "source": "https://100bmcoastalnc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-bennett-college",
+  "name": "Bennett College",
+  "place": "Greensboro, North Carolina",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private HBCU liberal arts college for women, celebrating its centennial in 2026. It is known for small classes and women's studies paths, including Africana women's studies.",
+  "who": "Women seeking a four-year degree",
+  "start": "Schedule a campus tour from the Visiting Bennett page, or call the college.",
+  "phone": "336-517-2100",
+  "url": "https://www.bennett.edu/",
+  "source": "https://www.bennett.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-elizabeth-city-state-university",
+  "name": "Elizabeth City State University",
+  "place": "Elizabeth City, North Carolina",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public HBCU founded in 1891. It is known for aviation science, pharmaceutical sciences and engineering technology.",
+  "who": "College students in northeastern North Carolina and beyond",
+  "start": "Pick a visit date with the online tour scheduler, or call the university.",
+  "phone": "252-335-3400",
+  "url": "https://www.ecsu.edu/",
+  "source": "https://www.ecsu.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-livingstone-college",
+  "name": "Livingstone College",
+  "place": "Salisbury, North Carolina",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private, Christian HBCU with 23 majors in areas such as business, STEAM and teacher education. It counts itself part of the first Black college football game, played in 1892.",
+  "who": "College students and families",
+  "start": "Go to the Admission page and start the online application, or call the main line.",
+  "phone": "704-216-6000",
+  "url": "https://www.livingstone.edu/",
+  "source": "https://www.livingstone.edu/",
+  "checked": "2026-12-01"
  }
 ]

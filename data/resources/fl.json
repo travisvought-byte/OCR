@@ -523,5 +523,73 @@
   "url": "https://unityofeatonvillefcu.com/",
   "source": "https://unityofeatonvillefcu.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-100-black-men-jacksonville",
+  "name": "100 Black Men of Jacksonville",
+  "place": "Jacksonville, Florida",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Jacksonville chapter offering scholarships, lifelong mentoring, a student coding team, a Pathways to Success program and cancer awareness for men.",
+  "who": "Black youth and men in Jacksonville",
+  "start": "Register through the membership page on the chapter site, or call 904-764-2445.",
+  "phone": "904-764-2445",
+  "url": "https://100blackmenjax.org/",
+  "source": "https://100blackmenjax.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-big-bend-black-nurses-association",
+  "name": "Big Bend Black Nurses Association",
+  "place": "Tallahassee, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "NBNA chapter for the Tallahassee area that gives nurses a place to spot community health needs and deliver health promotion and prevention work.",
+  "who": "Black nurses and nursing students in the Florida Big Bend",
+  "start": "Attend a monthly meeting (second Thursday) or use the Contact Us page on its chapter site.",
+  "phone": "",
+  "url": "https://bbbna.nursingnetwork.com/",
+  "source": "https://bbbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-greater-fort-lauderdale-broward-black-nurses",
+  "name": "Greater Fort Lauderdale Broward Chapter of the NBNA",
+  "place": "Plantation, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2015, connecting Black nurses in Broward County. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Broward County",
+  "start": "No chapter website yet: email gflbcc.nbna@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/greater-fort-lauderdale-broward-chapter-of-the-nbna/",
+  "source": "https://nbna.org/chapters/greater-fort-lauderdale-broward-chapter-of-the-nbna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-greater-gainesville-black-nurses-association",
+  "name": "Greater Gainesville Black Nurses Association",
+  "place": "Gainesville, Florida",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1997, connecting Black nurses in the Gainesville and Ocala area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Gainesville and Ocala area",
+  "start": "No chapter website yet: email ggbnainc@gmail.com or use the phone on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/greater-gainesville-bna/",
+  "source": "https://nbna.org/chapters/greater-gainesville-bna/",
+  "checked": "2026-12-01"
  }
 ]

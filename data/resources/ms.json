@@ -316,5 +316,37 @@
   "url": "https://mecuanywhere.com/",
   "source": "https://mecuanywhere.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-coahoma-community-college",
+  "name": "Coahoma Community College",
+  "place": "Clarksdale, Mississippi",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year HBCU founded in 1949. It offers transfer courses, career and technical programs, health sciences, workforce training and adult education across five Delta counties.",
+  "who": "Students and workers in the Mississippi Delta",
+  "start": "Call the recruiting office or fill out the campus visit form to schedule a tour.",
+  "phone": "662-621-4696",
+  "url": "https://www.coahomacc.edu/",
+  "source": "https://www.coahomacc.edu/admissions/campus-visit.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-mississippi-valley-state-university",
+  "name": "Mississippi Valley State University",
+  "place": "Itta Bena, Mississippi",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A public HBCU in the Mississippi Delta with undergraduate and graduate programs and Delta Devils athletics. Its website is being rebuilt, so some online services may be limited.",
+  "who": "College students and families in the Delta",
+  "start": "Book a campus tour through the apply portal, or call the main campus (in-state toll-free 1-800-GO2-MVSU).",
+  "phone": "662-254-9041",
+  "url": "https://www.mvsu.edu/",
+  "source": "https://www.mvsu.edu/",
+  "checked": "2026-12-01"
  }
 ]

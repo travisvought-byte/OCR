@@ -214,5 +214,39 @@
   "url": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/minority-and-women-business-enterprise-certification-program/Pages/default.aspx",
   "source": "https://finance.ky.gov/office-of-the-secretary/office-of-equal-employment-opportunity-contract-compliance/minority-and-women-business-enterprise-certification-program/Pages/default.aspx",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "ky-kyanna-black-nurses-association-louisville",
+  "name": "KYANNA Black Nurses Association of Louisville",
+  "place": "Louisville, Kentucky",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1987, connecting Black nurses in the Louisville area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Louisville area",
+  "start": "No chapter website yet: write to PO Box 3501, Louisville, KY 40202, or call the number on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/kyanna-black-nurses-association-of-louisville-kentucky/",
+  "source": "https://nbna.org/chapters/kyanna-black-nurses-association-of-louisville-kentucky/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ky-lexington-chapter-black-nurses-association",
+  "name": "Lexington Chapter of the National Black Nurses Association",
+  "place": "Lexington, Kentucky",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2012, connecting Black nurses in the Lexington area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Lexington area",
+  "start": "No chapter website yet: email lexingtonnbna@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/lexington-chapter-of-the-national-black-nurses-association/",
+  "source": "https://nbna.org/chapters/lexington-chapter-of-the-national-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

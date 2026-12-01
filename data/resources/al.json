@@ -564,5 +564,201 @@
   "url": "https://demopolisfcu.com/",
   "source": "https://demopolisfcu.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-birmingham-black-nurses-association",
+  "name": "Birmingham Black Nurses Association",
+  "place": "Birmingham, Alabama",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Active NBNA chapter that holds community health fairs, mentors nursing students, gives yearly nursing scholarships and runs a Mini-Nurse Academy. It also joins local service work such as a 2026 Stop the Violence walk.",
+  "who": "Black nurses, nursing students and Birmingham families",
+  "start": "Visit the Membership page on its website or email info@birminghambna.org.",
+  "phone": "",
+  "url": "https://birminghambna.org/",
+  "source": "https://birminghambna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-montgomery-black-nurses-association",
+  "name": "Montgomery Black Nurses Association",
+  "place": "Montgomery, Alabama",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2010, connecting Black nurses in the Montgomery area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Montgomery area",
+  "start": "No chapter website yet: email mtgyblacknursesassociation@gmail.com or write to PO Box 9201, Montgomery, AL 36108.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/montgomery-black-nurses-association/",
+  "source": "https://nbna.org/chapters/montgomery-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-tuskegee-east-alabama-black-nurses-association",
+  "name": "Tuskegee/East Alabama National Black Nurses Association",
+  "place": "Auburn, Alabama",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1991, connecting Black nurses in Tuskegee and east Alabama. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Tuskegee and east Alabama",
+  "start": "No chapter website yet: email tuskegeebna@gmail.com or use the phone on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/tuskegee-east-alabama-national-black-nurses-association/",
+  "source": "https://nbna.org/chapters/tuskegee-east-alabama-national-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-west-alabama-black-nurses-association",
+  "name": "West Alabama Black Nurses Association",
+  "place": "Tuscaloosa, Alabama",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2019, connecting Black nurses in the Tuscaloosa area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Tuscaloosa area",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/west-alabama-black-nurses-association/",
+  "source": "https://nbna.org/chapters/west-alabama-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-bishop-state-community-college",
+  "name": "Bishop State Community College",
+  "place": "Mobile, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year HBCU founded in 1927. It offers transfer courses, health sciences, career and technical training, GED classes and dual enrollment for high schoolers.",
+  "who": "Students and adults in the Mobile area",
+  "start": "Start the free online application on the Apply Now page, or call the admissions office.",
+  "phone": "251-405-7005",
+  "url": "https://www.bishop.edu/",
+  "source": "https://www.bishop.edu/new-students/apply-now",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-gadsden-state-community-college",
+  "name": "Gadsden State Community College",
+  "place": "Gadsden, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public community college whose Valley Street Campus carries its HBCU heritage. It offers transfer degrees, technical and health programs, adult education and dual enrollment across five campuses.",
+  "who": "Students and adults in northeast Alabama",
+  "start": "Use the Apply page online, or call the admissions office to ask about classes at the Valley Street Campus.",
+  "phone": "256-549-8210",
+  "url": "https://www.gadsdenstate.edu/",
+  "source": "https://www.gadsdenstate.edu/about-us/contact",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-trenholm-state-community-college",
+  "name": "H. Councill Trenholm State Community College",
+  "place": "Montgomery, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year HBCU in the Alabama Community College System. It is known for hands-on programs such as nursing, dental assisting, welding, HVAC, diesel and CDL truck driving.",
+  "who": "Students and job seekers in the Montgomery area",
+  "start": "Apply online, then send your transcript; walk-ins are welcome on weekdays, or call the college.",
+  "phone": "334-420-4200",
+  "url": "https://www.trenholmstate.edu/",
+  "source": "https://www.trenholmstate.edu/admissions/apply-now/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-drake-state-community-technical-college",
+  "name": "J. F. Drake State Community and Technical College",
+  "place": "Huntsville, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year technical HBCU. It offers career pathways, workforce certificates and programs such as FAME advanced manufacturing and an LPN nursing track.",
+  "who": "Students and workers in north Alabama",
+  "start": "Open the Apply Now page, or call the main line on a weekday to talk through programs and financial aid.",
+  "phone": "256-539-8161",
+  "url": "https://www.drakestate.edu/",
+  "source": "https://www.drakestate.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-lawson-state-community-college",
+  "name": "Lawson State Community College",
+  "place": "Birmingham, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year HBCU with campuses in Birmingham and Bessemer. It offers about 200 degree, certificate and skills programs, with strong health programs like nursing and radiologic technology.",
+  "who": "Students and adults in the Birmingham area",
+  "start": "Fill out the free online application, then call admissions at the Birmingham campus (Bessemer: 205-929-3418).",
+  "phone": "205-929-6309",
+  "url": "https://www.lawsonstate.edu/",
+  "source": "https://www.lawsonstate.edu/how_to_apply/default.aspx",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-oakwood-university",
+  "name": "Oakwood University",
+  "place": "Huntsville, Alabama",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private, historically Black Seventh-day Adventist university with 58 majors. It is a leading source of medical school applicants and has an honors program.",
+  "who": "Students seeking a Christian HBCU education",
+  "start": "Apply online through Future Students, file the FAFSA with school code 001033, or call undergraduate admissions.",
+  "phone": "256-726-7356",
+  "url": "https://oakwood.edu/",
+  "source": "https://oakwood.edu/future-Students",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-shelton-state-community-college",
+  "name": "Shelton State Community College",
+  "place": "Tuscaloosa, Alabama",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public community college whose C.A. Fredd Campus gives it HBCU status. It offers associate degrees, technical and health programs, apprenticeships, dual enrollment and a veterans resource center.",
+  "who": "Students and adults in west Alabama",
+  "start": "Book a campus tour from the Visit Us page, or call the Martin Campus (C.A. Fredd Campus: 205-391-2611).",
+  "phone": "205-391-2211",
+  "url": "https://www.sheltonstate.edu/",
+  "source": "https://www.sheltonstate.edu/admissions-financial-aid/visit-us/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-stillman-college",
+  "name": "Stillman College",
+  "place": "Tuscaloosa, Alabama",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private HBCU in Tuscaloosa. Its website covers admissions, academic programs, student life, events and alumni news.",
+  "who": "College students and families",
+  "start": "Go to the college website and open the admissions section to apply or request a visit.",
+  "phone": "",
+  "url": "https://stillman.edu/",
+  "source": "https://stillman.edu/",
+  "checked": "2026-12-01"
  }
 ]
