@@ -862,5 +862,21 @@
   "url": "https://southsidefoodcoop.com/",
   "source": "https://southsidefoodcoop.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-links-chicago-chapter",
+  "name": "The Links, Incorporated, Chicago Chapter",
+  "place": "Chicago, Illinois",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It runs Links2Hope, a mental health awareness effort with a resource guide, a women's health and wellness luncheon that funds local health groups, and a cotillion program for high school girls.",
+  "who": "Chicago women, families and high school girls",
+  "start": "See the chapter's programs page for the Links2Hope resource guide and the cotillion information session.",
+  "phone": "",
+  "url": "https://chicagoillinks.org/",
+  "source": "https://chicagoillinks.org/",
+  "checked": "2026-12-01"
  }
 ]

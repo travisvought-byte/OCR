@@ -355,6 +355,13 @@
 "Waterbury"
 ]
 ],
+"CT|West Hartford, Connecticut": [
+[
+41.762,
+-72.742,
+"West Hartford"
+]
+],
 "DC|Statewide": [],
 "DC|Washington, DC": [
 [
@@ -564,6 +571,13 @@
 31.5785,
 -84.1557,
 "Albany"
+]
+],
+"GA|Athens, Georgia": [
+[
+33.9609,
+-83.3779,
+"Athens"
 ]
 ],
 "GA|Atlanta and East Point, Georgia": [
@@ -1302,6 +1316,13 @@
 "Muskegon"
 ]
 ],
+"MI|Pontiac, Michigan": [
+[
+42.6389,
+-83.291,
+"Pontiac"
+]
+],
 "MI|Southfield, Michigan": [
 [
 42.4734,
@@ -1657,6 +1678,7 @@
 "Elizabeth"
 ]
 ],
+"NJ|Essex County, New Jersey": [],
 "NJ|Jersey City, New Jersey": [
 [
 40.7282,
@@ -2155,6 +2177,13 @@
 34.9249,
 -81.0251,
 "Rock Hill"
+]
+],
+"SC|Spartanburg, South Carolina": [
+[
+34.9496,
+-81.9321,
+"Spartanburg"
 ]
 ],
 "SC|St. Helena Island, South Carolina": [],

@@ -225,5 +225,21 @@
   "url": "https://www.rdtalleybooks.com/",
   "source": "https://www.rdtalleybooks.com/locations",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-links-las-vegas-chapter",
+  "name": "The Links, Incorporated, Las Vegas Chapter",
+  "place": "Las Vegas, Nevada",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It has held a free Black Family Wellness Expo and an HIV/AIDS awareness dinner, and its programs include health education fairs and scholarships.",
+  "who": "Families in Las Vegas and North Las Vegas",
+  "start": "Check the chapter's events pages for the next wellness expo.",
+  "phone": "",
+  "url": "https://thelinksinclv.org/",
+  "source": "https://thelinksinclv.org/past-events",
+  "checked": "2026-12-01"
  }
 ]

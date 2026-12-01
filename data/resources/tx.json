@@ -1095,5 +1095,52 @@
   "url": "https://bignetsa.org/",
   "source": "https://bignetsa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-links-san-antonio-chapter",
+  "name": "The Links, Incorporated, San Antonio Chapter",
+  "place": "San Antonio, Texas",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It gives scholarships to youth recognized for academics, arts, athletics or service, and runs the Dr. ME STEAM and literacy program.",
+  "who": "San Antonio high school students and youth",
+  "start": "Check the scholarships page, where the 2027 form is listed as coming soon, or ask through the contact page.",
+  "phone": "",
+  "url": "https://sanantoniolinks.org/",
+  "source": "https://sanantoniolinks.org/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-links-dallas-chapter",
+  "name": "The Links, Incorporated, Dallas Chapter",
+  "place": "Dallas, Texas",
+  "need": "school",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It gives first-time and continuing college scholarships and runs a STEAM Academy for girls of color in grades 7 to 12.",
+  "who": "Dallas County students and girls of color in grades 7-12",
+  "start": "Apply online on the scholarship page; the 2026 deadlines were February 20 and March 6.",
+  "phone": "",
+  "url": "https://dallaslinksinc.org/",
+  "source": "https://dallaslinksinc.org/scholarship-2/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-links-fort-worth-chapter",
+  "name": "The Links, Incorporated, Fort Worth Chapter",
+  "place": "Fort Worth, Texas",
+  "need": "health",
+  "also": [
+   "culture",
+   "organize"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It holds a yearly Walk for Wellness, a Living Arts Museum with Jubilee Theatre, and voter education workshops.",
+  "who": "Fort Worth families and students",
+  "start": "Check the chapter's home page for the next Walk for Wellness and other events.",
+  "phone": "",
+  "url": "https://fortworthlinksinc.org/",
+  "source": "https://fortworthlinksinc.org/",
+  "checked": "2026-12-01"
  }
 ]

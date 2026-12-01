@@ -960,5 +960,96 @@
   "url": "https://yisraelfamilyfarmshop.net/",
   "source": "https://yisraelfamilyfarmshop.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-los-angeles-chapter",
+  "name": "The Links, Incorporated, Los Angeles Chapter",
+  "place": "Los Angeles, California",
+  "need": "school",
+  "also": [
+   "culture",
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. Its programs include Dr. Me!, which introduces elementary students to the biological sciences, the Unity Through Art competition for high school students, and kidney health awareness.",
+  "who": "Los Angeles elementary and high school students",
+  "start": "See the creative competitions page for how high school students can enter.",
+  "phone": "",
+  "url": "https://lalinksinc.org/",
+  "source": "https://lalinksinc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-angel-city-chapter",
+  "name": "The Links, Incorporated, Angel City Chapter",
+  "place": "Los Angeles, California",
+  "need": "school",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It runs the Achiever Program for young men and works on youth mentoring and arts education.",
+  "who": "Young men in Los Angeles",
+  "start": "Apply for the 2027 Achiever Program through the application linked on the chapter's home page.",
+  "phone": "",
+  "url": "https://angelcitylinksinc.org/",
+  "source": "https://angelcitylinksinc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-san-diego-chapter",
+  "name": "The Links, Incorporated, San Diego Chapter",
+  "place": "San Diego, California",
+  "need": "school",
+  "also": [
+   "organize"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It runs Links 2 STEM for elementary and middle school students, the Link Achiever leadership program for African American high school senior young men, and a Link Up the Vote community event.",
+  "who": "San Diego elementary, middle and high school students",
+  "start": "Use the Links 2 STEM application page on the chapter's site to apply.",
+  "phone": "",
+  "url": "https://www.sandiegolinks.org/",
+  "source": "https://www.sandiegolinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-sacramento-chapter",
+  "name": "The Links, Incorporated, Sacramento Chapter",
+  "place": "Sacramento, California",
+  "need": "school",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. Its Black Achievers Creating Change (BACC) program mentors high school juniors and seniors with career exposure and leadership training.",
+  "who": "High school juniors and seniors in the Sacramento region",
+  "start": "Fill out the BACC interest form linked from the chapter's BACC page.",
+  "phone": "",
+  "url": "https://www.sacramentolinks.org/",
+  "source": "https://www.sacramentolinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-san-francisco-chapter",
+  "name": "The Links, Incorporated, San Francisco Chapter",
+  "place": "San Francisco, California",
+  "need": "health",
+  "also": [
+   "organize"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers kidney health screenings and education with partners such as UCSF and shares voter information guides.",
+  "who": "San Francisco residents",
+  "start": "See the Health and Human Services page on the chapter's site for kidney screening events.",
+  "phone": "",
+  "url": "https://www.sanfranciscolinks.org/",
+  "source": "https://www.sanfranciscolinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-links-san-jose-chapter",
+  "name": "The Links, Incorporated, San Jose Chapter",
+  "place": "San Jose, California",
+  "need": "school",
+  "also": [],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers the Link To Success Scholarship for high school seniors of African descent and a memorial scholarship for students who have been in foster care.",
+  "who": "Students of African descent in Santa Clara County",
+  "start": "Apply online through the scholarship page; the 2026 Link To Success deadline was April 1, 2026.",
+  "phone": "",
+  "url": "https://www.sanjoselinks.org/",
+  "source": "https://www.sanjoselinks.org/scholarship-announcement/",
+  "checked": "2026-12-01"
  }
 ]

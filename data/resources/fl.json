@@ -977,5 +977,37 @@
   "url": "https://aahgs.org/central-florida",
   "source": "https://aahgs.org/central-florida",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-links-tampa-chapter",
+  "name": "The Links, Incorporated, Tampa Chapter",
+  "place": "Tampa, Florida",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It works with local schools such as Dr. Carter Woodson School and Sheehy Elementary on youth programs, supports a USF scholarship, and holds a yearly 5K run/walk for its youth and health work.",
+  "who": "Black youth and families in the Tampa Bay area",
+  "start": "See the chapter's Services to Youth page, or register for its 5K run/walk through the events page.",
+  "phone": "",
+  "url": "https://tampalinksinc.org/",
+  "source": "https://tampalinksinc.org/services-to-youth-facet/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-links-west-palm-beach-chapter",
+  "name": "The Links, Incorporated, West Palm Beach Chapter",
+  "place": "West Palm Beach, Florida",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It offers scholarships, mentoring and STEAM experiences for youth, and holds a yearly Walk for Healthy Living and a wellness expo.",
+  "who": "Young people and families in Palm Beach County",
+  "start": "See the scholarship page on the chapter's site, or write through its contact page.",
+  "phone": "",
+  "url": "https://wpblinks.org/",
+  "source": "https://wpblinks.org/",
+  "checked": "2026-12-01"
  }
 ]

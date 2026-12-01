@@ -643,5 +643,37 @@
   "url": "https://aahgs.org/sc-lowcountry",
   "source": "https://aahgs.org/sc-lowcountry",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-links-columbia-chapter",
+  "name": "The Links, Incorporated, Columbia Chapter",
+  "place": "Columbia, South Carolina",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It runs L.I.N.K.S., an after-school program for youth, gives Links Scholars awards, and holds health events such as a walk for healthy living and a kids' zone at the Jubilee Festival.",
+  "who": "Columbia-area youth and families",
+  "start": "See the Services to Youth and Links Scholars pages on the chapter's site, or use its contact page.",
+  "phone": "",
+  "url": "https://columbiasclinks.org/",
+  "source": "https://columbiasclinks.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-links-spartanburg-chapter",
+  "name": "The Links, Incorporated, Spartanburg Chapter",
+  "place": "Spartanburg, South Carolina",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "Local chapter of The Links, Incorporated, a service organization of Black women. It holds breast cancer awareness sessions and college and STEM information events for middle and high school students, and offers a scholarship.",
+  "who": "Spartanburg-area seniors, students and families",
+  "start": "Download the scholarship application from the chapter's home page or check its events page.",
+  "phone": "",
+  "url": "https://www.spartanburgsclinks.org/",
+  "source": "https://www.spartanburgsclinks.org/",
+  "checked": "2026-12-01"
  }
 ]
