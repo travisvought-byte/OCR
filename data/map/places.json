@@ -246,6 +246,13 @@
 "La Puente"
 ]
 ],
+"CA|Lake Elsinore, California": [
+[
+33.6681,
+-117.3273,
+"Lake Elsinore"
+]
+],
 "CA|Long Beach, California": [
 [
 33.767,
@@ -258,6 +265,13 @@
 34.0522,
 -118.2437,
 "Los Angeles"
+]
+],
+"CA|Modesto, California": [
+[
+37.6391,
+-120.9969,
+"Modesto"
 ]
 ],
 "CA|Newport Beach, California": [
@@ -342,6 +356,13 @@
 36.9741,
 -122.0308,
 "Santa Cruz"
+]
+],
+"CA|Santa Maria, California": [
+[
+34.953,
+-120.4357,
+"Santa Maria"
 ]
 ],
 "CA|Santa Rosa, California": [
@@ -818,6 +839,13 @@
 "Redan"
 ]
 ],
+"GA|Riverdale, Georgia": [
+[
+33.5726,
+-84.4133,
+"Riverdale"
+]
+],
 "GA|Roswell, Georgia": [
 [
 34.0232,
@@ -963,6 +991,14 @@
 "Bloomington"
 ]
 ],
+"IL|Cairo, Illinois": [],
+"IL|Carbondale, Illinois": [
+[
+37.7273,
+-89.2168,
+"Carbondale"
+]
+],
 "IL|Chicago South Suburbs, Illinois": [
 [
 41.85,
@@ -1027,11 +1063,32 @@
 "Evanston"
 ]
 ],
+"IL|Freeport, Illinois": [
+[
+42.2967,
+-89.6212,
+"Freeport"
+]
+],
 "IL|Homewood, Illinois": [
 [
 41.5573,
 -87.6656,
 "Homewood"
+]
+],
+"IL|Kankakee, Illinois": [
+[
+41.12,
+-87.8611,
+"Kankakee"
+]
+],
+"IL|Lansing, Illinois": [
+[
+41.5648,
+-87.5389,
+"Lansing"
 ]
 ],
 "IL|Normal, Illinois": [
@@ -2914,6 +2971,21 @@
 "Chesapeake"
 ]
 ],
+"VA|Chesterfield, Virginia": [],
+"VA|Christiansburg, Virginia": [
+[
+37.1298,
+-80.4089,
+"Christiansburg"
+]
+],
+"VA|Culpeper, Virginia": [
+[
+38.4732,
+-77.9967,
+"Culpeper"
+]
+],
 "VA|Dumfries, Virginia": [],
 "VA|Fairfax, Virginia": [
 [
@@ -2937,7 +3009,16 @@
 "Hampton"
 ]
 ],
+"VA|Harrisonburg, Virginia": [
+[
+38.4496,
+-78.8689,
+"Harrisonburg"
+]
+],
 "VA|Henrico, Virginia": [],
+"VA|King George, Virginia": [],
+"VA|Lexington, Virginia": [],
 "VA|Lorton, Virginia": [
 [
 38.7043,
@@ -2952,6 +3033,7 @@
 "Lynchburg"
 ]
 ],
+"VA|Madison Heights, Virginia": [],
 "VA|Manassas, Virginia": [
 [
 38.751,
@@ -2964,6 +3046,13 @@
 38.9343,
 -77.1775,
 "McLean"
+]
+],
+"VA|Mechanicsville, Virginia": [
+[
+37.6088,
+-77.3733,
+"Mechanicsville"
 ]
 ],
 "VA|Norfolk, Virginia": [
@@ -2989,12 +3078,29 @@
 ]
 ],
 "VA|South Chesterfield, Virginia": [],
+"VA|Spotsylvania, Virginia": [],
+"VA|Stafford, Virginia": [],
 "VA|Statewide": [],
+"VA|Virginia Beach, Virginia": [
+[
+36.8529,
+-75.978,
+"Virginia Beach"
+]
+],
+"VA|Warrenton, Virginia": [],
 "VA|Williamsburg, Virginia": [
 [
 37.2707,
 -76.7075,
 "Williamsburg"
+]
+],
+"VA|Winchester, Virginia": [
+[
+39.1857,
+-78.1633,
+"Winchester"
 ]
 ],
 "VT|Brattleboro, Vermont": [],

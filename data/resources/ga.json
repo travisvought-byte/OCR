@@ -1369,5 +1369,21 @@
   "url": "https://billpickettrodeo.com/",
   "source": "https://billpickettrodeo.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-prince-hall-grand-lodge-of-georgia",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Georgia",
+  "place": "Riverdale, Georgia",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "The Prince Hall Masonic grand lodge for Georgia, overseeing more than 180 lodges in 26 districts. Its site has an active lodge list, a history of the order in Georgia, statewide meetings and a hall available to rent.",
+  "who": "Prince Hall Masons and families across Georgia.",
+  "start": "Check the active lodge list on the website or call the Grand Lodge office in Riverdale.",
+  "phone": "770-994-1569",
+  "url": "https://www.mwphglga.org/",
+  "source": "https://www.mwphglga.org/",
+  "checked": "2026-12-01"
  }
 ]

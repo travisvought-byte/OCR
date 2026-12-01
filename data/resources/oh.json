@@ -12355,5 +12355,22 @@
   "url": "https://www.nc100bwgc.org/",
   "source": "https://www.nc100bwgc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-prince-hall-grand-lodge-of-ohio",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Ohio",
+  "place": "Columbus, Ohio",
+  "need": "gather",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "The Prince Hall Masonic grand lodge for Ohio, with lodges in seven districts. Its site posts current scholarship applications, youth enrichment, veterans and voter awareness programs, a Prince Hall business directory, a newspaper and a guide to becoming a Freemason.",
+  "who": "Prince Hall Masons, students and families across Ohio.",
+  "start": "Read the Becoming a Freemason page or call the Grand Lodge office in Columbus.",
+  "phone": "614-221-6197",
+  "url": "https://phaohio.org/home",
+  "source": "https://phaohio.org/scholarship-applications",
+  "checked": "2026-12-01"
  }
 ]

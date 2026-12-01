@@ -938,5 +938,270 @@
   "url": "https://mwphglva.org/",
   "source": "https://mwphglva.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-virginia-beach-branch",
+  "name": "Virginia Beach Branch NAACP",
+  "place": "Virginia Beach, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that holds monthly general meetings and works through committees on housing, economic development, youth, health, political action and religious affairs. Its site has an online form for reporting discrimination.",
+  "who": "Virginia Beach residents",
+  "start": "Come to a general meeting on the second Monday of the month at 7 p.m.; the year's meeting dates are posted on the branch site.",
+  "phone": "",
+  "url": "https://www.vbnaacp.org/",
+  "source": "https://www.vbnaacp.org/home-4/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-hanover-county-branch",
+  "name": "Hanover County NAACP",
+  "place": "Mechanicsville, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Hanover County's NAACP branch runs committees on education, environmental and climate justice, health, economics, political action, veterans, youth and more, and hosts community events and banquets. Its site offers a discrimination complaint form.",
+  "who": "Hanover County residents",
+  "start": "Join through the branch's Join page or use the discrimination complaint form under Resources.",
+  "phone": "",
+  "url": "https://www.hcbnaacp.org/",
+  "source": "https://www.hcbnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-king-george-branch",
+  "name": "King George Branch NAACP",
+  "place": "King George, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch working on justice, health care, education, climate and economic issues in King George County, with membership and education committees and a Freedom Fund community evening.",
+  "who": "King George County residents",
+  "start": "Attend the monthly meeting on the second Monday at 6 p.m. at the L. E. Smoot Memorial Library in King George.",
+  "phone": "",
+  "url": "https://kgnaacp.com/",
+  "source": "https://www.kgnaacp.com/about-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-chesterfield-county-branch",
+  "name": "Chesterfield County Branch NAACP",
+  "place": "Chesterfield, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Chesterfield County's NAACP branch holds monthly public meetings, works through standing committees, hosts a Freedom Fund banquet, helps residents register to vote and has a discrimination complaint process.",
+  "who": "Chesterfield County residents",
+  "start": "Attend a public meeting on the third Tuesday at 6:30 p.m. at the Beulah Recreation Center in North Chesterfield, in person or online.",
+  "phone": "",
+  "url": "https://www.chesterfieldnaacp.com/",
+  "source": "https://www.chesterfieldnaacp.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-arlington-branch",
+  "name": "NAACP Arlington Branch",
+  "place": "Arlington, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Arlington's NAACP branch meets monthly and runs a scholarship program, a Freedom Fund banquet, voter registration events and a housing committee that takes up discrimination complaints. A discrimination complaint form can be downloaded from its site.",
+  "who": "Arlington County residents",
+  "start": "Come to a branch meeting, usually the third Monday of the month, or join through the Join NAACP page.",
+  "phone": "",
+  "url": "https://www.arlingtonnaacp.com/",
+  "source": "https://www.arlingtonnaacp.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-spotsylvania-county-branch",
+  "name": "Spotsylvania County Branch NAACP",
+  "place": "Spotsylvania, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Spotsylvania County's NAACP branch meets monthly, works on justice, education, economic and policy issues, and shares election information and a newsletter. Residents can send in a discrimination complaint form through its site.",
+  "who": "Spotsylvania County residents",
+  "start": "Attend the monthly meeting on the first Thursday at 7 p.m. at Mt. Zion Baptist Church.",
+  "phone": "",
+  "url": "https://naacpspotsylvania.org/",
+  "source": "https://naacpspotsylvania.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-stafford-county-branch",
+  "name": "Stafford County Branch NAACP",
+  "place": "Stafford, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Stafford County's NAACP branch has a youth council, hosts community commemorations and candidate forums, and shares voting information and a tool to look up legislators.",
+  "who": "Stafford County residents and youth",
+  "start": "Join through the branch's Join page or ask about its youth council.",
+  "phone": "",
+  "url": "https://www.staffordnaacp.org/",
+  "source": "https://www.staffordnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-winchester-area-branch",
+  "name": "Winchester Area NAACP",
+  "place": "Winchester, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "NAACP branch for Winchester, Frederick County and Clarke County that runs family reading and literacy events, health awareness posts and community fundraisers. Its site has a form for raising complaints and concerns.",
+  "who": "Residents of Winchester, Frederick County and Clarke County",
+  "start": "Become a member through the Take Action page or send a concern through the Complaints form.",
+  "phone": "",
+  "url": "https://www.naacpwinchesterarea.org/",
+  "source": "https://www.naacpwinchesterarea.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-culpeper-branch",
+  "name": "NAACP Culpeper Branch",
+  "place": "Culpeper, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "NAACP branch serving Culpeper, Madison and Rappahannock counties, with open monthly meetings, committees on education, health, veterans, political affairs and more, a Freedom Fund banquet, and scholarships for graduating seniors. Youth under 21 can get a free one-year membership.",
+  "who": "Culpeper, Madison and Rappahannock county residents",
+  "start": "Attend the monthly meeting on the third Monday at 6 p.m. at the Culpeper County Library.",
+  "phone": "",
+  "url": "https://www.naacpculpeper.org/",
+  "source": "https://www.naacpculpeper.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-fauquier-county-branch",
+  "name": "NAACP Fauquier County Branch",
+  "place": "Warrenton, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Fauquier County's NAACP branch hosts an annual Freedom Fund event, community awards and scholarships, and shares housing and voter information. Its site has an online civil rights complaint form.",
+  "who": "Fauquier County residents",
+  "start": "Become a member online or submit a complaint through the branch's Complaints page.",
+  "phone": "",
+  "url": "https://naacpfauquiercounty.org/",
+  "source": "https://naacpfauquiercounty.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-lynchburg-branch",
+  "name": "NAACP Lynchburg Branch",
+  "place": "Lynchburg, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Lynchburg's NAACP branch posts advocacy news, runs a scholarship for graduating seniors of African descent, and takes discrimination complaints on a printable form that can be mailed or dropped off at its office.",
+  "who": "Lynchburg-area residents",
+  "start": "Call the branch office (hours vary, so leave a message) or join through the Membership page.",
+  "phone": "434-386-8342",
+  "url": "https://www.naacplynchburg.org/",
+  "source": "https://www.naacplynchburg.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-montgomery-radford-floyd-branch",
+  "name": "Montgomery-Radford-Floyd NAACP Branch",
+  "place": "Christiansburg, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "NAACP branch for Montgomery County, Radford and Floyd County that holds monthly general meetings, runs committees from education and environmental justice to veterans and youth, and awards scholarships to high school seniors.",
+  "who": "Residents of Montgomery County, Radford and Floyd County",
+  "start": "Attend a general body meeting on the fourth Sunday at 3:30 p.m. at the Old Hill School in Christiansburg.",
+  "phone": "540-382-6751",
+  "url": "https://www.mrfnaacp.org/",
+  "source": "https://www.mrfnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-rockbridge-branch",
+  "name": "Rockbridge NAACP",
+  "place": "Lexington, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Rockbridge County's NAACP branch offers youth opportunity, higher education and educator grants, holds an annual Freedom Fund fundraiser, and takes discrimination complaints through an online legal redress form.",
+  "who": "Rockbridge County residents",
+  "start": "Join or renew through the branch's Join or Contribute page.",
+  "phone": "",
+  "url": "https://rockbridgenaacp.com/",
+  "source": "https://rockbridgenaacp.com/legal-redress/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-amherst-county-branch",
+  "name": "NAACP Amherst County Branch",
+  "place": "Madison Heights, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Amherst County's NAACP branch speaks out on local and voting issues, runs get-out-the-vote work, and awards a college scholarship to Amherst County High School seniors.",
+  "who": "Amherst County residents",
+  "start": "Join through the branch's Join Us page.",
+  "phone": "",
+  "url": "https://amherstvanaacp.org/home/",
+  "source": "https://amherstvanaacp.org/news/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-harrisonburg-rockingham-branch",
+  "name": "Harrisonburg-Rockingham NAACP",
+  "place": "Harrisonburg, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "NAACP branch for Harrisonburg and Rockingham County that meets monthly in person or online and works through committees, education programs and community partnerships such as food bank efforts.",
+  "who": "Harrisonburg and Rockingham County residents",
+  "start": "Attend the monthly meeting on the first Tuesday at 6 p.m. at the NENA Building, 491 Broad Street, Harrisonburg.",
+  "phone": "",
+  "url": "https://www.hrnaacp.org/",
+  "source": "https://www.hrnaacp.org/meetings.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-grand-chapter-oes-pha-virginia",
+  "name": "Grand Chapter, Order of the Eastern Star of Virginia, Prince Hall Affiliation",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "The Prince Hall Eastern Star grand chapter for Virginia, with subordinate chapters and a youth department. Its site shares history pages, a calendar, forms and a newsletter, and describes a mission of strengthening the community.",
+  "who": "Women and men of the Prince Hall Eastern Star family in Virginia.",
+  "start": "Look up a subordinate chapter on the website or send a message through its contact form.",
+  "phone": "",
+  "url": "https://gcoesvapha.org/",
+  "source": "https://gcoesvapha.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -793,5 +793,22 @@
   "url": "https://naacpkalamazoo.org/",
   "source": "https://naacpkalamazoo.org/upcoming-events/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-prince-hall-grand-lodge-of-michigan",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Michigan",
+  "place": "Detroit, Michigan",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "The Prince Hall Masonic grand lodge for Michigan, based in Detroit. Its site has a lodge locator, history of the grand lodge and of Prince Hall Freemasonry, membership guidance and news on its yearly statewide Grand Communication.",
+  "who": "Prince Hall Masons and families across Michigan.",
+  "start": "Use the lodge locator on the website or call the Grand Lodge office to ask about joining.",
+  "phone": "313-332-0775",
+  "url": "https://www.mwphglmi.org/",
+  "source": "https://www.mwphglmi.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -1630,5 +1630,73 @@
   "url": "https://www.nsdcnaacp.org/",
   "source": "https://www.nsdcnaacp.org/juneteenth",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-lake-elsinore-branch",
+  "name": "NAACP Lake Elsinore Branch 1034",
+  "place": "Lake Elsinore, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch for southwest Riverside County that meets monthly and runs committees on membership, education, voter registration and legal redress. It plans voter webinars before elections, lists scholarships and offers an online legal redress complaint form.",
+  "who": "Black residents and allies across southwest Riverside County",
+  "start": "Attend a monthly meeting on the second Saturday in Lake Elsinore, or join through the branch membership page.",
+  "phone": "951-579-8218",
+  "url": "https://www.naacpbranch1034.org/",
+  "source": "https://www.naacpbranch1034.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-modesto-stanislaus-branch",
+  "name": "NAACP Modesto/Stanislaus Branch",
+  "place": "Modesto, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly general meetings open to the public, in person in Modesto or by Zoom, and committees on criminal justice, education, health, housing, veterans and political action. It has a youth council, shares scholarship listings, hosts a community Kwanzaa celebration and takes civil rights complaints online.",
+  "who": "Black residents and allies in Stanislaus County",
+  "start": "Come to a general meeting on the third Tuesday of the month at 6:30 pm, or use the Join link on the site.",
+  "phone": "",
+  "url": "https://www.naacpmodestostanislaus.org/",
+  "source": "https://www.naacpmodestostanislaus.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-santa-maria-lompoc-branch",
+  "name": "Santa Maria-Lompoc NAACP",
+  "place": "Santa Maria, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch working on voting rights, criminal justice reform, education equity and economic justice in northern Santa Barbara County. It shares election information, offers scholarships, hosts back-to-school health fairs and Juneteenth and Black History events, and has an online complaint form.",
+  "who": "Black residents and allies in Santa Maria, Lompoc and nearby",
+  "start": "Apply for membership or sign up to volunteer on the branch website.",
+  "phone": "805-757-3529",
+  "url": "https://www.santamarialompocnaacp.org/",
+  "source": "https://www.santamarialompocnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-prince-hall-grand-lodge-of-california",
+  "name": "Most Worshipful Prince Hall Grand Lodge of California",
+  "place": "Los Angeles, California",
+  "need": "gather",
+  "also": [
+   "join",
+   "fund"
+  ],
+  "what": "The statewide governing body for Prince Hall Masonic lodges in California, with lodges that serve as hubs for fellowship, youth mentoring and charitable work. Its site links to a Prince Hall scholarship fund and explains how to become a Mason.",
+  "who": "Men interested in Prince Hall Freemasonry and their families across California.",
+  "start": "Read the Become a Mason page on the website and send a request for information.",
+  "phone": "323-754-2938",
+  "url": "https://www.mwphglcal.org/",
+  "source": "https://www.mwphglcal.org/",
+  "checked": "2026-12-01"
  }
 ]
