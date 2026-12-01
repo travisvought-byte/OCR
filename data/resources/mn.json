@@ -486,5 +486,22 @@
   "url": "https://www.modelcities.org/",
   "source": "https://www.modelcities.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-ujamaa-place",
+  "name": "Ujamaa Place",
+  "place": "Saint Paul, Minnesota",
+  "need": "aid",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A Saint Paul program for young African American men that pairs coaching and peer support with help on housing, jobs, education and staying clear of the justice system.",
+  "who": "Young African American men in Saint Paul, including those with justice involvement.",
+  "start": "Call 651-528-8006 or stop by 490 Concordia Avenue to ask about joining the program.",
+  "phone": "651-528-8006",
+  "url": "https://www.ujamaaplace.org/",
+  "source": "https://www.ujamaaplace.org/",
+  "checked": "2026-12-01"
  }
 ]

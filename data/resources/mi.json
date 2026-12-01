@@ -643,5 +643,21 @@
   "url": "https://www.abpsidetroit.com/",
   "source": "https://www.abpsidetroit.com/about-us",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-detroit-peoples-food-coop",
+  "name": "Detroit People's Food Co-op",
+  "place": "Detroit, Michigan",
+  "need": "shop",
+  "also": [
+   "own"
+  ],
+  "what": "A Black-led, community-owned grocery co-op on Woodward Avenue. Anyone can shop without joining, and the store takes SNAP, Double Up Food Bucks and WIC.",
+  "who": "Detroit shoppers and neighbors",
+  "start": "Visit the store at 8324 Woodward Ave, open daily 8 am to 8 pm, or call 313-338-3111 about becoming a member-owner.",
+  "phone": "313-338-3111",
+  "url": "https://detroitpeoplesfoodcoop.com/",
+  "source": "https://detroitpeoplesfoodcoop.com/",
+  "checked": "2026-12-01"
  }
 ]

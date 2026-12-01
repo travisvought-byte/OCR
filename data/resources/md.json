@@ -826,5 +826,53 @@
   "url": "https://bloominbaltimore.com/",
   "source": "https://bloominbaltimore.com/what-we-do-2/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-black-mental-health-alliance",
+  "name": "Black Mental Health Alliance",
+  "place": "Baltimore, Maryland",
+  "need": "health",
+  "also": [],
+  "what": "A long-running Baltimore nonprofit offering mental health education, referrals to culturally relevant therapists, community outreach and healing spaces for Black children, youth and adults.",
+  "who": "Black children, youth, adults and families in the Baltimore region",
+  "start": "Call 410-338-2642 or use the contact page to ask for a referral.",
+  "phone": "410-338-2642",
+  "url": "https://blackmentalhealth.com/",
+  "source": "https://blackmentalhealth.com/our-programs/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-plantation-park-heights-urban-farm",
+  "name": "Plantation Park Heights Urban Farm",
+  "place": "Baltimore, Maryland",
+  "need": "aid",
+  "also": [
+   "shop",
+   "gather"
+  ],
+  "what": "A Black-owned nonprofit urban farm in Park Heights that hands out free produce boxes year-round, runs a June to October farmers market that matches SNAP and WIC up to $20, and holds a monthly community resource day.",
+  "who": "Park Heights and Baltimore neighbors",
+  "start": "Come to the Community Resource Day, the 4th Wednesday of each month, 3:30 to 7:30 pm at Druid Hill Park, or call 443-267-8785.",
+  "phone": "443-267-8785",
+  "url": "https://plantationparkheights.org/",
+  "source": "https://plantationparkheights.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-life-after-release",
+  "name": "Life After Release",
+  "place": "Suitland, Maryland",
+  "need": "aid",
+  "also": [
+   "work",
+   "legal"
+  ],
+  "what": "A group led by formerly incarcerated Black women in the DC-Maryland area that runs reentry programs, workforce and digital skills training, help with expungements and a court watch.",
+  "who": "Black women, families and returning citizens in Prince George's County and the DC area.",
+  "start": "Visit the Get Involved page or email info@lifeafterrelease.org to ask about its reentry programs.",
+  "phone": "",
+  "url": "https://www.lifeafterrelease.org/",
+  "source": "https://www.lifeafterrelease.org/about",
+  "checked": "2026-12-01"
  }
 ]

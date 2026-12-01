@@ -945,5 +945,54 @@
   "url": "https://noblenic.org/",
   "source": "https://noblenic.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-healthy-food-hub",
+  "name": "Healthy Food Hub (Black Oaks Center)",
+  "place": "Chicago, Illinois",
+  "need": "shop",
+  "also": [
+   "health"
+  ],
+  "what": "A food access program of Black Oaks Center that gets Midwest-grown food to Chicagoland families through farm-to-family boxes, a store, and food-as-medicine produce bags for people with high blood pressure, including produce from farmers in Pembroke Township, a historic Black farming community.",
+  "who": "South Side and Southern Cook County families",
+  "start": "Call 773-410-3446 or use the contact page to ask about produce boxes and the food-as-medicine program.",
+  "phone": "773-410-3446",
+  "url": "https://healthyfoodhub.org/",
+  "source": "https://healthyfoodhub.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-brave-space-alliance",
+  "name": "Brave Space Alliance",
+  "place": "Chicago, Illinois",
+  "need": "aid",
+  "also": [
+   "gather",
+   "health"
+  ],
+  "what": "A Black-led, trans-led LGBTQ center on Chicago's South Side with a community pantry, free produce days, support groups, a housing initiative and free help with name and gender marker changes.",
+  "who": "Black and Brown trans and queer people on the South Side",
+  "start": "Check the events listings on its site for pantry and produce days, then visit the center at 1515 E. 52nd Place, 3rd floor.",
+  "phone": "",
+  "url": "https://www.bravespacealliance.org/",
+  "source": "https://www.bravespacealliance.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-transforming-reentry-services",
+  "name": "Transforming Reentry Services (MWIPM)",
+  "place": "Chicago, Illinois",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "A Chicago reentry group founded by Black women and formerly incarcerated people that helps people recently released get ID documents and basic needs, and offers HIV and hepatitis C screening and family support groups.",
+  "who": "People released from jail or prison in the last year, and their families, in Chicago.",
+  "start": "Call 312-328-9610 to set an appointment at one of its Chicago offices.",
+  "phone": "312-328-9610",
+  "url": "https://transformingreentry.org/",
+  "source": "https://transformingreentry.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -309,5 +309,38 @@
   "url": "https://www.okbirthequity.org/",
   "source": "https://www.okbirthequity.org/doula-services-for-expecting-families",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-tulsa-black-mental-health-alliance",
+  "name": "Tulsa Black Mental Health Alliance",
+  "place": "Tulsa, Oklahoma",
+  "need": "health",
+  "also": [
+   "join"
+  ],
+  "what": "A coalition working to cut stigma and widen access to mental health support in Black communities. Its site has a provider directory and ways to get involved.",
+  "who": "Black residents of Tulsa and across Oklahoma",
+  "start": "Use the Find a Provider directory on its website, or sign up through its join page.",
+  "phone": "",
+  "url": "https://tulsablackmha.org/",
+  "source": "https://tulsablackmha.org/about/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-black-queer-tulsa",
+  "name": "Black Queer Tulsa",
+  "place": "Tulsa, Oklahoma",
+  "need": "aid",
+  "also": [
+   "gather",
+   "housing"
+  ],
+  "what": "A Tulsa nonprofit for Black LGBTQIA+ people. Its Drop-In House connects young people facing housing insecurity with case management and basic necessities, and it also holds wellness workshops and community gatherings such as a monthly brunch.",
+  "who": "Black LGBTQIA+ people in Tulsa, including young people without stable housing",
+  "start": "Check the Resources page on its site for Drop-In House details, or email info@blackqueertulsa.org.",
+  "phone": "",
+  "url": "https://www.blackqueertulsa.org/",
+  "source": "https://www.blackqueertulsa.org/",
+  "checked": "2026-12-01"
  }
 ]

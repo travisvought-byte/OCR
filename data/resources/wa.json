@@ -464,5 +464,54 @@
   "url": "https://therapyfundfoundation.org/",
   "source": "https://therapyfundfoundation.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-african-americans-reach-and-teach-health-ministry",
+  "name": "African Americans Reach and Teach Health Ministry (AARTH)",
+  "place": "Seattle, Washington",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A faith-rooted nonprofit giving free health education to people of African descent in King County, with chronic disease workshops, caregiver support, brain health and HIV awareness. Its mission names mental health among the issues it takes on.",
+  "who": "African American elders, family caregivers and Black LGBTQ+ seniors in King County",
+  "start": "Call 206-850-2070 or check the events page for workshops and the yearly health fair.",
+  "phone": "206-850-2070",
+  "url": "https://aarth.org/",
+  "source": "https://aarth.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-carl-maxey-center",
+  "name": "Carl Maxey Center",
+  "place": "Spokane, Washington",
+  "need": "aid",
+  "also": [
+   "gather",
+   "legal"
+  ],
+  "what": "A Black-led community and cultural center in Spokane's East Central neighborhood. Its programs include housing assistance, a resource navigator, legal clinics through its justice center, small business support and regular community events.",
+  "who": "Spokane's Black community",
+  "start": "Stop by 3114 E. 5th Ave. (Tuesday to Thursday, 10 a.m. to 4 p.m.) or call the center.",
+  "phone": "509-557-0179",
+  "url": "https://carlmaxeycenter.org/",
+  "source": "https://carlmaxeycenter.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-black-prisoners-caucus-community-group",
+  "name": "Black Prisoners' Caucus Community Group",
+  "place": "Seattle, Washington",
+  "need": "aid",
+  "also": [
+   "work"
+  ],
+  "what": "A group of formerly incarcerated men and women that supports Black people inside Washington prisons and after release, with reentry planning, family programs, the TEACH education program and a job-navigation pilot run with the Seattle Housing Authority.",
+  "who": "Black people in Washington prisons, people coming home, and their families.",
+  "start": "Call 253-283-6743 or use the site to volunteer or join a community meeting.",
+  "phone": "253-283-6743",
+  "url": "https://www.bpccg.org/",
+  "source": "https://www.bpccg.org/",
+  "checked": "2026-12-01"
  }
 ]

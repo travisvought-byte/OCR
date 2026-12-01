@@ -632,5 +632,38 @@
   "url": "https://oshunfamilycenter.org/",
   "source": "https://oshunfamilycenter.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-black-men-heal",
+  "name": "Black Men Heal",
+  "place": "Ardmore, Pennsylvania",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "A nonprofit, started in Philadelphia, that matches Black men and other men of color with therapists of color for a short set of no-cost video therapy sessions, and also runs weekly groups and community programs. Free slots are limited and there may be a wait.",
+  "who": "Black men and men of color in Pennsylvania and several other states",
+  "start": "Apply for therapy through the application linked on its About page, or email info@blackmenheal.org.",
+  "phone": "",
+  "url": "https://blackmenheal.org/",
+  "source": "https://blackmenheal.org/all-about-us/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-sisters-pgh",
+  "name": "SisTers PGH",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "aid",
+  "also": [
+   "housing",
+   "gather"
+  ],
+  "what": "A Black and trans-led nonprofit with a drop-in space offering food, clothing, laundry and showers. It also reviews requests for rent and utility help as funds allow and runs affordable and transitional housing.",
+  "who": "Black trans people and trans people of color in the Pittsburgh area",
+  "start": "Send the General Service Request or Rent and Utility Request form on its site, or call.",
+  "phone": "412-297-0548",
+  "url": "https://www.sisterspgh.org/",
+  "source": "https://www.sisterspgh.org/",
+  "checked": "2026-12-01"
  }
 ]

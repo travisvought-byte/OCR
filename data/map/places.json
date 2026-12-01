@@ -701,6 +701,7 @@
 "GA|Fort Valley, Georgia": [],
 "GA|Georgia and the Southeast": [],
 "GA|Hampton, Georgia": [],
+"GA|Hapeville, Georgia": [],
 "GA|LaGrange, Georgia": [
 [
 33.0393,
@@ -2131,6 +2132,7 @@
 ]
 ],
 "OR|Statewide": [],
+"PA|Ardmore, Pennsylvania": [],
 "PA|Cheyney, Pennsylvania": [],
 "PA|Erie, Pennsylvania": [
 [
@@ -2782,6 +2784,13 @@
 47.6062,
 -122.3321,
 "Seattle"
+]
+],
+"WA|Spokane, Washington": [
+[
+47.6597,
+-117.4291,
+"Spokane"
 ]
 ],
 "WA|Statewide": [],

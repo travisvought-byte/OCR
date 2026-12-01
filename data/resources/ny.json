@@ -970,5 +970,38 @@
   "url": "https://www.soberblackgirlsclub.org/",
   "source": "https://www.soberblackgirlsclub.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-central-brooklyn-food-coop",
+  "name": "Central Brooklyn Food Co-op",
+  "place": "Brooklyn, New York",
+  "need": "shop",
+  "also": [
+   "own"
+  ],
+  "what": "A Black-led, member-owned grocery co-op being built for Ocean Hill and Bed-Stuy, with its store planned at Fulton Street and Saratoga Avenue. The store is not open yet; neighbors can buy in now as member-owners, with installment or deferred payment plans.",
+  "who": "Black and low-to-moderate-income households in Central Brooklyn",
+  "start": "Read the join page and sign up as a member-owner, or call 718-218-4517 with questions.",
+  "phone": "718-218-4517",
+  "url": "https://cbfood.coop/",
+  "source": "https://cbfood.coop/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-equality-for-flatbush",
+  "name": "Equality for Flatbush",
+  "place": "Brooklyn, New York",
+  "need": "housing",
+  "also": [
+   "organize",
+   "aid"
+  ],
+  "what": "A grassroots Black Lives Matter group, made up largely of Black Caribbean women migrants, that helps Brooklyn tenants facing harassment or displacement, responds to police violence, and raises emergency relocation money for families in crisis.",
+  "who": "Brooklyn tenants, homeowners and families facing displacement or police harm",
+  "start": "Call its English line, or the Spanish or Kreyol lines listed on its home page, or email B4G@equalityforflatbush.org.",
+  "phone": "646-820-6039",
+  "url": "https://www.equalityforflatbush.org/",
+  "source": "https://www.equalityforflatbush.org/",
+  "checked": "2026-12-01"
  }
 ]
