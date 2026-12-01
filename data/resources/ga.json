@@ -1141,5 +1141,54 @@
   "url": "https://atlantachapter5.wildapricot.org/",
   "source": "https://atlantachapter5.wildapricot.org/Programs",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-metro-atlanta-association-of-black-psychologists",
+  "name": "Metro-Atlanta Association of Black Psychologists (MAABPsi)",
+  "place": "Atlanta, Georgia",
+  "need": "health",
+  "also": [
+   "join"
+  ],
+  "what": "Atlanta chapter of the Association of Black Psychologists, founded in 1976. It runs the Baobab Tree mentorship program, community gatherings, healing and wellness spaces, student outreach and a mental health resources page.",
+  "who": "Black psychologists, counselors, students and community members in metro Atlanta",
+  "start": "Attend a chapter meeting or community gathering listed on the Events page, or join through the membership page.",
+  "phone": "",
+  "url": "https://maabpsi.org/",
+  "source": "https://maabpsi.org/programs",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-noble-georgia-chapter",
+  "name": "Georgia Chapter of NOBLE",
+  "place": "Atlanta, Georgia",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Atlanta-based chapter of the National Organization of Black Law Enforcement Executives. It offers scholarships, child ID kits, and a college student chapter at CAU.",
+  "who": "Students and families in Georgia.",
+  "start": "Open the scholarships page on the chapter's site to see the current scholarship.",
+  "phone": "",
+  "url": "https://www.ganoble.org/",
+  "source": "https://www.ganoble.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-bcdi-atlanta",
+  "name": "Black Child Development Institute - Atlanta",
+  "place": "Atlanta, Georgia",
+  "need": "school",
+  "also": [
+   "join",
+   "gather"
+  ],
+  "what": "Georgia affiliate of the National Black Child Development Institute working on early care and education, literacy, family engagement and policy. It runs family literacy series, a parent empowerment program, community cafes and a yearly early childhood leadership summit.",
+  "who": "Black children from birth to age 8, their families, and early educators in Georgia",
+  "start": "Register through the events page for a free Imagining Bright Futures family literacy session or the next open quarterly Village meeting.",
+  "phone": "",
+  "url": "https://www.bcdiatlanta.org/",
+  "source": "https://www.bcdiatlanta.org/events",
+  "checked": "2026-12-01"
  }
 ]

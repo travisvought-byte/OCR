@@ -599,5 +599,21 @@
   "url": "https://www.wrebadc.com/",
   "source": "https://www.wrebadc.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-noble-washington-metro-chapter",
+  "name": "NOBLE Washington Metro Chapter",
+  "place": "Washington, District of Columbia",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "D.C.-area chapter of the National Organization of Black Law Enforcement Executives. It runs The Law & Your Community, a hands-on training for ages 13 to 18 on civics, the law and police encounters, and lists awards and scholarships.",
+  "who": "Teens 13 to 18 and students in the D.C. metro area.",
+  "start": "Read the Law & Your Community page and use the chapter's contact page to ask about a session for your teen or group.",
+  "phone": "",
+  "url": "https://www.noblewmc.org/",
+  "source": "https://www.noblewmc.org/the-law-your-community/",
+  "checked": "2026-12-01"
  }
 ]

@@ -190,6 +190,13 @@
 "Corona"
 ]
 ],
+"CA|Danville, California": [
+[
+37.8216,
+-122.0,
+"Danville"
+]
+],
 "CA|Duarte, California": [
 [
 34.1394,
@@ -293,6 +300,13 @@
 37.7749,
 -122.4194,
 "San Francisco"
+]
+],
+"CA|San Gabriel Valley, California": [
+[
+34.0961,
+-118.1058,
+"San Gabriel"
 ]
 ],
 "CA|San Jose, California": [
@@ -1748,6 +1762,13 @@
 "East Brunswick"
 ]
 ],
+"NJ|East Orange, New Jersey": [
+[
+40.7673,
+-74.2049,
+"East Orange"
+]
+],
 "NJ|Elizabeth, New Jersey": [
 [
 40.664,
@@ -1775,6 +1796,13 @@
 ],
 "NJ|Newtonville, New Jersey": [],
 "NJ|Northern New Jersey": [],
+"NJ|Piscataway, New Jersey": [
+[
+40.4993,
+-74.399,
+"Piscataway"
+]
+],
 "NJ|Red Bank, New Jersey": [],
 "NJ|Sewell, New Jersey": [
 [
@@ -2709,6 +2737,13 @@
 ]
 ],
 "VT|Statewide": [],
+"WA|Mukilteo, Washington": [
+[
+47.9445,
+-122.3046,
+"Mukilteo"
+]
+],
 "WA|Richland, Washington": [
 [
 46.2857,

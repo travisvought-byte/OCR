@@ -12174,5 +12174,55 @@
   "url": "https://www.oabse.org/",
   "source": "https://www.oabse.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-cincinnati-association-of-black-psychologists",
+  "name": "Cincinnati Association of Black Psychologists",
+  "place": "Cincinnati, Ohio",
+  "need": "health",
+  "also": [
+   "join"
+  ],
+  "what": "Cincinnati chapter of the Association of Black Psychologists. It meets on the third Sunday of each month, offers mentorship, student welcomes and cultural celebrations, and keeps a local clinician directory.",
+  "who": "Black psychologists, psychology students and people looking for a local clinician",
+  "start": "Use the Local Clinician Directory on the chapter's site to find a provider; psychologists and students can create an account to join.",
+  "phone": "",
+  "url": "https://cincinnatiabpsi.com/",
+  "source": "https://cincinnatiabpsi.com/about",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-noble-greater-cleveland-chapter",
+  "name": "NOBLE Greater Cleveland Chapter",
+  "place": "Cleveland, Ohio",
+  "need": "lead",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Northeast Ohio chapter of the National Organization of Black Law Enforcement Executives. Its Conversations for Change program brings youth, civic leaders and police together to talk, and it lists mentorship and a scholarship.",
+  "who": "Young people and communities in Greater Cleveland.",
+  "start": "Join the chapter's mailing list (email on its site) to hear about Conversations for Change events and the scholarship.",
+  "phone": "",
+  "url": "https://noblecle.org/",
+  "source": "https://noblecle.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-bcdi-ohio",
+  "name": "Black Child Development Institute - Ohio",
+  "place": "Cleveland, Ohio",
+  "need": "school",
+  "also": [
+   "aid",
+   "join"
+  ],
+  "what": "Ohio affiliate of the National Black Child Development Institute. Its Northeast Ohio Early Childhood Education Hub offers child and family behavioral health support, a parent liaison who connects families to resources, and training for early educators.",
+  "who": "Families with children ages 2 to 5 in Cuyahoga County, and early childhood educators",
+  "start": "Fill in the referral form on the ECE Hub page; parents, educators and agencies can all refer a child.",
+  "phone": "",
+  "url": "https://www.bcdiohio.org/",
+  "source": "https://www.bcdiohio.org/ecehub",
+  "checked": "2026-12-01"
  }
 ]

@@ -627,5 +627,21 @@
   "url": "https://detroitalphas.org/",
   "source": "https://detroitalphas.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-metro-detroit-association-of-black-psychologists",
+  "name": "Metro Detroit Association of Black Psychologists",
+  "place": "Detroit, Michigan",
+  "need": "health",
+  "also": [
+   "join"
+  ],
+  "what": "Metro Detroit chapter of the Association of Black Psychologists. It holds monthly networking and consultation meetings, a yearly symposium (Phoenix Rising, held October 2025 at University of Detroit Mercy), and helps community members find Black mental health providers.",
+  "who": "Black psychologists, students and mental health workers, and people seeking a Black provider",
+  "start": "Contact the chapter through its site for help finding a Black mental health provider, or check the Events page for the next symposium.",
+  "phone": "",
+  "url": "https://www.abpsidetroit.com/",
+  "source": "https://www.abpsidetroit.com/about-us",
+  "checked": "2026-12-01"
  }
 ]

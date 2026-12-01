@@ -299,5 +299,21 @@
   "url": "https://tovacommunityhealth.org/",
   "source": "https://tovacommunityhealth.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "de-noble-delaware-chapter",
+  "name": "Delaware Chapter of NOBLE",
+  "place": "Wilmington, Delaware",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Delaware chapter of the National Organization of Black Law Enforcement Executives. Its site features The Law & Your Community, NOBLE's hands-on training for teens 13 to 18, and lists 2025 community fundraisers.",
+  "who": "Delaware teens, families and community members.",
+  "start": "Read the chapter's Law & Your Community page and reach out through the site to ask about the next teen session.",
+  "phone": "",
+  "url": "https://de-noble.org/",
+  "source": "https://de-noble.org/recent-events/",
+  "checked": "2026-12-01"
  }
 ]

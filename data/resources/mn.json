@@ -437,5 +437,54 @@
   "url": "https://www.sicklecellmn.org/",
   "source": "https://www.sicklecellmn.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-minnesota-association-of-black-social-workers",
+  "name": "Minnesota Association of Black Social Workers (MNABSW)",
+  "place": "Minneapolis, Minnesota",
+  "need": "join",
+  "also": [
+   "work"
+  ],
+  "what": "The Minnesota chapter of the National Association of Black Social Workers. It holds monthly meetings, networking gatherings and a yearly conference for Black social workers and allies.",
+  "who": "Black social workers, students and community members in Minnesota",
+  "start": "Check the events page for the next networking gathering or conference, or fill out the membership application on the site.",
+  "phone": "",
+  "url": "https://sites.google.com/view/blkswmn/home",
+  "source": "https://sites.google.com/view/blkswmn/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-rondo-inheritance-fund",
+  "name": "Rondo Inheritance Fund (City of Saint Paul)",
+  "place": "Saint Paul, Minnesota",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A City of Saint Paul down payment program for descendants of families whose property in Rondo, once the heart of the city's African American community, was taken for I-94 or urban renewal. Help comes as a 0% deferred loan that is partly forgiven each year, with extra money for buying in historic Rondo.",
+  "who": "Income-eligible direct descendants of Rondo property owners buying a home in Saint Paul",
+  "start": "Get a lender preapproval, then fill out the interest form on the program page or call the down payment assistance line.",
+  "phone": "651-266-6585",
+  "url": "https://www.stpaul.gov/departments/planning-and-economic-development/housing/inheritance-fund",
+  "source": "https://www.stpaul.gov/node/138116/rondo-inheritance-fund-downpayment-assistance-program",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-model-cities",
+  "name": "Model Cities of Saint Paul",
+  "place": "Saint Paul, Minnesota",
+  "need": "housing",
+  "also": [
+   "own",
+   "aid"
+  ],
+  "what": "A Saint Paul community development nonprofit founded in 1967 that works for the economic stability of Black Minnesotans. It runs affordable and supportive housing, a shelter, pre-purchase counseling and homebuyer education.",
+  "who": "Black residents of Saint Paul and their families",
+  "start": "Call the University Avenue office to ask about housing openings or pre-purchase counseling.",
+  "phone": "651-632-8350",
+  "url": "https://www.modelcities.org/",
+  "source": "https://www.modelcities.org/",
+  "checked": "2026-12-01"
  }
 ]

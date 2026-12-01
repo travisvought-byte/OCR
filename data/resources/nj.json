@@ -500,5 +500,38 @@
   "url": "https://www.brickcityalphas.org/",
   "source": "https://brickcityalphas.org/alpha-academy",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-northern-new-jersey-association-of-black-social-workers",
+  "name": "Northern New Jersey Association of Black Social Workers",
+  "place": "East Orange, New Jersey",
+  "need": "join",
+  "also": [
+   "organize",
+   "school"
+  ],
+  "what": "A local chapter of the National Association of Black Social Workers. It runs a student chapter, raises scholarship money through a yearly gala, and takes part in community advocacy such as a 2026 Black Agenda rally.",
+  "who": "People of African ancestry who care about Black family and community welfare, including social work students",
+  "start": "Call the chapter office or look at the events page for the next gathering, then use the membership page to join.",
+  "phone": "908-317-7795",
+  "url": "https://sites.google.com/view/newjerseyassociationofblacksoc/home",
+  "source": "https://sites.google.com/view/newjerseyassociationofblacksoc/activities/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-noble-new-jersey-chapter",
+  "name": "NOBLE New Jersey Chapter",
+  "place": "Piscataway, New Jersey",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "New Jersey chapter of the National Organization of Black Law Enforcement Executives. It awards a yearly scholarship to graduating New Jersey high school seniors and runs a holiday toy drive.",
+  "who": "New Jersey high school seniors and families.",
+  "start": "Watch the chapter's scholarship page each spring; the 2026 application ran from March 1 to May 31.",
+  "phone": "",
+  "url": "https://noblenj.org/",
+  "source": "https://noblenj.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -921,5 +921,22 @@
   "url": "https://www.nycnabmw.org/",
   "source": "https://www.nycnabmw.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-new-york-association-of-black-psychologists",
+  "name": "New York Association of Black Psychologists (NYABPsi)",
+  "place": "New York, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "aid"
+  ],
+  "what": "New York chapter of the Association of Black Psychologists. It hosts free public events on Black mental health and culture, such as a 2024 Kwanzaa gathering, and keeps a referral list of Black psychologists, a student circle and a scholarship program.",
+  "who": "Black New Yorkers seeking care, plus psychologists and psychology students",
+  "start": "Use the chapter's Black Psychologists Referral List to find a provider, or check the Events page for the next free community event.",
+  "phone": "",
+  "url": "https://nyabpsi.org/",
+  "source": "https://nyabpsi.org/events/",
+  "checked": "2026-12-01"
  }
 ]

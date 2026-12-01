@@ -1182,5 +1182,36 @@
   "url": "https://cbmla.org/home/",
   "source": "https://cbmla.org/home/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-noble-sf-bay-area-chapter",
+  "name": "NOBLE San Francisco Bay Area Chapter",
+  "place": "Danville, California",
+  "need": "school",
+  "also": [
+   "lead",
+   "join"
+  ],
+  "what": "Bay Area chapter of the National Organization of Black Law Enforcement Executives. It gives yearly scholarships to students headed into criminal justice or law enforcement, holds a Youth Day and youth essay contest, and hosts community events.",
+  "who": "Bay Area high school seniors and college students.",
+  "start": "Apply for the chapter's yearly scholarship through its site; the 2026 deadline was April 11.",
+  "phone": "510-823-0801",
+  "url": "https://www.sfbayareanoble.org/",
+  "source": "https://www.sfbayareanoble.org/2026-scholarships/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-noble-san-gabriel-valley-chapter",
+  "name": "NOBLE San Gabriel Valley Chapter",
+  "place": "San Gabriel Valley, California",
+  "need": "school",
+  "also": [],
+  "what": "San Gabriel Valley chapter of the National Organization of Black Law Enforcement Executives. It has given about $50,000 in academic scholarships to local high school students over 12 years and holds a yearly scholarship breakfast.",
+  "who": "High school students in the San Gabriel Valley.",
+  "start": "Open the annual scholarships page on the chapter's site for the current application and deadline.",
+  "phone": "",
+  "url": "https://www.noblesgv.com/",
+  "source": "https://www.noblesgv.com/",
+  "checked": "2026-12-01"
  }
 ]

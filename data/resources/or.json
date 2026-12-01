@@ -289,5 +289,53 @@
   "url": "https://www.zphibpdx.com/",
   "source": "https://www.zphibpdx.com/programs--events.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-noble-northwest-chapter",
+  "name": "NOBLE Northwest Chapter",
+  "place": "Portland, Oregon",
+  "need": "lead",
+  "also": [
+   "join"
+  ],
+  "what": "Oregon chapter of the National Organization of Black Law Enforcement Executives. Members do school outreach, mentoring and youth town halls, and the chapter hosts open meetings and community gatherings.",
+  "who": "Young people, families and community groups in Oregon and the Pacific Northwest.",
+  "start": "Check the events page for the next general meeting, or use the contact page to ask the chapter about a school visit or youth town hall.",
+  "phone": "",
+  "url": "https://www.nobleportland.org/",
+  "source": "https://www.nobleportland.org/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-african-american-alliance-for-homeownership",
+  "name": "African American Alliance for Homeownership (AAAH)",
+  "place": "Portland, Oregon",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A HUD-approved housing counseling agency founded in 1997 to raise homeownership for African Americans. It offers homebuyer classes, one-on-one counseling, foreclosure prevention counseling and home energy upgrade programs.",
+  "who": "African American and other underserved households in the Portland area",
+  "start": "Call the office or sign up for a homebuyer class on the website.",
+  "phone": "503-595-3517",
+  "url": "https://www.aaah.org/",
+  "source": "https://www.aaah.org/aboutus",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "or-taking-ownership-pdx",
+  "name": "Taking Ownership PDX",
+  "place": "Portland, Oregon",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "Fixes up and preserves Black-owned homes in the Portland area, with urgent repairs, energy upgrades and volunteer projects so homeowners can stay and age in place.",
+  "who": "Black homeowners in the Portland metro area",
+  "start": "Use the homeowner help page on the website to start onboarding, or call the office weekdays 9 to 5.",
+  "phone": "503-807-2665",
+  "url": "https://takingownershippdx.org/",
+  "source": "https://takingownershippdx.org",
+  "checked": "2026-12-01"
  }
 ]
