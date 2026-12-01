@@ -454,5 +454,39 @@
   "url": "https://www.sepabna.org/",
   "source": "https://www.sepabna.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-barristers-association-of-philadelphia",
+  "name": "The Barristers' Association of Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Philadelphia's bar association for Black attorneys and an NBA affiliate. It offers CLE and seminars, cultural events, a scholarship, and a Find an Attorney directory.",
+  "who": "Black lawyers, judges and law students in Philadelphia, and residents looking for a lawyer",
+  "start": "Call 267-225-1989 or join on its membership page.",
+  "phone": "267-225-1989",
+  "url": "https://phillybarristers.com/",
+  "source": "https://phillybarristers.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-nbmbaa-philadelphia-chapter",
+  "name": "National Black MBA Association Philadelphia Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Runs Leaders of Tomorrow mentoring for high school students, graduate and undergraduate scholarships, and a yearly professional development seminar with a networking mixer.",
+  "who": "Black business professionals and students in the Philadelphia area.",
+  "start": "Use the join-now page on the chapter site, then check its upcoming events.",
+  "phone": "",
+  "url": "https://www.nbmbaa-philly.org/",
+  "source": "https://www.nbmbaa-philly.org/upcoming-events.html",
+  "checked": "2026-12-01"
  }
 ]

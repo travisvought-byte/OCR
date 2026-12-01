@@ -614,5 +614,39 @@
   "url": "https://www.ncbw-qcmc.org/",
   "source": "https://www.ncbw-qcmc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nbmbaa-charlotte-chapter",
+  "name": "National Black MBA Association Charlotte Chapter",
+  "place": "Charlotte, North Carolina",
+  "need": "work",
+  "also": [
+   "school",
+   "lead"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Runs Leaders of Tomorrow, which mentors high school students and offers scholarships and internships, plus a leadership program for college students and recent graduates.",
+  "who": "Black business professionals and students in the Charlotte area.",
+  "start": "Check the events page on the chapter site or call 877-732-0314; membership is through the national association.",
+  "phone": "877-732-0314",
+  "url": "https://www.nbmbaacharlotte.org/",
+  "source": "https://www.nbmbaacharlotte.org/lot-1",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-nbmbaa-raleigh-durham-chapter",
+  "name": "National Black MBA Association Raleigh-Durham Chapter",
+  "place": "Raleigh, North Carolina",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Covering the Triangle, Triad and eastern North Carolina, it runs Leaders of Tomorrow with a scholarship, networking events, job postings and a golf classic.",
+  "who": "Black business professionals and students in central and eastern North Carolina.",
+  "start": "Use the membership page on the chapter site.",
+  "phone": "",
+  "url": "https://www.rdublackmba.org/",
+  "source": "https://www.rdublackmba.org/",
+  "checked": "2026-12-01"
  }
 ]

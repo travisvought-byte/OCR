@@ -610,5 +610,38 @@
   "url": "https://ncbwchicago.org/",
   "source": "https://ncbwchicago.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-for-members-only-fcu",
+  "name": "For Members Only Federal Credit Union (Alpha Kappa Alpha)",
+  "place": "Chicago, Illinois",
+  "need": "fund",
+  "also": [
+   "join"
+  ],
+  "what": "A digital credit union sponsored by Alpha Kappa Alpha Sorority, which it describes as Black-owned and woman-led; the NCUA lists it as a minority depository institution for Black Americans. It now offers share savings accounts with online banking, with checking, loans and cards planned.",
+  "who": "Alpha Kappa Alpha members (active or inactive), their families, AKA and credit union staff, and people tied to AKA affiliate groups.",
+  "start": "Use Apply Now in the Savings section to open a share savings account with $50, or call 773-684-1282, ext. 7.",
+  "phone": "773-684-1282",
+  "url": "https://akafmofcu.org/",
+  "source": "https://akafmofcu.org/wp-content/uploads/2025/12/FMOneedtoknow2025.pdf",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-nbmbaa-chicago-chapter",
+  "name": "National Black MBA Association Chicago Chapter",
+  "place": "Chicago, Illinois",
+  "need": "work",
+  "also": [
+   "school",
+   "business"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Awards yearly scholarships to undergraduate, graduate and doctoral students, posts job listings, and holds education and entrepreneur programs.",
+  "who": "Black business professionals and students in the Chicago area.",
+  "start": "See the memberships page on the chapter site, or reach the chapter through its contact form.",
+  "phone": "",
+  "url": "https://www.chicagochapternbmbaa.org/",
+  "source": "https://www.chicagochapternbmbaa.org/",
+  "checked": "2026-12-01"
  }
 ]

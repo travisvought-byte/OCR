@@ -379,5 +379,56 @@
   "url": "https://ncbwdc.org/",
   "source": "https://ncbwdc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-washington-bar-association",
+  "name": "Washington Bar Association",
+  "place": "Washington, District of Columbia",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Founded in 1925, the oldest and largest bar group made up mainly of Black lawyers and judges in the DC area, and an NBA affiliate. Its foundation gives law school scholarships, and it runs youth pipeline programs, judicial evaluation and community outreach.",
+  "who": "Black lawyers, judges and law students in the DC area",
+  "start": "Join through the membership page on its website.",
+  "phone": "",
+  "url": "https://washingtonbar.org/",
+  "source": "https://washingtonbar.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-gwac-nba-women-lawyers",
+  "name": "Greater Washington Area Chapter, Women Lawyers Division, National Bar Association",
+  "place": "Washington, District of Columbia",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "The DC-area chapter of the NBA's Women Lawyers Division, a network of African American women attorneys. It offers professional development, mentoring, education programs and community service, and runs a charitable foundation.",
+  "who": "African American women lawyers, judges and law students in the DC area",
+  "start": "Sign up for its newsletter on the home page or email info@gwacbar.org.",
+  "phone": "",
+  "url": "https://gwacbar.org/",
+  "source": "https://gwacbar.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-nbmbaa-washington-dc-chapter",
+  "name": "National Black MBA Association Washington, D.C. Chapter",
+  "place": "Washington, District of Columbia",
+  "need": "work",
+  "also": [
+   "business",
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Offers a wealth-building series, an entrepreneurship expo, a speaker series and webinars, and a local job network.",
+  "who": "Black business professionals and students in the D.C. area.",
+  "start": "Join through the Become a Member link on the chapter site.",
+  "phone": "",
+  "url": "https://www.dcblackmbaa.org/",
+  "source": "https://www.dcblackmbaa.org/",
+  "checked": "2026-12-01"
  }
 ]

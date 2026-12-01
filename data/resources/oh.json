@@ -12008,5 +12008,55 @@
   "url": "https://ncbwcentralohio.org/",
   "source": "https://ncbwcentralohio.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-norman-s-minor-bar-association",
+  "name": "Norman S. Minor Bar Association",
+  "place": "Cleveland, Ohio",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Northeast Ohio's organization for Black attorneys and legal professionals, and an NBA affiliate. It offers CLE, mentoring, job postings and volunteer community outreach.",
+  "who": "Black lawyers, judges and law students in Northeast Ohio",
+  "start": "Join through the membership page on its website.",
+  "phone": "",
+  "url": "https://nsmba.org/",
+  "source": "https://nsmba.org/join.php",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-nbmbaa-columbus-chapter",
+  "name": "National Black MBA Association Columbus Chapter",
+  "place": "Columbus, Ohio",
+  "need": "work",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Offers mentoring, workshops, career prep, professional development and scholarships.",
+  "who": "Black business professionals and students in Greater Columbus.",
+  "start": "Fill out the become-a-member page on the chapter site.",
+  "phone": "",
+  "url": "https://columbusblackmba.org/",
+  "source": "https://columbusblackmba.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-nbmbaa-dayton-chapter",
+  "name": "National Black MBA Association Dayton Chapter",
+  "place": "Dayton, Ohio",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Active since 1984, it holds networking and professional events and runs the Leaders of Tomorrow program.",
+  "who": "Black business professionals and students in the Dayton area.",
+  "start": "Sign up on the chapter site for event notices, then join through the national association.",
+  "phone": "",
+  "url": "https://nbmbaadayton.org/",
+  "source": "https://nbmbaadayton.org/",
+  "checked": "2026-12-01"
  }
 ]

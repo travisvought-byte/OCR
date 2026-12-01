@@ -255,5 +255,22 @@
   "url": "https://ncbwseattle.org/",
   "source": "https://ncbwseattle.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-loren-miller-bar-association",
+  "name": "Loren Miller Bar Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Washington's statewide association of Black attorneys and the local NBA affiliate. It offers law student scholarships through its foundation, takes part in judicial evaluations, and keeps an attorney directory and job board.",
+  "who": "Black lawyers, judges and law students in Washington, and residents looking for a Black attorney",
+  "start": "Join on its membership page, or browse its attorney directory.",
+  "phone": "",
+  "url": "https://lmba.net/",
+  "source": "https://lmba.net/",
+  "checked": "2026-12-01"
  }
 ]

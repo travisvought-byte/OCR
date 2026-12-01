@@ -336,5 +336,39 @@
   "url": "https://wmbna.nursingnetwork.com/",
   "source": "https://wmbna.nursingnetwork.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-massachusetts-black-lawyers-association",
+  "name": "Massachusetts Black Lawyers Association",
+  "place": "Boston, Massachusetts",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A Boston-based association of Black lawyers, listed as an NBA affiliate. It offers law student scholarships, mentorships, a job board and an attorney referral program.",
+  "who": "Black lawyers and law students in Massachusetts, and residents looking for a lawyer",
+  "start": "Use the attorney referral program or join on the membership page of its website.",
+  "phone": "",
+  "url": "https://mbla.wildapricot.org/",
+  "source": "https://mbla.wildapricot.org/About-Us",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-massachusetts-black-women-attorneys",
+  "name": "Massachusetts Black Women Attorneys",
+  "place": "Boston, Massachusetts",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A Boston bar association founded in 1981 by Black women attorneys and listed as an NBA affiliate. It offers the Blanche E. Braxton bar scholarship, education programs, mentoring and a yearly awards celebration.",
+  "who": "Black women lawyers, judges and law students in Massachusetts",
+  "start": "Join or renew on its membership page, or call 617-778-2046.",
+  "phone": "617-778-2046",
+  "url": "https://www.massblackwomenattys.org/",
+  "source": "https://massblackwomenattys.org/about-us.html",
+  "checked": "2026-12-01"
  }
 ]

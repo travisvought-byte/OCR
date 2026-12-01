@@ -740,5 +740,56 @@
   "url": "https://ncbwmac.org/",
   "source": "https://ncbwmac.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-gate-city-bar-association",
+  "name": "Gate City Bar Association",
+  "place": "Atlanta, Georgia",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Founded in 1948, Georgia's oldest African American bar association and an NBA affiliate. It offers CLE programs, takes part in judicial selection, runs a summer law camp for high school students, and awards scholarships at its Hall of Fame gala.",
+  "who": "Black lawyers, judges, law students and paralegals in metro Atlanta",
+  "start": "Call 404-419-6627 or join on the membership page of its website.",
+  "phone": "404-419-6627",
+  "url": "https://gatecitybar.org/",
+  "source": "https://gatecitybar.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-georgia-association-of-black-women-attorneys",
+  "name": "Georgia Association of Black Women Attorneys",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A statewide bar association of Black women attorneys founded in 1981, with regional chapters, and listed as an NBA affiliate. It offers scholarships through its foundation, mentoring, CLE programs and community service.",
+  "who": "Black women lawyers, judges and law students in Georgia",
+  "start": "Use the Join Today button on its website or call 678-825-5675.",
+  "phone": "678-825-5675",
+  "url": "https://gabwa.org/",
+  "source": "https://gabwa.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-nbmbaa-atlanta-chapter",
+  "name": "National Black MBA Association Atlanta Chapter",
+  "place": "Atlanta, Georgia",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Local chapter of the National Black MBA Association. Runs a career network and job board, scholarships, mentoring, and Leaders of Tomorrow mentoring for young people.",
+  "who": "Black business professionals and students in metro Atlanta.",
+  "start": "Look over the membership page on the chapter site, then join through the national association.",
+  "phone": "",
+  "url": "https://www.atlbmba.org/",
+  "source": "https://www.atlbmba.org/",
+  "checked": "2026-12-01"
  }
 ]

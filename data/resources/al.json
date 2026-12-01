@@ -794,5 +794,22 @@
   "url": "https://nc100bwghac.org/",
   "source": "https://nc100bwghac.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-alabama-lawyers-association",
+  "name": "Alabama Lawyers Association",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "Alabama's Black bar association, started in 1971 as the Alabama Black Lawyers Association and listed as a National Bar Association (NBA) affiliate. It offers member support and networking, an annual meeting, a golf event and a hall of fame.",
+  "who": "Black lawyers, judges and law students in Alabama",
+  "start": "Join through the membership page on its website.",
+  "phone": "",
+  "url": "https://ala-lawyers.org/",
+  "source": "https://ala-lawyers.org/",
+  "checked": "2026-12-01"
  }
 ]
