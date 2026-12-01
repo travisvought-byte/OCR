@@ -1044,5 +1044,56 @@
   "url": "https://www.calaboosemuseum.org/",
   "source": "https://www.calaboosemuseum.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-aahgs-central-texas-chapter",
+  "name": "AAHGS Central Texas Chapter",
+  "place": "Bastrop, Texas",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Central Texas chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society chartered in 2024. It offers family research support and teaches both traditional and newer research tools.",
+  "who": "People tracing Black family history in Central Texas; most members are beginners.",
+  "start": "Join a virtual meeting on the third Monday, 6:30 to 8 p.m., or email centraltexas@aahgs.org.",
+  "phone": "",
+  "url": "https://aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=703111",
+  "source": "https://aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=703111",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-aahgs-willie-lee-gay-h-town-chapter",
+  "name": "AAHGS Willie Lee Gay H-Town Chapter",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Houston chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society. It meets monthly at the Clayton Library genealogy center for presentations on African American research.",
+  "who": "People tracing Black family history in the Houston area.",
+  "start": "Attend a meeting on the second Saturday, 10:30 a.m. to 12:30 p.m. (none in July or August), at the Clayton Library Center for Genealogical Research, 5300 Caroline St., or email htown@aahgs.org.",
+  "phone": "",
+  "url": "https://www.aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=658944",
+  "source": "https://www.aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=658944",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-big-san-antonio-chapter",
+  "name": "Blacks In Government, San Antonio (Alamo City) Chapter",
+  "place": "San Antonio, Texas",
+  "need": "work",
+  "also": [
+   "join",
+   "lead"
+  ],
+  "what": "A local chapter of Blacks In Government, started in 1980, for Black public workers at every level. It runs career and professional development events, awards scholarships to high school seniors, promotes STEM in local schools and does community service.",
+  "who": "Black city, county, state, federal and military employees, and local high school seniors seeking scholarships",
+  "start": "Go to a monthly meeting, held the second Saturday from 10 a.m. to noon at Macedonia Missionary Baptist Church, 111 Hobart St., or join by Zoom after contacting the chapter.",
+  "phone": "",
+  "url": "https://bignetsa.org/",
+  "source": "https://bignetsa.org/",
+  "checked": "2026-12-01"
  }
 ]

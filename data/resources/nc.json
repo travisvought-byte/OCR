@@ -746,5 +746,39 @@
   "url": "https://operationspringplant.org/",
   "source": "https://operationspringplant.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-aahgs-charlotte-chapter",
+  "name": "AAHGS Charlotte Chapter",
+  "place": "Charlotte, North Carolina",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Charlotte chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society. It meets every other month to share research strategies, offers community workshops, and keeps a surname research page.",
+  "who": "People tracing Black family history in the Charlotte area, from beginners to published authors.",
+  "start": "Email info@aahgscharlotte.org for the meeting link, or see the membership page on its site.",
+  "phone": "980-505-7292",
+  "url": "https://aahgscharlotte.org/",
+  "source": "https://aahgscharlotte.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-aahgs-sandhills-chapter",
+  "name": "AAHGS Sandhills Chapter",
+  "place": "Fayetteville, North Carolina",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Sandhills chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society. It offers monthly workshops and discussions, holiday scanning of family photos and papers, a community picnic and Juneteenth programs.",
+  "who": "People tracing Black family history in Fayetteville and the Sandhills.",
+  "start": "Come to a meeting on the fourth Saturday of the month; email sandhills@aahgs.org for the place and time.",
+  "phone": "",
+  "url": "https://www.aahgs.org/sandhills",
+  "source": "https://www.aahgs.org/sandhills",
+  "checked": "2026-12-01"
  }
 ]

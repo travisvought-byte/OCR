@@ -640,5 +640,39 @@
   "url": "https://thenaturalfestival.com/",
   "source": "https://thenaturalfestival.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-aahgs-greater-richmond-chapter",
+  "name": "AAHGS Greater Richmond Virginia Chapter",
+  "place": "Richmond, Virginia",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Greater Richmond chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society. It hosts workshops, seminars and expert speakers, offers research help, and keeps a surname database and tips page.",
+  "who": "People tracing Black family history in the Richmond area, newcomers and experienced researchers alike.",
+  "start": "Check the events calendar on its site, or join through its membership page.",
+  "phone": "",
+  "url": "https://aahgsrichmondva.com/",
+  "source": "https://aahgsrichmondva.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-aahgs-hampton-roads-chapter",
+  "name": "AAHGS Hampton Roads Chapter",
+  "place": "Hampton, Virginia",
+  "need": "roots",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "Hampton Roads chapter of the Afro-American Historical and Genealogical Society, a Black genealogy society with roots going back to 1986. It holds monthly hybrid meetings and workshops where members share research know-how.",
+  "who": "People tracing Black family history in Hampton Roads.",
+  "start": "Attend a meeting on the second Saturday (September to June) at the Fort Monroe Visitor and Education Center, 30 Ingalls Road, or by Zoom (ask hamptonroads@aahgs.org for the link).",
+  "phone": "",
+  "url": "https://aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=671848",
+  "source": "https://aahgs.org/content.aspx?page_id=22&club_id=623005&module_id=671848",
+  "checked": "2026-12-01"
  }
 ]
