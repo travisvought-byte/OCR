@@ -198,5 +198,21 @@
   "url": "https://www.juneteenthri.com/",
   "source": "https://www.juneteenthri.com/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-prince-hall-grand-lodge-of-rhode-island",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Rhode Island",
+  "place": "Providence, Rhode Island",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "Grand lodge for Prince Hall Masons in Rhode Island, with lodges in Providence and Newport and an Eastern Star grand chapter beside it. Its news page covers Thanksgiving basket giveaways and grand officer elections.",
+  "who": "Prince Hall Masons, Eastern Star members and families in Rhode Island",
+  "start": "Call 401-255-8592 or use the site's contact page to ask about lodges and getting involved.",
+  "phone": "401-255-8592",
+  "url": "https://princehallri.org/",
+  "source": "https://princehallri.org/news-events/",
+  "checked": "2026-12-01"
  }
 ]

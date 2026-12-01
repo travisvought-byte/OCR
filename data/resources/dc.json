@@ -731,5 +731,21 @@
   "url": "https://pffadc.org/",
   "source": "https://pffadc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-prince-hall-grand-lodge-of-dc",
+  "name": "Most Worshipful Prince Hall Grand Lodge of the District of Columbia",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "The District's Prince Hall Masonic grand lodge on U Street NW, working alongside the Georgiana Thomas Grand Chapter of the Eastern Star. Its year includes a prayer breakfast, a cookout, St. John's Day and Prince Hall Americanism Day, and it announced its 177th Annual Communication in 2026.",
+  "who": "Prince Hall Masons, Eastern Star members and families in D.C.",
+  "start": "Visit 1000 U Street NW or use the site's Contact Us page.",
+  "phone": "",
+  "url": "https://www.mwphgldc.com/",
+  "source": "https://www.mwphgldc.com/",
+  "checked": "2026-12-01"
  }
 ]

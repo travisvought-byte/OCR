@@ -649,5 +649,38 @@
   "url": "https://bostonvulcans.org/",
   "source": "https://bostonvulcans.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-naacp-mystic-valley-area-branch",
+  "name": "Mystic Valley Area Branch NAACP",
+  "place": "Medford, Massachusetts",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "NAACP branch for Arlington, Everett, Malden, Medford, Winchester and Woburn. It hosts a monthly community discussion, candidate forums, author talks and a fall 2026 fundraiser, with committees on education, political action, reparations and environmental justice, a youth council and a prostate cancer equity program.",
+  "who": "Residents of Arlington, Everett, Malden, Medford, Winchester and Woburn",
+  "start": "RSVP for the monthly community discussion on the third Tuesday evening, or use the Take Action page to join.",
+  "phone": "",
+  "url": "https://www.mva-naacp.org/",
+  "source": "https://www.mva-naacp.org",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-prince-hall-grand-lodge-of-massachusetts",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Massachusetts",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [
+   "roots",
+   "fund"
+  ],
+  "what": "The Massachusetts Prince Hall grand lodge in Dorchester, tracing its roots to African Lodge 459 and Prince Hall himself. Its site has scholarship and history pages and promotes its 53rd Annual Worshipful Masters Ball in September 2026.",
+  "who": "Prince Hall Masons, students and families in Massachusetts",
+  "start": "Call 617-445-1145 or see the Scholarships and Events pages.",
+  "phone": "617-445-1145",
+  "url": "https://princehall.org/",
+  "source": "https://princehall.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -842,5 +842,38 @@
   "url": "https://jackandjillmontco.org/",
   "source": "https://jackandjillmontco.org/community-service/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-100-black-men-western-pennsylvania",
+  "name": "100 Black Men of Western Pennsylvania",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "Pittsburgh-area chapter of 100 Black Men of America focused on mentoring young people. It offers tutoring for middle and high school students, health education with partner groups, lessons on saving money, a summer computer camp, and a yearly golf classic fundraiser.",
+  "who": "Middle and high school youth in Greater Pittsburgh.",
+  "start": "Visit the chapter's website to learn about mentoring, tutoring and the summer computer camp, or to become a mentor.",
+  "phone": "",
+  "url": "https://pgh100bm.org/",
+  "source": "https://pgh100bm.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-prince-hall-grand-lodge-of-pennsylvania",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Pennsylvania",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "gather",
+  "also": [
+   "fund",
+   "roots"
+  ],
+  "what": "Pennsylvania's Prince Hall Masonic grand lodge on North Broad Street in Philadelphia. Its site covers community service and Adopt-A-School work, lodge scholarships such as a York lodge's Voni B. Grimes Scholarship, and the grand lodge's history.",
+  "who": "Prince Hall Masons, students and families in Pennsylvania",
+  "start": "See the Community Life page, or use the site's membership information contact page.",
+  "phone": "",
+  "url": "https://www.princehall-pa.org/",
+  "source": "https://www.princehall-pa.org/",
+  "checked": "2026-12-01"
  }
 ]

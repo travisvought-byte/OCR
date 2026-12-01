@@ -524,5 +524,22 @@
   "url": "https://www.blacknatchez.org/",
   "source": "https://blacknatchez.org/freedomseason",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-stringer-grand-lodge",
+  "name": "Most Worshipful Stringer Grand Lodge (Prince Hall Affiliation)",
+  "place": "Jackson, Mississippi",
+  "need": "gather",
+  "also": [
+   "fund",
+   "join"
+  ],
+  "what": "Mississippi's Prince Hall Masonic grand lodge, named for Rev. Thomas W. Stringer. It lists $100K in scholarships awarded and held its 151st Grand Communication in Jackson from Nov. 28 to Dec. 1, 2026.",
+  "who": "Prince Hall Masons, students and families in Mississippi",
+  "start": "Read the site's How to join a Lodge? page or call 601-354-1403.",
+  "phone": "601-354-1403",
+  "url": "https://www.mwstringergl.org/",
+  "source": "https://www.mwstringergl.org/",
+  "checked": "2026-12-01"
  }
 ]

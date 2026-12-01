@@ -579,5 +579,37 @@
   "url": "https://www.seattlejuneteenth.com/",
   "source": "https://www.seattlejuneteenth.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-naacp-snohomish-county-branch",
+  "name": "NAACP Snohomish County Branch",
+  "place": "Snohomish County, Washington",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch for Snohomish County. It holds a Freedom Fund Gala and lists youth and family programs, voter engagement, a Women in the NAACP group and a KUTZ-4-KIDZ program.",
+  "who": "Snohomish County residents and families",
+  "start": "Use the Become a Member button, which leads to the branch contact page, to join or volunteer.",
+  "phone": "",
+  "url": "https://naacp-snoco.org/",
+  "source": "https://naacp-snoco.org",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-prince-hall-grand-lodge-of-washington",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Washington",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "Washington's Prince Hall Masonic grand lodge, headquartered in Seattle, with a 2026 Grand Session and souvenir journal. Its site has program pages on education, community service and veteran services, plus a history page.",
+  "who": "Prince Hall Masons and their families in Washington",
+  "start": "Call 206-323-8835 or check the Grand Session and current events pages.",
+  "phone": "206-323-8835",
+  "url": "https://www.mwphglwa.org/",
+  "source": "https://www.mwphglwa.org/",
+  "checked": "2026-12-01"
  }
 ]

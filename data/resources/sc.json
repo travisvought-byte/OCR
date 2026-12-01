@@ -774,5 +774,21 @@
   "url": "https://www.blackcowboyfestival.net/",
   "source": "https://www.blackcowboyfestival.net/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-prince-hall-grand-lodge-of-south-carolina",
+  "name": "Most Worshipful Prince Hall Grand Lodge of South Carolina",
+  "place": "Columbia, South Carolina",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "South Carolina's Prince Hall Masonic grand lodge on Gervais Street in Columbia. Its site has history and Masonic Black history pages, 2026 registration, Eastern Star grand session pages and MLK Day 2026 photos.",
+  "who": "Prince Hall Masons, Eastern Star members and families in South Carolina",
+  "start": "Call 803-254-7210 or read the Prince Hall Voice newsletter linked on the site.",
+  "phone": "803-254-7210",
+  "url": "https://mwphglsc.com/",
+  "source": "https://mwphglsc.com/",
+  "checked": "2026-12-01"
  }
 ]

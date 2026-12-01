@@ -268,5 +268,21 @@
   "url": "https://utahdst.org/",
   "source": "https://utahdst.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-prince-hall-grand-lodge-of-colorado",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Colorado and Its Jurisdiction",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "Prince Hall Masonic grand lodge for Colorado, whose jurisdiction also takes in Wyoming and Utah. Its site lists lodges, the Columbine Grand Chapter of the Eastern Star and other affiliated bodies, plus a 2026-2027 calendar.",
+  "who": "Prince Hall Masons and men interested in membership in Colorado, Wyoming and Utah",
+  "start": "Use the site's Interested? Contact Us page to ask about membership.",
+  "phone": "",
+  "url": "https://www.mwphglco.org/",
+  "source": "https://www.mwphglco.org/",
+  "checked": "2026-12-01"
  }
 ]

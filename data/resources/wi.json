@@ -521,5 +521,21 @@
   "url": "https://ncnwfoxvalley.com/",
   "source": "https://ncnwfoxvalley.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-100-black-men-madison",
+  "name": "100 Black Men of Madison",
+  "place": "Madison, Wisconsin",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "Local chapter of 100 Black Men of America serving the Greater Madison area since 1994. Its youth programs include Project SOAR mentoring, an algebra academy, reading and math help, a history academic challenge, a junior investing program and a yearly back-to-school celebration.",
+  "who": "Youth in Greater Madison, especially African American boys.",
+  "start": "Visit the chapter's programs page to find a program for a young person, or use the site's newsletter signup to hear about events.",
+  "phone": "",
+  "url": "https://www.100blackmenmadison.org/",
+  "source": "https://www.100blackmenmadison.org/programs",
+  "checked": "2026-12-01"
  }
 ]

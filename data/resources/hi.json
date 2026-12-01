@@ -208,5 +208,22 @@
   "url": "https://honolulukappas.com/",
   "source": "https://honolulukappas.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-prince-hall-grand-lodge-of-hawaii",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Hawaii",
+  "place": "Mililani, Hawaii",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Hawaii's Prince Hall Masonic grand lodge, overseeing the state's Prince Hall lodges. Its site covers the order's history, local lodges, community outreach and its yearly Grand Communication.",
+  "who": "Men 21 and older interested in Prince Hall Freemasonry in Hawaii",
+  "start": "Read the site's How to Join page, which walks through the steps from learning about the order to petitioning.",
+  "phone": "",
+  "url": "https://phglofhawaii.org/",
+  "source": "https://phglofhawaii.org/",
+  "checked": "2026-12-01"
  }
 ]

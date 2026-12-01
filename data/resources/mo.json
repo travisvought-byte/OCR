@@ -659,5 +659,22 @@
   "url": "https://ncnwstl.org/",
   "source": "https://ncnwstl.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mo-prince-hall-grand-lodge-of-missouri",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Missouri and Jurisdiction",
+  "place": "St. Louis, Missouri",
+  "need": "gather",
+  "also": [
+   "fund",
+   "join"
+  ],
+  "what": "Missouri's Prince Hall Masonic grand lodge, which says it has given over $100,000 in scholarships in the past decade and keeps endowments for students at Harris-Stowe, Lincoln and Southeast Missouri State. It also runs a charitable foundation and lists a 2027 Grand Master testimonial weekend.",
+  "who": "Prince Hall Masons, students and families in Missouri",
+  "start": "Read the Become a Mason page or call 314-361-5298.",
+  "phone": "314-361-5298",
+  "url": "https://mwphglofmo.com/",
+  "source": "https://mwphglofmo.com/",
+  "checked": "2026-12-01"
  }
 ]

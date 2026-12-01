@@ -995,5 +995,22 @@
   "url": "https://www.ncnwbhammetrosection.org/",
   "source": "https://www.ncnwbhammetrosection.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "al-prince-hall-grand-lodge-of-alabama",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Alabama",
+  "place": "Birmingham, Alabama",
+  "need": "gather",
+  "also": [
+   "fund",
+   "join"
+  ],
+  "what": "Alabama's Prince Hall Masonic grand lodge in Birmingham, with a scholarship application and list of recipients, an oral history project and a Hall of Fame. Its site lists 2026 regional meetings and a 2026 souvenir journal.",
+  "who": "Prince Hall Masons, students and families in Alabama",
+  "start": "Read the Becoming a Freemason page, or find the scholarship application on the home page.",
+  "phone": "",
+  "url": "https://mwphglofal.org/",
+  "source": "https://mwphglofal.org/",
+  "checked": "2026-12-01"
  }
 ]

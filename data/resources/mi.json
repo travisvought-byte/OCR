@@ -742,5 +742,56 @@
   "url": "https://www.ncnwdetroit.org/",
   "source": "https://www.ncnwdetroit.org/past-events/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-naacp-greater-grand-rapids-branch",
+  "name": "Greater Grand Rapids NAACP",
+  "place": "Grand Rapids, Michigan",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with a youth council, criminal justice and get-out-the-vote resources, a 2026 Vote and Vibe voter series, community talks and its 60th Freedom Fund Gala (October 2026). Its site has a page for filing a complaint.",
+  "who": "Black residents and allies in the Grand Rapids area",
+  "start": "Call the branch office on Madison Avenue SE or use the Become a Member page, which also lists membership meetings.",
+  "phone": "616-719-3478",
+  "url": "https://naacpgr.com/",
+  "source": "https://naacpgr.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-naacp-lansing-branch",
+  "name": "Lansing Branch NAACP",
+  "place": "Lansing, Michigan",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch for Ingham, Eaton and Clinton counties with monthly member meetings on Zoom, a youth council, committees, health resources, 2026 scholarships and branch elections. Its site offers a complaint form.",
+  "who": "Black residents and allies in the Lansing area",
+  "start": "Join the monthly membership meeting on Zoom, the 1st Sunday at 4 pm, or sign up through the Become a Member page (branch unit 3145B).",
+  "phone": "517-299-0334",
+  "url": "https://naacplansing.org/",
+  "source": "https://naacplansing.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-naacp-metropolitan-kalamazoo-branch",
+  "name": "NAACP Metropolitan Kalamazoo Branch",
+  "place": "Kalamazoo, Michigan",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly executive committee meetings, voter engagement, an annual Freedom Fund Banquet and community events such as a January 2026 blood drive. Its site takes complaints about discrimination in education, housing or work.",
+  "who": "Black residents and allies in the Kalamazoo area",
+  "start": "Call the branch or attend the executive committee meeting, the first Tuesday of the month at 7 pm at the Family Health Center on W. Paterson Street.",
+  "phone": "269-343-4105",
+  "url": "https://naacpkalamazoo.org/",
+  "source": "https://naacpkalamazoo.org/upcoming-events/",
+  "checked": "2026-12-01"
  }
 ]

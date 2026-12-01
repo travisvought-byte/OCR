@@ -1454,5 +1454,22 @@
   "url": "https://bpcca.com/",
   "source": "https://bpcca.com/about/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-naacp-austin-branch",
+  "name": "Austin Branch NAACP",
+  "place": "Austin, Texas",
+  "need": "organize",
+  "also": [
+   "legal",
+   "join"
+  ],
+  "what": "Local NAACP branch that holds monthly branch meetings, runs a Friday community dialogue and a youth council program with local police, and hosts the annual DeWitty/Overton Banquet (2026). Its office is open Saturday afternoons to help people facing discrimination.",
+  "who": "Black residents and allies in Austin and Travis County",
+  "start": "Stop by the branch office on a Saturday between 1 and 4 pm for discrimination help, or check the monthly meetings page and join through Membership and Donations.",
+  "phone": "",
+  "url": "https://www.naacpaustin.com/",
+  "source": "https://www.naacpaustin.com/branch-activities.html",
+  "checked": "2026-12-01"
  }
 ]
