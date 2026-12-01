@@ -692,5 +692,38 @@
   "url": "https://juneteenthbattlecreek.com/",
   "source": "https://juneteenthbattlecreek.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-jim-dandy-ski-club",
+  "name": "Jim Dandy Ski Club",
+  "place": "Detroit, Michigan",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "Founded in 1958, it calls itself the first Black ski club in the United States and is a charter club of the National Brotherhood of Snowsports. It runs a yearly trip schedule, a holiday welcome party and ski swap, and activities for all ages.",
+  "who": "Black skiers and snowboarders in the Detroit area",
+  "start": "Join through the Join Here link under Membership, or come to the holiday welcome party and ski swap at North Rosedale Park Community House.",
+  "phone": "",
+  "url": "https://www.jimdandyskiclub.com/default.php",
+  "source": "https://www.jimdandyskiclub.com/default.php",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-lansing-juneteenth-celebration",
+  "name": "Lansing Juneteenth Celebration",
+  "place": "Lansing, Michigan",
+  "need": "gather",
+  "also": [
+   "culture",
+   "join"
+  ],
+  "what": "Lansing's yearly Juneteenth celebration, begun in 1993, includes the African American Parade plus a health fair, car show, essay and youth art contests and vendors. The 2026 parade stepped off June 20 from J.W. Sexton High School.",
+  "who": "Greater Lansing's African American community and families",
+  "start": "See the parade and schedule pages to enter the parade, vend, sponsor or volunteer.",
+  "phone": "",
+  "url": "https://www.lansingjuneteenthcelebration.org/",
+  "source": "https://www.lansingjuneteenthcelebration.org/parade",
+  "checked": "2026-12-01"
  }
 ]

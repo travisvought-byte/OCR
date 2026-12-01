@@ -1319,5 +1319,22 @@
   "url": "https://www.orchestranoir.com/",
   "source": "https://www.orchestranoir.com/concerts",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-juneteenth-atlanta",
+  "name": "Juneteenth Atlanta Parade & Music Festival",
+  "place": "Atlanta, Georgia",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "A nonprofit cultural arts group that puts on a free Juneteenth parade and music festival at Piedmont Park, aiming to build one of the largest Juneteenth Black history parades. The 14th annual festival ran June 19-21, 2026, with a parade and a 5K freedom run.",
+  "who": "Atlanta's Black community and visitors",
+  "start": "Text or call 404-587-5457, or register on the site as a parade entry, vendor, volunteer or performer.",
+  "phone": "404-587-5457",
+  "url": "https://www.juneteenthatl.com/",
+  "source": "https://www.juneteenthatl.com/juneteenth-advistory-board.html",
+  "checked": "2026-12-01"
  }
 ]

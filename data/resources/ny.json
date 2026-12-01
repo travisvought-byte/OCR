@@ -1068,5 +1068,72 @@
   "url": "https://www.dimmgnyc.com/",
   "source": "https://www.dimmgnyc.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-nubian-empire-ski-club",
+  "name": "Nubian Empire Ski Club",
+  "place": "Albany, New York",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Capital District ski club started in 2001 and a full member of the National Brotherhood of Skiers, promoting winter and seasonal sports in African American communities. It holds ski weekends, a youth development program and summer golf, biking and camping outings.",
+  "who": "African American skiers and families in New York's Capital District",
+  "start": "Fill out the registration form on the club's membership page, or come to a listed event.",
+  "phone": "",
+  "url": "https://www.nubianempireski.org/",
+  "source": "https://www.nubianempireski.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-sno-burners",
+  "name": "Sno-Burners Ski & Sports Association",
+  "place": "New York, New York",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "One of the founding clubs of the National Brotherhood of Skiers, working to grow skiing among African Americans. It runs an early-season ski week, a holiday dinner, travel to the NBS Summit and spring and summer trips.",
+  "who": "African American skiers and snowboarders in the New York area",
+  "start": "Fill out the membership form on the club's website.",
+  "phone": "",
+  "url": "https://www.snoburners.org/",
+  "source": "https://www.snoburners.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-united-black-golfers-association",
+  "name": "United Black Golfers Association",
+  "place": "Queens, New York",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A Queens nonprofit golf association, formed in 2014, that brings golfers together for fellowship and growth. It holds a yearly scholarship golf classic and gives money to high school seniors heading to college or trade school.",
+  "who": "Black golfers in the New York area",
+  "start": "Fill out the new membership enrollment on the site, or register for the yearly scholarship golf classic (July 27, 2026, Port Washington).",
+  "phone": "917-300-8310",
+  "url": "https://ubga.org/",
+  "source": "https://ubga.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-juneteenth-of-buffalo",
+  "name": "Juneteenth of Buffalo",
+  "place": "Buffalo, New York",
+  "need": "gather",
+  "also": [
+   "culture",
+   "roots"
+  ],
+  "what": "Runs Buffalo's Juneteenth Festival, which marked 50 years of celebrating the city's Black community in 2026. The next festival is set for June 19-20, 2027.",
+  "who": "Buffalo's Black community and families",
+  "start": "Call 716-891-8801 or use the site to volunteer, vend or sponsor.",
+  "phone": "716-891-8801",
+  "url": "https://www.buffalojuneteenth.com/",
+  "source": "https://www.buffalojuneteenth.com/",
+  "checked": "2026-12-01"
  }
 ]

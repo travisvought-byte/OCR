@@ -1357,5 +1357,21 @@
   "url": "https://www.dallasnanm.com/",
   "source": "https://www.dallasnanm.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-texas-ski-rangers",
+  "name": "Texas Ski Rangers",
+  "place": "Southlake, Texas",
+  "need": "gather",
+  "also": [
+   "join"
+  ],
+  "what": "A chapter of the National Brotherhood of Skiers for skiers and snowboarders, with club trips, meetings, hikes and walks, and group travel to the NBS Ski Summit.",
+  "who": "Skiers and snowboarders in North Texas",
+  "start": "Choose a yearly membership on the club's Join the Club page (Texas resident plans start at $53).",
+  "phone": "",
+  "url": "https://texasskirangers.org/",
+  "source": "https://texasskirangers.org/",
+  "checked": "2026-12-01"
  }
 ]

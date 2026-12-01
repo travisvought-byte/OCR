@@ -1511,5 +1511,38 @@
   "url": "https://www.sistamidwife.com/",
   "source": "https://www.sistamidwife.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "us-black-girls-run",
+  "name": "Black Girls RUN!",
+  "place": "Nationwide",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "what": "A national running community that encourages Black women to live healthy, active lives. It lists about 77 local groups across the country and runs virtual challenges.",
+  "who": "Black women runners and walkers of all levels",
+  "start": "Use the Find a Community page to locate a local group near you.",
+  "phone": "",
+  "url": "https://blackgirlsrun.com/",
+  "source": "https://blackgirlsrun.com/find-a-community/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "us-american-tennis-association",
+  "name": "American Tennis Association",
+  "place": "Nationwide",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "The oldest African American tennis organization in the country, founded in 1916. It runs national championships, regional rallies and junior development programs, with regional sections around the U.S.",
+  "who": "Black tennis players of all ages, juniors to seniors",
+  "start": "Look over the membership page and pick a junior, adult or family membership, or plan for the 2027 National Championships (July 26 to August 1, 2027).",
+  "phone": "240-487-5953",
+  "url": "https://www.yourata.org/",
+  "source": "https://www.yourata.org/",
+  "checked": "2026-12-01"
  }
 ]

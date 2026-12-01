@@ -332,6 +332,13 @@
 ]
 ],
 "CA|Statewide": [],
+"CA|Stockton, California": [
+[
+37.9577,
+-121.2908,
+"Stockton"
+]
+],
 "CO|Aurora, Colorado": [
 [
 39.7294,
@@ -1296,6 +1303,7 @@
 ]
 ],
 "MD|Denton, Maryland": [],
+"MD|Lanham, Maryland": [],
 "MD|Largo, Maryland": [],
 "MD|North Potomac, Maryland": [
 [
@@ -1325,6 +1333,7 @@
 "Pikesville"
 ]
 ],
+"MD|Prince George's County, Maryland": [],
 "MD|Princess Anne, Maryland": [],
 "MD|Sandy Spring, Maryland": [],
 "MD|Silver Spring, Maryland": [
@@ -1606,6 +1615,13 @@
 "MS|Lorman, Mississippi": [],
 "MS|Mississippi (also Arkansas and Louisiana)": [],
 "MS|Mound Bayou and the Mississippi Delta": [],
+"MS|Natchez, Mississippi": [
+[
+31.5602,
+-91.4033,
+"Natchez"
+]
+],
 "MS|Statewide": [],
 "MS|Sumner, Mississippi (Delta)": [],
 "MS|Tougaloo, Mississippi": [],
@@ -1908,6 +1924,13 @@
 "Albuquerque"
 ]
 ],
+"NM|Hobbs, New Mexico": [
+[
+32.7026,
+-103.136,
+"Hobbs"
+]
+],
 "NM|Las Cruces, New Mexico": [
 [
 32.3123,
@@ -2100,6 +2123,13 @@
 40.7765,
 -73.4673,
 "Plainview"
+]
+],
+"NY|Queens, New York": [
+[
+40.6815,
+-73.8365,
+"Queens"
 ]
 ],
 "NY|Rochester, New York": [
@@ -2641,6 +2671,13 @@
 29.8833,
 -97.9414,
 "San Marcos"
+]
+],
+"TX|Southlake, Texas": [
+[
+32.9412,
+-97.1342,
+"Southlake"
 ]
 ],
 "TX|Statewide": [],

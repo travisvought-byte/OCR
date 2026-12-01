@@ -581,5 +581,39 @@
   "url": "https://www.castleskins.org/",
   "source": "https://www.castleskins.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-embrace-boston",
+  "name": "Embrace Boston",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [
+   "culture",
+   "organize"
+  ],
+  "what": "An arts, culture and research group behind The Embrace memorial on Boston Common, working toward a city where Black people prosper. It marks Juneteenth week each June with its Embrace Ideas Festival and holds MLK weekend events, with the next set for January 2027.",
+  "who": "Black Bostonians and the wider city",
+  "start": "See the Activations page for upcoming festivals and events.",
+  "phone": "",
+  "url": "https://www.embraceboston.org/",
+  "source": "https://www.embraceboston.org/collective-action/activations/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-black-heritage-juneteenth-worcester",
+  "name": "Black Heritage Juneteenth Festival Worcester",
+  "place": "Worcester, Massachusetts",
+  "need": "gather",
+  "also": [
+   "culture",
+   "join"
+  ],
+  "what": "A volunteer committee puts on Worcester's yearly Black Heritage Juneteenth festival, marking the end of slavery with local performers on a main stage and artist, agency and food vendors. The site thanks sponsors of the 2026 festival.",
+  "who": "Worcester's Black community and neighbors",
+  "start": "Use the Get Involved page to volunteer, join the planning committee or sign up as a vendor.",
+  "phone": "",
+  "url": "https://www.blackheritagejuneteenthworcester.com/",
+  "source": "https://www.blackheritagejuneteenthworcester.com/",
+  "checked": "2026-12-01"
  }
 ]

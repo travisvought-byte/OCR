@@ -615,5 +615,39 @@
   "url": "https://www.crossroadstheatrecompany.org/",
   "source": "https://www.crossroadstheatrecompany.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-jersey-ski-and-sports",
+  "name": "Jersey Ski & Sports, Inc.",
+  "place": "Newark, New Jersey",
+  "need": "gather",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A ski and snowboard club founded in 1979 to grow the sports in the African American community, and a National Brotherhood of Skiers member. Its season calendar includes a Poconos MLK weekend, a sponsor-a-youth learn-to-ski day trip and national NBS trips.",
+  "who": "African American skiers, snowboarders and young beginners in New Jersey",
+  "start": "Read the membership page, then pick a trip from the upcoming events page.",
+  "phone": "",
+  "url": "https://jerseyski.org/",
+  "source": "https://jerseyski.org/?page_id=107",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-juneteenth-collective-1865",
+  "name": "Juneteenth Collective 1865",
+  "place": "Elizabeth, New Jersey",
+  "need": "gather",
+  "also": [
+   "culture",
+   "join"
+  ],
+  "what": "A coalition of Elizabeth groups and businesses, including the local NAACP branch, that celebrates African American culture with a free Juneteenth gathering in front of City Hall. The 2026 event on June 21 had live music, free food, networking and community resources.",
+  "who": "Elizabeth residents and families",
+  "start": "Sign up through the site to volunteer, sponsor or host a nonprofit table.",
+  "phone": "",
+  "url": "https://juneteenthcollective1865.org/",
+  "source": "https://juneteenthcollective1865.org/",
+  "checked": "2026-12-01"
  }
 ]

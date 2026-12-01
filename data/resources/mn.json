@@ -536,5 +536,22 @@
   "url": "https://www.theanikafoundation.org/",
   "source": "https://www.theanikafoundation.org/event-details/juneteenth-a-fmily-celebration-2027",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mn-major-taylor-bicycling-club-of-minnesota",
+  "name": "Major Taylor Bicycling Club of Minnesota",
+  "place": "Minneapolis-St. Paul, Minnesota",
+  "need": "gather",
+  "also": [
+   "health",
+   "join"
+  ],
+  "what": "An African American cycling club active since 1999 and a 501(c)(3) nonprofit, named for Major Taylor, the first Black world cycling champion. It posts a ride schedule and works to widen who rides in the Twin Cities.",
+  "who": "Black cyclists and riders of all backgrounds in the Twin Cities",
+  "start": "Check the ride schedule on the club's website, then use its Membership page to join.",
+  "phone": "",
+  "url": "https://major-taylor-minnesota.squarespace.com/",
+  "source": "https://major-taylor-minnesota.squarespace.com/",
+  "checked": "2026-12-01"
  }
 ]

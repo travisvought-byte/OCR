@@ -214,5 +214,21 @@
   "url": "https://tai-albuquerque.org/",
   "source": "https://tai-albuquerque.org/youth-summer-camps",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-hobbs-juneteenth-freedom-festival",
+  "name": "Hobbs Juneteenth Freedom Festival",
+  "place": "Hobbs, New Mexico",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "A yearly festival honoring the African American community in Hobbs, led by a volunteer chair and co-chair, with events, vendors, sponsors and festival shirts. The site lists its 2026 festival.",
+  "who": "Hobbs's African American community and neighbors",
+  "start": "Use the site to register, sign up as a vendor or sponsor, or see upcoming events.",
+  "phone": "",
+  "url": "https://www.hobbsjuneteenth.com/",
+  "source": "https://www.hobbsjuneteenth.com/about-1",
+  "checked": "2026-12-01"
  }
 ]

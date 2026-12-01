@@ -562,5 +562,22 @@
   "url": "https://cdforum.org/",
   "source": "https://cdforum.org/events-2-1",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-seattle-juneteenth",
+  "name": "Seattle Juneteenth (Pan African Center for Empowerment)",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [
+   "shop",
+   "culture"
+  ],
+  "what": "PACE, a nonprofit founded in 2015, hosts Seattle Juneteenth through its African-centered hub The Union, honoring Black economic freedom and culture with a marketplace of Black-owned businesses, a community zone and a kids' area. The 2026 event was June 19 downtown.",
+  "who": "Seattle's Black community and families",
+  "start": "Check the site for free tickets and vendor details when next year's event opens.",
+  "phone": "",
+  "url": "https://www.seattlejuneteenth.com/",
+  "source": "https://www.seattlejuneteenth.com/",
+  "checked": "2026-12-01"
  }
 ]
