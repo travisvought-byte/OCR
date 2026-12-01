@@ -794,5 +794,21 @@
   "url": "https://nabvetsmd.org/",
   "source": "https://nabvetsmd.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-real-estate-brokers-of-baltimore",
+  "name": "Real Estate Brokers of Baltimore",
+  "place": "Baltimore, Maryland",
+  "need": "housing",
+  "also": [
+   "business"
+  ],
+  "what": "Baltimore's NAREB affiliate since 1948, a trade group of Black real estate agents, brokers, lenders and other housing professionals. It runs continuing education classes for agents and works to widen homeownership.",
+  "who": "Real estate professionals in the Baltimore area",
+  "start": "Check the events page for its next class or meeting, or call the office.",
+  "phone": "410-542-8118",
+  "url": "https://realestatebrokersofbaltimore.com/",
+  "source": "https://realestatebrokersofbaltimore.com/events",
+  "checked": "2026-12-01"
  }
 ]

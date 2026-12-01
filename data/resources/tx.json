@@ -1210,5 +1210,22 @@
   "url": "https://sabrep.org/",
   "source": "https://sabrep.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-texas-alliance-black-school-educators",
+  "name": "Texas Alliance of Black School Educators (TABSE)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "work",
+   "join"
+  ],
+  "what": "Texas affiliate of the National Alliance of Black School Educators. It runs a yearly state conference, leadership courses and masterclasses, graduate scholarships through a university partner, and a job board.",
+  "who": "Black educators, school leaders and board members across Texas",
+  "start": "Sign up on the membership page, or register for the annual state conference on its site.",
+  "phone": "",
+  "url": "https://tabse.net/",
+  "source": "https://tabse.net/",
+  "checked": "2026-12-01"
  }
 ]
