@@ -375,5 +375,22 @@
   "url": "https://normanjuneteenth.com/",
   "source": "https://normanjuneteenth.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-prince-hall-grand-lodge-of-oklahoma",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Oklahoma",
+  "place": "Muskogee, Oklahoma",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Oklahoma's Prince Hall Masonic grand lodge, with lodges across the state, the Oklahoma Prince Hall Foundation and pages on Prince Hall and Oklahoma lodge history. It lists registration for its 135th yearly gathering in 2027.",
+  "who": "Prince Hall Masons and men interested in joining in Oklahoma",
+  "start": "Read the How to Join page or call the grand lodge office at 918-683-3123.",
+  "phone": "918-683-3123",
+  "url": "https://www.mwglofokpha.com/",
+  "source": "https://www.mwglofokpha.com/",
+  "checked": "2026-12-01"
  }
 ]

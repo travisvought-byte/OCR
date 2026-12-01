@@ -1162,5 +1162,87 @@
   "url": "https://www.jackandjillchicago.org/",
   "source": "https://www.jackandjillchicago.org/public-service.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-evanston-north-shore-branch",
+  "name": "NAACP Evanston/North Shore Branch",
+  "place": "Evanston, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with standing committees, a scholarship program, Souls to the Polls early-voting drives in 2026 and an annual Freedom Fund Banquet (November 2026). It also posts know-your-rights and hate-crime information.",
+  "who": "Black residents and allies in Evanston and the North Shore",
+  "start": "Call the branch or use the Become a Member page to join, then watch the events calendar for meetings and voter drives.",
+  "phone": "224-935-0023",
+  "url": "https://www.evanstonnaacp.org/",
+  "source": "https://evanstonnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-chicago-southside-branch",
+  "name": "NAACP Chicago Southside Branch",
+  "place": "Chicago, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch on Chicago's South Side working on criminal justice, environmental justice and health, education, development and voting rights, including work on the city's lead crisis. It holds monthly membership meetings on Zoom through 2026.",
+  "who": "Black residents and allies on Chicago's South Side",
+  "start": "Join a monthly general membership meeting on Zoom (Saturdays at noon) or sign up on the membership page.",
+  "phone": "773-429-9830",
+  "url": "https://naacpcss.org/",
+  "source": "https://naacpcss.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-bloomington-normal-branch",
+  "name": "Bloomington-Normal NAACP",
+  "place": "Normal, Illinois",
+  "need": "organize",
+  "also": [
+   "lead"
+  ],
+  "what": "Local NAACP branch with a youth council, two scholarships (including a nursing scholarship) and a yearly Freedom Fund Gala. Its site links to an online form for reporting hate incidents.",
+  "who": "Black residents and allies in Bloomington-Normal",
+  "start": "Use the Contact Us form on the site to get involved, or check the Events page for the next gala and youth council activity.",
+  "phone": "",
+  "url": "https://bnnaacp.org/",
+  "source": "https://bnnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-springfield-branch",
+  "name": "Springfield Branch NAACP (Unit 3032)",
+  "place": "Springfield, Illinois",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings open to the public, standing committees, a youth achievement program and the long-running Lincoln-Douglass Freedom Fund Banquet. Its Legal Redress link offers a complaint form.",
+  "who": "Black residents and allies in Springfield and Sangamon County",
+  "start": "Attend a general membership meeting on the 4th Wednesday at 6 pm at Union Baptist Church, 1405 E Monroe St, or join online.",
+  "phone": "217-789-2721",
+  "url": "https://springfieldnaacp.org/",
+  "source": "https://springfieldnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-east-st-louis-branch",
+  "name": "East St. Louis NAACP Branch #3013",
+  "place": "East St. Louis, Illinois",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with standing committees and an ACT-SO program that sends students to the national ACT-SO competition. Its site has a page for filing a complaint.",
+  "who": "Black residents and allies in East St. Louis and the Metro East",
+  "start": "Call the branch or use the membership page to join, and use the File a Complaint page if you need help.",
+  "phone": "618-271-4698",
+  "url": "https://www.naacpestl.org/",
+  "source": "https://naacpestl.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -804,5 +804,22 @@
   "url": "https://www.nolajuneteenthfestival.org/",
   "source": "https://www.nolajuneteenthfestival.org/about",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-100-black-men-metro-baton-rouge",
+  "name": "100 Black Men of Metro Baton Rouge",
+  "place": "Baton Rouge, Louisiana",
+  "need": "school",
+  "also": [
+   "health",
+   "lead"
+  ],
+  "what": "Local chapter of 100 Black Men of America built around mentoring. Its Project Excel program mentors Black boys in grades 6 to 12, alongside ACT prep, a book club, a STEM and robotics summer academy, financial literacy classes and health programs.",
+  "who": "Black boys and young men in grades 6 to 12 and college students in the Baton Rouge area.",
+  "start": "Call 225-356-9444 or check the programs page to enroll a student in Project Excel, or see the membership page to become a mentor.",
+  "phone": "225-356-9444",
+  "url": "https://100blackmenmetrobr.org/",
+  "source": "https://100blackmenmetrobr.org/programs/",
+  "checked": "2026-12-01"
  }
 ]

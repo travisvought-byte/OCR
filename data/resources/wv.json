@@ -218,5 +218,21 @@
   "url": "https://www.wvbhf.com/",
   "source": "https://www.wvbhf.com/",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "wv-prince-hall-grand-lodge-of-west-virginia",
+  "name": "Most Worshipful Prince Hall Grand Lodge of West Virginia",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "West Virginia's Prince Hall Masonic grand lodge, which holds a yearly Grand Communication. Its site highlights a school backpack drive, holiday stockings for troops overseas and the story of Prince Hall.",
+  "who": "Prince Hall Masons and their families in West Virginia",
+  "start": "Check the site's calendar and news blog, or use its contact page to ask about local lodges.",
+  "phone": "",
+  "url": "https://mwphglwv.org/",
+  "source": "https://mwphglwv.org/",
+  "checked": "2026-12-01"
  }
 ]

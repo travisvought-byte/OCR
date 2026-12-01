@@ -449,5 +449,22 @@
   "url": "https://www.albinamusictrust.org/",
   "source": "https://www.albinamusictrust.org/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "or-prince-hall-grand-lodge-of-oregon-idaho-montana",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Oregon, Idaho and Montana",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Prince Hall Masonic grand lodge serving Oregon, Idaho and Montana since 1891. Its site lists active lodges, the 2025-26 grand officers and a page on Prince Hall's history.",
+  "who": "Prince Hall Masons and prospective members in Oregon, Idaho and Montana",
+  "start": "Open the site's Join page or the Active Lodges list to find a lodge nearby.",
+  "phone": "",
+  "url": "https://www.mwphgloridmt.org/",
+  "source": "https://www.mwphgloridmt.org/members-2",
+  "checked": "2026-12-01"
  }
 ]

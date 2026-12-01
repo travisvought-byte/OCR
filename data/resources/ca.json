@@ -1563,5 +1563,72 @@
   "url": "https://lacountystentorians.org/",
   "source": "https://lacountystentorians.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-monterey-county-branch",
+  "name": "NAACP Monterey County Branch",
+  "place": "Seaside, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that holds monthly member meetings in Seaside, runs an education committee and a community grant program, and hosts a youth leadership summit set for December 2026. Its site has a human rights complaint form.",
+  "who": "Black residents and allies in Monterey County",
+  "start": "Attend a general membership meeting, held the 4th Thursday of each month at 7 pm at the Oldemeyer Center in Seaside, or join through the membership page.",
+  "phone": "",
+  "url": "https://montereynaacp.org/",
+  "source": "https://montereynaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-santa-cruz-county-branch",
+  "name": "NAACP Santa Cruz County Branch",
+  "place": "Santa Cruz, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch working on civic engagement, criminal justice, education, climate justice and economic opportunity, with a Black health initiative, scholarships and a community resource page. It has a page for reporting discrimination.",
+  "who": "Black residents and allies in Santa Cruz County",
+  "start": "Call the branch or use the Join page, and use the Report Discrimination page if you need to report an incident.",
+  "phone": "831-429-2266",
+  "url": "https://www.naacpsantacruz.com/",
+  "source": "https://www.naacpsantacruz.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-santa-rosa-sonoma-county-branch",
+  "name": "NAACP Santa Rosa-Sonoma County Branch",
+  "place": "Santa Rosa, California",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch (unit 1074B) with monthly meetings, a youth council and ACT-SO, wellness programs at its H.I.V.E. space, holiday and back-to-school drives, and 2026 president's reports and policy statements. It takes discrimination and legal redress complaints, including about schools.",
+  "who": "Black residents and allies in Sonoma County",
+  "start": "Check the Monthly Meeting page and join through the membership page, or file a discrimination complaint online.",
+  "phone": "",
+  "url": "https://naacpsantarosasonomaco.org/",
+  "source": "https://naacpsantarosasonomaco.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-naacp-north-san-diego-county-branch",
+  "name": "NAACP North San Diego County Branch",
+  "place": "Oceanside, California",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch whose signature events include a yearly Juneteenth celebration (2026), MLK weekend, a back-to-school event and the Blue and Gold Freedom Fund Awards Gala, plus ACT-SO for students and a Women in NAACP group.",
+  "who": "Black residents and allies in North San Diego County",
+  "start": "Call the branch or join through the membership page, then watch for its Juneteenth and MLK weekend events.",
+  "phone": "760-754-9686",
+  "url": "https://www.nsdcnaacp.org/",
+  "source": "https://www.nsdcnaacp.org/juneteenth",
+  "checked": "2026-12-01"
  }
 ]

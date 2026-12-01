@@ -408,5 +408,53 @@
   "url": "https://www.jackandjillphoenix.org/",
   "source": "https://www.jackandjillphoenix.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-naacp-greater-huachuca-area-branch",
+  "name": "NAACP Greater Huachuca Area Branch",
+  "place": "Sierra Vista, Arizona",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch serving Sierra Vista, Fort Huachuca and Cochise County. Its site lists education and health and wellness work and community events such as a 2026 MLK Health and Wellness Fair and 2027 MLK Days of Service and blood drive.",
+  "who": "Sierra Vista, Fort Huachuca and Cochise County residents",
+  "start": "Use the Become a Member page to join, then follow the events listed on the site.",
+  "phone": "",
+  "url": "https://www.naacpghb.org/",
+  "source": "https://www.naacpghb.org/become-a-member",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-naacp-tucson-branch",
+  "name": "NAACP Tucson Branch",
+  "place": "Tucson, Arizona",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch for the Tucson area. Its 2026 events page lists a criminal justice webinar, voting reminders for the primary, a kids storytime and the annual Freedom Fund event, and the site has executive and standing committee pages.",
+  "who": "Tucson-area residents",
+  "start": "Check the Events page for upcoming programs, or join or renew on the Membership page.",
+  "phone": "",
+  "url": "https://www.naacptucson.com/",
+  "source": "https://www.naacptucson.com/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "az-naacp-maricopa-county-branch",
+  "name": "NAACP Maricopa County Branch",
+  "place": "Phoenix, Arizona",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch covering Maricopa County, including central Phoenix. It runs back-to-school and jobs and career programs, invites members into voter registration drives, and has its 2027 Freedom Fund Dinner and community awards on the calendar.",
+  "who": "Phoenix and Maricopa County residents",
+  "start": "Call the branch or join online through the Membership page.",
+  "phone": "602-252-4064",
+  "url": "https://www.maricopanaacp.org/",
+  "source": "https://www.maricopanaacp.org/savethedate",
+  "checked": "2026-12-01"
  }
 ]

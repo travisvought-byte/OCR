@@ -838,5 +838,105 @@
   "url": "https://www.novabpw.org/",
   "source": "https://www.novabpw.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-fairfax-county-branch",
+  "name": "Fairfax County NAACP",
+  "place": "Fairfax, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with education, health, criminal justice and political action committees, a youth council, a scholarship and a 2026 advocacy agenda. Its site has a form to file a discrimination complaint.",
+  "who": "Black residents and allies in Fairfax County",
+  "start": "Fill out the membership application on the site, or use the complaint intake form if you face discrimination.",
+  "phone": "",
+  "url": "https://www.fairfaxnaacp.org/",
+  "source": "https://www.fairfaxnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-albemarle-charlottesville-branch",
+  "name": "NAACP Albemarle-Charlottesville Branch",
+  "place": "Charlottesville, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that holds branch meetings on Zoom (including a November 2026 session with the police chief), runs a political action committee and hosted a 2026 congressional candidates forum.",
+  "who": "Black residents and allies in Charlottesville and Albemarle County",
+  "start": "Join a branch meeting on Zoom or sign up through the Join Us page.",
+  "phone": "",
+  "url": "https://albemarle-cvillenaacp.org/",
+  "source": "https://www.albemarle-cvillenaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-alexandria-branch",
+  "name": "Alexandria NAACP (Branch 7043)",
+  "place": "Alexandria, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch that meets monthly at the Charles Houston Recreation Center, keeps an events calendar and joined a 2026 remembrance event with the Alexandria Community Remembrance Project. Its site has a discrimination complaint form.",
+  "who": "Black residents and allies in Alexandria",
+  "start": "Attend a meeting on the fourth Thursday at 7 pm (not November or December) at the Charles Houston Recreation Center, or call the branch.",
+  "phone": "703-684-6190",
+  "url": "https://www.alexandrianaacp.org/",
+  "source": "https://www.alexandrianaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-prince-william-branch",
+  "name": "Prince William NAACP",
+  "place": "Manassas, Virginia",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with criminal justice, education, health, housing, political action and youth committees, an ACT-SO program, a Black business portal, volunteer and intern openings and a 2026 unit calendar. It invites people facing discrimination to submit a complaint.",
+  "who": "Black residents and allies in Prince William County",
+  "start": "Call the branch or fill out the membership and renewal application, and check the 2026 unit calendar for meetings.",
+  "phone": "571-357-3008",
+  "url": "https://pwnaacp.org/",
+  "source": "https://pwnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-naacp-henrico-county-branch",
+  "name": "NAACP Henrico County Branch",
+  "place": "Henrico, Virginia",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch that meets monthly, sets a legislative agenda on education, health care and housing, hosts town halls and holds a Freedom Fund Gala (2026). Its site has a link for filing a complaint.",
+  "who": "Black residents and allies in Henrico County",
+  "start": "Come to a branch meeting on the first Tuesday of the month or use the Become a Member link on the site.",
+  "phone": "",
+  "url": "https://henricovanaacp.org/",
+  "source": "https://henricovanaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-prince-hall-grand-lodge-of-virginia",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Virginia",
+  "place": "Richmond, Virginia",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Virginia's Prince Hall Masonic grand lodge, based in Richmond, with a full calendar of schools of instruction and lodge visits in December 2026 and pages on Virginia Prince Hall history.",
+  "who": "Prince Hall Masons and men seeking to join in Virginia",
+  "start": "Open the Become a Freemason page and its Start Your Journey button.",
+  "phone": "",
+  "url": "https://mwphglva.org/",
+  "source": "https://mwphglva.org/",
+  "checked": "2026-12-01"
  }
 ]

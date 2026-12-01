@@ -308,5 +308,22 @@
   "url": "https://www.fomlk.com/",
   "source": "https://www.fomlk.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-prince-hall-grand-lodge-of-iowa",
+  "name": "Most Worshipful Prince Hall Grand Lodge of Iowa",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Grand lodge for Prince Hall Masons in Iowa, with lodges in Des Moines, Sioux City, Cedar Rapids, Davenport and Waterloo plus an Eastern Star grand chapter. It has a foundation and lists a fundraiser for a Prince Hall exhibit at Fort Des Moines running through March 2027.",
+  "who": "Prince Hall Masons, Eastern Star members and men curious about joining in Iowa",
+  "start": "Open the Start Your Journey section of the site, or check its calendars for lodge and chapter meetings.",
+  "phone": "",
+  "url": "https://www.mwphglia.org/",
+  "source": "https://www.mwphglia.org/",
+  "checked": "2026-12-01"
  }
 ]

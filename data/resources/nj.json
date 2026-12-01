@@ -666,5 +666,22 @@
   "url": "https://www.centraljersey-nanbpwc.org/",
   "source": "https://www.centraljersey-nanbpwc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-prince-hall-grand-lodge-of-new-jersey",
+  "name": "Most Worshipful Prince Hall Grand Lodge of New Jersey",
+  "place": "Statewide",
+  "need": "gather",
+  "also": [
+   "fund",
+   "roots"
+  ],
+  "what": "New Jersey's Prince Hall Masonic grand lodge, with a charity foundation, the Tracey C. Barnes Scholarship Fund and events like its Prince Hall Community Day Festival. Recent work includes education and breast cancer awareness efforts and hurricane relief giving.",
+  "who": "Prince Hall Masons, students and families in New Jersey",
+  "start": "Use the site's Lodge Locator to find a lodge near you.",
+  "phone": "",
+  "url": "https://www.mwphglnj.com/",
+  "source": "https://www.mwphglnj.com/",
+  "checked": "2026-12-01"
  }
 ]

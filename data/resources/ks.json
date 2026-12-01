@@ -293,5 +293,38 @@
   "url": "https://www.coreofwichita.org/",
   "source": "https://www.coreofwichita.org/juneteenthictschedule",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-johnson-county-naacp",
+  "name": "Johnson County NAACP (Northeast Johnson County Branch)",
+  "place": "Overland Park, Kansas",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch for Johnson County that holds monthly general membership meetings and posts a 2026 events calendar. Its committees cover health, education and scholarships, political action and voter education, a youth council and ACT-SO, and legal redress for discrimination complaints in housing, jobs and schools.",
+  "who": "Johnson County residents and families",
+  "start": "Attend a monthly general membership meeting at Shawnee Church of the Nazarene or use the Join Us page to become a member.",
+  "phone": "",
+  "url": "https://www.jcnaacp.org/",
+  "source": "https://www.jcnaacp.org",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-prince-hall-grand-lodge-of-kansas",
+  "name": "Prince Hall Grand Lodge of Kansas",
+  "place": "Topeka, Kansas",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "Kansas's Prince Hall Masonic grand lodge, based at its Grand East building in Topeka. Its site has pages on Prince Hall and Kansas history and lists events such as a Community Day.",
+  "who": "Prince Hall Masons and their communities in Kansas",
+  "start": "Check the events page, or use the site's Contact Us page to reach the grand lodge.",
+  "phone": "",
+  "url": "https://www.mwphglks.com/",
+  "source": "https://www.mwphglks.com/events",
+  "checked": "2026-12-01"
  }
 ]

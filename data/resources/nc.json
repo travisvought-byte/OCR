@@ -1043,5 +1043,36 @@
   "url": "https://gsonanbpwc.org/",
   "source": "https://gsonanbpwc.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-prince-hall-grand-lodge-of-north-carolina",
+  "name": "Most Worshipful Prince Hall Grand Lodge of North Carolina",
+  "place": "Durham, North Carolina",
+  "need": "gather",
+  "also": [
+   "fund",
+   "roots"
+  ],
+  "what": "North Carolina's Prince Hall Masonic grand lodge, headquartered on East Main Street in Durham. Its site posts a 2026 scholarship application, a veterans affairs section and pages on Prince Hall Freemasonry and past state grand masters.",
+  "who": "Prince Hall Masons, students and veterans in North Carolina",
+  "start": "Call 919-683-3147 or download the scholarship application from the home page.",
+  "phone": "919-683-3147",
+  "url": "https://mwphglnc.us/",
+  "source": "https://mwphglnc.us/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-grand-chapter-oes-pha-north-carolina",
+  "name": "Grand Chapter Order of the Eastern Star, PHA, North Carolina",
+  "place": "Durham, North Carolina",
+  "need": "gather",
+  "also": [],
+  "what": "North Carolina's Prince Hall Eastern Star grand chapter, sharing a Durham headquarters with the state's Prince Hall Grand Lodge. Its site posts registration materials for the 2026 Annual Grand Chapter Session, forms, a newsletter and a veterans affairs section.",
+  "who": "Eastern Star members and chapters across North Carolina",
+  "start": "Call the grand chapter office at 919-683-6368 or see the Forms page for session materials.",
+  "phone": "919-683-6368",
+  "url": "https://gcoesphanc.org/",
+  "source": "https://gcoesphanc.org/forms/",
+  "checked": "2026-12-01"
  }
 ]
