@@ -543,5 +543,55 @@
   "url": "https://nbna.org/chapters/north-shore-black-nurses-association/",
   "source": "https://nbna.org/chapters/north-shore-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-100-black-men-chicago",
+  "name": "100 Black Men of Chicago",
+  "place": "Chicago, Illinois",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Chicago mentoring group with education, health and wellness, and economic programs for youth, plus a yearly holiday toy drive.",
+  "who": "Black youth in the Chicago area and men who want to mentor",
+  "start": "Use the Contact Us or Volunteer page on its website.",
+  "phone": "",
+  "url": "https://www.100bmc.org/",
+  "source": "https://www.100bmc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-100-black-men-central-illinois",
+  "name": "100 Black Men of Central Illinois",
+  "place": "Bloomington, Illinois",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Central Illinois chapter offering mentoring, one-on-one tutoring, scholarships and community events.",
+  "who": "Black youth in central Illinois and men who want to mentor",
+  "start": "Send a note through the contact page on its website.",
+  "phone": "",
+  "url": "https://www.100bmci.org/",
+  "source": "https://www.100bmci.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-chicago-chapter-nbna",
+  "name": "Chicago Chapter National Black Nurses Association",
+  "place": "Chicago, Illinois",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Chicago NBNA chapter, active since 1973, offering scholarships, nursing education and health policy work, plus local National Black Nurses Day events.",
+  "who": "Black nurses, nursing students and Chicago communities",
+  "start": "Email info@chicagochapternbna.org, write to PO Box 4612, Chicago, IL 60680, or use Join or Renew on its website.",
+  "phone": "",
+  "url": "https://chicagochapternbna.org/",
+  "source": "https://chicagochapternbna.org/",
+  "checked": "2026-12-01"
  }
 ]

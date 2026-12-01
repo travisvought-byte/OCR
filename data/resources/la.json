@@ -490,5 +490,55 @@
   "url": "https://www.gram.edu/",
   "source": "https://www.gram.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-100-black-men-st-mary-parish",
+  "name": "100 Black Men of St. Mary Parish",
+  "place": "Patterson, Louisiana",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "St. Mary Parish chapter that raises scholarship money through events like Fishing for Scholarships and a long-running 5K, and runs the Four for the Future youth program.",
+  "who": "Black youth and families in St. Mary Parish",
+  "start": "Click Join the 100 on its website, use its contact form, or write to PO Box 2955, Patterson, LA 70392.",
+  "phone": "",
+  "url": "https://www.100blackmenofstmary.com/",
+  "source": "https://www.100blackmenofstmary.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-100-black-men-greater-lafayette",
+  "name": "100 Black Men of Greater Lafayette",
+  "place": "Lafayette, Louisiana",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Lafayette chapter built around mentoring, with education, health and wellness, money-skills and leadership programs, and a 2026 fundraising gala.",
+  "who": "Black youth in the Lafayette area and men who want to mentor",
+  "start": "New members need a current member to sponsor them; download the application from its website, use the contact page, or write to PO Box 61792, Lafayette, LA 70596.",
+  "phone": "",
+  "url": "https://100bmogl.org/",
+  "source": "https://100bmogl.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-shreveport-black-nurses-association",
+  "name": "Shreveport Black Nurses Association",
+  "place": "Shreveport, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Shreveport NBNA chapter, active since 1979, focused on health promotion and prevention, with continuing education for nurses.",
+  "who": "Black nurses and nursing students in Shreveport",
+  "start": "Use the membership link or the contact form on its website.",
+  "phone": "",
+  "url": "https://sbna.nursingnetwork.com/",
+  "source": "https://sbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
  }
 ]

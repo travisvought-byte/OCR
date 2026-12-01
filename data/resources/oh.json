@@ -11957,5 +11957,39 @@
   "url": "https://nbna.org/chapters/stark-county-bna/",
   "source": "https://nbna.org/chapters/stark-county-bna/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-bna-greater-cincinnati",
+  "name": "Black Nurses Association of Greater Cincinnati",
+  "place": "Cincinnati, Ohio",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Small Cincinnati NBNA chapter, started in 1973, that mentors and supports Black nurses and nursing students. Its site shares public health information, scholarship recipients and an annual gala.",
+  "who": "Black nurses, nursing students and Greater Cincinnati families",
+  "start": "Use the membership or contact page on its website, or email bnagc2018@gmail.com.",
+  "phone": "",
+  "url": "https://bnagc.org/",
+  "source": "https://bnagc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-columbus-black-nurses-association",
+  "name": "Columbus Black Nurses Association",
+  "place": "Columbus, Ohio",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Columbus NBNA chapter that runs the CBNA/MONI mentoring program, gives yearly academic scholarships, and holds an annual banquet.",
+  "who": "Black nurses, nursing students and mentees in central Ohio",
+  "start": "Email cbna.ohio@gmail.com to ask for a membership application, or call 614-702-7056.",
+  "phone": "614-702-7056",
+  "url": "https://www.cbnaohio.com/",
+  "source": "https://www.cbnaohio.com/",
+  "checked": "2026-12-01"
  }
 ]

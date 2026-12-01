@@ -176,6 +176,20 @@
 "Fresno"
 ]
 ],
+"CA|Irvine, California": [
+[
+33.6695,
+-117.8231,
+"Irvine"
+]
+],
+"CA|Long Beach, California": [
+[
+33.767,
+-118.1892,
+"Long Beach"
+]
+],
 "CA|Los Angeles, California": [
 [
 34.0522,
@@ -509,6 +523,13 @@
 ]
 ],
 "GA|College Park, Georgia": [],
+"GA|Columbus, Georgia": [
+[
+32.461,
+-84.9877,
+"Columbus"
+]
+],
 "GA|Dublin, Georgia": [
 [
 32.5404,
@@ -767,6 +788,13 @@
 "Indianapolis"
 ]
 ],
+"IN|Merrillville, Indiana": [
+[
+41.4828,
+-87.3328,
+"Merrillville"
+]
+],
 "IN|South Bend, Indiana": [
 [
 41.6834,
@@ -872,6 +900,7 @@
 "New Orleans"
 ]
 ],
+"LA|Patterson, Louisiana": [],
 "LA|Plaquemine, Louisiana": [],
 "LA|Shreveport, Louisiana": [
 [
@@ -977,6 +1006,7 @@
 ]
 ],
 "MD|Denton, Maryland": [],
+"MD|Largo, Maryland": [],
 "MD|North Potomac, Maryland": [
 [
 39.0829,
@@ -1006,6 +1036,7 @@
 "Silver Spring"
 ]
 ],
+"MD|Southern Maryland, Maryland": [],
 "MD|Statewide": [],
 "MD|Suitland, Maryland": [
 [
@@ -1108,6 +1139,7 @@
 ]
 ],
 "MI|Statewide": [],
+"MI|West Michigan, Michigan": [],
 "MN|Minneapolis and St. Paul, Minnesota": [
 [
 44.98,
@@ -1153,6 +1185,7 @@
 ],
 "MN|Statewide": [],
 "MN|Statewide (Minnesota, North Dakota and South Dakota)": [],
+"MN|Twin Cities, Minnesota": [],
 "MO|Ferguson, Missouri": [
 [
 38.7442,
@@ -1256,6 +1289,7 @@
 "Asheville"
 ]
 ],
+"NC|Central North Carolina, North Carolina": [],
 "NC|Charlotte, North Carolina": [
 [
 35.2271,
@@ -1406,6 +1440,13 @@
 ]
 ],
 "NH|Statewide": [],
+"NJ|East Brunswick, New Jersey": [
+[
+40.4279,
+-74.416,
+"East Brunswick"
+]
+],
 "NJ|Elizabeth, New Jersey": [
 [
 40.664,
@@ -1420,11 +1461,27 @@
 "Jersey City"
 ]
 ],
+"NJ|Lyons, New Jersey": [],
+"NJ|Neptune, New Jersey": [],
 "NJ|Newark, New Jersey": [
 [
 40.7357,
 -74.1724,
 "Newark"
+]
+],
+"NJ|Sewell, New Jersey": [
+[
+39.7665,
+-75.1443,
+"Sewell"
+]
+],
+"NJ|Somerset, New Jersey": [
+[
+40.4976,
+-74.4885,
+"Somerset"
 ]
 ],
 "NJ|Statewide": [],
@@ -1442,6 +1499,13 @@
 35.0845,
 -106.6511,
 "Albuquerque"
+]
+],
+"NM|Las Cruces, New Mexico": [
+[
+32.3123,
+-106.7783,
+"Las Cruces"
 ]
 ],
 "NM|Statewide": [],
@@ -1505,6 +1569,13 @@
 42.0987,
 -75.918,
 "Binghamton"
+]
+],
+"NY|Brentwood, New York": [
+[
+40.7812,
+-73.2462,
+"Brentwood"
 ]
 ],
 "NY|Brooklyn, New York": [
@@ -1967,6 +2038,13 @@
 "Austin"
 ]
 ],
+"TX|Beaumont, Texas": [
+[
+30.0861,
+-94.1018,
+"Beaumont"
+]
+],
 "TX|Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas": [
 [
 32.7831,
@@ -2265,6 +2343,13 @@
 43.0389,
 -87.9065,
 "Milwaukee"
+]
+],
+"WI|Racine, Wisconsin": [
+[
+42.7261,
+-87.7828,
+"Racine"
 ]
 ],
 "WI|Statewide": [],

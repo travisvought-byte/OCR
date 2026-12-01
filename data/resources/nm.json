@@ -180,5 +180,22 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-bna-new-mexico-el-paso",
+  "name": "Black Nurses Association of New Mexico and El Paso",
+  "place": "Las Cruces, New Mexico",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "NBNA chapter covering New Mexico and El Paso, Texas. It holds health fairs and screenings, gives health education, mentors future nurses and raises money for scholarships.",
+  "who": "Black nurses, nursing students and communities in New Mexico and El Paso",
+  "start": "Email bnanmep@gmail.com or use the membership page on its website.",
+  "phone": "",
+  "url": "https://bnanmep.nbna.org/",
+  "source": "https://bnanmep.nbna.org/",
+  "checked": "2026-12-01"
  }
 ]

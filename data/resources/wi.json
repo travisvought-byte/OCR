@@ -277,5 +277,22 @@
   "url": "https://nbna.org/chapters/milwaukee-chapter-black-nurses-association-inc/",
   "source": "https://nbna.org/chapters/milwaukee-chapter-black-nurses-association-inc/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-racine-kenosha-black-nurses-association",
+  "name": "Racine Kenosha Chapter of the National Black Nurses Association",
+  "place": "Racine, Wisconsin",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Racine and Kenosha NBNA chapter that gives scholarships to local student nurses and runs health fairs and health education.",
+  "who": "Black nurses, student nurses and Racine-Kenosha families",
+  "start": "Call 262-237-8471, email racine.kenosha.wi.chapter.nbna@gmail.com, or use the membership page on its website.",
+  "phone": "262-237-8471",
+  "url": "https://rkbna.nbna.org/",
+  "source": "https://rkbna.nbna.org/",
+  "checked": "2026-12-01"
  }
 ]

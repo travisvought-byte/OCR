@@ -158,5 +158,39 @@
   "url": "https://www.lasvegasnba.org/",
   "source": "https://www.lasvegasnba.org/aboutus",
   "checked": "2026-11-30"
+ },
+ {
+  "id": "nv-100-black-men-las-vegas",
+  "name": "100 Black Men of Las Vegas",
+  "place": "Las Vegas, Nevada",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Las Vegas chapter, named a 2025 chapter of the year, with CrossRoads mentoring, Collegiate 100, scholarships, a Black history quiz bowl, STEM, and youth investing clubs.",
+  "who": "Black youth in Las Vegas and men who want to mentor",
+  "start": "Call 702-720-1273, email info@100blackmenlasvegas.org, or click Become a Member on its website.",
+  "phone": "702-720-1273",
+  "url": "https://100blackmenlasvegas.org/",
+  "source": "https://100blackmenlasvegas.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-southern-nevada-black-nurses-association",
+  "name": "Southern Nevada Black Nurses Association",
+  "place": "Las Vegas, Nevada",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Las Vegas NBNA chapter that holds community health fairs and holiday food giveaways, with nursing scholarships, mentoring and education.",
+  "who": "Black nurses, nursing students and Las Vegas families",
+  "start": "Call 702-771-3392, write to PO Box 270586, Las Vegas, NV 89127, or use the membership page on its website.",
+  "phone": "702-771-3392",
+  "url": "https://snbnalv.org/",
+  "source": "https://snbnalv.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -535,5 +535,72 @@
   "url": "https://concordfcu.org/",
   "source": "https://concordfcu.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-100-black-men-syracuse",
+  "name": "100 Black Men of Syracuse",
+  "place": "Syracuse, New York",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Central New York chapter, active since 2008, with STEP-1 mentoring, a Saturday Academy, career guidance, STEM and public speaking, a youth financial literacy program, and scholarships.",
+  "who": "Black youth ages 6-19 in Central New York and men who want to mentor",
+  "start": "Call 315-443-8749, visit 2610 S. Salina St., Syracuse, or use Become a Member on its website.",
+  "phone": "315-443-8749",
+  "url": "https://100blackmensyr.org/",
+  "source": "https://100blackmensyr.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-new-york-black-nurses-association",
+  "name": "New York Black Nurses Association",
+  "place": "New York, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New York City NBNA chapter founded in 1971 that has given nursing scholarships for more than 30 years, does health screening and education, tutors nursing students, and backs Black maternal health bills.",
+  "who": "Black nurses, nursing students and New York City communities",
+  "start": "Call 718-902-2131, email info@nybna.org, or use the membership page on its website.",
+  "phone": "718-902-2131",
+  "url": "https://nybna.org/",
+  "source": "https://nybna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-rochester-black-nurses-association",
+  "name": "Rochester Black Nurses Association",
+  "place": "Rochester, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Rochester NBNA chapter offering health education and screening on diabetes, heart disease, cancer and mental health, plus nursing scholarships.",
+  "who": "Black nurses, nursing students and Rochester residents",
+  "start": "Call 585-210-8374, email nbna.rochester@gmail.com, or use the membership page on its website.",
+  "phone": "585-210-8374",
+  "url": "https://www.rocbna.org/",
+  "source": "https://www.rocbna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-suffolk-county-black-nurses-association",
+  "name": "Suffolk County Black Nurses Association",
+  "place": "Brentwood, New York",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Long Island NBNA chapter doing blood pressure checks and hypertension education at community festivals, mental health and diabetes awareness events, and scholarships.",
+  "who": "Black nurses, nursing students and Suffolk County residents",
+  "start": "Call 631-805-1430, email suffolkcountybna@hotmail.com, or use the Join Us page on its website.",
+  "phone": "631-805-1430",
+  "url": "https://www.suffolkcountybna.com/",
+  "source": "https://www.suffolkcountybna.com/",
+  "checked": "2026-12-01"
  }
 ]

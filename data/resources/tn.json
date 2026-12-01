@@ -532,5 +532,22 @@
   "url": "https://www.abcnash.edu/",
   "source": "https://www.abcnash.edu/contact-us/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-memphis-riverbluff-black-nurses-association",
+  "name": "Memphis-Riverbluff Black Nurses Association",
+  "place": "Memphis, Tennessee",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Memphis NBNA chapter that holds monthly meetings for Black nurses and offers chapter membership and continuing education.",
+  "who": "Black nurses and nursing students in Memphis",
+  "start": "Use the chapter membership page or contact form on its website; meetings are the third Saturday at 3 p.m., with the place sent by email.",
+  "phone": "",
+  "url": "https://memphisbna.nursingnetwork.com/",
+  "source": "https://memphisbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
  }
 ]

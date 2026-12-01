@@ -446,5 +446,90 @@
   "url": "https://nbna.org/chapters/southwest-michigan-black-nurses-association/",
   "source": "https://nbna.org/chapters/southwest-michigan-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-100-black-men-greater-detroit",
+  "name": "100 Black Men of Greater Detroit",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Detroit chapter running Project Success mentoring, oratorical contests, and health and wellness programs.",
+  "who": "Black youth in the Detroit area and men who want to mentor",
+  "start": "Call 313-874-4811, email info@100blackmendetroit.org, or read How to Join on its website.",
+  "phone": "313-874-4811",
+  "url": "https://www.100blackmendetroit.org/",
+  "source": "https://www.100blackmendetroit.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-detroit-black-nurses-association",
+  "name": "Detroit Black Nurses Association",
+  "place": "Detroit, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Long-running Detroit chapter that has held blood pressure and diabetes screenings with nursing students, mentoring, scholarships and health talks on topics like sickle cell.",
+  "who": "Black nurses, nursing students and Detroit residents",
+  "start": "Use the Join or Contact page on its website.",
+  "phone": "",
+  "url": "https://detroitblacknurses.wixsite.com/mysite/home",
+  "source": "https://detroitblacknurses.wixsite.com/mysite/home",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-grand-rapids-black-nurses-association",
+  "name": "Grand Rapids Black Nurses Association",
+  "place": "Grand Rapids, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Grand Rapids NBNA chapter offering scholarships and mentoring for nurses, community outreach, an annual gala, and grant-funded community projects.",
+  "who": "Black nurses, nursing students and Grand Rapids communities",
+  "start": "Use the Membership & Connect or Contact Us page on its website.",
+  "phone": "",
+  "url": "https://www.grbna.org/",
+  "source": "https://www.grbna.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-kalamazoo-muskegon-black-nurses-association",
+  "name": "West Michigan, Kalamazoo-Muskegon Black Nurses Association",
+  "place": "West Michigan, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "West Michigan NBNA chapter serving Kalamazoo, Muskegon and nearby towns, with a 2026 scholarship drive, an annual scholarship gala and health advocacy.",
+  "who": "Black nurses and nursing students in west Michigan",
+  "start": "Use the Join Now page or the contact form on its website.",
+  "phone": "",
+  "url": "https://kmmbna.nursingnetwork.com/",
+  "source": "https://kmmbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-lansing-area-black-nurses-association",
+  "name": "Lansing Area Black Nurses Association",
+  "place": "Lansing, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Lansing NBNA chapter that gives local nurses a place to work on the health needs of communities of color, with continuing education.",
+  "who": "Black nurses and nursing students in the Lansing area",
+  "start": "Use the membership link or the contact form on its website.",
+  "phone": "",
+  "url": "https://labna.nursingnetwork.com/",
+  "source": "https://labna.nursingnetwork.com/",
+  "checked": "2026-12-01"
  }
 ]

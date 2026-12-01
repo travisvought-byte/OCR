@@ -420,5 +420,39 @@
   "url": "https://nbna.org/chapters/northwestern-pennsylvania-black-nurses-association/",
   "source": "https://nbna.org/chapters/northwestern-pennsylvania-black-nurses-association/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-pittsburgh-black-nurses-in-action",
+  "name": "Pittsburgh Black Nurses in Action",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Pittsburgh NBNA chapter with scholarship information, community events such as a March of Dimes fundraiser, and continuing education.",
+  "who": "Black nurses and nursing students in Pittsburgh",
+  "start": "Fill out the application page or the contact form on its website.",
+  "phone": "",
+  "url": "https://pittsburghbna.nursingnetwork.com/",
+  "source": "https://pittsburghbna.nursingnetwork.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-southeastern-pennsylvania-black-nurses-association",
+  "name": "Southeastern Pennsylvania Area Black Nurses Association",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Philadelphia-area NBNA chapter, founded in 1982, offering scholarships, continuing education and career resources.",
+  "who": "Black nurses and nursing students in southeastern Pennsylvania",
+  "start": "Use the membership information or contact page on its website, or write to PO Box 4971, Philadelphia, PA 19119.",
+  "phone": "",
+  "url": "https://www.sepabna.org/",
+  "source": "https://www.sepabna.org/",
+  "checked": "2026-12-01"
  }
 ]
