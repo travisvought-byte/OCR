@@ -1128,5 +1128,39 @@
   "url": "https://cptctennis.com/",
   "source": "https://cptctennis.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-ncnw-chicago-central-section",
+  "name": "Chicago Central Section, National Council of Negro Women",
+  "place": "Chicago, Illinois",
+  "need": "organize",
+  "also": [
+   "gather",
+   "join"
+  ],
+  "what": "A Chicago NCNW section that marked its 15th anniversary in 2025. It plans local programs and services for women, children and families.",
+  "who": "Black women and families in Chicago",
+  "start": "Open the Membership page on the section's site or email the section.",
+  "phone": "",
+  "url": "https://www.chgocentralncnw.org/",
+  "source": "https://www.chgocentralncnw.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-jack-and-jill-chicago-chapter",
+  "name": "Jack and Jill of America, Chicago Chapter",
+  "place": "Chicago, Illinois",
+  "need": "school",
+  "also": [
+   "fund",
+   "gather"
+  ],
+  "what": "Chicago chapter of Jack and Jill of America. Each year it gives $1,000 college scholarships through the Chicago Urban League, and its families do service days such as packing groceries for teens and fixing up a school on MLK Day.",
+  "who": "College-bound students and neighborhoods in Chicago",
+  "start": "Read the chapter's public service page for scholarship news and upcoming service days.",
+  "phone": "",
+  "url": "https://www.jackandjillchicago.org/",
+  "source": "https://www.jackandjillchicago.org/public-service.html",
+  "checked": "2026-12-01"
  }
 ]

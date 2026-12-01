@@ -758,5 +758,21 @@
   "url": "https://www.colourofmusic.org/",
   "source": "https://www.colourofmusic.org/about-the-festival",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-annual-black-cowboy-festival",
+  "name": "Annual Black Cowboy Festival",
+  "place": "Rembert, South Carolina",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Yearly festival by the Black Cultural Enlightenment Society celebrating African American cowboys and cowgirls with rodeo events, horse shows, trail rides, music and workshops; the 30th is set for May 27-30, 2027.",
+  "who": "Families, riders and fans of Black cowboy culture",
+  "start": "Buy tickets or book RV camping through the festival website.",
+  "phone": "803-499-9658",
+  "url": "https://www.blackcowboyfestival.net/",
+  "source": "https://www.blackcowboyfestival.net/",
+  "checked": "2026-12-01"
  }
 ]

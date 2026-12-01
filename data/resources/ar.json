@@ -302,5 +302,22 @@
   "url": "https://www.lralumnaedst.org/",
   "source": "https://lralumnaedst.org/presidents-messege",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-jack-and-jill-greater-little-rock-chapter",
+  "name": "Jack and Jill of America, Greater Little Rock Chapter",
+  "place": "Little Rock, Arkansas",
+  "need": "school",
+  "also": [
+   "fund",
+   "gather"
+  ],
+  "what": "Central Arkansas chapter of the national family group Jack and Jill of America. It holds a yearly holiday breakfast for children, gives an academic grant to college-bound students, and began Youth Excellence Awards for Arkansas students in 2025.",
+  "who": "Children, teens and college-bound students in central Arkansas",
+  "start": "Use the Contact Chapter button on the chapter page to ask about the Youth Excellence Awards or the academic grant.",
+  "phone": "",
+  "url": "https://www.jackandjillinc.org/chapter/greaterlittlerock/",
+  "source": "https://www.jackandjillinc.org/chapter/greaterlittlerock/",
+  "checked": "2026-12-01"
  }
 ]

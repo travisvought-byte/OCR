@@ -232,6 +232,13 @@
 "Irvine"
 ]
 ],
+"CA|La Puente, California": [
+[
+34.02,
+-117.9495,
+"La Puente"
+]
+],
 "CA|Long Beach, California": [
 [
 33.767,
@@ -535,6 +542,20 @@
 "Miami"
 ]
 ],
+"FL|Miramar, Florida": [
+[
+25.9873,
+-80.2323,
+"Miramar"
+]
+],
+"FL|Opa-locka, Florida": [
+[
+25.9023,
+-80.2503,
+"Opa-locka"
+]
+],
 "FL|Orlando, Florida": [
 [
 28.5383,
@@ -728,6 +749,7 @@
 ],
 "GA|Fort Valley, Georgia": [],
 "GA|Georgia and the Southeast": [],
+"GA|Gwinnett County, Georgia": [],
 "GA|Hampton, Georgia": [],
 "GA|Hapeville, Georgia": [],
 "GA|LaGrange, Georgia": [
@@ -737,6 +759,7 @@
 "LaGrange"
 ]
 ],
+"GA|Loganville, Georgia": [],
 "GA|Macon, Georgia": [
 [
 32.8407,
@@ -1232,6 +1255,13 @@
 ],
 "MA|Statewide": [],
 "MA|Western and Central Massachusetts": [],
+"MA|Woburn, Massachusetts": [
+[
+42.4793,
+-71.1523,
+"Woburn"
+]
+],
 "MA|Worcester, Massachusetts": [
 [
 42.2626,
@@ -1305,6 +1335,7 @@
 "MD|Denton, Maryland": [],
 "MD|Lanham, Maryland": [],
 "MD|Largo, Maryland": [],
+"MD|National Harbor, Maryland": [],
 "MD|North Potomac, Maryland": [
 [
 39.0829,
@@ -1828,6 +1859,13 @@
 ]
 ],
 "NH|Statewide": [],
+"NJ|Asbury Park, New Jersey": [
+[
+40.2204,
+-74.0121,
+"Asbury Park"
+]
+],
 "NJ|Bergen County, New Jersey": [],
 "NJ|East Brunswick, New Jersey": [
 [
@@ -2107,7 +2145,21 @@
 "Jamaica"
 ]
 ],
+"NY|Jamaica, New York": [
+[
+40.6915,
+-73.8057,
+"Jamaica"
+]
+],
 "NY|Mid-Hudson Valley, New York": [],
+"NY|Mount Vernon, New York": [
+[
+40.9126,
+-73.8371,
+"Mount Vernon"
+]
+],
 "NY|New Hyde Park, New York": [],
 "NY|New York City, New York": [
 [
@@ -2228,6 +2280,7 @@
 "OR|Statewide": [],
 "PA|Ardmore, Pennsylvania": [],
 "PA|Cheyney, Pennsylvania": [],
+"PA|Elkins Park, Pennsylvania": [],
 "PA|Erie, Pennsylvania": [
 [
 42.1292,
@@ -2237,6 +2290,7 @@
 ],
 "PA|Farrell, Pennsylvania": [],
 "PA|Lincoln University, Pennsylvania": [],
+"PA|Montgomery County, Pennsylvania": [],
 "PA|Philadelphia region, Pennsylvania (also southern New Jersey and northern Delaware)": [
 [
 39.9524,
@@ -2394,6 +2448,7 @@
 ]
 ],
 "SC|Orangeburg, South Carolina": [],
+"SC|Rembert, South Carolina": [],
 "SC|Rock Hill, South Carolina": [
 [
 34.9249,
@@ -2659,6 +2714,13 @@
 ]
 ],
 "TX|Prairie View, Texas": [],
+"TX|Rosenberg, Texas": [
+[
+29.5572,
+-95.8086,
+"Rosenberg"
+]
+],
 "TX|San Antonio, Texas": [
 [
 29.4241,
@@ -2751,6 +2813,13 @@
 38.881,
 -77.1043,
 "Arlington"
+]
+],
+"VA|Centreville, Virginia": [
+[
+38.8404,
+-77.4289,
+"Centreville"
 ]
 ],
 "VA|Charlottesville, Virginia": [
@@ -2910,6 +2979,13 @@
 ]
 ],
 "WA|Washington": [],
+"WI|Appleton, Wisconsin": [
+[
+44.2619,
+-88.4154,
+"Appleton"
+]
+],
 "WI|Kenosha, Wisconsin": [
 [
 42.5847,

@@ -354,5 +354,21 @@
   "url": "https://nnbcas.com/",
   "source": "https://nnbcas.com/events/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-united-firefighters-of-southern-nevada",
+  "name": "United Firefighters of Southern Nevada",
+  "place": "Las Vegas, Nevada",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "Southern Nevada chapter of the International Association of Black Professional Fire Fighters' South West Region that hosts member mixers.",
+  "who": "Black firefighters in Southern Nevada",
+  "start": "RSVP for the next mixer through the website.",
+  "phone": "",
+  "url": "https://uffsn.org/",
+  "source": "https://uffsn.org/index.php/mixer-rsvp/",
+  "checked": "2026-12-01"
  }
 ]

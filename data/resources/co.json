@@ -376,5 +376,37 @@
   "url": "https://www.scjuneteenthfestival.com/",
   "source": "https://www.scjuneteenthfestival.com/festival",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-jack-and-jill-denver-chapter",
+  "name": "Jack and Jill of America, Denver Chapter",
+  "place": "Denver, Colorado",
+  "need": "school",
+  "also": [
+   "fund"
+  ],
+  "what": "Denver chapter of Jack and Jill of America, active since 1955. Its signature Beautillion mentors young Black men from the community and raises money toward their college education.",
+  "who": "Young Black men and families in the Denver area",
+  "start": "Use the Contact Chapter button on the chapter page to ask about the next Beautillion.",
+  "phone": "",
+  "url": "https://www.jackandjillinc.org/chapter/denver/",
+  "source": "https://www.jackandjillinc.org/chapter/denver/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "co-denver-black-firefighter-alliance",
+  "name": "Denver Black FireFighter Alliance",
+  "place": "Denver, Colorado",
+  "need": "work",
+  "also": [
+   "join"
+  ],
+  "what": "An alliance of Black firefighters in Denver that supports its members and does community outreach in local neighborhoods and schools.",
+  "who": "Black firefighters and Denver residents",
+  "start": "Use the contact form on the website to reach the alliance's officers.",
+  "phone": "",
+  "url": "https://dbffa.org/",
+  "source": "https://dbffa.org/",
+  "checked": "2026-12-01"
  }
 ]

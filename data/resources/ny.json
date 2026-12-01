@@ -1135,5 +1135,39 @@
   "url": "https://www.buffalojuneteenth.com/",
   "source": "https://www.buffalojuneteenth.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-ncnw-queens-county-section",
+  "name": "Queens County Section, National Council of Negro Women",
+  "place": "Jamaica, New York",
+  "need": "organize",
+  "also": [
+   "aid",
+   "join"
+  ],
+  "what": "The Queens NCNW section. It runs after-school tutoring for children ages 6 to 10, a monthly clothing giveaway and winter coat drive, Thanksgiving baskets, health screenings, voter registration, a youth section for girls and money forums.",
+  "who": "Black women, children and families in Southeast Queens",
+  "start": "Come to a general meeting on the fourth Tuesday at 7:15 pm at Maranatha Baptist Church in Queens Village, or fill out the membership application on the site.",
+  "phone": "",
+  "url": "https://ncnwqueenscounty.org/",
+  "source": "https://ncnwqueenscounty.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-ncnw-westchester-section",
+  "name": "Westchester Section, National Council of Negro Women",
+  "place": "Mount Vernon, New York",
+  "need": "organize",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Westchester County's NCNW section, marking 71 years of service. It holds a yearly STEAM summit and HBCU college fair for young women, Young Achievers Awards for the arts, and Women's History Month events.",
+  "who": "Black women and young women in Westchester County",
+  "start": "Use the Membership button on the section's site to join, or email the section.",
+  "phone": "",
+  "url": "https://www.ncnwwestchester.org/",
+  "source": "https://www.ncnwwestchester.org/",
+  "checked": "2026-12-01"
  }
 ]
