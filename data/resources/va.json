@@ -353,5 +353,72 @@
   "url": "https://vsufcu.org/",
   "source": "https://vsufcu.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-black-nurses-association-of-charlottesville",
+  "name": "Black Nurses Association of Charlottesville, Virginia",
+  "place": "Charlottesville, Virginia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 1994, connecting Black nurses in the Charlottesville area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Charlottesville area",
+  "start": "No chapter website yet: write to PO Box 563, Charlottesville, VA 22902, or use the phone and email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/black-nurses-association-of-charlottesville-virginia-inc/",
+  "source": "https://nbna.org/chapters/black-nurses-association-of-charlottesville-virginia-inc/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-hampton-roads-black-nurses-association",
+  "name": "Hampton Roads of Virginia Chapter of NBNA",
+  "place": "Chesapeake, Virginia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2025, bringing Black nurses in Hampton Roads together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Hampton Roads",
+  "start": "No chapter website yet: email nbnahamptonroads@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/hampton-roads-of-virginia-chapter-of-nbna/",
+  "source": "https://nbna.org/chapters/hampton-roads-of-virginia-chapter-of-nbna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-northern-virginia-black-nurses-association",
+  "name": "Northern Virginia Chapter, National Black Nurses Association",
+  "place": "Northern Virginia, Virginia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2005, connecting Black nurses in Northern Virginia. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Northern Virginia",
+  "start": "No chapter website yet: email NOVABNAinfo@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/northern-virginia-chapter-national-black-nurses-association/",
+  "source": "https://nbna.org/chapters/northern-virginia-chapter-national-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "va-virginia-university-of-lynchburg",
+  "name": "Virginia University of Lynchburg",
+  "place": "Lynchburg, Virginia",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private Christian HBCU with a School of Religion, business and liberal arts schools, a Doctor of Healthcare Administration and a Fast Track adult program.",
+  "who": "College students and adult learners",
+  "start": "Fill out the online inquiry form or apply online, then call the university.",
+  "phone": "434-528-5276",
+  "url": "https://wp.vul.edu/",
+  "source": "https://wp.vul.edu/",
+  "checked": "2026-12-01"
  }
 ]

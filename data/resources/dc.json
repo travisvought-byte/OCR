@@ -328,5 +328,22 @@
   "url": "https://dolfcu.org/",
   "source": "https://dolfcu.org/eligibility/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-udc-david-a-clarke-school-of-law",
+  "name": "University of the District of Columbia David A. Clarke School of Law",
+  "place": "Washington, District of Columbia",
+  "need": "school",
+  "also": [
+   "legal",
+   "work"
+  ],
+  "what": "The public HBCU law school of UDC. It is known for clinical training and public interest law, and its students give thousands of service hours in the District each year.",
+  "who": "Future lawyers, including working and older students",
+  "start": "Read the admissions page and apply online, or call the Office of Admission.",
+  "phone": "202-274-7341",
+  "url": "https://www.law.udc.edu/",
+  "source": "https://www.law.udc.edu/",
+  "checked": "2026-12-01"
  }
 ]

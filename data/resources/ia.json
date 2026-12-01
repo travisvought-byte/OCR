@@ -193,5 +193,22 @@
   "url": "https://www.csbpaton.com/",
   "source": "https://www.csbpaton.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-iowa-black-nurses-association",
+  "name": "Iowa Black Nurses Association",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2024, connecting Black nurses in Iowa. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Iowa",
+  "start": "No chapter website yet: email iowabna@gmail.com or use the phone on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/iowa-black-nurses-association/",
+  "source": "https://nbna.org/chapters/iowa-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

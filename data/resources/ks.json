@@ -182,5 +182,22 @@
   "url": "https://kansasnaacp.org/",
   "source": "https://kansasnaacp.org/contact/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-wichita-black-nurses-association",
+  "name": "Wichita Black Nurses Association",
+  "place": "Wichita, Kansas",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2013, connecting Black nurses in the Wichita area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Wichita area",
+  "start": "No chapter website yet: write to PO Box 20655, Wichita, KS 67208, or use the phone and email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/wichita-black-nurses-association-inc/",
+  "source": "https://nbna.org/chapters/wichita-black-nurses-association-inc/",
+  "checked": "2026-12-01"
  }
 ]

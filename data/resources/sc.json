@@ -365,5 +365,103 @@
   "url": "https://www.optus.bank/",
   "source": "https://www.optus.bank/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-100-black-men-upstate",
+  "name": "100 Black Men of the Upstate",
+  "place": "Greenville, South Carolina",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Upstate South Carolina chapter running a mentoring program with a Saturday Leadership Academy for grades 8 to 12, plus a Collegiate 100 group.",
+  "who": "Black teens in the Upstate and men who want to mentor",
+  "start": "Read the membership and mentoring pages on the chapter site, then use its contact page.",
+  "phone": "",
+  "url": "https://www.100blackmenupstatesc.org/",
+  "source": "https://www.100blackmenupstatesc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-100-black-men-greater-columbia",
+  "name": "100 Black Men of Greater Columbia",
+  "place": "Columbia, South Carolina",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Columbia chapter focused on mentoring, education, health and money skills, with a scholarship and grant program and an annual scholarship banquet.",
+  "who": "Black youth in the Midlands and men who want to serve",
+  "start": "Fill out the member application on the chapter site, or call 803-771-0050.",
+  "phone": "803-771-0050",
+  "url": "https://www.100blackmencolumbiasc.com/",
+  "source": "https://www.100blackmencolumbiasc.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-clinton-college",
+  "name": "Clinton College",
+  "place": "Rock Hill, South Carolina",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private HBCU offering associate and bachelor's degrees in fields like nursing, cybersecurity and education, plus an online MBA.",
+  "who": "College students in the Rock Hill area",
+  "start": "Use the schedule-a-tour form on the Admissions page, or call the college.",
+  "phone": "803-327-7402",
+  "url": "https://www.clintoncollege.edu/",
+  "source": "https://www.clintoncollege.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-denmark-technical-college",
+  "name": "Denmark Technical College",
+  "place": "Denmark, South Carolina",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public two-year HBCU in the South Carolina technical college system. It offers associate degrees, certificates, nursing, industrial trades, dual enrollment and campus housing.",
+  "who": "Students and job seekers in rural South Carolina",
+  "start": "Follow the Steps for Enrollment page or take the online campus tour, then call the college.",
+  "phone": "803-793-5176",
+  "url": "https://www.denmarktech.edu/",
+  "source": "https://www.denmarktech.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-morris-college",
+  "name": "Morris College",
+  "place": "Sumter, South Carolina",
+  "need": "school",
+  "also": [
+   "work",
+   "veterans"
+  ],
+  "what": "A private, faith-based HBCU with 20 majors, an honors college, Army and Air Force ROTC, TRIO programs and a veterans resource center.",
+  "who": "College students, ROTC cadets and veterans",
+  "start": "Use the Visit Morris page to plan a tour, or call the college.",
+  "phone": "803-934-3200",
+  "url": "https://www.morris.edu/",
+  "source": "https://www.morris.edu/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sc-voorhees-university",
+  "name": "Voorhees University",
+  "place": "Denmark, South Carolina",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private HBCU with 21 degree programs, an honors college, graduate studies and online degrees.",
+  "who": "College students and families",
+  "start": "Plan a campus visit from the Plan a Visit page, or call the university (toll-free 866-685-9904).",
+  "phone": "803-780-1234",
+  "url": "https://www.voorhees.edu/",
+  "source": "https://www.voorhees.edu/",
+  "checked": "2026-12-01"
  }
 ]

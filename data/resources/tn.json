@@ -516,5 +516,21 @@
   "url": "https://www.bankcbn.com/",
   "source": "https://www.bankcbn.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-american-baptist-college",
+  "name": "American Baptist College",
+  "place": "Nashville, Tennessee",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private Christian HBCU with a liberal arts focus, about 100 years old, centered on leadership, service and social justice.",
+  "who": "Students preparing for ministry and leadership",
+  "start": "Schedule a visit from the college website, or call the college offices.",
+  "phone": "615-256-1463",
+  "url": "https://www.abcnash.edu/",
+  "source": "https://www.abcnash.edu/contact-us/",
+  "checked": "2026-12-01"
  }
 ]

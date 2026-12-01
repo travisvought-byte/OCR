@@ -513,5 +513,56 @@
   "url": "https://nslfcu.org/",
   "source": "https://nslfcu.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-black-nurses-association-maryland-eastern-shore",
+  "name": "Black Nurses Association of Maryland Eastern Shore",
+  "place": "Denton, Maryland",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2023, connecting Black nurses in Maryland's Eastern Shore. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Maryland's Eastern Shore",
+  "start": "No chapter website yet: email blacknursesasso.mdes@gmail.com or write to PO Box 41, Denton, MD 21629.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/black-nurses-association-of-maryland-eastern-shore/",
+  "source": "https://nbna.org/chapters/black-nurses-association-of-maryland-eastern-shore/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-bna-harford-cecil-county",
+  "name": "Black Nurses Association of Harford-Cecil County",
+  "place": "Aberdeen, Maryland",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2026, bringing Black nurses in Harford and Cecil counties together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Harford and Cecil counties",
+  "start": "No chapter website yet: email harfordcecil.bna@gmail.com or write to PO Box 42, Aberdeen, MD 21001.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/bna-harford-cecil-county/",
+  "source": "https://nbna.org/chapters/bna-harford-cecil-county/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "md-chesapeake-bay-black-nurses-association",
+  "name": "Chesapeake Bay Black Nurses Association",
+  "place": "North Potomac, Maryland",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2024, connecting Black nurses in Maryland. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Maryland",
+  "start": "No chapter website yet: email cbbna@chesapeakebaybna.org.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/chesapeake-bay-black-nurses-association/",
+  "source": "https://nbna.org/chapters/chesapeake-bay-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

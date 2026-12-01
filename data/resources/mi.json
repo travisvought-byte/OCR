@@ -395,5 +395,56 @@
   "url": "https://michigancoastal.com/",
   "source": "https://michigancoastal.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-ann-arbor-black-nurses-association",
+  "name": "Ann Arbor National Black Nurses Association",
+  "place": "Ann Arbor, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "NBNA chapter formed in 2022 that works on health disparities through education and awareness and mentors current and future minority health professionals.",
+  "who": "Black nurses and nursing students around Ann Arbor",
+  "start": "Email the chapter at aabna22@yahoo.com, the address on its NBNA directory listing, to ask about membership.",
+  "phone": "",
+  "url": "https://annarborbna.com/",
+  "source": "https://annarborbna.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-greater-flint-black-nurses-association",
+  "name": "Greater Flint Black Nurses Association",
+  "place": "Flint, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2015, connecting Black nurses in the Flint area. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Flint area",
+  "start": "No chapter website yet: write to PO Box 232, Flint, MI 48501, or use the phone and email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/greater-flint-black-nurses-association/",
+  "source": "https://nbna.org/chapters/greater-flint-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-southwest-michigan-black-nurses-association",
+  "name": "Southwest Michigan Black Nurses Association",
+  "place": "Berrien Springs, Michigan",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2018, connecting Black nurses in southwest Michigan. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in southwest Michigan",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/southwest-michigan-black-nurses-association/",
+  "source": "https://nbna.org/chapters/southwest-michigan-black-nurses-association/",
+  "checked": "2026-12-01"
  }
 ]

@@ -372,5 +372,123 @@
   "url": "https://ibervillefcu.org/",
   "source": "https://ibervillefcu.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-100-black-men-new-orleans",
+  "name": "100 Black Men of Metro New Orleans",
+  "place": "New Orleans, Louisiana",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "New Orleans chapter supporting local youth through mentoring, education, health and wellness, and money-skills programs.",
+  "who": "Black youth in metro New Orleans",
+  "start": "Use the Join page on the chapter site, or call 504-208-9337.",
+  "phone": "504-208-9337",
+  "url": "https://www.100blackmennola.org/",
+  "source": "https://www.100blackmennola.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-acadiana-black-nurses-association",
+  "name": "Acadiana Black Nurses Association",
+  "place": "Lafayette, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local NBNA chapter for nurses in the Acadiana region. It has run community health talks on lupus, diabetes and blood pressure, helped with hurricane relief, and offers scholarships and stipends for LPN and RN students.",
+  "who": "Black nurses, nursing students and Acadiana families",
+  "start": "Use the contact page on its website or email acadianablacknurses@gmail.com to ask about joining or scholarships.",
+  "phone": "",
+  "url": "https://www.acadianablacknursesassociation.com/",
+  "source": "https://www.acadianablacknursesassociation.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-bayou-region-black-nurses-association",
+  "name": "Bayou Region Black Nurses Association",
+  "place": "Thibodaux, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2013, connecting Black nurses in the Bayou Region around Thibodaux. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Bayou Region around Thibodaux",
+  "start": "No chapter website yet: email brbna2013@yahoo.com or write to PO Box 1860, Thibodaux, LA 70302.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/bayou-region-black-nurses-association/",
+  "source": "https://nbna.org/chapters/bayou-region-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-cenla-black-nurses-association",
+  "name": "Cenla National Black Nurses Association",
+  "place": "Alexandria, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2025, bringing Black nurses in Central Louisiana together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Central Louisiana",
+  "start": "No chapter website yet: email cnbna@cenlanbna.org.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/cenla-nbna/",
+  "source": "https://nbna.org/chapters/cenla-nbna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-greater-baton-rouge-black-nurses-association",
+  "name": "Greater Baton Rouge Black Nurses Association",
+  "place": "Baton Rouge, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2026, bringing Black nurses in the Baton Rouge area together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Baton Rouge area",
+  "start": "No chapter website yet: email greaterbatonrougebna@gmail.com.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/greater-baton-rouge-bna/",
+  "source": "https://nbna.org/chapters/greater-baton-rouge-bna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-southeastern-louisiana-black-nurses-association",
+  "name": "Southeastern Louisiana Black Nurses Association",
+  "place": "Abita Springs, Louisiana",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2018, connecting Black nurses in the Northshore and southeast Louisiana. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in the Northshore and southeast Louisiana",
+  "start": "No chapter website yet: use the phone and email on its NBNA chapter page to ask about joining.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/southeastern-louisiana-black-nurses-association/",
+  "source": "https://nbna.org/chapters/southeastern-louisiana-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "la-grambling-state-university",
+  "name": "Grambling State University",
+  "place": "Grambling, Louisiana",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A public HBCU in the University of Louisiana System. It offers more than 40 programs, the Call Me MiSTER program for Black male teachers, and the Eddie G. Robinson Museum.",
+  "who": "College students and families",
+  "start": "Schedule a campus tour through the admissions portal, or call the university (toll-free 800-569-4714).",
+  "phone": "318-274-3811",
+  "url": "https://www.gram.edu/",
+  "source": "https://www.gram.edu/",
+  "checked": "2026-12-01"
  }
 ]

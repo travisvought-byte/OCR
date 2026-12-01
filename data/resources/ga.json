@@ -455,5 +455,205 @@
   "url": "https://oppffcu.com/",
   "source": "https://oppffcu.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-atlanta",
+  "name": "100 Black Men of Atlanta",
+  "place": "Atlanta, Georgia",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Atlanta chapter of the national mentoring group, known for its Project Success program that gives students mentors and life-skills support.",
+  "who": "Black youth in Atlanta and the men who mentor them",
+  "start": "Go to the chapter website to learn about Project Success and how to get involved as a mentor or member.",
+  "phone": "",
+  "url": "https://www.100blackmen-atlanta.org/",
+  "source": "https://www.100blackmen-atlanta.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-north-metro",
+  "name": "100 Black Men of North Metro Atlanta",
+  "place": "Roswell, Georgia",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "North Atlanta chapter running the Men of Tomorrow mentoring program for ages 11 to 18, plus education, scholarship, health and money-skills work.",
+  "who": "Black youth ages 11-18 in north metro Atlanta, and men who want to mentor",
+  "start": "Read the membership page on the chapter site, or call 678-688-4130.",
+  "phone": "678-688-4130",
+  "url": "https://northmetro100.org/",
+  "source": "https://northmetro100.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-south-metro",
+  "name": "100 Black Men of South Metro Atlanta",
+  "place": "Atlanta, Georgia",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "South metro Atlanta chapter with a Rites of Passage Leadership Academy, tutoring and college prep, scholarships, and mental health awareness.",
+  "who": "Black youth and families in south metro Atlanta",
+  "start": "Use the membership page on the chapter site to ask about joining, or reach out through its contact page.",
+  "phone": "",
+  "url": "https://100southmetro.org/",
+  "source": "https://100southmetro.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-west-georgia",
+  "name": "100 Black Men of West Georgia",
+  "place": "LaGrange, Georgia",
+  "need": "join",
+  "also": [
+   "school"
+  ],
+  "what": "Troup County chapter with a free youth clubhouse offering mentoring, tutoring, arts, career help for teens, field trips and prevention programs.",
+  "who": "Youth and families in Troup County",
+  "start": "Visit the clubhouse at 601 Union Street in LaGrange on weekday afternoons, or call 706-812-1007.",
+  "phone": "706-812-1007",
+  "url": "https://www.100bmwga.org/",
+  "source": "https://www.100bmwga.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-100-black-men-savannah",
+  "name": "100 Black Men of Savannah",
+  "place": "Savannah, Georgia",
+  "need": "join",
+  "also": [
+   "school",
+   "health"
+  ],
+  "what": "Savannah chapter offering in-school mentoring, a youth leadership academy, a junior investors program, STEM, drama and summer camps.",
+  "who": "Black youth in the Savannah area and men who want to mentor",
+  "start": "Use the Join the 100 page on the chapter site, or call 912-303-8006.",
+  "phone": "912-303-8006",
+  "url": "https://www.100blackmensav.org/",
+  "source": "https://www.100blackmensav.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-atlanta-black-nurses-association",
+  "name": "Atlanta Black Nurses Association",
+  "place": "College Park, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Atlanta-area NBNA chapter since 1978 focused on health awareness, leadership and mentoring. It offers scholarships and a program called The Next Shift.",
+  "who": "Black nurses and nursing students in metro Atlanta",
+  "start": "Use the Join ABNA button on its website or email atlantablacknurses@gmail.com.",
+  "phone": "",
+  "url": "https://www.atlantablacknurses.com/",
+  "source": "https://www.atlantablacknurses.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-middle-georgia-black-nurses-association",
+  "name": "Middle Georgia Black Nurses Association",
+  "place": "Dublin, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2017, connecting Black nurses in middle Georgia. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in middle Georgia",
+  "start": "No chapter website yet: write to PO Box 135, Dublin, GA 31040, or use the email on its NBNA chapter page.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/middle-georgia-black-nurses-association/",
+  "source": "https://nbna.org/chapters/middle-georgia-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-okefenokee-black-nurses-association",
+  "name": "Okefenokee Black Nurses Association",
+  "place": "Waycross, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Local chapter of the National Black Nurses Association since 2016, connecting Black nurses in southeast Georgia. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in southeast Georgia",
+  "start": "No chapter website yet: email 15obna@gmail.com or write to PO Box 1951, Waycross, GA 31501.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/okefenokee-black-nurses-association/",
+  "source": "https://nbna.org/chapters/okefenokee-black-nurses-association/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-southern-crescent-black-nurses-association",
+  "name": "Southern Crescent Black Nurses Association",
+  "place": "Hampton, Georgia",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "New local chapter of the National Black Nurses Association, chartered in 2026, bringing Black nurses in Atlanta's Southern Crescent together. Through NBNA, members can reach national scholarships, mentoring and health education programs.",
+  "who": "Black nurses and nursing students in Atlanta's Southern Crescent",
+  "start": "No chapter website yet: email info@southerncrescentbna.org.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/southern-crescent-bna/",
+  "source": "https://nbna.org/chapters/southern-crescent-bna/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-albany-state-university",
+  "name": "Albany State University",
+  "place": "Albany, Georgia",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A public HBCU in the University System of Georgia. It includes the Darton College of Health Professions and offers online degrees through ASURams Global.",
+  "who": "Students in southwest Georgia and online",
+  "start": "Follow the How to Apply page: apply online, send transcripts and file the FAFSA, or call the main line.",
+  "phone": "229-500-2000",
+  "url": "https://www.asurams.edu/",
+  "source": "https://www.asurams.edu/enrollment-management/admissions/how-to-apply.php",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-morehouse-school-of-medicine",
+  "name": "Morehouse School of Medicine",
+  "place": "Atlanta, Georgia",
+  "need": "school",
+  "also": [
+   "health",
+   "work"
+  ],
+  "what": "A private HBCU medical school that trains doctors, scientists and public health workers to serve people of color and underserved communities. It also runs patient care through Morehouse Healthcare.",
+  "who": "Future doctors and health workers",
+  "start": "Review the program list on the Admissions page and apply to the program that fits, or call the main line.",
+  "phone": "404-752-1500",
+  "url": "https://www.msm.edu/",
+  "source": "https://www.msm.edu/Admissions/index.php",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-paine-college",
+  "name": "Paine College",
+  "place": "Augusta, Georgia",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "A private liberal arts HBCU founded in 1882. It offers small classes, scholarships and programs in business, cybersecurity, religion and media studies.",
+  "who": "College students and families",
+  "start": "Use the Visit page to plan a campus tour, or call the college.",
+  "phone": "706-821-8200",
+  "url": "https://www.paine.edu/",
+  "source": "https://www.paine.edu/",
+  "checked": "2026-12-01"
  }
 ]
