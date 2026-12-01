@@ -611,5 +611,22 @@
   "url": "https://www.mwphglwa.org/",
   "source": "https://www.mwphglwa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-prince-hall-grand-chapter-oes-washington",
+  "name": "Prince Hall Grand Chapter, Order of the Eastern Star, State of Washington and Jurisdiction",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [
+   "fund",
+   "roots"
+  ],
+  "what": "The Prince Hall Eastern Star grand chapter for Washington State, with 14 chapters. It offers yearly scholarships, community outreach such as backpack giveaways, a holiday toy drive and senior lunches, and a calendar of public events.",
+  "who": "Eastern Star members, students and families in Washington.",
+  "start": "Check the events calendar and scholarship application on the website.",
+  "phone": "",
+  "url": "https://www.phgcoeswa.org/",
+  "source": "https://www.phgcoeswa.org/",
+  "checked": "2026-12-01"
  }
 ]

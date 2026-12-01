@@ -1192,5 +1192,21 @@
   "url": "https://pfacharitiesinc.org/",
   "source": "https://pfacharitiesinc.org/?fbclid=IwAR22LnrplFe_QC-gtyutPphnDTDvEO1K6dAp_Xz7angX4PwdsXHUF35ER5g",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-union-grand-lodge-of-florida",
+  "name": "Most Worshipful Union Grand Lodge of Florida (Prince Hall Affiliated)",
+  "place": "Jacksonville, Florida",
+  "need": "gather",
+  "also": [
+   "roots"
+  ],
+  "what": "The Prince Hall Masonic grand lodge for Florida, whose jurisdiction also covers Belize. Its site has lodge pages by zone, Prince Hall history, Masonic education, a veterans affairs page and a link to its charitable foundation.",
+  "who": "Prince Hall Masons and families in Florida and Belize.",
+  "start": "Call the Grand Lodge office in Jacksonville or use the contact page to reach a lodge near you.",
+  "phone": "904-354-2368",
+  "url": "https://mwuglflorida.org/",
+  "source": "https://mwuglflorida.org/",
+  "checked": "2026-12-01"
  }
 ]

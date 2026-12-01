@@ -1244,5 +1244,103 @@
   "url": "https://www.naacpestl.org/",
   "source": "https://naacpestl.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-carbondale-branch",
+  "name": "Carbondale Branch NAACP",
+  "place": "Carbondale, Illinois",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch in southern Illinois working for political, educational, social and economic equality. It holds a yearly King scholarship breakfast and Freedom Fund banquet, offers a scholarship, points people to voter registration, and provides a fillable complaint form.",
+  "who": "Black residents and allies in the Carbondale area",
+  "start": "Visit the Join Us page to become a member, or email the branch through the site.",
+  "phone": "618-713-6771",
+  "url": "https://carbondalenaacp.org/",
+  "source": "https://carbondalenaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-chicago-far-south-suburban-branch",
+  "name": "NAACP Chicago Far South Suburban Branch",
+  "place": "Lansing, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch for Chicago's far south suburbs with committees on legal redress, political action, health, education, criminal justice, environment and veterans, plus an ACT-SO program. Its Civic Ambassador program trains young adults and students in nonpartisan voter registration, and its legal redress committee looks into reported discrimination.",
+  "who": "Black residents and allies in Chicago's far south suburbs",
+  "start": "Join through the branch membership page or RSVP for an upcoming branch event.",
+  "phone": "708-794-8550",
+  "url": "https://naacpcfssb.org/",
+  "source": "https://naacpcfssb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-chicago-westside-branch",
+  "name": "Chicago Westside Branch NAACP",
+  "place": "Chicago, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Long-running NAACP branch on Chicago's West Side with an office on West Chicago Avenue. It holds general membership meetings and runs committees on criminal justice, economic development, education, environment, health, housing and political action.",
+  "who": "Black residents and allies on Chicago's West Side",
+  "start": "Call or visit the branch office, or use the Join page to become a member.",
+  "phone": "773-261-5890",
+  "url": "https://cwbnaacp.org/",
+  "source": "https://cwbnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-alexander-pulaski-county-branch",
+  "name": "Alexander/Pulaski County Branch NAACP",
+  "place": "Cairo, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch for Alexander and Pulaski counties at the southern tip of Illinois, focused on equal rights, criminal justice, local business and community awareness. It has hosted free expungement and record-sealing clinics and health screenings, shares election information and holds a Freedom Fund banquet.",
+  "who": "Black residents and allies in Alexander and Pulaski counties",
+  "start": "Use the Join Us form on the site to ask about membership, or reach the branch through its contact page.",
+  "phone": "",
+  "url": "https://apcountynaacp.org/",
+  "source": "https://apcountynaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-kankakee-county-branch",
+  "name": "Kankakee County Branch NAACP",
+  "place": "Kankakee, Illinois",
+  "need": "organize",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "Local NAACP branch with monthly meetings open to the public, in person in Kankakee or by Zoom, a committee structure and voter registration help. It runs a monthly NAACP legal clinic, a crisis response team, and offers a civil rights complaint form with its legal redress process.",
+  "who": "Black residents and allies in Kankakee County",
+  "start": "Attend a branch meeting on the second Thursday at 7 pm at 657 E. Court Street, or join on the branch membership page.",
+  "phone": "",
+  "url": "https://kankakeecountybranchnaacp.org/",
+  "source": "https://kankakeecountybranchnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "il-naacp-freeport-branch",
+  "name": "NAACP Freeport Branch #3039",
+  "place": "Freeport, Illinois",
+  "need": "organize",
+  "also": [
+   "join"
+  ],
+  "what": "Local NAACP branch with monthly general membership meetings and more than twenty committees, including ACT-SO, criminal justice, education, housing, health, legal redress, political action and youth programs. It also awards a local scholarship.",
+  "who": "Black residents and allies in the Freeport area",
+  "start": "Come to a general membership meeting on the third Tuesday at 6:30 pm, or join through the branch Join page.",
+  "phone": "",
+  "url": "https://naacpfreeport.org/",
+  "source": "https://naacpfreeport.org/",
+  "checked": "2026-12-01"
  }
 ]
