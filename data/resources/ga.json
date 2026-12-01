@@ -1385,5 +1385,39 @@
   "url": "https://www.mwphglga.org/",
   "source": "https://www.mwphglga.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-artsxchange",
+  "name": "ArtsXchange",
+  "place": "East Point, Georgia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "A nonprofit arts center that hosts a free Umoja Kwanzaa Celebration on the first day of Kwanzaa, with African drumming and dance, a candle lighting, a unity circle, children's activities and an artisan market. Year-round it runs a gallery, writing and studio artist programs, youth arts careers training and a community garden.",
+  "who": "East Point and metro Atlanta families and artists",
+  "start": "Check the upcoming events page in December for the Kwanzaa date, or stop by Tuesday through Saturday.",
+  "phone": "404-624-4211",
+  "url": "https://www.artsxchange.org",
+  "source": "https://www.artsxchange.org/event-details/2024-umoja-kwanzaa-celebration",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-giwayen-mata",
+  "name": "Giwayen Mata",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "gather",
+   "shop"
+  ],
+  "what": "A multigenerational ensemble of Black women in dance, percussion and song that presents Kwanzaa Freshii, a holiday ceremony and concert with a community vendor market, co-produced with the Auburn Avenue Research Library. It also offers dance classes open to all and books performances.",
+  "who": "Atlanta families and audiences for African diaspora dance and music",
+  "start": "Check the site in December for the Kwanzaa Freshii date; general seating has been free on a first-come basis.",
+  "phone": "678-613-8342",
+  "url": "https://www.giwayenmata.org",
+  "source": "https://www.giwayenmata.org/event-details/kwanzaa-freshii-2-0",
+  "checked": "2026-12-01"
  }
 ]
