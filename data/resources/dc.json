@@ -747,5 +747,37 @@
   "url": "https://www.mwphgldc.com/",
   "source": "https://www.mwphgldc.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-dance-institute-of-washington",
+  "name": "Dance Institute of Washington",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A Columbia Heights dance school and company that stages The Spirit of Kwanzaa each December, a holiday production of dance, song and spoken word built on the Kwanzaa principles. It also runs youth and pre-professional dance training and adult classes.",
+  "who": "Families, young dancers and adult students",
+  "start": "Look over the programs and classes page, and watch for The Spirit of Kwanzaa show dates each December.",
+  "phone": "202-371-9656",
+  "url": "https://danceinstituteofwashington.org/",
+  "source": "https://danceinstituteofwashington.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-coyaba-dance-theater",
+  "name": "Coyaba Dance Theater and Academy (Dance Place)",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A West African dance and drum company whose Kwanzaa Celebration at Dance Place is a yearly tradition, using live drumming, dance and stories to walk through the seven principles. Its academy teaches dance traditions from Guinea, Mali and Senegal.",
+  "who": "Families and anyone interested in African dance and drumming",
+  "start": "Get tickets for the mid-December Kwanzaa Celebration on the Dance Place page, or use the academy page to sign up for classes.",
+  "phone": "202-269-1600",
+  "url": "https://www.danceplace.org/coyaba-academy/",
+  "source": "https://www.danceplace.org/performances/kwanzaa-celebration-2/",
+  "checked": "2026-12-01"
  }
 ]

@@ -1698,5 +1698,38 @@
   "url": "https://www.mwphglcal.org/",
   "source": "https://www.mwphglcal.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-california-redtails-bpa",
+  "name": "California RedTails, Black Pilots of America",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "culture",
+   "join"
+  ],
+  "what": "A Black Pilots of America chapter that honors the Tuskegee Airmen and introduces young people and interested adults to flying. Members also hold monthly fly-ins at airports around California.",
+  "who": "Youth, adults and pilots in California interested in aviation.",
+  "start": "Visit the website and use the membership page to join, or ask about an introduction to flight.",
+  "phone": "",
+  "url": "https://california-redtails.org/",
+  "source": "https://california-redtails.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ca-rafiki-coalition",
+  "name": "Rafiki Coalition",
+  "place": "San Francisco, California",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A San Francisco group working for Black health equity that hosts a Rafiki Kwanzaa Celebration with the history of the holiday, drumming, African dance and a shared feast. Its regular programs cover a wellness clinic, food access, housing support, mental health and movement classes.",
+  "who": "Black San Franciscans and Bayview neighbors",
+  "start": "Watch the events page for the yearly Kwanzaa Celebration at its Cesar Chavez Street center, or call to ask about programs.",
+  "phone": "415-615-9945",
+  "url": "https://rafikicoalition.org/",
+  "source": "https://rafikicoalition.org/event/rafiki-kwanzaa-celebration/",
+  "checked": "2026-12-01"
  }
 ]
