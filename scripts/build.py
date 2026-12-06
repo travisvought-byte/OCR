@@ -90,6 +90,13 @@ GUIDES = {
 }
 AOO_RIGHTS = 'https://abuseofoffice.org/rights.html'
 OCR = 'https://ohioweed.org/ocr'
+# Earth Rules' support group finder: a hub (its #mental part lists Black mental health groups such as BEAM) and one page
+# for each state and DC at help-groups/<state slug>.html. State pages and ohio.html link their own; help.html links the hub.
+EARTH_GROUPS = 'https://earthrules.org/help-groups'
+
+
+def support_groups_url(code):
+    return f'{EARTH_GROUPS}/{STATES[code]["slug"]}.html'
 
 
 def area_name(code):
@@ -148,7 +155,8 @@ GUIDE_NOTES = {
     'fund': f'Writing a grant? The free {guide_link("grants", "grant writing guide")} covers finding funders, the budget and the narrative.',
     'gather': f'Looking for bingo nights and senior centers near you? See {guide_link("bingo")}.',
     'legal': f'If you or someone in your family has been arrested or jailed in Ohio, read <a href="{AOO_RIGHTS}">your rights when arrested or jailed (Abuse of Office)</a>.',
-    'health': f'Living with a disability, or caring for someone who is? {guide_link("mob")} lists help in every state.',
+    'health': (f'Living with a disability, or caring for someone who is? {guide_link("mob")} lists help in every state. '
+               f'Looking for a support group? <a href="{EARTH_GROUPS}.html#mental">Support groups (Earth Rules)</a> lists Black mental health groups such as BEAM, and recovery groups such as AA and NA.'),
     'cannabis': (f'For Ohio cannabis news and policy, watch <a href="{OCR}">Ohio Cannabis Report with Gerald Moore Jr.</a> '
                  f'For dispensaries and lawmakers in Ohio, see {guide_link("ohioweed")}; for every state, {guide_link("reefer")}.'),
     'veterans': f'Much more for veterans and their families, from VA claims to discharge upgrades, in the {guide_link("vets")}.',
@@ -668,6 +676,9 @@ def build_ohio():
         (key, name, None) for key, name, *_ in CITIES] + [('elsewhere', 'Elsewhere in Ohio', None)]
     jump = ''.join(f'<li><a href="#{k}">{E(n)} <span class="count">({len(by_city.get(k, []))})</span></a></li>'
                    for k, n, _ in groups if by_city.get(k))
+    # Under the statewide health listings: Ohio's page on Earth Rules' support group finder.
+    support_line = (f'<p class="guide-note">{icon("share")}Support groups in Ohio: <a href="{support_groups_url("OH")}">Earth Rules: support groups in Ohio</a> '
+                    'lists AA, NA, Al-Anon, NAMI, grief groups and more.</p>')
     sections = []
     for key, name, note in groups:
         rows = by_city.get(key, [])
@@ -682,6 +693,10 @@ def build_ohio():
                 n = NEED[nk]
                 inner += (f'<h3 class="sub">{icon(n["icon"], "", "ico")}{E(n["label"])}</h3><div class="cards">'
                           + ''.join(card(r, '', 4).replace(f'id="r-{r["id"]}"', f'id="{key}-{r["id"]}"') for r in part) + '</div>')
+            if key == 'statewide' and nk == 'health':
+                inner += support_line
+        if key == 'statewide' and support_line not in inner:
+            inner += support_line
         sections.append(f'<section class="need city" id="{key}" aria-labelledby="h-{key}"><h2 id="h-{key}">{icon("city", "", "ico hico")}{E(name)}</h2>'
                         + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
@@ -1185,6 +1200,8 @@ def build_state(code):
                          f'<h2 id="gh-{g["key"]}">{icon(gi, up, "ico hico")}{E(gl)} in {E(short)}</h2>{inner}</section>')
     links = STATE_GUIDES.get(code, {})
     more = ''.join(f'<li><a href="{E(u)}">{E(GUIDES[k][0])}: {E(name)}</a> ({E(GUIDES[k][2])})</li>' for k, u in links.items() if k in GUIDES)
+    more += (f'<li><a href="{support_groups_url(code)}">Earth Rules: support groups in {E(name)}</a> '
+             '(AA, NA, Al-Anon, NAMI, grief groups and more)</li>')
     body = (f'<h1>{icon("map", up, "ico h1ico")}{E(name)}</h1>'
             f'<p class="lede">Community building first, then help, for Black communities in {E(name)}: groups to join, land and money for the work, and help for families. '
             'Every listing is checked against its own website or a government page.</p>'

@@ -248,6 +248,14 @@ for name, p in pages.items():
         if url not in p.text:
             fail(f'{name}: footer does not link {gname}')
 
+# Earth Rules' support group finder: every state page and ohio.html link their own state's page, help.html the hub.
+for c in ['OH'] + list(build.STATE_CODES):
+    target = build.state_href(c)
+    if build.support_groups_url(c) not in pages[target].hrefs:
+        fail(f'{target} does not link {build.support_groups_url(c)}')
+if f'{build.EARTH_GROUPS}.html#mental' not in pages['help.html'].hrefs:
+    fail('help.html does not link the support group finder')
+
 # 9. No crisis banner at the top of any page (owner direction).
 for name, p in pages.items():
     top = p.text.split('<main', 1)[0]
