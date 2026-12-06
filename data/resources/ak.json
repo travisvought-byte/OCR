@@ -159,5 +159,72 @@
   "url": "https://www.dstalaskaalumnae.org/",
   "source": "https://www.dstalaskaalumnae.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-naacp-fairbanks",
+  "name": "Greater Fairbanks NAACP Branch (Unit 1001)",
+  "place": "Fairbanks, Alaska",
+  "need": "join",
+  "also": [
+   "organize",
+   "gather"
+  ],
+  "what": "Local NAACP branch working on civil rights and voting in the Fairbanks area. It hosts a Black History contest, a Freedom Fund dinner and Juneteenth events, and shares voter and racial justice resources.",
+  "who": "Fairbanks-area residents and members",
+  "start": "Come to the monthly meeting on the third Saturday at 10 a.m., or join through the membership link on the site.",
+  "phone": "907-456-2227",
+  "url": "https://www.fairbanksnaacp.org/",
+  "source": "https://www.fairbanksnaacp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-black-awareness-association-juneau",
+  "name": "Black Awareness Association",
+  "place": "Juneau, Alaska",
+  "need": "culture",
+  "also": [
+   "gather",
+   "work"
+  ],
+  "what": "Juneau cultural group that celebrates Black American culture in Southeast Alaska. It holds MLK Day and Juneteenth events, a Black History Month Motown and choir show, weekly conversations and community gatherings, plus networking for Black professionals.",
+  "who": "Black and BIPOC residents of Juneau and Southeast Alaska",
+  "start": "Check the events page and come to the next community gathering or celebration.",
+  "phone": "",
+  "url": "https://baajuneau.org/",
+  "source": "https://baajuneau.org/events/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-mlk-foundation-alaska",
+  "name": "Martin Luther King Jr. Foundation of Alaska",
+  "place": "Anchorage, Alaska",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Anchorage foundation that keeps Dr. King's legacy alive with a yearly community-wide MLK celebration, a Beloved Community Choir and a list of MLK resources around Alaska.",
+  "who": "Anchorage residents of all backgrounds",
+  "start": "Check the events calendar for the next MLK celebration, or email the foundation about singing in the choir or sponsoring.",
+  "phone": "",
+  "url": "https://mlkfoundationalaska.org/",
+  "source": "https://mlkfoundationalaska.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-aka-xi-psi-omega",
+  "name": "Xi Psi Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Anchorage, Alaska",
+  "need": "school",
+  "also": [
+   "join",
+   "aid"
+  ],
+  "what": "Anchorage graduate chapter of Alpha Kappa Alpha, active since 1983. It gives academic scholarships to graduating high school seniors across Alaska and runs service programs and a community requests fund.",
+  "who": "Alaska high school seniors, families and the Anchorage community",
+  "start": "Email the chapter or write to its Anchorage P.O. box to ask about scholarships or community support.",
+  "phone": "",
+  "url": "https://www.xipsiomega.com/",
+  "source": "https://www.xipsiomega.com/",
+  "checked": "2026-12-01"
  }
 ]

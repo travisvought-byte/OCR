@@ -214,5 +214,122 @@
   "url": "https://princehallri.org/",
   "source": "https://princehallri.org/news-events/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-african-american-museum-of-rhode-island",
+  "name": "African American Museum of Rhode Island (AAMRI)",
+  "place": "Providence, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Museum that collects and shares the stories of African American life in Rhode Island, with exhibits, lectures, workshops and an oral history effort with youth and elders.",
+  "who": "Anyone interested in Black Rhode Island history",
+  "start": "Visit 500 Broad Street, Unit 5B, Providence, Thursday through Sunday, or call 401-536-3349 for a group visit.",
+  "phone": "401-536-3349",
+  "url": "https://www.aam-ri.org/",
+  "source": "https://www.aam-ri.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-cape-verdean-museum",
+  "name": "Cape Verdean Museum",
+  "place": "Pawtucket, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Museum devoted to the history and culture of Cape Verde and Cape Verdean Americans, with exhibits on music, slavery, whaling, the cranberry bogs and independence, plus a library.",
+  "who": "Cape Verdean families and anyone curious about their history",
+  "start": "Visit 617 Prospect Street, Pawtucket, in the afternoon or call 401-228-7292.",
+  "phone": "401-228-7292",
+  "url": "https://capeverdeanmuseum.org/",
+  "source": "https://capeverdeanmuseum.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-higher-ground-international",
+  "name": "Higher Ground International",
+  "place": "Providence, Rhode Island",
+  "need": "aid",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "Community nonprofit started by a Liberian immigrant that offers elder care, family support, classes and workshops, and food and diaper distribution.",
+  "who": "Liberian and West African immigrant families and other underserved neighbors",
+  "start": "Call 401-270-3582 or visit 7 Ninigret Avenue, Providence.",
+  "phone": "401-270-3582",
+  "url": "https://www.highergroundintl.org/",
+  "source": "https://www.highergroundintl.org/home-2026",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-nigerian-community-of-rhode-island",
+  "name": "Nigerian Community of Rhode Island (NCRI)",
+  "place": "Providence, Rhode Island",
+  "need": "gather",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "what": "Umbrella nonprofit for Nigerian groups in the state that holds an Independence celebration and runs back-to-school, adopt-a-family, youth soccer and medical mission projects.",
+  "who": "Nigerians and Nigerian Americans in Rhode Island, especially newcomers",
+  "start": "Call 401-534-6271 or use the Join Us page to become a member.",
+  "phone": "401-534-6271",
+  "url": "https://www.nigeriancommunityri.org/",
+  "source": "https://www.nigeriancommunityri.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-happa-ri",
+  "name": "Haitian American Partnership for Positive Actions (HAPPA-RI)",
+  "place": "Providence, Rhode Island",
+  "need": "aid",
+  "also": [
+   "culture"
+  ],
+  "what": "Community group serving Haitians in Rhode Island since 2001, with immigration and TPS information, free tax preparation, links to rent and utility help, and a yearly Haitian Flag Day celebration.",
+  "who": "Haitian and Haitian American families in Rhode Island",
+  "start": "Call or text 401-682-7062 for tax help, or visit 154 Waterman St, Suite 1B, Providence.",
+  "phone": "401-682-7062",
+  "url": "https://www.happari.org/",
+  "source": "https://www.happari.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-sista-fire",
+  "name": "SISTA Fire",
+  "place": "Statewide",
+  "need": "organize",
+  "also": [
+   "health",
+   "lead"
+  ],
+  "what": "Organizing group founded by women of color that builds community power and leadership, runs a Black maternal health campaign and supports a network of doulas of color.",
+  "who": "Women and nonbinary people of color, centering Black women and birthing families",
+  "start": "Sign up for a member orientation through the website or use its Contact Us link.",
+  "phone": "",
+  "url": "https://sistafireri.org/",
+  "source": "https://sistafireri.org/black-maternal-health-campaign/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-slave-history-medallions",
+  "name": "Rhode Island Slave History Medallions (RISHM)",
+  "place": "Statewide",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Nonprofit that marks places tied to the history of slavery in Rhode Island with medallions, keeps a medallion map, offers a Newport Black History Walking Tour and shares teaching resources and videos.",
+  "who": "Students, families and visitors learning Rhode Island's Black history",
+  "start": "Use the medallion map on the website or sign up for the Newport Black History Walking Tour.",
+  "phone": "",
+  "url": "https://rishm.org/",
+  "source": "https://rishm.org/02840-last-week-newport-naacp-honors-those-working-for-equality-and-justice-for-all/",
+  "checked": "2026-12-01"
  }
 ]

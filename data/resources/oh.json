@@ -12372,5 +12372,404 @@
   "url": "https://phaohio.org/home",
   "source": "https://phaohio.org/scholarship-applications",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-wyoming-community-in-action",
+  "name": "Wyoming Community in Action (WCIA)",
+  "place": "Wyoming, Ohio",
+  "need": "organize",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "A volunteer community group in Wyoming, Ohio working so residents and children of every race can thrive. It runs a yearly Juneteenth celebration, a Black history walking tour, Black Poetry Day, a reading program, scholarships and community conversations.",
+  "who": "Residents of color and neighbors in Wyoming, Ohio and nearby Cincinnati.",
+  "start": "Check the Juneteenth page for the next celebration or volunteer sign-up, or use the site's contact page to get involved.",
+  "phone": "",
+  "url": "https://wyomingcommunityinaction.com/",
+  "source": "https://wyomingcommunityinaction.com/juneteenth/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-veterans-service-commission",
+  "name": "Fairfield County Veterans Service Commission",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The county office that helps veterans and their families file VA claims for compensation, pension and burial benefits, and gives emergency financial help. It says all its services are free.",
+  "who": "Veterans and their families living in Fairfield County",
+  "start": "Call the office or visit it at 1550 Sheridan Drive, Suite 301, in Lancaster.",
+  "phone": "740-652-7920",
+  "url": "https://www.fcvsc.org/",
+  "source": "https://co.fairfield.oh.us/fc-agencies.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-adamh-board",
+  "name": "Fairfield County ADAMH Board (Alcohol, Drug Addiction and Mental Health)",
+  "place": "Fairfield County, Ohio",
+  "need": "health",
+  "also": [],
+  "what": "The county board that plans and funds mental health, addiction and recovery services, with guides to treatment programs, recovery programs, prevention and support groups.",
+  "who": "Fairfield County residents seeking mental health or addiction help",
+  "start": "Use the site's treatment and support group pages, or call the board office in Lancaster.",
+  "phone": "740-654-0829",
+  "url": "https://www.fairfieldadamh.org/",
+  "source": "https://co.fairfield.oh.us/fc-agencies.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-ohiomeansjobs",
+  "name": "OhioMeansJobs Fairfield County",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "The county job center inside Job and Family Services, with computers, resume and interview help, career advising and funding for short-term job training. It also points people to GED classes and a part-time training program for workers 55 and older.",
+  "who": "Job seekers in Fairfield County",
+  "start": "Walk in to the resource room at 239 West Main Street, 3rd floor, Lancaster, weekdays 8 to 4.",
+  "phone": "740-652-7856",
+  "url": "https://www.fcjfs.org/Ohio-Means-Jobs.html",
+  "source": "https://www.fcjfs.org/Ohio-Means-Jobs.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-workforce-center",
+  "name": "Fairfield County Workforce Center",
+  "place": "Fairfield County, Ohio",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "A county workforce center that runs summer career camps and job-readiness help for youth, plus adult and pre-apprenticeship programs in manufacturing, health care and the skilled trades.",
+  "who": "Fairfield County youth and adults preparing for skilled jobs",
+  "start": "Check the site for open programs, such as the water and wastewater pre-apprenticeship taking applications through Dec. 18, 2026.",
+  "phone": "740-652-7160",
+  "url": "https://www.fairfieldcountyohioworkforcecenter.gov/",
+  "source": "https://www.fairfieldcountyohioworkforcecenter.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-erie-county-veterans-service",
+  "name": "Erie County Veterans Service Commission",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The county veterans office helps veterans and families apply for VA benefits and health care, gives short-term help with food, housing and utilities, and runs a van to VA medical centers.",
+  "who": "Veterans and dependents living in Erie County at least 90 days",
+  "start": "Call or visit the office at 2900 Columbus Avenue in Sandusky; bring your DD214.",
+  "phone": "419-627-7763",
+  "url": "https://www.eriecounty.oh.gov/veteranservices.aspx",
+  "source": "https://www.eriecounty.oh.gov/veteranservices.aspx",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-foundation",
+  "name": "Fairfield County Foundation",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "The county's community foundation holds more than 130 scholarship funds, most open through one online application, and makes grants to local nonprofits.",
+  "who": "Fairfield County students and nonprofits",
+  "start": "Apply for 2027-2028 scholarships through the online application that opened Dec. 1, 2026, or call the program officer.",
+  "phone": "740-654-8451",
+  "url": "https://www.fairfieldcountyfoundation.org/",
+  "source": "https://www.fairfieldcountyfoundation.org/scholarships",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-pickerington-senior-center",
+  "name": "Pickerington Senior Center",
+  "place": "Pickerington, Ohio (Fairfield County)",
+  "need": "gather",
+  "also": [],
+  "what": "A senior center for adults 50 and older with a monthly luncheon, trips, crafts, special meals and a monthly newsletter of activities.",
+  "who": "Adults 50 and older in the Pickerington area",
+  "start": "Visit the center at 150 Hereford Drive or call to ask about membership.",
+  "phone": "614-837-3020",
+  "url": "https://www.pickeringtonseniorcenter.org/",
+  "source": "https://www.pickeringtonseniorcenter.org/newsletter",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-ymca-lancaster",
+  "name": "YMCA of Lancaster and Fairfield County (Robert K. Fox Family YMCA)",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "what": "The county YMCA runs youth sports and gymnastics, swim team, summer day camp, licensed child care and preschool, with financial help for membership.",
+  "who": "Children, families and adults in Fairfield County",
+  "start": "Visit the Robert K. Fox Family YMCA at 465 West 6th Avenue, Lancaster, or ask about financial assistance on the membership page.",
+  "phone": "",
+  "url": "https://ymcalancaster.org/",
+  "source": "https://ymcalancaster.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-big-brothers-big-sisters",
+  "name": "Big Brothers Big Sisters of Fairfield County",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "Matches local children with adult mentors through community, school-based, small-group and lunch-buddy mentoring programs.",
+  "who": "Fairfield County children and adult volunteer mentors",
+  "start": "Use the site's links to enroll a child or sign up to become a Big.",
+  "phone": "",
+  "url": "https://www.bbbs-fairfieldoh.org/",
+  "source": "https://www.bbbs-fairfieldoh.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-maywood-mission",
+  "name": "Maywood Mission",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "aid",
+  "also": [],
+  "what": "A Christian nonprofit on South Broad Street that runs a food pantry, a thrift store and low-cost child care, plus holiday giveaways.",
+  "who": "Lancaster residents in need of food or child care",
+  "start": "Call or stop by 1029 South Broad Street in Lancaster; when holiday giveaways are full, the site points people to 211.",
+  "phone": "740-901-3027",
+  "url": "https://www.maywoodmission.org/",
+  "source": "https://www.maywoodmission.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-lighthouse-dv-shelter",
+  "name": "The Lighthouse Domestic Violence Shelter",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "housing",
+  "also": [
+   "aid"
+  ],
+  "what": "A shelter and advocacy center giving free, confidential help to people facing domestic violence or sexual assault: emergency housing, court support, safety planning and help with protection orders.",
+  "who": "Survivors of domestic violence or sexual assault and their children",
+  "start": "Call the 24-hour hotline; call 911 if you are in immediate danger.",
+  "phone": "740-687-4423",
+  "url": "https://www.lancasterlh.org/",
+  "source": "https://www.lancasterlh.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-erie-county-community-foundation",
+  "name": "Erie County Community Foundation",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "The county's community foundation awards about 50 named scholarships, most through one universal application, and gives grants to Erie County nonprofits.",
+  "who": "Erie County students and nonprofits",
+  "start": "Check the scholarship page for each award's open and deadline dates, then apply through the universal application.",
+  "phone": "419-621-9690",
+  "url": "https://eriefoundation.org/scholarships/",
+  "source": "https://eriefoundation.org/scholarships/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-ohiomeansjobs-erie-county",
+  "name": "OhioMeansJobs Erie County",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "work",
+  "also": [],
+  "what": "The county job center helps people find work or move up in their careers, helps employers hire, runs a youth program and gives veterans priority service.",
+  "who": "Job seekers and employers in Erie County",
+  "start": "Visit the center at 221 W. Parish Street in Sandusky or call to set up help.",
+  "phone": "419-624-6451",
+  "url": "https://omjec.org/",
+  "source": "https://omjec.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-adamhs-board-erie-county",
+  "name": "ADAMHS Board of Erie County (Alcohol, Drug Addiction and Mental Health Services)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "health",
+  "also": [],
+  "what": "The county board that funds and oversees treatment, prevention, recovery support and recovery housing, with a directory of local providers and support groups.",
+  "who": "Erie County residents seeking mental health or addiction help",
+  "start": "Use the board's Find a Provider directory, or call the office weekdays 8 to 4:30.",
+  "phone": "419-627-1908",
+  "url": "https://www.adamhserie.org/",
+  "source": "https://www.adamhserie.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-community-youth-mentoring",
+  "name": "Community Youth Mentoring",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "A Sandusky mentoring program that pairs children with adult mentors one-to-one, at school or in small groups, and holds a yearly Bowl for Kids' Mentoring fundraiser.",
+  "who": "Sandusky-area children and volunteer mentors",
+  "start": "Use the site's Enroll a Child or Volunteer pages, or call the office on West Washington Street.",
+  "phone": "419-626-8694",
+  "url": "https://www.cymohio.org/",
+  "source": "https://www.cymohio.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-care-and-share",
+  "name": "Care & Share of Erie County",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "aid",
+  "also": [],
+  "what": "A nonprofit that gives emergency and extra food, clothing, linens and housewares to qualifying Erie County residents; it served more than 22,000 people from July 2024 to June 2025.",
+  "who": "Erie County residents who need food or household basics",
+  "start": "Check the hours page, then visit 241 Jackson Street in Sandusky or call first.",
+  "phone": "419-624-1411",
+  "url": "https://www.careandshareerieco.org/",
+  "source": "https://www.careandshareerieco.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-serving-our-seniors",
+  "name": "Serving Our Seniors",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "gather",
+  "also": [
+   "aid"
+  ],
+  "what": "The county's senior services agency offers rides to appointments, home-delivered meals, housekeeping and handyman help, ramps, Medicare and medication help, and support for grandparents raising grandchildren.",
+  "who": "Erie County residents age 60 and older",
+  "start": "Call the office or visit 310 East Boalt Street in Sandusky to ask for a service.",
+  "phone": "419-624-1856",
+  "url": "https://www.servingourseniors.org/",
+  "source": "https://www.servingourseniors.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-erie-county-historical-society",
+  "name": "Erie County Historical Society",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A local history group that dedicates historic markers, leads Sandusky walking tours and talks, answers history questions and has published Erie County Black history and Underground Railroad features.",
+  "who": "Anyone researching Erie County history",
+  "start": "Read the newsletters online and email the society with a history question or to join.",
+  "phone": "",
+  "url": "https://eriecountyohiohistory.org/newsletters/",
+  "source": "https://eriecountyohiohistory.org/newsletters/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-economic-workforce-development",
+  "name": "Fairfield County Economic and Workforce Development",
+  "place": "Fairfield County, Ohio",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "The county's economic development office helps entrepreneurs with business plans, explains financing, tax and incentive options, points to grants and loans, and helps businesses find sites and workers.",
+  "who": "Fairfield County entrepreneurs and businesses",
+  "start": "Call the office in Carroll to talk through a business plan or ask about grants, loans and incentives.",
+  "phone": "740-652-7160",
+  "url": "https://www.co.fairfield.oh.us/dev/",
+  "source": "https://www.co.fairfield.oh.us/dev/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-lancaster-chamber",
+  "name": "Lancaster Fairfield County Chamber of Commerce",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "business",
+  "also": [
+   "lead"
+  ],
+  "what": "The county chamber of commerce offers member networking events, a job board, a business directory, a young professionals group and the long-running Fairfield Leadership program.",
+  "who": "Fairfield County business owners and professionals",
+  "start": "Check the chamber's event calendar or read the 2026 Membership Guide, then call the Broad Street office.",
+  "phone": "740-653-8251",
+  "url": "https://www.lancoc.org/",
+  "source": "https://www.lancoc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-fairfield-county-health-department",
+  "name": "Fairfield County Health Department",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "health",
+  "also": [],
+  "what": "The county health department runs immunization clinics, WIC, public health nursing and help for families with complex medical needs, and issues birth and death certificates.",
+  "who": "Everyone living in Fairfield County",
+  "start": "Call the main line or visit 1550 Sheridan Drive, Suite 100, Lancaster, weekdays 8 to 4.",
+  "phone": "740-652-2800",
+  "url": "https://www.fairfieldhealth.org/",
+  "source": "https://www.fairfieldhealth.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-erie-metropolitan-housing-authority",
+  "name": "Erie Metropolitan Housing Authority",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "housing",
+  "also": [],
+  "what": "The county housing authority runs the Housing Choice Voucher (Section 8) program, public housing, a family self-sufficiency program and a voucher homeownership option.",
+  "who": "Erie County households with low incomes",
+  "start": "Watch for an open waiting list, then pre-apply online or at the office at 322 Warren Street, Sandusky, weekdays 9 to 4.",
+  "phone": "",
+  "url": "https://www.eriemetrohousing.org/hcv.aspx",
+  "source": "https://www.eriemetrohousing.org/hcv.aspx",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-greater-sandusky-partnership",
+  "name": "Greater Sandusky Partnership",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "The regional chamber of commerce and economic development group for the Sandusky area, offering business incentives and education, networking events, workforce programs, a job board and a young professionals group.",
+  "who": "Business owners, entrepreneurs and job seekers in the Sandusky area",
+  "start": "Read the news page for current grants, such as the JobsOhio small business grant, or call the West Washington Street office.",
+  "phone": "419-625-6421",
+  "url": "https://greatersandusky.com/",
+  "source": "https://greatersandusky.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-second-harvest-food-bank",
+  "name": "Second Harvest Food Bank of North Central Ohio",
+  "place": "Erie County, Ohio",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Erie, Huron, Lorain and Crawford counties supplies local pantries and runs drive-thru mobile pantries, including stops at BGSU Firelands in Huron.",
+  "who": "People needing food in Erie County and nearby counties",
+  "start": "Check the mobile pantry schedule or the Find Food link on the site, or call the food bank.",
+  "phone": "440-960-2265",
+  "url": "https://www.secondharvestfoodbank.org/find-help/drive-thru-mobile-pantry",
+  "source": "https://www.secondharvestfoodbank.org/find-help/drive-thru-mobile-pantry",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "oh-sandusky-ehove-adult-career-center",
+  "name": "EHOVE Adult Career Center",
+  "place": "Erie County, Ohio",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "The adult division of the area's public career-technical school offers job training programs, career skills courses and special interest classes for adults.",
+  "who": "Adults in Erie County and nearby counties seeking job training",
+  "start": "Browse programs and classes on the site, or call the adult center at 316 W. Mason Road in Milan.",
+  "phone": "419-499-4663",
+  "url": "https://www.ehove.net/o/adult-ed/",
+  "source": "https://www.ehove.net/o/adult-ed/",
+  "checked": "2026-12-01"
  }
 ]

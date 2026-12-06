@@ -230,5 +230,39 @@
   "url": "https://www.hobbsjuneteenth.com/",
   "source": "https://www.hobbsjuneteenth.com/about-1",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-naacp-albuquerque",
+  "name": "NAACP Albuquerque Branch",
+  "place": "Albuquerque, New Mexico",
+  "need": "join",
+  "also": [
+   "organize",
+   "school"
+  ],
+  "what": "Albuquerque branch of the NAACP working for equity, political rights and inclusion. It runs the ACT-SO youth competition and a Freedom Fund gala, and has youth, college, health and religious committees.",
+  "who": "Albuquerque-area residents, youth and members",
+  "start": "Attend the hybrid meeting on the second Saturday of each month at 1:30 p.m. at the HUMAN Center, 1119 Edith Blvd. SE, or call to ask about membership.",
+  "phone": "505-265-0020",
+  "url": "https://www.naacpabq.org/",
+  "source": "https://www.naacpabq.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-naacp-santa-fe",
+  "name": "Santa Fe Branch NAACP",
+  "place": "Santa Fe, New Mexico",
+  "need": "join",
+  "also": [
+   "organize",
+   "legal"
+  ],
+  "what": "Santa Fe branch of the NAACP. It works on voter registration and local issues like education, health care and jobs, takes discrimination complaints through its legal redress committee, and holds a yearly social justice music concert, a read-a-thon and an MLK Day celebration.",
+  "who": "Santa Fe and Northern New Mexico residents",
+  "start": "Join through naacp.org by choosing the Santa Fe Branch (6109-B), which brings an invite to the monthly Zoom meeting, or call the branch.",
+  "phone": "505-652-2403",
+  "url": "https://naacpsfnm.org/home/",
+  "source": "https://naacpsfnm.org/blog/",
+  "checked": "2026-12-01"
  }
 ]

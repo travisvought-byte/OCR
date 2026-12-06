@@ -254,5 +254,37 @@
   "url": "https://omahafreedomfestival.com/",
   "source": "https://omahafreedomfestival.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-union-for-contemporary-art",
+  "name": "The Union for Contemporary Art",
+  "place": "North Omaha, Nebraska",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "North Omaha arts center founded in 2011 that uses art for social justice and civic life. It hosts exhibitions and stage work, such as the 2026 premiere of Being Black Outside, a play about two Black sisters, from its home in the Blue Lion Center at 24th and Lake.",
+  "who": "North Omaha residents and artists",
+  "start": "Check the performing arts and exhibition pages for the next show, then visit the Blue Lion Center at 24th and Lake Streets.",
+  "phone": "",
+  "url": "https://www.u-ca.org/",
+  "source": "https://www.u-ca.org/performingarts/being-black-outside",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-aka-delta-epsilon-omega",
+  "name": "Delta Epsilon Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Omaha, Nebraska",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Omaha graduate chapter of Alpha Kappa Alpha, active since 1946. It gives scholarships and community impact awards at its yearly High Tea Honors and runs service programs in the Omaha area.",
+  "who": "Omaha students, families and college-educated women",
+  "start": "Use the chapter's Contact page to ask about scholarships or the next High Tea Honors.",
+  "phone": "",
+  "url": "https://www.deoakaomaha.org/",
+  "source": "https://www.deoakaomaha.org/",
+  "checked": "2026-12-01"
  }
 ]

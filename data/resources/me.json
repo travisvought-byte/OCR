@@ -177,5 +177,105 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "me-in-her-presence",
+  "name": "In Her Presence",
+  "place": "Portland, Maine",
+  "need": "aid",
+  "also": [
+   "work",
+   "gather"
+  ],
+  "what": "Nonprofit for immigrant women and their families, with classes, job readiness, a mothers' circle, community connections and help finding resources.",
+  "who": "Immigrant women and their families in the Portland area",
+  "start": "Email Contact@inherpresence.org or visit the office at 619 Brighton Ave, Suite 102, Portland.",
+  "phone": "",
+  "url": "https://inherpresence.org/",
+  "source": "https://inherpresence.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-amjambo-africa",
+  "name": "Amjambo Africa",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "aid"
+  ],
+  "what": "Nonprofit news site covering Maine's immigrant communities, with regular stories on African communities, events and local resources.",
+  "who": "Immigrant and African communities across Maine and their neighbors",
+  "start": "Read the latest stories online or use the Contact Us link to share news.",
+  "phone": "",
+  "url": "https://www.amjamboafrica.com/",
+  "source": "https://www.amjamboafrica.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-juneteenth-downeast",
+  "name": "Juneteenth Downeast",
+  "place": "Ellsworth, Maine",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "what": "Community group that holds a Juneteenth commemoration and runs family fun days, monthly online BIPOC get-togethers and Safe2Swim water safety and swim lessons.",
+  "who": "Black and other BIPOC families in Downeast Maine",
+  "start": "Sign up on the website for the monthly online get-together or Safe2Swim lessons.",
+  "phone": "",
+  "url": "https://www.juneteenthdowneast.org/",
+  "source": "https://www.juneteenthdowneast.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-intercultural-community-center",
+  "name": "Intercultural Community Center (ICC)",
+  "place": "Westbrook, Maine",
+  "need": "aid",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Community center offering free youth after-school and summer programs, adult classes and food and community resources; it also hosts a yearly Juneteenth celebration.",
+  "who": "Immigrant, refugee and asylum-seeking families in southern Maine",
+  "start": "Call 207-854-9700 or visit 36 Patrick Drive, Westbrook.",
+  "phone": "207-854-9700",
+  "url": "https://www.iccmaine.org/",
+  "source": "https://www.iccmaine.org/juneteenth",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-the-third-place",
+  "name": "The Third Place",
+  "place": "Portland, Maine",
+  "need": "join",
+  "also": [
+   "work",
+   "business"
+  ],
+  "what": "Nonprofit network and coworking space that links Black professionals, students and entrepreneurs with each other and with jobs, mentors and opportunities through meetups, workshops and sector networks.",
+  "who": "Black professionals, students and entrepreneurs across Maine",
+  "start": "Call 207-387-1932 or email info@thethirdplace.me to visit the coworking suite at 47 Portland St., Portland.",
+  "phone": "207-387-1932",
+  "url": "https://www.thethirdplace.me/",
+  "source": "https://www.thethirdplace.me/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-community-organizing-alliance",
+  "name": "Community Organizing Alliance (COA)",
+  "place": "Lewiston, Maine",
+  "need": "organize",
+  "also": [
+   "lead",
+   "gather"
+  ],
+  "what": "Youth organizing group that teaches civics, grassroots organizing and leadership, and holds rallies, forums, vigils and a yearly Juneteenth celebration in Lewiston.",
+  "who": "Black and immigrant youth across Maine",
+  "start": "Use the Contact Us page on the website to join a program or event.",
+  "phone": "",
+  "url": "https://communityorganizingalliance.org/",
+  "source": "https://communityorganizingalliance.org/coa-holds-lewiston-vigil-for-victim-of-ice-shooting/",
+  "checked": "2026-12-01"
  }
 ]

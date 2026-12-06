@@ -158,5 +158,21 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-brookings-juneteenth",
+  "name": "Brookings Juneteenth Celebration (Brookings Human Rights Commission)",
+  "place": "Brookings, South Dakota",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free yearly Juneteenth evening in Pioneer Park, run by the city's Human Rights Commission and now in its seventh year, with live music, a DJ and dancing, learning activities, kids' games and food for sale. Groups can ask about tables and vendor spots.",
+  "who": "Families and neighbors in Brookings, including South Dakota State University students.",
+  "start": "Come to Pioneer Park on June 19 (5:30 to 8 p.m. in 2026); no registration needed, or call the city to ask about a table.",
+  "phone": "605-692-6281",
+  "url": "https://www.cityofbrookings-sd.gov/m/newsflash/Home/Detail/5596",
+  "source": "https://www.cityofbrookings-sd.gov/m/newsflash/Home/Detail/5596",
+  "checked": "2026-12-01"
  }
 ]

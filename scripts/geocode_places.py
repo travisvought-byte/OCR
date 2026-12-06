@@ -3,7 +3,7 @@
 Writes data/map/places.json, which scripts/build.py reads for the Near me map. Run it again after adding
 listings:  python3 -m pip install geonamescache && python3 scripts/geocode_places.py
 
-City points come from GeoNames (cities of 15,000 people or more, via the geonamescache package),
+City points come from GeoNames (places of 500 people or more, via the geonamescache package),
 licensed CC BY 4.0: https://www.geonames.org/. A listing whose place names no such city gets no point;
 it still shows on its state page. Ohio listings use the city points in scripts/build.py instead.
 """
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 STATES = json.loads((DATA / 'states.json').read_text(encoding='utf-8'))
 
-gc = geonamescache.GeonamesCache()
+gc = geonamescache.GeonamesCache(min_city_population=500)
 BY_STATE = {}
 for c in gc.get_cities().values():
     if c['countrycode'] != 'US':
@@ -30,6 +30,32 @@ for c in gc.get_cities().values():
         if not old or old['population'] < c['population']:
             BY_STATE[c['admin1code']][n] = c
 # GeoNames files Washington, DC under the state code DC.
+
+# Places GeoNames does not name the way listings do (a county, a region, a campus town under 500 people):
+# point them at the nearest city it does name. Used only when nothing else in the place matched.
+ALIASES = {
+    'AL': {'normal': ['huntsville'], 'sumter county': ['livingston']},
+    'CA': {'silicon valley': ['san jose']},
+    'FL': {'central florida': ['orlando']},
+    'GA': {'gwinnett county': ['lawrenceville']},
+    'HI': {'oʻahu': ['honolulu'], 'aiea': ['‘aiea'], 'mililani': ['mililani town']},
+    'IL': {'cook county': ['chicago']},
+    'KS': {'nicodemus': ['hill city']},
+    'MA': {'eastern massachusetts': ['boston'], 'western and central massachusetts': ['springfield', 'worcester'],
+           "martha's vineyard": ['oak bluffs']},
+    'MD': {"prince george's county": ['largo'], 'sandy spring': ['olney'], 'southern maryland': ['waldorf']},
+    'MI': {'west michigan': ['grand rapids']},
+    'MN': {'twin cities': ['minneapolis', 'saint paul']},
+    'MS': {'tougaloo': ['jackson']},
+    'NJ': {'bergen county': ['hackensack'], 'essex county': ['newark'], 'northern new jersey': ['newark']},
+    'NY': {'new york': ['new york city'], 'flushing': ['new york city']},
+    'OR': {'corbett': ['gresham']},
+    'PA': {'cheyney': ['west chester']},
+    'SC': {'lowcountry': ['charleston'], 'st. helena island': ['beaufort']},
+    'TX': {'collin county': ['mckinney']},
+    'VA': {'henrico': ['richmond'], 'northern virginia': ['alexandria']},
+    'WV': {'fayette county': ['fayetteville'], 'institute': ['dunbar']},
+}
 SKIP = ('statewide', 'nationwide', 'online', 'all of ', 'every county', 'national')
 PREFIX = re.compile(r'^(downtown|north|south|east|west|northeast|northwest|southeast|southwest|greater|central|metro|inner city|historic)\s+')
 
@@ -61,6 +87,10 @@ def points(code, place):
                 found.append(cities[name])
                 if len(found) == 3:
                     break
+    if not found:
+        for phrase, names in ALIASES.get(code, {}).items():
+            if re.search(r'(?<![\w\u02bb\u2018])' + re.escape(phrase) + r'\b', low):
+                found += [cities[n] for n in names if n in cities and cities[n] not in found]
     kept = []  # one point per city: a neighborhood named with its city ("Chicago (Englewood)") adds none
     for c in found:
         if all(km(c, k) > 25 for k in kept):
