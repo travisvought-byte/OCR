@@ -161,5 +161,37 @@
   "url": "https://www.mwphgloridmt.org/",
   "source": "https://www.mwphgloridmt.org/members-2",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-great-falls-juneteenth",
+  "name": "Great Falls Juneteenth Celebration",
+  "place": "Great Falls, Montana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free community Juneteenth afternoon at the Gibson Park bandshell with dancing, live music, lawn games and food for everyone. It is put on by the Great Falls Public Library, Alexander Temple, United Way of Cascade County and other local partners.",
+  "who": "Families and neighbors in Great Falls and Cascade County.",
+  "start": "Look up the event listing for the date, then come to Gibson Park; community groups can ask the library about joining.",
+  "phone": "406-727-3400",
+  "url": "https://www.uwccmt.org/civicrm/event/info?id=709",
+  "source": "https://www.uwccmt.org/civicrm/event/info?id=709",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-great-falls-black-heritage-evening",
+  "name": "Black Heritage Evening (Great Falls Public Library and Alma Smith Jacobs Foundation)",
+  "place": "Great Falls, Montana",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A yearly Black History Month evening at the Great Falls Public Library, co-hosted with the Alma Smith Jacobs Foundation, with a guest speaker on Montana's Black history, soul food, gospel music and dance.",
+  "who": "Anyone in Great Falls interested in Black history and culture.",
+  "start": "Watch the library's events calendar each February for the date and come to the library for the evening program.",
+  "phone": "",
+  "url": "https://www.greatfallslibrary.org/node/9696",
+  "source": "https://www.greatfallslibrary.org/node/9696",
+  "checked": "2026-12-01"
  }
 ]

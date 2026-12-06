@@ -8,12 +8,36 @@
 "Anchorage"
 ]
 ],
+"AK|Fairbanks, Alaska": [
+[
+64.8378,
+-147.7164,
+"Fairbanks"
+]
+],
+"AK|Juneau, Alaska": [
+[
+58.3019,
+-134.4197,
+"Juneau"
+]
+],
 "AK|Statewide": [],
 "AL|Alabama Black Belt (Selma, Camden, Linden and nearby)": [
 [
 32.4074,
 -87.0211,
 "Selma"
+],
+[
+31.991,
+-87.2905,
+"Camden"
+],
+[
+32.3062,
+-87.7981,
+"Linden"
 ]
 ],
 "AL|Athens, Alabama": [
@@ -37,7 +61,13 @@
 "Birmingham"
 ]
 ],
-"AL|Demopolis, Alabama": [],
+"AL|Demopolis, Alabama": [
+[
+32.5176,
+-87.8364,
+"Demopolis"
+]
+],
 "AL|Dothan, Alabama": [
 [
 31.2232,
@@ -45,7 +75,13 @@
 "Dothan"
 ]
 ],
-"AL|Fairfield, Alabama": [],
+"AL|Fairfield, Alabama": [
+[
+33.4859,
+-86.9119,
+"Fairfield"
+]
+],
 "AL|Gadsden, Alabama": [
 [
 34.0143,
@@ -88,7 +124,13 @@
 "Montgomery"
 ]
 ],
-"AL|Normal, Alabama": [],
+"AL|Normal, Alabama": [
+[
+34.7304,
+-86.5859,
+"Huntsville"
+]
+],
 "AL|Phenix City, Alabama": [
 [
 32.471,
@@ -109,7 +151,13 @@
 ]
 ],
 "AL|Statewide": [],
-"AL|Sumter County, Alabama (near Epes, in the Black Belt)": [],
+"AL|Sumter County, Alabama (near Epes, in the Black Belt)": [
+[
+32.5843,
+-88.1873,
+"Livingston"
+]
+],
 "AL|Talladega, Alabama": [
 [
 33.4359,
@@ -124,7 +172,13 @@
 "Tuscaloosa"
 ]
 ],
-"AL|Tuskegee, Alabama": [],
+"AL|Tuskegee, Alabama": [
+[
+32.4241,
+-85.691,
+"Tuskegee"
+]
+],
 "AR|Little Rock, Arkansas": [
 [
 34.7465,
@@ -386,7 +440,13 @@
 "Seaside"
 ]
 ],
-"CA|Silicon Valley, California": [],
+"CA|Silicon Valley, California": [
+[
+37.3394,
+-121.895,
+"San Jose"
+]
+],
 "CA|South Los Angeles, California": [
 [
 34.0522,
@@ -545,7 +605,13 @@
 "Dover"
 ]
 ],
-"DE|Lewes and Sussex County, Delaware": [],
+"DE|Lewes and Sussex County, Delaware": [
+[
+38.7746,
+-75.1393,
+"Lewes"
+]
+],
 "DE|Newark, Delaware": [
 [
 39.6837,
@@ -568,7 +634,13 @@
 "Bartow"
 ]
 ],
-"FL|Central Florida": [],
+"FL|Central Florida": [
+[
+28.5383,
+-81.3792,
+"Orlando"
+]
+],
 "FL|Cocoa, Florida": [
 [
 28.3861,
@@ -583,7 +655,13 @@
 "Daytona Beach"
 ]
 ],
-"FL|Eatonville, Florida": [],
+"FL|Eatonville, Florida": [
+[
+28.6147,
+-81.3806,
+"Eatonville"
+]
+],
 "FL|Fort Lauderdale, Florida": [
 [
 26.1223,
@@ -717,8 +795,20 @@
 "Sarasota"
 ]
 ],
-"FL|South Palm Beach County, Florida": [],
-"FL|St. Augustine, Florida": [],
+"FL|South Palm Beach County, Florida": [
+[
+26.589,
+-80.0387,
+"South Palm Beach"
+]
+],
+"FL|St. Augustine, Florida": [
+[
+29.8947,
+-81.3145,
+"Saint Augustine"
+]
+],
 "FL|St. Petersburg, Florida": [
 [
 27.7709,
@@ -825,7 +915,13 @@
 "Augusta"
 ]
 ],
-"GA|College Park, Georgia": [],
+"GA|College Park, Georgia": [
+[
+33.6534,
+-84.4494,
+"College Park"
+]
+],
 "GA|Columbus, Georgia": [
 [
 32.461,
@@ -866,11 +962,35 @@
 "East Point"
 ]
 ],
-"GA|Fort Valley, Georgia": [],
+"GA|Fort Valley, Georgia": [
+[
+32.5538,
+-83.8874,
+"Fort Valley"
+]
+],
 "GA|Georgia and the Southeast": [],
-"GA|Gwinnett County, Georgia": [],
-"GA|Hampton, Georgia": [],
-"GA|Hapeville, Georgia": [],
+"GA|Gwinnett County, Georgia": [
+[
+33.9562,
+-83.988,
+"Lawrenceville"
+]
+],
+"GA|Hampton, Georgia": [
+[
+33.3871,
+-84.283,
+"Hampton"
+]
+],
+"GA|Hapeville, Georgia": [
+[
+33.6601,
+-84.4102,
+"Hapeville"
+]
+],
 "GA|LaGrange, Georgia": [
 [
 33.0393,
@@ -885,7 +1005,13 @@
 "Lawrenceville"
 ]
 ],
-"GA|Loganville, Georgia": [],
+"GA|Loganville, Georgia": [
+[
+33.839,
+-83.9007,
+"Loganville"
+]
+],
 "GA|Macon, Georgia": [
 [
 32.8407,
@@ -893,7 +1019,13 @@
 "Macon"
 ]
 ],
-"GA|Madison, Georgia": [],
+"GA|Madison, Georgia": [
+[
+33.5957,
+-83.4679,
+"Madison"
+]
+],
 "GA|Marietta, Georgia": [
 [
 33.9526,
@@ -901,7 +1033,13 @@
 "Marietta"
 ]
 ],
-"GA|Portal, Georgia": [],
+"GA|Portal, Georgia": [
+[
+32.5382,
+-81.9323,
+"Portal"
+]
+],
 "GA|Redan, Georgia": [
 [
 33.7454,
@@ -953,7 +1091,13 @@
 "Stonecrest"
 ]
 ],
-"GA|Toccoa, Georgia": [],
+"GA|Toccoa, Georgia": [
+[
+34.5773,
+-83.3324,
+"Toccoa"
+]
+],
 "GA|Tucker, Georgia": [
 [
 33.8546,
@@ -961,8 +1105,27 @@
 "Tucker"
 ]
 ],
-"GA|Waycross, Georgia": [],
-"HI|Aiea, Hawaii": [],
+"GA|Waycross, Georgia": [
+[
+31.2137,
+-82.3557,
+"Waycross"
+]
+],
+"HI|Aiea, Hawaii": [
+[
+21.3822,
+-157.9336,
+"‘Aiea"
+]
+],
+"HI|Haʻikū, Hawaii": [
+[
+20.9155,
+-156.3219,
+"Haʻikū"
+]
+],
 "HI|Honolulu, Hawaii": [
 [
 21.3069,
@@ -970,8 +1133,27 @@
 "Honolulu"
 ]
 ],
-"HI|Mililani, Hawaii": [],
-"HI|Oʻahu, Hawaii": [],
+"HI|Mililani, Hawaii": [
+[
+21.4504,
+-158.015,
+"Mililani Town"
+]
+],
+"HI|Oʻahu, Hawaii": [
+[
+21.3069,
+-157.8583,
+"Honolulu"
+]
+],
+"HI|Pearl City, Hawaii": [
+[
+21.3973,
+-157.9752,
+"Pearl City"
+]
+],
 "HI|Statewide": [],
 "IA|Ames, Iowa": [
 [
@@ -1068,7 +1250,13 @@
 "Bloomington"
 ]
 ],
-"IL|Cairo, Illinois": [],
+"IL|Cairo, Illinois": [
+[
+37.0053,
+-89.1765,
+"Cairo"
+]
+],
 "IL|Carbondale, Illinois": [
 [
 37.7273,
@@ -1125,7 +1313,13 @@
 "Chicago"
 ]
 ],
-"IL|Cook County, Illinois": [],
+"IL|Cook County, Illinois": [
+[
+41.85,
+-87.65,
+"Chicago"
+]
+],
 "IL|East St. Louis, Illinois": [
 [
 38.6245,
@@ -1282,7 +1476,13 @@
 "Leavenworth"
 ]
 ],
-"KS|Nicodemus, Kansas": [],
+"KS|Nicodemus, Kansas": [
+[
+39.3647,
+-99.8421,
+"Hill City"
+]
+],
 "KS|Overland Park, Kansas": [
 [
 38.9822,
@@ -1342,7 +1542,13 @@
 ]
 ],
 "KY|Statewide": [],
-"LA|Abita Springs, Louisiana": [],
+"LA|Abita Springs, Louisiana": [
+[
+30.4786,
+-90.0401,
+"Abita Springs"
+]
+],
 "LA|Alexandria, Louisiana": [
 [
 31.3113,
@@ -1357,8 +1563,20 @@
 "Baton Rouge"
 ]
 ],
-"LA|Donaldsonville, Louisiana": [],
-"LA|Grambling, Louisiana": [],
+"LA|Donaldsonville, Louisiana": [
+[
+30.1011,
+-90.9941,
+"Donaldsonville"
+]
+],
+"LA|Grambling, Louisiana": [
+[
+32.5277,
+-92.714,
+"Grambling"
+]
+],
 "LA|Lafayette, Louisiana": [
 [
 30.2241,
@@ -1380,8 +1598,20 @@
 "New Orleans"
 ]
 ],
-"LA|Patterson, Louisiana": [],
-"LA|Plaquemine, Louisiana": [],
+"LA|Patterson, Louisiana": [
+[
+29.6933,
+-91.302,
+"Patterson"
+]
+],
+"LA|Plaquemine, Louisiana": [
+[
+30.2901,
+-91.235,
+"Plaquemine"
+]
+],
 "LA|Shreveport, Louisiana": [
 [
 32.5251,
@@ -1390,13 +1620,30 @@
 ]
 ],
 "LA|Statewide": [],
-"LA|Thibodaux, Louisiana": [],
-"LA|Wallace, Louisiana": [],
+"LA|Thibodaux, Louisiana": [
+[
+29.7958,
+-90.8229,
+"Thibodaux"
+]
+],
+"LA|Wallace, Louisiana": [
+[
+30.0433,
+-90.6673,
+"Wallace"
+]
+],
 "MA|Boston and Nantucket, Massachusetts": [
 [
 42.3584,
 -71.0598,
 "Boston"
+],
+[
+41.2835,
+-70.0995,
+"Nantucket"
 ]
 ],
 "MA|Boston, Massachusetts": [
@@ -1420,9 +1667,27 @@
 "Dorchester"
 ]
 ],
-"MA|Eastern Massachusetts": [],
-"MA|Great Barrington, Massachusetts": [],
-"MA|Martha's Vineyard, Massachusetts": [],
+"MA|Eastern Massachusetts": [
+[
+42.3584,
+-71.0598,
+"Boston"
+]
+],
+"MA|Great Barrington, Massachusetts": [
+[
+42.1959,
+-73.3621,
+"Great Barrington"
+]
+],
+"MA|Martha's Vineyard, Massachusetts": [
+[
+41.4543,
+-70.562,
+"Oak Bluffs"
+]
+],
 "MA|Medford, Massachusetts": [
 [
 42.4184,
@@ -1452,7 +1717,18 @@
 ]
 ],
 "MA|Statewide": [],
-"MA|Western and Central Massachusetts": [],
+"MA|Western and Central Massachusetts": [
+[
+42.1015,
+-72.5898,
+"Springfield"
+],
+[
+42.2626,
+-71.8023,
+"Worcester"
+]
+],
 "MA|Woburn, Massachusetts": [
 [
 42.4793,
@@ -1530,9 +1806,27 @@
 "College Park"
 ]
 ],
-"MD|Denton, Maryland": [],
-"MD|Lanham, Maryland": [],
-"MD|Largo, Maryland": [],
+"MD|Denton, Maryland": [
+[
+38.8846,
+-75.8272,
+"Denton"
+]
+],
+"MD|Lanham, Maryland": [
+[
+38.9688,
+-76.8634,
+"Lanham"
+]
+],
+"MD|Largo, Maryland": [
+[
+38.8976,
+-76.8303,
+"Largo"
+]
+],
 "MD|National Harbor, Maryland": [],
 "MD|North Potomac, Maryland": [
 [
@@ -1562,9 +1856,27 @@
 "Pikesville"
 ]
 ],
-"MD|Prince George's County, Maryland": [],
-"MD|Princess Anne, Maryland": [],
-"MD|Sandy Spring, Maryland": [],
+"MD|Prince George's County, Maryland": [
+[
+38.8976,
+-76.8303,
+"Largo"
+]
+],
+"MD|Princess Anne, Maryland": [
+[
+38.2029,
+-75.6924,
+"Princess Anne"
+]
+],
+"MD|Sandy Spring, Maryland": [
+[
+39.1532,
+-77.0669,
+"Olney"
+]
+],
 "MD|Silver Spring, Maryland": [
 [
 38.9907,
@@ -1572,7 +1884,13 @@
 "Silver Spring"
 ]
 ],
-"MD|Southern Maryland, Maryland": [],
+"MD|Southern Maryland, Maryland": [
+[
+38.6246,
+-76.9391,
+"Waldorf"
+]
+],
 "MD|Statewide": [],
 "MD|Suitland, Maryland": [
 [
@@ -1581,12 +1899,25 @@
 "Suitland"
 ]
 ],
-"MD|Upper Marlboro, Maryland": [],
+"MD|Upper Marlboro, Maryland": [
+[
+38.816,
+-76.7497,
+"Upper Marlboro"
+]
+],
 "ME|Bangor, Maine": [
 [
 44.7988,
 -68.7726,
 "Bangor"
+]
+],
+"ME|Ellsworth, Maine": [
+[
+44.5434,
+-68.4195,
+"Ellsworth"
 ]
 ],
 "ME|Lewiston and Wales, Maine": [
@@ -1611,6 +1942,13 @@
 ]
 ],
 "ME|Statewide": [],
+"ME|Westbrook, Maine": [
+[
+43.677,
+-70.3712,
+"Westbrook"
+]
+],
 "MI|Ann Arbor, Michigan": [
 [
 42.2776,
@@ -1625,7 +1963,13 @@
 "Battle Creek"
 ]
 ],
-"MI|Berrien Springs, Michigan": [],
+"MI|Berrien Springs, Michigan": [
+[
+41.9464,
+-86.3389,
+"Berrien Springs"
+]
+],
 "MI|Detroit, Michigan": [
 [
 42.3314,
@@ -1697,7 +2041,13 @@
 ]
 ],
 "MI|Statewide": [],
-"MI|West Michigan, Michigan": [],
+"MI|West Michigan, Michigan": [
+[
+42.9634,
+-85.6681,
+"Grand Rapids"
+]
+],
 "MI|Ypsilanti, Michigan": [
 [
 42.2411,
@@ -1771,7 +2121,13 @@
 ],
 "MN|Statewide": [],
 "MN|Statewide (Minnesota, North Dakota and South Dakota)": [],
-"MN|Twin Cities, Minnesota": [],
+"MN|Twin Cities, Minnesota": [
+[
+44.98,
+-93.2638,
+"Minneapolis"
+]
+],
 "MO|Ferguson, Missouri": [
 [
 38.7442,
@@ -1816,7 +2172,13 @@
 ]
 ],
 "MS|Deep South": [],
-"MS|Grenada, Mississippi": [],
+"MS|Grenada, Mississippi": [
+[
+33.769,
+-89.8084,
+"Grenada"
+]
+],
 "MS|Hattiesburg, Mississippi": [
 [
 31.3271,
@@ -1824,9 +2186,27 @@
 "Hattiesburg"
 ]
 ],
-"MS|Holly Springs, Mississippi": [],
-"MS|Indianola, Mississippi": [],
-"MS|Itta Bena, Mississippi": [],
+"MS|Holly Springs, Mississippi": [
+[
+31.3157,
+-89.9779,
+"Holly Springs"
+]
+],
+"MS|Indianola, Mississippi": [
+[
+33.4509,
+-90.6551,
+"Indianola"
+]
+],
+"MS|Itta Bena, Mississippi": [
+[
+33.4951,
+-90.3198,
+"Itta Bena"
+]
+],
 "MS|Jackson, Mississippi": [
 [
 32.2988,
@@ -1843,7 +2223,13 @@
 ],
 "MS|Lorman, Mississippi": [],
 "MS|Mississippi (also Arkansas and Louisiana)": [],
-"MS|Mound Bayou and the Mississippi Delta": [],
+"MS|Mound Bayou and the Mississippi Delta": [
+[
+33.8782,
+-90.7273,
+"Mound Bayou"
+]
+],
 "MS|Natchez, Mississippi": [
 [
 31.5602,
@@ -1853,12 +2239,25 @@
 ],
 "MS|Statewide": [],
 "MS|Sumner, Mississippi (Delta)": [],
-"MS|Tougaloo, Mississippi": [],
+"MS|Tougaloo, Mississippi": [
+[
+32.2988,
+-90.1848,
+"Jackson"
+]
+],
 "MT|Bozeman, Montana": [
 [
 45.6797,
 -111.0386,
 "Bozeman"
+]
+],
+"MT|Great Falls, Montana": [
+[
+47.5002,
+-111.3008,
+"Great Falls"
 ]
 ],
 "MT|Helena, Montana": [
@@ -1940,7 +2339,13 @@
 "Jacksonville"
 ]
 ],
-"NC|Oxford, North Carolina": [],
+"NC|Oxford, North Carolina": [
+[
+36.3107,
+-78.5908,
+"Oxford"
+]
+],
 "NC|Raleigh and Durham, North Carolina": [
 [
 35.7721,
@@ -1975,7 +2380,13 @@
 ]
 ],
 "NC|Statewide": [],
-"NC|Washington, North Carolina": [],
+"NC|Washington, North Carolina": [
+[
+35.5466,
+-77.0522,
+"Washington"
+]
+],
 "NC|Wilmington, North Carolina": [
 [
 34.2356,
@@ -2002,6 +2413,13 @@
 47.9253,
 -97.0328,
 "Grand Forks"
+]
+],
+"ND|Minot, North Dakota": [
+[
+48.2325,
+-101.2963,
+"Minot"
 ]
 ],
 "ND|Statewide": [],
@@ -2071,7 +2489,13 @@
 "Atlantic City"
 ]
 ],
-"NJ|Bergen County, New Jersey": [],
+"NJ|Bergen County, New Jersey": [
+[
+40.8859,
+-74.0435,
+"Hackensack"
+]
+],
 "NJ|East Brunswick, New Jersey": [
 [
 40.4279,
@@ -2093,7 +2517,13 @@
 "Elizabeth"
 ]
 ],
-"NJ|Essex County, New Jersey": [],
+"NJ|Essex County, New Jersey": [
+[
+40.7357,
+-74.1724,
+"Newark"
+]
+],
 "NJ|Jersey City, New Jersey": [
 [
 40.7282,
@@ -2101,7 +2531,13 @@
 "Jersey City"
 ]
 ],
-"NJ|Lawnside, New Jersey": [],
+"NJ|Lawnside, New Jersey": [
+[
+39.8665,
+-75.0282,
+"Lawnside"
+]
+],
 "NJ|Lyons, New Jersey": [],
 "NJ|Montclair, New Jersey": [
 [
@@ -2126,7 +2562,13 @@
 ]
 ],
 "NJ|Newtonville, New Jersey": [],
-"NJ|Northern New Jersey": [],
+"NJ|Northern New Jersey": [
+[
+40.7357,
+-74.1724,
+"Newark"
+]
+],
 "NJ|Piscataway, New Jersey": [
 [
 40.4993,
@@ -2141,7 +2583,13 @@
 "Pleasantville"
 ]
 ],
-"NJ|Red Bank, New Jersey": [],
+"NJ|Red Bank, New Jersey": [
+[
+40.3471,
+-74.0643,
+"Red Bank"
+]
+],
 "NJ|Sewell, New Jersey": [
 [
 39.7665,
@@ -2186,6 +2634,13 @@
 32.3123,
 -106.7783,
 "Las Cruces"
+]
+],
+"NM|Santa Fe, New Mexico": [
+[
+35.687,
+-105.9378,
+"Santa Fe"
 ]
 ],
 "NM|Statewide": [],
@@ -2335,7 +2790,13 @@
 "Corona"
 ]
 ],
-"NY|Flushing, New York": [],
+"NY|Flushing, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Garden City, New York": [
 [
 40.7268,
@@ -2343,7 +2804,13 @@
 "Garden City"
 ]
 ],
-"NY|Glens Falls, New York": [],
+"NY|Glens Falls, New York": [
+[
+43.3095,
+-73.644,
+"Glens Falls"
+]
+],
 "NY|Harlem, Brooklyn and Queens, New York": [
 [
 40.8079,
@@ -2386,7 +2853,13 @@
 "Jamaica"
 ]
 ],
-"NY|Mid-Hudson Valley, New York": [],
+"NY|Mid-Hudson Valley, New York": [
+[
+42.2529,
+-73.791,
+"Hudson"
+]
+],
 "NY|Middletown, New York": [
 [
 41.4459,
@@ -2401,7 +2874,13 @@
 "Mount Vernon"
 ]
 ],
-"NY|New Hyde Park, New York": [],
+"NY|New Hyde Park, New York": [
+[
+40.7351,
+-73.6879,
+"New Hyde Park"
+]
+],
 "NY|New Rochelle, New York": [
 [
 40.9115,
@@ -2416,7 +2895,13 @@
 "New York City"
 ]
 ],
-"NY|New York, New York": [],
+"NY|New York, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Peekskill, New York": [
 [
 41.2901,
@@ -2424,7 +2909,13 @@
 "Peekskill"
 ]
 ],
-"NY|Petersburg, New York": [],
+"NY|Petersburg, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Plainview, New York": [
 [
 40.7765,
@@ -2489,8 +2980,19 @@
 "White Plains"
 ]
 ],
-"OK|Boley, Oklahoma": [],
+"OK|Boley, Oklahoma": [
+[
+35.4934,
+-96.4836,
+"Boley"
+]
+],
 "OK|Langston, Oklahoma City and Tulsa, Oklahoma": [
+[
+35.9451,
+-97.2553,
+"Langston"
+],
 [
 35.4676,
 -97.5164,
@@ -2531,7 +3033,13 @@
 "Tulsa"
 ]
 ],
-"OR|Corbett, Oregon": [],
+"OR|Corbett, Oregon": [
+[
+45.4982,
+-122.4315,
+"Gresham"
+]
+],
 "OR|Eugene, Oregon": [
 [
 44.0521,
@@ -2554,9 +3062,27 @@
 ]
 ],
 "OR|Statewide": [],
-"PA|Ardmore, Pennsylvania": [],
-"PA|Cheyney, Pennsylvania": [],
-"PA|Elkins Park, Pennsylvania": [],
+"PA|Ardmore, Pennsylvania": [
+[
+40.0068,
+-75.2855,
+"Ardmore"
+]
+],
+"PA|Cheyney, Pennsylvania": [
+[
+39.961,
+-75.608,
+"West Chester"
+]
+],
+"PA|Elkins Park, Pennsylvania": [
+[
+40.0771,
+-75.1268,
+"Elkins Park"
+]
+],
 "PA|Erie, Pennsylvania": [
 [
 42.1292,
@@ -2564,9 +3090,27 @@
 "Erie"
 ]
 ],
-"PA|Farrell, Pennsylvania": [],
-"PA|Lincoln University, Pennsylvania": [],
-"PA|Montgomery County, Pennsylvania": [],
+"PA|Farrell, Pennsylvania": [
+[
+41.2123,
+-80.4967,
+"Farrell"
+]
+],
+"PA|Lincoln University, Pennsylvania": [
+[
+40.319,
+-79.8548,
+"Lincoln"
+]
+],
+"PA|Montgomery County, Pennsylvania": [
+[
+41.1704,
+-76.8769,
+"Montgomery"
+]
+],
 "PA|Philadelphia region, Pennsylvania (also southern New Jersey and northern Delaware)": [
 [
 39.9524,
@@ -2617,7 +3161,13 @@
 ]
 ],
 "PA|Statewide": [],
-"PA|Susquehanna County, Pennsylvania": [],
+"PA|Susquehanna County, Pennsylvania": [
+[
+41.9434,
+-75.5996,
+"Susquehanna"
+]
+],
 "RI|Pawtucket, Rhode Island": [
 [
 41.8787,
@@ -2633,8 +3183,20 @@
 ]
 ],
 "RI|Statewide": [],
-"SC|Beaufort and St. Helena Island, South Carolina": [],
-"SC|Beaufort, South Carolina": [],
+"SC|Beaufort and St. Helena Island, South Carolina": [
+[
+32.4317,
+-80.6699,
+"Beaufort"
+]
+],
+"SC|Beaufort, South Carolina": [
+[
+32.4317,
+-80.6699,
+"Beaufort"
+]
+],
 "SC|Charleston and Columbia, South Carolina": [
 [
 32.7763,
@@ -2668,7 +3230,13 @@
 "Columbia"
 ]
 ],
-"SC|Denmark, South Carolina": [],
+"SC|Denmark, South Carolina": [
+[
+33.3227,
+-81.1423,
+"Denmark"
+]
+],
 "SC|Florence, South Carolina": [
 [
 34.1954,
@@ -2714,8 +3282,20 @@
 "Hilton Head Island"
 ]
 ],
-"SC|Hollywood, South Carolina": [],
-"SC|Lowcountry, South Carolina": [],
+"SC|Hollywood, South Carolina": [
+[
+32.7343,
+-80.2418,
+"Hollywood"
+]
+],
+"SC|Lowcountry, South Carolina": [
+[
+32.7763,
+-79.9327,
+"Charleston"
+]
+],
 "SC|North Charleston, South Carolina (serves the state)": [
 [
 32.8546,
@@ -2723,7 +3303,13 @@
 "North Charleston"
 ]
 ],
-"SC|Orangeburg, South Carolina": [],
+"SC|Orangeburg, South Carolina": [
+[
+33.4918,
+-80.8556,
+"Orangeburg"
+]
+],
 "SC|Rembert, South Carolina": [],
 "SC|Rock Hill, South Carolina": [
 [
@@ -2739,14 +3325,33 @@
 "Spartanburg"
 ]
 ],
-"SC|St. Helena Island, South Carolina": [],
-"SC|St. Helena Island, South Carolina (Sea Islands coast)": [],
+"SC|St. Helena Island, South Carolina": [
+[
+32.4317,
+-80.6699,
+"Beaufort"
+]
+],
+"SC|St. Helena Island, South Carolina (Sea Islands coast)": [
+[
+32.4317,
+-80.6699,
+"Beaufort"
+]
+],
 "SC|Statewide": [],
 "SC|Sumter, South Carolina": [
 [
 33.9204,
 -80.3415,
 "Sumter"
+]
+],
+"SD|Brookings, South Dakota": [
+[
+44.3114,
+-96.7984,
+"Brookings"
 ]
 ],
 "SD|Rapid City, South Dakota": [
@@ -2889,7 +3494,13 @@
 "Austin"
 ]
 ],
-"TX|Bastrop, Texas": [],
+"TX|Bastrop, Texas": [
+[
+30.1105,
+-97.3153,
+"Bastrop"
+]
+],
 "TX|Beaumont, Texas": [
 [
 30.0861,
@@ -2897,7 +3508,13 @@
 "Beaumont"
 ]
 ],
-"TX|Collin County, Texas": [],
+"TX|Collin County, Texas": [
+[
+33.1976,
+-96.6153,
+"McKinney"
+]
+],
 "TX|Coppell, Texas": [
 [
 32.9546,
@@ -2940,7 +3557,13 @@
 "Galveston"
 ]
 ],
-"TX|Hawkins, Texas": [],
+"TX|Hawkins, Texas": [
+[
+32.5885,
+-95.2041,
+"Hawkins"
+]
+],
 "TX|Houston, Texas": [
 [
 29.7633,
@@ -3004,7 +3627,13 @@
 "Port Arthur"
 ]
 ],
-"TX|Prairie View, Texas": [],
+"TX|Prairie View, Texas": [
+[
+30.0933,
+-95.9877,
+"Prairie View"
+]
+],
 "TX|Rosenberg, Texas": [
 [
 29.5572,
@@ -3127,7 +3756,13 @@
 "Chesapeake"
 ]
 ],
-"VA|Chesterfield, Virginia": [],
+"VA|Chesterfield, Virginia": [
+[
+37.3771,
+-77.5058,
+"Chesterfield"
+]
+],
 "VA|Christiansburg, Virginia": [
 [
 37.1298,
@@ -3142,7 +3777,13 @@
 "Culpeper"
 ]
 ],
-"VA|Dumfries, Virginia": [],
+"VA|Dumfries, Virginia": [
+[
+38.5676,
+-77.328,
+"Dumfries"
+]
+],
 "VA|Fairfax, Virginia": [
 [
 38.8462,
@@ -3150,7 +3791,13 @@
 "Fairfax"
 ]
 ],
-"VA|Farmville, Virginia": [],
+"VA|Farmville, Virginia": [
+[
+37.3021,
+-78.3919,
+"Farmville"
+]
+],
 "VA|Fort Monroe, Hampton Roads, Virginia": [
 [
 37.0299,
@@ -3172,9 +3819,27 @@
 "Harrisonburg"
 ]
 ],
-"VA|Henrico, Virginia": [],
-"VA|King George, Virginia": [],
-"VA|Lexington, Virginia": [],
+"VA|Henrico, Virginia": [
+[
+37.5538,
+-77.4603,
+"Richmond"
+]
+],
+"VA|King George, Virginia": [
+[
+38.2682,
+-77.1844,
+"King George"
+]
+],
+"VA|Lexington, Virginia": [
+[
+37.784,
+-79.4428,
+"Lexington"
+]
+],
 "VA|Lorton, Virginia": [
 [
 38.7043,
@@ -3189,7 +3854,13 @@
 "Lynchburg"
 ]
 ],
-"VA|Madison Heights, Virginia": [],
+"VA|Madison Heights, Virginia": [
+[
+37.431,
+-79.1231,
+"Madison Heights"
+]
+],
 "VA|Manassas, Virginia": [
 [
 38.751,
@@ -3218,7 +3889,13 @@
 "Norfolk"
 ]
 ],
-"VA|Northern Virginia, Virginia": [],
+"VA|Northern Virginia, Virginia": [
+[
+38.8048,
+-77.0469,
+"Alexandria"
+]
+],
 "VA|Petersburg, Virginia": [
 [
 37.2279,
@@ -3233,9 +3910,27 @@
 "Richmond"
 ]
 ],
-"VA|South Chesterfield, Virginia": [],
-"VA|Spotsylvania, Virginia": [],
-"VA|Stafford, Virginia": [],
+"VA|South Chesterfield, Virginia": [
+[
+37.3771,
+-77.5058,
+"Chesterfield"
+]
+],
+"VA|Spotsylvania, Virginia": [
+[
+38.201,
+-77.5892,
+"Spotsylvania"
+]
+],
+"VA|Stafford, Virginia": [
+[
+38.4221,
+-77.4083,
+"Stafford"
+]
+],
 "VA|Statewide": [],
 "VA|Virginia Beach, Virginia": [
 [
@@ -3244,7 +3939,13 @@
 "Virginia Beach"
 ]
 ],
-"VA|Warrenton, Virginia": [],
+"VA|Warrenton, Virginia": [
+[
+38.7135,
+-77.7953,
+"Warrenton"
+]
+],
 "VA|Williamsburg, Virginia": [
 [
 37.2707,
@@ -3259,7 +3960,13 @@
 "Winchester"
 ]
 ],
-"VT|Brattleboro, Vermont": [],
+"VT|Brattleboro, Vermont": [
+[
+42.8509,
+-72.5579,
+"Brattleboro"
+]
+],
 "VT|Burlington, Vermont": [
 [
 44.4759,
@@ -3267,9 +3974,27 @@
 "Burlington"
 ]
 ],
-"VT|Charlotte, Vermont": [],
-"VT|Ferrisburgh, Vermont": [],
-"VT|Newfane, Vermont": [],
+"VT|Charlotte, Vermont": [
+[
+44.3098,
+-73.261,
+"Charlotte"
+]
+],
+"VT|Ferrisburgh, Vermont": [
+[
+44.2056,
+-73.2462,
+"Ferrisburgh"
+]
+],
+"VT|Newfane, Vermont": [
+[
+42.9856,
+-72.6559,
+"Newfane"
+]
+],
 "VT|Rutland, Vermont": [
 [
 43.6106,
@@ -3278,6 +4003,13 @@
 ]
 ],
 "VT|Statewide": [],
+"VT|Winooski, Vermont": [
+[
+44.4914,
+-73.1857,
+"Winooski"
+]
+],
 "WA|Mukilteo, Washington": [
 [
 47.9445,
@@ -3311,7 +4043,13 @@
 "Seattle"
 ]
 ],
-"WA|Snohomish County, Washington": [],
+"WA|Snohomish County, Washington": [
+[
+47.9129,
+-122.0982,
+"Snohomish"
+]
+],
 "WA|Spokane, Washington": [
 [
 47.6597,
@@ -3364,7 +4102,20 @@
 ]
 ],
 "WI|Statewide": [],
-"WV|Bluefield, West Virginia": [],
+"WV|Bluefield, West Virginia": [
+[
+37.2698,
+-81.2223,
+"Bluefield"
+]
+],
+"WV|Charleston, West Virginia": [
+[
+38.3498,
+-81.6326,
+"Charleston"
+]
+],
 "WV|Clarksburg, West Virginia": [
 [
 39.2807,
@@ -3372,7 +4123,20 @@
 "Clarksburg"
 ]
 ],
-"WV|Dunbar, West Virginia": [],
+"WV|Dunbar, West Virginia": [
+[
+38.3606,
+-81.7374,
+"Dunbar"
+]
+],
+"WV|Fayette County, West Virginia": [
+[
+38.0529,
+-81.104,
+"Fayetteville"
+]
+],
 "WV|Huntington, West Virginia": [
 [
 38.4192,
@@ -3380,7 +4144,13 @@
 "Huntington"
 ]
 ],
-"WV|Institute, West Virginia": [],
+"WV|Institute, West Virginia": [
+[
+38.3606,
+-81.7374,
+"Dunbar"
+]
+],
 "WV|Martinsburg, West Virginia": [
 [
 39.4562,

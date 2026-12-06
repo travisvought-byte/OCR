@@ -284,5 +284,22 @@
   "url": "https://www.mwphglco.org/",
   "source": "https://www.mwphglco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-united-africans-of-utah",
+  "name": "United Africans of Utah",
+  "place": "Salt Lake City, Utah",
+  "need": "gather",
+  "also": [
+   "culture",
+   "aid"
+  ],
+  "what": "Nonprofit started in 2004 by African immigrants and refugees that links more than 20 African community groups in Utah. It offers workshops on leadership, civic life and youth development, helps newcomers with housing, school and jobs, and puts on the yearly African Festival at Liberty Park.",
+  "who": "African immigrants, refugees and anyone in Utah who wants to connect",
+  "start": "Use the Get Involved page or come to the African Festival in Liberty Park each August.",
+  "phone": "",
+  "url": "https://www.theuau.org/",
+  "source": "https://www.theuau.org/",
+  "checked": "2026-12-01"
  }
 ]

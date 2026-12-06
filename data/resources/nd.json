@@ -111,5 +111,37 @@
   "url": "https://naacp.org/state-conferences",
   "source": "https://naacp.org/state-conferences",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-minot-juneteenth-freedom-day",
+  "name": "Juneteenth Freedom Day in the Park (Minot)",
+  "place": "Minot, North Dakota",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A free, family afternoon in Oak Park marking the end of slavery, with live music, speakers, food, local vendors and learning activities. Listed on the state's America 250 events calendar for June 20, 2026.",
+  "who": "Families and neighbors in the Minot area.",
+  "start": "Check the state events page for the date and come to Oak Park, 1300 4th Ave. NW, from noon to 5 p.m.",
+  "phone": "",
+  "url": "https://www.nd.gov/events/juneteenth-freedom-day-park",
+  "source": "https://www.nd.gov/events/juneteenth-freedom-day-park",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-fargo-mom-black-owned-businesses",
+  "name": "Black-Owned Businesses in Fargo-Moorhead (Fargo Mom guide)",
+  "place": "Fargo, North Dakota",
+  "need": "shop",
+  "also": [
+   "business"
+  ],
+  "what": "A local family website's list of about 80 Black-owned businesses and groups across Fargo, Moorhead and West Fargo, sorted into hair and beauty, food and groceries, services, entertainment, and nonprofits. Posted in February 2024; readers can suggest additions.",
+  "who": "Shoppers and families in the Fargo-Moorhead area.",
+  "start": "Open the list, pick a category, and use each business's link to find hours and contact details.",
+  "phone": "",
+  "url": "https://fargomom.com/black-owned-businesses-in-fargo/",
+  "source": "https://fargomom.com/black-owned-businesses-in-fargo/",
+  "checked": "2026-12-01"
  }
 ]

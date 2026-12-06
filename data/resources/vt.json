@@ -221,5 +221,87 @@
   "url": "https://windhamnaacp.org/",
   "source": "https://windhamnaacp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-jeh-kulu-dance-and-drum-theater",
+  "name": "Jeh Kulu Dance and Drum Theater",
+  "place": "Burlington, Vermont",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "West African dance and drum ensemble that performs, runs school residencies and holds weekly drop-in dance classes with live drumming, plus a yearly festival.",
+  "who": "Anyone wanting to learn West African dance and drumming",
+  "start": "Drop in to the Saturday class at North Star Community Hall, 20 Crowley Street, Burlington.",
+  "phone": "",
+  "url": "https://jehkulu.org/",
+  "source": "https://jehkulu.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-unlikely-riders",
+  "name": "Unlikely Riders",
+  "place": "Burlington, Vermont",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "what": "Nonprofit that builds welcoming spaces in skiing, snowboarding, backcountry and mountain biking and works to lower barriers to snow sports.",
+  "who": "Black, Indigenous and other people of color in Vermont",
+  "start": "Check the Programs and Events pages on the website to join an outing.",
+  "phone": "",
+  "url": "https://unlikelyriders.org/",
+  "source": "https://unlikelyriders.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vibrant-lives-project",
+  "name": "Vibrant Lives Project: Discovering Our Roots of Black Vermont",
+  "place": "Burlington, Vermont",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Community oral history project in which young people record the stories of Black Vermonters, shared as free online audio and video essays, exhibits and panel talks.",
+  "who": "Black Vermonters, their families and young interviewers",
+  "start": "Check the Events page for the next panel, exhibit or showcase and watch the stories online.",
+  "phone": "",
+  "url": "https://www.vibrantlivesprojectvt.org/",
+  "source": "https://www.vibrantlivesprojectvt.org/events",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-black-experience",
+  "name": "The Black Experience (BX)",
+  "place": "Burlington, Vermont",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Yearly ticketed celebration of Black life in Vermont held during Black History Month, with nationally known speakers and performers.",
+  "who": "Black Vermonters and the wider community",
+  "start": "Buy tickets or see the day's schedule on the website ahead of the February event.",
+  "phone": "",
+  "url": "https://www.blackexperiencevt.com/",
+  "source": "https://www.blackexperiencevt.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-conscious-homestead",
+  "name": "Conscious Homestead",
+  "place": "Winooski, Vermont",
+  "need": "aid",
+  "also": [
+   "health",
+   "gather"
+  ],
+  "what": "Community group started in 2016 that runs a community care share, a gardening collective, herbal care packages, a Black Prosperity Initiative, mutual aid sponsorships and community events such as a Juneteenth roller disco.",
+  "who": "Black and other neighbors in the Winooski and Burlington area",
+  "start": "Call or text 802-683-4918, or find them at the Winooski Farmers Market.",
+  "phone": "802-683-4918",
+  "url": "https://www.conscioushomestead.org/",
+  "source": "https://www.conscioushomestead.org/homestead-events/conscious-homestead-winooski-farmers-market",
+  "checked": "2026-12-01"
  }
 ]
