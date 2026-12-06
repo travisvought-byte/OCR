@@ -221,5 +221,99 @@
   "url": "https://www.idahocf.org/",
   "source": "https://www.idahocf.org/grants-scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "id-idaho-housing-and-finance-association",
+  "name": "Idaho Housing and Finance Association (Idaho Housing)",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Idaho's state housing agency. It offers home loans, down payment assistance, homebuyer education through its Finally Home! class, housing counseling and rental help.",
+  "who": "Idaho residents buying a home or needing rental help",
+  "start": "Visit the Idaho Housing site to read about home loans and down payment help, then use its find-a-lender directory.",
+  "phone": "",
+  "url": "https://www.idahohousing.com/",
+  "source": "https://www.idahohousing.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-division-of-veterans-services",
+  "name": "Idaho Division of Veterans Services",
+  "place": "Boise, Idaho",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The state agency serving Idaho veterans and their families. It offers service officers for benefits help, veterans homes in four cities, two state veterans cemeteries and an emergency financial relief grant.",
+  "who": "Idaho veterans and their families",
+  "start": "Call the Boise office or use the site to reach a service officer.",
+  "phone": "208-780-1300",
+  "url": "https://veterans.idaho.gov/",
+  "source": "https://veterans.idaho.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-idaho-department-of-labor",
+  "name": "Idaho Department of Labor",
+  "place": "Statewide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "The state labor department and job service. It offers job search through IdahoWorks, on-the-job training and apprenticeships, veterans services and help for workers with disabilities, with local offices around the state.",
+  "who": "Job seekers across Idaho",
+  "start": "Start on the job seekers page or find a local office in the department's office directory.",
+  "phone": "",
+  "url": "https://www.labor.idaho.gov/",
+  "source": "https://www.labor.idaho.gov/job-seekers/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-intermountain-fair-housing-council",
+  "name": "Intermountain Fair Housing Council (IFHC)",
+  "place": "Boise, Idaho",
+  "need": "housing",
+  "also": [
+   "legal"
+  ],
+  "what": "Idaho's fair housing nonprofit. It helps people mediate or file housing discrimination complaints, does investigation and testing, and teaches fair housing law; it is currently prioritizing discrimination cases.",
+  "who": "Idaho renters, buyers and families who face housing discrimination",
+  "start": "Fill out the intake form on the IFHC site, or call and leave a message if you cannot use the form; visits are by appointment.",
+  "phone": "208-383-0695",
+  "url": "https://ifhcidaho.org/",
+  "source": "https://ifhcidaho.org/category/news/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-idaho-opportunity-scholarship",
+  "name": "Idaho Opportunity Scholarship (Idaho State Board of Education)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [],
+  "what": "A state scholarship based mostly on financial need, worth up to $3,500 a year and renewable up to four years, for Idaho graduates (including GED and homeschool) with at least a 2.7 GPA. The 2026-27 application is open until March 1, 2027.",
+  "who": "Idaho students with financial need going to college",
+  "start": "Fill out the general application through Scholarship Idaho and file the FAFSA by March 1.",
+  "phone": "208-334-2270",
+  "url": "https://nextsteps.idaho.gov/scholarship-idaho/idaho-opportunity-scholarship",
+  "source": "https://nextsteps.idaho.gov/scholarship-idaho/idaho-opportunity-scholarship",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-department-of-health-and-welfare",
+  "name": "Idaho Department of Health and Welfare",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "The state health and benefits agency. It runs Medicaid, SNAP food help, WIC and behavioral health services, and links to Idaho 211 for local help.",
+  "who": "Idaho residents needing health coverage, food help or behavioral health care",
+  "start": "Apply for Medicaid or check SNAP eligibility through the department's site, or manage benefits on idalink.",
+  "phone": "",
+  "url": "https://healthandwelfare.idaho.gov/",
+  "source": "https://healthandwelfare.idaho.gov/",
+  "checked": "2026-12-01"
  }
 ]

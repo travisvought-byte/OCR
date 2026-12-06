@@ -272,5 +272,53 @@
   "url": "https://mtcf.org/",
   "source": "https://mtcf.org/Grants-Scholarships/Apply-for-a-scholarship",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-montana-housing",
+  "name": "Montana Housing (Montana Department of Commerce and Montana Board of Housing)",
+  "place": "Helena, Montana",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "The state housing program. Its staff help with buying a home, down payment assistance, homebuyer education, mortgage servicing and rental help.",
+  "who": "Montana residents buying a home or needing rental help",
+  "start": "Read the homeownership pages on the Montana Housing site or call the department.",
+  "phone": "406-841-2700",
+  "url": "https://commerce.mt.gov/Housing/",
+  "source": "https://commerce.mt.gov/Housing/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-veterans-affairs-division",
+  "name": "Montana Veterans Affairs Division",
+  "place": "Fort Harrison, Montana",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The state division that helps Montana veterans, surviving spouses and dependents. It runs a statewide network of nine veterans service offices and three state veterans cemeteries.",
+  "who": "Montana veterans and their families",
+  "start": "Call the division or contact the nearest veterans service office.",
+  "phone": "406-324-3742",
+  "url": "https://dma.mt.gov/MVAD/index",
+  "source": "https://dma.mt.gov/MVAD/index",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-job-service-montana",
+  "name": "Job Service Montana (Montana Department of Labor and Industry)",
+  "place": "Statewide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "The state's job service network. It offers job search through MontanaWorks, Job Service center locations, training program search and registered apprenticeships.",
+  "who": "Job seekers across Montana",
+  "start": "Find the nearest Job Service center from the job seeker page, or search jobs on MontanaWorks.",
+  "phone": "406-444-2840",
+  "url": "https://dli.mt.gov/job-seeker",
+  "source": "https://dli.mt.gov/job-seeker",
+  "checked": "2026-12-01"
  }
 ]

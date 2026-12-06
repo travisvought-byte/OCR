@@ -269,5 +269,51 @@
   "url": "https://www.sdcommunityfoundation.org/",
   "source": "https://www.sdcommunityfoundation.org/news-insights/sdstories-org/state-of-the-foundation-with-stephanie-judson",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-department-of-veterans-affairs",
+  "name": "South Dakota Department of Veterans Affairs",
+  "place": "Pierre, South Dakota",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The state veterans agency. It publishes a veterans resource book on benefits and resources for veterans and their families.",
+  "who": "South Dakota veterans and their families",
+  "start": "Call the Pierre office or download the veterans resource book from the site.",
+  "phone": "605-773-3269",
+  "url": "https://vetaffairs.sd.gov/",
+  "source": "https://vetaffairs.sd.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-community-healthcare-association-of-the-dakotas",
+  "name": "Community HealthCare Association of the Dakotas (CHAD)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The association for community, tribal and urban Indian health centers in South and North Dakota, based in Sioux Falls. Its site has a find-a-health-center page.",
+  "who": "Anyone in South Dakota looking for a community health center",
+  "start": "Use the find-a-health-center page on the CHAD site to locate the clinic nearest you.",
+  "phone": "605-275-2423",
+  "url": "https://communityhealthcare.net/",
+  "source": "https://communityhealthcare.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-south-dakota-housing",
+  "name": "South Dakota Housing (South Dakota Housing Development Authority)",
+  "place": "Pierre, South Dakota",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "South Dakota's state housing agency. It runs first-time and repeat homebuyer programs, the Give Me Five down payment help for qualified first-time buyers, and homebuyer education classes.",
+  "who": "South Dakotans buying a home, especially first-time buyers",
+  "start": "Read the homebuyer programs on the SD Housing site and find a participating lender, or call the Pierre office.",
+  "phone": "605-773-3181",
+  "url": "https://www.sdhousing.org/",
+  "source": "https://www.sdhousing.org/",
+  "checked": "2026-12-01"
  }
 ]

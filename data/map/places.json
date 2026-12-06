@@ -2253,6 +2253,7 @@
 "Bozeman"
 ]
 ],
+"MT|Fort Harrison, Montana": [],
 "MT|Great Falls, Montana": [
 [
 47.5002,
@@ -2399,6 +2400,13 @@
 36.0999,
 -80.2442,
 "Winston-Salem"
+]
+],
+"ND|Bismarck, North Dakota": [
+[
+46.8083,
+-100.7837,
+"Bismarck"
 ]
 ],
 "ND|Fargo, North Dakota": [
@@ -3354,6 +3362,13 @@
 "Brookings"
 ]
 ],
+"SD|Pierre, South Dakota": [
+[
+44.3683,
+-100.351,
+"Pierre"
+]
+],
 "SD|Rapid City, South Dakota": [
 [
 44.0805,
@@ -4180,6 +4195,13 @@
 ]
 ],
 "WV|Statewide": [],
+"WY|Casper, Wyoming": [
+[
+42.8666,
+-106.3131,
+"Casper"
+]
+],
 "WY|Cheyenne, Wyoming": [
 [
 41.14,

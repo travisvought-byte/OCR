@@ -170,5 +170,141 @@
   "url": "https://wycf.org/",
   "source": "https://wycf.org/grants-scholarships/scholarships",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-community-development-authority",
+  "name": "Wyoming Community Development Authority (WCDA)",
+  "place": "Casper, Wyoming",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "Wyoming's state housing finance agency. It offers low-interest home loans, down payment help, and homebuyer education and counseling.",
+  "who": "Wyoming residents buying a home, especially first-time buyers",
+  "start": "Visit the WCDA site to read the homebuyer programs and find a participating lender, or call the Casper office.",
+  "phone": "307-265-0603",
+  "url": "https://www.wyomingcda.com/",
+  "source": "https://www.wyomingcda.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-primary-care-association",
+  "name": "Wyoming Primary Care Association (WYPCA)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "The statewide association of Wyoming's community health centers. Its site lists the centers by town; they see patients whatever their insurance or ability to pay, and some use a sliding fee.",
+  "who": "Anyone in Wyoming who needs affordable primary care",
+  "start": "Open the health centers page on the WYPCA site and contact the center nearest you.",
+  "phone": "",
+  "url": "https://www.wypca.org/",
+  "source": "https://wypca.org/wyoming-community-health-centers/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-veterans-commission",
+  "name": "Wyoming Veterans Commission",
+  "place": "Statewide",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The state body that promotes programs and benefits for Wyoming veterans and their families. It oversees the state's veteran service officers, the Oregon Trail State Veterans Cemetery and military records.",
+  "who": "Wyoming veterans and their families",
+  "start": "Call the Wyoming veterans hotline or use the commission's page to find a veteran service officer.",
+  "phone": "800-833-5987",
+  "url": "https://www.wyomilitary.wyo.gov/resources/veteran/veterans-commission/",
+  "source": "https://www.wyomilitary.wyo.gov/veterans/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-workforce-centers",
+  "name": "Wyoming Workforce Centers (Wyoming Department of Workforce Services)",
+  "place": "Statewide",
+  "need": "work",
+  "also": [],
+  "what": "The state's network of 18 workforce centers. Staff help with job search, resumes and cover letters, interview practice and career assessments.",
+  "who": "Job seekers across Wyoming",
+  "start": "Visit or call the nearest Wyoming workforce center; locations are on the Department of Workforce Services site.",
+  "phone": "",
+  "url": "https://dws.wyo.gov/dws-division/workforce-center-program-operations/workforce-centers/",
+  "source": "https://dws.wyo.gov/dws-division/workforce-center-program-operations/workforce-centers/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-hathaway-scholarship",
+  "name": "Hathaway Scholarship (Wyoming Department of Education)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [],
+  "what": "Wyoming's state scholarship for its high school graduates, including homeschool and high school equivalency graduates. It pays up to $2,360 a semester at the University of Wyoming or a Wyoming community college, based on grades, test scores and need.",
+  "who": "Wyoming high school graduates going to college in the state",
+  "start": "Use the eligibility checker on the Hathaway Scholarship site, then apply to a Wyoming college.",
+  "phone": "307-777-7675",
+  "url": "https://hathawayscholarship.org/",
+  "source": "https://hathawayscholarship.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-adult-education-wccc",
+  "name": "Wyoming Adult Education and High School Equivalency (Wyoming Community College Commission)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "The state's adult education programs, run at Wyoming's eight community colleges and a few other sites. They help adults reach learning goals and prepare for the High School Equivalency Certificate.",
+  "who": "Adults in Wyoming finishing high school or building basic skills",
+  "start": "Find the nearest adult education center on the commission's page and use its student registration page.",
+  "phone": "307-777-7763",
+  "url": "https://communitycolleges.wy.edu/",
+  "source": "https://communitycolleges.wy.edu/finding-adult-education-centers-wyoming",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-department-of-family-services",
+  "name": "Wyoming Department of Family Services",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The state agency for family assistance: SNAP food help, cash assistance, winter heating help (LIEAP), child care assistance and child support services.",
+  "who": "Wyoming families with low incomes",
+  "start": "Call the department or contact your local DFS office, then apply through the program pages.",
+  "phone": "800-457-3659",
+  "url": "https://dfs.wyo.gov/",
+  "source": "https://dfs.wyo.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-department-of-health",
+  "name": "Wyoming Department of Health",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "aid"
+  ],
+  "what": "The state health agency. It runs Wyoming Medicaid and Kid Care CHIP, public health nursing, WIC, immunizations, and mental health and substance use services.",
+  "who": "Wyoming residents needing health coverage or public health services",
+  "start": "Apply for Medicaid or Kid Care CHIP on the department's site, or call its general line.",
+  "phone": "307-777-7656",
+  "url": "https://health.wyo.gov/",
+  "source": "https://health.wyo.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-state-archives",
+  "name": "Wyoming State Archives",
+  "place": "Cheyenne, Wyoming",
+  "need": "roots",
+  "also": [],
+  "what": "The state archives, which keeps Wyoming's public records and some private papers on state history. Its reference room in Cheyenne helps people researching family history, and you can ask an archivist questions online.",
+  "who": "Anyone researching Wyoming family or community history",
+  "start": "Visit the reference room in the Barrett Building in Cheyenne, or call to talk with an archivist.",
+  "phone": "307-777-7826",
+  "url": "https://wyospcr.wyo.gov/index.php/our-programs/wyoming-state-archives",
+  "source": "https://wyospcr.wyo.gov/index.php/our-programs/wyoming-state-archives",
+  "checked": "2026-12-01"
  }
 ]
