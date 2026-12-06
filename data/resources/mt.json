@@ -193,5 +193,84 @@
   "url": "https://www.greatfallslibrary.org/node/9696",
   "source": "https://www.greatfallslibrary.org/node/9696",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-montana-food-bank-network",
+  "name": "Montana Food Bank Network",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Montana's only statewide food bank, a Feeding America member working with about 330 partners, with a get-help page and SNAP outreach.",
+  "who": "Anyone in Montana who needs food.",
+  "start": "Use the Get Help page to find food near you, or call 406-721-3825.",
+  "phone": "406-721-3825",
+  "url": "https://www.mfbn.org/",
+  "source": "https://www.mfbn.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-montana-211",
+  "name": "Montana 2-1-1",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free, anonymous statewide referral line with resource specialists available 24/7 and an online search of local services by city or county.",
+  "who": "Anyone in Montana looking for local services.",
+  "start": "Dial 2-1-1 any time, or search the online directory by city or county.",
+  "phone": "",
+  "url": "https://www.montana211.org/",
+  "source": "https://www.montana211.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-irc-missoula",
+  "name": "International Rescue Committee in Missoula",
+  "place": "Missoula, Montana",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The IRC's Missoula office resettles refugees, including families from Eritrea and DR Congo, and offers job help, financial coaching, digital skills training, health navigation and low-cost immigration legal help.",
+  "who": "Refugees, asylees and other immigrants in western Montana.",
+  "start": "Call or email the Missoula office to ask about services or make a referral.",
+  "phone": "406-833-0985",
+  "url": "https://www.rescue.org/united-states/missoula-mt",
+  "source": "https://www.rescue.org/united-states/missoula-mt",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-montana-sbdc",
+  "name": "Montana Small Business Development Center Network",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Run through the Montana Department of Commerce, the network supports 10 regional centers that give free one-on-one counseling and low-cost training on business plans, loan packaging, finances and market research.",
+  "who": "People starting or growing a business in Montana",
+  "start": "Use the Request Assistance link on the program page, or contact the regional center nearest you.",
+  "phone": "406-841-2700",
+  "url": "https://commerce.mt.gov/Business/Programs-and-Services/Small-Business-Development-Center/",
+  "source": "https://commerce.mt.gov/Business/Programs-and-Services/Small-Business-Development-Center/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "mt-montana-community-foundation",
+  "name": "Montana Community Foundation",
+  "place": "Helena, Montana",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A Helena-based community foundation working with local community foundations around Montana. It runs donor-funded scholarships, mostly $500 to $5,000, and several grant funds.",
+  "who": "Montana students, nonprofits and donors",
+  "start": "Scholarship applications open online January 1; check the Apply for a Scholarship page.",
+  "phone": "406-443-8313",
+  "url": "https://mtcf.org/",
+  "source": "https://mtcf.org/Grants-Scholarships/Apply-for-a-scholarship",
+  "checked": "2026-12-01"
  }
 ]

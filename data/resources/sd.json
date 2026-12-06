@@ -174,5 +174,100 @@
   "url": "https://www.cityofbrookings-sd.gov/m/newsflash/Home/Detail/5596",
   "source": "https://www.cityofbrookings-sd.gov/m/newsflash/Home/Detail/5596",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-rocs-community-action",
+  "name": "ROCS (Rural Office of Community Services)",
+  "place": "Wagner, South Dakota",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Community action agency, listed as the contact for South Dakota's community action association, offering emergency assistance, rides, weatherization, meals and a community closet.",
+  "who": "Residents of 28 counties in south-central and southeastern South Dakota.",
+  "start": "Call 605-384-3883 to ask about emergency assistance or other programs.",
+  "phone": "605-384-3883",
+  "url": "https://www.rocsinc.org/",
+  "source": "https://www.rocsinc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-feeding-south-dakota",
+  "name": "Feeding South Dakota",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "South Dakota's Feeding America food bank, giving temporary food help in all 66 counties through pantries, mobile distributions and backpack meals.",
+  "who": "Anyone in South Dakota who needs food.",
+  "start": "Use the Find Food page for mobile distribution times, or call 605-335-0364.",
+  "phone": "605-335-0364",
+  "url": "https://www.feedingsouthdakota.org/",
+  "source": "https://www.feedingsouthdakota.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-helpline-center-211",
+  "name": "211 Helpline (Helpline Center)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "South Dakota's 211 since 2001, run by the Helpline Center in Sioux Falls, with 24/7 specialists and a search of more than 6,000 local resources for money, health care, food and more.",
+  "who": "Anyone in South Dakota looking for local services.",
+  "start": "Dial 2-1-1, text your ZIP code to 898211, or use Search Resources on the site.",
+  "phone": "",
+  "url": "https://www.helplinecenter.org/services/211-helpline/",
+  "source": "https://www.helplinecenter.org/services/211-helpline/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-lss-center-for-new-americans",
+  "name": "LSS Center for New Americans (Lutheran Social Services of South Dakota)",
+  "place": "Sioux Falls, South Dakota",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "South Dakota's refugee resettlement office, a Global Refuge partner. It helps newcomers with housing, health checks, benefits, job placement and training, free English and citizenship classes, and immigration legal services.",
+  "who": "Refugees and immigrants in South Dakota.",
+  "start": "Call the center for services or to sign up for English classes.",
+  "phone": "605-731-2000",
+  "url": "https://lsssd.org/",
+  "source": "https://lsssd.org/services/community-connection/refugee-immigrant-support.html",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-sbdc-sd-business-help",
+  "name": "South Dakota Small Business Development Center (SD Business Help)",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "South Dakota's Small Business Development Center, part of a group of business programs that also covers government contracting, exporting, manufacturing and research grants. It helps people start a business and helps existing ones stay competitive.",
+  "who": "South Dakota entrepreneurs, startups and small businesses",
+  "start": "Call the office or use the Contact page on the website to reach an advisor.",
+  "phone": "605-275-7576",
+  "url": "https://sdbusinesshelp.com/",
+  "source": "https://sdbusinesshelp.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "sd-south-dakota-community-foundation",
+  "name": "South Dakota Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "South Dakota's statewide community foundation, based in Pierre. It gives grants to nonprofits and communities and manages hundreds of scholarship funds, including need-based and workforce scholarships for in-state students.",
+  "who": "South Dakota nonprofits, communities and students",
+  "start": "Visit the Grants or Scholarships page on the website to find a program and apply.",
+  "phone": "800-888-1842",
+  "url": "https://www.sdcommunityfoundation.org/",
+  "source": "https://www.sdcommunityfoundation.org/news-insights/sdstories-org/state-of-the-foundation-with-stephanie-judson",
+  "checked": "2026-12-01"
  }
 ]

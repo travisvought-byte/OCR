@@ -264,5 +264,49 @@
   "url": "https://naacpsfnm.org/home/",
   "source": "https://naacpsfnm.org/blog/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-roadrunner-food-bank",
+  "name": "Roadrunner Food Bank of New Mexico",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "New Mexico's Feeding America food bank, with warehouses in Albuquerque and Las Cruces, supplying partners statewide and helping people apply for SNAP.",
+  "who": "Anyone in New Mexico who needs food.",
+  "start": "Use the Find Food page or call the food assistance line at 505-349-5340.",
+  "phone": "505-349-5340",
+  "url": "https://www.rrfb.org/",
+  "source": "https://www.rrfb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-new-mexico-sbdc",
+  "name": "New Mexico Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "New Mexico's Small Business Development Center network gives no-cost one-on-one counseling and low- or no-cost training on business plans, financing, bookkeeping, taxes, marketing, government contracting and more.",
+  "who": "New Mexico small business owners and entrepreneurs",
+  "start": "Use the Register for No-Cost Business Counseling link on the website.",
+  "phone": "505-428-1362",
+  "url": "https://www.nmsbdc.org/",
+  "source": "https://www.nmsbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-santa-fe-community-foundation",
+  "name": "Santa Fe Community Foundation",
+  "place": "Santa Fe, New Mexico",
+  "need": "fund",
+  "also": [],
+  "what": "A community foundation serving northern New Mexico with spring and fall grant cycles for nonprofits. It also hosts statewide funds, including the Empower! Black Futures Community Fund for New Mexico nonprofits.",
+  "who": "Nonprofits in northern New Mexico, plus some statewide funds",
+  "start": "Read the Grantseekers page for cycle dates and eligibility, then apply online.",
+  "phone": "505-988-9715",
+  "url": "https://www.santafecf.org/",
+  "source": "https://www.santafecf.org/nonprofits/grantseekers",
+  "checked": "2026-12-01"
  }
 ]

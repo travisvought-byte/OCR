@@ -277,5 +277,116 @@
   "url": "https://communityorganizingalliance.org/",
   "source": "https://communityorganizingalliance.org/coa-holds-lewiston-vigil-for-victim-of-ice-shooting/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "me-maine-community-action-partnership",
+  "name": "Maine Community Action Partnership (MeCAP)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Statewide network of Maine's independent community action agencies, offering heating help, nutrition and other anti-poverty programs through local offices.",
+  "who": "Low-income Mainers in every county.",
+  "start": "Use the Find Help page to reach your local community action agency.",
+  "phone": "207-441-6657",
+  "url": "https://www.mecap.org/",
+  "source": "https://www.mecap.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-good-shepherd-food-bank",
+  "name": "Good Shepherd Food Bank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Maine's Feeding America food bank, supplying about 550 partner agencies statewide, with a food map and help applying for SNAP.",
+  "who": "Anyone in Maine who needs food.",
+  "start": "Use the Find Food map on the site, or see its Apply for SNAP page.",
+  "phone": "207-782-3554",
+  "url": "https://www.gsfb.org/",
+  "source": "https://www.gsfb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-211-maine",
+  "name": "211 Maine",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free, confidential 24/7 referral service, run with Maine DHHS and United Way partners, that links people to health, money, housing and education help in any language.",
+  "who": "Anyone in Maine looking for local services.",
+  "start": "Dial 2-1-1, text your ZIP code to 898-211, or use the online directory.",
+  "phone": "",
+  "url": "https://211maine.org/",
+  "source": "https://211maine.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-pine-tree-legal-assistance",
+  "name": "Pine Tree Legal Assistance",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Maine's statewide civil legal aid program, funded in part by the Legal Services Corporation. It gives free civil legal aid and self-help guides on renting and evictions, debt, public benefits, foreclosure, family safety, work and school rights, with help in languages such as Somali, Lingala, French, Portuguese and Haitian Creole.",
+  "who": "Mainers with non-criminal legal problems.",
+  "start": "Use the Ask us for legal help link or the Contact Us page on the website to request help.",
+  "phone": "",
+  "url": "https://www.ptla.org/",
+  "source": "https://www.ptla.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-human-rights-commission",
+  "name": "Maine Human Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state agency that investigates complaints of unlawful discrimination under the Maine Human Rights Act, including in jobs, housing and public places. An intake officer helps draft the complaint, and a lawyer is not required.",
+  "who": "Anyone in Maine who believes they faced unlawful discrimination.",
+  "start": "Fill out the online intake questionnaire, or call, write or visit the office in Augusta; file within 300 days.",
+  "phone": "",
+  "url": "https://www.maine.gov/mhrc/file",
+  "source": "https://www.maine.gov/mhrc/file",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-maine-sbdc",
+  "name": "Maine Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Maine's Small Business Development Center offers no-cost, confidential business advising plus live webinars, online courses, and planning, financing and marketing resources.",
+  "who": "People starting or running a business in Maine",
+  "start": "Click Request Advising on the website, or call the office.",
+  "phone": "207-780-4420",
+  "url": "https://www.mainesbdc.org/",
+  "source": "https://www.mainesbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "me-maine-community-foundation",
+  "name": "Maine Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A community foundation with offices in Ellsworth and Portland that manages statewide and county scholarships, grants and donor funds across Maine, including awards for adult learners and graduate study.",
+  "who": "Maine students, nonprofits and donors",
+  "start": "Browse the Available Scholarships page or email the scholarship team listed there.",
+  "phone": "207-667-9735",
+  "url": "https://www.mainecf.org/",
+  "source": "https://www.mainecf.org/find-a-scholarship/available-scholarships/",
+  "checked": "2026-12-01"
  }
 ]

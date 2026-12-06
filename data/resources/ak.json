@@ -226,5 +226,102 @@
   "url": "https://www.xipsiomega.com/",
   "source": "https://www.xipsiomega.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-rural-cap",
+  "name": "Rural Alaska Community Action Program (RurAL CAP)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "school"
+  ],
+  "what": "Statewide nonprofit, founded in 1965, working on early childhood education, housing, victim services and wellness, and community development across Alaska.",
+  "who": "Low-income Alaskans, including rural and village communities.",
+  "start": "Call the Anchorage office at 907-279-2511 to find the right program.",
+  "phone": "907-279-2511",
+  "url": "https://www.ruralcap.org/",
+  "source": "https://www.ruralcap.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-food-bank-of-alaska",
+  "name": "Food Bank of Alaska",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Alaska's Feeding America food bank, supplying more than 150 partner agencies in over 200 communities, with a food finder and SNAP help.",
+  "who": "Anyone in Alaska who needs food.",
+  "start": "Use the Find Food Near Me page, or call 907-272-3663.",
+  "phone": "907-272-3663",
+  "url": "https://www.foodbankofalaska.org/",
+  "source": "https://www.foodbankofalaska.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-alaska-211",
+  "name": "Alaska 2-1-1",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free help line from the United Ways of Alaska that connects people to local help with food, shelter, health care, child care, legal aid, transportation and more, plus an online search of 800+ providers.",
+  "who": "Anyone in Alaska looking for local services.",
+  "start": "Dial 2-1-1 or 800-478-2221 on weekdays, or search the online directory any time.",
+  "phone": "800-478-2221",
+  "url": "https://alaska211.org/",
+  "source": "https://alaska211.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-alaska-office-for-refugees",
+  "name": "Alaska Office for Refugees and Refugee Assistance & Immigration Services (Catholic Social Services)",
+  "place": "Anchorage, Alaska",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "Catholic Social Services runs Alaska's state refugee resettlement program. Its RAIS team gives newcomers case management, job help, English classes through partners, youth mentoring, school support and help reaching cash and medical aid.",
+  "who": "Refugees and other newcomers eligible for refugee services in Alaska.",
+  "start": "Call Catholic Social Services in Anchorage or visit the office on Debarr Road, Monday to Friday, 9 to 5.",
+  "phone": "907-222-7300",
+  "url": "https://www.cssalaska.org/",
+  "source": "https://www.cssalaska.org/our-programs/alaska-office-for-refugees/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-alaska-sbdc",
+  "name": "Alaska Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work",
+   "fund"
+  ],
+  "what": "Alaska's Small Business Development Center, part of the University of Alaska Anchorage Business Enterprise Institute, with seven offices. It offers no-cost, confidential one-on-one business coaching, workshops, templates and state small business funding programs.",
+  "who": "Alaska small businesses and people starting one",
+  "start": "Start with the Let's Get Started page on the website or find the office near you.",
+  "phone": "",
+  "url": "https://aksbdc.org/",
+  "source": "https://aksbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ak-alaska-community-foundation",
+  "name": "Alaska Community Foundation",
+  "place": "Anchorage, Alaska",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "An Anchorage-based community foundation with affiliate foundations in towns across Alaska. It makes grants and offers more than 60 scholarships for Alaska students through a single application, from trade school to university.",
+  "who": "Alaska students, nonprofits and communities",
+  "start": "Use the scholarships page; the single application opens January 15 and closes March 15.",
+  "phone": "907-334-6700",
+  "url": "https://alaskacf.org/",
+  "source": "https://alaskacf.org/scholarships/",
+  "checked": "2026-12-01"
  }
 ]

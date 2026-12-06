@@ -257,5 +257,84 @@
   "url": "https://congolesecom-nh.org/",
   "source": "https://congolesecom-nh.org/en/home-02/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nh-new-hampshire-food-bank",
+  "name": "New Hampshire Food Bank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The state's only food bank, run by Catholic Charities NH, supplying 400+ partner agencies and mobile pantries, with SNAP application help.",
+  "who": "Anyone in New Hampshire who needs food.",
+  "start": "Check the food map or the mobile food pantry schedule, or call 603-669-9725.",
+  "phone": "603-669-9725",
+  "url": "https://www.nhfoodbank.org/",
+  "source": "https://www.nhfoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nh-211-nh",
+  "name": "211 NH",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free 24/7 information and referral line, backed by United Ways across the state, for food, housing, utilities, legal, mental health and health care help.",
+  "who": "Anyone in New Hampshire looking for local services.",
+  "start": "Dial 2-1-1 or 866-444-4211, or use the online resource search.",
+  "phone": "866-444-4211",
+  "url": "https://www.211nh.org/",
+  "source": "https://www.211nh.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nh-iine-manchester",
+  "name": "International Institute of New England, Manchester",
+  "place": "Manchester, New Hampshire",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "IINE's Manchester office resettles refugees with first-year case management, housing, health care links, school enrollment, English classes and job support. With federal admissions paused, it keeps serving refugees already living in the area.",
+  "who": "Refugees and immigrants in southern New Hampshire.",
+  "start": "Call or visit the Manchester office at 470 Pine Street.",
+  "phone": "603-647-1500",
+  "url": "https://iine.org/",
+  "source": "https://iine.org/what-we-do/welcoming-resettlement/refugee-resettlement/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nh-new-hampshire-sbdc",
+  "name": "New Hampshire Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "New Hampshire's Small Business Development Center, hosted at UNH's Paul College, gives confidential advising at no charge, free short online courses, webinars, export help, and a program offering free hours with legal, accounting or finance professionals.",
+  "who": "Aspiring entrepreneurs and small businesses in New Hampshire",
+  "start": "Click Request Advising on the website to sign up for an advisor.",
+  "phone": "603-862-2200",
+  "url": "https://www.nhsbdc.org/",
+  "source": "https://www.nhsbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nh-new-hampshire-charitable-foundation",
+  "name": "New Hampshire Charitable Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "New Hampshire's statewide community foundation, based in Concord. It gives community grants to nonprofits and scholarships and student aid, more than $70 million a year across its programs.",
+  "who": "New Hampshire nonprofits and students",
+  "start": "Check the Apply for a Scholarship page or the community grants pages for current rounds.",
+  "phone": "603-225-6641",
+  "url": "https://www.nhcf.org/",
+  "source": "https://www.nhcf.org/what-were-up-to/foundation-awards-more-than-3-2-million-through-community-grants-program/",
+  "checked": "2026-12-01"
  }
 ]

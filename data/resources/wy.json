@@ -124,5 +124,51 @@
   "url": "https://www.mwphglco.org/",
   "source": "https://www.mwphglco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-community-services-network-of-wyoming",
+  "name": "Community Services Network of Wyoming (CSNOW)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Statewide network that trains and supports Wyoming's local community action (CSBG) agencies, which give low-income residents help with basic needs.",
+  "who": "Low-income Wyoming residents, through their county agency.",
+  "start": "Open the site's list of CSBG-eligible entities and contact the agency for your county.",
+  "phone": "",
+  "url": "https://csnowyo.org/",
+  "source": "https://csnowyo.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-sbdc-network",
+  "name": "Wyoming SBDC Network",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "The state's Small Business Development Center network, based at the University of Wyoming. It gives no-cost, confidential business advising plus live and recorded training on starting, growing, funding and government contracting.",
+  "who": "Wyoming entrepreneurs and small business owners",
+  "start": "Use the Get In Touch link on the home page to set up an advising appointment.",
+  "phone": "",
+  "url": "https://wyomingsbdc.org/",
+  "source": "https://wyomingsbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wy-wyoming-community-foundation",
+  "name": "Wyoming Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "Wyoming's statewide community foundation, based in Laramie with local boards around the state. It holds charitable funds, makes grants, and runs more than 30 scholarships for Wyoming students through one application.",
+  "who": "Wyoming students, nonprofits and donors",
+  "start": "Check the scholarships page; applications open October 1 and close March 1.",
+  "phone": "307-721-8300",
+  "url": "https://wycf.org/",
+  "source": "https://wycf.org/grants-scholarships/scholarships",
+  "checked": "2026-12-01"
  }
 ]
