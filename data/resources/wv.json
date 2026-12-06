@@ -284,5 +284,117 @@
   "url": "https://ciclinks.org/",
   "source": "https://ciclinks.org/chapter-leaders/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-west-virginia-community-action-partnership",
+  "name": "West Virginia Community Action Partnership (WVCAP)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Association of West Virginia's 16 community action agencies, which offer energy bill help, weatherization, Head Start and services for veteran families.",
+  "who": "Low-income West Virginians and veteran families.",
+  "start": "Use the Find Your Agency page to look up your agency by county.",
+  "phone": "304-347-2277",
+  "url": "https://www.wvcap.org/",
+  "source": "https://www.wvcap.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-mountaineer-food-bank",
+  "name": "Mountaineer Food Bank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Feeding America food bank in Gassaway serving 48 of West Virginia's 55 counties through partner pantries and mobile pantries.",
+  "who": "Families, seniors and veterans in most West Virginia counties.",
+  "start": "Use the Find Food page for pantries and mobile pantry dates, or call 304-364-5518.",
+  "phone": "304-364-5518",
+  "url": "https://www.mountaineerfoodbank.org/",
+  "source": "https://www.mountaineerfoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-west-virginia-211",
+  "name": "West Virginia 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free, confidential 24/7 helpline from the state's United Ways that links residents to food, housing, utility, child care, health care and transportation help, with an online search.",
+  "who": "Anyone in West Virginia looking for local services.",
+  "start": "Dial 2-1-1, text your ZIP code to 898-211, or call 833-848-9905 if your phone can't reach 2-1-1.",
+  "phone": "833-848-9905",
+  "url": "https://wv211.org/",
+  "source": "https://wv211.squarespace.com/news",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-legal-aid-of-west-virginia",
+  "name": "Legal Aid of West Virginia",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "The statewide civil legal aid program, funded in part by the Legal Services Corporation. It gives free information, advice and representation on civil problems such as housing, family safety, public benefits, debt, expungement and veterans issues.",
+  "who": "West Virginians who need help with a civil legal problem.",
+  "start": "Call the helpline or use the Apply for Help Now form on the website.",
+  "phone": "866-255-4370",
+  "url": "https://legalaidwv.org/",
+  "source": "https://legalaidwv.org/our-programs/legal-services",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-human-rights-commission",
+  "name": "West Virginia Human Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state agency that takes complaints of discrimination in employment, housing and public accommodations in West Virginia.",
+  "who": "Anyone in West Virginia who faced discrimination in those areas.",
+  "start": "Download the complaint form for your type of case from the commission's site, then sign it and mail it to the address on the form.",
+  "phone": "",
+  "url": "https://hrc.wv.gov/LINKS/Pages/ComplaintForms.aspx",
+  "source": "https://hrc.wv.gov/LINKS/Pages/ComplaintForms.aspx",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-west-virginia-sbdc",
+  "name": "West Virginia Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "A division of the West Virginia Division of Economic Development that gives free, confidential one-on-one business coaching and online and in-person training, including a fundamentals workshop for new owners.",
+  "who": "Entrepreneurs and business owners in West Virginia",
+  "start": "Use the Become a Client link on the website or call 888-WVA-SBDC.",
+  "phone": "888-982-7232",
+  "url": "https://wvsbdc.com/",
+  "source": "https://wvsbdc.com/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "wv-greater-kanawha-valley-foundation",
+  "name": "The Greater Kanawha Valley Foundation",
+  "place": "Charleston, West Virginia",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A Charleston community foundation serving six West Virginia counties. It makes grants to nonprofits and runs scholarship funds for local students.",
+  "who": "Nonprofits and students in the Kanawha Valley region",
+  "start": "Open the grants or scholarships sections of the website to see eligibility and how to apply.",
+  "phone": "304-346-3620",
+  "url": "https://tgkvf.org/",
+  "source": "https://tgkvf.org/",
+  "checked": "2026-12-01"
  }
 ]

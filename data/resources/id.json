@@ -158,5 +158,68 @@
   "url": "https://www.mwphgloridmt.org/",
   "source": "https://www.mwphgloridmt.org/members-2",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "id-the-idaho-foodbank",
+  "name": "The Idaho Foodbank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Idaho's largest food bank and a Feeding America member, reaching about 179,000 people a month through hundreds of partners; North Idaho is served by Second Harvest.",
+  "who": "Anyone in Idaho who needs food.",
+  "start": "Use the Food Assistance Locator on the site to find a pantry near you.",
+  "phone": "",
+  "url": "https://www.idahofoodbank.org/",
+  "source": "https://www.idahofoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-irc-boise",
+  "name": "International Rescue Committee in Boise",
+  "place": "Boise, Idaho",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The IRC's Boise office has resettled refugees, including families from DR Congo and Somalia, and offers job and financial coaching, English classes, school enrollment help and immigration legal services. New-arrival resettlement has been on hold under a January 2025 executive order.",
+  "who": "Refugees, asylees and other immigrants in the Boise area.",
+  "start": "Check the office hours and walk-in intake schedule on its page, or call the office.",
+  "phone": "208-344-1792",
+  "url": "https://www.rescue.org/united-states/boise-id",
+  "source": "https://www.rescue.org/united-states/boise-id",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-idaho-sbdc",
+  "name": "Idaho Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Idaho's Small Business Development Center network, hosted by Boise State University with six regional centers. It offers no-cost, confidential consulting, low-cost training, and help with capital, exporting and growth.",
+  "who": "Idaho entrepreneurs and small businesses",
+  "start": "Click Get Help on the website to request an appointment with an advisor.",
+  "phone": "800-225-3815",
+  "url": "https://idahosbdc.org/",
+  "source": "https://idahosbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "id-idaho-community-foundation",
+  "name": "Idaho Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A Boise-based community foundation that gives grants and scholarships across Idaho through regional funds and local affiliates. Nonprofits apply for grants through an online portal, and students can find scholarships on its Students page.",
+  "who": "Idaho nonprofits, students and donors",
+  "start": "Open the Grants and Scholarships page to see current deadlines and apply online.",
+  "phone": "208-342-3535",
+  "url": "https://www.idahocf.org/",
+  "source": "https://www.idahocf.org/grants-scholarships",
+  "checked": "2026-12-01"
  }
 ]

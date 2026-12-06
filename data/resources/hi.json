@@ -259,5 +259,84 @@
   "url": "https://www.wmyfb.org/",
   "source": "https://www.wmyfb.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-honolulu-community-action-program",
+  "name": "Honolulu Community Action Program (HCAP)",
+  "place": "Honolulu, Hawaii",
+  "need": "aid",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Oahu's community action agency since 1965, running Head Start, employment help, an emergency shelter, energy bill help, weatherization and tax help.",
+  "who": "Low-income families and individuals on Oahu.",
+  "start": "Call 808-521-4531 or visit 1132 Bishop St., Suite 100, Honolulu.",
+  "phone": "808-521-4531",
+  "url": "https://www.hcapweb.org/",
+  "source": "https://www.hcapweb.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-hawaii-foodbank",
+  "name": "Hawaii Foodbank",
+  "place": "Honolulu, Hawaii",
+  "need": "aid",
+  "also": [],
+  "what": "Feeding America food bank for Oahu and Kauai, working through more than 250 partner agencies, with a food finder and SNAP help.",
+  "who": "People on Oahu and Kauai who need food.",
+  "start": "Use the Find Food page, or call the Oahu warehouse at 808-836-3600.",
+  "phone": "808-836-3600",
+  "url": "https://www.hawaiifoodbank.org/",
+  "source": "https://www.hawaiifoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-aloha-united-way-211",
+  "name": "Aloha United Way 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Hawaii's statewide information and referral helpline, run by Aloha United Way, covering every island; specialists help find food, housing, legal, mental health and other services, including SNAP prescreening.",
+  "who": "Anyone in Hawaii looking for local services.",
+  "start": "Dial 2-1-1 (7 a.m. to 10 p.m. daily), text 877-275-6569, or use the online search.",
+  "phone": "877-275-6569",
+  "url": "https://www.auw.org/about/211-hawaii/",
+  "source": "https://www.auw.org/about/211-hawaii/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-hawaii-sbdc",
+  "name": "Hawaii Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Hawaii's Small Business Development Center, a University of Hawaii at Hilo program, offers no-cost confidential business advising online, by phone or in person, plus workshops and market research.",
+  "who": "Business owners and people planning a business in Hawaii",
+  "start": "Use the Sign Up link for no-cost advisory services on the website.",
+  "phone": "",
+  "url": "https://hisbdc.org/",
+  "source": "https://hisbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "hi-hawaii-community-foundation",
+  "name": "Hawaii Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "A community foundation with offices on Oahu, Kauai, Maui and Hawaii Island. It makes grants to nonprofits and runs a common scholarship application for college and career and technical students.",
+  "who": "Hawaii students and nonprofits",
+  "start": "Apply through the Common Scholarship Application, open December 1, 2026 to February 1, 2027.",
+  "phone": "808-566-5570",
+  "url": "https://www.hawaiicommunityfoundation.org/home",
+  "source": "https://www.hawaiicommunityfoundation.org/students",
+  "checked": "2026-12-01"
  }
 ]

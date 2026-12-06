@@ -303,5 +303,131 @@
   "url": "https://www.conscioushomestead.org/",
   "source": "https://www.conscioushomestead.org/homestead-events/conscious-homestead-winooski-farmers-market",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vermont-community-action-partnership",
+  "name": "Vermont Community Action Partnership (VCAP)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Statewide partnership of Vermont's five community action agencies, offering help with money, housing, heating, children and families, and free tax filing. It also has a New American hotline page.",
+  "who": "Low-income Vermonters and new Americans.",
+  "start": "Use the Find Help page to pick the community action agency for your area.",
+  "phone": "",
+  "url": "https://www.vermontcap.org/",
+  "source": "https://www.vermontcap.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vermont-foodbank",
+  "name": "Vermont Foodbank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Vermont's Feeding America food bank, working with more than 200 food shelves and meal sites, plus programs like VeggieVanGo and 3SquaresVT information.",
+  "who": "Anyone in Vermont who needs food.",
+  "start": "Use the Find a Food Shelf page, or call 800-585-2265.",
+  "phone": "800-585-2265",
+  "url": "https://www.vtfoodbank.org/",
+  "source": "https://www.vtfoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vermont-211",
+  "name": "Vermont 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free, confidential referral program of the United Ways of Vermont, with an online directory for housing, food, health care and crisis support.",
+  "who": "Anyone in Vermont looking for local services.",
+  "start": "Dial 2-1-1, text your ZIP code to 898211, or search the online directory.",
+  "phone": "",
+  "url": "https://vermont211.org/",
+  "source": "https://vermont211.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-legal-services-vermont",
+  "name": "Legal Services Vermont (Vermont Law Help)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Legal Services Vermont screens requests for free civil legal help and, with Vermont Legal Aid, gives advice or refers eligible cases to lawyers. Its Vermont Law Help site has guides on housing, benefits, family and consumer problems.",
+  "who": "Low-income Vermont residents, or anyone with a civil legal issue in Vermont.",
+  "start": "Fill out the Legal Help Request Form on the website or call the helpline and leave one message.",
+  "phone": "800-889-2047",
+  "url": "https://vtlawhelp.org/",
+  "source": "https://vtlawhelp.org/node/1699/printable/print",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-human-rights-commission",
+  "name": "Vermont Human Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that investigates discrimination complaints in housing, public places such as stores and services, and state government jobs in Vermont.",
+  "who": "Anyone who faced discrimination in Vermont in those areas.",
+  "start": "Submit the online complaint form (about 20 to 30 minutes), email or call the commission within one year of what happened.",
+  "phone": "802-828-2480",
+  "url": "https://hrc.vermont.gov/",
+  "source": "https://hrc.vermont.gov/complaint",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-uscri-vermont",
+  "name": "USCRI Vermont (U.S. Committee for Refugees and Immigrants)",
+  "place": "Colchester, Vermont",
+  "need": "aid",
+  "also": [
+   "work",
+   "legal"
+  ],
+  "what": "USCRI's Vermont office has welcomed refugees since 1980, including people from DR Congo, Eritrea and Somalia. It offers case management, job and housing help, interpreting, health support and low-cost immigration legal help such as work permits and green cards.",
+  "who": "Refugees, immigrants and trafficking survivors in Vermont.",
+  "start": "Call the Vermont office to ask about services.",
+  "phone": "802-654-1704",
+  "url": "https://refugees.org/uscri-vermont/",
+  "source": "https://refugees.org/uscri-vermont/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vermont-sbdc",
+  "name": "Vermont Small Business Development Center",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Vermont's Small Business Development Center gives no-fee, confidential one-on-one advice from certified advisors, plus workshops and guides for starting, buying, growing or selling a business.",
+  "who": "Vermont small business owners and entrepreneurs",
+  "start": "Use Connect With An Advisor on the website, or join a free Starting Your Own Business workshop.",
+  "phone": "802-728-9101",
+  "url": "https://www.vtsbdc.org/",
+  "source": "https://www.vtsbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "vt-vermont-community-foundation",
+  "name": "Vermont Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [],
+  "what": "Vermont's statewide community foundation, based in Middlebury. It holds donor and nonprofit funds and runs grants such as Spark, which gives $500 to $5,000 to community groups for projects that bring people together.",
+  "who": "Vermont nonprofits, community groups and towns",
+  "start": "Read the Spark page; the next round takes applications February 2 to March 16, 2027.",
+  "phone": "802-388-3355",
+  "url": "https://vermontcf.org/",
+  "source": "https://vermontcf.org/funds/spark/",
+  "checked": "2026-12-01"
  }
 ]

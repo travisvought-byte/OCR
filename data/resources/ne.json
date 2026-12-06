@@ -286,5 +286,81 @@
   "url": "https://www.deoakaomaha.org/",
   "source": "https://www.deoakaomaha.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-community-action-of-nebraska",
+  "name": "Community Action of Nebraska",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Statewide association of Nebraska's nine community action agencies, which offer food assistance and other help to people facing poverty.",
+  "who": "Low-income Nebraskans, through their local agency.",
+  "start": "Use the Find your nearest agency list on the home page to reach your local agency.",
+  "phone": "402-471-3714",
+  "url": "https://www.canhelp.org/",
+  "source": "https://www.canhelp.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-food-bank-for-the-heartland",
+  "name": "Food Bank for the Heartland",
+  "place": "Omaha, Nebraska",
+  "need": "aid",
+  "also": [],
+  "what": "Feeding America food bank serving 93 counties in Nebraska and western Iowa, with a food finder and a SNAP outreach team that helps people apply.",
+  "who": "People in Nebraska and western Iowa who need food.",
+  "start": "Use the Find Food page, or call 402-331-1213 to ask about SNAP help.",
+  "phone": "402-331-1213",
+  "url": "https://www.foodbankheartland.org/",
+  "source": "https://www.foodbankheartland.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-211-nebraska",
+  "name": "211 Nebraska (United Way of the Midlands)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "United Way of the Midlands runs 211 for Nebraska, Iowa and Illinois, linking callers to local help by phone, text, chat and an online search.",
+  "who": "Anyone in Nebraska looking for local services.",
+  "start": "Dial 2-1-1 or 866-813-1731, text your ZIP code to 898211, or search online.",
+  "phone": "866-813-1731",
+  "url": "https://uwm211.org/",
+  "source": "https://uwm211.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-legal-aid-of-nebraska",
+  "name": "Legal Aid of Nebraska",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Nebraska's statewide civil legal aid program, with seven offices covering all 93 counties. It offers advice, self-help and representation on family, housing, debt, and income and benefits problems.",
+  "who": "Low-income and vulnerable Nebraskans with civil legal problems.",
+  "start": "Call the statewide AccessLine during its posted hours or apply online in English or Spanish; there are no walk-ins.",
+  "phone": "877-250-2016",
+  "url": "https://www.legalaidofnebraska.org/",
+  "source": "https://www.legalaidofnebraska.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-nebraska-business-development-center",
+  "name": "Nebraska Business Development Center (NBDC)",
+  "place": "Omaha, Nebraska",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "The Nebraska Business Development Center, listed by America's SBDC as Nebraska's small business development network, gives confidential, impartial consulting and training to help Nebraska companies grow. Many of its services are free to owners and entrepreneurs.",
+  "who": "Nebraska small and mid-sized businesses and entrepreneurs",
+  "start": "Visit the NBDC website to find a consultant or upcoming training.",
+  "phone": "",
+  "url": "https://nbdc.unomaha.edu/",
+  "source": "https://nbdc.unomaha.edu/",
+  "checked": "2026-12-01"
  }
 ]

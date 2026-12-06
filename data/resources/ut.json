@@ -301,5 +301,96 @@
   "url": "https://www.theuau.org/",
   "source": "https://www.theuau.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-community-action-partnership-of-utah",
+  "name": "Community Action Partnership of Utah (CAP Utah)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "State association for Utah's nine community action agencies; it supports and trains them, while the local agencies give direct help with food, housing and more.",
+  "who": "Low-income Utahns, through their local agency.",
+  "start": "Open the Our Network Providers page to find the agency serving your county.",
+  "phone": "801-433-3025",
+  "url": "https://www.caputah.org/",
+  "source": "https://www.caputah.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-utah-food-bank",
+  "name": "Utah Food Bank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Statewide Feeding America food bank in Salt Lake City, giving free food through about 390 partner agencies in all 29 Utah counties.",
+  "who": "Anyone in Utah who needs food.",
+  "start": "Use the Get Help page to find a pantry, or call 801-978-2452.",
+  "phone": "801-978-2452",
+  "url": "https://www.utahfoodbank.org/",
+  "source": "https://www.utahfoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-211-utah",
+  "name": "211 Utah",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Free, confidential helpline run by the United Ways of Utah, reachable by phone, text or chat, with regional resource searches and county resource lists in several languages.",
+  "who": "Anyone in Utah looking for local services.",
+  "start": "Dial 2-1-1 or 888-826-9790 (daily, 8:30 a.m. to 4:45 p.m.), or text your ZIP code to 801-845-2211.",
+  "phone": "888-826-9790",
+  "url": "https://211utah.org/",
+  "source": "https://211utah.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-irc-salt-lake-city",
+  "name": "International Rescue Committee in Salt Lake City",
+  "place": "West Valley City, Utah",
+  "need": "aid",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The IRC's Salt Lake City office resettles refugees, including families from DR Congo, and offers English classes, youth education programs, job and small business support, health programs and immigration legal help toward residency and citizenship.",
+  "who": "Refugees, asylees and other immigrants in the Salt Lake area.",
+  "start": "Call the office or visit its page to ask about services, volunteering or community sponsorship.",
+  "phone": "801-328-1091",
+  "url": "https://www.rescue.org/united-states/salt-lake-city-ut",
+  "source": "https://www.rescue.org/united-states/salt-lake-city-ut",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-utah-sbdc",
+  "name": "Utah Small Business Development Center (Utah SBDC)",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "Utah's Small Business Development Center network, listed by America's SBDC as the state network, offering free consulting, training and resources for entrepreneurs.",
+  "who": "Utah entrepreneurs and small business owners",
+  "start": "Visit the Utah SBDC website to find a center and request free consulting.",
+  "phone": "",
+  "url": "https://www.utahsbdc.org/",
+  "source": "https://www.utahsbdc.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "ut-community-foundation-of-utah",
+  "name": "Community Foundation of Utah",
+  "place": "Salt Lake City, Utah",
+  "need": "fund",
+  "also": [],
+  "what": "A Salt Lake City community foundation that manages donor and community impact funds and runs grant programs for Utah nonprofits, including a 2026 round for groups doing small business, housing and reentry work.",
+  "who": "Utah nonprofits and donors",
+  "start": "Visit the website to see open grant programs and their deadlines.",
+  "phone": "801-559-3005",
+  "url": "https://utahcf.org/",
+  "source": "https://utahcf.org/impact-stories/initiatives/squared-grant-initiative",
+  "checked": "2026-12-01"
  }
 ]

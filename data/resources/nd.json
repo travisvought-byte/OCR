@@ -143,5 +143,51 @@
   "url": "https://fargomom.com/black-owned-businesses-in-fargo/",
   "source": "https://fargomom.com/black-owned-businesses-in-fargo/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-community-action-partnership",
+  "name": "Community Action Partnership of North Dakota (CAPND)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing"
+  ],
+  "what": "Network of seven community action agencies covering all 53 counties, with energy help, weatherization, homeless and veteran family services, and food resources.",
+  "who": "Low-income North Dakotans in every county.",
+  "start": "Call 701-232-2452 or use the Programs by Region page to reach your local agency.",
+  "phone": "701-232-2452",
+  "url": "https://www.capnd.org/",
+  "source": "https://www.capnd.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-great-plains-food-bank",
+  "name": "Great Plains Food Bank",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "North Dakota's Feeding America food bank, based in Fargo with a Bismarck center, running programs for kids, seniors and rural towns plus SNAP application help.",
+  "who": "Anyone in North Dakota who needs food.",
+  "start": "Use the partner food pantries page to find food near you, or call 701-232-6219.",
+  "phone": "701-232-6219",
+  "url": "https://www.greatplainsfoodbank.org/",
+  "source": "https://www.greatplainsfoodbank.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-north-dakota-community-foundation",
+  "name": "North Dakota Community Foundation",
+  "place": "Statewide",
+  "need": "fund",
+  "also": [
+   "school"
+  ],
+  "what": "North Dakota's statewide community foundation, headquartered in Bismarck with regional offices. It hosts local community endowment funds, runs grant programs with spring and fall rounds, and lists scholarships.",
+  "who": "North Dakota communities, nonprofits and students",
+  "start": "See Grant Programs and How to Apply, or the Scholarships page, on the website.",
+  "phone": "701-222-8349",
+  "url": "https://www.ndcf.net/",
+  "source": "https://www.ndcf.net/learn/community-endowment-funds/g/grantcounty.html",
+  "checked": "2026-12-01"
  }
 ]
