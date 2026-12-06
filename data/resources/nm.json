@@ -308,5 +308,21 @@
   "url": "https://www.santafecf.org/",
   "source": "https://www.santafecf.org/nonprofits/grantseekers",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nm-housing-new-mexico-mfa",
+  "name": "Housing New Mexico (New Mexico Mortgage Finance Authority)",
+  "place": "Albuquerque, New Mexico",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "New Mexico's state housing finance agency. It offers mortgage options through participating lenders, down payment assistance for qualifying first-time buyers, and homebuyer education.",
+  "who": "New Mexicans buying a home, especially first-time buyers",
+  "start": "Read the homebuyer section of the Housing New Mexico site and use its participating lender search, or call the Albuquerque office.",
+  "phone": "505-843-6880",
+  "url": "https://housingnm.org/",
+  "source": "https://housingnm.org/",
+  "checked": "2026-12-01"
  }
 ]

@@ -189,5 +189,134 @@
   "url": "https://www.ndcf.net/",
   "source": "https://www.ndcf.net/learn/community-endowment-funds/g/grantcounty.html",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-housing-finance-agency",
+  "name": "North Dakota Housing Finance Agency (ND Housing)",
+  "place": "Bismarck, North Dakota",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "what": "The state housing finance agency. It offers home loan programs such as FirstHome and HomeAccess, plus down payment and closing cost help for lower-income buyers, and points buyers to homebuyer education classes.",
+  "who": "North Dakotans buying a home, especially first-time and lower-income buyers",
+  "start": "Read the homeownership programs page, then find a participating lender through the agency's site or call the Bismarck office.",
+  "phone": "701-328-8080",
+  "url": "https://www.ndhousing.nd.gov/",
+  "source": "https://www.ndhousing.nd.gov/homeownership",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-community-healthcare-association-of-the-dakotas",
+  "name": "Community HealthCare Association of the Dakotas (CHAD)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The association for community, tribal and urban Indian health centers in North and South Dakota, with an office in Bismarck. Its site has a find-a-health-center page.",
+  "who": "Anyone in North Dakota looking for a community health center",
+  "start": "Use the find-a-health-center page on the CHAD site to locate the clinic nearest you.",
+  "phone": "605-275-2423",
+  "url": "https://communityhealthcare.net/",
+  "source": "https://communityhealthcare.net/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-department-of-veterans-affairs",
+  "name": "North Dakota Department of Veterans Affairs",
+  "place": "Fargo, North Dakota",
+  "need": "veterans",
+  "also": [
+   "aid"
+  ],
+  "what": "The state agency that helps veterans and their dependents get federal and state benefits. Its site covers eligibility, discharge records, surviving spouse benefits and how to find a veterans service officer.",
+  "who": "North Dakota veterans and their families",
+  "start": "Call the Fargo office or use the site's find-a-service-officer page.",
+  "phone": "701-239-7165",
+  "url": "https://www.veterans.nd.gov/",
+  "source": "https://www.veterans.nd.gov/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-job-service-north-dakota",
+  "name": "Job Service North Dakota",
+  "place": "Statewide",
+  "need": "work",
+  "also": [
+   "school"
+  ],
+  "what": "The state's workforce agency, with workforce centers in Bismarck, Fargo, Grand Forks, Minot and five other cities. It offers job search tools, training help for eligible people, apprenticeships, hiring events and resume workshops.",
+  "who": "Job seekers across North Dakota",
+  "start": "Start on the job seeker page or visit the nearest workforce center.",
+  "phone": "",
+  "url": "https://www.jobsnd.com/",
+  "source": "https://www.jobsnd.com/job-seeker",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-adult-education-ged",
+  "name": "North Dakota Adult Education and GED (Department of Public Instruction)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "The state adult education program. Its adult learning centers offer free basic skills classes, GED testing preparation and English classes for adults over 16.",
+  "who": "Adults in North Dakota finishing high school, building skills or learning English",
+  "start": "Find the nearest adult learning center on the program's page, or call the Adult Education Office in Bismarck.",
+  "phone": "701-328-2393",
+  "url": "https://www.nd.gov/dpi/education-programs/adult-education-ged",
+  "source": "https://www.nd.gov/dpi/SchoolStaff/AdultEd/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-global-talent-office-english-learning",
+  "name": "Free English Learning (North Dakota Global Talent Office)",
+  "place": "Statewide",
+  "need": "school",
+  "also": [
+   "work",
+   "aid"
+  ],
+  "what": "A state Commerce Department office that pays for free English learning for North Dakota residents: online career English courses and coaching through EnGen, plus in-person classes at adult learning centers. It also points newcomers to community partners.",
+  "who": "Workers, job seekers, refugees and other newcomers learning English",
+  "start": "Read the English learning page, take the short level assessment, or call the Global Talent Office.",
+  "phone": "701-328-5300",
+  "url": "https://www.commerce.nd.gov/workforce/global-talent-office/english-learning",
+  "source": "https://www.commerce.nd.gov/workforce/global-talent-office/english-learning",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-immigrant-development-center",
+  "name": "Immigrant Development Center (IDC)",
+  "place": "Fargo, North Dakota",
+  "need": "business",
+  "also": [
+   "fund",
+   "aid"
+  ],
+  "what": "A Fargo-Moorhead nonprofit, founded in 2003 and led by founder Fowzia Adde, that helps immigrant and refugee families start businesses. It offers entrepreneur training, small loans for people without U.S. credit, business space at the International Market Plaza in Fargo, and food and documentation help. Its office is in Moorhead, Minnesota.",
+  "who": "Immigrant, refugee and New American families in the Fargo-Moorhead area",
+  "start": "Call the IDC office or visit its site to ask about training, micro-loans or business space.",
+  "phone": "218-284-8020",
+  "url": "https://immigrantdevelopmentcenter.org/",
+  "source": "https://immigrantdevelopmentcenter.org/",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "nd-global-friends-coalition",
+  "name": "Global Friends Coalition",
+  "place": "Grand Forks, North Dakota",
+  "need": "aid",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "A Grand Forks nonprofit that helps refugees and other newcomers settle in. It offers English and citizenship classes, a weekly online English class, and volunteer mentors and tutors for families.",
+  "who": "Refugees and New Americans in Greater Grand Forks",
+  "start": "Call or visit the office on Demers Avenue, or request a mentor or tutor through the form on the site.",
+  "phone": "701-746-8233",
+  "url": "https://www.gfcoalition.org/",
+  "source": "https://www.gfcoalition.org/",
+  "checked": "2026-12-01"
  }
 ]
