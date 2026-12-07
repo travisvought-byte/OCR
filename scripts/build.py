@@ -158,7 +158,8 @@ GUIDE_NOTES = {
     'health': (f'Living with a disability, or caring for someone who is? {guide_link("mob")} lists help in every state. '
                f'Looking for a support group? <a href="{EARTH_GROUPS}.html#mental">Support groups (Earth Rules)</a> lists Black mental health groups such as BEAM, and recovery groups such as AA and NA.'),
     'cannabis': (f'For Ohio cannabis news and policy, watch <a href="{OCR}">Ohio Cannabis Report with Gerald Moore Jr.</a> '
-                 f'For dispensaries and lawmakers in Ohio, see {guide_link("ohioweed")}; for every state, {guide_link("reefer")}.'),
+                 f'For dispensaries and lawmakers in Ohio, see {guide_link("ohioweed")}; for every state, {guide_link("reefer")}. '
+                 f'Ohio sends part of its cannabis tax to cities, villages and townships with a dispensary: <a href="https://ohioweed.org/tax-money.html">where the cannabis tax money goes (OhioWeed)</a> shows how much each got and what it is doing with it.'),
     'veterans': f'Much more for veterans and their families, from VA claims to discharge upgrades, in the {guide_link("vets")}.',
     'school': f'For moms and families looking for school and child care help, see {guide_link("ymt")}.',
 }
@@ -829,7 +830,7 @@ def build_home():
                 + '</optgroup>')
     near = near_points()
     body = f'''<section class="hero wide" aria-labelledby="hero-h">
-<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, all 50 states and DC</p>
+<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free and community-built in every state, starting in Ohio, the Heart of America</p>
 <h1 id="hero-h"><span>Build community.</span> <span class="hl">Find help.</span> <span>Know your roots.</span></h1>
 <p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
 <form class="picker" action="states.html" data-picker>
@@ -974,7 +975,7 @@ def build_ohio():
         sections.append(f'<section class="need city" id="{key}" aria-labelledby="h-{key}"><h2 id="h-{key}">{icon("city", "", "ico hico")}{E(name)}</h2>'
                         + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
-            f'<p class="lede">Every Ohio listing, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
+            f'<p class="lede">Ohio is the Heart of America: shaped like a heart, and sitting right where one would be. Every Ohio listing is here, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
             + finder('finder-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
             + '<div data-list>' + ''.join(sections) + '</div>'
@@ -984,6 +985,28 @@ def build_ohio():
 
 
 COMMUNITIES = load('communities.json')['communities']
+TAX = load('cannabis-tax.json')
+
+
+def tax_block(key, name, up):
+    """Ohio's cannabis tax money sent to this city, and what the city has said it does with it (OhioWeed's tracker)."""
+    t = TAX['cities'].get(key)
+    if not t:
+        return ''
+    m = t['total_usd'] / 1e6
+    amount = f'${m:.1f} million' if m >= 1 else f'${t["total_usd"] / 1e3:,.0f},000'
+    sp = t['spending']
+    said = (f'<p><strong>What {E(name)} has said about it:</strong> {E(sp["text"])} '
+            f'<a href="{E(sp["url"])}" rel="noopener">{E(sp["source"])}, {E(sp["date"])}</a>.</p>') if sp else (
+            f'<p>We have not found a public record yet of how {E(name)} is using it. Anyone can ask the city for its records, '
+            f'and the OhioWeed page below has a request you can copy.</p>')
+    return (f'<section class="block" aria-labelledby="tax-h"><h2 id="tax-h">{icon("leaf", up, "ico hico")}Cannabis tax money in {E(name)}</h2>'
+            f'<p>{E(name)} has received <strong>{amount}</strong> from Ohio\'s adult-use cannabis tax, through {E(TAX["through"])}. '
+            f'Ohio sends 36% of that tax to the cities, villages and townships that have a dispensary, and the <a href="{E(TAX["law"])}">law</a> lets them spend it on any lawful purpose.</p>'
+            + said +
+            f'<p>See all {TAX["governments_paid"]} Ohio communities, what each is doing with the money and how to ask: '
+            f'<a href="{E(TAX["page"])}">where the cannabis tax money goes (OhioWeed)</a>.</p>'
+            f'<p class="checked">Checked {E(TAX["checked"])} · {E(TAX["source"])}</p></section>')
 CITY_NAME = {key: name for key, name, *_ in CITIES}
 
 
@@ -1085,7 +1108,7 @@ def build_communities():
                 + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
-                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + civic)
+                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + tax_block(key, name, up) + civic)
         page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
              f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
     for c in COMMUNITIES:
@@ -1379,7 +1402,7 @@ def build_about():
     counts = ''.join(f'<li>{icon(n["icon"])}{E(n["label"])}: {len(records(n["key"], "OH"))} Ohio, {len(records(n["key"], "US"))} national</li>' for n in NEEDS)
     guides = ''.join(f'<li><a href="{url}">{E(name)}</a>: {E(who)}</li>' for name, url, who in GUIDES.values())
     body = f'''<h1>{icon("map", "", "ico h1ico")}About Afromaps</h1>
-<p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio and grows from there.</p>
+<p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio, the Heart of America, and grows from there.</p>
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
 <p><a class="btn line" href="flyer.html">Print an Afromaps flyer</a> to share in your neighborhood.</p>\n<h2 id="money">Where the money goes</h2>
@@ -1503,8 +1526,8 @@ def build_states():
                   f'<span>{own} Afromaps listings, plus help from our other guides</span><span class="n">{len(RES[c])} listings</span></a></li>')
     rest = [s['name'] for k, s in STATES.items() if k not in STATE_CODES and k != 'OH']
     body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
-            + (f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
-               f'<p class="lede">Afromaps started in Ohio and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
+            + (f'<p class="lede">Afromaps started in Ohio, the Heart of America, and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
+               f'<p class="lede">Afromaps started in Ohio, the Heart of America, and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
             + us_map(counts=True) + gaps_table()
             + f'<h2 id="all-h">{icon("map", "", "ico hico")}Every state page</h2><ul class="grid build">{items}</ul>'
             + (f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
