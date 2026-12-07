@@ -419,6 +419,134 @@ def ohio_map(up='', link=True, cls='ohmap'):
             f'<path class="state" d="{OHIO_MAP["d"]}"/>' + ''.join(dots) + '</svg>')
 
 
+# The whole-country map: one hexagon per state, laid out like the country rather than to scale, so small
+# states are as easy to tap as big ones. Rows run north to south; odd rows sit half a hexagon to the right.
+HEX_ROWS = [
+    [('AK', 0), ('ME', 11)],
+    [('WI', 6), ('VT', 10), ('NH', 11)],
+    [('WA', 1), ('ID', 2), ('MT', 3), ('ND', 4), ('MN', 5), ('IL', 6), ('MI', 7), ('NY', 9), ('MA', 10)],
+    [('OR', 1), ('NV', 2), ('WY', 3), ('SD', 4), ('IA', 5), ('IN', 6), ('OH', 7), ('PA', 8), ('NJ', 9), ('CT', 10), ('RI', 11)],
+    [('CA', 1), ('UT', 2), ('CO', 3), ('NE', 4), ('MO', 5), ('KY', 6), ('WV', 7), ('VA', 8), ('MD', 9), ('DE', 10)],
+    [('AZ', 2), ('NM', 3), ('KS', 4), ('AR', 5), ('TN', 6), ('NC', 7), ('SC', 8), ('DC', 9)],
+    [('OK', 4), ('LA', 5), ('MS', 6), ('AL', 7), ('GA', 8)],
+    [('HI', 0), ('TX', 4), ('FL', 8)],
+]
+BLACK_POP = load('map/black-population.json')
+# Depth: Afromaps' own listings for every 100,000 Black residents. The bands and their words.
+DEPTH = [(5, 'Thin', 'under 5'), (15, 'Growing', '5 to 15'), (40, 'Fair', '15 to 40'), (None, 'Deep', '40 or more')]
+NEED_BANDS = [(0, 'None yet'), (2, '1 or 2'), (5, '3 to 5'), (None, '6 or more')]
+
+
+def own_records(code):
+    return [r for r in RES[code] if not r.get('from')]
+
+
+def depth_band(rate):
+    return next(i for i, (top, *_) in enumerate(DEPTH) if top is None or rate < top) + 1
+
+
+def need_band(n):
+    return next(i for i, (top, _) in enumerate(NEED_BANDS) if top is None or n <= top) + 1
+
+
+def people(n):
+    if n >= 1_000_000:
+        return f'{n / 1_000_000:.2f}'.rstrip('0').rstrip('.') + ' million'
+    return f'{round(n, -3) if n >= 10_000 else round(n, -2):,}'
+
+
+def coverage():
+    """Per state and DC: Afromaps' own listings, Black residents (Census estimates), listings for every
+    100,000 Black residents, and how many more it would take to match Ohio's depth."""
+    pops = BLACK_POP['states']
+    oh_rate = len(own_records('OH')) / pops['OH'] * 100_000
+    rows = {}
+    for code, st in STATES.items():
+        own = own_records(code) if code in RES else []
+        rate = len(own) / pops[code] * 100_000
+        needs = {}
+        for r in own:
+            needs[r['need']] = needs.get(r['need'], 0) + 1
+        rows[code] = {'name': st['name'], 'href': state_href(code), 'n': len(own), 'pop': pops[code], 'rate': rate,
+                      'band': depth_band(rate), 'needs': needs, 'more': max(0, math.ceil(pops[code] * oh_rate / 100_000) - len(own))}
+    return rows
+
+
+def us_map(up='', counts=False, title_id='usm-t'):
+    """The hexagon map of every state, colored by how deep the listings go. Each state links to its page;
+    assets/usmap.js adds the details card and the What do you need? filter. The table on states.html
+    holds the same numbers as text."""
+    cov = coverage()
+    R, gap, pad = 30, 1.6, 6
+    w = math.sqrt(3) * R
+    near_states = {p[8] for p in near_points()['points']}
+    cells = []
+    for row, items in enumerate(HEX_ROWS):
+        for code, col in items:
+            c = cov[code]
+            cx = pad + w / 2 + col * w + (w / 2 if row % 2 else 0)
+            cy = pad + R + row * 1.5 * R
+            pts = ' '.join(f'{cx + (R - gap) * math.cos(math.radians(a)):.1f},{cy + (R - gap) * math.sin(math.radians(a)):.1f}'
+                           for a in (30, 90, 150, 210, 270, 330))
+            label = (f'{c["name"]}: {c["n"]} listings for {people(c["pop"])} Black residents, '
+                     f'{DEPTH[c["band"] - 1][1].lower()}')
+            text = (f'<text x="{cx:.1f}" y="{cy - 2:.1f}">{code}</text><text class="n" x="{cx:.1f}" y="{cy + 14:.1f}">{c["n"]}</text>'
+                    if counts else f'<text x="{cx:.1f}" y="{cy + 6:.1f}">{code}</text>')
+            cells.append(f'<a href="{up}{c["href"]}" data-st="{code}" class="b{c["band"]}" aria-label="{E(label)}">'
+                         f'<polygon points="{pts}"/><polygon class="h" points="{pts}"/>{text}</a>')
+    vw = pad * 2 + 12.5 * w
+    vh = pad * 2 + 2 * R + 7 * 1.5 * R
+    legend = ''.join(f'<li><span class="sw b{i + 1}" aria-hidden="true"></span>{E(name)}: {E(words)}</li>'
+                     for i, (_, name, words) in enumerate(DEPTH))
+    opts = ''.join(f'<option value="{n["key"]}">{E(n["label"])}</option>' for n in NEEDS if n['group'] != 'roots')
+    big = sorted((c for c in cov.values() if c['pop'] >= 1_000_000), key=lambda c: c['rate'])[:3]
+    oh = cov['OH']
+    summary = (f'<p>Ohio, where Afromaps started, has the most: {oh["n"]} listings. The thinnest are the states with the most Black residents: '
+               f'{E(big[0]["name"])}, {E(big[1]["name"])} and {E(big[2]["name"])} have about {round(big[0]["rate"])} '
+               'for every 100,000. That is where we need more.</p>'
+               '<p class="tip">Point at a state, or tap it once, to see its numbers. Tap again to open its page.</p>')
+    data = {c: {k: v[k] for k in ('name', 'href', 'n', 'pop', 'band', 'needs', 'more')} | {'rate': round(v['rate'], 1), 'near': c in near_states}
+            for c, v in cov.items()}
+    blob = json.dumps({'states': data, 'depth': [[n, w_] for _, n, w_ in DEPTH], 'needBands': [[t, n] for t, n in NEED_BANDS],
+                       'needs': {n['key']: n['label'] for n in NEEDS}, 'up': up}, separators=(',', ':')).replace('</', '<\\/')
+    return (f'<div class="usm" data-usmap>'
+            f'<div class="usm-top"><h2 id="{title_id}">Every state, and where we need more</h2>'
+            f'<p class="usm-pick"><label for="usm-need">What do you need?</label><select id="usm-need">'
+            f'<option value="">Everything</option>{opts}</select></p></div>'
+            f'<a class="usm-skip" href="#usm-end">Skip the map</a>'
+            f'<svg class="usm-svg{" counts" if counts else ""}" viewBox="0 0 {vw:.0f} {vh:.0f}" role="group" aria-labelledby="{title_id}">'
+            '<defs><pattern id="usm-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<rect width="3" height="7" fill="#000" fill-opacity=".32"/></pattern></defs>'
+            + ''.join(cells) + '</svg>'
+            f'<ul class="usm-key noread" aria-label="Map key: listings for every 100,000 Black residents">{legend}</ul>'
+            f'<div class="usm-card" id="usm-card">{summary}</div><p class="sr" id="usm-status" role="status"></p>'
+            f'<script type="application/json" id="usm-data">{blob}</script>'
+            f'<p class="usm-more" id="usm-end"><a href="{up}states.html#gaps">Every state\'s numbers, as a table</a>'
+            f' · <a href="{up}near.html">Groups near you, on a street map</a></p></div>')
+
+
+def gaps_table():
+    """The map's numbers as a table, thinnest first: the text version of the map, and the to-do list."""
+    cov = coverage()
+    rows = ''.join(
+        f'<tr><th scope="row"><a href="{c["href"]}">{E(c["name"])}</a></th><td>{c["n"]}</td><td>{E(people(c["pop"]))}</td>'
+        f'<td><span class="sw b{c["band"]}" aria-hidden="true"></span>{c["rate"]:.1f} <span class="sr">({DEPTH[c["band"] - 1][1].lower()})</span></td>'
+        f'<td>{c["more"] if c["more"] else "Already there"}</td></tr>'
+        for c in sorted(cov.values(), key=lambda c: c['rate']))
+    year = BLACK_POP['year']
+    return (f'<section class="panel" aria-labelledby="gaps">'
+            f'<h2 id="gaps">{icon("pin", "", "ico hico")}Where we need more</h2>'
+            f'<p>Every state, thinnest first: how many Afromaps listings it has for every 100,000 Black residents. '
+            f'Ohio, where Afromaps started, has {cov["OH"]["rate"]:.0f}. The last column is how many more listings a state would need to be as deep as Ohio.</p>'
+            '<div class="tablewrap" tabindex="0" role="region" aria-label="Table: Afromaps listings by state"><table class="gaps"><caption class="sr">Afromaps listings by state, with Black residents and listings for every 100,000</caption>'
+            '<thead><tr><th scope="col">State</th><th scope="col">Afromaps listings</th><th scope="col">Black residents</th>'
+            '<th scope="col">Listings for every 100,000</th><th scope="col">More to match Ohio</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>'
+            f'<p class="checked">Black residents: people who are Black or African American, alone or with another race, from the '
+            f'<a href="{E(BLACK_POP["source"])}">Census Bureau\'s {year} state population estimates</a> (read {E(BLACK_POP["read"])}). '
+            'Listings count the groups and help Afromaps lists itself, not the ones shared from our other guides.</p></section>')
+
+
 def structured_data(path, title, description, canonical):
     site_id = SITE['base_url'] + '#website'
     if path == 'index.html':
@@ -645,7 +773,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207b">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207c">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261207b" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -693,27 +821,38 @@ def build_home():
     cities = ''.join(f'<li><a href="city/{key}.html">{E(name)}</a></li>' for key, name, *_ in CITIES)
     comms = ''.join(f'<li><a href="c/{E(c["slug"])}.html">{E(c["name"])}</a></li>' for c in COMMUNITIES)
     np_total = sum(c['amount'] for c in NONPROFIT['cost'])
-    options = ''.join(f'<option value="city/{key}.html">{E(name)}</option>' for key, name, *_ in CITIES)
-    options += ''.join(f'<option value="c/{E(c["slug"])}.html">{E(c["name"])} ({E(dict((k, n) for k, n, *_ in CITIES).get(c["city"], ""))})</option>' for c in sorted(COMMUNITIES, key=lambda c: c['name']))
-    body = f'''<section class="hero" aria-labelledby="hero-h">
-<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, Ohio first</p>
+    states = sorted([('ohio.html', 'Ohio')] + [(state_href(c), STATES[c]['name']) for c in STATE_CODES], key=lambda s: s[1])
+    options = '<optgroup label="States">' + ''.join(f'<option value="{h}">{E(n)}</option>' for h, n in states) + '</optgroup>'
+    options += '<optgroup label="Ohio cities">' + ''.join(f'<option value="city/{key}.html">{E(name)}</option>' for key, name, *_ in CITIES) + '</optgroup>'
+    options += ('<optgroup label="Ohio neighborhoods and towns">'
+                + ''.join(f'<option value="c/{E(c["slug"])}.html">{E(c["name"])} ({E(dict((k, n) for k, n, *_ in CITIES).get(c["city"], ""))})</option>' for c in sorted(COMMUNITIES, key=lambda c: c['name']))
+                + '</optgroup>')
+    near = near_points()
+    body = f'''<section class="hero wide" aria-labelledby="hero-h">
+<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, all 50 states and DC</p>
 <h1 id="hero-h"><span>Build community.</span> <span class="hl">Find help.</span> <span>Know your roots.</span></h1>
 <p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
-<form class="picker" action="ohio.html" data-picker>
+<form class="picker" action="states.html" data-picker>
 <label for="c">Find your community</label>
-<div class="pick-row"><select id="c" name="c"><option value="">Pick a city, neighborhood or town</option>{options}</select>
+<div class="pick-row"><select id="c" name="c"><option value="">Pick a state, city or neighborhood</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
 <p class="stats"><span class="t"><strong>{count_all()}</strong> checked listings</span><span class="t"><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span class="t"><strong>{len(STORIES)}</strong> stories</span><span class="t"><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="near.html">{icon("pin")}Near me</a></p></div>
-<div class="hero-map">{ohio_map()}</div>
+{us_map()}
 </section>
 <div class="kente" aria-hidden="true"></div>
+
+<section class="block near-home" aria-labelledby="near-home-h" data-nearlazy>
+<h2 id="near-home-h">{icon("pin", "", "ico hico")}Groups near you</h2>
+<p>{near_count(near):,} groups and help on one map. Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>
+{near_block(near, 3)}
+</section>
 
 <p class="pledge">{icon("heart", "", "ico")}<strong>Every dollar stays local.</strong> {E(PLEDGE.split(". ",1)[1])} <a href="give.html">Give local</a> · <a href="about.html#money">How it works</a></p>
 <section class="how" aria-labelledby="how-h">
 <h2 id="how-h">{icon("community", "", "ico hico")}How Afromaps works</h2>
 <ol class="how3">
-<li><span class="num">1</span><h3>See what is here</h3><p>Every city and neighborhood has a page: the groups, help, history and good news already there, and what is still missing.</p><p><a href="ohio.html">Browse Ohio by city</a></p></li>
+<li><span class="num">1</span><h3>See what is here</h3><p>Every state, city and neighborhood has a page: the groups, help, history and good news already there, and what is still missing.</p><p><a href="states.html">Browse by state</a> · <a href="ohio.html">Ohio by city</a></p></li>
 <li><span class="num">2</span><h3>Ask for help or offer it</h3><p>Mutual aid: a ride, food, a room to meet in, a skill, volunteers. We connect neighbors and groups directly, and never post your details without your OK.</p><p><a href="add.html#need">I need help</a> · <a href="add.html#offer">I can help</a></p></li>
 <li><span class="num">3</span><h3>Host your community's page</h3><p>A church, block club, nonprofit, business or group of neighbors can host its community's page for free and grow it into a place to organize. We help build the rest.</p><p><a href="{mail("Host a community page on Afromaps", "Which community, and who you are:")}">Host a page</a></p></li>
 </ol>
@@ -769,7 +908,8 @@ def build_home():
 <h2 id="add-h">{icon("mail", "", "ico hico")}Know a group that belongs here?</h2>
 <p>Send it to <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>. Registered 501(c)(3) nonprofits doing community work can also <a href="{E(SITE['featured_request'])}">ask to be highlighted</a>; we check the IRS record and confirm with the group first. Listings are free.</p>
 </section>'''
-    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body)
+    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body,
+         head='<script src="assets/usmap.js?v=20261207" defer></script>', tiles=True)
 
 
 def group_page(group):
@@ -1365,7 +1505,8 @@ def build_states():
     body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
             + (f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
                f'<p class="lede">Afromaps started in Ohio and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
-            + f'<ul class="grid build">{items}</ul>'
+            + us_map(counts=True) + gaps_table()
+            + f'<h2 id="all-h">{icon("map", "", "ico hico")}Every state page</h2><ul class="grid build">{items}</ul>'
             + (f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
                f'<p>Not here yet: {E(", ".join(rest))}. ' if rest else
                f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Help your state grow</h2><p>')
@@ -1374,7 +1515,8 @@ def build_states():
             + (f'<p>Want your state next? <a href="{mail("Add my state to Afromaps", "Which state, and groups we should list:")}">Tell us</a>.</p></section>' if rest else
                f'<p>Know a group that belongs on your state\'s page? <a href="add.html">Send it to us</a>. Listings are free.</p></section>'))
     page('states.html', 'Afromaps by state: Black community groups and help | Afromaps',
-         f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body)
+         f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body,
+         head='<script src="assets/usmap.js?v=20261207" defer></script>')
 
 
 PLACES = load('map/places.json')['places']
@@ -1402,37 +1544,49 @@ def near_points():
     return {'cols': cols, 'points': rows, 'needs': needs, 'states': states}
 
 
-def build_near():
-    data = near_points()
-    out = ROOT / 'assets' / 'near'
-    out.mkdir(parents=True, exist_ok=True)
-    (out / 'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-    n = len({(p[2], p[7]) for p in data['points']})
+NEAR_HEAD = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
+             '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
+             '<script src="assets/near.js?v=20261207" defer></script>')
+
+
+def near_block(data, h=2):
+    """The Near me controls, map and list (assets/near.js fills them). Used on near.html and the home page."""
     opts = ''.join(f'<option value="{c}">{E(v[0])}</option>' for c, v in sorted(data['states'].items(), key=lambda kv: kv[1][0])
                    if any(p[8] == c for p in data['points']))
     groups = ''.join(f'<option value="{g}">{E(label)}</option>' for g, label in (('build', 'Build community'), ('help', 'Find help'), ('roots', 'Roots')))
-    body = (f'<h1>{icon("pin", "", "ico h1ico")}Near me</h1>'
-            f'<p class="lede">Groups and help close to you, on one map: {n} listings in the cities they name. '
-            'Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>'
-            '<div class="near-controls">'
+    return ('<div class="near-controls">'
             f'<p class="ctl"><button class="btn" type="button" id="n-loc">{icon("pin")}Use my location</button></p>'
             f'<p class="ctl"><label for="n-state">State</label><select id="n-state"><option value="">All states</option>{opts}</select></p>'
             f'<p class="ctl"><label for="n-group">Show</label><select id="n-group"><option value="">Everything</option>{groups}</select></p>'
             '<p class="ctl grow"><label for="n-q">Search</label><input id="n-q" type="search" placeholder="Try: land trust, legal aid, NAACP"></p></div>'
-            '<p class="note" id="n-status" role="status">Loading the map…</p>'
-            '<div class="near-body"><div id="map" role="region" aria-label="Map of listings"></div>'
-            '<div class="near-list"><h2 id="n-h">Closest listings</h2><ol id="n-list" class="near-items"></ol>'
+            '<p class="note noread" id="n-status" role="status">Loading the map…</p>'
+            # on the home page the Listen button reads the page, not the 25 closest listings
+            f'<div class="near-body{" noread" if h > 2 else ""}"><div id="map" role="region" aria-label="Map of listings"></div>'
+            f'<div class="near-list"><h{h} id="n-h">Closest listings</h{h}><ol id="n-list" class="near-items"></ol>'
             '<p id="n-wide" class="note" hidden></p></div></div>'
             '<noscript><p>The map needs JavaScript. Every listing is also on the <a href="states.html">state pages</a> and <a href="ohio.html">Ohio by city</a>.</p></noscript>'
             '<p class="note">Your location stays in your browser: nothing is stored or sent anywhere. Each listing sits at the center of the city it names, not its street address, '
             'and groups that serve all of a state are on that <a href="states.html">state\'s page</a>. City points: <a href="https://www.geonames.org/">GeoNames</a>. '
             'Map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>')
-    head = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
-            '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
-            '<script src="assets/near.js?v=20261130" defer></script>')
+
+
+def near_count(data):
+    return len({(p[2], p[7]) for p in data['points']})
+
+
+def build_near():
+    data = near_points()
+    out = ROOT / 'assets' / 'near'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    n = near_count(data)
+    body = (f'<h1>{icon("pin", "", "ico h1ico")}Near me</h1>'
+            f'<p class="lede">Groups and help close to you, on one map: {n} listings in the cities they name. '
+            'Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>'
+            + near_block(data))
     page('near.html', 'Black community groups and help near you, on a map | Afromaps',
          f'A free map of {n} checked Black community groups and help across the U.S.: share your location or pick a state to see the closest ones.',
-         body, head=head, tiles=True)
+         body, head=NEAR_HEAD, tiles=True)
 
 
 def build_sitemap():

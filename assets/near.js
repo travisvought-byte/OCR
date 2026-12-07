@@ -10,6 +10,7 @@
   var stateSel = $('n-state'), groupSel = $('n-group'), q = $('n-q');
   var COLORS = { build: '#0b6e3a', help: '#c8102e', roots: '#0d0d0d' };
   var data, pts = [], userLoc = null, shown = [];
+  var hl = 'h' + (parseInt(heading.tagName.charAt(1), 10) + 1); // each listing's heading sits one level under the list's
 
   var map = L.map(mapEl, { preferCanvas: true }).setView([38.5, -95.5], 4);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -65,7 +66,7 @@
     heading.textContent = userLoc ? 'Closest to you' : 'On the map now';
     list.innerHTML = near.map(function (x) {
       var p = x.p;
-      return '<li><h3><a href="' + esc(p.page) + '">' + esc(p.name) + '</a></h3><p>' + esc(label(p)) + ' · ' + esc(p.place) +
+      return '<li><' + hl + '><a href="' + esc(p.page) + '">' + esc(p.name) + '</a></' + hl + '><p>' + esc(label(p)) + ' · ' + esc(p.place) +
         (userLoc ? ' · ' + (x.d < 10 ? x.d.toFixed(1) : Math.round(x.d)) + ' mi' : '') + '</p><p class="pop-actions">' + links(p) + '</p></li>';
     }).join('');
     status.textContent = shown.length === pts.length && !userLoc
@@ -97,9 +98,9 @@
       status.textContent = 'Location was not shared. That is fine: pick a state or zoom the map.';
     }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
   });
-  stateSel.addEventListener('change', function () { userLoc = null; youLayer.clearLayers(); redraw(); fitState(); });
-  groupSel.addEventListener('change', redraw);
-  q.addEventListener('input', redraw);
+  stateSel.addEventListener('change', function () { if (!data) return; userLoc = null; youLayer.clearLayers(); redraw(); fitState(); });
+  groupSel.addEventListener('change', function () { if (data) redraw(); });
+  q.addEventListener('input', function () { if (data) redraw(); });
   map.on('moveend', function () { if (data) refresh(); });
 
   fetch('assets/near/data.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -113,8 +114,12 @@
         .bindPopup(function () { return popup(p); }, { maxWidth: 300 });
       return p;
     });
+    // near.html#GA opens on Georgia; on the home page, the state map may have picked one before this loaded
     var hash = (location.hash || '').replace('#', '').toUpperCase();
-    if (hash && d.states[hash]) { stateSel.value = hash; redraw(); fitState(); } else redraw();
+    if (hash && d.states[hash]) stateSel.value = hash;
+    redraw();
+    if (stateSel.value) fitState();
+    mapEl.setAttribute('data-ready', '');
   }).catch(function () {
     status.textContent = 'The map could not load. Every listing is also on the state pages and Ohio by city.';
   });

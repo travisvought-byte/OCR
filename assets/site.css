@@ -390,3 +390,67 @@ h3.sub .ico{width:28px;height:28px;padding:5px;border-radius:50%;background:var(
  .phead::after,.hero::after{display:none}
  .tools a{border-color:#999}
 }
+
+/* ---- The state map: every state and DC as a hexagon, colored by how deep the listings go ---- */
+.hero.wide{grid-template-columns:minmax(0,1fr) minmax(300px,1.2fr);align-items:start}
+.usm{background:#141414;color:var(--onblack);border:1px solid #2c2c2c;border-top:6px solid var(--gold);border-radius:14px;padding:14px 16px 16px}
+main>.usm{margin:22px 0 10px}
+.usm-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 16px}
+.usm h2{margin:0;font-size:22px;line-height:1.25;color:#fff}
+.usm h2::after{display:none}
+.usm-pick{margin:0;display:flex;flex-direction:column;gap:4px;font-weight:600;color:#fff;font-size:16px}
+.usm-pick select{min-height:44px;font-size:1rem;padding:6px 8px;border-radius:8px;border:2px solid var(--gold);background:#fff;color:var(--ink);max-width:100%}
+.usm-skip{position:absolute;left:-9999px}
+.usm-skip:focus{position:static;display:inline-block;margin:8px 0 0}
+.usm-svg{display:block;width:100%;height:auto;margin:10px 0 4px}
+.usm-svg a{cursor:pointer}
+.usm-svg polygon{stroke:none;transition:fill .2s}
+.usm-svg .b1 polygon{fill:#c8102e}
+.usm-svg .b2 polygon{fill:#f6b400}
+.usm-svg .b3 polygon{fill:#6dbb85}
+.usm-svg .b4 polygon{fill:#0b6e3a}
+.usm-svg polygon.h{fill:url(#usm-hatch);display:none;pointer-events:none}
+.usm-svg .b1 polygon.h{display:inline}
+.usm-svg text{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-anchor:middle;fill:#fff;pointer-events:none}
+.usm-svg .b2 text,.usm-svg .b3 text{fill:#111}
+.usm-svg text.n{font-size:14px;font-weight:600}
+.usm-svg a:hover polygon:first-child,.usm-svg a.on polygon:first-child{stroke:#fff;stroke-width:3}
+.usm-svg a:focus{outline:none}
+.usm-svg a:focus-visible polygon:first-child{stroke:var(--goldlt);stroke-width:4}
+.usm-key{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:4px 0 10px;padding:0;font-size:15px}
+.usm-key li{display:flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-3px;flex:none;border:1px solid rgba(0,0,0,.3)}
+.sw.b1{background:repeating-linear-gradient(45deg,rgba(0,0,0,.32) 0 3px,transparent 3px 7px),#c8102e}
+.sw.b2{background:#f6b400}.sw.b3{background:#6dbb85}.sw.b4{background:#0b6e3a}
+.usm .sw{border-color:rgba(255,255,255,.4)}
+.usm-card{background:#1f1f1f;border-left:5px solid var(--gold);border-radius:10px;padding:10px 14px 12px;min-height:7.5em}
+.usm-card h3{margin:0 0 .25em;color:#fff;font-size:21px}
+.usm-card p{margin:.35em 0}
+.usm-card .tip{color:#d6d2c8;font-size:15px}
+.usm-big{display:flex;align-items:center;gap:8px}
+.usm-card strong{color:#fff}
+.usm-big strong{color:var(--goldlt)}
+.usm-facts{list-style:none;margin:.4em 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 18px;font-size:16px}
+.usm-go{display:flex;flex-wrap:wrap;gap:8px;margin-top:.6em}
+.usm .btn{background:var(--gold);border-color:var(--gold);color:#111;min-height:44px}
+.usm .btn:hover{background:var(--goldlt);border-color:var(--goldlt)}
+.usm .btn.line{background:transparent;color:#fff;border-color:#fff}
+.usm .btn.line:hover{background:rgba(255,255,255,.12)}
+.usm a:not(.btn){color:var(--goldlt)}
+.usm :focus-visible{outline-color:var(--gold)}
+.usm-more{margin:.8em 0 0;font-size:15.5px}
+.near-home #map{height:min(62vh,540px)}
+.near-home .near-items{max-height:min(62vh,540px)}
+.near-home .near-list h3{margin:0 0 .4em;font-size:22px}
+.near-home .near-items h4{margin:0 0 .2em;font-size:18px}
+.tablewrap{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tablewrap:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+table.gaps{width:100%;border-collapse:collapse;font-size:16px}
+.gaps th,.gaps td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.gaps thead th{background:var(--black);color:#fff;font-size:15px}
+.gaps td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.gaps tbody tr:nth-child(even){background:var(--cream)}
+.gaps .sw{margin-right:6px}
+@media (max-width:760px){.hero.wide{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.usm{padding:12px 10px 14px}.usm h2{font-size:20px}.usm-svg text{font-size:19px}.usm-svg text.n{font-size:15px}}
+@media print{.usm-pick,.usm-skip,.usm-card,.near-home{display:none}.usm{background:#fff;color:#000;border-color:#999}.usm h2{color:#000}}
