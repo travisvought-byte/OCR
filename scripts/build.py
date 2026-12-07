@@ -158,7 +158,8 @@ GUIDE_NOTES = {
     'health': (f'Living with a disability, or caring for someone who is? {guide_link("mob")} lists help in every state. '
                f'Looking for a support group? <a href="{EARTH_GROUPS}.html#mental">Support groups (Earth Rules)</a> lists Black mental health groups such as BEAM, and recovery groups such as AA and NA.'),
     'cannabis': (f'For Ohio cannabis news and policy, watch <a href="{OCR}">Ohio Cannabis Report with Gerald Moore Jr.</a> '
-                 f'For dispensaries and lawmakers in Ohio, see {guide_link("ohioweed")}; for every state, {guide_link("reefer")}.'),
+                 f'For dispensaries and lawmakers in Ohio, see {guide_link("ohioweed")}; for every state, {guide_link("reefer")}. '
+                 f'Ohio sends part of its cannabis tax to cities, villages and townships with a dispensary: <a href="https://ohioweed.org/tax-money.html">where the cannabis tax money goes (OhioWeed)</a> shows how much each got and what it is doing with it.'),
     'veterans': f'Much more for veterans and their families, from VA claims to discharge upgrades, in the {guide_link("vets")}.',
     'school': f'For moms and families looking for school and child care help, see {guide_link("ymt")}.',
 }
@@ -844,6 +845,28 @@ def build_ohio():
 
 
 COMMUNITIES = load('communities.json')['communities']
+TAX = load('cannabis-tax.json')
+
+
+def tax_block(key, name, up):
+    """Ohio's cannabis tax money sent to this city, and what the city has said it does with it (OhioWeed's tracker)."""
+    t = TAX['cities'].get(key)
+    if not t:
+        return ''
+    m = t['total_usd'] / 1e6
+    amount = f'${m:.1f} million' if m >= 1 else f'${t["total_usd"] / 1e3:,.0f},000'
+    sp = t['spending']
+    said = (f'<p><strong>What {E(name)} has said about it:</strong> {E(sp["text"])} '
+            f'<a href="{E(sp["url"])}" rel="noopener">{E(sp["source"])}, {E(sp["date"])}</a>.</p>') if sp else (
+            f'<p>We have not found a public record yet of how {E(name)} is using it. Anyone can ask the city for its records, '
+            f'and the OhioWeed page below has a request you can copy.</p>')
+    return (f'<section class="block" aria-labelledby="tax-h"><h2 id="tax-h">{icon("leaf", up, "ico hico")}Cannabis tax money in {E(name)}</h2>'
+            f'<p>{E(name)} has received <strong>{amount}</strong> from Ohio\'s adult-use cannabis tax, through {E(TAX["through"])}. '
+            f'Ohio sends 36% of that tax to the cities, villages and townships that have a dispensary, and the <a href="{E(TAX["law"])}">law</a> lets them spend it on any lawful purpose.</p>'
+            + said +
+            f'<p>See all {TAX["governments_paid"]} Ohio communities, what each is doing with the money and how to ask: '
+            f'<a href="{E(TAX["page"])}">where the cannabis tax money goes (OhioWeed)</a>.</p>'
+            f'<p class="checked">Checked {E(TAX["checked"])} · {E(TAX["source"])}</p></section>')
 CITY_NAME = {key: name for key, name, *_ in CITIES}
 
 
@@ -945,7 +968,7 @@ def build_communities():
                 + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
-                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + civic)
+                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + tax_block(key, name, up) + civic)
         page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
              f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
     for c in COMMUNITIES:

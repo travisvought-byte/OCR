@@ -1,0 +1,143 @@
+{
+ "checked": "2026-12-07",
+ "through": "October 2026 sales, paid November 30, 2026",
+ "governments_paid": 123,
+ "page": "https://ohioweed.org/tax-money.html",
+ "source": "Ohio Department of Taxation adult-use cannabis distribution reports, January through November 2026, totaled by OhioWeed",
+ "law": "https://codes.ohio.gov/ohio-revised-code/section-3796.40",
+ "cities": {
+  "columbus": {
+   "government": "Columbus City",
+   "total_usd": 9132996.38,
+   "rank": 1,
+   "spending": {
+    "text": "Council keeps the money in a Cannabis Host Community Special Reserve Fund, and spending it takes a council vote. In January 2026 council reaffirmed human services, education and workforce as its uses.",
+    "source": "WOSU",
+    "date": "2026-01-27",
+    "url": "https://www.wosu.org/politics-government/2026-01-27/columbus-got-4-2-million-in-adult-use-cannabis-tax-revenue-what-will-it-be-used-for"
+   }
+  },
+  "cincinnati": {
+   "government": "Cincinnati City",
+   "total_usd": 4614321.72,
+   "rank": 2,
+   "spending": {
+    "text": "A council member proposed a Harm to Hope Cannabis Reinvestment Fund of about $2.5 million for expungement, lead abatement, and youth jobs and workforce in Avondale, Bond Hill and Roselawn. No vote found yet.",
+    "source": "WCPO",
+    "date": "2026-02-12",
+    "url": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/proposal-looks-to-use-marijuana-tax-revenue-to-repair-communities-harmed-by-past-criminalization"
+   }
+  },
+  "dayton": {
+   "government": "Dayton City",
+   "total_usd": 2261037.02,
+   "rank": 4,
+   "spending": {
+    "text": "General fund.",
+    "source": "Dayton Daily News",
+    "date": "2026-01",
+    "url": "https://www.daytondailynews.com/local/local-governments-receive-revenue-from-ohio-marijuana-sales/article_32f1fb3e-b664-5113-a7bf-1616ddb9052e.html"
+   }
+  },
+  "canton": {
+   "government": "Canton City",
+   "total_usd": 1846654.62,
+   "rank": 5,
+   "spending": {
+    "text": "General operating fund, covering corporate income tax refunds.",
+    "source": "Canton Repository",
+    "date": "2026",
+    "url": "https://www.aol.com/articles/canton-sees-revenue-dip-corporate-110544152.html"
+   }
+  },
+  "cleveland": {
+   "government": "Cleveland City",
+   "total_usd": 1532387.91,
+   "rank": 8,
+   "spending": {
+    "text": "It goes to the general fund now. A council member's ordinance, introduced April 7, 2026, would send half to ward neighborhood funds. No vote found yet.",
+    "source": "Signal Cleveland",
+    "date": "2026-04",
+    "url": "https://signalcleveland.org/cleveland-marijuana-tax-revenue-richard-starr-neighborhood-projects/"
+   }
+  },
+  "akron": {
+   "government": "Akron City",
+   "total_usd": 1505719.72,
+   "rank": 9,
+   "spending": {
+    "text": "General fund, which mainly pays for police and firefighters.",
+    "source": "News 5 Cleveland",
+    "date": "2026-01-23",
+    "url": "https://www.news5cleveland.com/news/politics/ohio-politics/why-columbus-is-getting-way-more-marijuana-tax-revenue-than-cleveland"
+   }
+  },
+  "springfield": {
+   "government": "Springfield City",
+   "total_usd": 762915.97,
+   "rank": 23,
+   "spending": {
+    "text": "General fund, for public safety, economic development and infrastructure.",
+    "source": "Dayton Daily News",
+    "date": "2026-01",
+    "url": "https://www.daytondailynews.com/local/local-governments-receive-revenue-from-ohio-marijuana-sales/article_32f1fb3e-b664-5113-a7bf-1616ddb9052e.html"
+   }
+  },
+  "warren": {
+   "government": "Warren City",
+   "total_usd": 580018.98,
+   "rank": 30,
+   "spending": {
+    "text": "It goes to the general fund on its own ledger line. An ordinance to create a Host Community Cannabis Fund was proposed; outcome not found yet.",
+    "source": "Tribune Chronicle",
+    "date": "2026-01-17",
+    "url": "https://www.tribtoday.com/news/local-news/2026/01/pot-tax-funds-finally-reach-communities/"
+   }
+  },
+  "lorain": {
+   "government": "Lorain City",
+   "total_usd": 554416.11,
+   "rank": 34,
+   "spending": {
+    "text": "General fund, on its own revenue line for cannabis distributions.",
+    "source": "Lorain council agenda",
+    "date": "2026-01-20",
+    "url": "https://public.destinyhosted.com/loraidocs/2026/CCREG/20260120_1442/11985_1-20-2026_Resolution_Cannabis_Revenue.pdf"
+   }
+  },
+  "youngstown": {
+   "government": "Youngstown City",
+   "total_usd": 537789.1,
+   "rank": 37,
+   "spending": {
+    "text": "General fund operating budget, the same way the city treats casino tax money.",
+    "source": "Tribune Chronicle",
+    "date": "2026-01-17",
+    "url": "https://www.tribtoday.com/news/local-news/2026/01/pot-tax-funds-finally-reach-communities/"
+   }
+  },
+  "mansfield": {
+   "government": "Mansfield City",
+   "total_usd": 475130.45,
+   "rank": 45,
+   "spending": {
+    "text": "Unrestricted, filling part of a drop in income tax in the 2026 budget.",
+    "source": "Richland Source",
+    "date": "2026-03-04",
+    "url": "https://www.richlandsource.com/2026/03/04/cannabis-revenue-in-mansfield-helps-replace-income-tax-dip-in-2026-budget/"
+   }
+  },
+  "lima": {
+   "government": "Lima City",
+   "total_usd": 417064.09,
+   "rank": 57,
+   "spending": null
+  },
+  "toledo": {
+   "government": "Toledo City",
+   "total_usd": 289834.84,
+   "rank": 72,
+   "spending": null
+  }
+ }
+}
