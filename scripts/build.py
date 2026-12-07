@@ -26,6 +26,13 @@ NEEDS_FILE = load('needs.json')
 GROUPS = NEEDS_FILE['groups']
 NEEDS = NEEDS_FILE['needs']
 NEED = {n['key']: n for n in NEEDS}
+# Field comments (owner direction, December 7, 2026; named for the collector comments on intelligence reports): plain notes on what to check and what nobody says, hidden until
+# the reader turns them on with the button by Listen (assets/site.js). data/notes.json holds them; "where" is
+# "need:<key>" for a section of Build community or Find help, or "page:<path>" for the top of one page.
+NOTES_FILE = load('notes.json')
+NOTE_AT = {}
+for _n in NOTES_FILE['notes']:
+    NOTE_AT.setdefault(_n['where'], []).append(_n)
 RES = {'OH': load('resources/oh.json'), 'US': load('resources/us.json')}
 # States beyond Ohio, one file each, added one at a time (owner direction, November 29, 2026).
 STATES = load('states.json')
@@ -355,6 +362,20 @@ def build_stories():
          'Success stories from Black Ohioans and Black neighborhoods: businesses, land, grants, students, artists and community wins, with links to the original reporting.', body)
 
 
+def note_block(where, up=''):
+    """The analyst notes for one place, each hidden until the reader turns notes on."""
+    out = ''
+    for n in NOTE_AT.get(where, []):
+        src = ''
+        if n['sources']:
+            src = ('<p class="tnote-src">Sources: ' + ' · '.join(f'<a href="{E(s["url"])}" rel="noopener">{E(s["name"])}</a>'
+                                                               for s in n['sources']) + f'. Checked {E(NOTES_FILE["checked"])}.</p>')
+        out += (f'<div class="tnote" role="note" id="note-{E(n["id"])}" aria-labelledby="tn-{E(n["id"])}" hidden>'
+                f'<p class="tnote-k">{icon("notes", up, "ico")}{E(NOTES_FILE["one"])}</p>'
+                f'<p class="tnote-t" id="tn-{E(n["id"])}">{E(n["title"])}</p><p>{E(n["text"])}</p>{src}</div>')
+    return out
+
+
 def need_section(n, up=''):
     cards = records(n['key'])
     also = [r for r in records(n['key'], primary_only=False) if r['need'] != n['key']]
@@ -365,6 +386,7 @@ def need_section(n, up=''):
     if n.get('steps'):
         out += ('<div class="howto"><h3>Where to start</h3><ol class="steps">'
                 + ''.join(f'<li>{s}</li>' for s in n['steps']) + '</ol></div>')
+    out += note_block('need:' + n['key'], up)
     if n['key'] == 'fund':
         out += grant_block(up)
     if n['key'] in GUIDE_NOTES:
@@ -723,11 +745,17 @@ def breadcrumbs(path, title, canonical):
 NO_LISTEN = {'flyer.html', '404.html'}  # a print piece and the not-found page get no Listen button
 
 
-def listen_button(up):
+def listen_button(up, notes=False):
     """The Listen button (assets/read.js). Hidden until the script finds a voice: the page's ElevenLabs recording,
-    else the browser's own text-to-speech."""
-    return (f'<button type="button" class="readaloud" hidden>{icon("speaker", up, "ico")}'
-            '<span>Listen to this page</span></button>')
+    else the browser's own text-to-speech. On a page with analyst notes, their on/off button (assets/site.js) sits
+    beside it, hidden until the script runs, since the notes stay hidden without it."""
+    out = (f'<button type="button" class="readaloud" hidden>{icon("speaker", up, "ico")}'
+           '<span>Listen to this page</span></button>')
+    if notes:
+        out += (f' <button type="button" class="tnote-toggle" aria-pressed="false" hidden>{icon("notes", up, "ico")}'
+                f'<span>{E(NOTES_FILE["label"])}</span><span class="tn-state" aria-hidden="true">Off</span></button>'
+                '<span class="sr tn-live" role="status"></span>')
+    return out
 
 
 HEAD_RE = re.compile(r'\s*(<h1[ >].*?</h1>)\s*(<p class="lede">.*?</p>)?\s*(<p class="meta">.*?</p>)?', re.S)
@@ -738,6 +766,7 @@ def with_page_head(path, body, up):
     to pages one folder down. Pages that open some other way (home, Ohio by city) get the button after their lede."""
     if path in NO_LISTEN:
         return body
+    notes = 'class="tnote"' in body or ('page:' + path) in NOTE_AT
     m = HEAD_RE.match(body)
     if m:
         crumb = ''
@@ -746,11 +775,11 @@ def with_page_head(path, body, up):
                 crumb = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{up}index.html">Afromaps</a></li>'
                          f'<li><a href="{up}{href}">{E(label)}</a></li><li aria-current="page">{re.sub(r"<[^>]+>", "", m.group(1))}</li></ol></nav>')
         head = (f'<header class="phead">{crumb}{m.group(1)}{m.group(2) or ""}{m.group(3) or ""}'
-                f'<p class="listen">{listen_button(up)}</p></header>')
-        return head + body[m.end():]
+                f'<p class="listen">{listen_button(up, notes)}</p></header>')
+        return head + note_block('page:' + path, up) + body[m.end():]
     lede = re.search(r'<p class="lede">.*?</p>', body, re.S)
     at = lede.end() if lede else body.find('</h1>') + 5
-    return body[:at] + f'<p class="listen">{listen_button(up)}</p>' + body[at:]
+    return body[:at] + f'<p class="listen">{listen_button(up, notes)}</p>' + note_block('page:' + path, up) + body[at:]
 
 
 def page(path, title, description, body, noindex=False, head='', tiles=False):
@@ -775,9 +804,9 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207c">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207d">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261207b" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261207d" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">

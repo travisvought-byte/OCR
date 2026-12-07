@@ -1,5 +1,6 @@
 // Afromaps. Every page works without this file; it only adds the search and the
-// Ohio/National filter on the listing pages, and closes the More menu. Nothing is stored and nothing is sent anywhere.
+// Ohio/National filter on the listing pages, the field comments switch, and closes the More menu. The only thing
+// stored is the field comments switch (on or off), in this browser; nothing is sent anywhere.
 (function () {
   'use strict';
   // The More menu in the top bar is a <details>: close it on Escape or a click outside it.
@@ -95,5 +96,31 @@
   });
   Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
     b.addEventListener('click', function () { window.print(); });
+  });
+})();
+
+// Field comments (analyst notes): hidden until the reader turns them on. The button is a toggle (aria-pressed) and the choice is
+// remembered in this browser, so notes stay on from page to page once turned on.
+(function () {
+  'use strict';
+  var btn = document.querySelector('.tnote-toggle');
+  if (!btn) return;
+  var notes = Array.prototype.slice.call(document.querySelectorAll('.tnote'));
+  var state = btn.querySelector('.tn-state'), live = document.querySelector('.tn-live'), KEY = 'afromaps-notes';
+  var label = btn.querySelector('span').textContent;
+  function saved() { try { return localStorage.getItem(KEY) === 'on'; } catch (e) { return false; } }
+  function show(on, say) {
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    state.textContent = on ? 'On' : 'Off';
+    notes.forEach(function (n) { n.hidden = !on; });
+    if (say && live) live.textContent = on ? label + ' on: ' + notes.length + ' on this page.' : label + ' off.';
+  }
+  btn.hidden = false;
+  show(saved(), false);
+  btn.addEventListener('click', function () {
+    var on = btn.getAttribute('aria-pressed') !== 'true';
+    try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) { /* private mode: works for this page only */ }
+    show(on, true);
   });
 })();
