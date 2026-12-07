@@ -38,7 +38,8 @@
   }
   function label(p) { return (data.needs[p.need] || [p.need])[0]; }
   function popup(p) {
-    return '<strong>' + esc(p.name) + '</strong><br>' + esc(label(p)) + ' · ' + esc(p.place) + '<p class="pop-actions">' + links(p) + '</p>';
+    return '<strong>' + esc(p.name) + '</strong><br>' + esc(label(p)) + ' · ' + esc(p.place) +
+      (p.addr ? '<br>' + esc(p.addr) : '') + '<p class="pop-actions">' + links(p) + '</p>';
   }
   function matches(p) {
     if (stateSel.value && p.st !== stateSel.value) return false;
@@ -67,7 +68,8 @@
     list.innerHTML = near.map(function (x) {
       var p = x.p;
       return '<li><' + hl + '><a href="' + esc(p.page) + '">' + esc(p.name) + '</a></' + hl + '><p>' + esc(label(p)) + ' · ' + esc(p.place) +
-        (userLoc ? ' · ' + (x.d < 10 ? x.d.toFixed(1) : Math.round(x.d)) + ' mi' : '') + '</p><p class="pop-actions">' + links(p) + '</p></li>';
+        (userLoc ? ' · ' + (x.d < 10 ? x.d.toFixed(1) : Math.round(x.d)) + ' mi' : '') + '</p>' + (p.addr ? '<p>' + esc(p.addr) + '</p>' : '') +
+        '<p class="pop-actions">' + links(p) + '</p></li>';
     }).join('');
     status.textContent = shown.length === pts.length && !userLoc
       ? pts.length + ' places on the map. Share your location, pick a state or zoom in.'
@@ -108,7 +110,7 @@
     pts = d.points.map(function (row) {
       var p = {};
       d.cols.forEach(function (name, i) { p[name] = row[i]; });
-      p.key = (p.name + ' ' + p.place + ' ' + label(p)).toLowerCase();
+      p.key = (p.name + ' ' + p.place + ' ' + (p.addr || '') + ' ' + label(p)).toLowerCase();
       var g = (d.needs[p.need] || [])[1];
       p.marker = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: COLORS[g] || '#555', fillOpacity: 0.95 })
         .bindPopup(function () { return popup(p); }, { maxWidth: 300 });

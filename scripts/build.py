@@ -233,7 +233,7 @@ def card(r, up='', level=3):
         text = ' '.join([r['name'], r['place'], r['what']]).lower()
         return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
                 f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
-                f'<p>{E(kind)} · {E(r["place"].split(",")[0])}</p></article>')
+                f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p></article>')
     area = area_name(r['area'])
     tcls = {'OH': 'oh', 'US': 'us'}.get(r['area'], 'st')
     tags = (f'<span class="tag {tcls}">{E(area)}</span>'
@@ -248,7 +248,7 @@ def card(r, up='', level=3):
     return (f'<article class="card g-{NEED[r["need"]]["group"]}" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
             f'<{h}>{E(r["name"])}</{h}><p class="tags">{tags}</p>'
             f'<p>{E(r["what"])}</p>'
-            f'<dl><dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
+            f'<dl>{f"<dt>Address</dt><dd>{E(address_of(r))}</dd>" if address_of(r) else ""}<dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
             f'<div class="actions">{"".join(actions)}</div>'
             + (f'<p class="checked">Checked {E(r["checked"])} by <a href="{E(r.get("from_url") or GUIDES[r["from"]][1])}">{E(GUIDES[r["from"]][0])}</a> · <a href="{E(r["source"])}" rel="noopener">source</a></p>'
                if r.get('from') else
@@ -1422,7 +1422,7 @@ def build_about():
 <li>Each one says when it was last checked. Phone numbers appear only when the organization publishes them.</li>
 <li>Descriptions are written in plain words and leave out anything the source doesn't say. No names of individual staff.</li>
 <li>Some state listings come from the team's other free guides, such as Medicaid, job and disability help, veterans' claims and how to clear a cannabis record. Each one names the guide it came from and keeps that guide's source and check date.</li>
-<li>On the <a href="near.html">Near me</a> map, each listing sits at the center of the city it names, not at its street address. City points come from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), and the map itself from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
+<li>On the <a href="near.html">Near me</a> map, a listing sits at its street address when its own website or its IRS nonprofit record gives one and the <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a> can place it. Otherwise it sits at the center of the city it names. City points come from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), and the map itself from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
 <li>Organizations can ask for a correction or removal at <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>, and we make it.</li>
 </ol>
 <h2 id="contact">Contact</h2>
@@ -1542,23 +1542,39 @@ def build_states():
 
 
 PLACES = load('map/places.json')['places']
+# Street addresses and their map points, with every field the sources gave (scripts/addresses.py, run monthly by
+# .github/workflows/addresses.yml). A listing with no record stays at its city's center.
+RECORDS = load('sources/records.json')['records'] if (DATA / 'sources' / 'records.json').exists() else {}
+
+
+def address_of(r):
+    rec = RECORDS.get(r.get('id'), {})
+    return rec['address']['line'] if 'point' in rec else ''
+
+
+def placed(r, pts):
+    """The listing's map points: its street address when it sits in one city and its address is known, else city centers."""
+    rec = RECORDS.get(r.get('id'), {})
+    if 'point' in rec and len(pts) == 1:
+        return [(rec['point']['lat'], rec['point']['lon'], pts[0][2], rec['address']['line'])]
+    return [(lat, lon, extra, '') for lat, lon, extra in pts]
 
 
 def near_points():
-    """Every listing that names a city, at that city's center: Ohio from CITIES, other states from
-    data/map/places.json (scripts/geocode_places.py). Statewide and national listings get no point."""
-    cols = ['lat', 'lon', 'name', 'need', 'place', 'tel', 'url', 'page', 'st']
+    """Every listing that names a city: at its street address when data/sources/records.json has one
+    (scripts/addresses.py), otherwise at that city's center (Ohio from CITIES, other states from data/map/places.json,
+    scripts/geocode_places.py). Statewide and national listings get no point."""
+    cols = ['lat', 'lon', 'name', 'need', 'place', 'tel', 'url', 'page', 'st', 'addr']
     rows = []
     for r in RES['OH']:
         r = dict(r, area='OH')
-        for key in cities_for(r):
-            c = next((c for c in CITIES if c[0] == key), None)
-            if c:
-                rows.append([c[2], c[3], r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH'])
+        found = [c for c in (next((c for c in CITIES if c[0] == key), None) for key in cities_for(r)) if c]
+        for lat, lon, key, addr in placed(r, [(c[2], c[3], c[0]) for c in found]):
+            rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH', addr])
     for code in STATE_CODES:
         for r in RES[code]:
-            for lat, lon, _ in PLACES.get(f'{code}|{r["place"]}', []):
-                rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'states/{STATES[code]["slug"]}.html#r-{r["id"]}', code])
+            for lat, lon, _, addr in placed(r, PLACES.get(f'{code}|{r["place"]}', [])):
+                rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'states/{STATES[code]["slug"]}.html#r-{r["id"]}', code, addr])
     rows.sort(key=lambda x: (x[8], x[2].lower()))
     states = {c: [STATES[c]['name'], f'states/{STATES[c]["slug"]}.html'] for c in STATE_CODES}
     states['OH'] = ['Ohio', 'ohio.html']
@@ -1568,7 +1584,7 @@ def near_points():
 
 NEAR_HEAD = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
              '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
-             '<script src="assets/near.js?v=20261207" defer></script>')
+             '<script src="assets/near.js?v=20261207b" defer></script>')
 
 
 def near_block(data, h=2):
@@ -1587,8 +1603,9 @@ def near_block(data, h=2):
             f'<div class="near-list"><h{h} id="n-h">Closest listings</h{h}><ol id="n-list" class="near-items"></ol>'
             '<p id="n-wide" class="note" hidden></p></div></div>'
             '<noscript><p>The map needs JavaScript. Every listing is also on the <a href="states.html">state pages</a> and <a href="ohio.html">Ohio by city</a>.</p></noscript>'
-            '<p class="note">Your location stays in your browser: nothing is stored or sent anywhere. Each listing sits at the center of the city it names, not its street address, '
-            'and groups that serve all of a state are on that <a href="states.html">state\'s page</a>. City points: <a href="https://www.geonames.org/">GeoNames</a>. '
+            '<p class="note">Your location stays in your browser: nothing is stored or sent anywhere. A listing sits at its street address when its own website or its IRS nonprofit record gives one; '
+            'otherwise it sits at the center of the city it names, and groups that serve all of a state are on that <a href="states.html">state\'s page</a>. '
+            'Street points: <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a>. City points: <a href="https://www.geonames.org/">GeoNames</a>. '
             'Map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>')
 
 

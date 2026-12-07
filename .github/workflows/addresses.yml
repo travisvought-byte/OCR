@@ -1,0 +1,44 @@
+# Finds each map listing's street address (its own website, then the IRS nonprofit file), places it with the Census
+# geocoder and keeps every field those sources give in data/sources/records.json (scripts/addresses.py), then rebuilds
+# the pages. Monthly on the 9th, by hand, and when a change to the script reaches main. A run that finds nothing new
+# ends without a commit.
+name: Street addresses
+
+on:
+  schedule:
+    - cron: '41 9 9 * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/addresses.yml', 'scripts/addresses.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: addresses-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find, read and place the addresses
+        run: python3 scripts/addresses.py
+      - name: Rebuild and check the pages
+        run: |
+          python3 scripts/build.py
+          python3 tests/test_site.py
+      - name: Commit if anything changed
+        run: |
+          git add -A
+          # Read dates alone are not a change worth a commit.
+          if git diff --cached -I '"read":' --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Street addresses for map listings (IRS file, own sites, Census geocoder)'
+          branch="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$branch" && git push -q origin "HEAD:$branch" && exit 0; sleep 5; done
+          exit 1
