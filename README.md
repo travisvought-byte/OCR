@@ -8,6 +8,8 @@ Co-founded by Gerald Moore Jr. and Travis Vought.
 
 - `data/` holds everything: `site.json` (name, founders, contact), `needs.json` (the sections and their first steps), `resources/oh.json` and `resources/us.json` (one listing each, with its official source and the date it was checked), `howto/nonprofit.json` (the Ohio nonprofit steps) and `map/ohio.json` (the Ohio outline, from the U.S. Census Bureau via us-atlas).
 - `python3 scripts/build.py` writes every page. Edit `data/`, never the built `.html` files.
+- Keep every field the source gives; pages choose what to show.
+- `data/sources/records.json` holds, for each map listing (by `id`), everything its sources gave: the address on its own website, its IRS Business Master File row, and the Census geocoder's match. `scripts/addresses.py` writes it in GitHub Actions (`.github/workflows/addresses.yml`, monthly). The Near me map puts a listing at its street address when the record has a point, otherwise at its city's center. Don't hand-edit it; a PO box or a small group's possible home address is never used.
 - `python3 tests/test_site.py` checks the pages: one h1 per page, skip link, icons hidden from screen readers, internal links and anchors, https sources, and that every listing shows up.
 - GitHub Actions runs both on every push and fails if a built page is out of date.
 - GitHub Pages serves the `main` branch; `CNAME` points it at afromaps.org.
