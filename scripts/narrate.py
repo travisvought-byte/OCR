@@ -24,7 +24,8 @@ manifest, else FALLBACK_VOICE), ELEVENLABS_VOICE_NAME (its name, for the manifes
 owner id of a Voice Library voice, so it can be added to the account the first time), ELEVENLABS_MODEL (default
 eleven_turbo_v2_5, half a credit a character), NARRATE_RESERVE (credits to leave unused; default 2000), NARRATE_MAX (most
 characters to voice in one run), NARRATE_ONLY (comma-separated pages to voice, such as start-a-nonprofit.html, for a
-test run), NARRATE_MINUTES (voice nothing new after this many minutes) and NARRATE_AUDIO_DIR (where the clips and
+test run), NARRATE_MAX_MB (stop adding clips once assets/audio holds this many megabytes; default 750, so the site stays
+under GitHub Pages' 1 GB limit), NARRATE_MINUTES (voice nothing new after this many minutes) and NARRATE_AUDIO_DIR (where the clips and
 manifest go; default assets/audio).
 """
 import hashlib
@@ -42,7 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 AUDIO = Path(os.environ.get('NARRATE_AUDIO_DIR') or ROOT / 'assets/audio')
 MANIFEST = AUDIO / 'manifest.json'
 API = 'https://api.elevenlabs.io/v1'
-FORMAT = 'mp3_44100_64'
+FORMAT = 'mp3_22050_32'  # speech stays clear at 32 kbps, and the whole site's clips fit under GitHub Pages' 1 GB
 FALLBACK_VOICE = 'nPczCjzI2devNBz1zQrb'  # Brian, an ElevenLabs premade voice, only if no voice is chosen
 SETTINGS = {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.0, 'speed': 0.97}
 CHUNK = 4500
@@ -335,6 +336,7 @@ def main():
     reserve = int(os.environ.get('NARRATE_RESERVE') or 2000)
     cap = int(os.environ.get('NARRATE_MAX') or 0) or None
     only = {x.strip() for x in (os.environ.get('NARRATE_ONLY') or '').split(',') if x.strip()}
+    max_bytes = int(float(os.environ.get('NARRATE_MAX_MB') or 750) * 1024 * 1024)
     manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     voice, voice_name = pick_voice(manifest)
     rate = credits_per_char(model)
@@ -378,6 +380,7 @@ def main():
               f'({plan_left} credits left on the plan, {reserve:,} kept back).')
     AUDIO.mkdir(parents=True, exist_ok=True)
     spent, made, stopped = 0, 0, None
+    size = sum(p.stat().st_size for p in AUDIO.glob('*.mp3'))
     minutes = float(os.environ.get('NARRATE_MINUTES') or 0)
     deadline = time.monotonic() + 60 * minutes if minutes > 0 else None
     full = False
@@ -398,6 +401,10 @@ def main():
             if budget is not None and spent + len(t) > budget:
                 full = True  # in priority order: this page is finished first on the next run
                 break
+            if size >= max_bytes:
+                print(f'The clips fill {size / 1048576:,.0f} MB, the most the site keeps; the rest use the browser voice.')
+                failed = True
+                break
             try:
                 audio = voice_text(t, key, voice, model)
             except urllib.error.HTTPError as err:
@@ -409,6 +416,7 @@ def main():
                 failed = True
                 break
             (AUDIO / f'{h}.mp3').write_bytes(audio)
+            size += len(audio)
             files[h] = len(t)
             spent += len(t)
             made += 1
