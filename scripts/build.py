@@ -840,7 +840,6 @@ def build_home():
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
 <p class="stats"><span class="t"><strong>{count_all()}</strong> checked listings</span><span class="t"><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span class="t"><strong>{len(STORIES)}</strong> stories</span><span class="t"><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="near.html">{icon("pin")}Near me</a></p></div>
-{us_map()}
 </section>
 <div class="kente" aria-hidden="true"></div>
 
@@ -910,8 +909,7 @@ def build_home():
 <h2 id="add-h">{icon("mail", "", "ico hico")}Know a group that belongs here?</h2>
 <p>Send it to <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>. Registered 501(c)(3) nonprofits doing community work can also <a href="{E(SITE['featured_request'])}">ask to be highlighted</a>; we check the IRS record and confirm with the group first. Listings are free.</p>
 </section>'''
-    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body,
-         head='<script src="assets/usmap.js?v=20261207" defer></script>', tiles=True)
+    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body, tiles=True)
 
 
 def group_page(group):
