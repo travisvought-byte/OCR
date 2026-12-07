@@ -1,7 +1,7 @@
 # Finds each map listing's street address (its own website, then the IRS nonprofit file), places it with the Census
 # geocoder and keeps every field those sources give in data/sources/records.json (scripts/addresses.py), then rebuilds
-# the pages. Monthly on the 9th, by hand, and on a branch that changes the script. A run that finds nothing new ends
-# without a commit.
+# the pages. Monthly on the 9th, by hand, and when a change to the script reaches main. A run that finds nothing new
+# ends without a commit.
 name: Street addresses
 
 on:
@@ -9,7 +9,7 @@ on:
     - cron: '41 9 9 * *'
   workflow_dispatch:
   push:
-    branches-ignore: [main]
+    branches: [main]
     paths: ['.github/workflows/addresses.yml', 'scripts/addresses.py']
 
 permissions:

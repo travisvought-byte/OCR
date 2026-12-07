@@ -44,7 +44,8 @@ CENSUS_URL = 'https://geocoding.geo.census.gov/geocoder/geographies/addressbatch
 NAME_OF = {c: s['name'] for c, s in B.STATES.items()}
 NAME_OF['OH'] = 'Ohio'
 SOCIAL = ('facebook.com', 'instagram.com', 'linkedin.com', 'twitter.com', 'x.com', 'tiktok.com', 'youtube.com', 'linktr.ee')
-POBOX = re.compile(r'\b(p\.?\s*o\.?\s*box|post office box|pob\b|box\s+\d+)', re.I)
+# PO boxes, and mail drops that pass for a street address (PMB, or a "unit" or "#" with four or more digits)
+POBOX = re.compile(r'\b(p\.?\s*o\.?\s*box|post office box|pob\b|box\s+\d+|pmb\b)|(\bunit|#)\s*#?\s*\d{4,}\b', re.I)
 SUFFIX = (r'(?:Street|St|Avenue|Ave|Road|Rd|Boulevard|Blvd|Drive|Dr|Lane|Ln|Way|Court|Ct|Place|Pl|Parkway|Pkwy|Highway|Hwy|'
           r'Pike|Circle|Cir|Terrace|Ter|Trail|Trl|Square|Sq|Plaza|Row|Alley|Expressway|Expy|Freeway|Fwy|Broadway)')
 DIR = r'(?:N|S|E|W|NE|NW|SE|SW|North|South|East|West|Northeast|Northwest|Southeast|Southwest)'
@@ -122,7 +123,7 @@ def from_jsonld(page, st):
             a = node.get('address')
             if not isinstance(a, dict):
                 continue
-            street = str(a.get('streetAddress') or '').strip()
+            street = ' '.join(str(a.get('streetAddress') or '').split())
             if street and not POBOX.search(street) and state_ok(str(a.get('addressRegion') or ''), st):
                 found.append({'street': street, 'city': str(a.get('addressLocality') or '').strip(),
                               'state': st, 'zip': str(a.get('postalCode') or '').strip()[:10], 'how': 'schema.org address on the page', 'node': node})
@@ -138,7 +139,7 @@ def from_text(page, st):
     pat = re.compile(rf'\b(\d{{1,6}}[A-Z]?(?:\s+{DIR}\.?)?(?:\s+[A-Z0-9][\w.\'-]*){{1,5}}?\s+{SUFFIX}\.?(?:\s+{DIR}\.?)?'
                      rf'(?:\s*,?\s*(?:Suite|Ste|Unit|Floor|Fl|Room|Rm|Building|Bldg|#)\.?\s*[\w-]+)?)\s*,?\s*'
                      rf'([A-Z][A-Za-z.\' -]{{1,30}}?)\s*,\s*{states}\.?,?\s+(\d{{5}})(?:-\d{{4}})?\b')
-    return [{'street': m.group(1).strip(), 'city': m.group(2).strip(), 'state': st, 'zip': m.group(3),
+    return [{'street': ' '.join(m.group(1).split()), 'city': m.group(2).strip(), 'state': st, 'zip': m.group(3),
              'how': 'street address printed on the page'} for m in pat.finditer(text) if not POBOX.search(m.group(1))]
 
 
@@ -296,7 +297,7 @@ def main():
                 rec.setdefault('geocode', {})[tag] = g
                 if 'point' not in rec and g.get('status') == 'Match' and miles(c['point'], (g['lat'], g['lon'])) <= 25:
                     rec['address'] = {'street': src['street'], 'city': src['city'], 'state': src['state'], 'zip': src['zip'][:5], 'from': label,
-                                      'line': f'{src["street"]}, {src["city"]}, {src["state"]} {src["zip"][:5]}'.replace(' ,', ',').strip()}
+                                      'line': ', '.join(x for x in (src['street'], src['city'], f'{src["state"]} {src["zip"][:5]}'.strip()) if x)}
                     rec['point'] = {'lat': g['lat'], 'lon': g['lon'], 'match': g.get('type', '')}
         records[i] = rec
     placed = sum(1 for r in records.values() if 'point' in r)

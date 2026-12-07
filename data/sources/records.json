@@ -2,7 +2,7 @@
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-07",
  "listings_with_a_city_point": 2519,
- "placed_at_an_address": 960,
+ "placed_at_an_address": 948,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -4141,19 +4141,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "1618 Alhambra Blvd, # 160494",
-    "city": "Sacramento",
-    "state": "CA",
-    "zip": "95816",
-    "from": "own website",
-    "line": "1618 Alhambra Blvd, # 160494, Sacramento, CA 95816"
-   },
-   "point": {
-    "lat": 38.565921,
-    "lon": -121.46826,
-    "match": "Exact"
    }
   },
   "ca-central-valley-black-nurses-association": {
@@ -5127,7 +5114,7 @@
     "state": "CA",
     "zip": "95835",
     "from": "own website",
-    "line": "2701 Del Paso Rd., Suite 130-345, Sacramento, CA 95835"
+    "line": "2701 Del Paso Rd. , Suite 130-345, Sacramento, CA 95835"
    },
    "point": {
     "lat": 38.655942,
@@ -7120,7 +7107,7 @@
   },
   "cincinnati-avondale-library": {
    "site": {
-    "street": "3566   Reading Road",
+    "street": "3566 Reading Road",
     "city": "Cincinnati",
     "state": "OH",
     "zip": "45229",
@@ -7289,12 +7276,12 @@
     }
    },
    "address": {
-    "street": "3566   Reading Road",
+    "street": "3566 Reading Road",
     "city": "Cincinnati",
     "state": "OH",
     "zip": "45229",
     "from": "own website",
-    "line": "3566   Reading Road, Cincinnati, OH 45229"
+    "line": "3566 Reading Road, Cincinnati, OH 45229"
    },
    "point": {
     "lat": 39.146806,
@@ -7881,7 +7868,7 @@
   },
   "cincinnati-walnut-hills-library": {
    "site": {
-    "street": "2533  Kemper Ln.",
+    "street": "2533 Kemper Ln.",
     "city": "Cincinnati",
     "state": "OH",
     "zip": "45206",
@@ -8045,12 +8032,12 @@
     }
    },
    "address": {
-    "street": "2533  Kemper Ln.",
+    "street": "2533 Kemper Ln.",
     "city": "Cincinnati",
     "state": "OH",
     "zip": "45206",
     "from": "own website",
-    "line": "2533  Kemper Ln., Cincinnati, OH 45206"
+    "line": "2533 Kemper Ln., Cincinnati, OH 45206"
    },
    "point": {
     "lat": 39.126306,
@@ -10866,19 +10853,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "1449 WHALLEY AVE UNIT 3647",
-    "city": "New Haven",
-    "state": "CT",
-    "zip": "06525",
-    "from": "IRS record",
-    "line": "1449 WHALLEY AVE UNIT 3647, New Haven, CT 06525"
-   },
-   "point": {
-    "lat": 41.336482,
-    "lon": -72.976539,
-    "match": "Exact"
    }
   },
   "ct-discovering-amistad": {
@@ -12205,7 +12179,7 @@
     "state": "DC",
     "zip": "20002",
     "from": "own website",
-    "line": "820 First St NE, Suite LL160, Washington, DC 20002"
+    "line": "820 First St NE , Suite LL160, Washington, DC 20002"
    },
    "point": {
     "lat": 38.900509,
@@ -12500,19 +12474,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "2 Massachusetts Avenue NE, Unit 75737",
-    "city": "Washington",
-    "state": "DC",
-    "zip": "20013",
-    "from": "own website",
-    "line": "2 Massachusetts Avenue NE, Unit 75737, Washington, DC 20013"
-   },
-   "point": {
-    "lat": 38.897511,
-    "lon": -77.009328,
-    "match": "Non_Exact"
    }
   },
   "dc-neighborhood-legal-services-program": {
@@ -17554,7 +17515,7 @@
   },
   "ga-citizens-trust-bank": {
    "site": {
-    "street": "230 Peachtree Street,\r\nSuite 2700",
+    "street": "230 Peachtree Street, Suite 2700",
     "city": "Atlanta",
     "state": "GA",
     "zip": "30303",
@@ -17615,12 +17576,12 @@
     }
    },
    "address": {
-    "street": "230 Peachtree Street,\r\nSuite 2700",
+    "street": "230 Peachtree Street, Suite 2700",
     "city": "Atlanta",
     "state": "GA",
     "zip": "30303",
     "from": "own website",
-    "line": "230 Peachtree Street,\r\nSuite 2700, Atlanta, GA 30303"
+    "line": "230 Peachtree Street, Suite 2700, Atlanta, GA 30303"
    },
    "point": {
     "lat": 33.76001,
@@ -27701,19 +27662,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "655 CENTRE ST UNIT 300127",
-    "city": "Boston",
-    "state": "MA",
-    "zip": "02130",
-    "from": "IRS record",
-    "line": "655 CENTRE ST UNIT 300127, Boston, MA 02130"
-   },
-   "point": {
-    "lat": 42.313095,
-    "lon": -71.114178,
-    "match": "Exact"
    }
   },
   "ma-castle-of-our-skins": {
@@ -30328,19 +30276,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "151 FOREST AVE UNIT 8771",
-    "city": "Portland",
-    "state": "ME",
-    "zip": "04101",
-    "from": "IRS record",
-    "line": "151 FOREST AVE UNIT 8771, Portland, ME 04101"
-   },
-   "point": {
-    "lat": 43.657193,
-    "lon": -70.265483,
-    "match": "Exact"
    }
   },
   "me-community-organizing-alliance": {
@@ -31659,19 +31594,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "43313 Woodward Avenue #1058",
-    "city": "Bloomfield Hills",
-    "state": "MI",
-    "zip": "48302",
-    "from": "own website",
-    "line": "43313 Woodward Avenue #1058, Bloomfield Hills, MI 48302"
-   },
-   "point": {
-    "lat": 42.606444,
-    "lon": -83.267181,
-    "match": "Exact"
    }
   },
   "mi-metro-detroit-association-of-black-psychologists": {
@@ -31788,19 +31710,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "23125 Greater Mack Ave #805970",
-    "city": "Saint Clair Shores",
-    "state": "MI",
-    "zip": "48080",
-    "from": "own website",
-    "line": "23125 Greater Mack Ave #805970, Saint Clair Shores, MI 48080"
-   },
-   "point": {
-    "lat": 42.464431,
-    "lon": -82.898662,
-    "match": "Exact"
    }
   },
   "mi-our-kitchen-table": {
@@ -35092,19 +35001,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "222 North St #2205",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39201",
-    "from": "own website",
-    "line": "222 North St #2205, Jackson, MS 39201"
-   },
-   "point": {
-    "lat": 32.301317,
-    "lon": -90.178941,
-    "match": "Exact"
    }
   },
   "ms-mississippi-sickle-cell-foundation": {
@@ -36177,19 +36073,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "825 MERRIMON AVE STE C PMB 141",
-    "city": "Asheville",
-    "state": "NC",
-    "zip": "28804",
-    "from": "IRS record",
-    "line": "825 MERRIMON AVE STE C PMB 141, Asheville, NC 28804"
-   },
-   "point": {
-    "lat": 35.626781,
-    "lon": -82.553218,
-    "match": "Non_Exact"
    }
   },
   "nc-big-equity-fund": {
@@ -36227,7 +36110,7 @@
     "state": "NC",
     "zip": "27401",
     "from": "own website",
-    "line": "301 North Elm Street, Suite 100, Greensboro, NC 27401"
+    "line": "301 North Elm Street , Suite 100, Greensboro, NC 27401"
    },
    "point": {
     "lat": 36.074965,
@@ -36359,19 +36242,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "3919 BERYL RD UNIT 33603",
-    "city": "Raleigh",
-    "state": "NC",
-    "zip": "27636",
-    "from": "IRS record",
-    "line": "3919 BERYL RD UNIT 33603, Raleigh, NC 27636"
-   },
-   "point": {
-    "lat": 35.794395,
-    "lon": -78.69293,
-    "match": "Non_Exact"
    }
   },
   "nc-delta-arts-center": {
@@ -42037,7 +41907,7 @@
   },
   "ny-ncnw-queens-county-section": {
    "site": {
-    "street": "112-42 Springfield Blvd\r\nQueens Village",
+    "street": "112-42 Springfield Blvd Queens Village",
     "city": "",
     "state": "NY",
     "zip": "",
@@ -42073,12 +41943,12 @@
     }
    },
    "address": {
-    "street": "112-42 Springfield Blvd\r\nQueens Village",
+    "street": "112-42 Springfield Blvd Queens Village",
     "city": "",
     "state": "NY",
     "zip": "",
     "from": "own website",
-    "line": "112-42 Springfield Blvd\r\nQueens Village,, NY"
+    "line": "112-42 Springfield Blvd Queens Village, NY"
    },
    "point": {
     "lat": 40.704544,
@@ -42379,7 +42249,7 @@
     "state": "NY",
     "zip": "10035",
     "from": "own website",
-    "line": "152 E 118th Street, Ste S1, New York, NY 10035"
+    "line": "152 E 118th Street , Ste S1, New York, NY 10035"
    },
    "point": {
     "lat": 40.799852,
@@ -42968,19 +42838,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "1700 W MARKET ST PMB 188",
-    "city": "Akron",
-    "state": "OH",
-    "zip": "44313",
-    "from": "IRS record",
-    "line": "1700 W MARKET ST PMB 188, Akron, OH 44313"
-   },
-   "point": {
-    "lat": 41.11007,
-    "lon": -81.570456,
-    "match": "Non_Exact"
    }
   },
   "oh-akron-clean-slate-summit-legal-defenders": {
@@ -43358,19 +43215,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   },
-   "address": {
-    "street": "1700 W MARKET ST PMB 188",
-    "city": "Akron",
-    "state": "OH",
-    "zip": "44313",
-    "from": "IRS record",
-    "line": "1700 W MARKET ST PMB 188, Akron, OH 44313"
-   },
-   "point": {
-    "lat": 41.11007,
-    "lon": -81.570456,
-    "match": "Non_Exact"
    }
   },
   "oh-black-philanthropy-fund-cle": {
@@ -59117,7 +58961,7 @@
     "state": "SC",
     "zip": "29445",
     "from": "own website",
-    "line": "205 North Goose Creek Blvd, Suite 115, GOOSE CREEK, SC 29445"
+    "line": "205 North Goose Creek Blvd , Suite 115, GOOSE CREEK, SC 29445"
    },
    "point": {
     "lat": 33.002791,
@@ -59282,7 +59126,7 @@
   },
   "sd-lss-center-for-new-americans": {
    "site": {
-    "street": "705 East 41st Street, Suite 200, Sioux Falls, SD  57105",
+    "street": "705 East 41st Street, Suite 200, Sioux Falls, SD 57105",
     "city": "",
     "state": "SD",
     "zip": "",
