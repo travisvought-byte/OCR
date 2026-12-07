@@ -1,0 +1,44 @@
+# Brings the Read aloud voice clips into assets/audio. The clips are made with the ElevenLabs key in
+# travisvought-byte/vhg-veteran-resident-guide (its Narrate Afromaps workflow runs scripts/narrate.py on this site) and
+# kept on that repo's voices/afromaps branch. A run with nothing new ends in seconds.
+name: Copy voice clips
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/voices-copy.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voices-copy
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the clips if they changed
+        run: |
+          src=https://github.com/travisvought-byte/vhg-veteran-resident-guide
+          head=$(git ls-remote "$src" refs/heads/voices/afromaps | cut -f1)
+          if [ -z "$head" ]; then echo "No clips yet."; exit 0; fi
+          if [ "$(cat assets/audio/.source 2>/dev/null)" = "$head" ]; then echo "Clips are current."; exit 0; fi
+          git clone -q --depth 1 --branch voices/afromaps --single-branch "$src" "$RUNNER_TEMP/v"
+          test -s "$RUNNER_TEMP/v/assets/audio/manifest.json"
+          mkdir -p assets/audio
+          rsync -a --delete --exclude .source "$RUNNER_TEMP/v/assets/audio/" assets/audio/
+          echo "$head" > assets/audio/.source
+          git add -A assets/audio
+          if git diff --cached --quiet; then echo "No new clips."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Update Read aloud voice clips'
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

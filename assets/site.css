@@ -287,3 +287,106 @@ footer a:focus-visible{outline-color:var(--gold)}
 .marker-cluster-large div{background:rgba(13,13,13,.9);color:var(--goldlt)}
 @media (max-width:860px){.near-body{grid-template-columns:1fr}#map{height:56vh;min-height:320px}.near-items{max-height:none}}
 @media print{.near-controls,#map{display:none}}
+
+/* ---- December 2026 refresh: page banners, menu, Listen button, Learn and build ---- */
+/* Header menu: six links, the rest under "More" */
+.top nav>ul{align-items:center}
+.top .more{position:relative}
+.top .more summary{list-style:none;cursor:pointer;color:#fff;display:inline-flex;align-items:center;gap:2px;padding:9px 11px;border-radius:5px;font-size:16px;min-height:44px}
+.top .more summary::-webkit-details-marker{display:none}
+.top .more summary:hover{background:rgba(255,255,255,.12)}
+.top .more summary.here{color:var(--goldlt)}
+.top .more summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chev{width:1em;height:1em;margin:0 0 0 2px;transition:transform .15s}
+.top .more details[open] .chev{transform:rotate(180deg)}
+.top .more ul{position:absolute;right:0;top:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:8px;min-width:230px;background:var(--black);border:1px solid #3a3a3a;border-top:4px solid var(--gold);border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.35);display:block}
+.top .more ul a{display:block;padding:9px 12px;white-space:nowrap}
+
+/* Page banner: the title, its lede and the Listen button on black, with the site's pattern */
+.phead{position:relative;margin:0 0 22px;padding:22px 30px 30px;border-radius:16px;color:var(--onblack);overflow:hidden;
+ background:url(pattern.svg) 0 0/56px 56px repeat,radial-gradient(circle at 92% 8%,rgba(11,110,58,.62),transparent 52%),radial-gradient(circle at 0 112%,rgba(200,16,46,.45),transparent 46%),var(--black)}
+.phead::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--tri)}
+.phead h1{color:#fff;margin:.15em 0 .3em;max-width:22ch}
+.phead .h1ico{color:var(--gold)}
+.phead .lede{color:#f3efe6}
+.phead .meta{color:#d9d5cb}
+.phead a{color:var(--goldlt)}
+.phead :focus-visible{outline-color:var(--gold)}
+.crumbs ol{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-wrap:wrap;gap:2px 0;font-size:15px;color:#d9d5cb}
+.crumbs li{max-width:none}
+.crumbs li+li::before{content:"\203A";margin:0 8px;color:var(--gold)}
+.crumbs a{color:var(--goldlt)}
+
+/* Listen (assets/read.js) */
+.listen{margin:14px 0 2px;max-width:none}
+.readaloud{display:inline-flex;align-items:center;gap:4px;min-height:48px;padding:8px 20px 8px 16px;background:#fff;color:var(--deep);border:2px solid var(--green);border-radius:999px;font:700 17px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer;transition:background .15s,color .15s}
+.readaloud .ico{width:24px;height:24px;color:var(--green)}
+.readaloud:hover{background:var(--mint)}
+.readaloud.on{background:var(--green);color:#fff}.readaloud.on .ico{color:#fff}
+.phead .readaloud,.hero .readaloud{background:transparent;color:#fff;border-color:var(--gold)}
+.phead .readaloud .ico,.hero .readaloud .ico{color:var(--gold)}
+.phead .readaloud:hover,.hero .readaloud:hover{background:rgba(246,180,0,.16)}
+.phead .readaloud.on,.hero .readaloud.on{background:var(--gold);color:#111}
+.phead .readaloud.on .ico,.hero .readaloud.on .ico{color:#111}
+.readaloud:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.phead .readaloud:focus-visible,.hero .readaloud:focus-visible{outline-color:#fff}
+.reading{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px;background:rgba(246,180,0,.12)}
+
+/* Home hero: pattern, and the three lines of the promise */
+.hero{background:url(pattern.svg) 0 0/56px 56px repeat,radial-gradient(circle at 88% 12%,rgba(11,110,58,.6),transparent 52%),radial-gradient(circle at 4% 104%,rgba(200,16,46,.42),transparent 46%),var(--black);position:relative;overflow:hidden;padding-bottom:40px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--tri)}
+.hero h1{font-size:clamp(34px,6.2vw,58px);max-width:none}
+.hero h1 span{display:block}
+.hero h1 .hl{color:var(--goldlt)}
+.hero-map{box-shadow:0 18px 40px rgba(0,0,0,.4)}
+
+/* Section headings: the icon sits in a round black badge */
+h2 .hico{width:1.4em;height:1.4em;padding:.24em;border-radius:50%;background:var(--black);color:var(--gold);vertical-align:-.32em;margin-right:.45em}
+.feature h2 .hico,.learnband h2 .hico{background:var(--gold);color:#111}
+
+/* Cards take their group's color: green to build, red for help, gold for roots */
+.card{box-shadow:0 1px 2px rgba(13,13,13,.06);transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 10px 22px rgba(13,13,13,.1)}
+.card.g-help{border-top-color:var(--red)}
+.card.g-roots{border-top-color:var(--gold)}
+.card h3,.card h4{color:#111}
+h3.sub{display:flex;align-items:center;gap:2px;border-bottom:2px solid var(--line);padding-bottom:6px}
+h3.sub .ico{width:28px;height:28px;padding:5px;border-radius:50%;background:var(--mint)}
+.panel{background:#fff;box-shadow:0 1px 3px rgba(13,13,13,.06);border:1px solid var(--line);border-left:8px solid var(--green)}
+
+/* Learn and build: a dark green band of tools, and the same tiles on the Learn and build page */
+.tools{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.tools li{max-width:none}
+.tools a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.tools a:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(13,13,13,.14)}
+.tools strong{font:700 19px/1.25 Georgia,serif;color:var(--deep);margin-bottom:4px}
+.tools span{font-size:16px;line-height:1.45}
+.tools .n{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--link);text-transform:uppercase;letter-spacing:.04em}
+.tools li:nth-child(3n+2) a{border-left-color:var(--green)}
+.tools li:nth-child(3n) a{border-left-color:var(--red)}
+.learnband{position:relative;margin-top:34px;padding:8px 26px 22px;border-radius:16px;color:#f3efe6;overflow:hidden;
+ background:url(pattern.svg) 0 0/56px 56px repeat,radial-gradient(circle at 100% 0,rgba(246,180,0,.25),transparent 45%),var(--deep)}
+.learnband h2{color:#fff}
+.learnband p{color:#f3efe6}
+.learnband p a:not(.btn){color:var(--goldlt)}
+.learnband .btn{background:var(--gold);border-color:var(--gold);color:#111}
+.learnband .btn:hover{background:var(--goldlt);border-color:var(--goldlt)}
+.learnband :focus-visible{outline-color:var(--gold)}
+.lgroup{scroll-margin-top:12px}
+
+@media (max-width:640px){
+ .top nav{margin:0}
+ .top nav>ul{flex-wrap:wrap;overflow:visible}
+ .top .more summary{font-size:15.5px;padding:8px 9px}
+ .phead{padding:18px 18px 26px;border-radius:12px}
+ .learnband{padding:6px 16px 18px}
+ .tools{grid-template-columns:1fr}
+}
+@media (forced-colors:active){.phead,.hero,.learnband{border:2px solid CanvasText}.hico{forced-color-adjust:auto}}
+@media print{
+ .readaloud,.listen,.crumbs,.top .more{display:none!important}
+ .phead,.learnband{background:#fff;color:#000;padding:0}
+ .phead h1,.phead .lede,.phead .meta,.learnband h2,.learnband p{color:#000}
+ .phead::after,.hero::after{display:none}
+ .tools a{border-color:#999}
+}

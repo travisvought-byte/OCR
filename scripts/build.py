@@ -244,7 +244,7 @@ def card(r, up='', level=3):
         actions.append(f'<a class="btn" href="tel:{tel(r["phone"])}">{icon("phone", up)}Call {E(r["phone"])}</a>')
     actions.append(f'<a class="btn line" href="{E(r["url"])}" rel="noopener">{icon("arrow", up)}Website<span class="sr"> for {E(r["name"])}</span></a>')
     text = ' '.join([r['name'], r['place'], r['what'], r['who'], area]).lower()
-    return (f'<article class="card" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+    return (f'<article class="card g-{NEED[r["need"]]["group"]}" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
             f'<{h}>{E(r["name"])}</{h}><p class="tags">{tags}</p>'
             f'<p>{E(r["what"])}</p>'
             f'<dl><dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
@@ -281,8 +281,8 @@ GRANT_PAGES = [
 def grant_block(up, where=None):
     base = GUIDES['grants'][1]
     items = ''.join(f'<li><a href="{base}{p}">{E(t)}</a>: {E(d)}</li>' for p, t, d in GRANT_PAGES)
-    lead = (f'Most groups in {E(where)} lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.'
-            if where else 'Most small groups lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.')
+    # The same words on every page, so the read-aloud clip for this panel is made once and shared.
+    lead = 'Most small groups lose grants for reasons that have nothing to do with their work: a lapsed registration, a missing form, a misread rule.'
     return (f'<section class="panel" aria-labelledby="grant-h"><h2 id="grant-h">{icon("coins", up, "ico hico")}Before you apply for a grant</h2>'
             f'<p>{lead} A free grant guide walks through it, Ohio first:</p>'
             f'<ul class="plain">{items}</ul></section>')
@@ -381,7 +381,7 @@ def need_section(n, up=''):
 def section_grid(group, up=''):
     items = ''.join(
         f'<li><a href="{up}{group}.html#{n["key"]}">'
-        f'{icon(n["icon"], up, "ico gico")}<strong>{E(n["label"])}</strong><span>{E(n["short"])}</span>'
+        f'{icon(n["icon"], up, "ico gico")}<strong class="t">{E(n["label"])}</strong><span>{E(n["short"])}</span>'
         f'<span class="n">{len(records(n["key"]))} listings</span></a></li>'
         for n in NEEDS if n['group'] == group)
     return f'<ul class="grid {group}">{items}</ul>'
@@ -394,25 +394,19 @@ def ohio_map(up='', link=True, cls='ohmap'):
         for c in cities_for(dict(r, area='OH')):
             if c in counts:
                 counts[c] += 1
-    # viewBox around Ohio (outline spans about x 686-761, y 209-295 in the 975 x 610 box)
-    vb = '680 204 90 96'
+    # viewBox around Ohio (outline spans about x 686-761, y 209-295 in the 975 x 610 box), with room on the left
+    # for labels west of the state line
+    vb = '670 204 100 96'
+    # Where each label sits beside its dot (dx, dy, anchor), so crowded spots don't overlap: right of the dot unless
+    # listed here.
+    place = {'cincinnati': (-2.2, 1.2, 'end'), 'dayton': (-2.2, 1.2, 'end'), 'toledo': (-2.2, 1.2, 'end'),
+             'akron': (2.2, -1.2, 'start'), 'canton': (2.2, 2.6, 'start'), 'warren': (2.2, -1.0, 'start'),
+             'youngstown': (0, 4.6, 'middle'), 'miami-county': (0, -2.4, 'middle'), 'longtown': (-2.2, 1.2, 'end'),
+             'lorain': (0, -2.4, 'middle'), 'sandusky': (0, 4.4, 'middle'), 'fairfield-county': (0, 5.2, 'middle'),
+             'rendville': (2.2, -1.4, 'start'), 'wilberforce': (0, 4.4, 'middle')}
     dots = []
     for key, name, x, y in pts:
-        label_dx = -2.2 if key in ('cincinnati', 'dayton', 'toledo') else 2.2
-        anchor = 'end' if label_dx < 0 else 'start'
-        if key == 'canton':
-            label_dx, anchor = 2.2, 'start'
-        dy = 1.2 if key not in ('akron',) else -1.2
-        if key == 'canton':
-            dy = 2.6
-        if key == 'warren':
-            label_dx, anchor, dy = 2.2, 'start', -1.0
-        if key == 'miami-county':
-            label_dx, anchor, dy = 0, 'middle', -2.4
-        if key == 'longtown':
-            label_dx, anchor, dy = 0, 'middle', 4.6
-        if key == 'youngstown':
-            label_dx, anchor, dy = 0, 'middle', 4.6
+        label_dx, dy, anchor = place.get(key, (2.2, 1.2, 'start'))
         g = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.6"/>'
              f'<text x="{x + label_dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{E(name)}</text>')
         if link:
@@ -439,6 +433,100 @@ def structured_data(path, title, description, canonical):
     return f'<script type="application/ld+json">{text}</script>'
 
 
+ER = 'https://earthrules.org/'
+# "Learn and build" (owner direction, December 7, 2026): the free tools and lessons on his other sites that help people
+# build a business, money and power, linked from here and never copied. Each item: (title, link, what it gives you, where
+# it lives). A link without https:// is an Afromaps page.
+LEARN = [
+    ('business', 'Start and grow a business', 'briefcase',
+     'Ownership builds wealth that stays in the family and the neighborhood. Start in the right order, and keep more of what you make.', [
+         ('Start a business, step by step', ER + 'business/index.html', 'Value and pricing, a one-page plan, an LLC or other structure, the state filing, EIN, banking, taxes and insurance, in order.', 'Earth Rules'),
+         ('Free business plan builder', ER + 'business/builder.html', 'Answer a few questions and get a checklist with your state filing office, a one-page plan, break-even math and starter agreements. Nothing is saved or sent.', 'Earth Rules'),
+         ('Pay for it: loans, grants and investors', ER + 'business/funding.html', 'SBA microloans, community lenders (CDFIs), the truth about business grants, and help made for Black owners.', 'Earth Rules'),
+         ('Start a nonprofit in Ohio', 'start-a-nonprofit.html', 'Eight steps, from the state filing to the yearly reports, with every fee and its source.', 'Afromaps'),
+         ('Write a grant that wins', GUIDES['grants'][1], 'Find funders, build the budget and write the narrative, Ohio first.', 'Grant writing guide'),
+         ('Black-owned business help', 'help.html#business', 'Chambers, lenders and programs for Black owners in Ohio and nationwide.', 'Afromaps'),
+     ]),
+    ('money', 'Money, credit and paperwork', 'coins',
+     'Know how the system makes money off you, and make it work for you instead.', [
+         ('How money works', ER + 'money.html', 'Interest, credit scores, debt traps and how banks make their money, in plain words.', 'Earth Rules'),
+         ('Credit basics', ER + 'credit.html', 'See your credit report free every week, build your credit and freeze it.', 'Earth Rules'),
+         ('File your taxes free', ER + 'taxes.html', 'Who has to file, the free ways to file, and what to have ready.', 'Earth Rules'),
+         ('Renting vs buying', ER + 'renting-vs-buying.html', 'The real costs of each, and free help if you want to buy a home.', 'Earth Rules'),
+         ('Replace your ID and keep your papers', ER + 'papers.html', 'A lost ID, birth certificate or Social Security card, and a printable checklist of papers to keep.', 'Earth Rules'),
+         ('Spot a scam', ER + 'scams.html', 'The four signs of a scam, the common ones, and where to report each.', 'Earth Rules'),
+     ]),
+    ('skills', 'Work, school and skills', 'tools',
+     'The practical lessons nobody sat you down for, and the job programs that pay off.', [
+         ('Job programs that actually work', ER + 'work.html', 'American Job Centers, paid training, apprenticeships, Job Corps and OhioMeansJobs.', 'Earth Rules'),
+         ('Phone calls: what to say', ER + 'phone-calls.html', 'Fill-in-the-blank scripts for appointments, questions and voicemail.', 'Earth Rules'),
+         ('Learn the why first', ER + 'learn-why-first.html', 'Why knowing what something is for makes it stick, for you, your kids and your crew.', 'Earth Rules'),
+         ('Tardy School', ER + 'tardy-school/index.html', 'The practical lessons school skipped. No deadlines, no judgment.', 'Earth Rules'),
+         ('Turning 18: the checklist', ER + 'turning-18.html', 'Register to vote, get an ID, open a bank account, and sort out health insurance and job papers.', 'Earth Rules'),
+         ('School, scholarships and HBCUs', 'help.html#school', 'HBCUs, scholarships and help paying for school.', 'Afromaps'),
+     ]),
+    ('men', 'For men', 'community',
+     'A plain section for regular guys: stay strong, show up for your people, and back up your neighbors.', [
+         ('For men: training, mutual aid and being a good ally', ER + 'men/index.html', 'Keep your body and friendships in working order, learn the skills, and join or start mutual aid in your town.', 'Earth Rules'),
+         ('Training: body, friends and skills', ER + 'men/training.html', 'How much exercise, how to make and keep friends as a man, the skills people count on you for, and help for dads.', 'Earth Rules'),
+         ('Mutual aid for men', ER + 'men/mutual-aid.html', 'What you can bring, how to find a group near you, and how to start one.', 'Earth Rules'),
+         ("When you're not okay", ER + 'men/struggling.html', 'What to do when it gets heavy, and who to call.', 'Earth Rules'),
+     ]),
+    ('rights', 'Rights and power', 'legal',
+     'Know your rights, know how institutions work, and use your vote and your voice.', [
+         ('Your rights, in plain words', ER + 'rights/index.html', 'With police, landlords, bosses, doctors, schools and at the polls, each linked to the law.', 'Earth Rules'),
+         ('Stopped, arrested or accused', ER + 'rights/police.html', 'Your rights if police stop you, search you, arrest you or charge you, in the US and in Ohio.', 'Earth Rules'),
+         ('Arrested or jailed in Ohio', AOO_RIGHTS, 'What to do, what to say and who to call when you or someone in your family is held.', 'Abuse of Office'),
+         ('Institutional Literacy 101', ER + 'institutional-literacy/index.html', 'Nine plain lessons on how institutions really use power, and how to hold them to account.', 'Earth Rules'),
+         ('Voting', ER + 'voting.html', 'Register, vote early or by mail, and why a few votes decide local races.', 'Earth Rules'),
+         ('Contact your representative', ER + 'contact-representative.html', 'Who speaks for you in Congress, the statehouse and city hall, and how to make your call count.', 'Earth Rules'),
+     ]),
+    ('health', 'Health and support', 'health',
+     'Take care of yourself and the people who count on you.', [
+         ('Support groups near you', EARTH_GROUPS + '.html', 'AA, NA, Al-Anon, grief and mental health groups in every state, including Black mental health groups such as BEAM.', 'Earth Rules'),
+         ('Counseling with no money', ER + 'free-counseling.html', 'Free and low-cost therapy, from community health centers to sliding-scale clinics.', 'Earth Rules'),
+         ('First aid', ER + 'first-aid.html', 'What to do in the first few minutes after someone is hurt or gets sick.', 'Earth Rules'),
+         ('Cooking cheap', ER + 'cheap-cooking.html', 'Healthy meals for less, and the food safety rules that keep you well.', 'Earth Rules'),
+     ]),
+]
+GUIDE_NOTES.update({
+    'business': (f'Starting or growing a business? <a href="{ER}business/index.html">Start a business, step by step (Earth Rules)</a> goes in order, '
+                 f'and its <a href="{ER}business/builder.html">free plan builder</a> makes your checklist, one-page plan and starter agreements. '
+                 f'For money, see <a href="{ER}business/funding.html">loans, grants and investors</a>.'),
+    'work': (f'Free programs that pay off: <a href="{ER}work.html">Job programs that actually work (Earth Rules)</a>. '
+             f'Nervous about the call? Use its <a href="{ER}phone-calls.html">phone scripts</a>.'),
+    'own': f'Thinking about buying a home? <a href="{ER}renting-vs-buying.html">Renting vs buying (Earth Rules)</a> compares the real costs and points to free help.',
+    'lead': (f'Learn how power really works with <a href="{ER}institutional-literacy/index.html">Institutional Literacy 101 (Earth Rules)</a>, '
+             f'then <a href="{ER}contact-representative.html">contact your representatives</a> and <a href="{ER}voting.html">vote</a>.'),
+})
+# The few that show in the "Learn and build" panel on the home, state, city and help pages.
+LEARN_PICKS = ['Start a business, step by step', 'Free business plan builder', 'How money works', 'Credit basics',
+               'For men: training, mutual aid and being a good ally', 'Your rights, in plain words',
+               'Job programs that actually work', 'Phone calls: what to say']
+
+
+def learn_href(url, up=''):
+    return url if url.startswith('https://') else up + url
+
+
+def learn_tile(title, url, what, site, up='', h=3):
+    ext = url.startswith('https://')
+    return (f'<li><a href="{E(learn_href(url, up))}"{" rel=\"noopener\"" if ext else ""}>'
+            f'<strong class="t">{E(title)}</strong><span>{E(what)}</span><span class="n">{E(site)}</span></a></li>')
+
+
+def learn_panel(up='', where=None):
+    """A short band of tools for building a business, money and power, with a link to the full Learn and build page."""
+    items = {t: (t, u, w, s) for _, _, _, _, rows in LEARN for t, u, w, s in rows}
+    tiles = ''.join(learn_tile(*items[t], up=up) for t in LEARN_PICKS)
+    # The same words on every page, so the read-aloud clip for this band is made once and shared.
+    lead = ('Free lessons and tools for building a business, money and power: '
+            'from a step-by-step business plan to your rights with police.')
+    return (f'<section class="learnband" aria-labelledby="learn-h"><h2 id="learn-h">{icon("book", up, "ico hico")}Learn and build</h2>'
+            f'<p>{lead}</p><ul class="tools">{tiles}</ul>'
+            f'<p><a class="btn" href="{up}learn.html">{icon("arrow", up)}See every tool</a></p></section>')
+
+
 def person(f):
     """A founder's name, linked only when a link is given."""
     return f'<a href="{E(f["url"])}">{E(f["name"])}</a>' if f.get('url') else E(f['name'])
@@ -454,8 +542,11 @@ def contact_line(up=''):
 
 PLEDGE = ('Money raised through Afromaps stays in the community where it was raised. We point it to local causes and highlight them.')
 
-NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('near.html', 'Near me'), ('ohio.html', 'Ohio by city'),
-       ('states.html', 'States'), ('world.html', 'World'), ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'), ('about.html', 'About')]
+NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('learn.html', 'Learn and build'),
+       ('near.html', 'Near me'), ('states.html', 'States'), ('ohio.html', 'Ohio by city'), ('world.html', 'World'),
+       ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'),
+       ('about.html', 'About')]
+NAV_MAIN = 6  # the first six show in the header; the rest sit under "More"
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
 
@@ -499,11 +590,49 @@ def breadcrumbs(path, title, canonical):
     return ''
 
 
+NO_LISTEN = {'flyer.html', '404.html'}  # a print piece and the not-found page get no Listen button
+
+
+def listen_button(up):
+    """The Listen button (assets/read.js). Hidden until the script finds a voice: the page's ElevenLabs recording,
+    else the browser's own text-to-speech."""
+    return (f'<button type="button" class="readaloud" hidden>{icon("speaker", up, "ico")}'
+            '<span>Listen to this page</span></button>')
+
+
+HEAD_RE = re.compile(r'\s*(<h1[ >].*?</h1>)\s*(<p class="lede">.*?</p>)?\s*(<p class="meta">.*?</p>)?', re.S)
+
+
+def with_page_head(path, body, up):
+    """Puts a page's title, its lede and its meta line in a dark banner with the Listen button, and adds a breadcrumb
+    to pages one folder down. Pages that open some other way (home, Ohio by city) get the button after their lede."""
+    if path in NO_LISTEN:
+        return body
+    m = HEAD_RE.match(body)
+    if m:
+        crumb = ''
+        for prefix, (href, label) in CRUMBS.items():
+            if path.startswith(prefix):
+                crumb = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{up}index.html">Afromaps</a></li>'
+                         f'<li><a href="{up}{href}">{E(label)}</a></li><li aria-current="page">{re.sub(r"<[^>]+>", "", m.group(1))}</li></ol></nav>')
+        head = (f'<header class="phead">{crumb}{m.group(1)}{m.group(2) or ""}{m.group(3) or ""}'
+                f'<p class="listen">{listen_button(up)}</p></header>')
+        return head + body[m.end():]
+    lede = re.search(r'<p class="lede">.*?</p>', body, re.S)
+    at = lede.end() if lede else body.find('</h1>') + 5
+    return body[:at] + f'<p class="listen">{listen_button(up)}</p>' + body[at:]
+
+
 def page(path, title, description, body, noindex=False, head='', tiles=False):
     up = '../' * path.count('/')
     canonical = SITE['base_url'] + ('' if path == 'index.html' else path)
-    nav = ''.join(f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == path else ""}>{E(label)}</a></li>'
-                  for href, label in NAV)
+    def item(href, label):
+        return f'<li><a href="{up}{href}"{" aria-current=\"page\"" if href == path else ""}>{E(label)}</a></li>'
+    more_here = any(href == path for href, _ in NAV[NAV_MAIN:])
+    nav = (''.join(item(h, l) for h, l in NAV[:NAV_MAIN])
+           + f'<li class="more"><details><summary{" class=\"here\"" if more_here else ""}>More{icon("chevron", up, "ico chev")}</summary>'
+           f'<ul>{"".join(item(h, l) for h, l in NAV[NAV_MAIN:])}</ul></details></li>')
+    body = with_page_head(path, body, up)
     founders = ' and '.join(person(f) for f in SITE['founders'])
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -516,9 +645,9 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261130d">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207b">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261207b" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -558,7 +687,7 @@ def roots(level=2, full=True):
 
 def build_home():
     who = ''.join(
-        f'<li><a href="{E(url)}">{icon(ic)}<span><strong>{E(label)}</strong>'
+        f'<li><a href="{E(url)}">{icon(ic)}<span><strong class="t">{E(label)}</strong>'
         + (f'<span class="via">Go to {E(name)}</span>' if name else '') + '</span></a></li>'
         for ic, label, url, name in WHO)
     cities = ''.join(f'<li><a href="city/{key}.html">{E(name)}</a></li>' for key, name, *_ in CITIES)
@@ -568,13 +697,13 @@ def build_home():
     options += ''.join(f'<option value="c/{E(c["slug"])}.html">{E(c["name"])} ({E(dict((k, n) for k, n, *_ in CITIES).get(c["city"], ""))})</option>' for c in sorted(COMMUNITIES, key=lambda c: c['name']))
     body = f'''<section class="hero" aria-labelledby="hero-h">
 <div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, Ohio first</p>
-<h1 id="hero-h">Build community. Find help. Know your roots.</h1>
+<h1 id="hero-h"><span>Build community.</span> <span class="hl">Find help.</span> <span>Know your roots.</span></h1>
 <p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
 <form class="picker" action="ohio.html" data-picker>
 <label for="c">Find your community</label>
 <div class="pick-row"><select id="c" name="c"><option value="">Pick a city, neighborhood or town</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
-<p class="stats"><span><strong>{count_all()}</strong> checked listings</span><span><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span><strong>{len(STORIES)}</strong> stories</span><span><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
+<p class="stats"><span class="t"><strong>{count_all()}</strong> checked listings</span><span class="t"><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span class="t"><strong>{len(STORIES)}</strong> stories</span><span class="t"><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="near.html">{icon("pin")}Near me</a></p></div>
 <div class="hero-map">{ohio_map()}</div>
 </section>
@@ -614,6 +743,8 @@ def build_home():
 <p>{E(GROUPS[1]['intro'])}</p>
 {section_grid("help")}
 </section>
+
+{learn_panel()}
 
 {roots(2, full=False)}
 
@@ -655,7 +786,8 @@ def group_page(group):
             + (f'<section class="roots" aria-labelledby="proud-h"><h2 id="proud-h">{icon("landmark", "", "ico hico")}Proud Ohio firsts and accomplishments</h2>'
                f'<p>Black Ohioans changed the country: in science, the arts, politics, sports, education and the fight for freedom. Remember them, and tell their stories.</p>'
                + accomplishment_cards(ACCOMPLISHMENTS, h=3) + story_cta('', 'Ohio') + '</section>' if group == 'roots' and ACCOMPLISHMENTS else '')
-            + finder('finder-h') + '<div data-list>' + ''.join(need_section(n) for n in needs) + '</div>')
+            + finder('finder-h') + '<div data-list>' + ''.join(need_section(n) for n in needs) + '</div>'
+            + (learn_panel() if group != 'roots' else ''))
     if group == 'build':
         title, desc = ('Build community: organize, own land, fund the work | Afromaps',
                        'How Black communities in Ohio and across the U.S. start groups, own land, find money, gather, lead and join: checked listings and first steps.')
@@ -813,7 +945,7 @@ def build_communities():
                 + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
-                + missing_block(rows, name, up, name) + grant_block(up, name) + civic)
+                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + civic)
         page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
              f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
     for c in COMMUNITIES:
@@ -837,7 +969,7 @@ def build_communities():
                 + '</section>'
                 + f'<section class="block" aria-labelledby="near-h"><h2 id="near-h">{icon("city", up, "ico hico")}Help across {E(city)} ({len(allc) - len(here)})</h2>'
                 f'<p>These serve all of {E(city)}, {E(c["name"])} included. Open the <a href="{up}city/{c["city"]}.html">{E(city)} page</a> for details.</p><ul class="plain cols">{near}</ul></section>'
-                + missing_block(here + allc, c['name'], up, label) + grant_block(up, c['name']) + civic)
+                + missing_block(here + allc, c['name'], up, label) + grant_block(up, c['name']) + learn_panel(up, c['name']) + civic)
         page(f'c/{c["slug"]}.html', f'{label}, Ohio: community page | Afromaps',
              f'Community page for {label}, Ohio: local groups, mutual aid, help across {city}, and how to host this page.', body)
 
@@ -1212,6 +1344,7 @@ def build_state(code):
             f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
             + '<div data-list>' + sections + '</div>'
+            + learn_panel(up, name)
             + (f'<section class="panel" aria-labelledby="more-h"><h2 id="more-h">{icon("share", up, "ico hico")}More for {E(short)} from our other free guides</h2><ul class="plain">{more}</ul></section>' if more else '')
             + f'<section class="panel" aria-labelledby="nat-h"><h2 id="nat-h">{icon("community", up, "ico hico")}National groups</h2>'
             f'<p>National organizations serve {E(short)} too: see <a href="{up}build.html">Build community</a> and <a href="{up}help.html">Find help</a>.</p></section>'
@@ -1222,11 +1355,11 @@ def build_state(code):
 
 
 def build_states():
-    items = (f'<li><a href="ohio.html">{icon("city", "", "ico gico")}<strong>Ohio</strong><span>Our home state, city by city, with neighborhood pages</span>'
+    items = (f'<li><a href="ohio.html">{icon("city", "", "ico gico")}<strong class="t">Ohio</strong><span>Our home state, city by city, with neighborhood pages</span>'
              f'<span class="n">{len(RES["OH"])} listings</span></a></li>')
     for c in STATE_CODES:
         own = sum(1 for r in RES[c] if not r.get('from'))
-        items += (f'<li><a href="{state_href(c)}">{icon("map", "", "ico gico")}<strong>{E(STATES[c]["name"])}</strong>'
+        items += (f'<li><a href="{state_href(c)}">{icon("map", "", "ico gico")}<strong class="t">{E(STATES[c]["name"])}</strong>'
                   f'<span>{own} Afromaps listings, plus help from our other guides</span><span class="n">{len(RES[c])} listings</span></a></li>')
     rest = [s['name'] for k, s in STATES.items() if k not in STATE_CODES and k != 'OH']
     body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
@@ -1324,6 +1457,26 @@ def remove_stale():
                 print(f'Removed stale page {rel}')
 
 
+def build_learn():
+    jump = ''.join(f'<li><a href="#{k}">{icon(ic)}{E(h)}</a></li>' for k, h, ic, _, _ in LEARN) + f'<li><a href="#guides">{icon("share")}Our other free guides</a></li>'
+    secs = ''.join(
+        f'<section class="lgroup" id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{icon(ic, "", "ico hico")}{E(h)}</h2><p>{E(intro)}</p>'
+        f'<ul class="tools">{"".join(learn_tile(*row) for row in rows)}</ul></section>'
+        for k, h, ic, intro, rows in LEARN)
+    guides = ''.join(learn_tile(name, url, who[0].upper() + who[1:] + '.', url.split('/')[2].replace('www.', '')) for name, url, who in GUIDES.values())
+    body = (f'<h1>{icon("book", "", "ico h1ico")}Learn and build</h1>'
+            '<p class="lede">Free lessons and tools for building a business, money and power, for you, your family and your community. '
+            'Most live on Earth Rules, our free guide to everyday adult know-how; every one is free to use.</p>'
+            f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>' + secs
+            + f'<section class="lgroup" id="guides" aria-labelledby="guides-h"><h2 id="guides-h">{icon("share", "", "ico hico")}Our other free guides</h2>'
+            '<p>Each one is made for the people it names, and they link to each other.</p>'
+            f'<ul class="tools">{guides}</ul></section>'
+            f'<section class="panel" aria-labelledby="tip-h"><h2 id="tip-h">{icon("mail", "", "ico hico")}Know a free tool that belongs here?</h2>'
+            f'<p><a href="{mail("A free tool for Learn and build", "The tool, its link, and who it helps:")}">Send it to us</a>. We list free tools only.</p></section>')
+    page('learn.html', 'Learn and build: free tools for business, money and power | Afromaps',
+         'Free lessons and tools for Black communities: start a business with a free plan builder, money and credit, job programs, a guide for men, your rights, and support groups.', body)
+
+
 def main():
     build_home()
     group_page('build')
@@ -1338,6 +1491,7 @@ def main():
     build_world()
     build_communities()
     build_nonprofit()
+    build_learn()
     build_pages()
     build_flyer()
     build_events()
