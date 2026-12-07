@@ -47,7 +47,7 @@ WRITTEN = set()  # every page this run writes, indexed or not
 # Ohio cities shown on the map and on the Ohio page, with their coordinates (degrees).
 CITY_LEDE = {'adams-county': 'A rural county along the Ohio River in southern Ohio. This page is built around land: farming it, owning it, using it to bring people together, and the help that keeps a rural community going.'}
 
-CITY_ALIASES = {'carthagena': ['mercer county', 'celina'], 'longtown': ['darke county', 'greenville'], 'burlington-macedonia': ['lawrence county', 'macedonia'], 'miami-county': ['piqua', 'rossville', 'troy'], 'rendville': ['perry county'], 'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman'], 'fairfield-county': ['lancaster', 'pickerington'], 'sandusky': ['erie county']}
+CITY_ALIASES = {'carthagena': ['mercer county', 'celina'], 'longtown': ['darke county', 'greenville'], 'burlington-macedonia': ['lawrence county', 'macedonia'], 'miami-county': ['piqua', 'rossville', 'troy'], 'rendville': ['perry county'], 'lorain': ['elyria'], 'hamilton': ['middletown'], 'warren': ['niles'], 'youngstown': ['boardman'], 'fairfield-county': ['lancaster', 'pickerington'], 'sandusky': ['erie county'], 'wilberforce': ['greene county', 'xenia']}
 
 CITIES = [
     ('columbus', 'Columbus', 39.9612, -82.9988),
@@ -215,6 +215,8 @@ def cities_for(r):
     # match a city name as a word, but not a county of the same name ("Hamilton County" is Cincinnati)
     found = [key for key, name, _, _ in CITIES
              if any(re.search(r'\b' + re.escape(n) + r'\b(?! county)', place) for n in [name.lower()] + CITY_ALIASES.get(key, []))]
+    # A regional office can name the city pages it serves outright, so its place line can stay readable.
+    found += [key for key in r.get('serves', []) if key not in found]
     return found or ['elsewhere']
 
 
