@@ -1,5 +1,16 @@
 // Afromaps. Every page works without this file; it only adds the search and the
-// Ohio/National filter on the listing pages. Nothing is stored and nothing is sent anywhere.
+// Ohio/National filter on the listing pages, and closes the More menu. Nothing is stored and nothing is sent anywhere.
+(function () {
+  'use strict';
+  // The More menu in the top bar is a <details>: close it on Escape or a click outside it.
+  var more = document.querySelector('.top .more details');
+  if (!more) return;
+  document.addEventListener('click', function (e) { if (more.open && !more.contains(e.target)) more.open = false; });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && more.open) { more.open = false; more.querySelector('summary').focus(); }
+  });
+})();
+
 (function () {
   'use strict';
   var form = document.querySelector('[data-finder]');
