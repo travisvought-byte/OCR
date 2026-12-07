@@ -1,0 +1,140 @@
+{
+  "label": "Field comments",
+  "one": "Field comment:",
+  "about": "Plain notes on what usually happens, what to check, and what nobody tells you. Off unless you turn them on.",
+  "checked": "2026-12-07",
+  "notes": [
+    {
+      "id": "near-source-report",
+      "where": "page:near.html",
+      "title": "Treat every listing like a report with a date on it",
+      "text": "Every listing here was true on the day it was checked, and that date is on the card. Programs lose funding, move and change hours without touching their websites. Before you drive anywhere, call and confirm three things: they're open, they still do what you need, and what to bring. If the person on the phone and the website disagree, go by the phone, and write down who you talked to.",
+      "sources": []
+    },
+    {
+      "id": "legal-full-record",
+      "where": "need:legal",
+      "title": "Get your whole record before anyone tells you what you qualify for",
+      "text": "Most sealing cases stall on a case nobody remembered: an old traffic charge, a dismissed case in another county. Before you pay anyone or fill anything out, ask the clerk of courts in every county where you ever had a case for a printout of your record. Then you and the lawyer are working from the same facts. Ohio rewrote its sealing and expungement law in 2023, so advice from a few years ago may be out of date.",
+      "sources": [
+        {"name": "Ohio Revised Code 2953.32: sealing and expungement", "url": "https://codes.ohio.gov/ohio-revised-code/section-2953.32"},
+        {"name": "Ohio Legal Help: seal a criminal record", "url": "https://www.ohiolegalhelp.org/topic/seal-criminal-record"}
+      ]
+    },
+    {
+      "id": "housing-show-up",
+      "where": "need:housing",
+      "title": "Go to the eviction hearing, even if you've already moved out",
+      "text": "If you're not in the courtroom, the landlord usually wins by default, and that judgment shows up on every rental application after it. Showing up is your chance at more time, a payment plan or a dismissal, and some Ohio courts have free lawyers or mediators there on eviction days. Bring the lease, every receipt and every text with the landlord. Paper beats memory every time.",
+      "sources": [
+        {"name": "Ohio Legal Help: eviction", "url": "https://www.ohiolegalhelp.org/topic/eviction"}
+      ]
+    },
+    {
+      "id": "own-check-the-deed",
+      "where": "need:own",
+      "title": "Check whose name is actually on the deed",
+      "text": "A lot of family land is still in the name of someone who died years ago. Until the estate is settled, every heir owns a share, and any one of them can sell that share or ask a court to sell the whole property. Look up the parcel on your county auditor's website; it's free and takes five minutes. If the owner listed is a grandparent, talk to a probate or legal aid lawyer before back taxes or an outside buyer settle it for you.",
+      "sources": [
+        {"name": "Ohio Revised Code Chapter 5307: partition of property", "url": "https://codes.ohio.gov/ohio-revised-code/chapter-5307"}
+      ]
+    },
+    {
+      "id": "fund-read-the-990",
+      "where": "need:fund",
+      "title": "Read a funder's tax return before you write a word",
+      "text": "A foundation's website tells you what it says it funds. Its tax return tells you what it actually funds. Look it up on ProPublica's Nonprofit Explorer, open the latest return (a 990-PF for a private foundation) and read the list of grants: who got money, how much and where. If nobody your size or in your area is on it, spend your time somewhere else. And anyone who wants a fee to get you a grant is running a scam.",
+      "sources": [
+        {"name": "ProPublica Nonprofit Explorer", "url": "https://projects.propublica.org/nonprofits/"},
+        {"name": "FTC: government grant scams", "url": "https://consumer.ftc.gov/consumer-alerts/2026/03/how-avoid-government-grant-scams-offer-free-money-personal-expenses"}
+      ]
+    },
+    {
+      "id": "organize-check-partners",
+      "where": "need:organize",
+      "title": "Check a group out before you lend it your name",
+      "text": "A good name and a nice website prove nothing. The IRS's free search shows whether a group's tax-exempt status is current or was taken away for not filing. The Ohio Secretary of State's business search shows whether it's still active and who signed its papers. Ten minutes of checking up front keeps your name off a group that won't be around next year.",
+      "sources": [
+        {"name": "IRS Tax Exempt Organization Search", "url": "https://apps.irs.gov/app/eos/"},
+        {"name": "Ohio Secretary of State business search", "url": "https://businesssearch.ohiosos.gov/"}
+      ]
+    },
+    {
+      "id": "nonprofit-yearly-filing",
+      "where": "page:start-a-nonprofit.html",
+      "title": "The filing that sinks new nonprofits is the one nobody reminds you about",
+      "text": "Getting 501(c)(3) status is the easy part. Keeping it means filing with the IRS every year, even the short online 990-N for a small group with almost no money. Miss three years in a row and the IRS revokes your status automatically. The due date is the 15th day of the fifth month after your year ends (May 15 for a calendar year), so put it on two people's calendars, not one.",
+      "sources": [
+        {"name": "IRS: automatic revocation for not filing", "url": "https://www.irs.gov/charities-non-profits/automatic-revocation-of-exemption-for-nonfiling-overview"}
+      ]
+    },
+    {
+      "id": "aid-protect-people",
+      "where": "need:aid",
+      "title": "Protect the people you're helping",
+      "text": "Mutual aid runs on trust, and open posts give away more than people think. Don't post anyone's address, children's names, schedule or what's in their home in a public group. Move the details to a private message through someone the group trusts, and keep the list of who got what in as few hands as possible. People who prey on others read the same posts you do.",
+      "sources": []
+    },
+    {
+      "id": "health-contact-log",
+      "where": "need:health",
+      "title": "Keep a log of every call about your coverage",
+      "text": "When a renewal or a bill goes wrong, the person with notes wins. For every call, write down the date, the name of the person, the reference number and what they promised. Ask for important answers in writing or in your online account. When Medicaid sends a renewal form, send it back before the deadline even if nothing changed; people lose coverage over a missed form far more often than because they stopped qualifying.",
+      "sources": []
+    },
+    {
+      "id": "work-no-fees",
+      "where": "need:work",
+      "title": "If a job asks you for money, it isn't a job",
+      "text": "Real employers don't charge you up front for training, equipment or a background check, and they never send you a check and ask you to send part of it back. Look up the company's address and phone number yourself instead of using the ones in the message, and make sure the job is posted on the company's own site. Work-from-home \"assistant\" and package reshipping jobs are the most common traps.",
+      "sources": [
+        {"name": "FTC: job scams", "url": "https://consumer.ftc.gov/articles/job-scams"}
+      ]
+    },
+    {
+      "id": "school-free-money",
+      "where": "need:school",
+      "title": "Free money is never behind a fee",
+      "text": "The FAFSA is free, and it opens the door to most college aid, HBCUs included. Any site that charges to file it is a middleman, and any \"scholarship service\" that guarantees money or wants a processing fee is one to walk away from. The best leads are usually local and less crowded: the school's financial aid office, your church, your lodge or chapter, and community foundations, where fewer people apply.",
+      "sources": [
+        {"name": "Federal Student Aid (FAFSA)", "url": "https://studentaid.gov/"}
+      ]
+    },
+    {
+      "id": "cannabis-federal-reach",
+      "where": "need:cannabis",
+      "title": "Legal in Ohio doesn't settle everything",
+      "text": "Adult use is legal under Ohio law, but federal law hasn't caught up, and it still reaches into a few parts of everyday life. Federally assisted housing screens for drug use under federal rules. Commercial drivers and other federally tested jobs still test for marijuana. And Ohio's own law lets employers keep drug-free workplace rules. Know where your exposure is before you sign a lease or take a job offer.",
+      "sources": [
+        {"name": "Ohio Revised Code Chapter 3780: adult-use cannabis", "url": "https://codes.ohio.gov/ohio-revised-code/chapter-3780"},
+        {"name": "42 U.S.C. 13661: screening for federally assisted housing", "url": "https://www.law.cornell.edu/uscode/text/42/13661"}
+      ]
+    },
+    {
+      "id": "veterans-no-fee-claims",
+      "where": "need:veterans",
+      "title": "No one should charge you to file your first VA claim",
+      "text": "Federal law bars charging a fee to help with an initial VA disability claim. County veterans service offices and accredited groups like the VFW, DAV and American Legion do it free. Companies that promise a higher rating for a cut of your back pay are working outside that system, and if something goes wrong there's no one to hold to account. Check anyone's accreditation on VA's own search before you hand over your records.",
+      "sources": [
+        {"name": "38 U.S.C. 5904: fees for VA claims help", "url": "https://www.law.cornell.edu/uscode/text/38/5904"},
+        {"name": "VA: find an accredited representative", "url": "https://www.va.gov/get-help-from-accredited-representative/find-rep/"}
+      ]
+    },
+    {
+      "id": "lead-public-records",
+      "where": "need:lead",
+      "title": "You don't have to say why you want a public record",
+      "text": "In Ohio, a public office can't make you give your name or your reason before it hands over a public record. Ask in writing so there's a date on it, ask for specific records (minutes, budgets, contracts, emails between named offices) and keep a copy. Minutes and budgets show what a council actually decided and spent, which isn't always what was said at the podium.",
+      "sources": [
+        {"name": "Ohio Revised Code 149.43: public records", "url": "https://codes.ohio.gov/ohio-revised-code/section-149.43"}
+      ]
+    },
+    {
+      "id": "gather-every-cost",
+      "where": "need:gather",
+      "title": "Get every venue cost in writing before you put down a deposit",
+      "text": "Halls quote the room and leave out the rest: cleaning, security, insurance, who has to run the bar, setup time and what happens to your deposit if you cancel. Ask for one written quote with every fee on it and the cancellation terms. If the answer to any of those is \"we'll figure it out,\" it will cost you later.",
+      "sources": []
+    }
+  ]
+}
