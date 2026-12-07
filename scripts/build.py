@@ -696,7 +696,7 @@ def build_home():
     options = ''.join(f'<option value="city/{key}.html">{E(name)}</option>' for key, name, *_ in CITIES)
     options += ''.join(f'<option value="c/{E(c["slug"])}.html">{E(c["name"])} ({E(dict((k, n) for k, n, *_ in CITIES).get(c["city"], ""))})</option>' for c in sorted(COMMUNITIES, key=lambda c: c['name']))
     body = f'''<section class="hero" aria-labelledby="hero-h">
-<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, Ohio first</p>
+<div class="hero-text"><p class="kicker">{icon("sankofa", "", "ico sank")}Free, community-built, starting in Ohio, the Heart of America</p>
 <h1 id="hero-h"><span>Build community.</span> <span class="hl">Find help.</span> <span>Know your roots.</span></h1>
 <p class="lede">Afromaps is a free, shared map for Black communities. Find the groups, help and history in your neighborhood, ask for help or offer it, and build your community's own page with your neighbors.</p>
 <form class="picker" action="ohio.html" data-picker>
@@ -834,7 +834,7 @@ def build_ohio():
         sections.append(f'<section class="need city" id="{key}" aria-labelledby="h-{key}"><h2 id="h-{key}">{icon("city", "", "ico hico")}{E(name)}</h2>'
                         + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
-            f'<p class="lede">Every Ohio listing, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
+            f'<p class="lede">Ohio is the Heart of America: shaped like a heart, and sitting right where one would be. Every Ohio listing is here, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
             + finder('finder-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
             + '<div data-list>' + ''.join(sections) + '</div>'
@@ -1239,7 +1239,7 @@ def build_about():
     counts = ''.join(f'<li>{icon(n["icon"])}{E(n["label"])}: {len(records(n["key"], "OH"))} Ohio, {len(records(n["key"], "US"))} national</li>' for n in NEEDS)
     guides = ''.join(f'<li><a href="{url}">{E(name)}</a>: {E(who)}</li>' for name, url, who in GUIDES.values())
     body = f'''<h1>{icon("map", "", "ico h1ico")}About Afromaps</h1>
-<p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio and grows from there.</p>
+<p class="lede">Afromaps is a free guide for Black communities, built around the tools neighbors use to build community together, with the help people need along the way. It starts in Ohio, the Heart of America, and grows from there.</p>
 <h2>Who made it</h2>
 <ul class="founders">{founders}</ul>
 <p><a class="btn line" href="flyer.html">Print an Afromaps flyer</a> to share in your neighborhood.</p>\n<h2 id="money">Where the money goes</h2>
@@ -1363,8 +1363,8 @@ def build_states():
                   f'<span>{own} Afromaps listings, plus help from our other guides</span><span class="n">{len(RES[c])} listings</span></a></li>')
     rest = [s['name'] for k, s in STATES.items() if k not in STATE_CODES and k != 'OH']
     body = (f'<h1>{icon("map", "", "ico h1ico")}Afromaps by state</h1>'
-            + (f'<p class="lede">Afromaps started in Ohio and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
-               f'<p class="lede">Afromaps started in Ohio and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
+            + (f'<p class="lede">Afromaps started in Ohio, the Heart of America, and is adding states one at a time, community building first. {E(states_label())} so far.</p>' if rest else
+               f'<p class="lede">Afromaps started in Ohio, the Heart of America, and now has a page for every state and DC, community building first. States with smaller Black communities have fewer listings for now, and every page grows as people send groups in.</p>')
             + f'<ul class="grid build">{items}</ul>'
             + (f'<section class="panel" aria-labelledby="next-h"><h2 id="next-h">{icon("pin", "", "ico hico")}Coming next</h2>'
                f'<p>Not here yet: {E(", ".join(rest))}. ' if rest else
