@@ -167,6 +167,9 @@ for area, rows in build.RES.items():
         for extra in r.get('also', []):
             if extra not in build.NEED:
                 fail(f'{r["id"]}: unknown extra section {extra}')
+        for key in r.get('serves', []):
+            if key not in build.CITY_NAME:
+                fail(f'{r["id"]}: serves an unknown city page {key}')
         for field in ('url', 'source'):
             if not r[field].startswith('https://'):
                 fail(f'{r["id"]}: {field} is not https: {r[field]}')
