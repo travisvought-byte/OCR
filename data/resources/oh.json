@@ -3097,7 +3097,10 @@
   "phone": "330-746-5003",
   "url": "https://ybi.org/programs/mbac/",
   "source": "https://ybi.org/programs/mbac/",
-  "checked": "2026-11-29"
+  "checked": "2026-11-29",
+  "serves": [
+   "warren"
+  ]
  },
  {
   "id": "youngstown-ystar-scholarship",
@@ -10168,7 +10171,10 @@
   "phone": "",
   "url": "https://businessjournaldaily.com/business-directory/wpbdp_category/minority-owned-business-directory",
   "source": "https://businessjournaldaily.com/?p=169089",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "serves": [
+   "warren"
+  ]
  },
  {
   "id": "oh-akron-black-chamber-summit",
@@ -13618,5 +13624,300 @@
   "url": "https://health.bcohio.us",
   "source": "https://services6.arcgis.com/tuxY7TQIaDhLWARO/ArcGIS/rest/services/Local_Health_Department_Locations_2022/FeatureServer/355",
   "checked": "2026-11-23"
+ },
+ {
+  "id": "oh-bcc-summit-county",
+  "name": "Black Chamber of Commerce – Summit County",
+  "place": "Akron, Ohio",
+  "need": "business",
+  "also": [],
+  "what": "A chamber that develops, empowers, promotes and supports Black-owned businesses in Summit County.",
+  "who": "Black-owned businesses in and around Akron",
+  "start": "Join through the Membership page, or visit 1495 S. Hawkins St.",
+  "phone": "330-913-3835",
+  "url": "https://blackchamberofcommercesummitcounty.wildapricot.org/page-18227",
+  "source": "https://blackchamberofcommercesummitcounty.wildapricot.org/page-18227",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-scmba",
+  "name": "Stark County Minority Business Association",
+  "place": "Canton, Ohio",
+  "need": "business",
+  "also": [],
+  "what": "The Akron-region Minority Business Assistance Center host. It helps with starting up, consulting, access to capital and government contracting, and runs an Innovation Hub, the CLIMB program and a member directory.",
+  "who": "Minority-, women- and veteran-owned businesses in Stark County and the region",
+  "start": "Reach out through the website or visit 222 Market Ave N.",
+  "phone": "234-360-3011",
+  "url": "https://starkminoritybusiness.org/",
+  "source": "https://starkminoritybusiness.org/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-stark-neighborhood-partnership",
+  "name": "Stark County Neighborhood Partnership Program",
+  "place": "Canton, Ohio (Stark County)",
+  "need": "organize",
+  "also": [
+   "fund"
+  ],
+  "what": "Stark Community Foundation and the Community Building Partnership of Stark County give grants for resident-led neighborhood work and run neighborhood leadership training developed with NeighborWorks America. The Canton Repository reported in January 2024 that the training is free.",
+  "who": "Resident groups and neighborhood leaders in Stark County",
+  "start": "Read the program overview, then call the foundation at 400 Market Avenue North, Suite 200.",
+  "phone": "330-454-3426",
+  "url": "https://www.starkcf.org/for-grantees/for-neighborhoods/overview",
+  "source": "https://www.starkcf.org/for-grantees/for-neighborhoods/overview",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-rhodes-sbdc",
+  "name": "Ohio Small Business Development Center at Rhodes State College",
+  "place": "Lima, Ohio",
+  "need": "business",
+  "also": [],
+  "what": "Free one-on-one business counseling for people starting or growing a small business.",
+  "who": "Businesses in Allen, Auglaize, Hardin, Hancock, Mercer, Paulding, Putnam and Van Wert counties",
+  "start": "Call for an appointment, Monday to Friday. The office is in the JJC building, 4240 Campus Drive.",
+  "phone": "419-995-8032",
+  "url": "https://www.rhodesstate.edu/workforce-development-and-innovation/small-business-development-center/",
+  "source": "https://www.rhodesstate.edu/workforce-development-and-innovation/small-business-development-center/",
+  "checked": "2026-12-07",
+  "serves": [
+   "carthagena"
+  ]
+ },
+ {
+  "id": "oh-miami-regionals-sbdc-hamilton",
+  "name": "Ohio Small Business Development Center at Miami Regionals (Hamilton office)",
+  "place": "Hamilton, Ohio",
+  "need": "business",
+  "also": [],
+  "what": "Business consulting and training for people starting a business and for businesses already open. Offices in Hamilton, Middletown and West Chester.",
+  "who": "Start-up and existing small businesses in the area",
+  "start": "Call for an appointment. The Hamilton office is at The Hamilton Mill, 20 High Street, Suite 100.",
+  "phone": "513-727-3686",
+  "url": "https://miamioh.edu/regionals/sbdc/about/",
+  "source": "https://miamioh.edu/regionals/sbdc/about/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-ou-sbdc",
+  "name": "Ohio University Small Business Development Center",
+  "place": "Athens, Ohio (serves 13 southeast Ohio counties)",
+  "need": "business",
+  "also": [],
+  "what": "No-cost, confidential business advising and training.",
+  "who": "Small businesses in 13 southeast Ohio counties, including Perry and Fairfield",
+  "start": "Call or reach out through the website. The office is at 19 E Circle Dr, Suite 110, Athens.",
+  "phone": "740-593-1797",
+  "url": "https://sbdc.ohio.edu/",
+  "source": "https://sbdc.ohio.edu/?p=11",
+  "checked": "2026-12-07",
+  "serves": [
+   "rendville",
+   "fairfield-county"
+  ]
+ },
+ {
+  "id": "oh-osu-south-centers-sbdc",
+  "name": "Ohio Small Business Development Center at OSU South Centers",
+  "place": "Piketon, Ohio (serves 11 southern Ohio counties)",
+  "need": "business",
+  "also": [],
+  "what": "Business advising and training from Ohio State's South Centers.",
+  "who": "Small businesses in 11 southern Ohio counties, including Adams and Lawrence",
+  "start": "Call or reach out through the website. The office is at 1864 Shyville Road, Piketon.",
+  "phone": "740-289-2071",
+  "url": "https://southcenters.osu.edu/small-business",
+  "source": "https://southcenters.osu.edu/small-business",
+  "checked": "2026-12-07",
+  "serves": [
+   "burlington-macedonia",
+   "adams-county"
+  ]
+ },
+ {
+  "id": "oh-springfield-business-resources",
+  "name": "City of Springfield: Business Resources",
+  "place": "Springfield, Ohio",
+  "need": "shop",
+  "also": [],
+  "what": "The city's business resources page links a Certified Minority Business List and a Minority Owned Business Directory of Black-owned businesses in Greater Springfield, kept by the Community Health Foundation. It also links Young Black Professionals.",
+  "who": "Shoppers, and Black business owners who want to be found",
+  "start": "Open the page and follow the links to the minority business lists.",
+  "phone": "",
+  "url": "https://springfieldohio.gov/?p=275",
+  "source": "https://springfieldohio.gov/?p=275",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-wtcpl-lhg",
+  "name": "Warren-Trumbull County Public Library: Local History & Genealogy Center",
+  "place": "Warren, Ohio",
+  "need": "roots",
+  "also": [],
+  "what": "Genealogy books, microfilm and databases, an obituary index and the Trumbull Memory Project. Archives are kept in closed stacks.",
+  "who": "Anyone tracing family in Trumbull County",
+  "start": "Book a free Book-A-Librarian appointment or send the research request form, or call extension 1289. Ask ahead for archive items. 444 Mahoning Ave NW.",
+  "phone": "330-399-8807",
+  "url": "https://www.wtcpl.org/lhg",
+  "source": "https://www.wtcpl.org/lhg",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-kent-trumbull",
+  "name": "Kent State University at Trumbull",
+  "place": "Warren, Ohio",
+  "need": "school",
+  "also": [],
+  "what": "Kent State's Trumbull campus. First-year students do not need an ACT or SAT score.",
+  "who": "New college students in the Warren area",
+  "start": "Apply at apply.kent.edu and send your transcript. The campus is at 4314 Mahoning Avenue NW.",
+  "phone": "330-847-0571",
+  "url": "https://www.kent.edu/trumbull/first-year-students",
+  "source": "https://www.kent.edu/trumbull/first-year-students",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-warren-juneteenth-ccc",
+  "name": "Warren Juneteenth Celebration (The Community Concerned Citizens II)",
+  "place": "Warren, Ohio",
+  "need": "culture",
+  "also": [],
+  "what": "A yearly Juneteenth celebration at Quinby Park, 525 Austin Ave. SW. The Tribune Chronicle reported in June 2025 a Friday-evening opening, then a Saturday neighborhood drive-thru starting at Grace AME Church, with music and vendors. Admission was free.",
+  "who": "Everyone",
+  "start": "Watch local news in early June for this year's dates.",
+  "phone": "",
+  "url": "https://www.tribtoday.com/news/community-news/2025/06/warren-group-hosts-juneteeth-event/",
+  "source": "https://www.tribtoday.com/news/community-news/2025/06/warren-group-hosts-juneteeth-event/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-trumbull-boe-poll-workers",
+  "name": "Trumbull County Board of Elections: Poll Workers",
+  "place": "Warren, Ohio (Trumbull County)",
+  "need": "lead",
+  "also": [],
+  "what": "Paid work on Election Day and for the required training. Poll workers must be U.S. citizens with no felony, and 18 or older and registered to vote in Trumbull County, or 17 and in high school.",
+  "who": "Trumbull County voters, and high school students who are 17",
+  "start": "Apply online on the board's website.",
+  "phone": "",
+  "url": "https://boe.co.trumbull.oh.gov/",
+  "source": "https://boe.co.trumbull.oh.gov/pdfs/Poll%20Worker%20FAQ.pdf",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-mansfield-juneteenth",
+  "name": "Mansfield Juneteenth Parade & Festival",
+  "place": "Mansfield, Ohio",
+  "need": "culture",
+  "also": [],
+  "what": "A free parade and festival run by the Juneteenth Planning Committee. Richland Source reported the 2026 event on June 13: the parade went from Arlin Field down West 4th Street to the festival at Mansfield Senior High School, with music, vendors, local authors, a health fair and voter education.",
+  "who": "Everyone",
+  "start": "Watch local news in late spring for this year's date.",
+  "phone": "",
+  "url": "https://www.richlandsource.com/2026/05/27/mansfield-juneteenth-celebration-levels-up-parade-festival-debut-at-new-expanded-location/",
+  "source": "https://www.richlandsource.com/2026/05/27/mansfield-juneteenth-celebration-levels-up-parade-festival-debut-at-new-expanded-location/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-allen-county-museum-library",
+  "name": "Allen County Museum: MacDonell Memorial Library and Archive",
+  "place": "Lima, Ohio",
+  "need": "roots",
+  "also": [],
+  "what": "Records for Allen County and northwest Ohio, plus online vital statistics and naturalization records. Items do not leave the library.",
+  "who": "Anyone tracing family in Allen County",
+  "start": "Call ahead or send a research request. 620 W. Market Street.",
+  "phone": "419-222-9426",
+  "url": "https://allencountymuseum.org/library/",
+  "source": "https://allencountymuseum.org/library/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-adams-genealogical-society",
+  "name": "Adams County Genealogical Society",
+  "place": "West Union, Adams County, Ohio",
+  "need": "roots",
+  "also": [],
+  "what": "Obituaries, cemetery records, family histories, books, maps and artifacts for Adams County.",
+  "who": "Anyone tracing family in Adams County",
+  "start": "Visit Thursday or Saturday, noon to 4. It is two blocks north of the courthouse on State Route 247.",
+  "phone": "937-544-8522",
+  "url": "https://adamscolibrary.org/findinfo/genealogy",
+  "source": "https://adamscolibrary.org/findinfo/genealogy",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-adams-boe",
+  "name": "Adams County Board of Elections",
+  "place": "West Union, Adams County, Ohio",
+  "need": "lead",
+  "also": [],
+  "what": "Help registering to vote, and in-person absentee voting starting 30 days before each election.",
+  "who": "Adams County residents",
+  "start": "Visit 923 Sunrise Avenue, Room 101, Monday to Friday, 8 to 4.",
+  "phone": "937-544-2633",
+  "url": "https://adamscountyoh.gov/board-of-elections/",
+  "source": "https://adamscountyoh.gov/board-of-elections/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-perry-boe-poll-workers",
+  "name": "Perry County Board of Elections: Poll Workers",
+  "place": "New Lexington, Perry County, Ohio",
+  "need": "lead",
+  "also": [],
+  "what": "Paid Election Day work: $105.25 for a precinct election official, $125.25 for a voting location manager, and $8.55 an hour for training. You need to be a registered Perry County voter with reliable transportation and no felony.",
+  "who": "Perry County voters",
+  "start": "Sign up on the board's poll worker page, or visit 200 S. Jackson Street.",
+  "phone": "740-342-2134",
+  "url": "https://elections.perrycountyohio.gov/node/14",
+  "source": "https://elections.perrycountyohio.gov/node/14",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-mercer-boe",
+  "name": "Mercer County Board of Elections",
+  "place": "Celina, Mercer County, Ohio",
+  "need": "lead",
+  "also": [],
+  "what": "Voter services for Mercer County. The board posts poll worker training videos.",
+  "who": "Mercer County voters",
+  "start": "Call to ask about working the polls, or visit 101 North Main Street, Room 107.",
+  "phone": "419-586-2215",
+  "url": "https://www.mercercountyoh.gov/county-services/elections/",
+  "source": "https://www.mercercountyoh.gov/county-services/elections/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-csu-extension",
+  "name": "Central State University Extension",
+  "place": "Wilberforce, Ohio",
+  "need": "organize",
+  "also": [
+   "business"
+  ],
+  "what": "Extension programs from Ohio's public HBCU: community and economic development (community revitalization, local economic development and small business), agriculture including the Growing Small Farms series, 4-H, and family and consumer sciences.",
+  "who": "Communities, small farmers, families and young people",
+  "start": "Register for programs through the extension's events portal. 1400 Brush Row Road.",
+  "phone": "",
+  "url": "https://centralstate.edu/csue",
+  "source": "https://centralstate.edu/csue",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-miami-county-land-bank",
+  "name": "Miami County Land Reutilization Corporation",
+  "place": "Troy, Miami County, Ohio",
+  "need": "own",
+  "also": [],
+  "what": "Miami County's land bank. Its board holds public meetings at the Miami County Safety Building, 201 W. Main St.",
+  "who": "Miami County residents",
+  "start": "Call the Miami County Department of Development with questions, or attend a board meeting.",
+  "phone": "937-440-8123",
+  "url": "https://www.miamicountyohio.gov/wp-content/uploads/2026/09/October-2026-Meeting-Notice.pdf",
+  "source": "https://www.miamicountyohio.gov/wp-content/uploads/2026/09/October-2026-Meeting-Notice.pdf",
+  "checked": "2026-12-07"
  }
 ]
