@@ -119,8 +119,9 @@ for name, p in pages.items():
 # 2. Pictures: every icon is hidden from screen readers or has a title; every icon exists.
 for name, p in pages.items():
     for svg in p.svgs:
-        if svg.get('aria-hidden') != 'true' and not (svg.get('role') == 'img' and svg.get('aria-labelledby')):
-            fail(f'{name}: an <svg> is neither aria-hidden nor a titled image')
+        # a labelled group is the state map: a set of links, each with its own label
+        if svg.get('aria-hidden') != 'true' and not (svg.get('role') in ('img', 'group') and svg.get('aria-labelledby')):
+            fail(f'{name}: an <svg> is neither aria-hidden nor a titled image or group')
     for href in p.uses:
         sym = href.split('#')[-1]
         if sym not in symbols:

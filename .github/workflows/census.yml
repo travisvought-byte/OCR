@@ -1,0 +1,44 @@
+# Refreshes data/map/black-population.json from the Census Bureau's newest state population estimates
+# (scripts/census.py). The estimates come out each summer, so this runs once a year in August; a run that
+# finds nothing new ends without a commit.
+name: Census numbers
+
+on:
+  schedule:
+    - cron: '0 10 15 8 *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/census.yml', 'scripts/census.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: census-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the newest estimates and write the JSON
+        run: |
+          for y in $(seq "$(date +%Y)" -1 2024); do
+            url="https://www2.census.gov/programs-surveys/popest/datasets/2020-$y/state/asrh/sc-est$y-alldata5.csv"
+            if curl -fsSL --retry 3 -o "$RUNNER_TEMP/pop.csv" "$url"; then echo "Using $url"; break; fi
+          done
+          test -s "$RUNNER_TEMP/pop.csv"
+          python3 scripts/census.py "$RUNNER_TEMP/pop.csv" "$url"
+      - name: Commit if the numbers changed
+        run: |
+          git add data/map/black-population.json
+          # The read date alone is not a change worth a commit.
+          if git diff --cached -I '"read":' --quiet; then echo "No new numbers."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Update Black population by state from the Census estimates'
+          branch="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$branch" && git push -q origin "HEAD:$branch" && exit 0; sleep 5; done
+          exit 1
