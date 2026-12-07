@@ -2,7 +2,7 @@
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-07",
  "listings_with_a_city_point": 2519,
- "placed_at_an_address": 948,
+ "placed_at_an_address": 950,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -2309,6 +2309,49 @@
     "match": "Non_Exact"
    }
   },
+  "ar-arkansas-education-association-fcu": {
+   "site": {
+    "street": "1500 West 4th Street, Ste. 300",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "72201",
+    "how": "street address printed on the page",
+    "url": "https://aeacu.org/",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1500 West 4th Street, Ste. 300, Little Rock, AR, 72201",
+     "type": "Exact",
+     "matched": "1500 W 4TH ST, LITTLE ROCK, AR, 72201",
+     "lat": 34.747556,
+     "lon": -92.28784,
+     "tiger_line_id": "83563947",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004400",
+     "block": "2027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    }
+   },
+   "address": {
+    "street": "1500 West 4th Street, Ste. 300",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "72201",
+    "from": "own website",
+    "line": "1500 West 4th Street, Ste. 300, Little Rock, AR 72201"
+   },
+   "point": {
+    "lat": 34.747556,
+    "lon": -92.28784,
+    "match": "Exact"
+   }
+  },
   "ar-philander-smith": {
    "site": {
     "street": "900 W. Daisy L Gatson Bates Dr.",
@@ -3878,15 +3921,6 @@
    }
   },
   "ca-bay-area-black-nurses-association": {
-   "site": {
-    "street": "4900 Shattuck Ave. #22537",
-    "city": "Oakland",
-    "state": "CA",
-    "zip": "94609",
-    "how": "street address printed on the page",
-    "url": "https://bayareablacknursesassociation.org/",
-    "read": "2026-12-07"
-   },
    "irs_bmf": {
     "EIN": "942257479",
     "NAME": "BAY AREA BLACK NURSES ASSOCIATION",
@@ -3916,15 +3950,6 @@
     "SORT_NAME": "BAY AREA BLACK NURSES ASSOCIATION",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ca.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "4900 Shattuck Ave. #22537, Oakland, CA, 94609",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "ca-black-cultural-zone": {
@@ -4111,36 +4136,6 @@
     "lat": 38.567382,
     "lon": -121.486679,
     "match": "Exact"
-   }
-  },
-  "ca-capitol-city-black-nurses-association": {
-   "site": {
-    "street": "1618 Alhambra Blvd, # 160494",
-    "city": "Sacramento",
-    "state": "CA",
-    "zip": "95816",
-    "how": "street address printed on the page",
-    "url": "https://ccbna.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1618 Alhambra Blvd, # 160494, Sacramento, CA, 95816",
-     "type": "Exact",
-     "matched": "1618 ALHAMBRA BLVD, SACRAMENTO, CA, 95816",
-     "lat": 38.565921,
-     "lon": -121.46826,
-     "tiger_line_id": "133325193",
-     "side": "R",
-     "state_fips": "06",
-     "county_fips": "067",
-     "tract": "001300",
-     "block": "1033",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "ca-central-valley-black-nurses-association": {
@@ -7259,7 +7254,7 @@
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "3566   Reading Road, Cincinnati, OH, 45229",
+     "input": "3566 Reading Road, Cincinnati, OH, 45229",
      "type": "Exact",
      "matched": "3566 READING RD, CINCINNATI, OH, 45229",
      "lat": 39.146806,
@@ -8015,7 +8010,7 @@
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "2533  Kemper Ln., Cincinnati, OH, 45206",
+     "input": "2533 Kemper Ln., Cincinnati, OH, 45206",
      "type": "Exact",
      "matched": "2533 KEMPER LN, CINCINNATI, OH, 45206",
      "lat": 39.126306,
@@ -10834,25 +10829,6 @@
     "NTEE_CD": "V31",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ct.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "1449 WHALLEY AVE UNIT 3647, New Haven, CT, 06525",
-     "type": "Exact",
-     "matched": "1449 WHALLEY AVE, NEW HAVEN, CT, 06525",
-     "lat": 41.336482,
-     "lon": -72.976539,
-     "tiger_line_id": "618696283",
-     "side": "R",
-     "state_fips": "09",
-     "county_fips": "009",
-     "tract": "141200",
-     "block": "2004",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "ct-discovering-amistad": {
@@ -12400,15 +12376,6 @@
    }
   },
   "dc-nbmbaa-washington-dc-chapter": {
-   "site": {
-    "street": "2 Massachusetts Avenue NE, Unit 75737",
-    "city": "Washington",
-    "state": "DC",
-    "zip": "20013",
-    "how": "street address printed on the page",
-    "url": "https://www.dcblackmbaa.org/",
-    "read": "2026-12-07"
-   },
    "irs_bmf": {
     "EIN": "521774263",
     "NAME": "NATIONAL BLACK MBA ASSOCIATION - INC - WASHINGTON D C CHAPTER",
@@ -12438,42 +12405,6 @@
     "NTEE_CD": "S03",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_dc.csv"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "2 Massachusetts Avenue NE, Unit 75737, Washington, DC, 20013",
-     "type": "Non_Exact",
-     "matched": "2 MASSACHUSETTS AVE NW, WASHINGTON, DC, 20001",
-     "lat": 38.897511,
-     "lon": -77.009328,
-     "tiger_line_id": "657461701",
-     "side": "L",
-     "state_fips": "11",
-     "county_fips": "001",
-     "tract": "005900",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    },
-    "bmf": {
-     "status": "Match",
-     "input": "2 MASSACHUSETTS AVE NE UNIT 75737, Washington, DC, 20013",
-     "type": "Non_Exact",
-     "matched": "2 MASSACHUSETTS AVE NW, WASHINGTON, DC, 20001",
-     "lat": 38.897511,
-     "lon": -77.009328,
-     "tiger_line_id": "657461701",
-     "side": "L",
-     "state_fips": "11",
-     "county_fips": "001",
-     "tract": "005900",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "dc-neighborhood-legal-services-program": {
@@ -12822,49 +12753,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-07"
     }
-   }
-  },
-  "dc-udc-david-a-clarke-school-of-law": {
-   "site": {
-    "street": "4340 Connecticut Ave NW",
-    "city": "Washington",
-    "state": "DC",
-    "zip": "20008",
-    "how": "street address printed on the page",
-    "url": "https://www.law.udc.edu/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "4340 Connecticut Ave NW, Washington, DC, 20008",
-     "type": "Exact",
-     "matched": "4340 CONNECTICUT AVE NW, WASHINGTON, DC, 20008",
-     "lat": 38.945981,
-     "lon": -77.064646,
-     "tiger_line_id": "76220492",
-     "side": "L",
-     "state_fips": "11",
-     "county_fips": "001",
-     "tract": "001200",
-     "block": "4000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
-   },
-   "address": {
-    "street": "4340 Connecticut Ave NW",
-    "city": "Washington",
-    "state": "DC",
-    "zip": "20008",
-    "from": "own website",
-    "line": "4340 Connecticut Ave NW, Washington, DC 20008"
-   },
-   "point": {
-    "lat": 38.945981,
-    "lon": -77.064646,
-    "match": "Exact"
    }
   },
   "dc-university-of-the-district-of-columbia": {
@@ -17559,7 +17447,7 @@
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "230 Peachtree Street,\nSuite 2700, Atlanta, GA, 30303",
+     "input": "230 Peachtree Street, Suite 2700, Atlanta, GA, 30303",
      "type": "Exact",
      "matched": "230 PEACHTREE ST, ATLANTA, GA, 30303",
      "lat": 33.76001,
@@ -19615,15 +19503,6 @@
    }
   },
   "hi-honolulu-community-action-program": {
-   "site": {
-    "street": "1132 Bishop St. Suite 100",
-    "city": "Honolulu",
-    "state": "HI",
-    "zip": "96813",
-    "how": "street address printed on the page",
-    "url": "https://www.hcapweb.org/",
-    "read": "2026-12-07"
-   },
    "irs_bmf": {
     "EIN": "990140622",
     "NAME": "HONOLULU COMMUNITY ACTION PROGRAM",
@@ -19655,23 +19534,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_hi.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1132 Bishop St. Suite 100, Honolulu, HI, 96813",
-     "type": "Exact",
-     "matched": "1132 BISHOP ST, HONOLULU, HI, 96813",
-     "lat": 21.309699,
-     "lon": -157.859945,
-     "tiger_line_id": "639062117",
-     "side": "L",
-     "state_fips": "15",
-     "county_fips": "003",
-     "tract": "004000",
-     "block": "1010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    },
     "bmf": {
      "status": "Match",
      "input": "1132 BISHOP ST STE 100, Honolulu, HI, 96813",
@@ -19691,12 +19553,12 @@
     }
    },
    "address": {
-    "street": "1132 Bishop St. Suite 100",
+    "street": "1132 BISHOP ST STE 100",
     "city": "Honolulu",
     "state": "HI",
     "zip": "96813",
-    "from": "own website",
-    "line": "1132 Bishop St. Suite 100, Honolulu, HI 96813"
+    "from": "IRS record",
+    "line": "1132 BISHOP ST STE 100, Honolulu, HI 96813"
    },
    "point": {
     "lat": 21.309699,
@@ -20931,6 +20793,62 @@
    }
   },
   "il-black-united-fund-of-illinois": {
+   "site": {
+    "street": "1809 E 71st",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60649",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http:https://i.vimeocdn.com/video/2209686410-8fa99612c8348f1d9a90a00a0eb2630237a781b6a427ff070045dfe02b84e001-d_295x166?region=us"
+     ],
+     "@id": "http://d7befb54.e9e5.4bc7.a119.ce4038139900.com",
+     "url": "bufi.org",
+     "name": "Black United Fund of Illinois",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1809 E 71st",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60649",
+      "addressCountry": "United States"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "41.76591579999999",
+      "longitude": "-87.5809086"
+     },
+     "telephone": "+1 773 324 0494",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "09:00",
+       "closes": "17:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+       ],
+       "opens": "00:00",
+       "closes": "00:00"
+      }
+     ]
+    },
+    "url": "https://www.bufi.org/",
+    "read": "2026-12-07"
+   },
    "irs_bmf": {
     "EIN": "363397908",
     "NAME": "BLACK UNITED FUND OF ILLINOIS INC",
@@ -20962,6 +20880,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_il.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1809 E 71st, Chicago, IL, 60649",
+     "type": "Non_Exact",
+     "matched": "1809 E 71ST ST, CHICAGO, IL, 60649",
+     "lat": 41.765971,
+     "lon": -87.580929,
+     "tiger_line_id": "641753704",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "430500",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    },
     "bmf": {
      "status": "Match",
      "input": "1809 E 71ST ST STE 200, Chicago, IL, 60649",
@@ -20981,17 +20916,17 @@
     }
    },
    "address": {
-    "street": "1809 E 71ST ST STE 200",
+    "street": "1809 E 71st",
     "city": "Chicago",
     "state": "IL",
     "zip": "60649",
-    "from": "IRS record",
-    "line": "1809 E 71ST ST STE 200, Chicago, IL 60649"
+    "from": "own website",
+    "line": "1809 E 71st, Chicago, IL 60649"
    },
    "point": {
     "lat": 41.765971,
     "lon": -87.580929,
-    "match": "Exact"
+    "match": "Non_Exact"
    }
   },
   "il-blacks-in-green": {
@@ -27643,25 +27578,6 @@
     "NTEE_CD": "S30",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ma.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "655 CENTRE ST UNIT 300127, Boston, MA, 02130",
-     "type": "Exact",
-     "matched": "655 CENTRE ST, BOSTON, MA, 02130",
-     "lat": 42.313095,
-     "lon": -71.114178,
-     "tiger_line_id": "85699324",
-     "side": "R",
-     "state_fips": "25",
-     "county_fips": "025",
-     "tract": "120103",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "ma-castle-of-our-skins": {
@@ -28312,6 +28228,92 @@
     "match": "Non_Exact"
    }
   },
+  "mansfield-library-rooms": {
+   "site": {
+    "street": "43 West Third Street",
+    "city": "Mansfield",
+    "state": "OH",
+    "zip": "44902",
+    "how": "street address printed on the page",
+    "url": "https://www.mrcpl.org/about/policies/meeting-room-policy/",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "43 West Third Street, Mansfield, OH, 44902",
+     "type": "Exact",
+     "matched": "43 W 3RD ST, MANSFIELD, OH, 44902",
+     "lat": 40.75981,
+     "lon": -82.51704,
+     "tiger_line_id": "207220181",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "139",
+     "tract": "003100",
+     "block": "3076",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    }
+   },
+   "address": {
+    "street": "43 West Third Street",
+    "city": "Mansfield",
+    "state": "OH",
+    "zip": "44902",
+    "from": "own website",
+    "line": "43 West Third Street, Mansfield, OH 44902"
+   },
+   "point": {
+    "lat": 40.75981,
+    "lon": -82.51704,
+    "match": "Exact"
+   }
+  },
+  "mansfield-north-end-friendly-house": {
+   "site": {
+    "street": "43 West Third Street",
+    "city": "Mansfield",
+    "state": "OH",
+    "zip": "44902",
+    "how": "street address printed on the page",
+    "url": "https://www.mrcpl.org/?p=4156",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "43 West Third Street, Mansfield, OH, 44902",
+     "type": "Exact",
+     "matched": "43 W 3RD ST, MANSFIELD, OH, 44902",
+     "lat": 40.75981,
+     "lon": -82.51704,
+     "tiger_line_id": "207220181",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "139",
+     "tract": "003100",
+     "block": "3076",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    }
+   },
+   "address": {
+    "street": "43 West Third Street",
+    "city": "Mansfield",
+    "state": "OH",
+    "zip": "44902",
+    "from": "own website",
+    "line": "43 West Third Street, Mansfield, OH 44902"
+   },
+   "point": {
+    "lat": 40.75981,
+    "lon": -82.51704,
+    "match": "Exact"
+   }
+  },
   "mansfield-north-end-grace-episcopal-pantry": {
    "site": {
     "street": "2230 Euclid Avenue",
@@ -28839,6 +28841,15 @@
    }
   },
   "md-baltimore-healthy-start": {
+   "site": {
+    "street": "610 N. Chester Street",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21205",
+    "how": "street address printed on the page",
+    "url": "https://www.baltimorehealthystart.org/",
+    "read": "2026-12-07"
+   },
    "irs_bmf": {
     "EIN": "521694523",
     "NAME": "BALTIMORE HEALTHY START INC",
@@ -28870,6 +28881,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 N. Chester Street, Baltimore, MD, 21205",
+     "type": "Exact",
+     "matched": "610 N CHESTER ST, BALTIMORE, MD, 21205",
+     "lat": 39.297681,
+     "lon": -76.587867,
+     "tiger_line_id": "206423921",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "510",
+     "tract": "060400",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    },
     "bmf": {
      "status": "Match",
      "input": "610 N CHESTER ST, Baltimore, MD, 21205",
@@ -28889,12 +28917,12 @@
     }
    },
    "address": {
-    "street": "610 N CHESTER ST",
+    "street": "610 N. Chester Street",
     "city": "Baltimore",
     "state": "MD",
     "zip": "21205",
-    "from": "IRS record",
-    "line": "610 N CHESTER ST, Baltimore, MD 21205"
+    "from": "own website",
+    "line": "610 N. Chester Street, Baltimore, MD 21205"
    },
    "point": {
     "lat": 39.297681,
@@ -30257,25 +30285,6 @@
     "NTEE_CD": "A20",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_me.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "151 FOREST AVE UNIT 8771, Portland, ME, 04101",
-     "type": "Exact",
-     "matched": "151 FOREST AVE, PORTLAND, ME, 04101",
-     "lat": 43.657193,
-     "lon": -70.265483,
-     "tiger_line_id": "635831616",
-     "side": "R",
-     "state_fips": "23",
-     "county_fips": "005",
-     "tract": "000600",
-     "block": "2019",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "me-community-organizing-alliance": {
@@ -31566,36 +31575,6 @@
     "match": "Exact"
    }
   },
-  "mi-links-oakland-county-chapter": {
-   "site": {
-    "street": "43313 Woodward Avenue #1058",
-    "city": "Bloomfield Hills",
-    "state": "MI",
-    "zip": "48302",
-    "how": "street address printed on the page",
-    "url": "https://oaklandcountylinks.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "43313 Woodward Avenue #1058, Bloomfield Hills, MI, 48302",
-     "type": "Exact",
-     "matched": "43313 WOODWARD AVE, BLOOMFIELD HILLS, MI, 48302",
-     "lat": 42.606444,
-     "lon": -83.267181,
-     "tiger_line_id": "653391182",
-     "side": "R",
-     "state_fips": "26",
-     "county_fips": "125",
-     "tract": "150100",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
-   }
-  },
   "mi-metro-detroit-association-of-black-psychologists": {
    "site": {
     "street": "4001 W McNichols Rd",
@@ -31680,36 +31659,6 @@
     "lat": 42.936007,
     "lon": -85.658524,
     "match": "Exact"
-   }
-  },
-  "mi-ncnw-detroit-section": {
-   "site": {
-    "street": "23125 Greater Mack Ave #805970",
-    "city": "Saint Clair Shores",
-    "state": "MI",
-    "zip": "48080",
-    "how": "street address printed on the page",
-    "url": "https://www.ncnwdetroit.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "23125 Greater Mack Ave #805970, Saint Clair Shores, MI, 48080",
-     "type": "Exact",
-     "matched": "23125 GREATER MACK AVE, SAINT CLAIR SHORES, MI, 48080",
-     "lat": 42.464431,
-     "lon": -82.898662,
-     "tiger_line_id": "648186568",
-     "side": "L",
-     "state_fips": "26",
-     "county_fips": "099",
-     "tract": "251900",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "mi-our-kitchen-table": {
@@ -34973,36 +34922,6 @@
     "match": "Exact"
    }
   },
-  "ms-mississippi-civil-rights-museum": {
-   "site": {
-    "street": "222 North St #2205",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39201",
-    "how": "street address printed on the page",
-    "url": "https://mcrm.mdah.ms.gov/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "222 North St #2205, Jackson, MS, 39201",
-     "type": "Exact",
-     "matched": "222 NORTH ST, JACKSON, MS, 39201",
-     "lat": 32.301317,
-     "lon": -90.178941,
-     "tiger_line_id": "65372636",
-     "side": "R",
-     "state_fips": "28",
-     "county_fips": "049",
-     "tract": "002700",
-     "block": "2042",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
-   }
-  },
   "ms-mississippi-sickle-cell-foundation": {
    "site": {
     "street": "350 West Woodrow Wilson Avenue",
@@ -36054,25 +35973,6 @@
     "NTEE_CD": "L20",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "825 MERRIMON AVE STE C PMB 141, Asheville, NC, 28804",
-     "type": "Non_Exact",
-     "matched": "825 MERRIMON AVE, ASHEVILLE, NC, 28804",
-     "lat": 35.626781,
-     "lon": -82.553218,
-     "tiger_line_id": "36844817",
-     "side": "R",
-     "state_fips": "37",
-     "county_fips": "021",
-     "tract": "000500",
-     "block": "3008",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "nc-big-equity-fund": {
@@ -36223,25 +36123,6 @@
     "NTEE_CD": "F80",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "3919 BERYL RD UNIT 33603, Raleigh, NC, 27636",
-     "type": "Non_Exact",
-     "matched": "3919 BERYL RD, RALEIGH, NC, 27607",
-     "lat": 35.794395,
-     "lon": -78.69293,
-     "tiger_line_id": "72638453",
-     "side": "L",
-     "state_fips": "37",
-     "county_fips": "183",
-     "tract": "051101",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "nc-delta-arts-center": {
@@ -40286,6 +40167,72 @@
     "match": "Exact"
    }
   },
+  "nv-las-vegas-alumni-kappa-alpha-psi": {
+   "site": {
+    "street": "5892 Losee Road suite 132 330",
+    "city": "North Las Vegas",
+    "state": "NV",
+    "zip": "89081",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http:https://i.vimeocdn.com/video/1756163738-73f841a98680da32be5841754277f771bf1db1039ae6c2b5096583d5298c90c0-d_1920x1080?r=pad"
+     ],
+     "@id": "http://81bb5f6e.a02f.42b6.bc39.39eed5cc9364.com",
+     "url": "lasvegasnupes.com",
+     "name": "Las Vegas (NV) Alumni Chapter, Kappa Alpha Psi Fraternity, Inc.",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5892 Losee Road suite 132 330",
+      "addressLocality": "North Las Vegas",
+      "addressRegion": "NV",
+      "postalCode": "89081",
+      "addressCountry": ""
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "36.2669322",
+      "longitude": "-115.1169598"
+     }
+    },
+    "url": "https://lasvegasnupes.com/",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5892 Losee Road suite 132 330, North Las Vegas, NV, 89081",
+     "type": "Non_Exact",
+     "matched": "5892 LOSEE RD, NORTH LAS VEGAS, NV, 89081",
+     "lat": 36.267159,
+     "lon": -115.116854,
+     "tiger_line_id": "658461708",
+     "side": "R",
+     "state_fips": "32",
+     "county_fips": "003",
+     "tract": "003627",
+     "block": "2015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-07"
+    }
+   },
+   "address": {
+    "street": "5892 Losee Road suite 132 330",
+    "city": "North Las Vegas",
+    "state": "NV",
+    "zip": "89081",
+    "from": "own website",
+    "line": "5892 Losee Road suite 132 330, North Las Vegas, NV 89081"
+   },
+   "point": {
+    "lat": 36.267159,
+    "lon": -115.116854,
+    "match": "Non_Exact"
+   }
+  },
   "nv-naacp-las-vegas-branch": {
    "site": {
     "street": "1951 Stella Lake St., Suite 5",
@@ -41926,7 +41873,7 @@
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "112-42 Springfield Blvd\nQueens Village, , NY, ",
+     "input": "112-42 Springfield Blvd Queens Village, , NY, ",
      "type": "Non_Exact",
      "matched": "112-42 SPRINGFIELD BLVD, QUEENS VILLAGE, NY, 11429",
      "lat": 40.704544,
@@ -42819,25 +42766,6 @@
     "NTEE_CD": "S41",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "1700 W MARKET ST PMB 188, Akron, OH, 44313",
-     "type": "Non_Exact",
-     "matched": "1700 W MARKET ST, AKRON, OH, 44313",
-     "lat": 41.11007,
-     "lon": -81.570456,
-     "tiger_line_id": "640697355",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "153",
-     "tract": "506100",
-     "block": "4005",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "oh-akron-clean-slate-summit-legal-defenders": {
@@ -43196,25 +43124,6 @@
     "NTEE_CD": "S41",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
-   },
-   "geocode": {
-    "bmf": {
-     "status": "Match",
-     "input": "1700 W MARKET ST PMB 188, Akron, OH, 44313",
-     "type": "Non_Exact",
-     "matched": "1700 W MARKET ST, AKRON, OH, 44313",
-     "lat": 41.11007,
-     "lon": -81.570456,
-     "tiger_line_id": "640697355",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "153",
-     "tract": "506100",
-     "block": "4005",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "oh-black-philanthropy-fund-cle": {
@@ -52069,49 +51978,6 @@
     "match": "Exact"
    }
   },
-  "oh-thriving-communities": {
-   "site": {
-    "street": "3850 Chagrin River Road",
-    "city": "Moreland Hills",
-    "state": "OH",
-    "zip": "44022",
-    "how": "street address printed on the page",
-    "url": "https://wrlandconservancy.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "3850 Chagrin River Road, Moreland Hills, OH, 44022",
-     "type": "Exact",
-     "matched": "3850 CHAGRIN RIVER RD, MORELAND HILLS, OH, 44022",
-     "lat": 41.453402,
-     "lon": -81.409185,
-     "tiger_line_id": "650916043",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "196300",
-     "block": "2007",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
-   },
-   "address": {
-    "street": "3850 Chagrin River Road",
-    "city": "Moreland Hills",
-    "state": "OH",
-    "zip": "44022",
-    "from": "own website",
-    "line": "3850 Chagrin River Road, Moreland Hills, OH 44022"
-   },
-   "point": {
-    "lat": 41.453402,
-    "lon": -81.409185,
-    "match": "Exact"
-   }
-  },
   "oh-toledo-library-kent-branch": {
    "site": {
     "street": "325 Michigan Street",
@@ -59153,7 +59019,7 @@
    "geocode": {
     "site": {
      "status": "No_Match",
-     "input": "705 East 41st Street, Suite 200, Sioux Falls, SD  57105, , SD, ",
+     "input": "705 East 41st Street, Suite 200, Sioux Falls, SD 57105, , SD, ",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-07"
@@ -64203,46 +64069,6 @@
     "NTEE_CD": "S034",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
-   }
-  },
-  "tx-ncbw-dallas": {
-   "site": {
-    "street": "2420 Innovation Drive #612835",
-    "city": "DFW Airport",
-    "state": "TX",
-    "zip": "75261",
-    "how": "street address printed on the page",
-    "url": "https://www.ncbwdallas.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "2420 Innovation Drive #612835, DFW Airport, TX, 75261",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
-   }
-  },
-  "tx-ncbw-fort-worth": {
-   "site": {
-    "street": "7101 Bryant Irvin Road #34304",
-    "city": "Fort Worth",
-    "state": "TX",
-    "zip": "76162",
-    "how": "street address printed on the page",
-    "url": "https://www.ncbwfortworth.org/",
-    "read": "2026-12-07"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "7101 Bryant Irvin Road #34304, Fort Worth, TX, 76162",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-07"
-    }
    }
   },
   "tx-north-texas-association-of-realtist": {
