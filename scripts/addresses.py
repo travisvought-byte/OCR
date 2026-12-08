@@ -75,7 +75,7 @@ def candidates():
         if 'id' not in r or r.get('from'):
             continue
         keys = [k for k in B.cities_for(dict(r, area='OH')) if k not in ('statewide', 'elsewhere')]
-        pts = [c for c in B.CITIES if c[0] in keys]
+        pts = [c for c in B.CITIES if c[0] in keys and c[2] is not None]  # a city page with no point (Elyria) places nothing
         if len(pts) == 1:
             city = r['place'].split(',')[0].replace('Downtown ', '').strip()
             out[r['id']] = dict(r=r, st='OH', cities={norm_city(city), norm_city(pts[0][1])}, point=(pts[0][2], pts[0][3]))

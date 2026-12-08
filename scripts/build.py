@@ -67,6 +67,10 @@ CITIES = [
     ('canton', 'Canton', 40.7989, -81.3784),
     ('springfield', 'Springfield', 39.9242, -83.8088),
     ('lorain', 'Lorain', 41.4529, -82.1824),
+    # December 8, 2026: Elyria's 11 listings meet the smallest city page (Carthagena and Longtown, 11 each), so it gets
+    # its own page. The Lorain page keeps Elyria's groups too (CITY_ALIASES), as the Lorain County page. No GeoNames
+    # point for Elyria is in the repo yet, so it has no dot on the Ohio map and its listings keep the pins they have.
+    ('elyria', 'Elyria', None, None),
     ('lima', 'Lima', 40.7426, -84.1052),
     ('mansfield', 'Mansfield', 40.7584, -82.5154),
     ('warren', 'Warren', 41.2376, -80.8184),
@@ -411,7 +415,7 @@ def section_grid(group, up=''):
 
 
 def ohio_map(up='', link=True, cls='ohmap'):
-    pts = [(key, name, *albers_usa(lon, lat)) for key, name, lat, lon in CITIES]
+    pts = [(key, name, *albers_usa(lon, lat)) for key, name, lat, lon in CITIES if lat is not None]
     counts = {key: 0 for key, *_ in CITIES}
     for r in RES['OH']:
         for c in cities_for(dict(r, area='OH')):
@@ -1119,6 +1123,34 @@ def local_rows(c):
     return [r for r in city_rows(c['city']) if c['slug'] in r.get('communities', []) or hit(r)]
 
 
+def miles_apart(a, b):
+    """Great-circle miles between two (lat, lon) points."""
+    la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 3958.8 * 2 * math.asin(math.sqrt(h))
+
+
+def nearby_cities(key, most=4, within=40):
+    """Other city pages close to this one: first a page that holds this city's listings, or whose listings this page
+    holds, through CITY_ALIASES (Lorain and Elyria); then the nearest by city point, within 40 miles."""
+    name = CITY_NAME[key].lower()
+    out = [k for k, n, *_ in CITIES if k != key and (n.lower() in CITY_ALIASES.get(key, []) or name in CITY_ALIASES.get(k, []))]
+    here = next(c for c in CITIES if c[0] == key)
+    if here[2] is not None:
+        dist = sorted((miles_apart(here[2:], c[2:]), c[0]) for c in CITIES if c[0] != key and c[2] is not None and c[0] not in out)
+        out += [k for d, k in dist if d <= within]
+    return out[:most]
+
+
+def nearby_block(key, up):
+    near = nearby_cities(key)
+    if not near:
+        return ''
+    links = ''.join(f'<li><a href="{up}city/{k}.html">{E(CITY_NAME[k])} <span class="count">({len(city_rows(k))})</span></a></li>' for k in near)
+    return (f'<section class="block" aria-labelledby="nearby-h"><h2 id="nearby-h">{icon("city", up, "ico hico")}Nearby city pages</h2>'
+            f'<p>Other Afromaps city pages close to {E(CITY_NAME[key])}, with how many listings each has.</p><ul class="chips">{links}</ul></section>')
+
+
 def build_communities():
     up = '../'
     for key, name, *_ in CITIES:
@@ -1136,7 +1168,7 @@ def build_communities():
                 + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
-                + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + tax_block(key, name, up) + civic)
+                + nearby_block(key, up) + missing_block(rows, name, up, name) + grant_block(up, name) + learn_panel(up, name) + tax_block(key, name, up) + civic)
         page(f'city/{key}.html', f'{name}, Ohio: community groups, help and mutual aid | Afromaps',
              f'Community groups, help and mutual aid in {name}, Ohio: {len(rows)} checked listings, neighborhood pages, and what is still missing.', body)
     for c in COMMUNITIES:
@@ -1597,8 +1629,13 @@ def near_points():
     rows = []
     for r in RES['OH']:
         r = dict(r, area='OH')
-        found = [c for c in (next((c for c in CITIES if c[0] == key), None) for key in cities_for(r)) if c]
+        keys = cities_for(r)
+        # Only cities with a point place a listing (Elyria has none yet; its groups sit where Lorain's page puts them).
+        found = [c for c in (next((c for c in CITIES if c[0] == key), None) for key in keys) if c and c[2] is not None]
         for lat, lon, key, addr in placed(r, [(c[2], c[3], c[0]) for c in found]):
+            # A pin at a street address opens the page of the city in that address, when the listing is on that page.
+            town = RECORDS.get(r['id'], {}).get('address', {}).get('city', '').lower() if addr else ''
+            key = next((k for k in keys if CITY_NAME.get(k, '').lower() == town), key)
             rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH', addr])
     for code in STATE_CODES:
         for r in RES[code]:
