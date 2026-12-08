@@ -239,12 +239,15 @@ def is_business(r):
 
 def card(r, up='', level=3):
     h = f'h{level}'
+    irs = irs_of(r)
+    # The EIN is searchable with or without its dash.
+    ein_text = [irs['EIN'], f'{irs["EIN"][:2]}-{irs["EIN"][2:]}'] if irs else []
     if is_business(r):
         kind = r['what'].split('. Listed')[0]
-        text = ' '.join([r['name'], r['place'], r['what']]).lower()
+        text = ' '.join([r['name'], r['place'], r['what']] + ein_text).lower()
         return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
                 f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
-                f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p></article>')
+                f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p>' + (irs_line(r, irs) if irs else '') + '</article>')
     area = area_name(r['area'])
     tcls = {'OH': 'oh', 'US': 'us'}.get(r['area'], 'st')
     tags = (f'<span class="tag {tcls}">{E(area)}</span>'
@@ -255,16 +258,18 @@ def card(r, up='', level=3):
     if r.get('phone'):
         actions.append(f'<a class="btn" href="tel:{tel(r["phone"])}">{icon("phone", up)}Call {E(r["phone"])}</a>')
     actions.append(f'<a class="btn line" href="{E(r["url"])}" rel="noopener">{icon("arrow", up)}Website<span class="sr"> for {E(r["name"])}</span></a>')
-    text = ' '.join([r['name'], r['place'], r['what'], r['who'], area]).lower()
+    text = ' '.join([r['name'], r['place'], r['what'], r['who'], area] + ein_text).lower()
+    mailing = irs_mailing(r, irs)
     return (f'<article class="card g-{NEED[r["need"]]["group"]}" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
             f'<{h}>{E(r["name"])}</{h}><p class="tags">{tags}</p>'
             f'<p>{E(r["what"])}</p>'
-            f'<dl>{f"<dt>Address</dt><dd>{E(address_of(r))}</dd>" if address_of(r) else ""}<dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
+            f'<dl>{f"<dt>Address</dt><dd>{E(address_of(r))}</dd>" if address_of(r) else ""}'
+            f'{f"<dt>Mailing address</dt><dd>{E(mailing)} (IRS record)</dd>" if mailing else ""}<dt>Who it serves</dt><dd>{E(r["who"])}</dd><dt>How to start</dt><dd>{E(r["start"])}</dd></dl>'
             f'<div class="actions">{"".join(actions)}</div>'
             + (f'<p class="checked">Checked {E(r["checked"])} by <a href="{E(r.get("from_url") or GUIDES[r["from"]][1])}">{E(GUIDES[r["from"]][0])}</a> · <a href="{E(r["source"])}" rel="noopener">source</a></p>'
                if r.get('from') else
                f'<p class="checked">Checked {E(r["checked"])} · <a href="{E(r["source"])}" rel="noopener">source</a></p>')
-            + '</article>')
+            + (irs_line(r, irs) if irs else '') + '</article>')
 
 
 def finder(label_id):
@@ -437,13 +442,27 @@ def ohio_map(up='', link=True, cls='ohmap'):
         g = (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.6"/>'
              f'<text x="{x + label_dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{E(name)}</text>')
         if link:
-            dots.append(f'<a href="{up}city/{key}.html" aria-label="{E(name)}: {counts[key]} listings">{g}</a>')
+            dots.append(f'<a href="{up}city/{key}.html" aria-label="{E(listing_count(name, counts[key]))}">{g}</a>')
         else:
             dots.append(f'<g>{g}</g>')
-    title = 'Map of Ohio with the cities this guide covers: ' + ', '.join(f'{n}' for _, n, *_ in pts)
-    return (f'<svg class="{cls}" viewBox="{vb}" role="img" aria-labelledby="ohmap-t">'
-            f'<title id="ohmap-t">{E(title)}</title>'
-            f'<path class="state" d="{OHIO_MAP["d"]}"/>' + ''.join(dots) + '</svg>')
+    shape = f'<path class="state" d="{OHIO_MAP["d"]}"/>' + ''.join(dots) + '</svg>'
+    if not link:
+        title = 'Map of Ohio with the cities this guide covers: ' + ', '.join(f'{n}' for _, n, *_ in pts)
+        return (f'<svg class="{cls}" viewBox="{vb}" role="img" aria-labelledby="ohmap-t">'
+                f'<title id="ohmap-t">{E(title)}</title>' + shape)
+    # With links the map is a group of links, not a picture (role="img" hides its children, so axe flags links inside
+    # it as nested interactive controls). Each dot is one link named for its place; a skip link jumps past the map, and
+    # the same places follow as a plain list, the map's text version.
+    items = ''.join(f'<li><a href="{up}city/{key}.html">{E(name)}</a> <span class="count">({counts[key]}<span class="sr"> listing{"" if counts[key] == 1 else "s"}</span>)</span></li>'
+                    for key, name, *_ in pts)
+    return (f'<a class="usm-skip" href="#ohmap-list">Skip the map</a>'
+            f'<svg class="{cls}" viewBox="{vb}" role="group" aria-labelledby="ohmap-t">'
+            f'<title id="ohmap-t">Map of Ohio: {len(pts)} places with a community page. Each dot opens its page.</title>' + shape
+            + f'<details class="ohmap-list" id="ohmap-list"><summary>The places on this map, as a list</summary><ul>{items}</ul></details>')
+
+
+def listing_count(name, n):
+    return f'{name}: {n} listing{"" if n == 1 else "s"}'
 
 
 # The whole-country map: one hexagon per state, laid out like the country rather than to scale, so small
@@ -808,7 +827,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261208a">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261208b">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261207d" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -1605,12 +1624,75 @@ def build_states():
 PLACES = load('map/places.json')['places']
 # Street addresses and their map points, with every field the sources gave (scripts/addresses.py, run monthly by
 # .github/workflows/addresses.yml). A listing with no record stays at its city's center.
-RECORDS = load('sources/records.json')['records'] if (DATA / 'sources' / 'records.json').exists() else {}
+RECORDS_FILE = load('sources/records.json') if (DATA / 'sources' / 'records.json').exists() else {}
+RECORDS = RECORDS_FILE.get('records', {})
 
 
 def address_of(r):
     rec = RECORDS.get(r.get('id'), {})
     return rec['address']['line'] if 'point' in rec else ''
+
+
+# The IRS Business Master File fields each card shows (owner rule: keep every field a source gives, and show the useful
+# public ones). records.json leaves out what it withholds on purpose (the in-care-of name, and the street of a small
+# group, whose IRS address may be a home), so nothing withheld can reach a card.
+IRS_SKIP_WORDS = {'THE', 'OF', 'AND', 'FOR', 'IN', 'AT', 'A', 'AN', 'INC', 'INCORPORATED', 'CORP', 'CORPORATION', 'CO',
+                  'LLC', 'NFP', 'LTD'}
+PO_BOX = re.compile(r'\b(p\.?\s*o\.?\s*box|post office box|box\s+\d+|pmb\b)', re.I)
+
+
+def name_words(s):
+    s = (s or '').upper().replace('&', ' AND ').replace("'", '').replace('\u2019', '')
+    return [w for w in re.sub(r'[^A-Z0-9]+', ' ', s).split() if w not in IRS_SKIP_WORDS]
+
+
+def irs_of(r):
+    """The listing's own IRS record, as scripts/addresses.py matched it (legal or sort name, city and state). A record filed
+    under a group exemption whose legal name shares no word with the listing is a different group that files under the
+    listing's name (a student honor society chapter at a university, for example), so it is left off the card."""
+    b = RECORDS.get(r.get('id'), {}).get('irs_bmf')
+    if not b or not re.fullmatch(r'\d{9}', b.get('EIN', '')):
+        return None
+    if (b.get('AFFILIATION') == '9' or b.get('GROUP', '0000') != '0000') and not set(name_words(b.get('NAME'))) & set(name_words(r['name'])):
+        return None
+    return b
+
+
+def irs_mailing(r, b):
+    """The IRS mailing address, for a listing whose card has no street address of its own. A small group's street is not
+    in records.json at all, so it never shows."""
+    street = (b or {}).get('STREET', '')
+    if not street or address_of(r) or '_street_left_out' in b:
+        return ''
+    if not (PO_BOX.search(street) or re.match(r'\d+[A-Z]?\s+\S*[A-Z]', street)):
+        return ''
+    z = b.get('ZIP', '')
+    z = z[:5] if z.endswith('-0000') else z
+    return f'{street}, {b.get("CITY", "").title()}, {b.get("STATE", "")} {z}'.strip()
+
+
+def irs_line(r, b):
+    """One small line under the card: EIN, legal name when it differs, 501(c) type, ruling year, deductibility and NTEE
+    code, with the IRS file and the date it was read."""
+    ein = b['EIN']
+    bits = [f'EIN {ein[:2]}-{ein[2:]}']
+    own = {' '.join(name_words(r['name'])), ' '.join(name_words(re.sub(r'\([^)]*\)', '', r['name'])))}
+    if ' '.join(name_words(b.get('NAME'))) not in own:
+        bits.append(f'filed as {b["NAME"]}')
+    sub = b.get('SUBSECTION', '')
+    if sub.isdigit() and 1 <= int(sub) <= 29:
+        bits.append(f'501(c)({int(sub)})')
+    if re.fullmatch(r'(19|20)\d\d(0[1-9]|1[0-2])', b.get('RULING', '')):
+        bits.append(f'tax-exempt since {b["RULING"][:4]}')
+    ded = {'1': 'gifts are tax-deductible', '2': 'gifts are not tax-deductible'}.get(b.get('DEDUCTIBILITY'))
+    if ded:
+        bits.append(ded)
+    if b.get('NTEE_CD'):
+        bits.append(f'NTEE code {b["NTEE_CD"]}')
+    src = RECORDS_FILE.get('sources', {}).get('irs_bmf', '')
+    read = RECORDS_FILE.get('read', '')
+    return (f'<p class="checked irs">IRS record: {E(" · ".join(bits))} · '
+            f'<a href="{E(src)}" rel="noopener">IRS exempt organizations file</a>{", read " + E(read) if read else ""}</p>')
 
 
 def placed(r, pts):
