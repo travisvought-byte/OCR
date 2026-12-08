@@ -804,7 +804,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261207d">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261208a">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261207d" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -1628,7 +1628,8 @@ def near_block(data, h=2):
             '<p class="ctl grow"><label for="n-q">Search</label><input id="n-q" type="search" placeholder="Try: land trust, legal aid, NAACP"></p></div>'
             '<p class="note noread" id="n-status" role="status">Loading the map…</p>'
             # on the home page the Listen button reads the page, not the 25 closest listings
-            f'<div class="near-body{" noread" if h > 2 else ""}"><div id="map" role="region" aria-label="Map of listings"></div>'
+            f'<a class="near-skip" href="#n-h">Skip the map to the list of closest listings</a>'
+            f'<div class="near-body{" noread" if h > 2 else ""}"><div id="map" role="region" aria-label="Map of listings. The same places are listed as text beside the map."></div>'
             f'<div class="near-list"><h{h} id="n-h">Closest listings</h{h}><ol id="n-list" class="near-items"></ol>'
             '<p id="n-wide" class="note" hidden></p></div></div>'
             '<noscript><p>The map needs JavaScript. Every listing is also on the <a href="states.html">state pages</a> and <a href="ohio.html">Ohio by city</a>.</p></noscript>'
