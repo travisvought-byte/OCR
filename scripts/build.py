@@ -11,6 +11,7 @@ import hashlib
 import json
 import math
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1847,6 +1848,9 @@ def main():
     build_near()
     build_sitemap()
     remove_stale()
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import app_feed  # the phone app's offline download (app/v1/), always in step with the pages
+    app_feed.write(sys.modules[__name__])
     print(f'Built {len(PAGES) + 1} pages from {count_all()} listings.')
 
 
