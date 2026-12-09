@@ -73,8 +73,29 @@
     var label = k.options[k.selectedIndex].text;
     var body = 'Type: ' + label + '\nName: ' + v('name') + '\nPlace: ' + v('place') + '\nWebsite: ' + v('url') +
       '\nContact: ' + v('contact') + '\n\n' + v('details');
-    location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Afromaps: ' + label + ': ' + v('name')) +
-      '&body=' + encodeURIComponent(body);
+    var byEmail = function () {
+      location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Afromaps: ' + label + ': ' + v('name')) +
+        '&body=' + encodeURIComponent(body);
+    };
+    if (!window.SiteForms) { byEmail(); return; }
+    var say = window.SiteForms.status(f), btn = f.querySelector('[type=submit]');
+    var reach = v('contact');
+    btn.disabled = true;
+    say('Sending...');
+    window.SiteForms.send({
+      type: 'Afromaps: ' + label,
+      fields: [['Type', label], ['Name', v('name')], ['Place', v('place')], ['Website', v('url')],
+        ['How to reach them', reach], ['Details', v('details')]],
+      name: v('name'), place: v('place'), website: v('url'), details: v('details'),
+      email: /@/.test(reach) ? reach : '', phone: /@/.test(reach) ? '' : reach
+    }).then(function () {
+      f.reset();
+      if (h && k.querySelector('option[value="' + h + '"]')) k.value = h;
+      say('Thank you. We got it, and we will follow up using the contact you gave.');
+    }, function () {
+      say('That did not go through, so your email app is opening with everything filled in.');
+      byEmail();
+    }).then(function () { btn.disabled = false; });
   });
 })();
 
