@@ -1386,5 +1386,367 @@
   "url": "https://www.coronaeastelmhurstbranchnaacp2211b.com/",
   "source": "https://www.coronaeastelmhurstbranchnaacp2211b.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ny-medgar-evers-college",
+  "name": "Medgar Evers College (CUNY)",
+  "place": "Brooklyn, New York",
+  "need": "school",
+  "also": [],
+  "what": "A City University of New York college at 1650 Bedford Avenue in Central Brooklyn, named after civil rights leader Medgar Wiley Evers and continuing his mission of education, equality and empowerment. It offers career-focused and online degree programs and student support.",
+  "who": "Students in Central Brooklyn and across New York City",
+  "start": "Read Prospective Students on the site, or call the college.",
+  "phone": "718-270-4900",
+  "url": "https://www.mec.cuny.edu/",
+  "source": "https://www.mec.cuny.edu/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-harlem-childrens-zone",
+  "name": "Harlem Children's Zone",
+  "place": "Harlem, New York",
+  "need": "school",
+  "also": [
+   "aid"
+  ],
+  "what": "A cradle-to-career pathway of services in Harlem, from Harlem Gems preschool to the Promise Academy K-12 charter schools and college support. It reports more than 20,000 children and adults served in fiscal year 2025.",
+  "who": "Harlem children, families and young adults",
+  "start": "Use Enroll or Locations on the site, or call.",
+  "phone": "212-360-3255",
+  "url": "https://hcz.org/",
+  "source": "https://hcz.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-apollo-theater",
+  "name": "Apollo Theater",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "The Harlem theater known as the place 'where stars are born and legends are made', with Amateur Night, tours, education programs and new works such as The Fire This Time Festival for early-career playwrights of African and African American descent.",
+  "who": "Audiences, students and emerging artists",
+  "start": "See tickets and events or book a tour on the site.",
+  "phone": "212-531-5300",
+  "url": "https://www.apollotheater.org/",
+  "source": "https://www.apollotheater.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-billie-holiday-theatre",
+  "name": "The Billie Holiday Theatre",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [],
+  "what": "A Brooklyn theater at 1368 Fulton Street that calls itself a hub for Black arts and culture, with performances, education programs and community events.",
+  "who": "Brooklyn audiences and artists",
+  "start": "See upcoming events on the site.",
+  "phone": "",
+  "url": "https://thebillieholidaytheatre.org/",
+  "source": "https://thebillieholidaytheatre.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-mocada",
+  "name": "MoCADA (Museum of Contemporary African Diasporan Arts)",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Fort Greene museum at 10 Lafayette Avenue that celebrates the cultural breadth of Africa and its diaspora, with the MoCADA Abolition House and Ubuntu Garden and a cafe. Admission is free for children under 6, with reduced prices for EBT card holders, seniors, people with disabilities and students.",
+  "who": "Visitors, families and artists",
+  "start": "Check hours and exhibitions on the site before you go.",
+  "phone": "",
+  "url": "https://mocada.org/",
+  "source": "https://mocada.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-harlem-school-of-the-arts",
+  "name": "Harlem School of the Arts",
+  "place": "Harlem, New York",
+  "need": "school",
+  "also": [
+   "culture"
+  ],
+  "what": "An arts school at 645 Saint Nicholas Avenue with dance (ballet, jazz, tap, hip-hop and contemporary), music lessons, drama and theatre training, and public programs that it says reach about 4,800 community members a year.",
+  "who": "Children, teens and adults who want arts training",
+  "start": "Read Find Your Place at HSA on the site, or call.",
+  "phone": "212-926-4100",
+  "url": "https://hsanyc.org/",
+  "source": "https://hsanyc.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-dance-theatre-of-harlem",
+  "name": "Dance Theatre of Harlem",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A professional ballet company and school based in Harlem, with school classes, summer intensives, a dance camp, drop-in classes including Saturday youth classes, and arts education and community programs.",
+  "who": "Dancers of all ages, students and audiences",
+  "start": "See school registration and drop-in classes on the site.",
+  "phone": "",
+  "url": "https://www.dancetheatreofharlem.org/",
+  "source": "https://www.dancetheatreofharlem.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-ailey",
+  "name": "Alvin Ailey American Dance Theater (Ailey)",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Ailey enriches the field of dance and shares the African American cultural experience through performances, training, classes and community programs, based at the Joan Weill Center for Dance, 405 W 55th Street.",
+  "who": "Audiences and dance students of all ages",
+  "start": "See performances and classes on the site.",
+  "phone": "",
+  "url": "https://ailey.org/",
+  "source": "https://ailey.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-jazzmobile",
+  "name": "Jazzmobile",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Co-founded in 1964 by pianist Dr. Billy Taylor, it brings jazz performances and jazz education programs to New York City neighborhoods and visitors, from offices at 163 West 125th Street.",
+  "who": "New Yorkers, students and visitors who love jazz",
+  "start": "Call the hotline or see the schedule on the site.",
+  "phone": "212-866-4900",
+  "url": "https://www.jazzmobile.org/",
+  "source": "https://www.jazzmobile.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-african-burial-ground",
+  "name": "African Burial Ground National Monument",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A National Park Service monument in Lower Manhattan. The park calls the African Burial Ground the oldest and largest known excavated burial site in North America for both free and enslaved Africans. Visitors can reserve a tour.",
+  "who": "Visitors, students and families",
+  "start": "Reserve a tour through the park's site or call.",
+  "phone": "212-238-4373",
+  "url": "https://www.nps.gov/afbg/index.htm",
+  "source": "https://www.nps.gov/afbg/index.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-mbawny",
+  "name": "Minority Bar Association of Western New York",
+  "place": "Buffalo, New York",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A nonprofit bar association of more than 100 lawyers from diverse backgrounds in Western New York, serving the region since the 1980s, with committees, events and an attorney directory.",
+  "who": "Lawyers and law students in Western New York, and people looking for an attorney",
+  "start": "Use the attorney directory or join through the site.",
+  "phone": "",
+  "url": "https://mbawny.org/",
+  "source": "https://mbawny.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-abyssinian-development-corporation",
+  "name": "Abyssinian Development Corporation",
+  "place": "Harlem, New York",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "Provides tools, resources and services to help Harlem residents and families reach their goals, including a homeownership program and senior and accessible housing at Abby Towers.",
+  "who": "Harlem residents and families, and seniors looking for housing",
+  "start": "Read What We Do on the site, including the homeownership program.",
+  "phone": "",
+  "url": "https://www.adcorp.org/",
+  "source": "https://www.adcorp.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-new-heritage-theatre-group",
+  "name": "New Heritage Theatre Group",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [],
+  "what": "Founded in 1964 by Roger Furman, it describes itself as the oldest Black nonprofit theatre company in New York State, presenting staged readings, performances, documentary shorts and films.",
+  "who": "Audiences, playwrights and actors",
+  "start": "See current shows on the site or email info@newheritagetheatre.org.",
+  "phone": "",
+  "url": "https://newheritagetheatre.org/",
+  "source": "https://newheritagetheatre.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-louis-armstrong-house-museum",
+  "name": "Louis Armstrong House Museum",
+  "place": "Queens, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "The historic Corona home of jazz legend Louis Armstrong at 34-56 107th Street, with daily tours, outdoor concerts, a trumpet learning program, artists in residence and archives such as the Lil Hardin Armstrong collection.",
+  "who": "Visitors, students and jazz fans",
+  "start": "Book a tour or check events on the site.",
+  "phone": "718-478-8274",
+  "url": "https://www.louisarmstronghouse.org/",
+  "source": "https://www.louisarmstronghouse.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-harlem-stage",
+  "name": "Harlem Stage",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [],
+  "what": "A performing arts center at 150 Convent Avenue, guided by 'Harlem is our home; the world is our stage', presenting dance, film, music, talks, theater and visual art, including student matinees.",
+  "who": "Harlem audiences, students and artists",
+  "start": "See tickets and events on the site.",
+  "phone": "212-281-9240",
+  "url": "https://www.harlemstage.org/",
+  "source": "https://www.harlemstage.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-classical-theatre-of-harlem",
+  "name": "Classical Theatre of Harlem",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "Harlem's home for the classics since 1999, with free Uptown Shakespeare in the Park in Marcus Garvey Park, new plays, education programs, a literary series and short plays about figures of Harlem's history.",
+  "who": "Harlem audiences and students",
+  "start": "RSVP for free shows on the site.",
+  "phone": "",
+  "url": "https://www.cthnyc.org/",
+  "source": "https://www.cthnyc.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-harlem-week",
+  "name": "HARLEM WEEK",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "business",
+   "gather"
+  ],
+  "what": "A yearly festival, begun more than 50 years ago as Harlem Day, celebrating the culture, creativity and global impact of Harlem, with events that support businesses and exhibitor spots for entrepreneurs and small businesses.",
+  "who": "Harlem residents, visitors and small businesses",
+  "start": "See the event calendar, or apply as an exhibitor on the site.",
+  "phone": "212-862-8477",
+  "url": "https://harlemweek.org/",
+  "source": "https://harlemweek.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-nebhdco",
+  "name": "Northeast Brooklyn Housing Development Corporation",
+  "place": "Brooklyn, New York",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "Since 1985 it has preserved, developed and managed affordable housing and homeownership opportunities in Brooklyn, along with community and economic development and human services, from its office at 132 Ralph Avenue.",
+  "who": "Brooklyn renters and would-be homeowners",
+  "start": "Call the office or read the news on the site.",
+  "phone": "718-453-9490",
+  "url": "https://nebhdco.org/",
+  "source": "https://nebhdco.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-baden-street-settlement",
+  "name": "Baden Street Settlement",
+  "place": "Rochester, New York",
+  "need": "aid",
+  "also": [
+   "health",
+   "school"
+  ],
+  "what": "Serves youth, adults and families in northeast Rochester with behavioral health care, youth programs and community support, and works on health equity in the city's underserved communities.",
+  "who": "Northeast Rochester youth, adults and families",
+  "start": "Call or visit 152 Baden Street, or read Our Services on the site.",
+  "phone": "585-325-4910",
+  "url": "https://badenstreet.org/",
+  "source": "https://badenstreet.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-brotherhood-sister-sol",
+  "name": "The Brotherhood Sister Sol",
+  "place": "Harlem, New York",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "A youth organization at 512 West 143rd Street that educates, organizes and trains young people for social justice, guided by four themes: community, knowledge, positivity and future.",
+  "who": "Harlem youth and their families",
+  "start": "Call or read the programs on the site (in English and Spanish).",
+  "phone": "212-283-7044",
+  "url": "https://brotherhood-sistersol.org/",
+  "source": "https://brotherhood-sistersol.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-harlem-grown",
+  "name": "Harlem Grown",
+  "place": "Harlem, New York",
+  "need": "aid",
+  "also": [
+   "school",
+   "gather"
+  ],
+  "what": "Inspires youth to lead healthy and ambitious lives through mentorship and hands-on education in urban farming, sustainability and nutrition, with Harlem farms, farm stands, cooking lessons and community events such as a Juneteenth celebration.",
+  "who": "Harlem children, families and neighbors",
+  "start": "See farms, farm stands and events on the site, or call.",
+  "phone": "212-870-0113",
+  "url": "https://www.harlemgrown.org/",
+  "source": "https://www.harlemgrown.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-black-veterans-for-social-justice",
+  "name": "Black Veterans for Social Justice",
+  "place": "Brooklyn, New York",
+  "need": "veterans",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Founded in Brooklyn in 1979, it serves all veterans and their families across New York City with housing, employment and mental health services.",
+  "who": "Veterans and their families in New York City",
+  "start": "Read Who We Are and the services on the site.",
+  "phone": "",
+  "url": "https://bvsj.org/",
+  "source": "https://bvsj.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-caribbean-womens-health-association",
+  "name": "Caribbean Women's Health Association",
+  "place": "Brooklyn, New York",
+  "need": "health",
+  "also": [],
+  "what": "Provides culturally appropriate health, HIV/AIDS, immigration and social support services from 2351 Bedford Avenue. Open weekdays 9am to 5pm and the third Saturday of the month.",
+  "who": "Brooklyn women and families, including immigrants",
+  "start": "Call the office or read Services on the site.",
+  "phone": "929-399-8070",
+  "url": "https://www.cwha.org/",
+  "source": "https://www.cwha.org/",
+  "checked": "2026-12-09"
  }
 ]

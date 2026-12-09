@@ -1386,5 +1386,199 @@
   "url": "https://www.blackcommerce.org/",
   "source": "https://www.blackcommerce.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "fl-zora-festival-pec",
+  "name": "ZORA! Festival (Association to Preserve the Eatonville Community)",
+  "place": "Eatonville, Florida",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "The Association to Preserve the Eatonville Community presents the yearly ZORA! Festival in Historic Eatonville, which it calls America's oldest incorporated Black township. The season celebrates Zora Neale Hurston with a scholars' conference, a documentary challenge, exhibitions and an outdoor festival of the arts.",
+  "who": "Anyone interested in Zora Neale Hurston and Eatonville, and artists and vendors who want to take part",
+  "start": "See the season schedule on the site, or become a P.E.C. member, vendor or sponsor.",
+  "phone": "407-647-3307",
+  "url": "https://zorafestival.org/",
+  "source": "https://zorafestival.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-hannibal-square-heritage-center",
+  "name": "Hannibal Square Heritage Center",
+  "place": "Winter Park, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Set up in 2007 by Crealdé School of Art with residents of the Hannibal Square community in west Winter Park and the City of Winter Park, as a tribute to the town's historic African American community. It has permanent collections, visiting exhibitions, community public art, a walking tour, classes, school field trips and a Juneteenth Unity Heritage Festival.",
+  "who": "Visitors, schools and west Winter Park residents",
+  "start": "Plan a visit or book the walking tour through the site.",
+  "phone": "407-539-2680",
+  "url": "https://www.hannibalsquareheritagecenter.org/",
+  "source": "https://www.hannibalsquareheritagecenter.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-cotton-club-museum",
+  "name": "Cotton Club Museum and Cultural Center",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Preserves the history and culture of African-derived peoples, highlighting Gainesville and North Central Florida and the African American music legacy. It collects artifacts, documents, stories and recordings, holds exhibits such as one on enslaved Africans in Alachua County, and runs programs, workshops and lectures.",
+  "who": "Gainesville and North Central Florida residents and visitors",
+  "start": "Check the event calendar on the site, or volunteer or join the Legacy Bricks Project.",
+  "phone": "352-226-8321",
+  "url": "https://www.cottonclubmuseum.com/",
+  "source": "https://www.cottonclubmuseum.com/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-power-u",
+  "name": "Power U Center for Social Change",
+  "place": "Miami, Florida",
+  "need": "lead",
+  "also": [
+   "school"
+  ],
+  "what": "A Miami organizing group with membership orientations, youth leadership and L.E.A.D. programs, a training lab and political education. Its Universal Childcare Committee campaigns for publicly funded, high-quality early childhood education and care for every family in Miami, and it supports teachers and parents in Miami-Dade public schools.",
+  "who": "Miami youth, parents, teachers and neighbors",
+  "start": "Use Join the Movement on the site, or call the office on NW 54th Street.",
+  "phone": "786-464-4910",
+  "url": "https://poweru.org/",
+  "source": "https://poweru.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-tampa-bay-black-heritage-festival",
+  "name": "Tampa Bay Black Heritage Festival",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "business"
+  ],
+  "what": "Runs the Tampa Bay Black Heritage Festival, with events from January through April: The Fest @ Tampa Bay, the Run For Us 5K, a music fest and business seminars on small business growth, financial literacy and marketing.",
+  "who": "Tampa Bay families, vendors, volunteers and small business owners",
+  "start": "See the event line-up on the site, or apply as a vendor or volunteer.",
+  "phone": "",
+  "url": "https://tampablackheritage.org/",
+  "source": "https://tampablackheritage.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-lift-jax",
+  "name": "LIFT JAX",
+  "place": "Jacksonville, Florida",
+  "need": "housing",
+  "also": [
+   "school",
+   "work"
+  ],
+  "what": "An initiative of business and community leaders working to end generational poverty in Jacksonville. Its main strategy brings the Purpose Built Communities model to the Eastside (OutEast): mixed-income housing, cradle-to-career education, community wellness and long-term financial vitality, in support of resident leaders and the Historic Eastside Community Development Corporation.",
+  "who": "Residents of Jacksonville's Eastside",
+  "start": "Read What We Do and Where We Work on the site, or use the contact page.",
+  "phone": "",
+  "url": "https://www.liftjax.org/",
+  "source": "https://www.liftjax.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-miami-workers-center",
+  "name": "Miami Workers Center",
+  "place": "Miami, Florida",
+  "need": "lead",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A membership group that trains leaders and runs member-led campaigns in Miami-Dade on tenant power, worker cooperatives, women and families, and just disaster recovery. Its campaigns include a Domestic Workers Bill of Rights, No Eviction Without Representation and a Tenant Bill of Rights.",
+  "who": "Miami-Dade tenants, domestic workers and working families",
+  "start": "Call or email the office (weekdays 10am to 6pm), or become a member through the site.",
+  "phone": "305-759-8717",
+  "url": "https://miamiworkerscenter.org/",
+  "source": "https://miamiworkerscenter.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-kingsley-plantation",
+  "name": "Kingsley Plantation (Timucuan Ecological and Historic Preserve)",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A National Park Service site on Fort George Island that tells the history of the plantation and of the people enslaved there, and the story of the Kingsley family and its descendants. The park also offers an audio driving tour of the island.",
+  "who": "Visitors, students and families researching Northeast Florida history",
+  "start": "Read Visiting Kingsley Plantation on the park's page before you go.",
+  "phone": "904-641-7155",
+  "url": "https://www.nps.gov/timu/learn/historyculture/kp.htm",
+  "source": "https://www.nps.gov/timu/learn/historyculture/kp.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-spady-museum",
+  "name": "Spady Cultural Heritage Museum",
+  "place": "Delray Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 2001 at 170 NW Fifth Avenue, it is dedicated to discovering, collecting and sharing the Black history and heritage of Delray Beach and Palm Beach County. It runs exhibits, bus and walking tours, a Black Cultural Heritage Trail, a Cultural Leadership Academy, Kwanzaa and MLK events, and keeps archives.",
+  "who": "Palm Beach County families, students and visitors",
+  "start": "Check the events calendar or book a tour through the site.",
+  "phone": "561-279-8883",
+  "url": "https://www.spadymuseum.com/",
+  "source": "https://www.spadymuseum.com/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-newtown-alive",
+  "name": "Newtown Alive",
+  "place": "Sarasota, Florida",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A history project on Sarasota's Newtown community, with a history timeline, oral history interviews, historic marker listings and articles such as one on the integration of Sarasota's beaches. Historians, a cultural anthropologist and volunteers gathered records of Newtown's and Overtown's history.",
+  "who": "Sarasota residents, students and anyone tracing Newtown family history",
+  "start": "Explore the timeline and oral histories on the site, or book a tour.",
+  "phone": "",
+  "url": "https://www.newtownalive.org/",
+  "source": "https://www.newtownalive.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-historic-hampton-house",
+  "name": "Historic Hampton House",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A onetime hotel in Miami-Dade's Brownsville neighborhood, one of the few remaining Green Book sites of the Jim Crow era. It was a gathering place in the civil rights era for figures such as Sam Cooke, Nat King Cole, Muhammad Ali and Althea Gibson, and now holds visits and events.",
+  "who": "Visitors and Miami-Dade residents",
+  "start": "See Visit and Events on the site, or join as a member.",
+  "phone": "305-638-5800",
+  "url": "https://www.historichamptonhouse.org/",
+  "source": "https://www.historichamptonhouse.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-florida-rising",
+  "name": "Florida Rising",
+  "place": "Statewide",
+  "need": "lead",
+  "also": [
+   "housing"
+  ],
+  "what": "A statewide group that organizes multi-racial movements to win elections and change laws, with campaigns on housing justice, gender and reproductive justice and clean air, a legislative agenda and a legislative scorecard. The site is in English, Spanish and Haitian Creole.",
+  "who": "Floridians who want to organize for change",
+  "start": "Check your voter information on the site, sign up for updates or become a member.",
+  "phone": "",
+  "url": "https://floridarising.org/",
+  "source": "https://floridarising.org/",
+  "checked": "2026-12-09"
  }
 ]

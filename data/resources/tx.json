@@ -1569,5 +1569,245 @@
   "url": "https://ccblackchamber.org/",
   "source": "https://www.ccblackchamber.org/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tx-austin-black-lawyers-association",
+  "name": "Austin Black Lawyers Association",
+  "place": "Austin, Texas",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A bar association for Black lawyers in the Austin area, which notes that in 1973 there were fifteen African American lawyers practicing there. It supports diversity and inclusion in the legal community, gives members career resources, and holds community events such as an MLK Day of Service and a Juneteenth event.",
+  "who": "Black lawyers in the Austin area, and the public at its events",
+  "start": "Join through the site, or see upcoming events.",
+  "phone": "",
+  "url": "https://www.austinblacklawyers.org/",
+  "source": "https://www.austinblacklawyers.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-national-juneteenth-museum",
+  "name": "National Juneteenth Museum",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [],
+  "what": "A museum project in Fort Worth whose mission is to connect the stories of freedom of the enslaved to modern-day liberation. It plans a space for conversations on the global meaning of freedom and the celebration of Juneteenth, and runs events and the Juneteenth Freedom Bell Project.",
+  "who": "Anyone interested in Juneteenth history",
+  "start": "See the events calendar and ways to get involved on the site.",
+  "phone": "",
+  "url": "https://nationaljuneteenthmuseum.org/",
+  "source": "https://nationaljuneteenthmuseum.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-inclusive-communities-project",
+  "name": "Inclusive Communities Project",
+  "place": "Dallas, Texas",
+  "need": "housing",
+  "also": [],
+  "what": "Works to expand fair and affordable housing for low-income families in the Dallas-Fort Worth area, with fair housing, affordable housing and renter resources, a search for affordable homes in DFW, and research and public policy work. Its site documents how Dallas and its suburbs used redlining, restrictive covenants and school segregation to keep Black families out of wealthier neighborhoods.",
+  "who": "Low-income renters and families in the Dallas-Fort Worth area",
+  "start": "Use Find a home on the site to search affordable housing, or call.",
+  "phone": "214-939-9239",
+  "url": "https://inclusivecommunities.net/",
+  "source": "https://inclusivecommunities.net/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-faith-in-texas",
+  "name": "Faith in Texas",
+  "place": "Dallas, Texas",
+  "need": "lead",
+  "also": [
+   "legal"
+  ],
+  "what": "A nonpartisan, multi-racial, multi-faith grassroots movement of people and partner congregations putting faith into action, with community events and the Road to Liberation Bail Fund. Its office is on Taylor Street in Dallas.",
+  "who": "People of faith and congregations in Texas",
+  "start": "See upcoming events or the bail fund overview on the site; the office is open Tuesday to Thursday 9am to 4pm.",
+  "phone": "972-803-8783",
+  "url": "https://faithintx.org/",
+  "source": "https://faithintx.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-texas-black-expo",
+  "name": "Texas Black Expo",
+  "place": "Statewide",
+  "need": "business",
+  "also": [
+   "fund"
+  ],
+  "what": "Its mission is to create opportunities for small businesses and individual wealth in the Black community. Programs include Boost Your Business, Aspire lunch and learns, the Black Money Tree podcast and the Building Our Own Marketplace (B.O.O.M.) fund, and it says its capital and support have preserved 1,600 small businesses.",
+  "who": "Black small business owners in Texas",
+  "start": "Read Programs on the site, or use Apply For Funds.",
+  "phone": "",
+  "url": "https://www.texasexpo.net/",
+  "source": "https://www.texasexpo.net/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-pan-african-connection",
+  "name": "Pan-African Connection",
+  "place": "Dallas, Texas",
+  "need": "shop",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "A bookstore and community space at 4466 S. Marsalis Avenue whose mission is to remind the world that Black history did not start in slavery but in Africa. It sells books, art, oils, posters and paintings, and hosts events and local organizers.",
+  "who": "Readers, artists and organizers in Dallas",
+  "start": "Visit the store, or check events and membership on the site.",
+  "phone": "",
+  "url": "https://panafricanconnection.com/",
+  "source": "https://panafricanconnection.com/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-urban-specialists",
+  "name": "Urban Specialists",
+  "place": "Dallas, Texas",
+  "need": "lead",
+  "also": [
+   "business",
+   "aid"
+  ],
+  "what": "Equips local leaders to improve urban communities in Dallas. It runs USC3, a networking hub where community changemakers share resources, the Bishop Omar School of Entrepreneurship for minority entrepreneurs, and pop-up resource fairs in underserved ZIP codes, with volunteers working to end the culture of violence and poverty.",
+  "who": "Dallas neighborhood leaders, minority entrepreneurs and volunteers",
+  "start": "Call the office on Botham Jean Boulevard, or read About and Events on the site.",
+  "phone": "469-458-3006",
+  "url": "https://www.urbanspecialists.org/",
+  "source": "https://www.urbanspecialists.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-for-oak-cliff",
+  "name": "For Oak Cliff",
+  "place": "Dallas, Texas",
+  "need": "school",
+  "also": [
+   "gather"
+  ],
+  "what": "The collective-impact backbone for the 75216 Superblock in Oak Cliff, working with residents on culturally relevant programs, including a free six-week summer camp for Oak Cliff students. Donations can be dropped off at 907 E. Ledbetter Drive.",
+  "who": "Oak Cliff families and students in the 75216 area",
+  "start": "Call, or see the summer camp and membership pages on the site.",
+  "phone": "214-257-8570",
+  "url": "https://www.foroakcliff.org/",
+  "source": "https://www.foroakcliff.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-fort-davis-buffalo-soldiers",
+  "name": "Fort Davis National Historic Site (Buffalo Soldiers)",
+  "place": "Fort Davis, Texas",
+  "need": "culture",
+  "also": [
+   "veterans"
+  ],
+  "what": "A National Park Service site at the frontier fort where Black cavalry and infantry regiments, the Buffalo Soldiers, served after the post was reoccupied in 1867. The park's pages tell their history and that of the Seminole Negro Indian Scouts.",
+  "who": "Visitors and anyone tracing the history of Black soldiers in the West",
+  "start": "Read the Buffalo Soldiers page and plan a visit through the park site.",
+  "phone": "432-426-3224",
+  "url": "https://www.nps.gov/foda/learn/historyculture/buffalo-soldiers.htm",
+  "source": "https://www.nps.gov/foda/learn/historyculture/buffalo-soldiers.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-levi-jordan-plantation",
+  "name": "Levi Jordan Plantation State Historic Site",
+  "place": "Brazoria, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Texas Historical Commission site at 10510 FM 524 on the San Bernard River, where Levi Jordan brought his family and enslaved workers in the late 1840s to run a sugar and cotton plantation. The state presents it as a place to understand the early African American experience in Texas. Open Wednesday to Sunday; admission covers Varner-Hogg Plantation too.",
+  "who": "Visitors, students and families researching Texas history",
+  "start": "Check hours and tickets on the site before you go.",
+  "phone": "979-798-2202",
+  "url": "https://thc.texas.gov/historic-sites/levi-jordan-plantation-state-historic-site",
+  "source": "https://thc.texas.gov/historic-sites/levi-jordan-plantation-state-historic-site",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-shape-community-center",
+  "name": "SHAPE Community Center",
+  "place": "Houston, Texas",
+  "need": "gather",
+  "also": [
+   "aid",
+   "culture"
+  ],
+  "what": "A Third Ward community center whose mission is to improve the quality of life for people of African descent (all people), guided by principles such as unity, self-determination and cooperative economics. It runs after-school and summer youth enrichment, an Elders Institute of Wisdom and food security work, and is raising money to restore its building.",
+  "who": "Third Ward families, youth and elders",
+  "start": "Call the center, or see upcoming events and the restoration campaign on the site.",
+  "phone": "713-521-0629",
+  "url": "https://shape.org/",
+  "source": "https://shape.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-black-academy-of-arts-and-letters",
+  "name": "The Black Academy of Arts and Letters",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A Dallas arts institution with performances, a jazz fest, arts and education programs, summer arts registration, a gallery, membership and venue rentals. It is working from a temporary location at 3800 Parry Avenue, with mail at the Dallas Convention Center Theatre Complex.",
+  "who": "Dallas audiences, young artists and families",
+  "start": "See the season brochure and summer arts programs on the site, or call.",
+  "phone": "214-743-2400",
+  "url": "https://tbaal.org/",
+  "source": "https://tbaal.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-ella-austin-community-center",
+  "name": "Ella Austin Community Center",
+  "place": "San Antonio, Texas",
+  "need": "aid",
+  "also": [
+   "school"
+  ],
+  "what": "A neighborhood multi-service agency that grew out of Ella Austin's orphanage. It offers affordable day care and early childhood development, parenting classes, after-school and summer programs for ages 6 to 14, crisis help with food, clothing and utilities, and free noon meals for seniors 60 and older.",
+  "who": "San Antonio families, children and seniors",
+  "start": "Call the center or read Services on the site.",
+  "phone": "210-224-2351",
+  "url": "https://www.ellaaustin.org/",
+  "source": "https://www.ellaaustin.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-naacp-houston",
+  "name": "NAACP Houston Branch",
+  "place": "Houston, Texas",
+  "need": "join",
+  "also": [
+   "lead",
+   "legal"
+  ],
+  "what": "The NAACP's Houston branch at 2002 Wheeler Avenue, with advocacy committees, get-out-the-vote work, legal redress, membership, volunteering and events such as Founders Day and the Freedom Fund Gala.",
+  "who": "Houston residents who want to join or need the branch's help",
+  "start": "Join or update membership on the site, or call the branch.",
+  "phone": "713-526-3389",
+  "url": "https://www.naacphouston.org/",
+  "source": "https://www.naacphouston.org/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-pvilca",
+  "name": "Prairie View Interscholastic League Coaches Association",
+  "place": "Statewide",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A nonprofit preserving the history of the Prairie View Interscholastic League, which ran athletic, academic and music competition for Texas's Black high schools from 1920 to 1970. It keeps a Hall of Honor and history gallery and is collecting memories and memorabilia from PVIL schools.",
+  "who": "Former PVIL students, coaches and families, and anyone researching Texas's Black high schools",
+  "start": "Share memories or memorabilia through the contact form on the site.",
+  "phone": "",
+  "url": "https://www.pvilca.org/",
+  "source": "https://www.pvilca.org/",
+  "checked": "2026-12-09"
  }
 ]
