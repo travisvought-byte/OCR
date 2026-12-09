@@ -14,4 +14,6 @@ jobs:
           python3 scripts/build.py
           git diff --exit-code
       - name: Check the pages against the data
-        run: python3 tests/test_site.py
+        run: |
+          python3 tests/test_site.py
+          python3 tests/test_app_feed.py
