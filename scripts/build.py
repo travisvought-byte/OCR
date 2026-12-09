@@ -745,7 +745,7 @@ def csp(tiles=False):
         digest = base64.b64encode(hashlib.sha256(GC_CONFIG.encode('utf-8')).digest()).decode()
         script.append(f"'sha256-{digest}'")
     return ("default-src 'self'; " + f"script-src {' '.join(script)}; " + "style-src 'self' 'unsafe-inline'; "
-            f"img-src 'self' data: {origin}{' ' + TILES if tiles else ''}; connect-src 'self' {origin}; font-src 'self'; object-src 'none'; "
+            f"img-src 'self' data: {origin}{' ' + TILES if tiles else ''}; connect-src 'self' {origin} https://www.wixapis.com; font-src 'self'; object-src 'none'; "
             "base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
 
 
@@ -829,7 +829,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261208b">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261207d" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261209a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -1464,14 +1464,16 @@ def build_add():
 <div class="ctl"><label for="f-details">Details</label><textarea id="f-details" name="details" rows="5" required placeholder="What it is, who it serves, hours, or what you need or can offer"></textarea></div>
 <div class="ctl"><label for="f-contact">How we can reach you</label><input id="f-contact" name="contact" required placeholder="Email or phone (we never post it without your OK)"></div>
 <p><button class="btn" type="submit">{icon("mail", "")}Send</button></p>
-<p class="meta">Sending opens your email app with everything filled in. If nothing opens, email <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
+<p class="meta">Sending saves it straight to the Afromaps inbox. If that ever fails, your email app opens with everything filled in instead, or email <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
+<p class="form-status" data-form-status role="status" aria-live="polite"></p>
 </form>
 <section class="panel"><h2>What happens next</h2><ol>
 <li>We check businesses and groups against their own website or a public record before they go up.</li>
 <li>For help requests and offers, we connect people directly. Your contact details stay private.</li>
 <li>Listings are always free, and anything posted can be corrected or removed.</li></ol></section>'''
     page('add.html', 'Add to Afromaps: list a business or group, ask for help, or offer it | Afromaps',
-         'Add a Black-owned business or community group, ask for help, offer help, or fix a listing on Afromaps. Free.', body)
+         'Add a Black-owned business or community group, ask for help, offer help, or fix a listing on Afromaps. Free.', body,
+         head='<script src="assets/site-forms.js?v=20261209" defer></script>')
 
 
 def build_about():
