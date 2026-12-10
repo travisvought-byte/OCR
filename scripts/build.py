@@ -14,6 +14,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from family_states import state_section  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 
@@ -37,7 +40,6 @@ for _n in NOTES_FILE['notes']:
 RES = {'OH': load('resources/oh.json'), 'US': load('resources/us.json')}
 # States beyond Ohio, one file each, added one at a time (owner direction, November 29, 2026).
 STATES = load('states.json')
-STATE_GUIDES = load('state-guides.json')
 for _p in sorted((DATA / 'resources').glob('*.json')):
     if _p.stem not in ('oh', 'us', 'world'):
         RES[_p.stem.upper()] = load(f'resources/{_p.name}')
@@ -105,6 +107,12 @@ OCR = 'https://ohioweed.org/ocr'
 # Earth Rules' support group finder: a hub (its #mental part lists Black mental health groups such as BEAM) and one page
 # for each state and DC at help-groups/<state slug>.html. State pages and ohio.html link their own; help.html links the hub.
 EARTH_GROUPS = 'https://earthrules.org/help-groups'
+
+
+def more_guides(code, name, slug, up):
+    """The "More for <State> from our other free guides" panel: the same state's page on each sister guide."""
+    return (state_section(code, name, slug, leave_out=('afro',), cls='panel', icon=icon('share', up, 'ico hico'))
+            .replace('<ul>', '<ul class="plain">', 1))
 
 
 def support_groups_url(code):
@@ -1034,7 +1042,8 @@ def build_ohio():
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
             + finder('finder-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
             + '<div data-list>' + ''.join(sections) + '</div>'
-            f'<p>For national organizations, see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>.</p>')
+            f'<p>For national organizations, see <a href="build.html">Build community</a> and <a href="help.html">Find help</a>.</p>'
+            + more_guides('OH', 'Ohio', 'ohio', ''))
     page('ohio.html', 'Black community resources in Ohio, by city | Afromaps',
          'Community-building and help for Black communities in Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron, Youngstown, Canton, Springfield, Lorain, Lima, Mansfield, Warren, Hamilton and Wilberforce, Ohio.', body)
 
@@ -1580,10 +1589,6 @@ def build_state(code):
             gi = {'build': 'organize', 'help': 'heart', 'roots': 'tree'}[g['key']]
             sections += (f'<section class="need" id="g-{g["key"]}" aria-labelledby="gh-{g["key"]}">'
                          f'<h2 id="gh-{g["key"]}">{icon(gi, up, "ico hico")}{E(gl)} in {E(short)}</h2>{inner}</section>')
-    links = STATE_GUIDES.get(code, {})
-    more = ''.join(f'<li><a href="{E(u)}">{E(GUIDES[k][0])}: {E(name)}</a> ({E(GUIDES[k][2])})</li>' for k, u in links.items() if k in GUIDES)
-    more += (f'<li><a href="{support_groups_url(code)}">Earth Rules: support groups in {E(name)}</a> '
-             '(AA, NA, Al-Anon, NAMI, grief groups and more)</li>')
     body = (f'<h1>{icon("map", up, "ico h1ico")}{E(name)}</h1>'
             f'<p class="lede">Community building first, then help, for Black communities in {E(name)}: groups to join, land and money for the work, and help for families. '
             'Every listing is checked against its own website or a government page.</p>'
@@ -1593,7 +1598,9 @@ def build_state(code):
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
             + '<div data-list>' + sections + '</div>'
             + learn_panel(up, name)
-            + (f'<section class="panel" aria-labelledby="more-h"><h2 id="more-h">{icon("share", up, "ico hico")}More for {E(short)} from our other free guides</h2><ul class="plain">{more}</ul></section>' if more else '')
+            # The same state on the family's other free guides, in the same words on every guide (scripts/family_states.py,
+            # December 10, 2026; it replaces the list built from data/state-guides.json).
+            + more_guides(code, short, st['slug'], up)
             + f'<section class="panel" aria-labelledby="nat-h"><h2 id="nat-h">{icon("community", up, "ico hico")}National groups</h2>'
             f'<p>National organizations serve {E(short)} too: see <a href="{up}build.html">Build community</a> and <a href="{up}help.html">Find help</a>.</p></section>'
             f'<section class="panel" aria-labelledby="add-h"><h2 id="add-h">{icon("mail", up, "ico hico")}Know a group in {E(short)} that belongs here?</h2>'
