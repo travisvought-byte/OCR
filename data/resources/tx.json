@@ -1809,5 +1809,331 @@
   "url": "https://www.pvilca.org/",
   "source": "https://www.pvilca.org/",
   "checked": "2026-12-09"
+ },
+ {
+  "id": "tx-brazos-valley-african-american-museum",
+  "name": "Brazos Valley African American Museum",
+  "place": "Bryan, Texas",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Keeps archives, artifacts, letters, documents and oral histories of African American life in the Brazos Valley, on the site of one of the valley's first Black schools. Trained volunteers give free one-on-one family history help.",
+  "who": "Anyone researching Black history or family roots in the Brazos Valley; schools and groups",
+  "start": "Visit Wednesday to Friday 12-5 or Saturday 12-4, or call to book a family history session or group tour.",
+  "phone": "979-775-3961",
+  "url": "https://bvaam.org/",
+  "source": "https://bvaam.org/contact-us/",
+  "checked": "2026-12-10",
+  "address": "500 East Pruitt Street, Bryan, Texas 77803",
+  "email": "museum@bvaam.org"
+ },
+ {
+  "id": "tx-houston-lawyers-association",
+  "name": "Houston Lawyers Association",
+  "place": "Houston, Texas",
+  "need": "legal",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "A voluntary bar association serving Black lawyers, judges and law students in the greater Houston area since 1955. Its site has a member attorney directory and a list of free legal help and lawyer referral services.",
+  "who": "Black lawyers, judges and law students; Houstonians looking for an attorney",
+  "start": "Use the attorney directory or legal resources page on the site, or join online. HLA is not a law firm or referral service.",
+  "phone": "",
+  "url": "https://www.houstonlawyersassociation.org/",
+  "source": "https://www.houstonlawyersassociation.org/",
+  "checked": "2026-12-10",
+  "ein": "760622139"
+ },
+ {
+  "id": "tx-remembering-black-dallas",
+  "name": "Remembering Black Dallas, Inc.",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "A nonprofit that preserves and promotes African American life, history, artifacts and culture in Dallas and nearby cities. It offers genealogical research, presentations, heritage bus tours and historical marker work, and raises money for high school scholarships.",
+  "who": "People tracing Black Dallas family and community history; groups wanting tours or talks",
+  "start": "Email the organization or become a member through the site; tour requests go by email per the contact section.",
+  "phone": "",
+  "url": "https://rememberingblackdallas.org/",
+  "source": "https://rememberingblackdallas.org/",
+  "checked": "2026-12-10",
+  "address": "1408 North Washington Avenue, Suite 220, Dallas, Texas 75204",
+  "email": "rbdallasinc@yahoo.com",
+  "ein": "473784971"
+ },
+ {
+  "id": "tx-bexar-county-buffalo-soldiers-association",
+  "name": "Bexar County Buffalo Soldiers Association",
+  "place": "San Antonio, Texas",
+  "need": "veterans",
+  "also": [
+   "culture",
+   "join"
+  ],
+  "what": "Teaches the public about the history of the Buffalo Soldiers and Black Indian Scouts. It provides speakers for schools, churches and civic groups, supports youth programs, and takes part in trail rides, parades and color guards.",
+  "who": "Schools, youth groups and anyone interested in Buffalo Soldier history; open to all who share the mission",
+  "start": "Call or email through the Contact Us page to join, book a speaker or sponsor.",
+  "phone": "210-272-9753",
+  "url": "https://www.bcbsatx.com/",
+  "source": "https://www.bcbsatx.com/our-story.html",
+  "checked": "2026-12-10",
+  "address": "1602 Wyoming St, San Antonio TX",
+  "email": "info@bcbsatx.com",
+  "ein": "742926359"
+ },
+ {
+  "id": "tx-ncbw-san-antonio",
+  "name": "National Coalition of 100 Black Women, San Antonio Chapter",
+  "place": "San Antonio, Texas",
+  "need": "lead",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Advocates for Black women and girls to promote leadership development and gender equity in health, education and economic empowerment. The chapter reports more than 50 scholarships awarded.",
+  "who": "Black women and girls in San Antonio",
+  "start": "Use the Get Involved or Contact page on the site.",
+  "phone": "",
+  "url": "https://www.ncbw-sa.org/",
+  "source": "https://www.ncbw-sa.org/",
+  "checked": "2026-12-10",
+  "ein": "810718292"
+ },
+ {
+  "id": "tx-southern-black-policy-advocacy-network",
+  "name": "Southern Black Policy & Advocacy Network",
+  "place": "Dallas, Texas",
+  "need": "lead",
+  "also": [
+   "health"
+  ],
+  "what": "Builds the capacity of Black communities and leaders to make public health policy and advocacy impact in the U.S. South, through training, education, advocacy and mobilization. It publishes resources such as an HIV advocacy needs assessment.",
+  "who": "Black community leaders and groups working on health policy in the South",
+  "start": "Subscribe to the listserv on the site or email the network.",
+  "phone": "",
+  "url": "https://www.sbpan.org/",
+  "source": "https://www.sbpan.org/",
+  "checked": "2026-12-10",
+  "address": "1910 Pacific Avenue Suite 17180, Dallas, Texas 75210",
+  "email": "info@sbpan.org",
+  "ein": "831197219"
+ },
+ {
+  "id": "tx-tuskegee-airmen-claude-r-platte-dfw-chapter",
+  "name": "Claude R. Platte DFW Chapter, Tuskegee Airmen Inc.",
+  "place": "Fort Worth, Texas",
+  "need": "veterans",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "The Dallas-Fort Worth chapter of Tuskegee Airmen Inc., the national organization that carries on the Tuskegee Airmen's legacy with youth programs, aviation and STEM programs, and education assistance.",
+  "who": "Veterans, families and community members in Dallas-Fort Worth",
+  "start": "Find the chapter's contact on the Tuskegee Airmen Inc. chapter list.",
+  "phone": "",
+  "url": "https://tuskegeeairmen.org/about/organization-chapters/",
+  "source": "https://tuskegeeairmen.org/about/organization-chapters/",
+  "checked": "2026-12-10",
+  "ein": "550896340"
+ },
+ {
+  "id": "tx-bna-of-austin",
+  "name": "Black Nurses Association of Austin",
+  "place": "Austin, Texas",
+  "need": "health",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Austin chapter of the National Black Nurses Association, founded in 2016. Membership covers RNs, LPN/LVNs, nursing students, new graduates and retirees.",
+  "who": "Black nurses and nursing students in Austin",
+  "start": "Join through the chapter's NBNA page, which lists dues by member type and chapter contact details.",
+  "phone": "",
+  "url": "https://nbna.org/chapters/bna-of-austin/",
+  "source": "https://nbna.org/chapters/bna-of-austin/",
+  "checked": "2026-12-10",
+  "ein": "813859987"
+ },
+ {
+  "id": "tx-ghf-african-american-heritage-committee",
+  "name": "Galveston Historical Foundation African American Heritage Committee",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A committee formed in 2002 to identify, commemorate and preserve historic sites important to African Americans in Galveston. It helped preserve Rosewood Cemetery, placed Juneteenth and Middle Passage markers, built the Juneteenth exhibit \"And Still We Rise...\" and runs Juneteenth lectures.",
+  "who": "Anyone interested in Galveston's Black history and Juneteenth",
+  "start": "Read the committee page and follow Galveston Historical Foundation's calendar for Juneteenth lectures and programs.",
+  "phone": "",
+  "url": "https://www.galvestonhistory.org/",
+  "source": "https://www.galvestonhistory.org/news/galveston-historical-foundations-african-american-heritage-committee",
+  "checked": "2026-12-10",
+  "address": "2002 Strand St, Galveston, TX 77550",
+  "ein": "741487824"
+ },
+ {
+  "id": "tx-clifford-davis-legal-association",
+  "name": "L. Clifford Davis Legal Association",
+  "place": "Fort Worth, Texas",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "Fort Worth affiliate of the National Bar Association, the nation's oldest and largest network of predominantly Black American attorneys and judges.",
+  "who": "Black lawyers, judges and law students in Fort Worth and Tarrant County",
+  "start": "Contact the association through its mailing address on the National Bar Association affiliates page.",
+  "phone": "",
+  "url": "https://nationalbar.org/regions-affiliates/",
+  "source": "https://nationalbar.org/regions-affiliates/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-100-black-men-san-antonio",
+  "name": "100 Black Men of San Antonio, Inc.",
+  "place": "San Antonio, Texas",
+  "need": "work",
+  "also": [
+   "school",
+   "join"
+  ],
+  "what": "Works to improve life in San Antonio through youth mentorship, education, health and economic empowerment. Programs include a Saturday Mentoring Academy for middle and high school students and pre-apprentice training in construction, healthcare and IT.",
+  "who": "San Antonio youth, families and men who want to mentor",
+  "start": "Call the office or use the site to sign up a mentee, volunteer or join.",
+  "phone": "210-532-1511",
+  "url": "https://www.100blackmensa.org/",
+  "source": "https://www.100blackmensa.org/contact-us",
+  "checked": "2026-12-10",
+  "address": "1104 Denver Blvd, San Antonio, TX 78210",
+  "ein": "742924578"
+ },
+ {
+  "id": "tx-juneteenth-freedom-coalition-san-antonio",
+  "name": "Juneteenth Freedom Coalition of San Antonio",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Keeps San Antonio's Juneteenth celebration going each year and teaches youth and adults about its meaning for African Americans. It runs the annual Juneteenth Grand Street Parade and works year-round with young musicians and dancers.",
+  "who": "San Antonio families, youth performers, vendors and sponsors",
+  "start": "Use the Get Involved or Contact page to join the parade, be a vendor or sponsor, or email the coalition.",
+  "phone": "",
+  "url": "https://juneteenthsa.org/",
+  "source": "https://juneteenthsa.org/",
+  "checked": "2026-12-10",
+  "email": "juneteenthsa@gmail.com",
+  "ein": "260445296"
+ },
+ {
+  "id": "tx-texas-african-american-museum-tyler",
+  "name": "Texas African American Museum",
+  "place": "Tyler, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An East Texas museum, opened in 2021 in a former Tyler fire station, that preserves and exhibits photographs, artifacts and documents of African American history and culture. It is part of the Empowerment Community Development Corporation.",
+  "who": "East Texas residents, students and visitors",
+  "start": "Visit Thursday or Friday 10-2 or Saturday 10-4, or call the museum.",
+  "phone": "903-218-1447",
+  "url": "https://www.texasafricanamericanmuseum.org/",
+  "source": "https://5fc5b9f6a68df.site123.me/",
+  "checked": "2026-12-10",
+  "address": "309 West Martin Luther King Junior Boulevard, Tyler, TX",
+  "email": "taam@empowermentcdc.org",
+  "ein": "811489148"
+ },
+ {
+  "id": "tx-hpl-african-american-history-research-center",
+  "name": "African American History Research Center at the Gregory School (Houston Public Library)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "A Houston Public Library research center in the restored 1926 Gregory School, the first public school for African American children in Houston, in historic Freedmen's Town. It holds books, manuscripts and photographs on Black Houston, with exhibits, programs, tours and meeting rooms.",
+  "who": "Researchers, families, students and visitors; services are open to the public",
+  "start": "Visit or call the center; schedule group tours of 10 to 50 people online.",
+  "phone": "832-393-1440",
+  "url": "https://houstonlibrary.org/aahrc",
+  "source": "https://houstonlibrary.org/aahrc",
+  "checked": "2026-12-10",
+  "address": "1300 Victor St. Houston, TX 77019"
+ },
+ {
+  "id": "tx-links-houston-chapter",
+  "name": "Houston (TX) Chapter of The Links, Incorporated",
+  "place": "Houston, Texas",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Local chapter of The Links, a service organization of women of African descent, serving greater Houston for 75 years. It runs programs in the arts, health, youth services and more, and has awarded over $500,000 in scholarships to Houston-area youth.",
+  "who": "Greater Houston high school graduates and community members",
+  "start": "Check the scholarship section of the site and email the chapter's scholarship contact.",
+  "phone": "",
+  "url": "https://houstonlinks.org/",
+  "source": "https://houstonlinks.org/",
+  "checked": "2026-12-10",
+  "email": "info@houstonlinks.org"
+ },
+ {
+  "id": "tx-ncnw-lamar-university-section",
+  "name": "NCNW Lamar University Section",
+  "place": "Beaumont, Texas",
+  "need": "join",
+  "also": [
+   "lead"
+  ],
+  "what": "Campus section of the National Council of Negro Women at Lamar University. NCNW works to lead, advocate for and empower women of African descent, with leadership training, mentorship, civic engagement and advocacy.",
+  "who": "Lamar University students",
+  "start": "Use the Join button on the section's Lamar University page.",
+  "phone": "",
+  "url": "https://luhub.lamar.edu/ncnw/home/",
+  "source": "https://luhub.lamar.edu/ncnw/home/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-alamo-area-alliance-black-school-educators",
+  "name": "Alamo Area Alliance of Black School Educators",
+  "place": "San Antonio, Texas",
+  "need": "school",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "A Texas Alliance of Black School Educators affiliate of educators and supporters working with K-12 students to improve academic performance. It holds an annual Teacher of the Year and scholarship gala and a bullying and social-emotional learning symposium.",
+  "who": "Educators and K-12 students in the San Antonio area",
+  "start": "Become a member or send a message through the Contact Us page.",
+  "phone": "",
+  "url": "https://www.aaabse.org/",
+  "source": "https://www.aaabse.org/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-houston-area-alliance-black-school-educators",
+  "name": "Houston Area Alliance of Black School Educators",
+  "place": "Houston, Texas",
+  "need": "school",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "A Houston affiliate of the Texas and National Alliances of Black School Educators, focused on improving the educational environment of Black youth and educators. It hosts a summer conference, a teacher awards ceremony, scholarships and a job board.",
+  "who": "Educators and Black students in the Houston area",
+  "start": "Become a member online or use the Contact page.",
+  "phone": "",
+  "url": "https://haabse.org/",
+  "source": "https://haabse.org/about/",
+  "checked": "2026-12-10",
+  "ein": "760542626"
  }
 ]

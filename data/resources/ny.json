@@ -1748,5 +1748,328 @@
   "url": "https://www.cwha.org/",
   "source": "https://www.cwha.org/",
   "checked": "2026-12-09"
+ },
+ {
+  "id": "ny-pearse-african-american-museum-nassau",
+  "name": "Joysetta and Julius Pearse African American Museum of Nassau County",
+  "place": "Hempstead, Long Island, New York",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "A Nassau County museum that celebrates the history and culture of Black Americans on Long Island and across the country, with rotating exhibits, screenings, lectures, workshops and a collection of records by Black musicians.",
+  "who": "Anyone; families and school groups",
+  "start": "Visit Tuesday to Friday noon to 8 p.m. or Saturday 10 a.m. to 5 p.m. (Monday by appointment); admission is $5.",
+  "phone": "516-572-0730",
+  "url": "https://www.nassaucountyny.gov/2934/Joysetta-and-Julius-Pearse-African-Ameri",
+  "source": "https://www.nassaucountyny.gov/2934/Joysetta-and-Julius-Pearse-African-Ameri",
+  "checked": "2026-12-10",
+  "address": "110 N. Franklin Street, Hempstead, NY 11549"
+ },
+ {
+  "id": "ny-afro-american-historical-association-niagara-frontier",
+  "name": "Afro-American Historical Association of the Niagara Frontier",
+  "place": "Buffalo, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1974 and chartered by the New York State Department of Education, it preserves historical records about Afro-Americans in Western New York and promotes research on Afro-American life and history in New York State, including a microfilming project with Buffalo State.",
+  "who": "Researchers, families and anyone studying Black history in Western New York",
+  "start": "Use the association's collections through Buffalo State University Archives & Special Collections, open by appointment.",
+  "phone": "",
+  "url": "https://library.buffalostate.edu/archives/mfc/aaha",
+  "source": "https://library.buffalostate.edu/archives/mfc/aaha",
+  "checked": "2026-12-10",
+  "ein": "161101844"
+ },
+ {
+  "id": "ny-harriet-tubman-national-historical-park",
+  "name": "Harriet Tubman National Historical Park",
+  "place": "Auburn, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A National Park Service site in Auburn where Harriet Tubman lived after 1859; the NPS operates the restored Thompson Memorial A.M.E. Zion Church, and partner sites include the Harriet Tubman Visitor Center, the Tubman Home for the Aged and her residence.",
+  "who": "Anyone; visitors and school groups",
+  "start": "Check the park page for hours by site; the visitor center and Tubman home are run by the Harriet Tubman Home, Inc.",
+  "phone": "315-835-5945",
+  "url": "https://www.nps.gov/hart/index.htm",
+  "source": "https://www.nps.gov/hart/planyourvisit/basicinfo.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-cuny-black-male-initiative",
+  "name": "CUNY Black Male Initiative",
+  "place": "New York City (all five boroughs), New York",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "what": "A university-wide City University of New York program that supports the enrollment, retention and graduation of students from groups underrepresented in higher education, in particular African, African American/Black, Caribbean and Latino men, through campus programs and peer mentoring. Programs are open to all eligible students.",
+  "who": "CUNY students, especially Black and Latino men",
+  "start": "See the BMI campus programs list and join the program at your CUNY college.",
+  "phone": "",
+  "url": "https://www.cuny.edu/academics/current-initiatives/bmi/",
+  "source": "https://www.cuny.edu/academics/current-initiatives/bmi/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-african-communities-together",
+  "name": "African Communities Together",
+  "place": "New York City, New York",
+  "need": "legal",
+  "also": [
+   "organize",
+   "aid"
+  ],
+  "what": "A member-led organization of African immigrants that helps people find free or low-cost help with immigration, jobs and other needs, provides free immigration legal services, and organizes on housing, civic engagement and language access.",
+  "who": "African immigrants and their families",
+  "start": "Call or email the New York office, or see the services page for African immigrants in New York.",
+  "phone": "347-746-2281",
+  "url": "https://africans.us/",
+  "source": "https://africans.us/contact-us/",
+  "checked": "2026-12-10",
+  "email": "info@africans.us"
+ },
+ {
+  "id": "ny-a-better-chance",
+  "name": "A Better Chance",
+  "place": "New York, New York (national office)",
+  "need": "school",
+  "also": [],
+  "what": "Founded in 1963 to increase the number of well-educated young people of color, it recruits, places and supports high-achieving middle and high school students from underserved communities in more than 200 member independent and public schools.",
+  "who": "Middle and high school students of color and their parents",
+  "start": "Attend an information session and apply through the program page.",
+  "phone": "646-346-1310",
+  "url": "https://abetterchance.org/",
+  "source": "https://abetterchance.org/contact-us/",
+  "checked": "2026-12-10",
+  "address": "253 West 35th Street, 15th Floor, New York, NY 10001"
+ },
+ {
+  "id": "ny-harlem-educational-activities-fund",
+  "name": "Harlem Educational Activities Fund (HEAF)",
+  "place": "Harlem, New York City, New York",
+  "need": "school",
+  "also": [],
+  "what": "Works with young people from underserved communities starting in middle school and continuing through college, with year-round academic enrichment, college prep, career exposure and individual attention.",
+  "who": "Middle school, high school and college students in Harlem and other New York City neighborhoods",
+  "start": "Apply or nominate a student through the admissions page.",
+  "phone": "212-663-9732",
+  "url": "https://heaf.org/",
+  "source": "https://heaf.org/our-purpose/",
+  "checked": "2026-12-10",
+  "address": "8 W 126th Street, 3rd Floor, New York, NY 10027",
+  "ein": "133568672"
+ },
+ {
+  "id": "ny-exchange-at-beverly-gray",
+  "name": "The Exchange at Beverly Gray",
+  "place": "Buffalo, New York (East Side)",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "A business and entrepreneur service organization on Buffalo's East Side serving underrepresented and BIPOC entrepreneurs; with the University at Buffalo it is the first Western New York incubator specifically serving BIPOC business owners.",
+  "who": "Black and other BIPOC entrepreneurs and business owners",
+  "start": "Visit the center on East Utica Street or contact it through the WNY Incubator Network page.",
+  "phone": "",
+  "url": "https://www.wnyincubators.com/bgbx",
+  "source": "https://www.wnyincubators.com/bgbx",
+  "checked": "2026-12-10",
+  "address": "334 East Utica Street, Buffalo, NY 14208",
+  "ein": "853125463"
+ },
+ {
+  "id": "ny-black-chamber-of-commerce-western-ny",
+  "name": "Black Chamber of Commerce of Western New York",
+  "place": "Buffalo, New York",
+  "need": "business",
+  "also": [
+   "lead"
+  ],
+  "what": "Established in 1993 by Black business owners, it supports Black-owned businesses, advocates for minority participation goals in local projects and runs an entrepreneurial award fund.",
+  "who": "Black-owned businesses and supporters in Western New York",
+  "start": "Become a member through the membership page or call the office.",
+  "phone": "716-995-0622",
+  "url": "https://wnyblackchamber.org/",
+  "source": "https://wnyblackchamber.org/",
+  "checked": "2026-12-10",
+  "address": "836 E Delavan Ave., Buffalo, NY 14215"
+ },
+ {
+  "id": "ny-black-chamber-of-commerce-nyc",
+  "name": "Black Chamber of Commerce of New York City",
+  "place": "New York City, New York",
+  "need": "business",
+  "also": [
+   "work"
+  ],
+  "what": "A nonprofit chamber incorporated in 2011 that connects minority- and women-owned businesses to procurement contracts and offers free one-on-one business technical assistance, a job board and income tax assistance.",
+  "who": "Black-owned businesses and job seekers in New York City and State",
+  "start": "Book free technical assistance online, fill out the membership application or check the job board.",
+  "phone": "212-457-1498",
+  "url": "https://bccnyc.org/",
+  "source": "https://bccnyc.org/",
+  "checked": "2026-12-10",
+  "address": "48 Wall Street, suite 1100, New York, NY 10005",
+  "ein": "452947617"
+ },
+ {
+  "id": "ny-naacp-staten-island-branch",
+  "name": "NAACP Staten Island Branch",
+  "place": "Staten Island, New York City, New York",
+  "need": "lead",
+  "also": [
+   "join",
+   "legal"
+  ],
+  "what": "The Staten Island branch of the NAACP, working since 1925 for civil rights through advocacy, public policy and direct action, with committees on legal redress, education and youth.",
+  "who": "Staten Island residents",
+  "start": "Join as an adult or youth member; general membership meetings are the fourth Tuesday of the month at 7 p.m. at the Central Family Life Center, 59 Wright St., and on Zoom.",
+  "phone": "",
+  "url": "https://statenislandnaacp.org/",
+  "source": "https://statenislandnaacp.org/membership",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-frederick-douglass-memorial-park",
+  "name": "Frederick Douglass Memorial Park",
+  "place": "Staten Island, New York City, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Established in 1935 by Harlem businessmen to combat segregated burials, it is New York City's only African American cemetery, a 17-acre historic site that also keeps vital records.",
+  "who": "Families, descendants and visitors",
+  "start": "Grounds are open daily 9 a.m. to 3 p.m.; office visits are by appointment through the contact form.",
+  "phone": "718-351-0764",
+  "url": "https://www.frederickdouglassmemorialpark.org/",
+  "source": "https://www.frederickdouglassmemorialpark.org/",
+  "checked": "2026-12-10",
+  "address": "3201 Amboy Road, Staten Island, NY 10306",
+  "ein": "130643620",
+  "email": "info@FrederickDouglassMemorialPark.org"
+ },
+ {
+  "id": "ny-bronx-health-reach",
+  "name": "Bronx Health REACH",
+  "place": "The Bronx, New York City, New York",
+  "need": "health",
+  "also": [
+   "organize"
+  ],
+  "what": "A community coalition led by the Institute for Family Health, founded in 1999 to eliminate racial and ethnic health disparities in the Bronx, working on nutrition, physical activity, vaccination rates and policy change with more than 80 member organizations.",
+  "who": "Bronx residents, churches and community groups",
+  "start": "Join the mailing list or contact the coalition through its page.",
+  "phone": "",
+  "url": "https://www.institute.org/bronx-health-reach/about/",
+  "source": "https://www.institute.org/bronx-health-reach/about/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-black-farmers-united-nys",
+  "name": "Black Farmers United NYS",
+  "place": "Statewide",
+  "need": "own",
+  "also": [
+   "aid",
+   "business"
+  ],
+  "what": "Advocates for, unifies and creates pathways to ownership for Black farmers in New York State through education, policy, networking and mutual aid, including a farmland equity series and an annual conference.",
+  "who": "Black farmers, Black food justice advocates and Black-led farm organizations",
+  "start": "Fill out the membership interest form on the Join the community page.",
+  "phone": "",
+  "url": "https://www.blackfarmersunited.org/",
+  "source": "https://www.blackfarmersunited.org/about-us",
+  "checked": "2026-12-10",
+  "ein": "933461390"
+ },
+ {
+  "id": "ny-frederick-douglass-family-initiatives",
+  "name": "Frederick Douglass Family Initiatives",
+  "place": "Rochester, New York",
+  "need": "school",
+  "also": [
+   "lead"
+  ],
+  "what": "A Rochester-based nonprofit founded by descendants of Frederick Douglass and Booker T. Washington that runs human rights and human trafficking prevention education for young people and the Frederick Douglass Books publishing imprint.",
+  "who": "Students, schools and families",
+  "start": "Contact the office or join the movement through the website.",
+  "phone": "866-960-9299",
+  "url": "https://fdfi.org/",
+  "source": "https://fdfi.org/contact-us/",
+  "checked": "2026-12-10",
+  "address": "130 E. Main Street, Rochester, NY 14604",
+  "ein": "260757405",
+  "email": "info@fdfi.org"
+ },
+ {
+  "id": "ny-westchester-black-bar-association",
+  "name": "Westchester Black Bar Association",
+  "place": "Westchester County, New York",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A local bar association of Black lawyers in Westchester County, listed among the New York State Bar Association's local and affinity bar associations.",
+  "who": "Black attorneys and law students in Westchester County",
+  "start": "Use the contact form on the association's NYSBA page.",
+  "phone": "",
+  "url": "https://nysba.org/committees/westchester-black-bar-association/",
+  "source": "https://nysba.org/committees/westchester-black-bar-association/",
+  "checked": "2026-12-10",
+  "ein": "202881407"
+ },
+ {
+  "id": "ny-rochester-black-bar-association",
+  "name": "Rochester Black Bar Association",
+  "place": "Rochester, New York",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A local bar association of Black lawyers in the Rochester area, listed among the New York State Bar Association's local and affinity bar associations.",
+  "who": "Black attorneys and law students in the Rochester area",
+  "start": "Use the contact form on the association's NYSBA page.",
+  "phone": "",
+  "url": "https://nysba.org/committees/rochester-black-bar-association/",
+  "source": "https://nysba.org/committees/rochester-black-bar-association/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-capital-district-black-hispanic-bar",
+  "name": "Capital District Black & Hispanic Bar Association",
+  "place": "Albany, New York (Capital District)",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A local bar association of Black and Hispanic lawyers in the Capital District, listed among the New York State Bar Association's local and affinity bar associations.",
+  "who": "Black and Hispanic attorneys and law students in the Albany area",
+  "start": "Use the contact form on the association's NYSBA page.",
+  "phone": "",
+  "url": "https://nysba.org/committees/capital-district-black-hispanic-bar-association/",
+  "source": "https://nysba.org/committees/capital-district-black-hispanic-bar-association/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-macon-b-allen-black-bar-association",
+  "name": "Macon B. Allen Black Bar Association",
+  "place": "Queens, New York City, New York",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "A Queens bar association of Black lawyers, listed among the New York State Bar Association's local and affinity bar associations.",
+  "who": "Black attorneys and law students in Queens",
+  "start": "Use the contact form on the association's NYSBA page.",
+  "phone": "",
+  "url": "https://nysba.org/committees/macon-b-allen-black-bar-association/",
+  "source": "https://nysba.org/committees/macon-b-allen-black-bar-association/",
+  "checked": "2026-12-10"
  }
 ]

@@ -732,5 +732,216 @@
   "url": "https://www.naacpac.org/",
   "source": "https://www.naacpac.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nj-paul-robeson-cultural-center-rutgers",
+  "name": "Paul Robeson Cultural Center, Rutgers University-New Brunswick",
+  "place": "New Brunswick, New Jersey (Piscataway campus)",
+  "need": "school",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "Founded in 1969 and widely recognized as the first Black cultural center on a U.S. college campus, it offers programs and services reflecting the history, heritage and diversity of the African diaspora, and serves as a community hub for students, alumni and the greater New Brunswick area.",
+  "who": "Rutgers students, staff, alumni and New Brunswick-area community members",
+  "start": "Visit the center, call, or use the contact form; the site also lists scholarships and student organizations.",
+  "phone": "848-445-3545",
+  "url": "https://prcc.rutgers.edu/",
+  "source": "https://prcc.rutgers.edu/about-prcc/contact-us",
+  "checked": "2026-12-10",
+  "address": "600 Bartholomew Road, Piscataway, NJ 08854",
+  "email": "prccrutgers@echo.rutgers.edu"
+ },
+ {
+  "id": "nj-black-womens-collective",
+  "name": "New Jersey Black Women's Collective",
+  "place": "Trenton, New Jersey",
+  "need": "lead",
+  "also": [
+   "work"
+  ],
+  "what": "Runs a Leadership Institute, held with Mercer County Community College, that helps emerging leaders build skills and strategies and develops a pipeline of women leaders in New Jersey.",
+  "who": "Emerging women leaders in any sector (participants of any race are welcome)",
+  "start": "Apply for the next Leadership Institute cohort on the MCCC page (the 2027 cohort runs January 16 to June 5, 2027).",
+  "phone": "",
+  "url": "https://www.mccc.edu/njbwc",
+  "source": "https://www.mccc.edu/njbwc",
+  "checked": "2026-12-10",
+  "ein": "883239083",
+  "email": "njblackwomenscollective@gmail.com"
+ },
+ {
+  "id": "nj-camden-legacy-project",
+  "name": "Camden Legacy Project (City of Camden)",
+  "place": "Camden, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A city cultural heritage initiative telling untold Camden history, especially of people of African descent, through bronze \"Stopping Stones\" plaques and roadside historic markers.",
+  "who": "Camden residents, students and visitors",
+  "start": "Read about the project and its markers on the City of Camden site, or call City Hall.",
+  "phone": "856-757-7000",
+  "url": "https://www.camdennj.gov/camden-legacy-project/",
+  "source": "https://www.camdennj.gov/camden-legacy-project/",
+  "checked": "2026-12-10",
+  "address": "520 Market Street, Camden, NJ 08102"
+ },
+ {
+  "id": "nj-black-heritage-trail",
+  "name": "New Jersey Black Heritage Trail (NJ Historical Commission)",
+  "place": "Statewide",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A state program created by law in 2022 that places historical markers at Black heritage sites across New Jersey to promote awareness of Black history, heritage and culture; the commission lists every approved site by county.",
+  "who": "Anyone exploring Black history in New Jersey, and groups that want to nominate a site",
+  "start": "Browse the approved sites list, or follow the marker nomination process on the commission's site.",
+  "phone": "609-292-6062",
+  "url": "https://nj.gov/state/historical/his-about-black-heritage-trail.shtml",
+  "source": "https://nj.gov/state/historical/his-black-heritage-trail-all-approved-sites.shtml",
+  "checked": "2026-12-10",
+  "address": "225 West State Street, 4th floor, Trenton, NJ",
+  "email": "NJBlackHeritageTrail@sos.nj.gov"
+ },
+ {
+  "id": "nj-voices-of-our-sisters",
+  "name": "Voices of Our Sisters, Inc.",
+  "place": "East Orange, New Jersey",
+  "need": "veterans",
+  "also": [
+   "housing",
+   "aid"
+  ],
+  "what": "A Black-led, Black-centered organization offering healing-centered services to people affected by systemic oppression, poverty and incarceration; its House of Grace program in East Orange and Newark provides housing, peer support, job readiness and financial literacy for veterans experiencing homelessness.",
+  "who": "Veterans experiencing homelessness, and Black women, youth and families",
+  "start": "Email the organization or use the contact form to ask about services or to volunteer at House of Grace.",
+  "phone": "",
+  "url": "https://voicesofoursisters.org/",
+  "source": "https://voicesofoursisters.org/",
+  "checked": "2026-12-10",
+  "ein": "562202838",
+  "email": "info@voicesofoursisters.org"
+ },
+ {
+  "id": "nj-paterson-huntoon-van-rensalier-site",
+  "name": "Huntoon-Van Rensalier Site and \"Slavery at the River's Edge\" (Paterson Great Falls National Historical Park)",
+  "place": "Paterson, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service shares \"Slavery at the River's Edge,\" a project by local historian Jimmy Richardson on Paterson's role in the Underground Railroad and African American history, and points visitors to the Huntoon-Van Rensalier site, a nationally designated Underground Railroad site.",
+  "who": "Anyone learning Paterson's African American history",
+  "start": "Read the project page, visit the Huntoon-Van Rensalier site downtown, and collect the Network to Freedom passport stamp at Paterson Great Falls.",
+  "phone": "",
+  "url": "https://www.nps.gov/pagr/",
+  "source": "https://www.nps.gov/pagr/learn/historyculture/-slavery-at-the-river-s-edge.htm",
+  "checked": "2026-12-10",
+  "address": "125 Broadway Street, Paterson, NJ"
+ },
+ {
+  "id": "nj-paterson-museum-african-american-timeline",
+  "name": "The Paterson Museum: African American History Timeline",
+  "place": "Paterson, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The city's history museum publishes a general timeline of African American history in Paterson, built for its 2020 exhibition \"Thus Shall They Upward, Onward Press,\" as a starting point for researchers.",
+  "who": "Researchers, students and families tracing Paterson's Black history",
+  "start": "Read the timeline online or visit the museum (open Monday to Friday, 9:30 a.m. to 4:30 p.m.).",
+  "phone": "973-321-1260",
+  "url": "https://patersonmuseum.com/",
+  "source": "https://patersonmuseum.com/african-american-history-timeline/",
+  "checked": "2026-12-10",
+  "address": "2 Market Street, Paterson, New Jersey, 07501"
+ },
+ {
+  "id": "nj-scarlet-and-black-project",
+  "name": "Scarlet and Black Project, Rutgers University",
+  "place": "New Brunswick, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Traces the history of race at Rutgers from slavery to Black Lives Matter through three books, a virtual campus tour, a digital archive of African American history at Rutgers and nearby communities, and related projects such as a New Jersey slavery records database.",
+  "who": "Researchers, students and families tracing Black history in New Jersey",
+  "start": "Use the digital archive, virtual tour and slavery records database on the project site.",
+  "phone": "",
+  "url": "https://scarletandblack.rutgers.edu/",
+  "source": "https://scarletandblack.rutgers.edu/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nj-aging-brain-health-alliance-newark",
+  "name": "Aging & Brain Health Alliance, Rutgers University-Newark",
+  "place": "Newark, New Jersey",
+  "need": "health",
+  "also": [],
+  "what": "Promotes brain health and Alzheimer's prevention for older African Americans in Greater Newark through free health education at churches, senior centers and housing sites, men's health programs, caregiver support groups, and paid research participation for people 60 and over.",
+  "who": "Older African Americans in the Greater Newark area, and churches and community groups",
+  "start": "Call to become a paid research participant or to host a free brain health program.",
+  "phone": "973-353-3673",
+  "url": "https://brainhealth.rutgers.edu/",
+  "source": "https://brainhealth.rutgers.edu/community-engagment/",
+  "checked": "2026-12-10",
+  "email": "memory@rutgers.edu"
+ },
+ {
+  "id": "nj-friends-of-the-howe-house",
+  "name": "Friends of the Howe House",
+  "place": "Montclair, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture",
+   "own"
+  ],
+  "what": "A nonprofit preserving the house of James Howe, a formerly enslaved man freed in 1817; one of the oldest standing buildings owned by an African American, it is used for education and community gatherings about African American history in New Jersey.",
+  "who": "Anyone interested in Montclair's and New Jersey's Black history",
+  "start": "Join the advocate email list, attend an event, or donate through the website.",
+  "phone": "",
+  "url": "https://www.friendsofthehowehouse.org/",
+  "source": "https://www.friendsofthehowehouse.org/",
+  "checked": "2026-12-10",
+  "address": "369 Claremont Ave, Montclair, New Jersey",
+  "ein": "884406159"
+ },
+ {
+  "id": "nj-preserve-shady-rest",
+  "name": "Historic Shady Rest Country Club (Preserve Shady Rest)",
+  "place": "Scotch Plains, New Jersey (near Plainfield)",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "Works to tell the history of Shady Rest, America's first African American-owned country club, and golf pro John Shippen Jr.; to restore the clubhouse; and to create a public museum and multi-purpose center. The clubhouse, course and pavilion can be booked for events.",
+  "who": "Golfers, history lovers and groups looking for an event space",
+  "start": "Read the history timeline, attend an event, or use the form on the site to host an event at Shady Rest.",
+  "phone": "",
+  "url": "https://preserveshadyrest.org/",
+  "source": "https://preserveshadyrest.org/",
+  "checked": "2026-12-10",
+  "ein": "463897718"
+ },
+ {
+  "id": "nj-whitesboro-historic-preservation-project",
+  "name": "Whitesboro Historic Preservation Project (Whitesboro Historical Foundation)",
+  "place": "Whitesboro, Middle Township, Cape May County, New Jersey",
+  "need": "own",
+  "also": [
+   "roots",
+   "legal"
+  ],
+  "what": "Preserves the legacy and future of Whitesboro, a Black community founded on land bought in the late 1800s by the Colored American Equitable Industrial Association led by former Congressman George H. White. It has a 10-year neighborhood revitalization plan and a legal defense fund for residents and property owners.",
+  "who": "Whitesboro residents, property owners and descendants",
+  "start": "Read the neighborhood plan, sign the petition, or donate to the legal defense fund on the site.",
+  "phone": "",
+  "url": "https://preservewhitesboro.org/",
+  "source": "https://preservewhitesboro.org/",
+  "checked": "2026-12-10",
+  "ein": "223626653"
  }
 ]

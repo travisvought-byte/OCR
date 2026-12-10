@@ -1107,5 +1107,271 @@
   "url": "https://blackchamberraleigh.com/",
   "source": "https://helix-trumpet-zhfk.squarespace.com/bcr-gala",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nc-liberation-station-bookstore",
+  "name": "Liberation Station Bookstore",
+  "place": "Raleigh, North Carolina",
+  "need": "shop",
+  "also": [
+   "gather",
+   "culture"
+  ],
+  "what": "A Black-owned children's bookstore and community space where every book is chosen to reflect the Black experience. It also holds readings, open mics, libraries and a food and pad pantry.",
+  "who": "Black children and families, and anyone looking for their books",
+  "start": "Visit the store on Saturdays (9 a.m. to 5 p.m., weekdays by appointment) or shop online through the site.",
+  "phone": "",
+  "url": "https://liberationstationbookstore.com/",
+  "source": "https://liberationstationbookstore.com/",
+  "checked": "2026-12-10",
+  "address": "430 Hill St, Raleigh, NC 27601"
+ },
+ {
+  "id": "nc-land-loss-prevention-project",
+  "name": "Land Loss Prevention Project",
+  "place": "Durham, North Carolina",
+  "need": "legal",
+  "also": [
+   "own",
+   "housing"
+  ],
+  "what": "Founded in 1982 by the North Carolina Association of Black Lawyers to curb the loss of Black-owned land. It gives free legal help to eligible limited-resource farmers and low-income landowners facing the loss of farms, land or homes, plus estate planning education and referrals.",
+  "who": "Black and limited-resource farmers, landowners and homeowners in North Carolina",
+  "start": "Call or email the office; contacting LLPP does not by itself create an attorney-client relationship.",
+  "phone": "919-682-5969",
+  "url": "https://www.landloss.org/",
+  "source": "https://www.landloss.org/services/index.html",
+  "checked": "2026-12-10",
+  "address": "401 N. Mangum Street, 2nd Fl, Durham, NC 27701",
+  "email": "llppinfo@landloss.org",
+  "ein": "561348982"
+ },
+ {
+  "id": "nc-black-farmers-market",
+  "name": "Black Farmers Market",
+  "place": "Durham and Raleigh, North Carolina",
+  "need": "aid",
+  "also": [
+   "shop",
+   "business"
+  ],
+  "what": "A market that supports Black farmers and entrepreneurs and makes fresh food more affordable through SNAP/EBT, Double Bucks, senior nutrition programs and free produce distributions. It also runs vendor workshops, wholesale partnerships and the WHOLE SUM farm stand.",
+  "who": "Shoppers in the Triangle and Black farmers and food entrepreneurs",
+  "start": "The market reopens in April 2027; check the site for dates, or apply to vend there.",
+  "phone": "",
+  "url": "https://blackfarmersmkt.org/",
+  "source": "https://blackfarmersmkt.org/",
+  "checked": "2026-12-10",
+  "ein": "872075264"
+ },
+ {
+  "id": "nc-greater-durham-black-chamber",
+  "name": "Greater Durham Black Chamber of Commerce",
+  "place": "Durham, North Carolina",
+  "need": "business",
+  "also": [
+   "fund",
+   "join"
+  ],
+  "what": "A nonprofit that invests in Black entrepreneurs and businesses through advocacy, access to capital, access to contracts, entrepreneurial training and ecosystem development. Members get a directory listing, webinars and one-on-one technical assistance.",
+  "who": "Black business owners and entrepreneurs in the Durham area",
+  "start": "Apply through the Join Now link on the site, or request technical assistance with the online form.",
+  "phone": "",
+  "url": "https://gdbcc.org/",
+  "source": "https://gdbcc.org/",
+  "checked": "2026-12-10",
+  "address": "1800 MLK Parkway, Suite 203, Durham, NC 27707",
+  "email": "thegdbcc@gmail.com",
+  "ein": "800317274"
+ },
+ {
+  "id": "nc-uncw-upperman-african-american-cultural-center",
+  "name": "Upperman African American Cultural Center (UNCW)",
+  "place": "Wilmington, North Carolina",
+  "need": "gather",
+  "also": [
+   "school",
+   "culture"
+  ],
+  "what": "A campus living room where students study, meet and attend lectures, with mentoring through the Excellence Project, scholarships and a permanent art collection on the African American experience. It is open to all students.",
+  "who": "UNC Wilmington students, and community members attending its programs",
+  "start": "Stop by the center on the UNCW campus or join the Excellence Project as a mentee or peer mentor.",
+  "phone": "",
+  "url": "https://www.uncw.edu/seahawk-life/get-involved/students/african-american-cultural-center/",
+  "source": "https://www.uncw.edu/seahawk-life/get-involved/students/african-american-cultural-center/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nc-somerset-place",
+  "name": "Somerset Place State Historic Site",
+  "place": "Creswell, Washington County, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A state historic site on a former plantation where enslaved people worked from 1785 to 1865. Its tour covers the lives of the enslaved community, free Black people and others, with reconstructed homes where enslaved families lived.",
+  "who": "Visitors, students and descendants researching eastern North Carolina history",
+  "start": "Visit Tuesday to Saturday, 9 a.m. to 5 p.m.; admission and self-guided tours are free, guided tours have a small fee.",
+  "phone": "252-379-6020",
+  "url": "https://historicsites.nc.gov/all-sites/somerset-place",
+  "source": "https://historicsites.nc.gov/all-sites/somerset-place/history",
+  "checked": "2026-12-10",
+  "address": "2572 Lake Shore Road, Creswell, N.C. 27928",
+  "email": "somerset@dncr.nc.gov"
+ },
+ {
+  "id": "nc-charlotte-hawkins-brown-museum",
+  "name": "Charlotte Hawkins Brown Museum",
+  "place": "Gibsonville, Guilford County, North Carolina",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A state historic site on the campus of Palmer Memorial Institute, the school Dr. Charlotte Hawkins Brown founded in 1902 for African American students. It ties Dr. Brown and the school to African American, women's and education history in North Carolina.",
+  "who": "Visitors, students and families near Greensboro",
+  "start": "Visit Tuesday to Saturday, 9 a.m. to 5 p.m.; admission is free, with a small fee for guided tours.",
+  "phone": "336-449-3310",
+  "url": "https://historicsites.nc.gov/all-sites/charlotte-hawkins-brown-museum",
+  "source": "https://historicsites.nc.gov/all-sites/charlotte-hawkins-brown-museum",
+  "checked": "2026-12-10",
+  "address": "6136 Burlington Road, Gibsonville, NC 27249",
+  "email": "chb@dncr.nc.gov"
+ },
+ {
+  "id": "nc-town-of-princeville",
+  "name": "Town of Princeville",
+  "place": "Princeville, Edgecombe County, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Settled by freed Black people in 1865 as Freedom Hill and incorporated in 1885, Princeville was the state's first town founded by African Americans, according to the N.C. Department of Natural and Cultural Resources.",
+  "who": "Visitors and anyone tracing Black history in eastern North Carolina near Rocky Mount",
+  "start": "Contact Town Hall or check the town site for the museum, the Freedom Hill marker and community events.",
+  "phone": "252-823-1057",
+  "url": "https://www.townofprinceville.gov/",
+  "source": "https://www.dncr.nc.gov/blog/2016/02/20/princeville-founded-african-americans-incorporated-1885",
+  "checked": "2026-12-10",
+  "address": "201 South Main St., Princeville, NC 27886"
+ },
+ {
+  "id": "nc-piedmont-black-nurses-association",
+  "name": "Piedmont Black Nurses Association",
+  "place": "Charlotte, North Carolina",
+  "need": "health",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "A chapter of the National Black Nurses Association, chartered in 2019, that works on health disparities in underrepresented communities through advocacy, member support and community health outreach. It also offers scholarships.",
+  "who": "Nurses and nursing students, and communities in the Charlotte area",
+  "start": "Apply for membership or a scholarship, or submit a community outreach request through the site.",
+  "phone": "",
+  "url": "https://piedmontbna.nbna.org/",
+  "source": "https://piedmontbna.nbna.org/about/",
+  "checked": "2026-12-10",
+  "ein": "833717209"
+ },
+ {
+  "id": "nc-durham-links-chapter",
+  "name": "The Links, Incorporated, Durham (NC) Chapter",
+  "place": "Durham, North Carolina",
+  "need": "join",
+  "also": [
+   "health"
+  ],
+  "what": "A chapter of The Links, Incorporated, chartered in 1958 by sixteen Black women in Durham. It holds community service programs and events such as the Black Family Wellness Expo, the Link 5K and the Shades of Green fashion show.",
+  "who": "Durham families who attend its programs; membership is by the chapter's own process",
+  "start": "Attend a chapter event listed on the site, such as the Black Family Wellness Expo.",
+  "phone": "",
+  "url": "https://durhamnclinks.org/",
+  "source": "https://durhamnclinks.org/about/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nc-malloy-jordan-east-winston-heritage-center",
+  "name": "Malloy/Jordan East Winston Heritage Center",
+  "place": "Winston-Salem, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture",
+   "gather"
+  ],
+  "what": "A Forsyth County Public Library branch whose mission is to preserve African American heritage, history and culture. Its photo collection includes most Atkins High School graduation class photos from the 1930s to 1971.",
+  "who": "Anyone researching Black history and families in Winston-Salem",
+  "start": "Visit Monday to Thursday 9 a.m. to 8 p.m., Friday 9 to 6 or Saturday 10 to 5, or call the branch.",
+  "phone": "336-703-2950",
+  "url": "https://www.forsythcountync.gov/library/malloyjordan/about_us.aspx",
+  "source": "https://www.forsythcountync.gov/library/malloyjordan/about_us.aspx",
+  "checked": "2026-12-10",
+  "address": "1110 East Seventh Street, Winston-Salem, NC 27101"
+ },
+ {
+  "id": "nc-cape-fear-committee-african-american-heritage",
+  "name": "Cape Fear Committee on African American Heritage",
+  "place": "Fayetteville, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A standing committee of the Museum of the Cape Fear Historical Complex that helps the museum collect, preserve and interpret African American history in the Cape Fear region. It keeps a database of African American sites and works on programs, youth involvement and exhibits.",
+  "who": "Fayetteville and Cumberland County residents interested in local Black history",
+  "start": "Contact the Museum of the Cape Fear to learn about the committee's programs.",
+  "phone": "910-500-4240",
+  "url": "https://museumofthecapefear.ncdcr.gov/cape-fear-committee-african-american-heritage",
+  "source": "https://museumofthecapefear.ncdcr.gov/cape-fear-committee-african-american-heritage",
+  "checked": "2026-12-10",
+  "address": "801 Arsenal Ave., Fayetteville, NC 28305"
+ },
+ {
+  "id": "nc-first-light-of-freedom-memorial",
+  "name": "First Light of Freedom Memorial",
+  "place": "Manteo, Roanoke Island, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A memorial to the formerly enslaved people who found freedom on Roanoke Island during the Civil War and to the Freedmen's Colony there from 1862 to 1867. It is part of the National Underground Railroad Network to Freedom.",
+  "who": "Visitors to the Outer Banks and descendants of the Freedmen's Colony",
+  "start": "Visit the memorial; the National Park Service page lists exhibits and wheelchair access.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/000/first-light-of-freedom-memorial.htm",
+  "source": "https://www.nps.gov/places/000/first-light-of-freedom-memorial.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nc-black-child-development-carolinas",
+  "name": "Black Child Development-Carolinas (BCD-Carolinas)",
+  "place": "Charlotte, North Carolina",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "Founded in 2005 as Black Child Development - Charlotte, it works for Black and Brown children and families through culturally responsive education, literacy, family engagement, health and wellness, and policy work. It runs camps and afterschool programs.",
+  "who": "Black and Brown children and their families in Mecklenburg and nearby counties",
+  "start": "Become a member, volunteer or attend a free event listed on the site.",
+  "phone": "",
+  "url": "https://bcdicarolinas.org/",
+  "source": "https://bcdicarolinas.org/contact-us",
+  "checked": "2026-12-10",
+  "address": "416 Mccullough Drive, Charlotte, North Carolina 28262"
+ },
+ {
+  "id": "nc-historic-stagville",
+  "name": "Historic Stagville",
+  "place": "Durham, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A state historic site on a former plantation where the Bennehan and Cameron families enslaved more than 900 people. It teaches the history of slavery through preservation, research, genealogy and descendant engagement, and keeps the Horton Grove slave quarters (c. 1851).",
+  "who": "Visitors, students and descendants",
+  "start": "Visit Tuesday to Saturday, 9 a.m. to 5 p.m.; admission and outdoor self-guided tours are free, guided tours are $2 plus tax.",
+  "phone": "919-620-0120",
+  "url": "https://historicsites.nc.gov/all-sites/historic-stagville",
+  "source": "https://historicsites.nc.gov/all-sites/historic-stagville",
+  "checked": "2026-12-10",
+  "address": "5828 Old Oxford Highway, Durham, N.C. 27712",
+  "email": "stagville@dncr.nc.gov"
  }
 ]

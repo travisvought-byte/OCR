@@ -1021,5 +1021,178 @@
   "url": "https://www.vbibaltimore.org/",
   "source": "https://www.vbibaltimore.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-harriet-tubman-underground-railroad-nhp",
+  "name": "Harriet Tubman Underground Railroad National Historical Park and Visitor Center",
+  "place": "Church Creek, Dorchester County, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Preserves the landscape where Harriet Tubman lived enslaved and escaped. The visitor center has exhibits, a film, a research library and a legacy garden.",
+  "who": "Anyone; families, students, groups",
+  "start": "Visit the visitor center; groups of ten or more can register for ranger-led programs with the Maryland Park Service.",
+  "phone": "410-221-2290",
+  "url": "https://www.nps.gov/hatu/",
+  "source": "https://www.nps.gov/hatu/planyourvisit/basicinfo.htm",
+  "checked": "2026-12-10",
+  "address": "4068 Golden Hill Road, Church Creek, MD 21622"
+ },
+ {
+  "id": "md-doleman-black-heritage-museum",
+  "name": "Doleman Black Heritage Museum",
+  "place": "Hagerstown, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Collects, preserves and shares the African American heritage of Hagerstown and Washington County through artifacts, exhibits and community programs, including the city's Juneteenth celebration.",
+  "who": "Anyone; Washington County residents and visitors",
+  "start": "Call 301-797-5019 and leave a message to arrange a visit by appointment.",
+  "phone": "301-797-5019",
+  "url": "https://www.dolemanblackheritagemuseum.org/",
+  "source": "https://www.dolemanblackheritagemuseum.org/",
+  "checked": "2026-12-10",
+  "address": "33-35 West Washington Street, Room 210 Hagerstown, Maryland 21740",
+  "ein": "331213124"
+ },
+ {
+  "id": "md-aarch-society-frederick",
+  "name": "African American Resources Cultural and Heritage Society (AARCH)",
+  "place": "Frederick, Maryland",
+  "need": "culture",
+  "also": [
+   "roots",
+   "join"
+  ],
+  "what": "Preserves and shares African American history and culture in Frederick County. It has opened the African American Heritage Center in downtown Frederick and runs historic walking and bus tours.",
+  "who": "Anyone; Frederick County residents and visitors",
+  "start": "Book a walking or bus tour, request a speaker, or become a member through the site.",
+  "phone": "",
+  "url": "https://aarchsociety.org/",
+  "source": "https://aarchsociety.org/",
+  "checked": "2026-12-10",
+  "ein": "320213170"
+ },
+ {
+  "id": "md-howard-county-center-african-american-culture",
+  "name": "Howard County Center of African American Culture",
+  "place": "Columbia, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 1987, the center's museum and research library hold over 150 years of Howard County African American history, with exhibits on the Underground Railroad, civil rights and the African diaspora.",
+  "who": "Anyone; families, students, researchers",
+  "start": "Visit Saturday 10 AM to 2 PM or Sunday 2 to 5 PM, or schedule a tour by phone.",
+  "phone": "410-715-1921",
+  "url": "https://hccaac.org/",
+  "source": "https://hccaac.org/",
+  "checked": "2026-12-10",
+  "address": "5434 Vantage Point Road, Columbia, Maryland, 21044",
+  "ein": "521547536"
+ },
+ {
+  "id": "md-charles-chipman-cultural-center",
+  "name": "Charles H. Chipman Cultural Center",
+  "place": "Salisbury, Maryland",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Opened in 1994, the center is the anchor of historic Black Salisbury, with exhibits of African American history and culture and events such as jazz, gospel shows, plays and NAACP meetings.",
+  "who": "Anyone on the Eastern Shore",
+  "start": "Call or email to schedule a visit or rent the space.",
+  "phone": "410-860-9290",
+  "url": "https://www.chipmancenter.org/",
+  "source": "https://www.chipmancenter.org/",
+  "checked": "2026-12-10",
+  "email": "chipmancenter@comcast.net",
+  "ein": "521393940"
+ },
+ {
+  "id": "md-black-arts-district-baltimore",
+  "name": "Black Arts District (Pennsylvania Avenue Black Arts & Entertainment District)",
+  "place": "Baltimore, Maryland (West Baltimore)",
+  "need": "culture",
+  "also": [
+   "work",
+   "organize"
+  ],
+  "what": "Supports Black creatives and revitalization along Pennsylvania Avenue in West Baltimore through arts, culture and historic preservation. Programs include DewMore Baltimore youth poetry, a creative internship and an artist registry.",
+  "who": "Black artists, young people and West Baltimore residents",
+  "start": "Join the artist registry, apply for sponsorship or check the district calendar on the site.",
+  "phone": "",
+  "url": "https://www.blackartsdistrict.org/",
+  "source": "https://www.blackartsdistrict.org/",
+  "checked": "2026-12-10",
+  "address": "12 W Madison St Baltimore, MD 21201",
+  "ein": "844432820"
+ },
+ {
+  "id": "md-columbia-links-scholarship",
+  "name": "The Columbia (MD) Chapter of The Links, Incorporated: Scholarship",
+  "place": "Columbia, Maryland",
+  "need": "school",
+  "also": [
+   "join"
+  ],
+  "what": "For over 20 years the chapter has given scholarships to graduating Howard County high school seniors of African American descent, along with mentoring and career support.",
+  "who": "Howard County high school seniors of African American descent",
+  "start": "Download the application from the scholarship page; the 2026 deadline was April 3, so check for the next cycle.",
+  "phone": "",
+  "url": "https://www.columbiamdlinks.org/",
+  "source": "https://www.columbiamdlinks.org/scholarship",
+  "checked": "2026-12-10",
+  "email": "columbiamdlinks.sty@gmail.com"
+ },
+ {
+  "id": "md-ncnw-prince-georges-county-section",
+  "name": "Prince George's County Section, National Council of Negro Women",
+  "place": "Prince George's County, Maryland",
+  "need": "join",
+  "also": [
+   "organize"
+  ],
+  "what": "A nonprofit section of NCNW, organized in 1980, working to improve the quality of life for women and families in Prince George's County and carrying out the national council's programs.",
+  "who": "Women in Prince George's County",
+  "start": "Email the section or use the Join Us link on the site to become a member.",
+  "phone": "",
+  "url": "https://www.ncnwpgc.org/",
+  "source": "https://www.ncnwpgc.org/",
+  "checked": "2026-12-10",
+  "email": "ncnwpgcmembership@gmail.com"
+ },
+ {
+  "id": "md-black-and-missing-foundation",
+  "name": "Black and Missing Foundation",
+  "place": "Hyattsville, Prince George's County, Maryland",
+  "need": "aid",
+  "also": [],
+  "what": "Founded in 2008, the foundation raises awareness of missing persons of color, gives families tools and a place to share profiles of missing loved ones, and teaches personal safety.",
+  "who": "Families of missing Black people and people of color, nationwide",
+  "start": "Use the site's Report a Missing Person form; cases are confirmed with the police case number before posting.",
+  "phone": "877-972-2634",
+  "url": "https://blackandmissinginc.com/",
+  "source": "https://blackandmissinginc.com/about/",
+  "checked": "2026-12-10",
+  "ein": "261789891"
+ },
+ {
+  "id": "md-legacy-of-slavery-in-maryland",
+  "name": "Legacy of Slavery in Maryland (Maryland State Archives)",
+  "place": "Annapolis, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Maryland State Archives program with the Finding Freedom Database: transcribed runaway advertisements, jail notices, census records, slave statistics and penitentiary records, plus published research.",
+  "who": "Genealogists, students and anyone researching enslaved ancestors",
+  "start": "Search the Finding Freedom Database on the site.",
+  "phone": "",
+  "url": "https://losim.msa.maryland.gov/",
+  "source": "https://losim.msa.maryland.gov/",
+  "checked": "2026-12-10"
  }
 ]

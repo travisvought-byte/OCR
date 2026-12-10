@@ -627,6 +627,7 @@
 "Wilmington"
 ]
 ],
+"FL|American Beach (Amelia Island), Nassau County, Florida": [],
 "FL|Bartow, Florida": [
 [
 27.8964,
@@ -655,6 +656,13 @@
 "Daytona Beach"
 ]
 ],
+"FL|Delray Beach, Florida": [
+[
+26.4615,
+-80.0728,
+"Delray Beach"
+]
+],
 "FL|Eatonville, Florida": [
 [
 28.6147,
@@ -667,6 +675,13 @@
 26.1223,
 -80.1434,
 "Fort Lauderdale"
+]
+],
+"FL|Fort Myers, Florida": [
+[
+26.6217,
+-81.8406,
+"Fort Myers"
 ]
 ],
 "FL|Fort Walton Beach, Florida": [
@@ -739,6 +754,13 @@
 "Miramar"
 ]
 ],
+"FL|North Miami, Florida": [
+[
+25.8901,
+-80.1867,
+"North Miami"
+]
+],
 "FL|Opa-locka, Florida": [
 [
 25.9023,
@@ -746,7 +768,21 @@
 "Opa-locka"
 ]
 ],
+"FL|Opa-locka, Florida (Miami-Dade County)": [
+[
+25.9023,
+-80.2503,
+"Opa-locka"
+]
+],
 "FL|Orlando, Florida": [
+[
+28.5383,
+-81.3792,
+"Orlando"
+]
+],
+"FL|Orlando, Florida (Central Florida)": [
 [
 28.5383,
 -81.3792,
@@ -929,6 +965,13 @@
 "Columbus"
 ]
 ],
+"GA|Conyers and south metro Atlanta, Georgia": [
+[
+33.6676,
+-84.0177,
+"Conyers"
+]
+],
 "GA|Decatur, Georgia": [
 [
 33.7748,
@@ -1061,6 +1104,7 @@
 "Roswell"
 ]
 ],
+"GA|Sapelo Island and McIntosh County, Georgia": [],
 "GA|Sapelo Island, Georgia": [],
 "GA|Savannah, Georgia": [
 [
@@ -1081,6 +1125,13 @@
 33.8573,
 -84.0199,
 "Snellville"
+]
+],
+"GA|St. Simons Island and Glynn County, Georgia": [
+[
+31.1505,
+-81.3695,
+"Saint Simons Island"
 ]
 ],
 "GA|Statewide": [],
@@ -1792,6 +1843,13 @@
 "Bowie"
 ]
 ],
+"MD|Church Creek, Dorchester County, Maryland": [
+[
+39.3318,
+-76.6863,
+"Dorchester"
+]
+],
 "MD|Clinton, Maryland": [
 [
 38.7651,
@@ -1806,11 +1864,39 @@
 "College Park"
 ]
 ],
+"MD|Columbia, Maryland": [
+[
+39.2404,
+-76.8394,
+"Columbia"
+]
+],
 "MD|Denton, Maryland": [
 [
 38.8846,
 -75.8272,
 "Denton"
+]
+],
+"MD|Frederick, Maryland": [
+[
+39.4143,
+-77.4105,
+"Frederick"
+]
+],
+"MD|Hagerstown, Maryland": [
+[
+39.6418,
+-77.72,
+"Hagerstown"
+]
+],
+"MD|Hyattsville, Prince George's County, Maryland": [
+[
+38.9559,
+-76.9455,
+"Hyattsville"
 ]
 ],
 "MD|Lanham, Maryland": [
@@ -1868,6 +1954,13 @@
 38.2029,
 -75.6924,
 "Princess Anne"
+]
+],
+"MD|Salisbury, Maryland": [
+[
+38.3607,
+-75.5994,
+"Salisbury"
 ]
 ],
 "MD|Sandy Spring, Maryland": [
@@ -2298,6 +2391,25 @@
 "Charlotte"
 ]
 ],
+"NC|Creswell, Washington County, North Carolina": [
+[
+35.5466,
+-77.0522,
+"Washington"
+]
+],
+"NC|Durham and Raleigh, North Carolina": [
+[
+35.994,
+-78.8986,
+"Durham"
+],
+[
+35.7721,
+-78.6386,
+"Raleigh"
+]
+],
 "NC|Durham, North Carolina": [
 [
 35.994,
@@ -2317,6 +2429,13 @@
 35.0527,
 -78.8784,
 "Fayetteville"
+]
+],
+"NC|Gibsonville, Guilford County, North Carolina": [
+[
+36.1057,
+-79.5422,
+"Gibsonville"
 ]
 ],
 "NC|Goldsboro, North Carolina": [
@@ -2340,11 +2459,25 @@
 "Jacksonville"
 ]
 ],
+"NC|Manteo, Roanoke Island, North Carolina": [
+[
+35.9082,
+-75.6757,
+"Manteo"
+]
+],
 "NC|Oxford, North Carolina": [
 [
 36.3107,
 -78.5908,
 "Oxford"
+]
+],
+"NC|Princeville, Edgecombe County, North Carolina": [
+[
+35.8896,
+-77.5322,
+"Princeville"
 ]
 ],
 "NC|Raleigh and Durham, North Carolina": [
@@ -2504,6 +2637,13 @@
 "Hackensack"
 ]
 ],
+"NJ|Camden, New Jersey": [
+[
+39.926,
+-75.1196,
+"Camden"
+]
+],
 "NJ|East Brunswick, New Jersey": [
 [
 40.4279,
@@ -2562,6 +2702,13 @@
 "New Brunswick"
 ]
 ],
+"NJ|New Brunswick, New Jersey (Piscataway campus)": [
+[
+40.4862,
+-74.4518,
+"New Brunswick"
+]
+],
 "NJ|Newark, New Jersey": [
 [
 40.7357,
@@ -2575,6 +2722,13 @@
 40.7357,
 -74.1724,
 "Newark"
+]
+],
+"NJ|Paterson, New Jersey": [
+[
+40.9168,
+-74.1718,
+"Paterson"
 ]
 ],
 "NJ|Piscataway, New Jersey": [
@@ -2596,6 +2750,13 @@
 40.3471,
 -74.0643,
 "Red Bank"
+]
+],
+"NJ|Scotch Plains, New Jersey (near Plainfield)": [
+[
+40.6554,
+-74.3899,
+"Scotch Plains"
 ]
 ],
 "NJ|Sewell, New Jersey": [
@@ -2623,6 +2784,13 @@
 ]
 ],
 "NJ|Trenton, New Jersey (statewide)": [],
+"NJ|Whitesboro, Middle Township, Cape May County, New Jersey": [
+[
+39.039,
+-74.8568,
+"Whitesboro"
+]
+],
 "NM|Albuquerque, New Mexico": [
 [
 35.0845,
@@ -2721,6 +2889,20 @@
 "Albany"
 ]
 ],
+"NY|Albany, New York (Capital District)": [
+[
+42.6526,
+-73.7562,
+"Albany"
+]
+],
+"NY|Auburn, New York": [
+[
+42.9317,
+-76.5661,
+"Auburn"
+]
+],
 "NY|Binghamton, New York": [
 [
 42.0987,
@@ -2764,6 +2946,13 @@
 ]
 ],
 "NY|Buffalo, New York": [
+[
+42.8865,
+-78.8784,
+"Buffalo"
+]
+],
+"NY|Buffalo, New York (East Side)": [
 [
 42.8865,
 -78.8784,
@@ -2826,11 +3015,25 @@
 "Harlem"
 ]
 ],
+"NY|Harlem, New York": [
+[
+40.8079,
+-73.9454,
+"Harlem"
+]
+],
 "NY|Harlem, New York City, New York": [
 [
 40.8079,
 -73.9454,
 "Harlem"
+]
+],
+"NY|Hempstead, Long Island, New York": [
+[
+40.7062,
+-73.6187,
+"Hempstead"
 ]
 ],
 "NY|Huntington, New York": [
@@ -2896,6 +3099,13 @@
 "New Rochelle"
 ]
 ],
+"NY|New York City (all five boroughs), New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|New York City, New York": [
 [
 40.7143,
@@ -2910,6 +3120,7 @@
 "New York City"
 ]
 ],
+"NY|New York, New York (national office)": [],
 "NY|Peekskill, New York": [
 [
 41.2901,
@@ -2932,6 +3143,13 @@
 ]
 ],
 "NY|Queens, New York": [
+[
+40.6815,
+-73.8365,
+"Queens"
+]
+],
+"NY|Queens, New York City, New York": [
 [
 40.6815,
 -73.8365,
@@ -2966,6 +3184,13 @@
 "Spring Valley"
 ]
 ],
+"NY|Staten Island, New York City, New York": [
+[
+40.5623,
+-74.1399,
+"Staten Island"
+]
+],
 "NY|Statewide": [],
 "NY|Syracuse, New York": [
 [
@@ -2979,6 +3204,13 @@
 40.8499,
 -73.8664,
 "The Bronx"
+]
+],
+"NY|Westchester County, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|White Plains, New York": [
@@ -3077,6 +3309,20 @@
 "Ardmore"
 ]
 ],
+"PA|Bethlehem, Pennsylvania (Lehigh Valley)": [
+[
+40.6259,
+-75.3705,
+"Bethlehem"
+]
+],
+"PA|Chester, Pennsylvania": [
+[
+39.8475,
+-75.3578,
+"Chester"
+]
+],
 "PA|Cheyney, Pennsylvania": [
 [
 39.961,
@@ -3103,6 +3349,20 @@
 41.2123,
 -80.4967,
 "Farrell"
+]
+],
+"PA|Harrisburg, Pennsylvania": [
+[
+40.2737,
+-76.8844,
+"Harrisburg"
+]
+],
+"PA|Lancaster, Pennsylvania": [
+[
+40.0379,
+-76.3055,
+"Lancaster"
 ]
 ],
 "PA|Lincoln University, Pennsylvania": [
@@ -3530,6 +3790,20 @@
 "Beaumont"
 ]
 ],
+"TX|Brazoria, Texas": [
+[
+29.0444,
+-95.5691,
+"Brazoria"
+]
+],
+"TX|Bryan, Texas": [
+[
+30.6744,
+-96.37,
+"Bryan"
+]
+],
 "TX|Collin County, Texas": [
 [
 33.1976,
@@ -3563,6 +3837,13 @@
 33.2148,
 -97.1331,
 "Denton"
+]
+],
+"TX|Fort Davis, Texas": [
+[
+30.5882,
+-103.8946,
+"Fort Davis"
 ]
 ],
 "TX|Fort Worth, Texas": [

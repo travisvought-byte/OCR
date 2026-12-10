@@ -1486,5 +1486,236 @@
   "url": "https://blackchambergwinnett.com/",
   "source": "https://blackchambergwinnett.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ga-historic-district-development-corporation",
+  "name": "Historic District Development Corporation (HDDC)",
+  "place": "Atlanta, Georgia",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "what": "A community development corporation working since 1980 in the Sweet Auburn and Martin Luther King, Jr. historic district, focused on non-displacement, historic preservation and affordable housing in the Old Fourth Ward. It reports more than 100 single-family homes built or restored.",
+  "who": "Residents and businesses of Sweet Auburn and the Old Fourth Ward",
+  "start": "Contact HDDC by phone or email, or visit its office on Auburn Avenue.",
+  "phone": "404-215-9095",
+  "url": "https://hddc.org/",
+  "source": "https://hddc.org/",
+  "checked": "2026-12-10",
+  "address": "522 Auburn Avenue Atlanta, GA 30312",
+  "email": "contact@hddc.org",
+  "ein": "581447368"
+ },
+ {
+  "id": "ga-savannah-association-of-realtists",
+  "name": "Savannah Association of Realtists",
+  "place": "Savannah, Georgia",
+  "need": "housing",
+  "also": [
+   "business",
+   "join"
+  ],
+  "what": "A Savannah local board of the National Association of Real Estate Brokers (NAREB), the REALTIST trade group that works on Black homeownership and publishes the State of Housing in Black America report.",
+  "who": "Real estate professionals and home buyers in the Savannah area",
+  "start": "Find the board in NAREB's local board directory and ask about membership or a REALTIST referral.",
+  "phone": "",
+  "url": "https://www.nareb.com/local-board-directory",
+  "source": "https://www.nareb.com/local-board-directory",
+  "checked": "2026-12-10",
+  "ein": "421724360"
+ },
+ {
+  "id": "ga-metro-south-atlanta-realtists",
+  "name": "Metro South Atlanta Realtists",
+  "place": "Conyers and south metro Atlanta, Georgia",
+  "need": "housing",
+  "also": [
+   "business",
+   "join"
+  ],
+  "what": "A south metro Atlanta local board of the National Association of Real Estate Brokers (NAREB), the REALTIST trade group that works on Black homeownership.",
+  "who": "Real estate professionals and home buyers in south metro Atlanta",
+  "start": "Find the board in NAREB's local board directory and ask about membership or a REALTIST referral.",
+  "phone": "",
+  "url": "https://www.nareb.com/local-board-directory",
+  "source": "https://www.nareb.com/local-board-directory",
+  "checked": "2026-12-10",
+  "ein": "853664410"
+ },
+ {
+  "id": "ga-empire-board-of-realtists",
+  "name": "Empire Board of Realtists",
+  "place": "Atlanta, Georgia",
+  "need": "housing",
+  "also": [
+   "business",
+   "join"
+  ],
+  "what": "An Atlanta local board of the National Association of Real Estate Brokers (NAREB), the REALTIST trade group that works on Black homeownership.",
+  "who": "Real estate professionals and home buyers in metro Atlanta",
+  "start": "Find the board in NAREB's local board directory and ask about membership or a REALTIST referral.",
+  "phone": "",
+  "url": "https://www.nareb.com/local-board-directory",
+  "source": "https://www.nareb.com/local-board-directory",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ga-georgia-coalition-for-the-peoples-agenda",
+  "name": "Georgia Coalition for the People's Agenda",
+  "place": "Atlanta, Georgia",
+  "need": "lead",
+  "also": [
+   "organize"
+  ],
+  "what": "A voter engagement coalition founded by Dr. Joseph E. Lowery, active across Georgia with volunteers and offices, and running a ride-to-the-polls line for Georgia voters.",
+  "who": "Georgia voters and volunteers",
+  "start": "Volunteer or get updates through the site; for a ride to the polls call 1-877-524-8683.",
+  "phone": "404-653-1199",
+  "url": "https://thepeoplesagenda.org/",
+  "source": "https://thepeoplesagenda.org/",
+  "checked": "2026-12-10",
+  "address": "501 Pulliam St SW #310, Atlanta, GA 30312",
+  "email": "info@thepeoplesagenda.org",
+  "ein": "311770856"
+ },
+ {
+  "id": "ga-athens-justice-and-memory-project",
+  "name": "Athens Justice and Memory Project",
+  "place": "Athens, Georgia",
+  "need": "lead",
+  "also": [
+   "roots"
+  ],
+  "what": "A resident-led Athens-Clarke County committee addressing the history and impact of urban renewal, charged with working with Linnentown residents and descendants toward recognition and redress for Black communities harmed by urban renewal.",
+  "who": "Linnentown descendants and Athens residents whose neighborhoods were affected by urban renewal",
+  "start": "Read the agendas, minutes and video linked on the county page, and contact Athens-Clarke County through the page.",
+  "phone": "",
+  "url": "https://www.accgov.com/linnentown",
+  "source": "https://www.accgov.com/linnentown",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ga-sapelo-strong",
+  "name": "Sapelo Strong, Inc.",
+  "place": "Sapelo Island and McIntosh County, Georgia",
+  "need": "aid",
+  "also": [
+   "culture"
+  ],
+  "what": "A 501(c)(3) formed after the October 19, 2024 Marsh Landing dock tragedy to give financial aid and long-term support to the Sapelo Island Gullah Geechee community, backed by a coalition that includes SICARS and the Hog Hammock Community Foundation.",
+  "who": "Sapelo Island Gullah Geechee families and descendants",
+  "start": "Use the Request Assistance, Donate or Volunteer links on the site.",
+  "phone": "",
+  "url": "https://www.sapelostrong.org/",
+  "source": "https://www.sapelostrong.org/",
+  "checked": "2026-12-10",
+  "ein": "332277969"
+ },
+ {
+  "id": "ga-macon-black-pages",
+  "name": "Macon-Middle Georgia Black Pages",
+  "place": "Macon, Georgia",
+  "need": "business",
+  "also": [
+   "shop"
+  ],
+  "what": "An annual Black resource guide published since 1991 that promotes and showcases African American businesses in the Middle Georgia region.",
+  "who": "People looking for Black-owned businesses in Middle Georgia, and owners who want to be listed",
+  "start": "Call the office on weekdays or visit the Black Pages website listed by Visit Macon.",
+  "phone": "478-464-0074",
+  "url": "https://maconblackpages.com/",
+  "source": "https://visitmacon.org/directory/macon-black-pages/",
+  "checked": "2026-12-10",
+  "address": "590 D.T. Walton Way Macon, Georgia"
+ },
+ {
+  "id": "ga-douglass-theatre",
+  "name": "Douglass Theatre",
+  "place": "Macon, Georgia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A Macon theatre built in 1921 by Charles Douglass for Black performers and audiences during segregation, restored in 1996, that now hosts concerts, films and festivals and programs on Black/African American history plus arts education.",
+  "who": "Anyone; arts education for young artists",
+  "start": "Check the event calendar and buy tickets on the site, or call the theatre.",
+  "phone": "478-742-2000",
+  "url": "https://www.douglasstheatre.org/",
+  "source": "https://www.douglasstheatre.org/about-douglass-theatre/",
+  "checked": "2026-12-10",
+  "address": "355 Martin Luther King, Jr., Blvd Macon, GA 31201",
+  "email": "info@douglasstheatre.org",
+  "ein": "582144806"
+ },
+ {
+  "id": "ga-morton-theatre",
+  "name": "Morton Theatre",
+  "place": "Athens, Georgia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Built in 1910 by Monroe Bowers \"Pink\" Morton, one of the oldest surviving vaudeville theatres in the U.S. built, owned and operated by an African American; the Morton Building also housed many of Athens' Black doctors, dentists and pharmacists. It is now a restored performing arts space on the National Register.",
+  "who": "Anyone; groups renting event space",
+  "start": "Check upcoming events or rentals on the site, or call during weekday afternoon hours.",
+  "phone": "706-613-3770",
+  "url": "https://www.mortontheatre.com/",
+  "source": "https://www.mortontheatre.com/history",
+  "checked": "2026-12-10",
+  "address": "195 West Washington Street, Athens, GA 30601",
+  "ein": "581433210"
+ },
+ {
+  "id": "ga-first-african-baptist-church-savannah",
+  "name": "First African Baptist Church (Savannah)",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "A congregation organized in 1773 under Rev. George Leile, whose 1859 sanctuary is a National Historic Landmark; the church offers public history tours.",
+  "who": "Visitors, students and groups",
+  "start": "Tours run Monday to Saturday at 1:00 pm; buy tickets online or call to reserve a group tour.",
+  "phone": "912-233-6597",
+  "url": "https://www.firstafricanbc.com/",
+  "source": "https://www.firstafricanbc.com/tours.php",
+  "checked": "2026-12-10",
+  "address": "23 Montgomery Street Savannah, GA 31401"
+ },
+ {
+  "id": "ga-albany-civil-rights-institute",
+  "name": "Albany Civil Rights Institute",
+  "place": "Albany, Georgia",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "A museum in the restored 1906 Old Mt. Zion Church that uses oral histories, photographs, documents and artifacts to tell the story of the civil rights struggle, with school tours, programs and lectures.",
+  "who": "Visitors, students and researchers",
+  "start": "Visit Tuesday to Saturday, 10 am to 4 pm, or call about school tours.",
+  "phone": "229-432-1698",
+  "url": "https://visitalbanyga.com/directory/albany-civil-rights-institute/",
+  "source": "https://visitalbanyga.com/directory/albany-civil-rights-institute/",
+  "checked": "2026-12-10",
+  "address": "326 W Whitney Ave, Albany, GA",
+  "ein": "582108455"
+ },
+ {
+  "id": "ga-st-simons-african-american-heritage-coalition",
+  "name": "St. Simons African American Heritage Coalition",
+  "place": "St. Simons Island and Glynn County, Georgia",
+  "need": "culture",
+  "also": [
+   "own"
+  ],
+  "what": "A nonprofit formed in 2000 by African American property owners and neighbors to teach the island's African American history, preserve remaining ancestral lands and homes, and keep Gullah Geechee heritage alive through tours, programs and festivals. It runs the Historic Harrington School.",
+  "who": "Descendants, residents and visitors to St. Simons Island",
+  "start": "See the events calendar on the site, book a historic tour, or volunteer.",
+  "phone": "",
+  "url": "https://www.ssiheritagecoalition.org/",
+  "source": "https://www.ssiheritagecoalition.org/",
+  "checked": "2026-12-10",
+  "address": "291 South Harrington Road, St. Simons Island, GA 31522",
+  "ein": "582629600"
  }
 ]

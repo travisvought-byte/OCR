@@ -875,5 +875,183 @@
   "url": "https://www.princehall-pa.org/",
   "source": "https://www.princehall-pa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "pa-mother-bethel-ame-richard-allen-museum",
+  "name": "Mother Bethel African Methodist Episcopal Church and the Richard Allen Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "gather"
+  ],
+  "what": "Mother Bethel AME holds worship in person and online every Sunday at 9:30 AM, and runs the Richard Allen Museum, open the first Saturday of the month 10 AM to 3 PM and Sundays 11 AM to 1 PM.",
+  "who": "Anyone; worshippers and history visitors",
+  "start": "Buy museum tickets or book a tour by appointment through the site, or come to Sunday service.",
+  "phone": "215-925-0616",
+  "url": "https://motherbethel.org/",
+  "source": "https://motherbethel.org/",
+  "checked": "2026-12-10",
+  "address": "419 South 6th Street Philadelphia, PA 19147",
+  "email": "motherbethelnews@gmail.com",
+  "ein": "231352413"
+ },
+ {
+  "id": "pa-blockson-afro-american-collection",
+  "name": "Charles L. Blockson Afro-American Collection (Temple University Libraries)",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A research collection of over 500,000 items on the history and culture of people of African descent: books, manuscripts, sheet music, newspapers, photographs and more. Materials must be used in-house.",
+  "who": "Students, researchers, genealogists and the public",
+  "start": "Check hours on the collection page, search the finding aids, then visit the reading room.",
+  "phone": "215-204-6632",
+  "url": "https://library.temple.edu/blockson",
+  "source": "https://library.temple.edu/blockson",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "pa-new-freedom-theatre",
+  "name": "New Freedom Theatre",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "school"
+  ],
+  "what": "One of the oldest African American arts organizations in the country, producing shows and offering classes in theater, dance and songwriting to individuals, school groups and online while its building is redesigned.",
+  "who": "Audiences, students and young performers",
+  "start": "Email info@newfreedomtheatre.org or call to ask about classes, workshops and scholarships.",
+  "phone": "844-638-7445",
+  "url": "https://newfreedomtheatre.org/",
+  "source": "https://newfreedomtheatre.org/contact",
+  "checked": "2026-12-10",
+  "address": "1346 N. Broad Street Philadelphia, PA 19121",
+  "email": "info@newfreedomtheatre.org",
+  "ein": "231984407"
+ },
+ {
+  "id": "pa-booker-t-washington-center-erie",
+  "name": "Booker T. Washington Center",
+  "place": "Erie, Pennsylvania",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "what": "Founded in 1922 and 1923 by local citizens to meet the needs of Erie's African American community, the center runs after-school and other educational programs for all ages.",
+  "who": "Erie youth, families and adults",
+  "start": "Fill out the youth, adult or volunteer application on the site, or call the center.",
+  "phone": "814-453-5744",
+  "url": "https://btwcenter.org/",
+  "source": "https://btwcenter.org/about/history/",
+  "checked": "2026-12-10",
+  "address": "1720 Holland Street, Erie, PA",
+  "ein": "250989247"
+ },
+ {
+  "id": "pa-eries-black-wall-street",
+  "name": "Erie's Black Wall Street",
+  "place": "Erie, Pennsylvania",
+  "need": "business",
+  "also": [
+   "housing",
+   "shop"
+  ],
+  "what": "A nonprofit that works for Erie's Black community through education, social networks and the promotion of Black entrepreneurship and homeownership. It keeps a Black business directory.",
+  "who": "Black business owners, home buyers and residents in Erie",
+  "start": "Browse the Black business directory or contact the group about its programs.",
+  "phone": "814-315-6944",
+  "url": "https://www.eriesblackwallstreet.org/",
+  "source": "https://www.eriesblackwallstreet.org/about",
+  "checked": "2026-12-10",
+  "email": "info@eriesblackwallstreet.org",
+  "ein": "851655843"
+ },
+ {
+  "id": "pa-south-central-pa-sickle-cell-council",
+  "name": "South Central Pennsylvania Sickle Cell Council",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "health",
+  "also": [],
+  "what": "Supports patients, families and caregivers affected by sickle cell disease through advocacy and public awareness across a 26-county service area.",
+  "who": "People with sickle cell disease or trait and their families",
+  "start": "Call or email the office, open Monday to Friday 8 AM to 5 PM.",
+  "phone": "717-234-3358",
+  "url": "https://www.scpascc.org/",
+  "source": "https://www.scpascc.org/",
+  "checked": "2026-12-10",
+  "address": "2000 Linglestown Rd, Suite 103, Harrisburg, PA 17110",
+  "email": "findacure@scpascc.org",
+  "ein": "251750370"
+ },
+ {
+  "id": "pa-ruth-bennett-community-farm",
+  "name": "Ruth Bennett Community Farm",
+  "place": "Chester, Pennsylvania",
+  "need": "aid",
+  "also": [
+   "work",
+   "health"
+  ],
+  "what": "A two-acre educational farm at the Ruth L. Bennett Homes that gives free boxes of fresh produce and eggs and offers youth job training and free farming workshops. It is named for Ruth L. Bennett, first president of Chester's NAACP branch.",
+  "who": "Chester and Delaware County residents",
+  "start": "Come by for free food boxes on the 2nd and 4th Thursdays, 1 to 3 PM, May through November, or use the site's form to schedule a visit.",
+  "phone": "",
+  "url": "https://www.ruthbennettcommunityfarm.org/",
+  "source": "https://www.ruthbennettcommunityfarm.org/visit",
+  "checked": "2026-12-10",
+  "address": "1318 Carla's Lane, Chester, PA 19013"
+ },
+ {
+  "id": "pa-commonwealth-monument-project",
+  "name": "Commonwealth Monument Project (Digital Harrisburg, Messiah University)",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Tells the stories of 100 people who shaped Harrisburg's African American community and of the Old Eighth Ward, the neighborhood demolished for Capitol Park. It led to a 2020 monument at the State Capitol with bronze statues including William Howard Day, Frances Harper and Jacob T. Compton.",
+  "who": "Anyone; families tracing Harrisburg roots, students, teachers",
+  "start": "Read the 100 Voices profiles and Old Eighth Ward stories on the Digital Harrisburg site.",
+  "phone": "",
+  "url": "https://digitalharrisburg.com/commonwealth/",
+  "source": "https://digitalharrisburg.com/commonwealth/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "pa-lancasterhistory-african-american-heritage-markers",
+  "name": "LancasterHistory: African American Heritage Markers",
+  "place": "Lancaster, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "LancasterHistory lists heritage markers for sites and stories in Lancaster County's African American history, with locations and background reports. A Map & Guide was developed by the African American Historical Society.",
+  "who": "Anyone; visitors, students, local history researchers",
+  "start": "Open the markers page to read each marker and its location, or visit the museum Monday to Saturday.",
+  "phone": "717-392-4633",
+  "url": "https://www.lancasterhistory.org/",
+  "source": "https://www.lancasterhistory.org/learn/learning-tools/aah-markers/",
+  "checked": "2026-12-10",
+  "address": "230 North President Avenue Lancaster, PA 17603",
+  "email": "info@lancasterhistory.org"
+ },
+ {
+  "id": "pa-afros-in-nature",
+  "name": "Afros in Nature",
+  "place": "Bethlehem, Pennsylvania (Lehigh Valley)",
+  "need": "gather",
+  "also": [
+   "health"
+  ],
+  "what": "A Lehigh Valley collective that gets Black and Brown people outdoors through group walks, hikes, bike rides, paddleboarding and river tubing.",
+  "who": "Black, Indigenous and people of color in the Lehigh Valley",
+  "start": "Check the meetup calendar and register for outings through the group's Heylo page.",
+  "phone": "",
+  "url": "https://www.afrosinnature.org/",
+  "source": "https://www.afrosinnature.org/",
+  "checked": "2026-12-10",
+  "email": "hello@afrosinnature.org",
+  "ein": "853210235"
  }
 ]

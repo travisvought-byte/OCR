@@ -1580,5 +1580,331 @@
   "url": "https://floridarising.org/",
   "source": "https://floridarising.org/",
   "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-lee-county-black-history-society",
+  "name": "The Lee County Black History Society (Williams Academy Black History Museum)",
+  "place": "Fort Myers, Florida",
+  "need": "culture",
+  "also": [
+   "roots",
+   "school",
+   "join"
+  ],
+  "what": "Founded in 1994 to preserve, celebrate and share the African American experience in Fort Myers, it runs the historic Williams Academy Black History Museum, cultural events and scholarships.",
+  "who": "Anyone interested in Black history in Lee County; students seeking scholarships",
+  "start": "Schedule a museum tour, become a member or apply for a scholarship through the society's website.",
+  "phone": "239-332-8778",
+  "url": "https://www.leecountyblackhistorysociety.org/",
+  "source": "https://www.leecountyblackhistorysociety.org/",
+  "checked": "2026-12-10",
+  "address": "1936 Henderson Avenue, Fort Myers, FL 33916",
+  "ein": "650449973"
+ },
+ {
+  "id": "fl-wilkie-d-ferguson-jr-bar-association",
+  "name": "Wilkie D. Ferguson, Jr. Bar Association",
+  "place": "Miami, Florida (Miami-Dade County)",
+  "need": "legal",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Founded in 1977 as The Black Lawyers Association of Miami-Dade County and renamed in 2003, it works for equal access, equal opportunity and equal justice in the legal system and gives financial help and mentoring to law and undergraduate students.",
+  "who": "Black lawyers, law students and the Miami-Dade community",
+  "start": "Join through the membership page, or see the site for its scholarship application and events.",
+  "phone": "",
+  "url": "https://wdfjba.wildapricot.org/",
+  "source": "https://wdfjba.wildapricot.org/About_Us",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fl-paul-c-perkins-bar-association",
+  "name": "Paul C. Perkins Bar Association",
+  "place": "Orlando, Florida",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "Founded in 1981, it promotes the advancement of African Americans in the legal profession and educates Central Florida's African American community about the legal system, with youth outreach, law student mentoring and scholarships.",
+  "who": "African American lawyers, law students and the Central Florida community",
+  "start": "Become a member or reach the association through the contact form on its website.",
+  "phone": "",
+  "url": "https://paulcperkinsbar.com/",
+  "source": "https://paulcperkinsbar.com/",
+  "checked": "2026-12-10",
+  "ein": "593537540"
+ },
+ {
+  "id": "fl-dw-perkins-bar-association",
+  "name": "Daniel Webster Perkins Bar Association",
+  "place": "Jacksonville, Florida",
+  "need": "legal",
+  "also": [
+   "join",
+   "school"
+  ],
+  "what": "Formerly the Colored Lawyers Association, renamed in 1968 for Jacksonville attorney D.W. Perkins; more than 100 local attorneys and judges are members, and its foundation gives scholarships to law graduates studying for the Florida Bar exam.",
+  "who": "Black lawyers and law graduates in Jacksonville",
+  "start": "Apply for membership or see upcoming events on the association's website.",
+  "phone": "",
+  "url": "https://dwperkinsbar.org/",
+  "source": "https://dwperkinsbar.org/about",
+  "checked": "2026-12-10",
+  "ein": "593289101"
+ },
+ {
+  "id": "fl-george-edgecomb-bar-association",
+  "name": "George Edgecomb Bar Association",
+  "place": "Tampa, Florida",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "Tampa's largest predominately African American bar association, offering networking, career development, community outreach and free legal education programs in honor of Judge George Edgecomb.",
+  "who": "African American legal professionals and the Tampa community",
+  "start": "Join GEBA online or see its free legal education and events pages.",
+  "phone": "",
+  "url": "https://mygeba.com/",
+  "source": "https://mygeba.com/",
+  "checked": "2026-12-10",
+  "ein": "593329168"
+ },
+ {
+  "id": "fl-gwen-s-cherry-black-women-lawyers",
+  "name": "Gwen S. Cherry Black Women Lawyers Association",
+  "place": "Miami, Florida",
+  "need": "legal",
+  "also": [
+   "join"
+  ],
+  "what": "Formed in Dade County in 1985 for Black women lawyers. Its history page describes community seminars, free neighborhood legal clinics, youth programs and law student mentoring, and more than 350 members statewide.",
+  "who": "Black women lawyers, law students and South Florida residents",
+  "start": "Join or renew online, or use the site's Find a Lawyer and events pages.",
+  "phone": "",
+  "url": "https://gscbwla.org/",
+  "source": "https://gscbwla.org/history",
+  "checked": "2026-12-10",
+  "ein": "592615072"
+ },
+ {
+  "id": "fl-haitian-lawyers-association",
+  "name": "Haitian Lawyers Association",
+  "place": "North Miami, Florida",
+  "need": "legal",
+  "also": [
+   "aid"
+  ],
+  "what": "Membership group of lawyers that also protects the welfare of the Haitian American community; its foundation offers free pro bono consultations on immigration, TPS, work authorization, family law, eviction diversion and landlord-tenant issues.",
+  "who": "Haitian American and other minority residents of South Florida",
+  "start": "Sign up for a free consultation on the Pro Bono Services page; immigration appointments are Thursdays, 10 AM to 3 PM.",
+  "phone": "786-452-1984",
+  "url": "https://haitianlawyersassociation.org/",
+  "source": "https://haitianlawyersassociation.org/probono/",
+  "checked": "2026-12-10",
+  "address": "1175 NE 125th Street, Suite 206, North Miami, FL 33161",
+  "ein": "650810484"
+ },
+ {
+  "id": "fl-black-women-lawyers-association-central-florida",
+  "name": "Black Women Lawyers Association of Central Florida, Inc.",
+  "place": "Orlando, Florida (Central Florida)",
+  "need": "join",
+  "also": [
+   "legal",
+   "work"
+  ],
+  "what": "Established in 2025 to support Black women attorneys and law students through mentorship, sponsorship, professional development and advocacy across Orange, Osceola, Seminole, Lake, Brevard, Volusia and Polk counties.",
+  "who": "Black women lawyers and law students in Central Florida",
+  "start": "Fill out the membership application on the website; associate membership is open to law students.",
+  "phone": "",
+  "url": "https://bwlacf.org/",
+  "source": "https://bwlacf.org/",
+  "checked": "2026-12-10",
+  "ein": "333643940"
+ },
+ {
+  "id": "fl-al-lewis-museum-american-beach",
+  "name": "A.L. Lewis Museum at American Beach",
+  "place": "American Beach (Amelia Island), Nassau County, Florida",
+  "need": "culture",
+  "also": [
+   "roots",
+   "gather"
+  ],
+  "what": "Run by the A.L. Lewis Historical Society, the museum opened in 2014 to preserve and celebrate the heritage of American Beach, founded in 1935 as a beach for African Americans.",
+  "who": "Visitors, families and groups interested in American Beach history",
+  "start": "Visit Friday to Saturday 10 am to 2 pm or Sunday 1 to 5 pm, or call to request a group tour.",
+  "phone": "904-510-7036",
+  "url": "https://allewismuseum.org/",
+  "source": "https://allewismuseum.org/",
+  "checked": "2026-12-10",
+  "address": "1600 Julia Street, American Beach, FL 32034",
+  "ein": "593672494",
+  "email": "info@allewismuseum.org"
+ },
+ {
+  "id": "fl-opa-locka-cdc",
+  "name": "Opa-locka Community Development Corporation",
+  "place": "Opa-locka, Florida (Miami-Dade County)",
+  "need": "housing",
+  "also": [
+   "own",
+   "fund"
+  ],
+  "what": "Serves Opa-locka and northern Miami-Dade with an eight-hour homebuyer education program, credit and financial counseling, home repair loans up to $30,000 for Opa-locka homeowners, and affordable apartments it has built or renovated.",
+  "who": "First-time buyers, homeowners and renters in Opa-locka and north Miami-Dade",
+  "start": "See the City of Opa-locka's OLCDC page for its programs and contact the OLCDC to enroll in homebuyer education or counseling.",
+  "phone": "",
+  "url": "https://opalockafl.gov/241/Opa-locka-CDC",
+  "source": "https://opalockafl.gov/241/Opa-locka-CDC",
+  "checked": "2026-12-10",
+  "ein": "592106635"
+ },
+ {
+  "id": "fl-black-chamber-palm-beach-county",
+  "name": "Black Chamber of Commerce of Palm Beach County",
+  "place": "West Palm Beach, Florida",
+  "need": "business",
+  "also": [
+   "join",
+   "work"
+  ],
+  "what": "Advances the economic interests of its members through advocacy, education, information sharing and resource brokering, with a members directory, jobs board, young professionals group and events.",
+  "who": "Black-owned businesses and professionals in Palm Beach County",
+  "start": "Join online, or call or visit the office Monday to Friday, 9 AM to 5 PM.",
+  "phone": "561-282-9657",
+  "url": "https://blackchamberpbc.com/",
+  "source": "https://blackchamberpbc.com/contact-us/",
+  "checked": "2026-12-10",
+  "address": "560 Village Blvd., Ste. 120 #19, West Palm Beach, FL 33409",
+  "ein": "571206942",
+  "email": "contact@blackchamberpbc.com"
+ },
+ {
+  "id": "fl-pfc-black-chamber-tampa-bay",
+  "name": "PFC Black Chamber Tampa Bay",
+  "place": "Tampa, Florida",
+  "need": "business",
+  "also": [
+   "join"
+  ],
+  "what": "A Black chamber of commerce in Tampa that serves as a meeting ground for Black businesses to connect, share resources and have a voice in economic development, with help on incorporation, business development, certifications and marketing.",
+  "who": "Black-owned businesses in the Tampa Bay region",
+  "start": "Join the chamber online or attend a membership meeting or network breakfast.",
+  "phone": "",
+  "url": "https://pfcblackchambertampabay.org/",
+  "source": "https://pfcblackchambertampabay.org/",
+  "checked": "2026-12-10",
+  "address": "615 Channelside Drive, Suite 207, Tampa, FL 33602",
+  "ein": "862851362"
+ },
+ {
+  "id": "fl-sant-la-haitian-neighborhood-center",
+  "name": "Sant La Haitian Neighborhood Center",
+  "place": "North Miami, Florida",
+  "need": "aid",
+  "also": [
+   "work",
+   "school",
+   "health"
+  ],
+  "what": "Gives South Florida's Haitian community free access to information and services, covering health, education, financial stability, citizenship and civic engagement, job skills, older adult care and the Dr. Jean-Price Mars college scholarship.",
+  "who": "Haitian and Haitian American residents of South Florida",
+  "start": "Walk in Monday to Thursday 9 a.m. to 6 p.m. or Friday 9 a.m. to 2 p.m., or call or email to schedule an appointment.",
+  "phone": "305-573-4871",
+  "url": "https://www.santla.org/",
+  "source": "https://www.santla.org/contact",
+  "checked": "2026-12-10",
+  "address": "13450 West Dixie Hwy, North Miami, FL 33161",
+  "ein": "651080680",
+  "email": "info@santla.org"
+ },
+ {
+  "id": "fl-historic-virginia-key-beach-park",
+  "name": "Historic Virginia Key Beach Park",
+  "place": "Miami, Florida",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1945 as Miami-Dade County's \"Colored Only\" beach and reopened in 2008, the park offers beaches, a historic carousel and mini-train, kayaking and biking, and rents pavilions and event space.",
+  "who": "Families, groups and visitors",
+  "start": "Visit the park or book a pavilion or event rental through the park's website.",
+  "phone": "305-960-4600",
+  "url": "https://virginiakeybeachpark.net/",
+  "source": "https://virginiakeybeachpark.net/history/",
+  "checked": "2026-12-10",
+  "address": "4020 Virginia Beach Drive, Miami, FL"
+ },
+ {
+  "id": "fl-julee-cottage",
+  "name": "Julee Cottage (Historic Pensacola)",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Built around 1805 and named for Julee Panton, a free woman of color, the cottage represents the home of a working-class African American family during Reconstruction and is Stop 2 on the African American Heritage Trail.",
+  "who": "Visitors interested in Pensacola's African American history",
+  "start": "Visit Tuesday to Saturday, 10 a.m. to 4 p.m., as part of the Historic Pensacola self-guided tour.",
+  "phone": "",
+  "url": "https://historicpensacola.org/plan-your-visit/museums-properties/julee-cottage/",
+  "source": "https://historicpensacola.org/plan-your-visit/museums-properties/julee-cottage/",
+  "checked": "2026-12-10",
+  "address": "210 E Zaragoza St, Pensacola, FL 32502"
+ },
+ {
+  "id": "fl-mary-mcleod-bethune-home",
+  "name": "Mary McLeod Bethune Home",
+  "place": "Daytona Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Historic Landmark on the Bethune-Cookman University campus, managed by the university; the rooms and original furnishings remain as they were when Bethune lived there, and the public can visit.",
+  "who": "Visitors interested in Mary McLeod Bethune's life and work",
+  "start": "Contact Bethune-Cookman University to plan a visit.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/mary-mcleod-bethune-home.htm",
+  "source": "https://www.nps.gov/places/mary-mcleod-bethune-home.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fl-montford-point-marine-association-chapter-29",
+  "name": "National Montford Point Marine Association, Chapter 29 (Jacksonville)",
+  "place": "Jacksonville, Florida",
+  "need": "veterans",
+  "also": [
+   "join",
+   "roots"
+  ],
+  "what": "Jacksonville chapter of the national association that preserves the legacy of the Montford Point Marines, the first Black Marines; the national convention comes to Jacksonville July 7 to 11, 2027.",
+  "who": "People who serve or served honorably in the U.S. Armed Forces, and their families",
+  "start": "Apply through the national association's membership page and choose Chapter 29, Jacksonville, FL.",
+  "phone": "",
+  "url": "https://montfordpointmarines.org/",
+  "source": "https://montfordpointmarines.org/page-18233",
+  "checked": "2026-12-10",
+  "ein": "862236741"
+ },
+ {
+  "id": "fl-cultural-arts-coalition-gainesville",
+  "name": "Cultural Arts Coalition",
+  "place": "Gainesville, Florida",
+  "need": "gather",
+  "also": [
+   "culture",
+   "school"
+  ],
+  "what": "Since 1983 it has run arts, environmental education and after-school programs from the Wilhelmina Johnson Resource Center, which hosts dance groups and rents space for events and meetings, and it holds the annual 5th Ave Arts Festival celebrating a historic African American community.",
+  "who": "Gainesville youth, families and community groups",
+  "start": "Visit the Wilhelmina Johnson Resource Center, volunteer, or contact the coalition to rent the center.",
+  "phone": "",
+  "url": "https://www.culturalartscoalition.org/",
+  "source": "https://www.culturalartscoalition.org/annual-5th-ave-arts-festival/",
+  "checked": "2026-12-10",
+  "address": "321 NW 10th Street, Gainesville, Florida",
+  "ein": "592955251"
  }
 ]

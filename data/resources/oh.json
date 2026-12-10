@@ -13919,5 +13919,334 @@
   "url": "https://www.miamicountyohio.gov/wp-content/uploads/2026/09/October-2026-Meeting-Notice.pdf",
   "source": "https://www.miamicountyohio.gov/wp-content/uploads/2026/09/October-2026-Meeting-Notice.pdf",
   "checked": "2026-12-07"
+ },
+ {
+  "id": "oh-fairfield-county-district-library-main",
+  "name": "Fairfield County District Library, Main Library",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [],
+  "what": "The county's public library. Its meeting rooms, including the Gallery Space and Boardroom at the Main Library, are free for meetings that are free and open to the public, and small-group study rooms can be booked.",
+  "who": "Fairfield County residents and community groups",
+  "start": "Get a library card, or request a meeting room online or with staff 3 to 60 days ahead (no private parties, sales or fundraising).",
+  "phone": "740-653-2745",
+  "url": "https://www.fcdlibrary.org/",
+  "source": "https://www.fcdlibrary.org/meetingstudyrooms",
+  "checked": "2026-12-10",
+  "address": "219 N Broad St., Lancaster, OH 43130"
+ },
+ {
+  "id": "oh-fairfield-county-district-library-branches",
+  "name": "Fairfield County District Library branches (Baltimore, Bremen, Amanda, Carroll)",
+  "place": "Baltimore, Bremen, Amanda and Carroll, Fairfield County, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [],
+  "what": "Branch libraries of the Fairfield County District Library: Baltimore (205 E. Market St.), Bremen (200 School St), Johns Memorial in Amanda (116 E High St.) and Northwest in Carroll (2855 Helena Dr. NW), plus a 24/7 self-serve kiosk in Millersport. Several branches have free meeting rooms, and the Carroll branch has study rooms.",
+  "who": "Residents of the smaller towns in Fairfield County",
+  "start": "Visit the nearest branch, or reserve a branch meeting room (up to twice a month per group) through the library.",
+  "phone": "",
+  "url": "https://www.fcdlibrary.org/hours--locations",
+  "source": "https://www.fcdlibrary.org/hours--locations",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oh-fairfield-county-ohio-university-lancaster",
+  "name": "Ohio University Lancaster",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "communities": [],
+  "what": "Ohio University's regional campus in Lancaster, with open admissions, a regional tuition rate and need-based scholarships. It offers associate and bachelor's degrees in fields such as nursing, teaching, business and social work, College Credit Plus for high school students, and a student food pantry.",
+  "who": "Fairfield County students and adults returning to school",
+  "start": "Request information, schedule a visit or apply on the campus site.",
+  "phone": "740-654-6711",
+  "url": "https://www.ohio.edu/lancaster",
+  "source": "https://www.ohio.edu/lancaster",
+  "checked": "2026-12-10",
+  "address": "1570 Granville Pike, Lancaster, OH 43130",
+  "email": "lancaster@ohio.edu"
+ },
+ {
+  "id": "oh-fairfield-county-metropolitan-housing-authority",
+  "name": "Fairfield Metropolitan Housing Authority",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "housing",
+  "also": [],
+  "communities": [],
+  "what": "Serves low and moderate income families in Fairfield County with the Housing Choice Voucher (Section 8) program, Family Self-Sufficiency and other housing programs, and works to ensure equal opportunity in housing.",
+  "who": "Low and moderate income families in Fairfield County",
+  "start": "Check the site for the voucher waiting list status, or call or visit the office Monday to Thursday 9 am to 4 pm, Friday 9 am to noon.",
+  "phone": "740-653-6618",
+  "url": "https://www.fairfieldmha.org/",
+  "source": "https://www.fairfieldmha.org/",
+  "checked": "2026-12-10",
+  "address": "315 North Columbus Street, Lancaster, OH 43130"
+ },
+ {
+  "id": "oh-fairfield-county-wagnalls-memorial-library",
+  "name": "The Wagnalls Memorial Library",
+  "place": "Lithopolis, Fairfield County, Ohio",
+  "need": "gather",
+  "also": [
+   "culture"
+  ],
+  "communities": [],
+  "what": "A library and arts and cultural center in Lithopolis, run by the nonprofit Wagnalls Memorial Foundation since 1925, with a public library, community theater, performing arts series, event rooms and genealogy resources.",
+  "who": "Residents of Lithopolis, Bloom Township and nearby Fairfield County",
+  "start": "Visit the library or see the calendar for programs and events.",
+  "phone": "614-837-4765",
+  "url": "https://www.wagnalls.org/",
+  "source": "https://www.wagnalls.org/page/location",
+  "checked": "2026-12-10",
+  "address": "150 E. Columbus St., Lithopolis, OH 43136",
+  "email": "waginfo@wagnalls.org"
+ },
+ {
+  "id": "oh-fairfield-county-wagnalls-scholarships",
+  "name": "Wagnalls Memorial Foundation Scholarships",
+  "place": "Lithopolis, Fairfield County, Ohio",
+  "need": "school",
+  "also": [],
+  "communities": [],
+  "what": "Several scholarships for graduating seniors, mostly for Bloom Township residents, including Bloom-Carroll and Canal Winchester graduates, generally with a 3.0 minimum GPA. Awards range from $500 to $2,000.",
+  "who": "Bloom Township high school seniors",
+  "start": "Apply between February 1 and March 15 with a transcript, essays and a notarized residency affidavit, delivered by email, by hand to the library or by mail.",
+  "phone": "614-837-4765",
+  "url": "https://www.wagnalls.org/page/scholarships",
+  "source": "https://www.wagnalls.org/page/scholarships",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oh-fairfield-county-link-transit",
+  "name": "Fairfield County Transit: The LINK",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "work",
+  "also": [
+   "health"
+  ],
+  "communities": [],
+  "what": "Public transit in Fairfield County: seven LINK Lines bus routes in Lancaster and Pickerington, curb-to-curb LINK Direct rides reserved up to 14 days ahead, and non-emergency medical rides for eligible Medicaid recipients. A reduced-fare mobility program is available.",
+  "who": "Anyone in Fairfield County who needs a ride to work, appointments or errands",
+  "start": "Call to reserve a ride (Monday to Friday, 8 am to 4 pm) or use the Pingo app; for Medicaid medical rides call 740-652-7682.",
+  "phone": "740-681-5086",
+  "url": "https://www.co.fairfield.oh.us/transit/",
+  "source": "https://www.co.fairfield.oh.us/transit/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oh-fairfield-county-lancaster-housing-rehabilitation",
+  "name": "City of Lancaster Homeowner Housing Rehabilitation Assistance Program",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "housing",
+  "also": [
+   "own"
+  ],
+  "communities": [],
+  "what": "HUD-funded grants of up to $15,000 per home, with deferred loans above that, for repairs such as roofing, electrical, plumbing, heating and cooling and hazard correction, run by the city's Community Development Department.",
+  "who": "Owner-occupants of single-family homes in the city of Lancaster with household income under 80% of area median income",
+  "start": "Contact Community Development to apply; an on-site inspection sets the scope of work.",
+  "phone": "740-687-6649",
+  "url": "https://www.lancasterohio.gov/161/Community-Development",
+  "source": "https://www.lancasterohio.gov/958/Housing-Rehabilitation",
+  "checked": "2026-12-10",
+  "address": "104 East Main Street, First Floor, Lancaster, OH 43130"
+ },
+ {
+  "id": "oh-fairfield-county-lancaster-fair-housing",
+  "name": "City of Lancaster Fair Housing",
+  "place": "Lancaster, Ohio (Fairfield County)",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "communities": [],
+  "what": "The city's Community Development Department is the local fair housing agency. It takes reports of illegal discrimination in the sale or rental of housing, can try to mediate, and helps people file complaints with HUD or the Ohio Civil Rights Commission.",
+  "who": "Anyone who believes they faced housing discrimination in Lancaster",
+  "start": "Write down the details of what happened, then call or visit Community Development; complaints to HUD or the OCRC must be filed within one year.",
+  "phone": "740-687-6663",
+  "url": "https://www.lancasterohio.gov/956/Fair-Housing",
+  "source": "https://www.lancasterohio.gov/956/Fair-Housing",
+  "checked": "2026-12-10",
+  "address": "104 East Main Street, First Floor, Lancaster, OH 43130"
+ },
+ {
+  "id": "oh-sandusky-second-baptist-church-nrhp",
+  "name": "Second Baptist Church (National Register of Historic Places)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "communities": [],
+  "what": "A church building at 315 Decatur St. listed on the National Register of Historic Places in 2002, with Black social history and religion named as its areas of significance.",
+  "who": "Anyone learning Sandusky's Black history",
+  "start": "View the church from Decatur Street and read the National Register record and nomination file on the National Park Service site.",
+  "phone": "",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/02000061",
+  "source": "https://npgallery.nps.gov/AssetDetail/NRIS/02000061",
+  "checked": "2026-12-10",
+  "address": "315 Decatur St., Sandusky, OH"
+ },
+ {
+  "id": "oh-sandusky-st-stephens-ame-church-nrhp",
+  "name": "St. Stephen's AME Church (National Register of Historic Places)",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "communities": [],
+  "what": "An African Methodist Episcopal church building from 1879 at 312 Neil St., listed on the National Register of Historic Places in 1982 for its architecture and social history.",
+  "who": "Anyone learning Sandusky's Black history",
+  "start": "View the church from Neil Street and read the National Register record on the National Park Service site.",
+  "phone": "",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/82001441",
+  "source": "https://npgallery.nps.gov/AssetDetail/NRIS/82001441",
+  "checked": "2026-12-10",
+  "address": "312 Neil St., Sandusky, OH"
+ },
+ {
+  "id": "oh-sandusky-huron-public-library",
+  "name": "Huron Public Library",
+  "place": "Huron, Erie County, Ohio",
+  "need": "gather",
+  "also": [
+   "school"
+  ],
+  "communities": [],
+  "what": "Public library in Huron with free community meeting rooms (Meeting Room A seats 50), Book-A-Librarian help, Northstar digital literacy, test proctoring, passport and notary services, and a maker studio.",
+  "who": "Huron and Erie County residents and community groups",
+  "start": "Call the library and ask for a manager to reserve a room at least 24 hours ahead; rooms are for meetings, not private parties or sales.",
+  "phone": "419-433-5009",
+  "url": "https://www.huronlibrary.org/",
+  "source": "https://www.huronlibrary.org/community-meeting-rooms/",
+  "checked": "2026-12-10",
+  "address": "333 Williams Street, Huron, Ohio 44839"
+ },
+ {
+  "id": "oh-sandusky-milan-berlin-library-district",
+  "name": "Milan-Berlin Library District",
+  "place": "Milan and Berlin Heights, Erie County, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [],
+  "what": "Public libraries in Milan and Berlin Heights. When not in use for library programs, Milan's Olak Community and Verbridge rooms and Berlin Heights' Hinman Community and Pais rooms can be reserved at no charge by nonprofit groups.",
+  "who": "Residents and nonprofit groups in Milan, Berlin Heights and nearby Erie County",
+  "start": "Download the meeting room policy and reservation form from the library site, or call the Milan (419-499-4117) or Berlin Heights (419-588-2250) library.",
+  "phone": "419-499-4117",
+  "url": "https://www.milan-berlin.lib.oh.us/",
+  "source": "https://www.milan-berlin.lib.oh.us/meeting-room/",
+  "checked": "2026-12-10",
+  "address": "19 East Church Street, Milan, OH"
+ },
+ {
+  "id": "oh-sandusky-ritter-public-library",
+  "name": "Ritter Public Library",
+  "place": "Vermilion, Erie County, Ohio",
+  "need": "gather",
+  "also": [],
+  "communities": [],
+  "what": "Vermilion's public library. Its meeting spaces are free for public use and are offered first come, first served.",
+  "who": "Vermilion-area residents and community groups",
+  "start": "Call or email the library to request a meeting room, or book online from 24 hours to 3 months ahead.",
+  "phone": "440-967-3798",
+  "url": "https://ritterpubliclibrary.libcal.com/",
+  "source": "https://ritterpubliclibrary.libanswers.com/faq/361989",
+  "checked": "2026-12-10",
+  "email": "info@ritter.lib.oh.us"
+ },
+ {
+  "id": "oh-sandusky-bgsu-firelands",
+  "name": "BGSU Firelands",
+  "place": "Huron, Erie County, Ohio",
+  "need": "school",
+  "also": [
+   "work"
+  ],
+  "communities": [],
+  "what": "Bowling Green State University's regional campus in Huron, offering business, education, healthcare and technology programs, College Credit Plus, online programs, financial aid and career counseling, and the Clark Inclusive Scholars Program for students with intellectual and developmental disabilities.",
+  "who": "Erie County and north-central Ohio students and adult learners",
+  "start": "Apply (the application is free), request information or schedule a visit on the campus site.",
+  "phone": "419-433-5560",
+  "url": "https://www.bgsu.edu/firelands.html",
+  "source": "https://www.bgsu.edu/firelands.html",
+  "checked": "2026-12-10",
+  "address": "1 University Dr., Huron, OH 44839",
+  "email": "firelands@bgsu.edu"
+ },
+ {
+  "id": "oh-sandusky-erie-county-job-family-services",
+  "name": "Erie County Department of Job and Family Services",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "aid",
+  "also": [
+   "work"
+  ],
+  "communities": [],
+  "what": "The county agency for public assistance and family services, with divisions for child support, children services, and family and workforce development.",
+  "who": "Erie County families and job seekers",
+  "start": "Call or visit the office at 221 W. Parish St. in Sandusky.",
+  "phone": "419-626-6781",
+  "url": "https://www.eriecounty.oh.gov/JobFamilyServices.aspx",
+  "source": "https://www.eriecounty.oh.gov/JobFamilyServices.aspx",
+  "checked": "2026-12-10",
+  "address": "221 W. Parish St, Sandusky, OH 44870"
+ },
+ {
+  "id": "oh-sandusky-transit-system",
+  "name": "Sandusky Transit System",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "work",
+  "also": [
+   "health"
+  ],
+  "communities": [],
+  "what": "The City of Sandusky's public transportation, with fixed bus routes and Dial-A-Ride/paratransit service.",
+  "who": "Sandusky residents who need rides to work, appointments and errands",
+  "start": "See maps, schedules and fares on the city site; to schedule a Dial-A-Ride trip, call dispatch Monday to Friday, 8 am to 4 pm.",
+  "phone": "419-627-0740",
+  "url": "https://www.cityofsandusky.com/community/sandusky_transit_system/index.php",
+  "source": "https://www.cityofsandusky.com/community/sandusky_transit_system/index.php",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oh-sandusky-community-relations-commission",
+  "name": "City of Sandusky Community Relations Commission",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "lead",
+  "also": [],
+  "communities": [],
+  "what": "A city commission set up in 2017 to recommend ways to start and improve city programs that eliminate discrimination or remove the effects of past discrimination. It meets quarterly at City Hall, and meetings stream on the city's YouTube channel.",
+  "who": "Sandusky residents who want a say on fair treatment in city programs",
+  "start": "Attend a meeting in the City Commission Chamber at City Hall, 240 Columbus Avenue, or watch online; agendas and minutes are posted on the city page.",
+  "phone": "419-627-5844",
+  "url": "https://www.cityofsandusky.com/government/boards___commissions/community_relations_commission.php",
+  "source": "https://www.cityofsandusky.com/government/boards___commissions/community_relations_commission.php",
+  "checked": "2026-12-10",
+  "address": "240 Columbus Avenue, Sandusky, OH 44870"
+ },
+ {
+  "id": "oh-sandusky-housing-development-beautification",
+  "name": "City of Sandusky Housing Development and Beautification Program",
+  "place": "Sandusky, Ohio (Erie County)",
+  "need": "own",
+  "also": [
+   "housing"
+  ],
+  "communities": [],
+  "what": "City grants for Sandusky homes: an Exterior Repair Program paying 50% of visible exterior repairs up to $3,000, and Home Purchase Assistance of up to $5,000 toward closing costs for anyone buying a home to live in within the city (not only first-time buyers).",
+  "who": "Sandusky homeowners and home buyers who will live in the home",
+  "start": "Applications usually open the first Monday in February; submit by email, by mail to HDB Program, City of Sandusky, 240 Columbus Ave, or in the City Hall drop box.",
+  "phone": "419-627-5844",
+  "url": "https://www.cityofsandusky.com/government/department/community_development/neighborhoods___housing/housing_development___beautification.php",
+  "source": "https://www.cityofsandusky.com/government/department/community_development/neighborhoods___housing/housing_development___beautification.php",
+  "checked": "2026-12-10",
+  "address": "240 Columbus Avenue, Sandusky, OH 44870"
  }
 ]

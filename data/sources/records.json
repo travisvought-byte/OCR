@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-10",
- "listings_with_a_city_point": 2551,
- "placed_at_an_address": 967,
+ "listings_with_a_city_point": 2694,
+ "placed_at_an_address": 1029,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -49,6 +49,49 @@
     "lat": 38.773062,
     "lon": -83.560468,
     "match": "Non_Exact"
+   }
+  },
+  "adams-county-osu-extension": {
+   "site": {
+    "street": "836 Boyd Ave.",
+    "city": "West Union",
+    "state": "OH",
+    "zip": "45693",
+    "how": "street address printed on the page",
+    "url": "https://adams.osu.edu/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "836 Boyd Ave., West Union, OH, 45693",
+     "type": "Exact",
+     "matched": "836 BOYD AVE, WEST UNION, OH, 45693",
+     "lat": 38.799616,
+     "lon": -83.540205,
+     "tiger_line_id": "627857224",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "001",
+     "tract": "770400",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "836 Boyd Ave.",
+    "city": "West Union",
+    "state": "OH",
+    "zip": "45693",
+    "from": "own website",
+    "line": "836 Boyd Ave., West Union, OH 45693"
+   },
+   "point": {
+    "lat": 38.799616,
+    "lon": -83.540205,
+    "match": "Exact"
    }
   },
   "adams-county-public-library": {
@@ -6547,6 +6590,26 @@
     "lat": 40.784947,
     "lon": -81.362667,
     "match": "Non_Exact"
+   }
+  },
+  "canton-mckinley-black-history": {
+   "site": {
+    "street": "800 McKinley Monument Drive NW",
+    "city": "Canton",
+    "state": "OH",
+    "zip": "44708",
+    "how": "street address printed on the page",
+    "url": "https://mckinleymuseum.org/about-us/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "800 McKinley Monument Drive NW, Canton, OH, 44708",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
    }
   },
   "canton-southeast-dehoff-library": {
@@ -14718,6 +14781,102 @@
     "match": "Exact"
    }
   },
+  "fl-cultural-arts-coalition-gainesville": {
+   "irs_bmf": {
+    "EIN": "592955251",
+    "NAME": "CULTURAL ARTS COALITION INC",
+    "STREET": "321 NW 10TH ST",
+    "CITY": "GAINESVILLE",
+    "STATE": "FL",
+    "ZIP": "32601-5010",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "199104",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "090119000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202509",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "09",
+    "ASSET_AMT": "122347",
+    "INCOME_AMT": "264170",
+    "REVENUE_AMT": "264170",
+    "NTEE_CD": "A20Z",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "321 NW 10TH ST, Gainesville, FL, 32601",
+     "type": "Exact",
+     "matched": "321 NW 10TH ST, GAINESVILLE, FL, 32601",
+     "lat": 29.654055,
+     "lon": -82.334946,
+     "tiger_line_id": "6806695",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "001",
+     "tract": "000201",
+     "block": "2025",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "321 NW 10TH ST",
+    "city": "Gainesville",
+    "state": "FL",
+    "zip": "32601",
+    "from": "IRS record",
+    "line": "321 NW 10TH ST, Gainesville, FL 32601"
+   },
+   "point": {
+    "lat": 29.654055,
+    "lon": -82.334946,
+    "match": "Exact"
+   }
+  },
+  "fl-dw-perkins-bar-association": {
+   "irs_bmf": {
+    "EIN": "593289101",
+    "NAME": "DANIEL WEBSTER PERKINS BAR ASSOCIATION INC",
+    "CITY": "JACKSONVILLE",
+    "STATE": "FL",
+    "ZIP": "32203-2156",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "199510",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "205602000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "fl-edward-waters-university": {
    "irs_bmf": {
     "EIN": "591146751",
@@ -14945,6 +15104,38 @@
     "match": "Exact"
    }
   },
+  "fl-george-edgecomb-bar-association": {
+   "irs_bmf": {
+    "EIN": "593329168",
+    "NAME": "GEORGE EDGECOMB BAR ASSOCIATION INC",
+    "STREET": "PO BOX 956",
+    "CITY": "TAMPA",
+    "STATE": "FL",
+    "ZIP": "33601-0956",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "199607",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "205040000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "3",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "54501",
+    "INCOME_AMT": "107804",
+    "REVENUE_AMT": "70727",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   }
+  },
   "fl-greater-fort-lauderdale-broward-black-nurses": {
    "site": {
     "street": "723 NW 90th Terrace",
@@ -15121,6 +15312,128 @@
     "match": "Exact"
    }
   },
+  "fl-gwen-s-cherry-black-women-lawyers": {
+   "irs_bmf": {
+    "EIN": "592615072",
+    "NAME": "GWEN S CHERRY BLACK WOMEN LAWYERS ASSOCIATION INC",
+    "CITY": "MIAMI",
+    "STATE": "FL",
+    "ZIP": "33242-0067",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "198606",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "205000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202601",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "01",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "WOMEN LAWYERS DIVISION",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "fl-haitian-lawyers-association": {
+   "site": {
+    "street": "1175 NE 125th Street, Suite 206",
+    "city": "North Miami",
+    "state": "FL",
+    "zip": "33161",
+    "how": "street address printed on the page",
+    "url": "https://haitianlawyersassociation.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "650810484",
+    "NAME": "HAITIAN LAWYERS ASSOCIATION INC",
+    "STREET": "1175 NE 125TH ST STE 206",
+    "CITY": "NORTH MIAMI",
+    "STATE": "FL",
+    "ZIP": "33161-5008",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200208",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "153984",
+    "INCOME_AMT": "566043",
+    "REVENUE_AMT": "566043",
+    "NTEE_CD": "I80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1175 NE 125th Street, Suite 206, North Miami, FL, 33161",
+     "type": "Exact",
+     "matched": "1175 NE 125TH ST, NORTH MIAMI, FL, 33161",
+     "lat": 25.890794,
+     "lon": -80.174997,
+     "tiger_line_id": "116037314",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "086",
+     "tract": "000219",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "1175 NE 125TH ST STE 206, North Miami, FL, 33161",
+     "type": "Exact",
+     "matched": "1175 NE 125TH ST, NORTH MIAMI, FL, 33161",
+     "lat": 25.890794,
+     "lon": -80.174997,
+     "tiger_line_id": "116037314",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "086",
+     "tract": "000219",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1175 NE 125th Street, Suite 206",
+    "city": "North Miami",
+    "state": "FL",
+    "zip": "33161",
+    "from": "own website",
+    "line": "1175 NE 125th Street, Suite 206, North Miami, FL 33161"
+   },
+   "point": {
+    "lat": 25.890794,
+    "lon": -80.174997,
+    "match": "Exact"
+   }
+  },
   "fl-historic-hampton-house": {
    "site": {
     "street": "4240 NW 27th Avenue",
@@ -15162,6 +15475,26 @@
     "lat": 25.814131,
     "lon": -80.240497,
     "match": "Exact"
+   }
+  },
+  "fl-historic-virginia-key-beach-park": {
+   "site": {
+    "street": "4020 Virginia Beach Drive",
+    "city": "Miami-Dade",
+    "state": "FL",
+    "zip": "33149",
+    "how": "street address printed on the page",
+    "url": "https://virginiakeybeachpark.net/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "4020 Virginia Beach Drive, Miami-Dade, FL, 33149",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
    }
   },
   "fl-howard-thurman-home": {
@@ -15223,6 +15556,26 @@
     "match": "Non_Exact"
    }
   },
+  "fl-julee-cottage": {
+   "site": {
+    "street": "210 E Zaragoza St",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32502",
+    "how": "street address printed on the page",
+    "url": "https://historicpensacola.org/plan-your-visit/museums-properties/julee-cottage/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "210 E Zaragoza St, Pensacola, FL, 32502",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   }
+  },
   "fl-lb-brown-house-museum": {
    "site": {
     "street": "470 S LB Brown Ave",
@@ -15263,6 +15616,70 @@
      "vintage": "Current_Current",
      "read": "2026-12-10"
     }
+   }
+  },
+  "fl-lee-county-black-history-society": {
+   "irs_bmf": {
+    "EIN": "650449973",
+    "NAME": "LEE COUNTY BLACK HISTORY SOCIETY INC",
+    "STREET": "1936 HENDERSON AVE",
+    "CITY": "FORT MYERS",
+    "STATE": "FL",
+    "ZIP": "33916-2032",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "199409",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "060000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "128030",
+    "INCOME_AMT": "126608",
+    "REVENUE_AMT": "126608",
+    "NTEE_CD": "A54Z",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "1936 HENDERSON AVE, Fort Myers, FL, 33916",
+     "type": "Exact",
+     "matched": "1936 HENDERSON AVE, FORT MYERS, FL, 33916",
+     "lat": 26.642389,
+     "lon": -81.846242,
+     "tiger_line_id": "118089627",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "071",
+     "tract": "000502",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1936 HENDERSON AVE",
+    "city": "Fort Myers",
+    "state": "FL",
+    "zip": "33916",
+    "from": "IRS record",
+    "line": "1936 HENDERSON AVE, Fort Myers, FL 33916"
+   },
+   "point": {
+    "lat": 26.642389,
+    "lon": -81.846242,
+    "match": "Exact"
    }
   },
   "fl-lift-jax": {
@@ -15773,6 +16190,102 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "fl-opa-locka-cdc": {
+   "irs_bmf": {
+    "EIN": "592106635",
+    "NAME": "OPA-LOCKA COMMUNITY DEVELOPMENT CORPORATION INC",
+    "STREET": "490 OPA LOCKA BLVD",
+    "CITY": "OPA LOCKA",
+    "STATE": "FL",
+    "ZIP": "33054-3563",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "198307",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "9",
+    "INCOME_CD": "8",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "158904652",
+    "INCOME_AMT": "13056177",
+    "REVENUE_AMT": "13056177",
+    "NTEE_CD": "L20Z",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "490 OPA LOCKA BLVD, Opa Locka, FL, 33054",
+     "type": "Exact",
+     "matched": "490 OPA LOCKA BLVD, OPA LOCKA, FL, 33054",
+     "lat": 25.901716,
+     "lon": -80.250837,
+     "tiger_line_id": "116032165",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "086",
+     "tract": "000504",
+     "block": "3022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "490 OPA LOCKA BLVD",
+    "city": "Opa Locka",
+    "state": "FL",
+    "zip": "33054",
+    "from": "IRS record",
+    "line": "490 OPA LOCKA BLVD, Opa Locka, FL 33054"
+   },
+   "point": {
+    "lat": 25.901716,
+    "lon": -80.250837,
+    "match": "Exact"
+   }
+  },
+  "fl-paul-c-perkins-bar-association": {
+   "irs_bmf": {
+    "EIN": "593537540",
+    "NAME": "PAUL C PERKINS BAR ASSOCIATION INC",
+    "CITY": "ORLANDO",
+    "STATE": "FL",
+    "ZIP": "32802-1927",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "201904",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "R99",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "fl-pfa-charities": {
    "site": {
     "street": "926 Rutland St",
@@ -16046,6 +16559,113 @@
     "lat": 25.834975,
     "lon": -80.223047,
     "match": "Non_Exact"
+   }
+  },
+  "fl-sant-la-haitian-neighborhood-center": {
+   "site": {
+    "street": "13450 West Dixie Hwy",
+    "city": "North Miami",
+    "state": "FL",
+    "zip": "33161",
+    "how": "street address printed on the page",
+    "url": "https://www.santla.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "13450 West Dixie Hwy, North Miami, FL, 33161",
+     "type": "Exact",
+     "matched": "13450 W DIXIE HWY, NORTH MIAMI, FL, 33161",
+     "lat": 25.89933,
+     "lon": -80.179251,
+     "tiger_line_id": "116034362",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "086",
+     "tract": "000220",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "13450 West Dixie Hwy",
+    "city": "North Miami",
+    "state": "FL",
+    "zip": "33161",
+    "from": "own website",
+    "line": "13450 West Dixie Hwy, North Miami, FL 33161"
+   },
+   "point": {
+    "lat": 25.89933,
+    "lon": -80.179251,
+    "match": "Exact"
+   }
+  },
+  "fl-spady-museum": {
+   "irs_bmf": {
+    "EIN": "650687303",
+    "NAME": "SPADY CULTURAL HERITAGE MUSEUM INC",
+    "STREET": "170 NW 5TH AVE",
+    "CITY": "DELRAY BEACH",
+    "STATE": "FL",
+    "ZIP": "33444-2653",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "199712",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "994060119",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202509",
+    "ASSET_CD": "5",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "09",
+    "ASSET_AMT": "525933",
+    "INCOME_AMT": "653944",
+    "REVENUE_AMT": "653944",
+    "NTEE_CD": "A115",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "170 NW 5TH AVE, Delray Beach, FL, 33444",
+     "type": "Exact",
+     "matched": "170 NW 5TH AVE, DELRAY BEACH, FL, 33444",
+     "lat": 26.464703,
+     "lon": -80.07831,
+     "tiger_line_id": "115291024",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "099",
+     "tract": "006700",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "170 NW 5TH AVE",
+    "city": "Delray Beach",
+    "state": "FL",
+    "zip": "33444",
+    "from": "IRS record",
+    "line": "170 NW 5TH AVE, Delray Beach, FL 33444"
+   },
+   "point": {
+    "lat": 26.464703,
+    "lon": -80.07831,
+    "match": "Exact"
    }
   },
   "fl-tallahassee-urban-league": {
@@ -17291,6 +17911,108 @@
     "match": "Non_Exact"
    }
   },
+  "ga-albany-civil-rights-institute": {
+   "site": {
+    "street": "112 North Front Street",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "31701",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://visitalbanyga.com/#creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Albany",
+      "addressRegion": "GA",
+      "postalCode": "31701",
+      "streetAddress": "112 North Front Street"
+     },
+     "alternateName": "Albany Convention and Visitors Bureau",
+     "description": "The official travel information website for Visit Albany, Georgia.",
+     "email": "info@visitalbanyga.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "92",
+      "url": "https://albany-ga.s3.amazonaws.com/images/logos/ABNY_logo-color.svg?v=1706121144",
+      "width": "200"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "276",
+      "width": "600"
+     },
+     "name": "Visit Albany, Georgia",
+     "telephone": "+1-229-317-4760",
+     "url": "https://visitalbanyga.com/"
+    },
+    "url": "https://visitalbanyga.com/directory/albany-civil-rights-institute/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "582108455",
+    "NAME": "ALBANY CIVIL RIGHTS INSTITUTE INC",
+    "STREET": "PO BOX 6036",
+    "CITY": "ALBANY",
+    "STATE": "GA",
+    "ZIP": "31706-6036",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "199510",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "060000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202606",
+    "ASSET_CD": "6",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "2901826",
+    "INCOME_AMT": "359939",
+    "REVENUE_AMT": "359939",
+    "NTEE_CD": "A540",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "112 North Front Street, Albany, GA, 31701",
+     "type": "Exact",
+     "matched": "112 N FRONT ST, ALBANY, GA, 31701",
+     "lat": 31.57835,
+     "lon": -84.148974,
+     "tiger_line_id": "84325567",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "095",
+     "tract": "011400",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "112 North Front Street",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "31701",
+    "from": "own website",
+    "line": "112 North Front Street, Albany, GA 31701"
+   },
+   "point": {
+    "lat": 31.57835,
+    "lon": -84.148974,
+    "match": "Exact"
+   }
+  },
   "ga-albany-state-university": {
    "irs_bmf": {
     "EIN": "582202122",
@@ -18046,6 +18768,49 @@
     "match": "Non_Exact"
    }
   },
+  "ga-first-african-baptist-church-savannah": {
+   "site": {
+    "street": "23 Montgomery Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "31401",
+    "how": "street address printed on the page",
+    "url": "https://www.firstafricanbc.com/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "23 Montgomery Street, Savannah, GA, 31401",
+     "type": "Exact",
+     "matched": "23 MONTGOMERY ST, SAVANNAH, GA, 31401",
+     "lat": 32.081179,
+     "lon": -81.09616,
+     "tiger_line_id": "6174874",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "051",
+     "tract": "011700",
+     "block": "1024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "23 Montgomery Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "31401",
+    "from": "own website",
+    "line": "23 Montgomery Street, Savannah, GA 31401"
+   },
+   "point": {
+    "lat": 32.081179,
+    "lon": -81.09616,
+    "match": "Exact"
+   }
+  },
   "ga-fort-valley-state-university": {
    "site": {
     "street": "1005 State University Dr.",
@@ -18064,6 +18829,96 @@
      "vintage": "Current_Current",
      "read": "2026-12-10"
     }
+   }
+  },
+  "ga-georgia-coalition-for-the-peoples-agenda": {
+   "site": {
+    "street": "501 Pulliam St SW #310",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30312",
+    "how": "street address printed on the page",
+    "url": "https://thepeoplesagenda.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "311770856",
+    "NAME": "THE GEORGIA COALITION FOR THE PEOPLES AGENDA INC",
+    "STREET": "501 PULLIAM ST SW STE 310",
+    "CITY": "ATLANTA",
+    "STATE": "GA",
+    "ZIP": "30312-2774",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "201811",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "6",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "3082982",
+    "INCOME_AMT": "1187826",
+    "REVENUE_AMT": "1187826",
+    "NTEE_CD": "P80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "501 Pulliam St SW #310, Atlanta, GA, 30312",
+     "type": "Exact",
+     "matched": "501 PULLIAM ST SW, ATLANTA, GA, 30312",
+     "lat": 33.740674,
+     "lon": -84.392519,
+     "tiger_line_id": "17346096",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "012000",
+     "block": "3033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "501 PULLIAM ST SW STE 310, Atlanta, GA, 30312",
+     "type": "Exact",
+     "matched": "501 PULLIAM ST SW, ATLANTA, GA, 30312",
+     "lat": 33.740674,
+     "lon": -84.392519,
+     "tiger_line_id": "17346096",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "012000",
+     "block": "3033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "501 Pulliam St SW #310",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30312",
+    "from": "own website",
+    "line": "501 Pulliam St SW #310, Atlanta, GA 30312"
+   },
+   "point": {
+    "lat": 33.740674,
+    "lon": -84.392519,
+    "match": "Exact"
    }
   },
   "ga-giwayen-mata": {
@@ -18247,6 +19102,70 @@
     "match": "Exact"
    }
   },
+  "ga-historic-district-development-corporation": {
+   "irs_bmf": {
+    "EIN": "581447368",
+    "NAME": "HISTORIC DISTRICT DEVELOPMENT CORPORATION",
+    "STREET": "522 AUBURN AVE NE",
+    "CITY": "ATLANTA",
+    "STATE": "GA",
+    "ZIP": "30312-1900",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "198110",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "352995000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "8",
+    "INCOME_CD": "7",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "30384221",
+    "INCOME_AMT": "6093337",
+    "REVENUE_AMT": "6093337",
+    "NTEE_CD": "L200",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "522 AUBURN AVE NE, Atlanta, GA, 30312",
+     "type": "Exact",
+     "matched": "522 AUBURN AVE NE, ATLANTA, GA, 30312",
+     "lat": 33.755515,
+     "lon": -84.370335,
+     "tiger_line_id": "17357300",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "002900",
+     "block": "1019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "522 AUBURN AVE NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30312",
+    "from": "IRS record",
+    "line": "522 AUBURN AVE NE, Atlanta, GA 30312"
+   },
+   "point": {
+    "lat": 33.755515,
+    "lon": -84.370335,
+    "match": "Exact"
+   }
+  },
   "ga-lucy-craft-laney-museum": {
    "site": {
     "street": "1116 Phillips Street",
@@ -18288,6 +19207,81 @@
     "lat": 33.467566,
     "lon": -81.981229,
     "match": "Exact"
+   }
+  },
+  "ga-macon-black-pages": {
+   "site": {
+    "street": "590 DT Walton Sr Way",
+    "city": "Macon",
+    "state": "GA",
+    "zip": "31201",
+    "how": "street address printed on the page",
+    "url": "https://maconblackpages.com/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "590 DT Walton Sr Way, Macon, GA, 31201",
+     "type": "Non_Exact",
+     "matched": "590 D T WALTON SR WAY, MACON, GA, 31201",
+     "lat": 32.83577,
+     "lon": -83.634131,
+     "tiger_line_id": "81062785",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "021",
+     "tract": "013701",
+     "block": "1080",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "590 DT Walton Sr Way",
+    "city": "Macon",
+    "state": "GA",
+    "zip": "31201",
+    "from": "own website",
+    "line": "590 DT Walton Sr Way, Macon, GA 31201"
+   },
+   "point": {
+    "lat": 32.83577,
+    "lon": -83.634131,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-metro-south-atlanta-realtists": {
+   "irs_bmf": {
+    "EIN": "853664410",
+    "NAME": "METRO SOUTH ATLANTA REALTISTS",
+    "CITY": "CONYERS",
+    "STATE": "GA",
+    "ZIP": "30013-2928",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202404",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202509",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "09",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "L82",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
    }
   },
   "ga-morehouse-college": {
@@ -18563,6 +19557,79 @@
    "point": {
     "lat": 33.595762,
     "lon": -83.470111,
+    "match": "Exact"
+   }
+  },
+  "ga-morton-theatre": {
+   "site": {
+    "street": "195 W Washington St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.mortontheatre.com/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "581433210",
+    "NAME": "MORTON THEATRE CORPORATION",
+    "STREET": "PO BOX 1723",
+    "CITY": "ATHENS",
+    "STATE": "GA",
+    "ZIP": "30603-1723",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "198201",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "062090119",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "2",
+    "INCOME_CD": "3",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "16948",
+    "INCOME_AMT": "85091",
+    "REVENUE_AMT": "85091",
+    "NTEE_CD": "A110",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "195 W Washington St, Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "195 W WASHINGTON ST, ATHENS, GA, 30601",
+     "lat": 33.958697,
+     "lon": -83.378666,
+     "tiger_line_id": "4802591",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "195 W Washington St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "195 W Washington St, Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.958697,
+    "lon": -83.378666,
     "match": "Exact"
    }
   },
@@ -18970,6 +20037,38 @@
     }
    }
   },
+  "ga-savannah-association-of-realtists": {
+   "irs_bmf": {
+    "EIN": "421724360",
+    "NAME": "SAVANNAH ASSOCIATION OF REALTISTS INC",
+    "CITY": "SAVANNAH",
+    "STATE": "GA",
+    "ZIP": "31416-2412",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201402",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "S20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "ga-savannah-state-university": {
    "site": {
     "street": "3219 College St.",
@@ -19063,6 +20162,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-10"
     }
+   }
+  },
+  "ga-st-simons-african-american-heritage-coalition": {
+   "site": {
+    "street": "291 South Harrington Road",
+    "city": "St. Simons Island",
+    "state": "GA",
+    "zip": "31522",
+    "how": "street address printed on the page",
+    "url": "https://www.ssiheritagecoalition.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "291 South Harrington Road, St. Simons Island, GA, 31522",
+     "type": "Exact",
+     "matched": "291 S HARRINGTON RD, ST SIMONS ISLAND, GA, 31522",
+     "lat": 31.206524,
+     "lon": -81.367936,
+     "tiger_line_id": "654018524",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "127",
+     "tract": "000302",
+     "block": "2038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "291 South Harrington Road",
+    "city": "St. Simons Island",
+    "state": "GA",
+    "zip": "31522",
+    "from": "own website",
+    "line": "291 South Harrington Road, St. Simons Island, GA 31522"
+   },
+   "point": {
+    "lat": 31.206524,
+    "lon": -81.367936,
+    "match": "Exact"
    }
   },
   "ga-tubman-museum": {
@@ -29102,6 +30244,38 @@
     "match": "Exact"
    }
   },
+  "md-aarch-society-frederick": {
+   "irs_bmf": {
+    "EIN": "320213170",
+    "NAME": "AFRICAN AMERICAN RESOURCES CULTURAL AND HERITAGE SOCIETY",
+    "STREET": "PO BOX 3903",
+    "CITY": "FREDERICK",
+    "STATE": "MD",
+    "ZIP": "21705-3903",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "201301",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "6",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "1939506",
+    "INCOME_AMT": "891980",
+    "REVENUE_AMT": "876403",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "AARCH",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
+   }
+  },
   "md-afro-charities": {
    "irs_bmf": {
     "EIN": "526063917",
@@ -29341,6 +30515,95 @@
     "lat": 39.297681,
     "lon": -76.587867,
     "match": "Exact"
+   }
+  },
+  "md-black-and-missing-foundation": {
+   "irs_bmf": {
+    "EIN": "261789891",
+    "NAME": "BLACK AND MISSING FOUNDATION",
+    "STREET": "7400 BUCHANAN ST UNIT 2431",
+    "CITY": "HYATTSVILLE",
+    "STATE": "MD",
+    "ZIP": "20784-7506",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200808",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "5",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "762955",
+    "INCOME_AMT": "659242",
+    "REVENUE_AMT": "597716",
+    "NTEE_CD": "I50",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
+   }
+  },
+  "md-black-arts-district-baltimore": {
+   "site": {
+    "street": "12 W Madison St",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21201",
+    "how": "street address printed on the page",
+    "url": "https://www.blackartsdistrict.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "844432820",
+    "NAME": "PENNSYLVANIA AVENUE BLACK ARTS AND ENTERTAINMENT DISTRICT INC",
+    "STREET": "12 W MADISON ST STE 120",
+    "CITY": "BALTIMORE",
+    "STATE": "MD",
+    "ZIP": "21201-5770",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202010",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "5",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "939432",
+    "INCOME_AMT": "1545162",
+    "REVENUE_AMT": "1545162",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "BLACK ARTS DISTRICT",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "12 W Madison St, Baltimore, MD, 21201",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "No_Match",
+     "input": "12 W MADISON ST STE 120, Baltimore, MD, 21201",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
    }
   },
   "md-black-church-food-security-network": {
@@ -29733,6 +30996,96 @@
     "match": "Exact"
    }
   },
+  "md-doleman-black-heritage-museum": {
+   "site": {
+    "street": "35 West Washington Street, Room 210",
+    "city": "Hagerstown",
+    "state": "MD",
+    "zip": "21740",
+    "how": "street address printed on the page",
+    "url": "https://www.dolemanblackheritagemuseum.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "331213124",
+    "NAME": "DOLEMAN BLACK HERITAGE MUSEUM",
+    "STREET": "33-35 W WASHINGTON ST ROOM 210",
+    "CITY": "HAGERSTOWN",
+    "STATE": "MD",
+    "ZIP": "21740-0000",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "200910",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "221621",
+    "INCOME_AMT": "184780",
+    "REVENUE_AMT": "184780",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "35 West Washington Street, Room 210, Hagerstown, MD, 21740",
+     "type": "Exact",
+     "matched": "35 W WASHINGTON ST, HAGERSTOWN, MD, 21740",
+     "lat": 39.642567,
+     "lon": -77.72164,
+     "tiger_line_id": "657090756",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "043",
+     "tract": "000400",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "33-35 W WASHINGTON ST ROOM 210, Hagerstown, MD, 21740",
+     "type": "Non_Exact",
+     "matched": "35 W WASHINGTON ST, HAGERSTOWN, MD, 21740",
+     "lat": 39.642567,
+     "lon": -77.72164,
+     "tiger_line_id": "657090756",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "043",
+     "tract": "000400",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "35 West Washington Street, Room 210",
+    "city": "Hagerstown",
+    "state": "MD",
+    "zip": "21740",
+    "from": "own website",
+    "line": "35 West Washington Street, Room 210, Hagerstown, MD 21740"
+   },
+   "point": {
+    "lat": 39.642567,
+    "lon": -77.72164,
+    "match": "Exact"
+   }
+  },
   "md-driskell-center": {
    "site": {
     "street": "162 Waterfront St.",
@@ -29906,6 +31259,96 @@
    "point": {
     "lat": 39.290366,
     "lon": -76.61553,
+    "match": "Exact"
+   }
+  },
+  "md-howard-county-center-african-american-culture": {
+   "site": {
+    "street": "5434 Vantage Point Road",
+    "city": "Columbia",
+    "state": "MD",
+    "zip": "21044",
+    "how": "street address printed on the page",
+    "url": "https://hccaac.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "521547536",
+    "NAME": "HOWARD COUNTY CENTER OF AFRICAN AMERICAN CULTURE",
+    "STREET": "5434 VANTAGE POINT RD",
+    "CITY": "COLUMBIA",
+    "STATE": "MD",
+    "ZIP": "21044-2624",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "198805",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "060061119",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "202412",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "243726",
+    "INCOME_AMT": "125750",
+    "REVENUE_AMT": "125750",
+    "NTEE_CD": "A500",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5434 Vantage Point Road, Columbia, MD, 21044",
+     "type": "Exact",
+     "matched": "5434 VANTAGE POINT RD, COLUMBIA, MD, 21044",
+     "lat": 39.222597,
+     "lon": -76.854505,
+     "tiger_line_id": "158968494",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "027",
+     "tract": "605404",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "5434 VANTAGE POINT RD, Columbia, MD, 21044",
+     "type": "Exact",
+     "matched": "5434 VANTAGE POINT RD, COLUMBIA, MD, 21044",
+     "lat": 39.222597,
+     "lon": -76.854505,
+     "tiger_line_id": "158968494",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "027",
+     "tract": "605404",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "5434 Vantage Point Road",
+    "city": "Columbia",
+    "state": "MD",
+    "zip": "21044",
+    "from": "own website",
+    "line": "5434 Vantage Point Road, Columbia, MD 21044"
+   },
+   "point": {
+    "lat": 39.222597,
+    "lon": -76.854505,
     "match": "Exact"
    }
   },
@@ -36431,6 +37874,95 @@
     "match": "Exact"
    }
   },
+  "nc-black-child-development-carolinas": {
+   "site": {
+    "street": "416 Mccullough Dr",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28262",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http://img1.wsimg.com/isteam/ip/4a657885-3936-472b-a512-fec96e0b3251/blob-7516486.png"
+     ],
+     "@id": "http://4a657885.3936.472b.a512.fec96e0b3251.com",
+     "url": "bcdicarolinas.org",
+     "name": "BCDI Carolinas",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "416 Mccullough Dr",
+      "addressLocality": "Charlotte",
+      "addressRegion": "NC",
+      "postalCode": "28262",
+      "addressCountry": "United States"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "35.30343",
+      "longitude": "-80.756075"
+     },
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "09:00",
+       "closes": "15:30"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+       ],
+       "opens": "00:00",
+       "closes": "00:00"
+      }
+     ]
+    },
+    "url": "https://bcdicarolinas.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "416 Mccullough Dr, Charlotte, NC, 28262",
+     "type": "Exact",
+     "matched": "416 MCCULLOUGH DR, CHARLOTTE, NC, 28262",
+     "lat": 35.303291,
+     "lon": -80.756706,
+     "tiger_line_id": "641615071",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "005536",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "416 Mccullough Dr",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28262",
+    "from": "own website",
+    "line": "416 Mccullough Dr, Charlotte, NC 28262"
+   },
+   "point": {
+    "lat": 35.303291,
+    "lon": -80.756706,
+    "match": "Exact"
+   }
+  },
   "nc-body-and-soul": {
    "site": {
     "street": "545 N Trade St, Suite 1H",
@@ -36472,6 +38004,49 @@
     "lat": 36.100524,
     "lon": -80.246031,
     "match": "Non_Exact"
+   }
+  },
+  "nc-charlotte-hawkins-brown-museum": {
+   "site": {
+    "street": "6136 Burlington Road",
+    "city": "Gibsonville",
+    "state": "NC",
+    "zip": "27249",
+    "how": "street address printed on the page",
+    "url": "https://historicsites.nc.gov/all-sites/charlotte-hawkins-brown-museum",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "6136 Burlington Road, Gibsonville, NC, 27249",
+     "type": "Exact",
+     "matched": "6136 BURLINGTON RD, GIBSONVILLE, NC, 27249",
+     "lat": 36.066922,
+     "lon": -79.618527,
+     "tiger_line_id": "647291034",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "081",
+     "tract": "015302",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "6136 Burlington Road",
+    "city": "Gibsonville",
+    "state": "NC",
+    "zip": "27249",
+    "from": "own website",
+    "line": "6136 Burlington Road, Gibsonville, NC 27249"
+   },
+   "point": {
+    "lat": 36.066922,
+    "lon": -79.618527,
+    "match": "Exact"
    }
   },
   "nc-communities-in-partnership": {
@@ -36881,6 +38456,70 @@
     "match": "Exact"
    }
   },
+  "nc-greater-durham-black-chamber": {
+   "irs_bmf": {
+    "EIN": "800317274",
+    "NAME": "GREATER DURHAM BLACK CHAMBER OF COMMERCE",
+    "STREET": "1800 MARTIN LUTHER KING PARKWAY SUI",
+    "CITY": "DURHAM",
+    "STATE": "NC",
+    "ZIP": "27707-3500",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201103",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "390710",
+    "INCOME_AMT": "121701",
+    "REVENUE_AMT": "104067",
+    "NTEE_CD": "N50",
+    "SORT_NAME": "TRIANGLE BLACK CHAMBER OF COMMERCE",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "1800 MARTIN LUTHER KING PARKWAY SUI, Durham, NC, 27707",
+     "type": "Non_Exact",
+     "matched": "1800 MARTIN LUTHER KING JR PKWY, DURHAM, NC, 27707",
+     "lat": 35.960919,
+     "lon": -78.955605,
+     "tiger_line_id": "71773571",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "002031",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1800 MARTIN LUTHER KING PARKWAY SUI",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27707",
+    "from": "IRS record",
+    "line": "1800 MARTIN LUTHER KING PARKWAY SUI, Durham, NC 27707"
+   },
+   "point": {
+    "lat": 35.960919,
+    "lon": -78.955605,
+    "match": "Non_Exact"
+   }
+  },
   "nc-hayti-heritage-center": {
    "site": {
     "street": "804 Old Fayetteville St",
@@ -37010,6 +38649,62 @@
     "match": "Exact"
    }
   },
+  "nc-liberation-station-bookstore": {
+   "site": {
+    "street": "430 HILL ST, RALEIGH",
+    "city": "",
+    "state": "NC",
+    "zip": "27601",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": [
+      "BookStore",
+      "Organization"
+     ],
+     "@id": "https://liberationstationbookstore.com/#organization",
+     "name": "Liberation Station Bookstore",
+     "url": "https://liberationstationbookstore.com",
+     "email": "info@liberationstationbookstore.com",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "430 HILL ST, RALEIGH",
+      "postalCode": "27601",
+      "addressRegion": "NC",
+      "addressCountry": "US"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://liberationstationbookstore.com/#logo",
+      "url": "https://liberationstationbookstore.com/wp-content/uploads/2026/02/lsb-google-logo.png",
+      "contentUrl": "https://liberationstationbookstore.com/wp-content/uploads/2026/02/lsb-google-logo.png",
+      "caption": "Liberation Station Bookstore",
+      "inLanguage": "en-US",
+      "width": "600",
+      "height": "600"
+     },
+     "openingHours": [
+      "Mo,Tu,We,Th,Fr,Sa 11:00-18:00"
+     ],
+     "location": {
+      "@id": "https://liberationstationbookstore.com/#place"
+     },
+     "image": {
+      "@id": "https://liberationstationbookstore.com/#logo"
+     }
+    },
+    "url": "https://liberationstationbookstore.com/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "430 HILL ST, RALEIGH, , NC, 27601",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   }
+  },
   "nc-livingstone-college": {
    "irs_bmf": {
     "EIN": "560603922",
@@ -37072,6 +38767,49 @@
     "lat": 35.658568,
     "lon": -80.468001,
     "match": "Non_Exact"
+   }
+  },
+  "nc-malloy-jordan-east-winston-heritage-center": {
+   "site": {
+    "street": "1110 East Seventh Street",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27101",
+    "how": "street address printed on the page",
+    "url": "https://www.forsythcountync.gov/library/malloyjordan/about_us.aspx",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1110 East Seventh Street, Winston-Salem, NC, 27101",
+     "type": "Exact",
+     "matched": "1110 E 7TH ST, WINSTON SALEM, NC, 27101",
+     "lat": 36.102069,
+     "lon": -80.232986,
+     "tiger_line_id": "84698457",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "067",
+     "tract": "000700",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1110 East Seventh Street",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27101",
+    "from": "own website",
+    "line": "1110 East Seventh Street, Winston-Salem, NC 27101"
+   },
+   "point": {
+    "lat": 36.102069,
+    "lon": -80.232986,
+    "match": "Exact"
    }
   },
   "nc-montford-point-marines-camp-lejeune-chapter-10": {
@@ -37329,6 +39067,38 @@
     "NTEE_CD": "K25Z",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   }
+  },
+  "nc-piedmont-black-nurses-association": {
+   "irs_bmf": {
+    "EIN": "833717209",
+    "NAME": "NATIONAL BLACK NURSES ASSOCIATION",
+    "CITY": "CHARLOTTE",
+    "STATE": "NC",
+    "ZIP": "28230-0394",
+    "GROUP": "3307",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "1000",
+    "RULING": "198406",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202412",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "PIEDMONT BLACK NURSES ASSOCIATION",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
    }
   },
   "nc-prince-hall-grand-lodge-of-north-carolina": {
@@ -39343,6 +41113,122 @@
     }
    }
   },
+  "nj-black-womens-collective": {
+   "site": {
+    "street": "102 N. Broad Street",
+    "city": "Trenton",
+    "state": "NJ",
+    "zip": "08608",
+    "how": "street address printed on the page",
+    "url": "https://www.mccc.edu/njbwc",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "883239083",
+    "NAME": "NEW JERSEY BLACK WOMENS COLLECTIVE",
+    "CITY": "TRENTON",
+    "STATE": "NJ",
+    "ZIP": "08611-1717",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "202302",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "2",
+    "INCOME_CD": "3",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "16331",
+    "INCOME_AMT": "38010",
+    "REVENUE_AMT": "38010",
+    "NTEE_CD": "B01",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "102 N. Broad Street, Trenton, NJ, 08608",
+     "type": "Exact",
+     "matched": "102 N BROAD ST, TRENTON, NJ, 08608",
+     "lat": 40.221067,
+     "lon": -74.76418,
+     "tiger_line_id": "60179056",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "021",
+     "tract": "000900",
+     "block": "4010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "102 N. Broad Street",
+    "city": "Trenton",
+    "state": "NJ",
+    "zip": "08608",
+    "from": "own website",
+    "line": "102 N. Broad Street, Trenton, NJ 08608"
+   },
+   "point": {
+    "lat": 40.221067,
+    "lon": -74.76418,
+    "match": "Exact"
+   }
+  },
+  "nj-friends-of-the-howe-house": {
+   "site": {
+    "street": "41 Watchung Plaza, Suite 513",
+    "city": "Montclair",
+    "state": "NJ",
+    "zip": "07043",
+    "how": "street address printed on the page",
+    "url": "https://www.friendsofthehowehouse.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "41 Watchung Plaza, Suite 513, Montclair, NJ, 07043",
+     "type": "Non_Exact",
+     "matched": "41 WATCHUNG PLZ, MONTCLAIR, NJ, 07042",
+     "lat": 40.829821,
+     "lon": -74.206286,
+     "tiger_line_id": "63448810",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "013",
+     "tract": "016500",
+     "block": "5002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "41 Watchung Plaza, Suite 513",
+    "city": "Montclair",
+    "state": "NJ",
+    "zip": "07043",
+    "from": "own website",
+    "line": "41 Watchung Plaza, Suite 513, Montclair, NJ 07043"
+   },
+   "point": {
+    "lat": 40.829821,
+    "lon": -74.206286,
+    "match": "Non_Exact"
+   }
+  },
   "nj-garden-state-bar-association": {
    "irs_bmf": {
     "EIN": "223091280",
@@ -39590,6 +41476,92 @@
    "point": {
     "lat": 40.22175,
     "lon": -74.761649,
+    "match": "Exact"
+   }
+  },
+  "nj-paterson-museum-african-american-timeline": {
+   "site": {
+    "street": "2 Market Street",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07501",
+    "how": "street address printed on the page",
+    "url": "https://patersonmuseum.com/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2 Market Street, Paterson, NJ, 07501",
+     "type": "Exact",
+     "matched": "2 MARKET ST, PATERSON, NJ, 07501",
+     "lat": 40.91365,
+     "lon": -74.179211,
+     "tiger_line_id": "65262939",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "031",
+     "tract": "181800",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "2 Market Street",
+    "city": "Paterson",
+    "state": "NJ",
+    "zip": "07501",
+    "from": "own website",
+    "line": "2 Market Street, Paterson, NJ 07501"
+   },
+   "point": {
+    "lat": 40.91365,
+    "lon": -74.179211,
+    "match": "Exact"
+   }
+  },
+  "nj-paul-robeson-cultural-center-rutgers": {
+   "site": {
+    "street": "600 Bartholomew Road",
+    "city": "Piscataway",
+    "state": "NJ",
+    "zip": "08854",
+    "how": "street address printed on the page",
+    "url": "https://prcc.rutgers.edu/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "600 Bartholomew Road, Piscataway, NJ, 08854",
+     "type": "Exact",
+     "matched": "600 BARTHOLOMEW RD, PISCATAWAY, NJ, 08854",
+     "lat": 40.522484,
+     "lon": -74.456843,
+     "tiger_line_id": "60360760",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "023",
+     "tract": "980200",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "600 Bartholomew Road",
+    "city": "Piscataway",
+    "state": "NJ",
+    "zip": "08854",
+    "from": "own website",
+    "line": "600 Bartholomew Road, Piscataway, NJ 08854"
+   },
+   "point": {
+    "lat": 40.522484,
+    "lon": -74.456843,
     "match": "Exact"
    }
   },
@@ -40079,6 +42051,79 @@
     "match": "Exact"
    }
   },
+  "nj-voices-of-our-sisters": {
+   "site": {
+    "street": "Garden State Pkwy",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "08879",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http://img1.wsimg.com/isteam/ip/69f2ade1-5a57-4c16-9760-245d5cbb8e88/blob-329daf8.png"
+     ],
+     "@id": "http://69f2ade1.5a57.4c16.9760.245d5cbb8e88.com",
+     "url": "voicesofoursisters.org",
+     "name": "Voices",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Garden State Pkwy",
+      "addressLocality": "East Orange",
+      "addressRegion": "NJ",
+      "postalCode": "08879",
+      "addressCountry": "United States"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "40.75072853993866",
+      "longitude": "-74.21217163095737"
+     }
+    },
+    "url": "https://voicesofoursisters.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "562202838",
+    "NAME": "VOICES OF OUR SISTERS INC",
+    "CITY": "EAST ORANGE",
+    "STATE": "NJ",
+    "ZIP": "07018-3307",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "201709",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202312",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "S80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "Garden State Pkwy, East Orange, NJ, 08879",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   }
+  },
   "nj-volunteer-lawyers-for-justice": {
    "irs_bmf": {
     "EIN": "300528128",
@@ -40109,6 +42154,49 @@
     "NTEE_CD": "I80",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv"
+   }
+  },
+  "nj-whitesboro-historic-preservation-project": {
+   "site": {
+    "street": "212 Bayberry Dr",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "how": "street address printed on the page",
+    "url": "https://preservewhitesboro.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "212 Bayberry Dr, Cape May Court House, NJ, 08210",
+     "type": "Exact",
+     "matched": "212 BAYBERRY DR, CAPE MAY COURT HOUSE, NJ, 08210",
+     "lat": 39.078163,
+     "lon": -74.819435,
+     "tiger_line_id": "174357654",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "009",
+     "tract": "021100",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "212 Bayberry Dr",
+    "city": "Cape May Court House",
+    "state": "NJ",
+    "zip": "08210",
+    "from": "own website",
+    "line": "212 Bayberry Dr, Cape May Court House, NJ 08210"
+   },
+   "point": {
+    "lat": 39.078163,
+    "lon": -74.819435,
+    "match": "Exact"
    }
   },
   "nm-black-chamber-of-commerce": {
@@ -41382,6 +43470,139 @@
     "match": "Exact"
    }
   },
+  "ny-black-chamber-of-commerce-nyc": {
+   "site": {
+    "street": "99 Wall St suite 3373",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10005",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http://img1.wsimg.com/isteam/stock/87417"
+     ],
+     "@id": "http://ea2125b9.4490.422c.ab83.2318498c742f.com",
+     "url": "bccnyc.org",
+     "name": "New York City Black Chamber of Commerce",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "99 Wall St suite 3373",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10005",
+      "addressCountry": ""
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "40.70482",
+      "longitude": "-74.007225"
+     },
+     "telephone": "+1 718 255 3322",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "09:00",
+       "closes": "17:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+       ],
+       "opens": "00:00",
+       "closes": "00:00"
+      }
+     ]
+    },
+    "url": "https://bccnyc.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "99 Wall St suite 3373, New York, NY, 10005",
+     "type": "Exact",
+     "matched": "99 WALL ST, NEW YORK, NY, 10005",
+     "lat": 40.705022,
+     "lon": -74.00728,
+     "tiger_line_id": "59660509",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "000700",
+     "block": "7005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "99 Wall St suite 3373",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10005",
+    "from": "own website",
+    "line": "99 Wall St suite 3373, New York, NY 10005"
+   },
+   "point": {
+    "lat": 40.705022,
+    "lon": -74.00728,
+    "match": "Exact"
+   }
+  },
+  "ny-black-chamber-of-commerce-western-ny": {
+   "site": {
+    "street": "836 E Delavan Ave.",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14215",
+    "how": "street address printed on the page",
+    "url": "https://wnyblackchamber.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "836 E Delavan Ave., Buffalo, NY, 14215",
+     "type": "Exact",
+     "matched": "836 E DELAVAN AVE, BUFFALO, NY, 14215",
+     "lat": 42.922475,
+     "lon": -78.826087,
+     "tiger_line_id": "48296675",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "029",
+     "tract": "017000",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "836 E Delavan Ave.",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14215",
+    "from": "own website",
+    "line": "836 E Delavan Ave., Buffalo, NY 14215"
+   },
+   "point": {
+    "lat": 42.922475,
+    "lon": -78.826087,
+    "match": "Exact"
+   }
+  },
   "ny-black-farmer-fund": {
    "irs_bmf": {
     "EIN": "842310349",
@@ -41700,6 +43921,49 @@
     "match": "Non_Exact"
    }
   },
+  "ny-capital-district-black-hispanic-bar": {
+   "site": {
+    "street": "1 Elk Street",
+    "city": "Albany",
+    "state": "NY",
+    "zip": "12207",
+    "how": "street address printed on the page",
+    "url": "https://nysba.org/committees/capital-district-black-hispanic-bar-association/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1 Elk Street, Albany, NY, 12207",
+     "type": "Exact",
+     "matched": "1 ELK ST, ALBANY, NY, 12207",
+     "lat": 42.652809,
+     "lon": -73.753897,
+     "tiger_line_id": "18326807",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "001",
+     "tract": "001100",
+     "block": "1046",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1 Elk Street",
+    "city": "Albany",
+    "state": "NY",
+    "zip": "12207",
+    "from": "own website",
+    "line": "1 Elk Street, Albany, NY 12207"
+   },
+   "point": {
+    "lat": 42.652809,
+    "lon": -73.753897,
+    "match": "Exact"
+   }
+  },
   "ny-caribbean-womens-health-association": {
    "irs_bmf": {
     "EIN": "133323168",
@@ -41914,6 +44178,135 @@
     "match": "Exact"
    }
   },
+  "ny-exchange-at-beverly-gray": {
+   "site": {
+    "street": "334 East Utica Street",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14208",
+    "how": "street address printed on the page",
+    "url": "https://www.wnyincubators.com/bgbx",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "334 East Utica Street, Buffalo, NY, 14208",
+     "type": "Exact",
+     "matched": "334 E UTICA ST, BUFFALO, NY, 14208",
+     "lat": 42.911165,
+     "lon": -78.853238,
+     "tiger_line_id": "48290071",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "029",
+     "tract": "003302",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "334 East Utica Street",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14208",
+    "from": "own website",
+    "line": "334 East Utica Street, Buffalo, NY 14208"
+   },
+   "point": {
+    "lat": 42.911165,
+    "lon": -78.853238,
+    "match": "Exact"
+   }
+  },
+  "ny-frederick-douglass-family-initiatives": {
+   "site": {
+    "street": "45 Exchange Blvd, Suite 500",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14614",
+    "how": "street address printed on the page",
+    "url": "https://fdfi.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "45 Exchange Blvd, Suite 500, Rochester, NY, 14614",
+     "type": "Exact",
+     "matched": "45 EXCHANGE BLVD, ROCHESTER, NY, 14614",
+     "lat": 43.155223,
+     "lon": -77.612365,
+     "tiger_line_id": "638167017",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "055",
+     "tract": "009404",
+     "block": "1029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "45 Exchange Blvd, Suite 500",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14614",
+    "from": "own website",
+    "line": "45 Exchange Blvd, Suite 500, Rochester, NY 14614"
+   },
+   "point": {
+    "lat": 43.155223,
+    "lon": -77.612365,
+    "match": "Exact"
+   }
+  },
+  "ny-frederick-douglass-memorial-park": {
+   "site": {
+    "street": "3201 Amboy Road",
+    "city": "Staten Island",
+    "state": "NY",
+    "zip": "10306",
+    "how": "street address printed on the page",
+    "url": "https://www.frederickdouglassmemorialpark.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3201 Amboy Road, Staten Island, NY, 10306",
+     "type": "Exact",
+     "matched": "3201 AMBOY RD, STATEN ISLAND, NY, 10306",
+     "lat": 40.563491,
+     "lon": -74.132737,
+     "tiger_line_id": "59876721",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "085",
+     "tract": "014606",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "3201 Amboy Road",
+    "city": "Staten Island",
+    "state": "NY",
+    "zip": "10306",
+    "from": "own website",
+    "line": "3201 Amboy Road, Staten Island, NY 10306"
+   },
+   "point": {
+    "lat": 40.563491,
+    "lon": -74.132737,
+    "match": "Exact"
+   }
+  },
   "ny-greater-jamaica-development-corp": {
    "irs_bmf": {
     "EIN": "237021273",
@@ -42085,6 +44478,91 @@
     "match": "Exact"
    }
   },
+  "ny-harlem-childrens-zone": {
+   "site": {
+    "street": "34 West 139th Street",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10037",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://hcz.org/#organization",
+     "name": "Harlem Children's Zone",
+     "alternateName": "HCZ",
+     "url": "https://hcz.org/",
+     "logo": {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://hcz.org/#/schema/logo/image/",
+      "url": "https://hcz.org/wp-content/uploads/2021/02/HCZ_logo_whitebackground_png-1.png",
+      "contentUrl": "https://hcz.org/wp-content/uploads/2021/02/HCZ_logo_whitebackground_png-1.png",
+      "width": 900,
+      "height": 900,
+      "caption": "Harlem Children's Zone"
+     },
+     "image": {
+      "@id": "https://hcz.org/#/schema/logo/image/"
+     },
+     "sameAs": [
+      "https://www.facebook.com/HarlemChildrensZone/",
+      "https://www.instagram.com/harlemchildrenszone/",
+      "https://www.linkedin.com/company/harlem-children's-zone",
+      "https://www.youtube.com/@HarlemChildrensZone"
+     ],
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "34 West 139th Street",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10037",
+      "addressCountry": "US"
+     },
+     "description": "Harlem Children’s Zone started with one purpose that was the most ambitious and audacious in U.S. history: end intergenerational poverty in Central Harlem and lead the way for other long-distressed communities nationwide and around the world to do the same. The organization has scaled its pioneering place-based model to serve tens of thousands of scholars and families annually within a 100-plus block “Zone” in Central Harlem; closed the achievement gap at HCZ Promise Academy Charter Schools; and helped more than 1,900 scholars graduate from college, earn their degrees, and build bright futures.",
+     "telephone": "(212) 360-3255",
+     "legalName": "Harlem Children's Zone",
+     "numberOfEmployees": {
+      "@type": "QuantitativeValue",
+      "minValue": "1001",
+      "maxValue": "5000"
+     }
+    },
+    "url": "https://hcz.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "34 West 139th Street, New York, NY, 10037",
+     "type": "Exact",
+     "matched": "34 W 139TH ST, NEW YORK, NY, 10037",
+     "lat": 40.815778,
+     "lon": -73.937008,
+     "tiger_line_id": "654534844",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "021200",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "34 West 139th Street",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10037",
+    "from": "own website",
+    "line": "34 West 139th Street, New York, NY 10037"
+   },
+   "point": {
+    "lat": 40.815778,
+    "lon": -73.937008,
+    "match": "Exact"
+   }
+  },
   "ny-harlem-entrepreneurial-fund": {
    "site": {
     "street": "361 West 125th Street",
@@ -42126,6 +44604,221 @@
     "lat": 40.811117,
     "lon": -73.953264,
     "match": "Exact"
+   }
+  },
+  "ny-harlem-grown": {
+   "site": {
+    "street": "127 West 127th Street",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10027",
+    "how": "street address printed on the page",
+    "url": "https://www.harlemgrown.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "127 West 127th Street, New York, NY, 10027",
+     "type": "Exact",
+     "matched": "127 W 127TH ST, NEW YORK, NY, 10027",
+     "lat": 40.809454,
+     "lon": -73.945284,
+     "tiger_line_id": "59656189",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "022400",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "127 West 127th Street",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10027",
+    "from": "own website",
+    "line": "127 West 127th Street, New York, NY 10027"
+   },
+   "point": {
+    "lat": 40.809454,
+    "lon": -73.945284,
+    "match": "Exact"
+   }
+  },
+  "ny-harlem-school-of-the-arts": {
+   "site": {
+    "street": "645 Saint Nicholas Avenue",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10030",
+    "how": "street address printed on the page",
+    "url": "https://hsanyc.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "645 Saint Nicholas Avenue, New York, NY, 10030",
+     "type": "Exact",
+     "matched": "645 ST NICHOLAS AVE, NEW YORK, NY, 10030",
+     "lat": 40.822532,
+     "lon": -73.945553,
+     "tiger_line_id": "59656272",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "022700",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "645 Saint Nicholas Avenue",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10030",
+    "from": "own website",
+    "line": "645 Saint Nicholas Avenue, New York, NY 10030"
+   },
+   "point": {
+    "lat": 40.822532,
+    "lon": -73.945553,
+    "match": "Exact"
+   }
+  },
+  "ny-harlem-stage": {
+   "site": {
+    "street": "150 Convent Avenue",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10031",
+    "how": "street address printed on the page",
+    "url": "https://www.harlemstage.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "150 Convent Avenue, New York, NY, 10031",
+     "type": "Exact",
+     "matched": "150 CONVENT AVE, NEW YORK, NY, 10031",
+     "lat": 40.818056,
+     "lon": -73.951629,
+     "tiger_line_id": "59656117",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "021303",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "150 Convent Avenue",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10031",
+    "from": "own website",
+    "line": "150 Convent Avenue, New York, NY 10031"
+   },
+   "point": {
+    "lat": 40.818056,
+    "lon": -73.951629,
+    "match": "Exact"
+   }
+  },
+  "ny-harlem-week": {
+   "site": {
+    "street": "200A W 136th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10030",
+    "how": "street address printed on the page",
+    "url": "https://harlemweek.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200A W 136th St, New York, NY, 10030",
+     "type": "Non_Exact",
+     "matched": "200A W 136TH ST, NEW YORK, NY, 10030",
+     "lat": 40.815954,
+     "lon": -73.943313,
+     "tiger_line_id": "59656152",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "022800",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "200A W 136th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10030",
+    "from": "own website",
+    "line": "200A W 136th St, New York, NY 10030"
+   },
+   "point": {
+    "lat": 40.815954,
+    "lon": -73.943313,
+    "match": "Non_Exact"
+   }
+  },
+  "ny-jazzmobile": {
+   "site": {
+    "street": "163 West 125th Street",
+    "city": "Harlem",
+    "state": "NY",
+    "zip": "10027",
+    "how": "street address printed on the page",
+    "url": "https://www.jazzmobile.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "163 West 125th Street, Harlem, NY, 10027",
+     "type": "Non_Exact",
+     "matched": "163 W 125TH ST, NEW YORK, NY, 10027",
+     "lat": 40.808574,
+     "lon": -73.947227,
+     "tiger_line_id": "59656176",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "022200",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "163 West 125th Street",
+    "city": "Harlem",
+    "state": "NY",
+    "zip": "10027",
+    "from": "own website",
+    "line": "163 West 125th Street, Harlem, NY 10027"
+   },
+   "point": {
+    "lat": 40.808574,
+    "lon": -73.947227,
+    "match": "Non_Exact"
    }
   },
   "ny-juneteenth-of-buffalo": {
@@ -42997,6 +45690,49 @@
     "lat": 40.774829,
     "lon": -73.980763,
     "match": "Exact"
+   }
+  },
+  "ny-pearse-african-american-museum-nassau": {
+   "site": {
+    "street": "110 N. Franklin Street",
+    "city": "Hempstead",
+    "state": "NY",
+    "zip": "11549",
+    "how": "street address printed on the page",
+    "url": "https://www.nassaucountyny.gov/2934/Joysetta-and-Julius-Pearse-African-Ameri",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "110 N. Franklin Street, Hempstead, NY, 11549",
+     "type": "Non_Exact",
+     "matched": "110 N FRANKLIN ST, HEMPSTEAD, NY, 11550",
+     "lat": 40.709609,
+     "lon": -73.627709,
+     "tiger_line_id": "147673895",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "059",
+     "tract": "406801",
+     "block": "1013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "110 N. Franklin Street",
+    "city": "Hempstead",
+    "state": "NY",
+    "zip": "11549",
+    "from": "own website",
+    "line": "110 N. Franklin Street, Hempstead, NY 11549"
+   },
+   "point": {
+    "lat": 40.709609,
+    "lon": -73.627709,
+    "match": "Non_Exact"
    }
   },
   "ny-rochester-black-nurses-association": {
@@ -44811,71 +47547,6 @@
     "lat": 39.108434,
     "lon": -84.514883,
     "match": "Exact"
-   }
-  },
-  "oh-cincinnati-kp-heating-and-cooling": {
-   "site": {
-    "street": "3597 Vine St",
-    "city": "Cincinnati",
-    "state": "OH",
-    "zip": "",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "https://schema.org",
-     "@type": "LocalBusiness",
-     "image": [
-      "http://img1.wsimg.com/isteam/ip/3c607ea8-e347-4ce4-8d91-8c59e47cd6b9/6ACBBB2B-BBBD-4FA3-A6BD-F52DE45A7B9A.png"
-     ],
-     "@id": "http://3c607ea8.e347.4ce4.8d91.8c59e47cd6b9.com",
-     "url": "kpheatingandcooling.com",
-     "name": "KP Heating & Cooling",
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "3597 Vine St",
-      "addressLocality": "Cincinnati",
-      "addressRegion": "OH",
-      "addressCountry": ""
-     },
-     "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "39.1487728",
-      "longitude": "-84.5123058"
-     },
-     "openingHoursSpecification": [
-      {
-       "@type": "OpeningHoursSpecification",
-       "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-       ],
-       "opens": "09:00",
-       "closes": "17:00"
-      },
-      {
-       "@type": "OpeningHoursSpecification",
-       "dayOfWeek": [
-        "Saturday",
-        "Sunday"
-       ],
-       "opens": "00:00",
-       "closes": "00:00"
-      }
-     ]
-    },
-    "url": "https://kpheatingandcooling.com",
-    "read": "2026-12-10"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "3597 Vine St, Cincinnati, OH, ",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-10"
-    }
    }
   },
   "oh-cincinnati-medical-association": {
@@ -48382,6 +51053,15 @@
    }
   },
   "oh-dayton-foundation": {
+   "site": {
+    "street": "1401 S. Main Street, Suite 100",
+    "city": "Dayton",
+    "state": "OH",
+    "zip": "45409",
+    "how": "street address printed on the page",
+    "url": "https://www.daytonfoundation.org/",
+    "read": "2026-12-10"
+   },
    "irs_bmf": {
     "EIN": "316027287",
     "NAME": "DAYTON FOUNDATION",
@@ -48413,6 +51093,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1401 S. Main Street, Suite 100, Dayton, OH, 45409",
+     "type": "Exact",
+     "matched": "1401 S MAIN ST, DAYTON, OH, 45409",
+     "lat": 39.740353,
+     "lon": -84.186593,
+     "tiger_line_id": "647947938",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "113",
+     "tract": "003404",
+     "block": "1071",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
     "bmf": {
      "status": "Match",
      "input": "1401 S MAIN ST STE 100, Dayton, OH, 45409",
@@ -48432,12 +51129,12 @@
     }
    },
    "address": {
-    "street": "1401 S MAIN ST STE 100",
+    "street": "1401 S. Main Street, Suite 100",
     "city": "Dayton",
     "state": "OH",
     "zip": "45409",
-    "from": "IRS record",
-    "line": "1401 S MAIN ST STE 100, Dayton, OH 45409"
+    "from": "own website",
+    "line": "1401 S. Main Street, Suite 100, Dayton, OH 45409"
    },
    "point": {
     "lat": 39.740353,
@@ -49611,6 +52308,150 @@
     "match": "Exact"
    }
   },
+  "oh-fairfield-county-lancaster-housing-rehabilitation": {
+   "site": {
+    "street": "104 E Main Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "how": "street address printed on the page",
+    "url": "https://www.lancasterohio.gov/161/Community-Development",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "104 E Main Street, Lancaster, OH, 43130",
+     "type": "Exact",
+     "matched": "104 E MAIN ST, LANCASTER, OH, 43130",
+     "lat": 39.713674,
+     "lon": -82.60172,
+     "tiger_line_id": "37242664",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "032000",
+     "block": "4027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "104 E Main Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "from": "own website",
+    "line": "104 E Main Street, Lancaster, OH 43130"
+   },
+   "point": {
+    "lat": 39.713674,
+    "lon": -82.60172,
+    "match": "Exact"
+   }
+  },
+  "oh-fairfield-county-link-transit": {
+   "site": {
+    "street": "746 Lawrence Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "GovernmentService",
+     "name": "Fairfield County Transit — The LINK",
+     "description": "Safe, affordable, and accessible public transit in Fairfield County, Ohio. Curb-to-curb LINK direct and fixed route service.",
+     "url": "https://www.co.fairfield.oh.us/transit/",
+     "telephone": "+1-740-681-5086",
+     "email": "aaron.kennedy@fairfieldcountyohio.gov",
+     "image": "https://www.co.fairfield.oh.us/transit/images/IMG_0271.jpg",
+     "serviceType": "Public Transportation",
+     "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Fairfield County, Ohio"
+     },
+     "provider": {
+      "@type": "GovernmentOrganization",
+      "name": "Fairfield County, Ohio",
+      "url": "https://www.co.fairfield.oh.us/"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "746 Lawrence Street",
+      "addressLocality": "Lancaster",
+      "addressRegion": "OH",
+      "postalCode": "43130",
+      "addressCountry": "US"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.7137,
+      "longitude": -82.5993
+     },
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+       ],
+       "opens": "06:00",
+       "closes": "18:00",
+       "description": "LINK direct service"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Saturday",
+       "opens": "07:00",
+       "closes": "16:00",
+       "description": "LINK direct service"
+      }
+     ],
+     "sameAs": [
+      "https://www.facebook.com/fairfieldcountytransit"
+     ]
+    },
+    "url": "https://www.co.fairfield.oh.us/transit/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "746 Lawrence Street, Lancaster, OH, 43130",
+     "type": "Exact",
+     "matched": "746 LAWRENCE ST, LANCASTER, OH, 43130",
+     "lat": 39.709302,
+     "lon": -82.58623,
+     "tiger_line_id": "639883943",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "032200",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "746 Lawrence Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "from": "own website",
+    "line": "746 Lawrence Street, Lancaster, OH 43130"
+   },
+   "point": {
+    "lat": 39.709302,
+    "lon": -82.58623,
+    "match": "Exact"
+   }
+  },
   "oh-fairfield-county-maywood-mission": {
    "site": {
     "street": "1029 South Broad Street",
@@ -49717,6 +52558,49 @@
     "match": "Non_Exact"
    }
   },
+  "oh-fairfield-county-metropolitan-housing-authority": {
+   "site": {
+    "street": "315 North Columbus Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "how": "street address printed on the page",
+    "url": "https://www.fairfieldmha.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "315 North Columbus Street, Lancaster, OH, 43130",
+     "type": "Exact",
+     "matched": "315 N COLUMBUS ST, LANCASTER, OH, 43130",
+     "lat": 39.716723,
+     "lon": -82.604527,
+     "tiger_line_id": "647370175",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "032000",
+     "block": "4008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "315 North Columbus Street",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "from": "own website",
+    "line": "315 North Columbus Street, Lancaster, OH 43130"
+   },
+   "point": {
+    "lat": 39.716723,
+    "lon": -82.604527,
+    "match": "Exact"
+   }
+  },
   "oh-fairfield-county-ogs-library": {
    "site": {
     "street": "503 Lenwood Drive",
@@ -49757,6 +52641,49 @@
    "point": {
     "lat": 39.72144,
     "lon": -82.63488,
+    "match": "Exact"
+   }
+  },
+  "oh-fairfield-county-ohio-university-lancaster": {
+   "site": {
+    "street": "1570 Granville Pike",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "how": "street address printed on the page",
+    "url": "https://www.ohio.edu/lancaster",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1570 Granville Pike, Lancaster, OH, 43130",
+     "type": "Exact",
+     "matched": "1570 GRANVILLE PIKE, LANCASTER, OH, 43130",
+     "lat": 39.739847,
+     "lon": -82.587691,
+     "tiger_line_id": "601626043",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "031401",
+     "block": "1049",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1570 Granville Pike",
+    "city": "Lancaster",
+    "state": "OH",
+    "zip": "43130",
+    "from": "own website",
+    "line": "1570 Granville Pike, Lancaster, OH 43130"
+   },
+   "point": {
+    "lat": 39.739847,
+    "lon": -82.587691,
     "match": "Exact"
    }
   },
@@ -49906,6 +52833,92 @@
    "point": {
     "lat": 39.739311,
     "lon": -82.569539,
+    "match": "Exact"
+   }
+  },
+  "oh-fairfield-county-wagnalls-memorial-library": {
+   "site": {
+    "street": "150 E. Columbus St.",
+    "city": "Lithopolis",
+    "state": "OH",
+    "zip": "43136",
+    "how": "street address printed on the page",
+    "url": "https://www.wagnalls.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "150 E. Columbus St., Lithopolis, OH, 43136",
+     "type": "Exact",
+     "matched": "150 E COLUMBUS ST, LITHOPOLIS, OH, 43136",
+     "lat": 39.801326,
+     "lon": -82.804961,
+     "tiger_line_id": "601606869",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "030700",
+     "block": "1021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "150 E. Columbus St.",
+    "city": "Lithopolis",
+    "state": "OH",
+    "zip": "43136",
+    "from": "own website",
+    "line": "150 E. Columbus St., Lithopolis, OH 43136"
+   },
+   "point": {
+    "lat": 39.801326,
+    "lon": -82.804961,
+    "match": "Exact"
+   }
+  },
+  "oh-fairfield-county-wagnalls-scholarships": {
+   "site": {
+    "street": "150 E. Columbus St.",
+    "city": "Lithopolis",
+    "state": "OH",
+    "zip": "43136",
+    "how": "street address printed on the page",
+    "url": "https://www.wagnalls.org/page/scholarships",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "150 E. Columbus St., Lithopolis, OH, 43136",
+     "type": "Exact",
+     "matched": "150 E COLUMBUS ST, LITHOPOLIS, OH, 43136",
+     "lat": 39.801326,
+     "lon": -82.804961,
+     "tiger_line_id": "601606869",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "045",
+     "tract": "030700",
+     "block": "1021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "150 E. Columbus St.",
+    "city": "Lithopolis",
+    "state": "OH",
+    "zip": "43136",
+    "from": "own website",
+    "line": "150 E. Columbus St., Lithopolis, OH 43136"
+   },
+   "point": {
+    "lat": 39.801326,
+    "lon": -82.804961,
     "match": "Exact"
    }
   },
@@ -50248,6 +53261,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-10"
     }
+   }
+  },
+  "oh-greene-county-health": {
+   "site": {
+    "street": "360 Wilson Drive",
+    "city": "Xenia",
+    "state": "OH",
+    "zip": "45385",
+    "how": "street address printed on the page",
+    "url": "https://www.gcph.info",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "360 Wilson Drive, Xenia, OH, 45385",
+     "type": "Exact",
+     "matched": "360 WILSON DR, XENIA, OH, 45385",
+     "lat": 39.699433,
+     "lon": -83.926144,
+     "tiger_line_id": "637167612",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "057",
+     "tract": "240500",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "360 Wilson Drive",
+    "city": "Xenia",
+    "state": "OH",
+    "zip": "45385",
+    "from": "own website",
+    "line": "360 Wilson Drive, Xenia, OH 45385"
+   },
+   "point": {
+    "lat": 39.699433,
+    "lon": -83.926144,
+    "match": "Exact"
    }
   },
   "oh-hamilton-booker-t-washington-center": {
@@ -51505,47 +54561,6 @@
     "match": "Exact"
    }
   },
-  "oh-prince-hall-grand-lodge-of-ohio": {
-   "site": {
-    "street": "MWPHGLOH",
-    "city": "",
-    "state": "OH",
-    "zip": "",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "https://schema.org",
-     "@type": "LocalBusiness",
-     "image": [
-      "https://img1.wsimg.com/isteam/ip/c2ba069a-958f-4ba2-8069-7430b095262b/Hon.%20Maurio%20D%20Powell%2C%20I-44c5099.jpg"
-     ],
-     "@id": "http://c2ba069a.958f.4ba2.8069.7430b095262b.com",
-     "url": "https://phaohio.org",
-     "name": "Most Worshipful Prince Hall Grand Lodge of Ohio",
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "MWPHGLOH",
-      "addressCountry": ""
-     },
-     "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "39.9656482",
-      "longitude": "-82.98085170000002"
-     },
-     "telephone": "+1 614 221 6197"
-    },
-    "url": "https://phaohio.org/home",
-    "read": "2026-12-10"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "MWPHGLOH, , OH, ",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-10"
-    }
-   }
-  },
   "oh-roott": {
    "irs_bmf": {
     "EIN": "821964469",
@@ -51650,6 +54665,49 @@
    "point": {
     "lat": 41.426769,
     "lon": -82.694306,
+    "match": "Exact"
+   }
+  },
+  "oh-sandusky-bgsu-firelands": {
+   "site": {
+    "street": "1 University Dr.",
+    "city": "Huron",
+    "state": "OH",
+    "zip": "44839",
+    "how": "street address printed on the page",
+    "url": "https://www.bgsu.edu/firelands.html",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1 University Dr., Huron, OH, 44839",
+     "type": "Exact",
+     "matched": "1 UNIVERSITY DR, HURON, OH, 44839",
+     "lat": 41.39709,
+     "lon": -82.591109,
+     "tiger_line_id": "656626752",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040400",
+     "block": "1027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1 University Dr.",
+    "city": "Huron",
+    "state": "OH",
+    "zip": "44839",
+    "from": "own website",
+    "line": "1 University Dr., Huron, OH 44839"
+   },
+   "point": {
+    "lat": 41.39709,
+    "lon": -82.591109,
     "match": "Exact"
    }
   },
@@ -51846,6 +54904,49 @@
    "point": {
     "lat": 41.439541,
     "lon": -82.714237,
+    "match": "Exact"
+   }
+  },
+  "oh-sandusky-community-relations-commission": {
+   "site": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "how": "street address printed on the page",
+    "url": "https://www.cityofsandusky.com/government/boards___commissions/community_relations_commission.php",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "240 Columbus Avenue, Sandusky, OH, 44870",
+     "type": "Exact",
+     "matched": "240 COLUMBUS AVE, SANDUSKY, OH, 44870",
+     "lat": 41.455817,
+     "lon": -82.711415,
+     "tiger_line_id": "55324245",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040802",
+     "block": "1031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "from": "own website",
+    "line": "240 Columbus Avenue, Sandusky, OH 44870"
+   },
+   "point": {
+    "lat": 41.455817,
+    "lon": -82.711415,
     "match": "Exact"
    }
   },
@@ -52060,6 +55161,49 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "oh-sandusky-erie-county-job-family-services": {
+   "site": {
+    "street": "221 W. Parish St",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "how": "street address printed on the page",
+    "url": "https://www.eriecounty.oh.gov/JobFamilyServices.aspx",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "221 W. Parish St, Sandusky, OH, 44870",
+     "type": "Exact",
+     "matched": "221 W PARISH ST, SANDUSKY, OH, 44870",
+     "lat": 41.435522,
+     "lon": -82.701851,
+     "tiger_line_id": "55332856",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "041300",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "221 W. Parish St",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "from": "own website",
+    "line": "221 W. Parish St, Sandusky, OH 44870"
+   },
+   "point": {
+    "lat": 41.435522,
+    "lon": -82.701851,
+    "match": "Exact"
+   }
+  },
   "oh-sandusky-erie-county-veterans-service": {
    "site": {
     "street": "2900 Columbus Ave.",
@@ -52193,6 +55337,92 @@
     "match": "Exact"
    }
   },
+  "oh-sandusky-housing-development-beautification": {
+   "site": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "how": "street address printed on the page",
+    "url": "https://www.cityofsandusky.com/government/department/community_development/neighborhoods___housing/housing_development___beautification.php",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "240 Columbus Avenue, Sandusky, OH, 44870",
+     "type": "Exact",
+     "matched": "240 COLUMBUS AVE, SANDUSKY, OH, 44870",
+     "lat": 41.455817,
+     "lon": -82.711415,
+     "tiger_line_id": "55324245",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040802",
+     "block": "1031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "from": "own website",
+    "line": "240 Columbus Avenue, Sandusky, OH 44870"
+   },
+   "point": {
+    "lat": 41.455817,
+    "lon": -82.711415,
+    "match": "Exact"
+   }
+  },
+  "oh-sandusky-huron-public-library": {
+   "site": {
+    "street": "333 Williams Street",
+    "city": "Huron",
+    "state": "OH",
+    "zip": "44839",
+    "how": "street address printed on the page",
+    "url": "https://www.huronlibrary.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "333 Williams Street, Huron, OH, 44839",
+     "type": "Exact",
+     "matched": "333 WILLIAMS ST, HURON, OH, 44839",
+     "lat": 41.394426,
+     "lon": -82.556209,
+     "tiger_line_id": "55327028",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040500",
+     "block": "4011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "333 Williams Street",
+    "city": "Huron",
+    "state": "OH",
+    "zip": "44839",
+    "from": "own website",
+    "line": "333 Williams Street, Huron, OH 44839"
+   },
+   "point": {
+    "lat": 41.394426,
+    "lon": -82.556209,
+    "match": "Exact"
+   }
+  },
   "oh-sandusky-juneteenth-freedom-celebration": {
    "site": {
     "street": "240 Columbus Avenue",
@@ -52322,6 +55552,49 @@
     "match": "Exact"
    }
   },
+  "oh-sandusky-ritter-public-library": {
+   "site": {
+    "street": "5485 Liberty Ave",
+    "city": "Vermilion",
+    "state": "OH",
+    "zip": "44089",
+    "how": "street address printed on the page",
+    "url": "https://ritterpubliclibrary.libcal.com/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5485 Liberty Ave, Vermilion, OH, 44089",
+     "type": "Exact",
+     "matched": "5485 LIBERTY AVE, VERMILION, OH, 44089",
+     "lat": 41.421967,
+     "lon": -82.363815,
+     "tiger_line_id": "55330568",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040100",
+     "block": "1032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "5485 Liberty Ave",
+    "city": "Vermilion",
+    "state": "OH",
+    "zip": "44089",
+    "from": "own website",
+    "line": "5485 Liberty Ave, Vermilion, OH 44089"
+   },
+   "point": {
+    "lat": 41.421967,
+    "lon": -82.363815,
+    "match": "Exact"
+   }
+  },
   "oh-sandusky-serving-our-seniors": {
    "site": {
     "street": "310 East Boalt Street",
@@ -52409,6 +55682,49 @@
    "point": {
     "lat": 41.441898,
     "lon": -82.699179,
+    "match": "Exact"
+   }
+  },
+  "oh-sandusky-transit-system": {
+   "site": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "how": "street address printed on the page",
+    "url": "https://www.cityofsandusky.com/community/sandusky_transit_system/index.php",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "240 Columbus Avenue, Sandusky, OH, 44870",
+     "type": "Exact",
+     "matched": "240 COLUMBUS AVE, SANDUSKY, OH, 44870",
+     "lat": 41.455817,
+     "lon": -82.711415,
+     "tiger_line_id": "55324245",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "043",
+     "tract": "040802",
+     "block": "1031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "240 Columbus Avenue",
+    "city": "Sandusky",
+    "state": "OH",
+    "zip": "44870",
+    "from": "own website",
+    "line": "240 Columbus Avenue, Sandusky, OH 44870"
+   },
+   "point": {
+    "lat": 41.455817,
+    "lon": -82.711415,
     "match": "Exact"
    }
   },
@@ -55435,6 +58751,38 @@
     "match": "Exact"
    }
   },
+  "pa-afros-in-nature": {
+   "irs_bmf": {
+    "EIN": "853210235",
+    "NAME": "AFROS IN NATURE",
+    "CITY": "BETHLEHEM",
+    "STATE": "PA",
+    "ZIP": "18018-0000",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202401",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_pa.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "pa-august-wilson-cultural-center": {
    "site": {
     "street": "980 Liberty Ave",
@@ -56005,6 +59353,113 @@
     "match": "Exact"
    }
   },
+  "pa-blockson-afro-american-collection": {
+   "site": {
+    "street": "1900 N. 13th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19122",
+    "how": "street address printed on the page",
+    "url": "https://library.temple.edu/blockson",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1900 N. 13th Street, Philadelphia, PA, 19122",
+     "type": "Exact",
+     "matched": "1900 N 13TH ST, PHILADELPHIA, PA, 19122",
+     "lat": 39.981467,
+     "lon": -75.155128,
+     "tiger_line_id": "658090159",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "037700",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1900 N. 13th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19122",
+    "from": "own website",
+    "line": "1900 N. 13th Street, Philadelphia, PA 19122"
+   },
+   "point": {
+    "lat": 39.981467,
+    "lon": -75.155128,
+    "match": "Exact"
+   }
+  },
+  "pa-booker-t-washington-center-erie": {
+   "irs_bmf": {
+    "EIN": "250989247",
+    "NAME": "BOOKER T WASHINGTON CENTER INCORPORATED",
+    "STREET": "1720 HOLLAND ST",
+    "CITY": "ERIE",
+    "STATE": "PA",
+    "ZIP": "16503-1808",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201507",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "059328032",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "5",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "886543",
+    "INCOME_AMT": "1243712",
+    "REVENUE_AMT": "1243712",
+    "NTEE_CD": "P28",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_pa.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "1720 HOLLAND ST, Erie, PA, 16503",
+     "type": "Exact",
+     "matched": "1720 HOLLAND ST, ERIE, PA, 16503",
+     "lat": 42.120456,
+     "lon": -80.074715,
+     "tiger_line_id": "117497257",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "049",
+     "tract": "001300",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1720 HOLLAND ST",
+    "city": "Erie",
+    "state": "PA",
+    "zip": "16503",
+    "from": "IRS record",
+    "line": "1720 HOLLAND ST, Erie, PA 16503"
+   },
+   "point": {
+    "lat": 42.120456,
+    "lon": -80.074715,
+    "match": "Exact"
+   }
+  },
   "pa-bushfire-theatre": {
    "site": {
     "street": "224 S 52nd St",
@@ -56183,6 +59638,86 @@
     "lat": 39.9742,
     "lon": -75.134631,
     "match": "Non_Exact"
+   }
+  },
+  "pa-eries-black-wall-street": {
+   "site": {
+    "street": "220 Waldameer Park Rd",
+    "city": "Erie",
+    "state": "PA",
+    "zip": "16505",
+    "how": "street address printed on the page",
+    "url": "https://www.eriesblackwallstreet.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "851655843",
+    "NAME": "ERIES BLACK WALL STREET",
+    "STREET": "650 EAST AVE STE 113",
+    "CITY": "ERIE",
+    "STATE": "PA",
+    "ZIP": "16503-1535",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202007",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "6",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "1034555",
+    "INCOME_AMT": "1058650",
+    "REVENUE_AMT": "1058650",
+    "NTEE_CD": "R01",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_pa.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "220 Waldameer Park Rd, Erie, PA, 16505",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "650 EAST AVE STE 113, Erie, PA, 16503",
+     "type": "Exact",
+     "matched": "650 EAST AVE, ERIE, PA, 16503",
+     "lat": 42.136922,
+     "lon": -80.062617,
+     "tiger_line_id": "117497406",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "049",
+     "tract": "000700",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "650 EAST AVE STE 113",
+    "city": "Erie",
+    "state": "PA",
+    "zip": "16503",
+    "from": "IRS record",
+    "line": "650 EAST AVE STE 113, Erie, PA 16503"
+   },
+   "point": {
+    "lat": 42.136922,
+    "lon": -80.062617,
+    "match": "Exact"
    }
   },
   "pa-hill-cdc": {
@@ -56403,6 +59938,49 @@
     "match": "Exact"
    }
   },
+  "pa-lancasterhistory-african-american-heritage-markers": {
+   "site": {
+    "street": "230 North President Avenue",
+    "city": "Lancaster",
+    "state": "PA",
+    "zip": "17603",
+    "how": "street address printed on the page",
+    "url": "https://www.lancasterhistory.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "230 North President Avenue, Lancaster, PA, 17603",
+     "type": "Exact",
+     "matched": "230 N PRESIDENT AVE, LANCASTER, PA, 17603",
+     "lat": 40.04194,
+     "lon": -76.329381,
+     "tiger_line_id": "179713189",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "071",
+     "tract": "013503",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "230 North President Avenue",
+    "city": "Lancaster",
+    "state": "PA",
+    "zip": "17603",
+    "from": "own website",
+    "line": "230 North President Avenue, Lancaster, PA 17603"
+   },
+   "point": {
+    "lat": 40.04194,
+    "lon": -76.329381,
+    "match": "Exact"
+   }
+  },
   "pa-lincoln-university": {
    "site": {
     "street": "1570 Baltimore Pike",
@@ -56583,6 +60161,49 @@
     "lat": 40.074615,
     "lon": -75.140597,
     "match": "Non_Exact"
+   }
+  },
+  "pa-new-freedom-theatre": {
+   "site": {
+    "street": "1346 N. Broad Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19121",
+    "how": "street address printed on the page",
+    "url": "https://newfreedomtheatre.org/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1346 N. Broad Street, Philadelphia, PA, 19121",
+     "type": "Exact",
+     "matched": "1346 N BROAD ST, PHILADELPHIA, PA, 19121",
+     "lat": 39.973817,
+     "lon": -75.159,
+     "tiger_line_id": "131421874",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "014000",
+     "block": "3006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1346 N. Broad Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19121",
+    "from": "own website",
+    "line": "1346 N. Broad Street, Philadelphia, PA 19121"
+   },
+   "point": {
+    "lat": 39.973817,
+    "lon": -75.159,
+    "match": "Exact"
    }
   },
   "pa-nicetown-cdc": {
@@ -57306,6 +60927,112 @@
     "lat": 40.437895,
     "lon": -80.000185,
     "match": "Exact"
+   }
+  },
+  "pa-south-central-pa-sickle-cell-council": {
+   "site": {
+    "street": "2000 Linglestown Road",
+    "city": "Harrisburg",
+    "state": "PA",
+    "zip": "17110-9347",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "SCPASCC",
+     "url": "https://www.scpascc.org",
+     "image": "https://static.wixstatic.com/media/7f15f0_45714fa8b8bc4b069571f7847cc16730~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Harrisburg",
+      "addressRegion": "PA",
+      "postalCode": "17110-9347",
+      "streetAddress": "2000 Linglestown Road"
+     },
+     "telephone": "7172343358"
+    },
+    "url": "https://www.scpascc.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "251750370",
+    "NAME": "SOUTH CENTRAL PENNSYLVANIA SICKLE CELL COUNCIL",
+    "STREET": "2000 LINGLESTOWN RD STE 103",
+    "CITY": "HARRISBURG",
+    "STATE": "PA",
+    "ZIP": "17110-9347",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "199605",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "994154000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "3",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "43187",
+    "INCOME_AMT": "158112",
+    "REVENUE_AMT": "158112",
+    "NTEE_CD": "E32",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_pa.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2000 Linglestown Road, Harrisburg, PA, 17110-9347",
+     "type": "Non_Exact",
+     "matched": "2000 LINGLESTOWN RD, HARRISBURG, PA, 17110",
+     "lat": 40.32857,
+     "lon": -76.866523,
+     "tiger_line_id": "608431993",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "043",
+     "tract": "021901",
+     "block": "3015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "2000 LINGLESTOWN RD STE 103, Harrisburg, PA, 17110",
+     "type": "Exact",
+     "matched": "2000 LINGLESTOWN RD, HARRISBURG, PA, 17110",
+     "lat": 40.32857,
+     "lon": -76.866523,
+     "tiger_line_id": "608431993",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "043",
+     "tract": "021901",
+     "block": "3015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "2000 Linglestown Road",
+    "city": "Harrisburg",
+    "state": "PA",
+    "zip": "17110",
+    "from": "own website",
+    "line": "2000 Linglestown Road, Harrisburg, PA 17110"
+   },
+   "point": {
+    "lat": 40.32857,
+    "lon": -76.866523,
+    "match": "Non_Exact"
    }
   },
   "pa-the-tiny-bookstore": {
@@ -63254,6 +66981,96 @@
     "match": "Exact"
    }
   },
+  "tx-100-black-men-san-antonio": {
+   "site": {
+    "street": "1104 Denver Blvd",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78210",
+    "how": "street address printed on the page",
+    "url": "https://www.100blackmensa.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "742924578",
+    "NAME": "100 BLACK MEN OF SAN ANTONIO INC",
+    "STREET": "1104 DENVER BLVD",
+    "CITY": "SAN ANTONIO",
+    "STATE": "TX",
+    "ZIP": "78210-2436",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201409",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "5",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "672374",
+    "INCOME_AMT": "1493647",
+    "REVENUE_AMT": "1493647",
+    "NTEE_CD": "P80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1104 Denver Blvd, San Antonio, TX, 78210",
+     "type": "Exact",
+     "matched": "1104 DENVER BLVD, SAN ANTONIO, TX, 78210",
+     "lat": 29.404824,
+     "lon": -98.456581,
+     "tiger_line_id": "101531338",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130401",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "1104 DENVER BLVD, San Antonio, TX, 78210",
+     "type": "Exact",
+     "matched": "1104 DENVER BLVD, SAN ANTONIO, TX, 78210",
+     "lat": 29.404824,
+     "lon": -98.456581,
+     "tiger_line_id": "101531338",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130401",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1104 Denver Blvd",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78210",
+    "from": "own website",
+    "line": "1104 Denver Blvd, San Antonio, TX 78210"
+   },
+   "point": {
+    "lat": 29.404824,
+    "lon": -98.456581,
+    "match": "Exact"
+   }
+  },
   "tx-aahgs-central-texas-chapter": {
    "site": {
     "street": "1303 Pine Street",
@@ -63710,6 +67527,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-10"
     }
+   }
+  },
+  "tx-bna-of-austin": {
+   "site": {
+    "street": "7404 Glenhill Road",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78752",
+    "how": "street address printed on the page",
+    "url": "https://nbna.org/chapters/bna-of-austin/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7404 Glenhill Road, Austin, TX, 78752",
+     "type": "Exact",
+     "matched": "7404 GLENHILL RD, AUSTIN, TX, 78752",
+     "lat": 30.327534,
+     "lon": -97.684707,
+     "tiger_line_id": "63934846",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "040200",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "7404 Glenhill Road",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78752",
+    "from": "own website",
+    "line": "7404 Glenhill Road, Austin, TX 78752"
+   },
+   "point": {
+    "lat": 30.327534,
+    "lon": -97.684707,
+    "match": "Exact"
    }
   },
   "tx-calaboose-african-american-history-museum": {
@@ -64432,6 +68292,38 @@
     }
    }
   },
+  "tx-houston-area-alliance-black-school-educators": {
+   "irs_bmf": {
+    "EIN": "760542626",
+    "NAME": "HOUSTON AREA ALLIANCE OF BLACK SCHOOL EDUCATORS",
+    "STREET": "PO BOX 660",
+    "CITY": "HOUSTON",
+    "STATE": "TX",
+    "ZIP": "77001-0660",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "200012",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202312",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "143366",
+    "INCOME_AMT": "308653",
+    "REVENUE_AMT": "308653",
+    "NTEE_CD": "B80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
+   }
+  },
   "tx-houston-area-urban-league": {
    "site": {
     "street": "1301 Texas Avenue",
@@ -64608,6 +68500,38 @@
     "lat": 29.714158,
     "lon": -95.374347,
     "match": "Non_Exact"
+   }
+  },
+  "tx-houston-lawyers-association": {
+   "irs_bmf": {
+    "EIN": "760622139",
+    "NAME": "HOUSTON LAWYERS ASSOCIATION INC",
+    "CITY": "HOUSTON",
+    "STATE": "TX",
+    "ZIP": "77230-0009",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "201408",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202405",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "05",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "J03",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
    }
   },
   "tx-houston-medical-forum": {
@@ -65261,6 +69185,38 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
    }
   },
+  "tx-ncbw-san-antonio": {
+   "irs_bmf": {
+    "EIN": "810718292",
+    "NAME": "NATIONAL COALITION OF 100 BLACK WOMEN SAN ANTONIO CHAPTER INC",
+    "CITY": "SAN ANTONIO",
+    "STATE": "TX",
+    "ZIP": "78246-0654",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201602",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "O54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "tx-north-texas-association-of-realtist": {
    "site": {
     "street": "400 Chisholm Place #219",
@@ -65622,6 +69578,79 @@
     "match": "Exact"
    }
   },
+  "tx-remembering-black-dallas": {
+   "site": {
+    "street": "1408 North Washington Avenue, Suite 220",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75204",
+    "how": "street address printed on the page",
+    "url": "https://rememberingblackdallas.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "473784971",
+    "NAME": "REMEMBERING BLACK DALLAS",
+    "CITY": "DALLAS",
+    "STATE": "TX",
+    "ZIP": "75204-5295",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201605",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1408 North Washington Avenue, Suite 220, Dallas, TX, 75204",
+     "type": "Exact",
+     "matched": "1408 N WASHINGTON AVE, DALLAS, TX, 75204",
+     "lat": 32.795746,
+     "lon": -96.783523,
+     "tiger_line_id": "625029942",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "001602",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1408 North Washington Avenue, Suite 220",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75204",
+    "from": "own website",
+    "line": "1408 North Washington Avenue, Suite 220, Dallas, TX 75204"
+   },
+   "point": {
+    "lat": 32.795746,
+    "lon": -96.783523,
+    "match": "Exact"
+   }
+  },
   "tx-saaacam": {
    "irs_bmf": {
     "EIN": "822423422",
@@ -65823,6 +69852,96 @@
     "lat": 32.771945,
     "lon": -96.75715,
     "match": "Exact"
+   }
+  },
+  "tx-southern-black-policy-advocacy-network": {
+   "site": {
+    "street": "1910 Pacific Avenue, Suite 17180",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75210",
+    "how": "street address printed on the page",
+    "url": "https://www.sbpan.org/",
+    "read": "2026-12-10"
+   },
+   "irs_bmf": {
+    "EIN": "831197219",
+    "NAME": "SOUTHERN BLACK POLICY AND ADVOCACY NETWORK",
+    "STREET": "1910 PACIFIC AVE",
+    "CITY": "DALLAS",
+    "STATE": "TX",
+    "ZIP": "75201-4529",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "201807",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "286974",
+    "INCOME_AMT": "376117",
+    "REVENUE_AMT": "376117",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1910 Pacific Avenue, Suite 17180, Dallas, TX, 75210",
+     "type": "Non_Exact",
+     "matched": "1910 PACIFIC AVE, DALLAS, TX, 75201",
+     "lat": 32.782989,
+     "lon": -96.795315,
+     "tiger_line_id": "102910019",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "003103",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "1910 PACIFIC AVE, Dallas, TX, 75201",
+     "type": "Exact",
+     "matched": "1910 PACIFIC AVE, DALLAS, TX, 75201",
+     "lat": 32.782989,
+     "lon": -96.795315,
+     "tiger_line_id": "102910019",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "003103",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-10"
+    }
+   },
+   "address": {
+    "street": "1910 Pacific Avenue, Suite 17180",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75210",
+    "from": "own website",
+    "line": "1910 Pacific Avenue, Suite 17180, Dallas, TX 75210"
+   },
+   "point": {
+    "lat": 32.782989,
+    "lon": -96.795315,
+    "match": "Non_Exact"
    }
   },
   "tx-southwestern-christian-college": {
