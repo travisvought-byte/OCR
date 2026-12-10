@@ -449,7 +449,7 @@ main>.usm{margin:22px 0 10px}
 .near-home .near-items{max-height:min(62vh,540px)}
 .near-home .near-list h3{margin:0 0 .4em;font-size:22px}
 .near-home .near-items h4{margin:0 0 .2em;font-size:18px}
-.tablewrap{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tablewrap{position:relative;overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:#fff}
 .tablewrap:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 table.gaps{width:100%;border-collapse:collapse;font-size:16px}
 .gaps th,.gaps td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
