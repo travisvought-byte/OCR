@@ -80,7 +80,7 @@
       if (!a.hasAttribute('data-label')) a.setAttribute('data-label', a.getAttribute('aria-label'));
       var n = need ? count(code) : s.n, band = need ? needBand(n) : s.band;
       a.setAttribute('class', 'b' + band + (current === code ? ' on' : ''));
-      var t = a.querySelector('text.n');
+      var t = a.querySelector('.n');
       // The name starts with the text shown on the hex (WCAG 2.5.3, label in name).
       a.setAttribute('aria-label', need ? (t ? code + ' ' + plural(n, 'listing') + ': ' + s.name : code + ': ' + s.name + ', ' + plural(n, 'listing')) +
         ' for ' + D.needs[need] : a.getAttribute('data-label'));

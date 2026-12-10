@@ -419,7 +419,7 @@ main>.usm{margin:22px 0 10px}
 .usm-svg .b1 polygon.h{display:inline}
 .usm-svg text{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-anchor:middle;fill:#fff;pointer-events:none}
 .usm-svg .b2 text,.usm-svg .b3 text{fill:#111}
-.usm-svg text.n{font-size:14px;font-weight:600}
+.usm-svg .n{font-size:14px;font-weight:600}
 .usm-svg a:hover polygon:first-child,.usm-svg a.on polygon:first-child{stroke:#fff;stroke-width:3}
 .usm-svg a:focus{outline:none}
 .usm-svg a:focus-visible polygon:first-child{stroke:var(--goldlt);stroke-width:4}
@@ -458,7 +458,7 @@ table.gaps{width:100%;border-collapse:collapse;font-size:16px}
 .gaps tbody tr:nth-child(even){background:var(--cream)}
 .gaps .sw{margin-right:6px}
 @media (max-width:760px){.hero.wide{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.usm{padding:12px 10px 14px}.usm h2{font-size:20px}.usm-svg text{font-size:19px}.usm-svg text.n{font-size:15px}}
+@media (max-width:640px){.usm{padding:12px 10px 14px}.usm h2{font-size:20px}.usm-svg text{font-size:19px}.usm-svg .n{font-size:15px}}
 @media print{.usm-pick,.usm-skip,.usm-card,.near-home{display:none}.usm{background:#fff;color:#000;border-color:#999}.usm h2{color:#000}}
 
 /* Field comments (data/notes.json): off until the reader turns them on */
