@@ -535,7 +535,10 @@ def us_map(up='', counts=False, title_id='usm-t'):
             cy = pad + R + row * 1.5 * R
             pts = ' '.join(f'{cx + (R - gap) * math.cos(math.radians(a)):.1f},{cy + (R - gap) * math.sin(math.radians(a)):.1f}'
                            for a in (30, 90, 150, 210, 270, 330))
-            label = (f'{c["name"]}: {c["n"]} listings for {people(c["pop"])} Black residents, '
+            # The name starts with the text shown on the hex (WCAG 2.5.3, label in name).
+            label = (f'{code} {c["n"]} listing{"" if c["n"] == 1 else "s"}: {c["name"]}, for {people(c["pop"])} Black residents, '
+                     f'{DEPTH[c["band"] - 1][1].lower()}' if counts else
+                     f'{code}: {c["name"]}, {c["n"]} listing{"" if c["n"] == 1 else "s"} for {people(c["pop"])} Black residents, '
                      f'{DEPTH[c["band"] - 1][1].lower()}')
             text = (f'<text x="{cx:.1f}" y="{cy - 2:.1f}">{code}</text><text class="n" x="{cx:.1f}" y="{cy + 14:.1f}">{c["n"]}</text>'
                     if counts else f'<text x="{cx:.1f}" y="{cy + 6:.1f}">{code}</text>')
@@ -828,7 +831,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261208b">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261210">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261209a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -1621,7 +1624,7 @@ def build_states():
                f'<p>Know a group that belongs on your state\'s page? <a href="add.html">Send it to us</a>. Listings are free.</p></section>'))
     page('states.html', 'Afromaps by state: Black community groups and help | Afromaps',
          f'Community building and help for Black communities, state by state: Ohio first, then {", ".join(STATES[c]["name"] for c in STATE_CODES[:6])} and more.', body,
-         head='<script src="assets/usmap.js?v=20261207" defer></script>')
+         head='<script src="assets/usmap.js?v=20261210" defer></script>')
 
 
 PLACES = load('map/places.json')['places']
