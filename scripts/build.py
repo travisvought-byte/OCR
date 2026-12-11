@@ -645,6 +645,7 @@ LEARN = [
      ]),
     ('skills', 'Work, school and skills', 'tools',
      'The practical lessons nobody sat you down for, and the job programs that pay off.', [
+         ('Trace your family history', ER + 'genealogy/african-american.html', 'How to find African American ancestors before and after 1870: the census, Freedmen\'s Bureau records and estate papers, with free lessons from first steps to DNA.', 'Earth Rules'),
          ('Put AI to work for you', ER + 'ai/index.html', 'Free AI apps can read a confusing letter, check a bill, fix a resume or teach you nearly anything. How to ask, what to check, and which one is good at what.', 'Earth Rules'),
          ('Job programs that actually work', ER + 'work.html', 'American Job Centers, paid training, apprenticeships, Job Corps and OhioMeansJobs.', 'Earth Rules'),
          ('Phone calls: what to say', ER + 'phone-calls.html', 'Fill-in-the-blank scripts for appointments, questions and voicemail.', 'Earth Rules'),
