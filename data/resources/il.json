@@ -1342,5 +1342,329 @@
   "url": "https://naacpfreeport.org/",
   "source": "https://naacpfreeport.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "il-r8-chess-records-office-and-studio",
+  "name": "Chess Records Office and Studio",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A designated Chicago Landmark where Chess Records recorded blues artists such as Muddy Waters, Howlin' Wolf and Chuck Berry from 1957 to 1967. The city's landmark listing places it at 2120 S. Michigan Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1267",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1267",
+  "checked": "2026-10-24",
+  "given_address": {
+   "street": "2120 S. Michigan Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-chicago-defender-building",
+  "name": "Chicago Defender Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former home (1920-1960) of the Chicago Defender, the Black newspaper whose editorials encouraged the Great Migration north. Part of the Black Metropolis-Bronzeville District; the city lists it at 3435 S. Indiana Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1271",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1271",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3435 S. Indiana Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-ebenezer-missionary-baptist-church",
+  "name": "Ebenezer Missionary Baptist Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Chicago Landmark church where the first modern gospel choir formed in 1931, helping launch singers such as Mahalia Jackson. The city designated it in 2011; the landmark page gives no street address.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13328",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13328",
+  "checked": "2026-10-09"
+ },
+ {
+  "id": "il-r8-eighth-regiment-armory",
+  "name": "Eighth Regiment Armory",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The first armory in the U.S. built for an African American military regiment, the 'Fighting 8th', now a public school building. The city lists it at 3533 S. Giles Ave. in the Black Metropolis-Bronzeville District.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1294",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1294",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3533 S. Giles Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-ida-b-wells-barnett-house",
+  "name": "Ida B. Wells-Barnett House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home from 1919 to 1930 of journalist and anti-lynching crusader Ida B. Wells and her husband Ferdinand Barnett. The city landmark listing places it at 3624 S. Martin Luther King Jr. Dr.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1453",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1453",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3624 S. Martin Luther King Jr. Dr.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-pilgrim-baptist-church",
+  "name": "Pilgrim Baptist Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former synagogue that has housed Pilgrim Baptist Church since 1922, where Thomas A. Dorsey helped shape gospel music. The city landmark listing places it at 3301 S. Indiana Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1400",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1400",
+  "checked": "2026-10-15",
+  "given_address": {
+   "street": "3301 S. Indiana Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-quinn-chapel-ame-church",
+  "name": "Quinn Chapel AME Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of Chicago's oldest African American congregation, founded as a prayer group in 1844 and active in the abolitionist movement. The city landmark listing places it at 2401 S. Wabash Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1406",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1406",
+  "checked": "2026-10-08",
+  "given_address": {
+   "street": "2401 S. Wabash Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-roberts-temple-church-of-god-in-christ-building",
+  "name": "Roberts Temple Church of God in Christ Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church that held Emmett Till's open-casket visitation and funeral in 1955, an event that helped spark the civil rights movement. The city landmark listing places it at 4021 S. State St.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=11384",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=11384",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4021 S. State St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-chicago-bee-building",
+  "name": "Chicago Bee Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Headquarters of the Chicago Bee newspaper founded by Anthony Overton, which also housed Black-owned businesses in the 1930s. The city lists it at 3647-55 S. State St. in the Black Metropolis-Bronzeville District.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1268",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1268",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3647-55 S. State St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-overton-hygienic-building",
+  "name": "Overton Hygienic Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Headquarters of Anthony Overton's cosmetics company and of Douglass National Bank, the first nationally chartered Black-owned bank. The city lists it at 3619-27 S. State St. in the Black Metropolis-Bronzeville District.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1392",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1392",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3619-27 S. State St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-supreme-life-building",
+  "name": "Supreme Life Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Longtime headquarters of Supreme Life, the first Black-owned and operated insurance company in the northern U.S. The city lists it at 3501 S. Dr. Martin Luther King Jr. Dr.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1431",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1431",
+  "checked": "2026-10-22",
+  "given_address": {
+   "street": "3501 S. Dr. Martin Luther King Jr. Dr.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-victory-monument",
+  "name": "Victory Monument",
+  "place": "Chicago, Illinois",
+  "need": "veterans",
+  "also": [],
+  "what": "Monument honoring the Eighth Regiment of the Illinois National Guard, a Black unit that fought in France in World War I, with a yearly Memorial Day ceremony. The city places it at 35th Street and King Drive.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1444",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1444",
+  "checked": "2026-10-24"
+ },
+ {
+  "id": "il-r8-wabash-avenue-ymca",
+  "name": "Wabash Avenue YMCA",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "YMCA that housed and trained Black migrants from the South, and where the Association for the Study of Negro Life and History was founded in 1915. The city lists it at 3763 S. Wabash Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1446",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1446",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3763 S. Wabash Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-gwendolyn-brooks-house",
+  "name": "Gwendolyn Brooks House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home from 1953 to 1994 of poet Gwendolyn Brooks, the first Black writer to win a Pulitzer Prize. The city landmark listing places it at 7428 S. Evans Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13027",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13027",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7428 S. Evans Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-lorraine-hansberry-house",
+  "name": "Lorraine Hansberry House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "House bought by Carl Hansberry in 1937 despite a racial covenant; his legal fight reached the U.S. Supreme Court and is tied to playwright Lorraine Hansberry. The city lists it at 6140 S. Rhodes Ave.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13024",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13024",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6140 S. Rhodes Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r8-new-regal-theater",
+  "name": "New Regal Theater",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Theater renamed in 1985 to carry on the memory of the original Regal Theater, a longtime entertainment hub for Black Chicago. The city landmark listing places it at 1641 E. 79th St.",
+  "who": "Chicago families, students and visitors",
+  "start": "Visit the outside of the building; check the city landmark page for history before you go.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1378",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1378",
+  "checked": "2026-09-23",
+  "given_address": {
+   "street": "1641 E. 79th St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
  }
 ]

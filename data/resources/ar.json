@@ -368,5 +368,209 @@
   "url": "https://www.lrnaacp.org/",
   "source": "https://www.lrnaacp.org/join",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ar-r8-daisy-bates-house",
+  "name": "Daisy Bates House",
+  "place": "Little Rock, Arkansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "National Historic Landmark that was the home of Daisy and L.C. Bates and the command post for the 1957 Central High desegregation crisis. The Arkansas Historic Preservation Program lists it among the state's National Historic Landmarks.",
+  "who": "Arkansas families, students and visitors",
+  "start": "See the landmark listing for background before visiting the Little Rock neighborhood.",
+  "phone": "",
+  "url": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "source": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-centennial-baptist-church",
+  "name": "Centennial Baptist Church",
+  "place": "Helena, Arkansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "National Historic Landmark church in Helena tied to Dr. Elias Camp Morris and his national work for African American religious, political and social progress. The Arkansas Historic Preservation Program lists it.",
+  "who": "Arkansas families, churches and visitors",
+  "start": "Read the landmark listing, then plan a stop in historic Helena.",
+  "phone": "",
+  "url": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "source": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-poison-spring-battlefield",
+  "name": "Poison Spring Battlefield",
+  "place": "Chidester, Arkansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Civil War battlefield where the First Arkansas Colored Infantry Regiment suffered heavy losses in April 1864. The Arkansas Historic Preservation Program lists it as a National Historic Landmark.",
+  "who": "Arkansas history learners and visitors",
+  "start": "Read the landmark listing to learn the regiment's story before visiting.",
+  "phone": "",
+  "url": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "source": "https://www.ArkansasHeritage.com/arkansas-preservation/properties/national-historic-landmarks",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-testament-the-little-rock-nine-monument",
+  "name": "Testament: The Little Rock Nine Monument",
+  "place": "Little Rock, Arkansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Monument on the Arkansas State Capitol grounds honoring the Little Rock Nine, the students who integrated Central High in 1957. Little Rock's visitors bureau lists it at 1 Capitol Mall.",
+  "who": "Arkansas families, students and visitors",
+  "start": "Visit the Capitol grounds; check the listing for hours and contact.",
+  "phone": "(501) 682-5080",
+  "url": "https://civilrightstrail.com/attraction/little-rock-nine-memorial-at-state-capitol/",
+  "source": "https://www.littlerock.com/directory/testament-the-little-rock-nine-monument/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1 Capitol Mall",
+   "city": "Little Rock",
+   "state": "AR",
+   "zip": "72201"
+  }
+ },
+ {
+  "id": "ar-r8-arkansas-civil-rights-heritage-trail",
+  "name": "Arkansas Civil Rights Heritage Trail",
+  "place": "Little Rock, Arkansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Growing set of sidewalk markers in downtown Little Rock honoring people and events of the civil rights movement, created by UA Little Rock's Anderson Institute on Race and Ethnicity. Little Rock's visitors bureau places its start at the Old State House, 300 W Markham St.",
+  "who": "Arkansas families, students and visitors",
+  "start": "Start at the Old State House and walk the markers; new ones are added each year.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/attraction/arkansas-civil-rights-heritage-trail/",
+  "source": "https://www.littlerock.com/directory/arkansas-civil-rights-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "300 W Markham St",
+   "city": "Little Rock",
+   "state": "AR",
+   "zip": "72202"
+  }
+ },
+ {
+  "id": "ar-r8-northwest-arkansas-naacp-branch",
+  "name": "Northwest Arkansas NAACP Branch",
+  "place": "Fayetteville, Arkansas",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch working on civil rights, education and economic conditions for people of color across Northwest Arkansas, with health fairs and community events. Its own site gives a Fayetteville mailing address.",
+  "who": "Black residents and allies in Northwest Arkansas",
+  "start": "Check its website for meetings, events and membership.",
+  "phone": "",
+  "url": "https://www.nwanaacp.org/",
+  "source": "https://www.nwanaacp.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-pine-bluff-chapter-of-the-links-incorporated",
+  "name": "Pine Bluff Chapter of The Links, Incorporated",
+  "place": "Pine Bluff, Arkansas",
+  "need": "lead",
+  "also": [],
+  "what": "Local chapter of The Links, a service group of Black women, running youth achievement, arts, anti-bullying, international careers and health programs in Pine Bluff, including work with Watson Chapel High School and UAPB. Its own site describes the programs.",
+  "who": "Pine Bluff youth and families",
+  "start": "See its website for program details and contacts.",
+  "phone": "",
+  "url": "https://www.pineblufflinksinc.org",
+  "source": "https://pineblufflinksinc.org/programs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-delta-kappa-kappa-chapter-omega-psi-phi-fraternity",
+  "name": "Delta Kappa Kappa Chapter, Omega Psi Phi Fraternity",
+  "place": "Hot Springs, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in Hot Springs. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the Hot Springs area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-epsilon-alpha-alpha-chapter-omega-psi-phi-fraternity",
+  "name": "Epsilon Alpha Alpha Chapter, Omega Psi Phi Fraternity",
+  "place": "Jonesboro, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in Jonesboro. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the Jonesboro area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-kappa-chi-chapter-omega-psi-phi-fraternity",
+  "name": "Kappa Chi Chapter, Omega Psi Phi Fraternity",
+  "place": "Magnolia, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in Magnolia. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the Magnolia area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-tau-phi-chapter-omega-psi-phi-fraternity",
+  "name": "Tau Phi Chapter, Omega Psi Phi Fraternity",
+  "place": "Pine Bluff, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in Pine Bluff. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the Pine Bluff area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-upsilon-chi-chapter-omega-psi-phi-fraternity",
+  "name": "Upsilon Chi Chapter, Omega Psi Phi Fraternity",
+  "place": "Bentonville, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in Bentonville. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the Bentonville area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ar-r8-xi-rho-chapter-omega-psi-phi-fraternity",
+  "name": "Xi Rho Chapter, Omega Psi Phi Fraternity",
+  "place": "West Memphis, Arkansas",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Omega Psi Phi, a historically Black fraternity, based in West Memphis. The fraternity's Ninth District lists it among its Arkansas graduate chapters.",
+  "who": "Black men and community members in the West Memphis area",
+  "start": "Use the Ninth District site to find chapter contacts and service events.",
+  "phone": "",
+  "url": "https://mightyninth.com/pages/arkansas.php",
+  "source": "https://mightyninth.com/pages/arkansas.php",
+  "checked": "2026-12-13"
  }
 ]

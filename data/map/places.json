@@ -376,6 +376,13 @@
 "Augusta"
 ]
 ],
+"AR|Bentonville, Arkansas": [
+[
+36.3728,
+-94.2088,
+"Bentonville"
+]
+],
 "AR|Brinkley, Arkansas": [
 [
 34.8879,
@@ -390,6 +397,7 @@
 "Camden"
 ]
 ],
+"AR|Chidester, Arkansas": [],
 "AR|Conway, Arkansas": [
 [
 35.0887,
@@ -416,6 +424,20 @@
 34.5296,
 -90.5918,
 "Helena"
+]
+],
+"AR|Hot Springs, Arkansas": [
+[
+34.5037,
+-93.0552,
+"Hot Springs"
+]
+],
+"AR|Jonesboro, Arkansas": [
+[
+35.8423,
+-90.7043,
+"Jonesboro"
 ]
 ],
 "AR|Little Rock, Arkansas": [
@@ -5119,6 +5141,20 @@
 ]
 ],
 "MD|Apg, Maryland": [],
+"MD|Arnold, Maryland": [
+[
+39.0321,
+-76.5027,
+"Arnold"
+]
+],
+"MD|Baltimore County, Maryland": [
+[
+39.2904,
+-76.6122,
+"Baltimore"
+]
+],
 "MD|Baltimore, Maryland": [
 [
 39.2904,
@@ -5182,6 +5218,8 @@
 "Bowie"
 ]
 ],
+"MD|Boyds, Maryland": [],
+"MD|Bucktown, Maryland": [],
 "MD|Burtonsville, Maryland": [
 [
 39.1112,
@@ -5210,7 +5248,15 @@
 "Catonsville"
 ]
 ],
+"MD|Charles County, Maryland": [],
 "MD|Chesapeak Beach, Maryland": [],
+"MD|Chestertown, Maryland": [
+[
+39.209,
+-76.0666,
+"Chestertown"
+]
+],
 "MD|Church Creek, Dorchester County, Maryland": [
 [
 39.3318,
@@ -5218,6 +5264,7 @@
 "Dorchester"
 ]
 ],
+"MD|Church Creek, Maryland": [],
 "MD|Clarksville, Maryland": [],
 "MD|Clinton, Maryland": [
 [
@@ -5266,6 +5313,20 @@
 38.8576,
 -76.8894,
 "District Heights"
+]
+],
+"MD|East New Market, Maryland": [
+[
+39.3826,
+-77.2694,
+"New Market"
+]
+],
+"MD|Easton, Maryland": [
+[
+38.7743,
+-76.0763,
+"Easton"
 ]
 ],
 "MD|Edgewood, Maryland": [
@@ -5366,6 +5427,7 @@
 "Hanover"
 ]
 ],
+"MD|Hollywood, Maryland": [],
 "MD|Hughesville, Maryland": [
 [
 38.5326,
@@ -5388,6 +5450,13 @@
 ]
 ],
 "MD|Joppa, Maryland": [],
+"MD|La Plata, Maryland": [
+[
+38.5293,
+-76.9753,
+"La Plata"
+]
+],
 "MD|Landover, Maryland": [
 [
 38.934,
@@ -5430,7 +5499,15 @@
 "Lexington Park"
 ]
 ],
+"MD|Lutherville, Maryland": [
+[
+39.4212,
+-76.6261,
+"Lutherville"
+]
+],
 "MD|Luthvle Timon, Maryland": [],
+"MD|Madison, Maryland": [],
 "MD|Mechanicsvlle, Maryland": [],
 "MD|Middletown, Maryland": [
 [
@@ -5518,6 +5595,13 @@
 "Pikesville"
 ]
 ],
+"MD|Preston, Maryland": [
+[
+38.7126,
+-75.9099,
+"Preston"
+]
+],
 "MD|Prince George's County, Maryland": [
 [
 38.8976,
@@ -5532,11 +5616,25 @@
 "Princess Anne"
 ]
 ],
+"MD|Queen Anne, Maryland": [
+[
+38.8987,
+-76.6783,
+"Queen Anne"
+]
+],
 "MD|Randallstown, Maryland": [
 [
 39.3673,
 -76.7952,
 "Randallstown"
+]
+],
+"MD|Reisterstown, Maryland": [
+[
+39.4698,
+-76.8319,
+"Reisterstown"
 ]
 ],
 "MD|Riverdale, Maryland": [],
@@ -5596,6 +5694,13 @@
 "Waldorf"
 ]
 ],
+"MD|St. Michaels, Maryland": [
+[
+38.7851,
+-76.2244,
+"Saint Michaels"
+]
+],
 "MD|Statewide": [],
 "MD|Suitland, Maryland": [
 [
@@ -5611,6 +5716,7 @@
 "Takoma Park"
 ]
 ],
+"MD|Taylors Island, Maryland": [],
 "MD|Towson, Maryland": [
 [
 39.4015,
@@ -5626,6 +5732,7 @@
 ]
 ],
 "MD|Uppr Marlboro, Maryland": [],
+"MD|Vienna, Maryland": [],
 "MD|Waldorf, Maryland": [
 [
 38.6246,
@@ -5644,6 +5751,7 @@
 "MD|White Plains, Maryland": [],
 "MD|Windsor Mill, Maryland": [],
 "MD|Woodstock, Maryland": [],
+"MD|Worton, Maryland": [],
 "ME|Bangor, Maine": [
 [
 44.7988,
@@ -8394,6 +8502,13 @@
 "Amherst"
 ]
 ],
+"NY|Apalachin, New York": [
+[
+42.0695,
+-76.1547,
+"Apalachin"
+]
+],
 "NY|Auburn, New York": [
 [
 42.9317,
@@ -8569,6 +8684,13 @@
 "Elmsford"
 ]
 ],
+"NY|Endicott, New York": [
+[
+42.0984,
+-76.0494,
+"Endicott"
+]
+],
 "NY|Far Rockaway, New York": [
 [
 40.6054,
@@ -8674,6 +8796,13 @@
 "Hollis"
 ]
 ],
+"NY|Hudson Valley, New York": [
+[
+42.2529,
+-73.791,
+"Hudson"
+]
+],
 "NY|Hudson, New York": [
 [
 42.2529,
@@ -8700,6 +8829,13 @@
 40.7298,
 -73.2104,
 "Islip"
+]
+],
+"NY|Ithaca, New York": [
+[
+42.4406,
+-76.4966,
+"Ithaca"
 ]
 ],
 "NY|Ithica, New York": [
@@ -8805,6 +8941,13 @@
 41.0887,
 -74.0135,
 "Nanuet"
+]
+],
+"NY|Nassau County, New York": [
+[
+42.5159,
+-73.6101,
+"Nassau"
 ]
 ],
 "NY|New City, New York": [
@@ -8997,6 +9140,13 @@
 "Rochester"
 ]
 ],
+"NY|Rockland County, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Rockville Center, New York": [
 [
 40.7143,
@@ -9081,6 +9231,13 @@
 "New York City"
 ]
 ],
+"NY|St. Albans, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Staten Island, New York": [
 [
 40.5623,
@@ -9101,6 +9258,13 @@
 41.1148,
 -74.1496,
 "Suffern"
+]
+],
+"NY|Suffolk County, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Syracuse, New York": [
@@ -9171,6 +9335,13 @@
 41.034,
 -73.7629,
 "White Plains"
+]
+],
+"NY|Wyandanch, New York": [
+[
+40.754,
+-73.3604,
+"Wyandanch"
 ]
 ],
 "NY|Yonkers, New York": [
@@ -10241,6 +10412,13 @@
 "Wagner"
 ]
 ],
+"TN|Alamo, Tennessee": [
+[
+35.7848,
+-89.1173,
+"Alamo"
+]
+],
 "TN|Bartlett, Tennessee": [
 [
 35.2045,
@@ -10256,6 +10434,13 @@
 "Bolivar"
 ]
 ],
+"TN|Brownsville, Tennessee": [
+[
+35.594,
+-89.2623,
+"Brownsville"
+]
+],
 "TN|Chattanooga, Tennessee": [
 [
 35.0456,
@@ -10263,6 +10448,7 @@
 "Chattanooga"
 ]
 ],
+"TN|Chester County, Tennessee": [],
 "TN|Clarksville, Tennessee": [
 [
 36.5298,
@@ -10277,6 +10463,13 @@
 "Cleveland"
 ]
 ],
+"TN|Clinton, Tennessee": [
+[
+36.1034,
+-84.1319,
+"Clinton"
+]
+],
 "TN|Collierville, Tennessee": [
 [
 35.042,
@@ -10289,6 +10482,13 @@
 35.1557,
 -89.7762,
 "Cordova"
+]
+],
+"TN|Cross Plains, Tennessee": [
+[
+36.5487,
+-86.6961,
+"Cross Plains"
 ]
 ],
 "TN|Dyersburg, Tennessee": [
@@ -10328,6 +10528,13 @@
 ],
 "TN|Goodlettsvlle, Tennessee": [],
 "TN|Hendersonvlle, Tennessee": [],
+"TN|Henning, Tennessee": [
+[
+35.6729,
+-89.5734,
+"Henning"
+]
+],
 "TN|Hermitage, Tennessee": [
 [
 36.1962,
@@ -10347,6 +10554,13 @@
 36.3134,
 -82.3535,
 "Johnson City"
+]
+],
+"TN|Jonesborough, Tennessee": [
+[
+36.2943,
+-82.4735,
+"Jonesborough"
 ]
 ],
 "TN|Knoxville, Tennessee": [
@@ -10371,6 +10585,13 @@
 ]
 ],
 "TN|Madison, Tennessee": [],
+"TN|McKenzie, Tennessee": [
+[
+36.1326,
+-88.5187,
+"McKenzie"
+]
+],
 "TN|Memphis, Tennessee": [
 [
 35.1495,
@@ -10406,6 +10627,13 @@
 "Millington"
 ]
 ],
+"TN|Monteagle, Tennessee": [
+[
+35.2401,
+-85.8397,
+"Monteagle"
+]
+],
 "TN|Murfreesboro, Tennessee": [
 [
 35.8456,
@@ -10428,7 +10656,22 @@
 "Oak Ridge"
 ]
 ],
+"TN|Paris, Tennessee": [
+[
+36.302,
+-88.3267,
+"Paris"
+]
+],
 "TN|Rockvale, Tennessee": [],
+"TN|Scattersville, Tennessee": [],
+"TN|Shelbyville, Tennessee": [
+[
+35.4834,
+-86.4603,
+"Shelbyville"
+]
+],
 "TN|Signal MTN, Tennessee": [],
 "TN|Springfield, Tennessee": [
 [
@@ -10438,6 +10681,13 @@
 ]
 ],
 "TN|Statewide": [],
+"TN|Winchester, Tennessee": [
+[
+35.1859,
+-86.1122,
+"Winchester"
+]
+],
 "TX|Abilene, Texas": [
 [
 32.4487,
@@ -10607,6 +10857,13 @@
 ]
 ],
 "TX|Corp Christi, Texas": [],
+"TX|Corpus Christi, Texas": [
+[
+27.8006,
+-97.3964,
+"Corpus Christi"
+]
+],
 "TX|Corsicana, Texas": [
 [
 32.0954,
@@ -10685,6 +10942,13 @@
 "Forney"
 ]
 ],
+"TX|Fort Bliss, Texas": [
+[
+31.8136,
+-106.4122,
+"Fort Bliss"
+]
+],
 "TX|Fort Davis, Texas": [
 [
 30.5882,
@@ -10704,6 +10968,20 @@
 32.7254,
 -97.3208,
 "Fort Worth"
+]
+],
+"TX|Franklin, Texas": [
+[
+31.026,
+-96.4852,
+"Franklin"
+]
+],
+"TX|Freeport, Texas": [
+[
+28.9541,
+-95.3597,
+"Freeport"
 ]
 ],
 "TX|Friendswood, Texas": [
@@ -10816,6 +11094,13 @@
 29.7858,
 -95.8244,
 "Katy"
+]
+],
+"TX|Kaufman, Texas": [
+[
+32.589,
+-96.3089,
+"Kaufman"
 ]
 ],
 "TX|Kendleton, Texas": [],
@@ -11000,6 +11285,13 @@
 30.0933,
 -95.9877,
 "Prairie View"
+]
+],
+"TX|Red Oak, Texas": [
+[
+32.5176,
+-96.8044,
+"Red Oak"
 ]
 ],
 "TX|Richardson, Texas": [
@@ -11233,6 +11525,7 @@
 "Accomac"
 ]
 ],
+"VA|Albemarle County, Virginia": [],
 "VA|Alexandria, Virginia": [
 [
 38.8048,
@@ -11240,6 +11533,7 @@
 "Alexandria"
 ]
 ],
+"VA|Alleghany County, Virginia": [],
 "VA|Amissville, Virginia": [],
 "VA|Appomattox, Virginia": [
 [
@@ -11271,6 +11565,13 @@
 ],
 "VA|Baskerville, Virginia": [],
 "VA|Bena, Virginia": [],
+"VA|Berryville, Virginia": [
+[
+39.1518,
+-77.9822,
+"Berryville"
+]
+],
 "VA|Blacksburg, Virginia": [
 [
 37.2296,
@@ -11285,11 +11586,47 @@
 "Blackstone"
 ]
 ],
+"VA|Bluefield, Virginia": [
+[
+37.2526,
+-81.2712,
+"Bluefield"
+]
+],
+"VA|Botetourt County, Virginia": [],
+"VA|Bowling Green, Virginia": [
+[
+38.0496,
+-77.3466,
+"Bowling Green"
+]
+],
+"VA|Bristol, Virginia": [
+[
+36.5965,
+-82.1885,
+"Bristol"
+]
+],
+"VA|Buckingham County, Virginia": [
+[
+37.5502,
+-78.5556,
+"Buckingham"
+]
+],
 "VA|Centreville, Virginia": [
 [
 38.8404,
 -77.4289,
 "Centreville"
+]
+],
+"VA|Chantilly, Virginia": [
+[
+38.8943,
+-77.4311,
+"Chantilly"
 ]
 ],
 "VA|Charlottesville, Virginia": [
@@ -11307,11 +11644,25 @@
 "Chase City"
 ]
 ],
+"VA|Chatham, Virginia": [
+[
+36.8257,
+-79.3981,
+"Chatham"
+]
+],
 "VA|Chesapeake, Virginia": [
 [
 36.819,
 -76.2749,
 "Chesapeake"
+]
+],
+"VA|Chesterfield County, Virginia": [
+[
+37.3771,
+-77.5058,
+"Chesterfield"
 ]
 ],
 "VA|Chesterfield, Virginia": [
@@ -11328,6 +11679,13 @@
 "Christiansburg"
 ]
 ],
+"VA|Clifton Forge, Virginia": [
+[
+37.8162,
+-79.8245,
+"Clifton Forge"
+]
+],
 "VA|Culpeper, Virginia": [
 [
 38.4732,
@@ -11335,11 +11693,25 @@
 "Culpeper"
 ]
 ],
+"VA|Danville, Virginia": [
+[
+36.586,
+-79.395,
+"Danville"
+]
+],
 "VA|Dumfries, Virginia": [
 [
 38.5676,
 -77.328,
 "Dumfries"
+]
+],
+"VA|Fairfax County, Virginia": [
+[
+38.8462,
+-77.3064,
+"Fairfax"
 ]
 ],
 "VA|Fairfax, Virginia": [
@@ -11393,6 +11765,14 @@
 "Gainesville"
 ]
 ],
+"VA|Gloucester, Virginia": [],
+"VA|Goochland County, Virginia": [
+[
+37.6843,
+-77.8853,
+"Goochland"
+]
+],
 "VA|Hampton, Virginia": [
 [
 37.0299,
@@ -11400,6 +11780,7 @@
 "Hampton"
 ]
 ],
+"VA|Hardy, Virginia": [],
 "VA|Harrisonburg, Virginia": [
 [
 38.4496,
@@ -11451,6 +11832,7 @@
 "Lorton"
 ]
 ],
+"VA|Loudoun County, Virginia": [],
 "VA|Lynchburg, Virginia": [
 [
 37.4138,
@@ -11494,6 +11876,7 @@
 ]
 ],
 "VA|Mechanicsvlle, Virginia": [],
+"VA|Mecklenburg County, Virginia": [],
 "VA|Merrifield, Virginia": [
 [
 38.8743,
@@ -11545,6 +11928,13 @@
 "Palmyra"
 ]
 ],
+"VA|Pennington Gap, Virginia": [
+[
+36.7584,
+-83.0271,
+"Pennington Gap"
+]
+],
 "VA|Petersburg, Virginia": [
 [
 37.2279,
@@ -11566,6 +11956,7 @@
 "Purcellville"
 ]
 ],
+"VA|Quinton, Virginia": [],
 "VA|Radford, Virginia": [
 [
 37.1318,
