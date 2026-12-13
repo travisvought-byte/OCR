@@ -1980,6 +1980,13 @@
 "Brandon"
 ]
 ],
+"FL|Bunnell, Florida": [
+[
+29.4661,
+-81.2578,
+"Bunnell"
+]
+],
 "FL|Central Florida": [
 [
 28.5383,
@@ -2029,6 +2036,7 @@
 "Coconut Grove"
 ]
 ],
+"FL|Columbia County, Florida": [],
 "FL|Coral Gables, Florida": [
 [
 25.7215,
@@ -2058,6 +2066,13 @@
 ]
 ],
 "FL|Cross Creek, Florida": [],
+"FL|Dade City, Florida": [
+[
+28.3647,
+-82.1959,
+"Dade City"
+]
+],
 "FL|Dania Beach, Florida": [
 [
 26.0523,
@@ -2078,6 +2093,20 @@
 29.2108,
 -81.0228,
 "Daytona Beach"
+]
+],
+"FL|DeFuniak Springs, Florida": [
+[
+30.721,
+-86.1152,
+"DeFuniak Springs"
+]
+],
+"FL|DeLand, Florida": [
+[
+29.0283,
+-81.3031,
+"DeLand"
 ]
 ],
 "FL|Deland, Florida": [
@@ -2172,6 +2201,13 @@
 "Gibsonton"
 ]
 ],
+"FL|Green Cove Springs, Florida": [
+[
+29.9919,
+-81.6782,
+"Green Cove Springs"
+]
+],
 "FL|Greenville, Florida": [
 [
 30.4694,
@@ -2221,6 +2257,7 @@
 "Inverness"
 ]
 ],
+"FL|Jackson County, Florida": [],
 "FL|Jacksonville, Florida": [
 [
 30.3322,
@@ -2384,6 +2421,20 @@
 "Miami"
 ]
 ],
+"FL|Middleburg, Florida": [
+[
+30.0689,
+-81.8604,
+"Middleburg"
+]
+],
+"FL|Milton, Florida": [
+[
+30.6324,
+-87.0397,
+"Milton"
+]
+],
 "FL|Mims, Florida": [
 [
 28.6653,
@@ -2410,6 +2461,13 @@
 28.8025,
 -81.6445,
 "Mount Dora"
+]
+],
+"FL|Naples, Florida": [
+[
+26.1423,
+-81.796,
+"Naples"
 ]
 ],
 "FL|New Smyrna, Florida": [],
@@ -2686,6 +2744,7 @@
 ]
 ],
 "FL|Sumatra, Florida": [],
+"FL|Suwannee County, Florida": [],
 "FL|Tallahassee, Florida": [
 [
 30.4383,
@@ -2910,6 +2969,13 @@
 "Buford"
 ]
 ],
+"GA|Cairo, Georgia": [
+[
+30.8775,
+-84.2021,
+"Cairo"
+]
+],
 "GA|Calhoun, Georgia": [
 [
 34.5026,
@@ -3017,6 +3083,7 @@
 "Covington"
 ]
 ],
+"GA|Culloden, Georgia": [],
 "GA|Cumming, Georgia": [
 [
 34.2073,
@@ -3163,6 +3230,7 @@
 "Gainesville"
 ]
 ],
+"GA|Georgia": [],
 "GA|Georgia and the Southeast": [],
 "GA|Gray, Georgia": [
 [
@@ -3257,6 +3325,13 @@
 "Hiram"
 ]
 ],
+"GA|Hogansville, Georgia": [
+[
+33.1732,
+-84.9149,
+"Hogansville"
+]
+],
 "GA|Johns Creek, Georgia": [
 [
 34.0289,
@@ -3306,6 +3381,13 @@
 33.9562,
 -83.988,
 "Lawrenceville"
+]
+],
+"GA|Leesburg, Georgia": [
+[
+31.7321,
+-84.1707,
+"Leesburg"
 ]
 ],
 "GA|Lexington, Georgia": [
@@ -3383,6 +3465,13 @@
 33.0801,
 -83.2321,
 "Milledgeville"
+]
+],
+"GA|Millen, Georgia": [
+[
+32.804,
+-81.9493,
+"Millen"
 ]
 ],
 "GA|Monroe area (Walton County), Georgia": [
@@ -3545,6 +3634,13 @@
 "Snellville"
 ]
 ],
+"GA|Springfield, Georgia": [
+[
+32.3724,
+-81.3115,
+"Springfield"
+]
+],
 "GA|St. Simons Island and Glynn County, Georgia": [
 [
 31.1505,
@@ -3667,11 +3763,25 @@
 "Warner Robins"
 ]
 ],
+"GA|Watkinsville, Georgia": [
+[
+33.8629,
+-83.4088,
+"Watkinsville"
+]
+],
 "GA|Waycross, Georgia": [
 [
 31.2137,
 -82.3557,
 "Waycross"
+]
+],
+"GA|Winder, Georgia": [
+[
+33.9926,
+-83.7202,
+"Winder"
 ]
 ],
 "GA|Winston, Georgia": [],
@@ -7980,6 +8090,13 @@
 "Absecon"
 ]
 ],
+"NJ|Allentown, New Jersey": [
+[
+40.1779,
+-74.5835,
+"Allentown"
+]
+],
 "NJ|Alpine, New Jersey": [
 [
 40.9559,
@@ -8001,6 +8118,13 @@
 "Atlantic City"
 ]
 ],
+"NJ|Bayonne, New Jersey": [
+[
+40.6687,
+-74.1143,
+"Bayonne"
+]
+],
 "NJ|Bergen County, New Jersey": [
 [
 40.8859,
@@ -8016,11 +8140,32 @@
 "Bloomfield"
 ]
 ],
+"NJ|Bordentown, New Jersey": [
+[
+40.1462,
+-74.7118,
+"Bordentown"
+]
+],
 "NJ|Bound Brook, New Jersey": [
 [
 40.5684,
 -74.5385,
 "Bound Brook"
+]
+],
+"NJ|Browns Mills, New Jersey": [
+[
+39.9726,
+-74.5829,
+"Browns Mills"
+]
+],
+"NJ|Burlington Township, New Jersey": [
+[
+40.0712,
+-74.8649,
+"Burlington"
 ]
 ],
 "NJ|Burlington, New Jersey": [
@@ -8051,11 +8196,25 @@
 "Cherry Hill"
 ]
 ],
+"NJ|Cinnaminson, New Jersey": [
+[
+39.9968,
+-74.9927,
+"Cinnaminson"
+]
+],
 "NJ|Clark, New Jersey": [
 [
 40.63,
 -74.31,
 "Clark"
+]
+],
+"NJ|Cranbury, New Jersey": [
+[
+40.3162,
+-74.5138,
+"Cranbury"
 ]
 ],
 "NJ|East Brunswick, New Jersey": [
@@ -8109,6 +8268,13 @@
 "Fair Lawn"
 ]
 ],
+"NJ|Freehold, New Jersey": [
+[
+40.2601,
+-74.2738,
+"Freehold"
+]
+],
 "NJ|Glassboro, New Jersey": [
 [
 39.7029,
@@ -8135,6 +8301,13 @@
 40.7012,
 -74.2301,
 "Hillside"
+]
+],
+"NJ|Hoboken, New Jersey": [
+[
+40.744,
+-74.0324,
+"Hoboken"
 ]
 ],
 "NJ|Hopewell, New Jersey": [
@@ -8187,6 +8360,14 @@
 "Linden"
 ]
 ],
+"NJ|Long Branch, New Jersey": [
+[
+40.3043,
+-73.9924,
+"Long Branch"
+]
+],
+"NJ|Lower Township, New Jersey": [],
 "NJ|Lyons, New Jersey": [],
 "NJ|Madison, New Jersey": [
 [
@@ -8195,12 +8376,26 @@
 "Madison"
 ]
 ],
+"NJ|Mahwah, New Jersey": [
+[
+41.0887,
+-74.1438,
+"Mahwah"
+]
+],
 "NJ|Mantua, New Jersey": [],
 "NJ|Maplewood, New Jersey": [
 [
 40.7312,
 -74.2735,
 "Maplewood"
+]
+],
+"NJ|Matawan, New Jersey": [
+[
+40.4148,
+-74.2296,
+"Matawan"
 ]
 ],
 "NJ|Medford, New Jersey": [],
@@ -8219,6 +8414,7 @@
 "Middletown"
 ]
 ],
+"NJ|Mizpah, New Jersey": [],
 "NJ|Montclair, New Jersey": [
 [
 40.8259,
@@ -8226,11 +8422,25 @@
 "Montclair"
 ]
 ],
+"NJ|Morristown, New Jersey": [
+[
+40.7968,
+-74.4815,
+"Morristown"
+]
+],
 "NJ|Mount Holly, New Jersey": [
 [
 39.9929,
 -74.7877,
 "Mount Holly"
+]
+],
+"NJ|Mount Laurel, New Jersey": [
+[
+39.934,
+-74.891,
+"Mount Laurel"
 ]
 ],
 "NJ|National Park, New Jersey": [],
@@ -8249,6 +8459,7 @@
 "New Brunswick"
 ]
 ],
+"NJ|New Jersey": [],
 "NJ|Newark, New Jersey": [
 [
 40.7357,
@@ -8406,6 +8617,13 @@
 "Roselle"
 ]
 ],
+"NJ|Salem, New Jersey": [
+[
+39.5718,
+-75.4671,
+"Salem"
+]
+],
 "NJ|Sayreville, New Jersey": [
 [
 40.4593,
@@ -8501,6 +8719,13 @@
 "Tinton Falls"
 ]
 ],
+"NJ|Toms River, New Jersey": [
+[
+39.9537,
+-74.1979,
+"Toms River"
+]
+],
 "NJ|Trenton, New Jersey": [
 [
 40.2171,
@@ -8561,6 +8786,13 @@
 ]
 ],
 "NJ|Westampton Township, New Jersey": [],
+"NJ|Westfield, New Jersey": [
+[
+40.659,
+-74.3474,
+"Westfield"
+]
+],
 "NJ|Whitesboro, Middle Township, Cape May County, New Jersey": [
 [
 39.039,
@@ -8568,7 +8800,21 @@
 "Whitesboro"
 ]
 ],
+"NJ|Whitesboro, New Jersey": [
+[
+39.039,
+-74.8568,
+"Whitesboro"
+]
+],
 "NJ|Whiting, New Jersey": [],
+"NJ|Williamstown, New Jersey": [
+[
+39.6862,
+-74.9952,
+"Williamstown"
+]
+],
 "NJ|Willingboro, New Jersey": [
 [
 40.0279,
@@ -8891,6 +9137,13 @@
 "Douglaston"
 ]
 ],
+"NY|Ellenville, New York": [
+[
+41.717,
+-74.3957,
+"Ellenville"
+]
+],
 "NY|Elmira, New York": [
 [
 42.0898,
@@ -8945,6 +9198,13 @@
 40.7268,
 -73.6343,
 "Garden City"
+]
+],
+"NY|Geneva, New York": [
+[
+42.869,
+-76.9777,
+"Geneva"
 ]
 ],
 "NY|Glens Falls, New York": [
@@ -9094,6 +9354,13 @@
 "Kingston"
 ]
 ],
+"NY|Lakeview, New York": [
+[
+42.432,
+-75.8655,
+"Lakeview"
+]
+],
 "NY|Laurelton, New York": [
 [
 40.6702,
@@ -9206,6 +9473,13 @@
 "New Windsor"
 ]
 ],
+"NY|New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|New York City (all five boroughs), New York": [
 [
 40.7143,
@@ -9228,6 +9502,13 @@
 ]
 ],
 "NY|New York, New York (national office)": [],
+"NY|Newburgh, New York": [
+[
+41.5034,
+-74.0104,
+"Newburgh"
+]
+],
 "NY|Niagara Falls, New York": [
 [
 43.0945,
@@ -9242,6 +9523,13 @@
 "Baldwin"
 ]
 ],
+"NY|Nyack, New York": [
+[
+41.0906,
+-73.9179,
+"Nyack"
+]
+],
 "NY|Old Westbury, New York": [
 [
 40.7887,
@@ -9254,6 +9542,13 @@
 42.0776,
 -78.4297,
 "Olean"
+]
+],
+"NY|Oneonta, New York": [
+[
+42.4529,
+-75.0638,
+"Oneonta"
 ]
 ],
 "NY|Orchard Park, New York": [
@@ -9303,6 +9598,13 @@
 40.7765,
 -73.4673,
 "Plainview"
+]
+],
+"NY|Port Chester, New York": [
+[
+41.0018,
+-73.6657,
+"Port Chester"
 ]
 ],
 "NY|Poughkeepsie, New York": [
@@ -9389,6 +9691,13 @@
 "Rockville Centre"
 ]
 ],
+"NY|Rome, New York": [
+[
+43.2129,
+-75.4557,
+"Rome"
+]
+],
 "NY|Sag Harbor, New York": [
 [
 40.9979,
@@ -9408,6 +9717,13 @@
 41.0051,
 -73.7846,
 "Scarsdale"
+]
+],
+"NY|Schenectady, New York": [
+[
+42.8142,
+-73.9396,
+"Schenectady"
 ]
 ],
 "NY|Shoreham, New York": [
@@ -9514,6 +9830,13 @@
 43.0203,
 -78.8803,
 "Tonawanda"
+]
+],
+"NY|Troy, New York": [
+[
+42.7284,
+-73.6918,
+"Troy"
 ]
 ],
 "NY|Tuxedo Park, New York": [
@@ -11300,6 +11623,13 @@
 33.2471,
 -95.9,
 "Commerce"
+]
+],
+"TX|Conroe, Texas": [
+[
+30.3119,
+-95.4561,
+"Conroe"
 ]
 ],
 "TX|Coppell, Texas": [
