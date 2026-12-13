@@ -55,7 +55,9 @@ OUT = DATA / 'registry'
 STATES = json.loads((DATA / 'states.json').read_text(encoding='utf-8'))
 TODAY = date.today().isoformat()
 UA = 'Mozilla/5.0 (compatible; AfromapsBot/1.0; +https://afromaps.org/about.html)'
-DEFAULT_STATES = ('FL', 'TX', 'NY')
+DEFAULT_STATES = ('FL', 'TX', 'NY', 'GA', 'MI', 'MS', 'NC', 'LA', 'NJ', 'CA', 'SC', 'PA', 'MD', 'IN', 'VA', 'IL', 'AR',
+                  'TN', 'AL', 'AZ', 'MA', 'MO', 'NV', 'OK', 'KY', 'CT', 'MN')
+# The states below the median depth on Afromaps' gap table in December 2026. The monthly run refreshes all of them.
 csv.field_size_limit(10 ** 8)
 
 BMF = 'https://www.irs.gov/pub/irs-soi/eo_{st}.csv'
@@ -175,6 +177,47 @@ OVERSEAS = re.compile(
 AFRO_WORD = re.compile(rf"\b(afric\w*|afro\w*|afrik\w*|{LAND}|{PEOPLE})\b", re.I)
 
 
+# Checked by hand against the December 2026 run of 27 states: names that matched a Black-community word by
+# accident (snowmobile clubs called Drifters, a pony society split as "North AME Rica", Grenada and Indian
+# Trail as town names), and groups whose own filing says the work is abroad.
+NOT_HERE = re.compile(r"\b(sno-?drifters|lake of the woods drifters|shipowners?|chamber music festival|ame rica|rock arts?|"
+                      r"indian trail|rotary international|lions clubs)\b", re.I)
+ABROAD_LANDS = (r"africa|haiti|kenya|uganda|ghana|nigeria|liberia|mali|sahel|tanzania|ethiopia|eritrea|somalia|sudan|"
+                r"rwanda|cameroon|senegal|zimbabwe|zambia|malawi|congo|sierra leone|guinea|togo|benin|belize|burundi|"
+                r"burkina faso|niger|gambia|botswana|mozambique|angola")
+ABROAD_PLACE = re.compile(
+    rf"\b(in|throughout|across|located in)\s+(([A-Z][\w'-]*,?|the|rural|northern|southern|eastern|western|west|east|"
+    rf"north|south|central|sub-saharan)\s+){{0,2}}({ABROAD_LANDS})\b")
+ABROAD_TOKEN = re.compile(
+    r"\b(orphans?|orphanages?|parentless|africa's|african continent|rural africans?|villages?)\b"
+    r"|\b(ugandan|kenyan|ghanaian|nigerian|liberian|malian|haitian|tanzanian|ethiopian|eritrean|sudanese|rwandan|"
+    r"cameroonian|congolese|tz)\s+(children|orphans|villages?|schools?|communities)\b", re.I)
+COMMUNITY_WORK = re.compile(r"\b(communit\w*|members?|families|individuals|scholarships?|students?|neighbors?)\b", re.I)
+HERE_WORD = re.compile(r"\b(americans?|america|united states|u\.s\.|usa|here|local|our community|county|city|refugees?|"
+                       r"immigrants?|living in|resettle\w*|state of|neighborhoods?|" + "|".join(
+                           re.escape(s['name'].lower()) for s in STATES.values()) + r")\b", re.I)
+LAST_LAND = re.compile(rf"\b({ABROAD_LANDS})(\s+(inc|incorporated|corp|nfp))?\s*$", re.I)
+
+
+def abroad(name, mission, ntee, city):
+    """True when a group the name filter let in is not a Black community group here after all."""
+    ntee = (ntee or '').upper()
+    if NOT_HERE.search(name) or re.search(r'snowmobil', mission, re.I):
+        return True
+    if re.search(r'\bgrenada\b', name, re.I) and city.upper() == 'GRENADA':
+        return True
+    if NAMED.search(name) or (city and re.search(rf"\b{re.escape(city)}\b", name, re.I)):
+        return False
+    if HERE_WORD.search(f'{name} {mission}'):
+        return False
+    if ABROAD_PLACE.search(mission) or LAST_LAND.search(name):
+        return True
+    if not ntee.startswith('A') and ABROAD_TOKEN.search(mission):
+        return True
+    # International development and relief groups with no community here in their own words.
+    return ntee.startswith('Q') and bool(AFRO_WORD.search(name)) and not COMMUNITY_WORK.search(mission)
+
+
 def who_for(name):
     if AFRO_WORD.search(name) and OVERSEAS.search(name) and not (NAMED.search(name) or BLACK.search(name)
                                                                  or re.search(r"\bafrican[- ]americans?\b", name, re.I)):
@@ -250,7 +293,7 @@ def need_for(name, ntee, sub):
 # ------------------------------------------------------------------ small cleaners
 ACRONYMS = {'NAACP', 'CDFI', 'CDFIS', 'NABJ', 'NBNA', 'BLM', 'NSBE', 'USA', 'US', 'LLC', 'II', 'III', 'IV', 'NE', 'NW', 'SE', 'SW', 'PO', 'HBCU', 'HBCUS', 'YMCA', 'YWCA',
             'CDC', 'NYC', 'DC', 'HIV', 'AIDS', 'STEM', 'IBPOEW', 'PHA', 'NCNW', 'NABSE', 'NSBE', 'NABA', 'NABJ', 'NBMBAA',
-            'NOBLE', 'BMWK', 'AKA', 'CEO', 'MLK', 'VA', 'VFW', 'TX', 'FL', 'NY', 'UNCF', 'AME', 'CME', 'NPHC', 'LGBT',
+            'NOBLE', 'BMWK', 'AKA', 'CEO', 'MLK', 'VA', 'VFW', 'TX', 'FL', 'NY', 'GA', 'MI', 'CA', 'PA', 'IL', 'AR', 'AZ', 'MA', 'MO', 'OK', 'KY', 'WA', 'WI', 'IA', 'UNCF', 'AME', 'CME', 'NPHC', 'LGBT',
             'LGBTQ', 'GED', 'ESL', 'MBA', 'CPA', 'RN', 'PHD'}
 SMALL = {'of', 'the', 'and', 'for', 'de', 'del', 'la', 'las', 'los', 'el', 'y', 'at', 'in', 'on', 'to', 'a', 'an', 'or', 'by'}
 STATE_ABBRS = set(STATES) | {'OH'}
@@ -841,7 +884,9 @@ def build(src, states):
             step(src, orgs)
         except Exception as exc:   # one source failing still leaves the others
             print('!!', step.__name__, 'failed:', repr(exc)[:300], flush=True)
-    living = {e: o for e, o in orgs.items() if alive(o)}
+    living = {e: o for e, o in orgs.items() if alive(o)
+              and not abroad(o.get('name990') or o['bmf'].get('NAME', ''), o['mission'] or '',
+                             o['bmf'].get('NTEE_CD', ''), o['bmf'].get('CITY', ''))}
     print('filed since 2022:', len(living), 'of', len(orgs), flush=True)
     try:
         colleges, college_year = load_colleges(src, states)
