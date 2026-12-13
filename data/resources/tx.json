@@ -5127,5 +5127,395 @@
   "url": "https://friscokappas.com",
   "source": "https://friscokappas.com/history-of-southwestern-provence",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-booker-t-washington-park-juneteenth-grounds",
+  "name": "Booker T. Washington Park (Juneteenth grounds)",
+  "place": "Mexia, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Land deeded in 1898 as a permanent site for June 19th emancipation celebrations; the 19th of June Organization was chartered in 1912 to manage it. The Texas Historical Commission marker (1968) stands at the park entrance off US 84, about 9 miles west of Mexia.",
+  "who": "Texas families, historians and Juneteenth visitors",
+  "start": "Visit the park entrance marker; check local listings for the annual Limestone County Juneteenth celebration.",
+  "phone": "",
+  "url": "https://atlas.thc.texas.gov/Details/5293000452",
+  "source": "https://atlas.thc.texas.gov/Details/5293000452",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-gamma-omicron-omega-chapter-alpha-kappa-alpha-sorority-inc",
+  "name": "Gamma Omicron Omega Chapter, Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Tyler, Texas",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Kappa Alpha chapter in Tyler, certified on March 11, 1942. Its website says chapter meetings are held at 1400 W. Lollar St., Tyler.",
+  "who": "College-educated women in the Tyler area",
+  "start": "Check the chapter website for its service programs and membership information.",
+  "phone": "",
+  "url": "https://tyleraka1908.org/",
+  "source": "https://tyleraka1908.org/?p=76",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-epsilon-theta-omega-chapter-alpha-kappa-alpha-sorority-inc",
+  "name": "Epsilon Theta Omega Chapter, Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Port Arthur, Texas",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Kappa Alpha chapter in Port Arthur, established April 2, 1949 and re-chartered under its original name in 2011.",
+  "who": "College-educated women in the Port Arthur area",
+  "start": "Check the chapter website for service projects and contact information.",
+  "phone": "",
+  "url": "https://etoaka.org/",
+  "source": "https://etoaka.org/about",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-omicron-epsilon-omega-chapter-alpha-kappa-alpha-sorority-inc",
+  "name": "Omicron Epsilon Omega Chapter, Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Wichita Falls, Texas",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Kappa Alpha chapter in Wichita Falls, chartered March 24, 1984.",
+  "who": "College-educated women in the Wichita Falls area",
+  "start": "Check the chapter website for service programs and membership information.",
+  "phone": "",
+  "url": "https://www.omicronepsilonomega.org/",
+  "source": "https://www.omicronepsilonomega.org/history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-mu-theta-omega-chapter-alpha-kappa-alpha-sorority-inc",
+  "name": "Mu Theta Omega Chapter, Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Killeen, Texas",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Kappa Alpha chapter that its website says serves Bell County, Texas.",
+  "who": "College-educated women in Bell County, including Killeen and Temple",
+  "start": "Check the chapter website for membership and community programs.",
+  "phone": "",
+  "url": "https://www.akamuthetaomega.org/",
+  "source": "https://www.akamuthetaomega.org/membership",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-south-belt-houston-chapter-of-jack-and-jill-of-america-inc",
+  "name": "South Belt Houston Chapter of Jack and Jill of America, Inc.",
+  "place": "Pearland, Texas",
+  "need": "join",
+  "also": [],
+  "what": "A Jack and Jill of America chapter chartered in 1992; its website says its mothers live mainly in Pearland, Manvel and nearby cities southeast of Houston.",
+  "who": "Black families with children in Pearland, Manvel and south Houston",
+  "start": "Use the contact form on the chapter website to ask about membership.",
+  "phone": "",
+  "url": "https://www.jackandjillsbh.org/",
+  "source": "https://www.jackandjillsbh.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-texas-southern-university-national-alumni-association",
+  "name": "Texas Southern University National Alumni Association",
+  "place": "Houston, Texas",
+  "need": "join",
+  "also": [],
+  "what": "The alumni association of Texas Southern University, which supports TSU alumni chapters and groups at home and abroad. TSU's Career Pathways Center lists its phone numbers and website.",
+  "who": "Texas Southern University graduates",
+  "start": "Visit the association website to find a local chapter and join.",
+  "phone": "(713) 313-7541",
+  "url": "https://www.tsunaa.com/",
+  "source": "https://cpc.tsu.edu/resources/tsu-national-alumni-association/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-nia-cultural-center",
+  "name": "NIA Cultural Center",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center for African American history, culture and art and home to the Juneteenth Legacy Project. Visit Galveston lists it at 2217 The Strand.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2217 The Strand",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-african-american-museum-galveston",
+  "name": "African American Museum (Galveston)",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on African American heritage in Galveston and beyond. Visit Galveston lists it at 3427 Sealy St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3427 Sealy St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-juneteenth-marker-at-22nd-street-and-the-strand",
+  "name": "Juneteenth Marker at 22nd Street and The Strand",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the spot tied to June 19, 1865, when freedom was announced to enslaved Texans under General Order No. 3. Visit Galveston places it at 22nd St and The Strand.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-african-american-beachfront-and-wwi-monument",
+  "name": "African American Beachfront and WWI Monument",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Recognizes Galveston's segregation-era Black beachfront and the Galvestonians who served in World War I. Visit Galveston places it at 28th/29th streets and Seawall Blvd.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-middle-passage-marker",
+  "name": "Middle Passage Marker",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A marker remembering enslaved Africans brought through Galveston and victims of the transatlantic slave trade, at the Galveston Historic Seaport. Visit Galveston lists it at 2200 Harborside Dr.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2200 Harborside Dr",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-first-union-missionary-baptist-church",
+  "name": "First Union Missionary Baptist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A congregation founded in 1870 by an interracial antislavery group; the current building dates to 1955. Visit Galveston lists it at 1027 Ave K.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1027 Ave K",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-mount-olive-missionary-baptist-church",
+  "name": "Mount Olive Missionary Baptist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist congregation begun in 1876 to serve Galveston's west side. Visit Galveston lists it at 3602 Sealy St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3602 Sealy St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-mount-pilgrim-missionary-baptist-church",
+  "name": "Mount Pilgrim Missionary Baptist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist congregation organized in 1883. Visit Galveston lists it at 3215 Broadway.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3215 Broadway",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-bible-way-baptist-church-former-trinity-missionary-baptist-c",
+  "name": "Bible Way Baptist Church (former Trinity Missionary Baptist Church)",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Organized in the 1890s as an offshoot of Avenue L Missionary Baptist Church. Visit Galveston lists it at 1223 32nd St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1223 32nd St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-wesley-tabernacle-united-methodist-church",
+  "name": "Wesley Tabernacle United Methodist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Methodist congregation organized in 1869. Visit Galveston lists it at 902 28th St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "902 28th St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-saint-augustine-episcopal-church",
+  "name": "Saint Augustine Episcopal Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1884, described as the first African American Episcopal church in Texas. Visit Galveston lists it at 1410 41st St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1410 41st St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-holy-rosary-catholic-church",
+  "name": "Holy Rosary Catholic Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Described as the first African American Catholic church in Texas. Visit Galveston lists it at 1420 31st St.",
+  "who": "Galveston families, students and visitors",
+  "start": "Visit in person; Visit Galveston lists it on its African American history guide.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1420 31st St",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r9-u-s-customs-house-juneteenth-freedom-walk",
+  "name": "U.S. Customs House (Juneteenth Freedom Walk)",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The 1861 federal building where Union soldiers posted and read General Order No. 3 in 1865; it is a stop on the Juneteenth Freedom Walk.",
+  "who": "Galveston families, students and visitors",
+  "start": "Follow the self-guided Juneteenth Freedom Walk from Visit Galveston.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/take-the-freedom-walk-in-galveston-texas/",
+  "source": "https://www.visitgalveston.com/blog/take-the-freedom-walk-in-galveston-texas/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-the-texas-freedom-colonies-project",
+  "name": "The Texas Freedom Colonies Project",
+  "place": "Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A research and education project that documents Texas freedom colonies, the settlements founded by formerly enslaved people, through a public atlas and database, a Black settlements survey and an African American cemetery registry. It works with descendants on preservation.",
+  "who": "Descendants of Texas freedom colonies, researchers and preservation groups",
+  "start": "Use the online atlas to find a freedom colony, or add your community through the Black Settlements survey.",
+  "phone": "",
+  "url": "https://www.thetexasfreedomcoloniesproject.com/",
+  "source": "https://www.thetexasfreedomcoloniesproject.com/the-texas-freedom-colonies-project",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r9-riceville-mount-olive-baptist-church",
+  "name": "Riceville Mount Olive Baptist Church",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The church of the Riceville freedom colony in southwest Houston, organized March 11, 1889; its current building on Gessner Rd dates to 1971, and Riceville Cemetery sits on the original church site. Harris County Precinct 4 profiles the community.",
+  "who": "Riceville descendants, southwest Houston families and history visitors",
+  "start": "Read the church history on its website and visit for services.",
+  "phone": "",
+  "url": "https://www.ricevillechurch.org/church-history/",
+  "source": "https://cp4.harriscountytx.gov/Connect/Newsroom/riceville",
+  "checked": "2026-12-13"
  }
 ]

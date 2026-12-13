@@ -23,6 +23,7 @@
 ]
 ],
 "AK|Statewide": [],
+"AL|Alabama": [],
 "AL|Alabama Black Belt (Selma, Camden, Linden and nearby)": [
 [
 32.4074,
@@ -159,6 +160,13 @@
 "Gadsden"
 ]
 ],
+"AL|Greenville, Alabama": [
+[
+31.8296,
+-86.6178,
+"Greenville"
+]
+],
 "AL|Hoover, Alabama": [
 [
 33.4054,
@@ -272,6 +280,13 @@
 "Phenix City"
 ]
 ],
+"AL|Piedmont, Alabama": [
+[
+33.9246,
+-85.6114,
+"Piedmont"
+]
+],
 "AL|Prichard, Alabama": [
 [
 30.7388,
@@ -296,6 +311,13 @@
 32.3668,
 -86.3,
 "Montgomery"
+]
+],
+"AL|Sheffield, Alabama": [
+[
+34.7651,
+-87.6986,
+"Sheffield"
 ]
 ],
 "AL|Statewide": [],
@@ -612,6 +634,14 @@
 "Alameda"
 ]
 ],
+"CA|Allensworth, California": [],
+"CA|Altadena, California": [
+[
+34.1897,
+-118.1312,
+"Altadena"
+]
+],
 "CA|Anaheim, California": [
 [
 33.8353,
@@ -701,6 +731,13 @@
 36.8252,
 -119.7029,
 "Clovis"
+]
+],
+"CA|Coloma, California": [
+[
+38.7999,
+-120.8902,
+"Coloma"
 ]
 ],
 "CA|Compton, California": [
@@ -872,6 +909,13 @@
 "Irvine"
 ]
 ],
+"CA|Julian, California": [
+[
+33.0787,
+-116.602,
+"Julian"
+]
+],
 "CA|La Mesa, California": [
 [
 32.7678,
@@ -949,11 +993,32 @@
 "Lynwood"
 ]
 ],
+"CA|Manhattan Beach, California": [
+[
+33.8847,
+-118.4109,
+"Manhattan Beach"
+]
+],
+"CA|Martinez, California": [
+[
+38.0194,
+-122.1341,
+"Martinez"
+]
+],
 "CA|Menifee, California": [
 [
 33.7283,
 -117.1464,
 "Menifee"
+]
+],
+"CA|Milpitas, California": [
+[
+37.4283,
+-121.9066,
+"Milpitas"
 ]
 ],
 "CA|Mission Hills, California": [
@@ -1061,6 +1126,13 @@
 "Pasadena"
 ]
 ],
+"CA|Pittsburg, California": [
+[
+38.028,
+-121.8847,
+"Pittsburg"
+]
+],
 "CA|Pomona, California": [
 [
 34.0553,
@@ -1120,6 +1192,13 @@
 "Sacramento"
 ]
 ],
+"CA|San Bernardino, California": [
+[
+34.1083,
+-117.2898,
+"San Bernardino"
+]
+],
 "CA|San Diego, California": [
 [
 32.7157,
@@ -1162,6 +1241,13 @@
 "San Marcos"
 ]
 ],
+"CA|San Mateo, California": [
+[
+37.563,
+-122.3255,
+"San Mateo"
+]
+],
 "CA|San Ramon, California": [
 [
 37.7799,
@@ -1202,6 +1288,13 @@
 34.953,
 -120.4357,
 "Santa Maria"
+]
+],
+"CA|Santa Monica, California": [
+[
+34.0195,
+-118.4914,
+"Santa Monica"
 ]
 ],
 "CA|Santa Rosa, California": [
@@ -1259,6 +1352,13 @@
 34.1486,
 -118.3965,
 "Studio City"
+]
+],
+"CA|Sylmar, California": [
+[
+34.3078,
+-118.4493,
+"Sylmar"
 ]
 ],
 "CA|Toluca Lake, California": [],
@@ -1391,6 +1491,20 @@
 ]
 ],
 "CO|Statewide": [],
+"CT|Avon, Connecticut": [
+[
+41.8098,
+-72.8307,
+"Avon"
+]
+],
+"CT|Barkhamsted, Connecticut": [
+[
+41.9293,
+-72.914,
+"Barkhamsted"
+]
+],
 "CT|Bethany, Connecticut": [],
 "CT|Bloomfield, Connecticut": [
 [
@@ -1406,12 +1520,35 @@
 "Bridgeport"
 ]
 ],
+"CT|Canterbury, Connecticut": [],
 "CT|Centerbrook, Connecticut": [],
+"CT|Colchester, Connecticut": [
+[
+41.5757,
+-72.332,
+"Colchester"
+]
+],
+"CT|Danbury, Connecticut": [
+[
+41.3948,
+-73.454,
+"Danbury"
+]
+],
+"CT|Deep River, Connecticut": [],
 "CT|Derby, Connecticut": [
 [
 41.3207,
 -73.089,
 "Derby"
+]
+],
+"CT|East Haddam, Connecticut": [
+[
+41.4532,
+-72.4612,
+"East Haddam"
 ]
 ],
 "CT|East Hartford, Connecticut": [
@@ -1428,11 +1565,39 @@
 "Enfield"
 ]
 ],
+"CT|Fairfield County, Connecticut": [
+[
+41.1412,
+-73.2637,
+"Fairfield"
+]
+],
 "CT|Fairfield, Connecticut": [
 [
 41.1412,
 -73.2637,
 "Fairfield"
+]
+],
+"CT|Farmington, Connecticut": [
+[
+41.7198,
+-72.832,
+"Farmington"
+]
+],
+"CT|Greenwich, Connecticut": [
+[
+41.0265,
+-73.6285,
+"Greenwich"
+]
+],
+"CT|Groton, Connecticut": [
+[
+41.3501,
+-72.0784,
+"Groton"
 ]
 ],
 "CT|Hamden, Connecticut": [
@@ -1447,6 +1612,20 @@
 41.7637,
 -72.6851,
 "Hartford"
+]
+],
+"CT|Hebron, Connecticut": [
+[
+41.6579,
+-72.3659,
+"Hebron"
+]
+],
+"CT|Madison, Connecticut": [
+[
+41.2795,
+-72.5984,
+"Madison"
 ]
 ],
 "CT|Manchester, Connecticut": [
@@ -1470,6 +1649,13 @@
 "Milford"
 ]
 ],
+"CT|New Britain, Connecticut": [
+[
+41.6612,
+-72.7795,
+"New Britain"
+]
+],
 "CT|New Haven, Connecticut": [
 [
 41.3081,
@@ -1482,6 +1668,13 @@
 41.3556,
 -72.0995,
 "New London"
+]
+],
+"CT|Norfolk, Connecticut": [
+[
+41.994,
+-73.2021,
+"Norfolk"
 ]
 ],
 "CT|Norwalk, Connecticut": [
@@ -1500,11 +1693,25 @@
 ],
 "CT|Oakdale, Connecticut": [],
 "CT|Old Lyme, Connecticut": [],
+"CT|Old Saybrook, Connecticut": [
+[
+41.2918,
+-72.3762,
+"Old Saybrook"
+]
+],
 "CT|Orange, Connecticut": [
 [
 41.2784,
 -73.0257,
 "Orange"
+]
+],
+"CT|Plainville, Connecticut": [
+[
+41.6745,
+-72.8582,
+"Plainville"
 ]
 ],
 "CT|Shelton, Connecticut": [
@@ -1529,6 +1736,13 @@
 "Storrs"
 ]
 ],
+"CT|Torrington, Connecticut": [
+[
+41.8006,
+-73.1212,
+"Torrington"
+]
+],
 "CT|Waterbury, Connecticut": [
 [
 41.5581,
@@ -1548,6 +1762,20 @@
 41.2707,
 -72.9471,
 "West Haven"
+]
+],
+"CT|Westport, Connecticut": [
+[
+41.1415,
+-73.3579,
+"Westport"
+]
+],
+"CT|Wethersfield, Connecticut": [
+[
+41.7143,
+-72.6526,
+"Wethersfield"
 ]
 ],
 "CT|Willimantic, Connecticut": [
@@ -9960,11 +10188,25 @@
 ]
 ],
 "RI|Statewide": [],
+"SC|Abbeville, South Carolina": [
+[
+34.1782,
+-82.379,
+"Abbeville"
+]
+],
 "SC|Aiken, South Carolina": [
 [
 33.5604,
 -81.7195,
 "Aiken"
+]
+],
+"SC|Allendale, South Carolina": [
+[
+33.0079,
+-81.3084,
+"Allendale"
 ]
 ],
 "SC|Anderson, South Carolina": [
@@ -9974,6 +10216,14 @@
 "Anderson"
 ]
 ],
+"SC|Arcadia, South Carolina": [
+[
+34.9582,
+-81.9907,
+"Arcadia"
+]
+],
+"SC|Atlantic Beach, South Carolina": [],
 "SC|Awendaw, South Carolina": [
 [
 33.0377,
@@ -10070,6 +10320,13 @@
 "Cheraw"
 ]
 ],
+"SC|Chester, South Carolina": [
+[
+34.7049,
+-81.2143,
+"Chester"
+]
+],
 "SC|Clemson, South Carolina": [
 [
 34.6834,
@@ -10084,6 +10341,13 @@
 "Columbia"
 ]
 ],
+"SC|Conway, South Carolina": [
+[
+33.836,
+-79.0478,
+"Conway"
+]
+],
 "SC|Denmark, South Carolina": [
 [
 33.3227,
@@ -10091,11 +10355,40 @@
 "Denmark"
 ]
 ],
+"SC|Edisto Island, South Carolina": [
+[
+33.4765,
+-80.8987,
+"Edisto"
+]
+],
+"SC|Effingham, South Carolina": [],
+"SC|Elloree, South Carolina": [
+[
+33.531,
+-80.572,
+"Elloree"
+]
+],
+"SC|Enoree, South Carolina": [
+[
+34.6565,
+-81.9651,
+"Enoree"
+]
+],
 "SC|Florence, South Carolina": [
 [
 34.1954,
 -79.7626,
 "Florence"
+]
+],
+"SC|Fort Mill, South Carolina": [
+[
+35.0074,
+-80.9451,
+"Fort Mill"
 ]
 ],
 "SC|Georgetown, South Carolina": [
@@ -10143,6 +10436,14 @@
 "Greenwood"
 ]
 ],
+"SC|Harleyville, South Carolina": [
+[
+33.2146,
+-80.4479,
+"Harleyville"
+]
+],
+"SC|Hickory Grove, South Carolina": [],
 "SC|Hilton Head Island, South Carolina": [
 [
 32.1938,
@@ -10172,11 +10473,33 @@
 ]
 ],
 "SC|Huger, South Carolina": [],
+"SC|Irmo, South Carolina": [
+[
+34.086,
+-81.1831,
+"Irmo"
+]
+],
+"SC|James Island, South Carolina": [
+[
+32.7237,
+-79.9628,
+"James Island"
+]
+],
+"SC|Johns Island, South Carolina": [],
 "SC|Johnston, South Carolina": [
 [
 33.8321,
 -81.8009,
 "Johnston"
+]
+],
+"SC|Kershaw, South Carolina": [
+[
+34.5518,
+-80.5837,
+"Kershaw"
 ]
 ],
 "SC|Kingstree, South Carolina": [
@@ -10207,6 +10530,20 @@
 "Lancaster"
 ]
 ],
+"SC|Lexington, South Carolina": [
+[
+33.9815,
+-81.2362,
+"Lexington"
+]
+],
+"SC|Lincolnville, South Carolina": [
+[
+33.0068,
+-80.1554,
+"Lincolnville"
+]
+],
 "SC|Little River, South Carolina": [
 [
 33.8732,
@@ -10235,6 +10572,21 @@
 "Marion"
 ]
 ],
+"SC|Martin, South Carolina": [],
+"SC|Moncks Corner, South Carolina": [
+[
+33.1963,
+-80.0143,
+"Moncks Corner"
+]
+],
+"SC|Mullins, South Carolina": [
+[
+34.2057,
+-79.2545,
+"Mullins"
+]
+],
 "SC|Myrtle Beach, South Carolina": [
 [
 33.6891,
@@ -10247,6 +10599,13 @@
 34.2746,
 -81.6187,
 "Newberry"
+]
+],
+"SC|Ninety Six, South Carolina": [
+[
+34.1751,
+-82.024,
+"Ninety Six"
 ]
 ],
 "SC|North Charleston, South Carolina": [
@@ -10270,6 +10629,7 @@
 "Orangeburg"
 ]
 ],
+"SC|Pelzer, South Carolina": [],
 "SC|Quinby, South Carolina": [
 [
 34.2365,
@@ -10285,6 +10645,7 @@
 "Rock Hill"
 ]
 ],
+"SC|Ruffin, South Carolina": [],
 "SC|Saint Stephen, South Carolina": [
 [
 33.4043,
@@ -10292,12 +10653,21 @@
 "Saint Stephen"
 ]
 ],
+"SC|Salley, South Carolina": [],
+"SC|Salters, South Carolina": [],
 "SC|Smoaks, South Carolina": [],
 "SC|Spartanburg, South Carolina": [
 [
 34.9496,
 -81.9321,
 "Spartanburg"
+]
+],
+"SC|St. George, South Carolina": [
+[
+33.186,
+-80.5756,
+"Saint George"
 ]
 ],
 "SC|St. Helena Island, South Carolina": [
@@ -10314,7 +10684,21 @@
 "Beaufort"
 ]
 ],
+"SC|St. Matthews, South Carolina": [
+[
+33.6649,
+-80.7779,
+"Saint Matthews"
+]
+],
 "SC|Statewide": [],
+"SC|Summerton, South Carolina": [
+[
+33.6082,
+-80.3512,
+"Summerton"
+]
+],
 "SC|Summerville, South Carolina": [
 [
 33.0185,
@@ -10336,6 +10720,7 @@
 "Union"
 ]
 ],
+"SC|Wadmalaw Island, South Carolina": [],
 "SC|Walterboro, South Carolina": [
 [
 32.9052,
@@ -10349,6 +10734,13 @@
 33.9935,
 -81.074,
 "West Columbia"
+]
+],
+"SC|Winnsboro, South Carolina": [
+[
+34.3807,
+-81.0865,
+"Winnsboro"
 ]
 ],
 "SD|Brookings, South Dakota": [
@@ -11217,6 +11609,13 @@
 "Mesquite"
 ]
 ],
+"TX|Mexia, Texas": [
+[
+31.6799,
+-96.4822,
+"Mexia"
+]
+],
 "TX|Missouri City, Texas": [
 [
 29.6186,
@@ -11416,6 +11815,7 @@
 "Texarkana"
 ]
 ],
+"TX|Texas": [],
 "TX|Texas City, Texas": [
 [
 29.3838,
@@ -11465,6 +11865,13 @@
 29.1439,
 -95.6452,
 "West Columbia"
+]
+],
+"TX|Wichita Falls, Texas": [
+[
+33.9137,
+-98.4934,
+"Wichita Falls"
 ]
 ],
 "TX|Wylie, Texas": [

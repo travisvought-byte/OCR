@@ -575,5 +575,1133 @@
   "url": "https://www.norwalkbranchnaacp.org/",
   "source": "https://www.norwalkbranchnaacp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ct-r9-29th-colored-regiment-monument",
+  "name": "29th Colored Regiment Monument",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this monument at Criscuolo Park, Chapel and James Streets, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12"
+ },
+ {
+  "id": "ct-r9-african-american-memorial",
+  "name": "African American Memorial",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this memorial at 60 Gold Street, Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "60 Gold Street",
+   "city": "Hartford",
+   "state": "CT",
+   "zip": "06103"
+  }
+ },
+ {
+  "id": "ct-r9-ambassador-ebenezer-don-carlos-bassett-memorial-at-ccsu",
+  "name": "Ambassador Ebenezer Don Carlos Bassett Memorial at CCSU",
+  "place": "New Britain, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this memorial on the Central Connecticut State University campus at 1615 Stanley Street, New Britain.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "1615 Stanley Street",
+   "city": "New Britain",
+   "state": "CT",
+   "zip": "06050"
+  }
+ },
+ {
+  "id": "ct-r9-amistad-memorial",
+  "name": "Amistad Memorial",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this memorial at 165 Church Street, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "165 Church Street",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06510"
+  }
+ },
+ {
+  "id": "ct-r9-ancient-burying-ground-hartford",
+  "name": "Ancient Burying Ground (Hartford)",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic burying ground at 60 Gold Street, Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "60 Gold Street",
+   "city": "Hartford",
+   "state": "CT",
+   "zip": "06103"
+  }
+ },
+ {
+  "id": "ct-r9-ancient-burying-ground-wethersfield",
+  "name": "Ancient Burying Ground (Wethersfield)",
+  "place": "Wethersfield, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic burying ground at Main and Marsh Streets, Wethersfield.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12"
+ },
+ {
+  "id": "ct-r9-archer-memorial-a-m-e-zion-church",
+  "name": "Archer Memorial A.M.E. Zion Church",
+  "place": "Windsor, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 320 Hayden Station Road, Windsor.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "320 Hayden Station Road",
+   "city": "Windsor",
+   "state": "CT",
+   "zip": "06095"
+  }
+ },
+ {
+  "id": "ct-r9-archer-memorial-a-m-e-zion-church-cemetery-and-pine-grove",
+  "name": "Archer Memorial A.M.E. Zion Church Cemetery and Pine Grove",
+  "place": "Windsor, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this church cemetery and grove at 789T Archer Road, Windsor.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "789T Archer Road",
+   "city": "Windsor",
+   "state": "CT",
+   "zip": "06095"
+  }
+ },
+ {
+  "id": "ct-r9-battell-chapel",
+  "name": "Battell Chapel",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this chapel at 400 College Street, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 College Street",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06513"
+  }
+ },
+ {
+  "id": "ct-r9-benjamin-trumbull-house",
+  "name": "Benjamin Trumbull House",
+  "place": "Colchester, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 80 Broadway Street, Colchester.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "80 Broadway Street",
+   "city": "Colchester",
+   "state": "CT",
+   "zip": "06415"
+  }
+ },
+ {
+  "id": "ct-r9-boce-w-barlow-jr-house",
+  "name": "Boce W. Barlow Jr. House",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house in Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-boston-trowtrow-gravesite",
+  "name": "Boston Trowtrow Gravesite",
+  "place": "Norwich, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at Old Cemetery Lane, Norwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/2/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-bristol-bristow-gravesite",
+  "name": "Bristol (Bristow) Gravesite",
+  "place": "West Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at 30 N Main St, West Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "30 N Main St",
+   "city": "West Hartford",
+   "state": "CT",
+   "zip": "06107"
+  }
+ },
+ {
+  "id": "ct-r9-cesar-and-lowis-peters-archaeological-site",
+  "name": "Cesar and Lowis Peters Archaeological Site",
+  "place": "Hebron, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this archaeological site in Hebron Village Center.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-charles-mason-homestead-site",
+  "name": "Charles Mason Homestead Site",
+  "place": "Madison, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this homestead site on The Country School grounds at Opening Hill Road, Madison.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-chauncey-brown-house",
+  "name": "Chauncey Brown House",
+  "place": "Farmington, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 820 Farmington Ave, Farmington.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "820 Farmington Ave",
+   "city": "Farmington",
+   "state": "CT",
+   "zip": "06032"
+  }
+ },
+ {
+  "id": "ct-r9-cross-street-ame-zion-church",
+  "name": "Cross Street AME Zion Church",
+  "place": "Middletown, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 160 Cross Street, Middletown.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "160 Cross Street",
+   "city": "Middletown",
+   "state": "CT",
+   "zip": "06457"
+  }
+ },
+ {
+  "id": "ct-r9-david-ruggles-freedom-courtyard",
+  "name": "David Ruggles Freedom Courtyard",
+  "place": "Norwich, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this courtyard memorial at 100 Broadway, Norwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/3/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "100 Broadway",
+   "city": "Norwich",
+   "state": "CT",
+   "zip": "06360"
+  }
+ },
+ {
+  "id": "ct-r9-david-ruggles-gravesite",
+  "name": "David Ruggles Gravesite",
+  "place": "Norwich, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite in Yantic Cemetery at Yantic Cemetery, Lafayette and Williams Streets, Norwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-dixwell-avenue-congregational-church",
+  "name": "Dixwell Avenue Congregational Church",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 217 Dixwell Avenue, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "217 Dixwell Avenue",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06511"
+  }
+ },
+ {
+  "id": "ct-r9-edward-a-bouchet-monument",
+  "name": "Edward A. Bouchet Monument",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this monument in Evergreen Cemetery at 769 Ella T Grasso Blvd, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "769 Ella T Grasso Blvd",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06519"
+  }
+ },
+ {
+  "id": "ct-r9-ellis-walter-ruley-memorial-park",
+  "name": "Ellis Walter Ruley Memorial Park",
+  "place": "Norwich, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this memorial park at 28 Hammond Avenue, Norwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "28 Hammond Avenue",
+   "city": "Norwich",
+   "state": "CT",
+   "zip": "06360"
+  }
+ },
+ {
+  "id": "ct-r9-faith-congregational-church-talcott-street-congregational",
+  "name": "Faith Congregational Church (Talcott Street Congregational)",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 2030 Main Street, Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/4/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2030 Main Street",
+   "city": "Hartford",
+   "state": "CT",
+   "zip": "06120"
+  }
+ },
+ {
+  "id": "ct-r9-first-baptist-church-memorial-milford",
+  "name": "First Baptist Church Memorial (Milford)",
+  "place": "Milford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this church memorial at 28 North Street, Milford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "28 North Street",
+   "city": "Milford",
+   "state": "CT",
+   "zip": "06460"
+  }
+ },
+ {
+  "id": "ct-r9-flora-hercules-gravesite",
+  "name": "Flora Hercules Gravesite",
+  "place": "New London, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite in the Ancient Burying Ground near Hempsted and Granite Streets in New London.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-foone-gravesite",
+  "name": "Foone Gravesite",
+  "place": "Farmington, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite in Riverside Cemetery in Farmington.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-fort-griswold-battlefield-state-park",
+  "name": "Fort Griswold Battlefield State Park",
+  "place": "Groton, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this state park and battlefield at 57 Fort Street, Groton.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "57 Fort Street",
+   "city": "Groton",
+   "state": "CT",
+   "zip": "06340"
+  }
+ },
+ {
+  "id": "ct-r9-fortune-gravesite-and-mural",
+  "name": "Fortune Gravesite and Mural",
+  "place": "Waterbury, Connecticut",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite and mural at 496 Riverside Street, Waterbury.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "496 Riverside Street",
+   "city": "Waterbury",
+   "state": "CT",
+   "zip": "06708"
+  }
+ },
+ {
+  "id": "ct-r9-frank-t-simpson-house",
+  "name": "Frank T. Simpson House",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 27 Keney Terrace, Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/5/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "27 Keney Terrace",
+   "city": "Hartford",
+   "state": "CT",
+   "zip": "06112"
+  }
+ },
+ {
+  "id": "ct-r9-hannah-gray-house",
+  "name": "Hannah Gray House",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 235 Dixwell Avenue, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "235 Dixwell Avenue",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06511"
+  }
+ },
+ {
+  "id": "ct-r9-henry-and-lyzette-munroe-house",
+  "name": "Henry and Lyzette Munroe House",
+  "place": "Westport, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 108 Cross Highway, Westport.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "108 Cross Highway",
+   "city": "Westport",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-hopkins-street-center",
+  "name": "Hopkins Street Center",
+  "place": "Waterbury, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic community center at 34 Hopkins Street, Waterbury.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "34 Hopkins Street",
+   "city": "Waterbury",
+   "state": "CT",
+   "zip": "06704"
+  }
+ },
+ {
+  "id": "ct-r9-jackie-robinson-park-of-fame",
+  "name": "Jackie Robinson Park of Fame",
+  "place": "Stamford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this park at Jackie Robinson Way, Richmond Hill Ave and W Main, Stamford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/7/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-james-mars-gravesite",
+  "name": "James Mars Gravesite",
+  "place": "Norfolk, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at Old Colony Rd (off Route 272), Norfolk.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-james-pharmacy",
+  "name": "James Pharmacy",
+  "place": "Old Saybrook, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic pharmacy building at 323 Main St, Old Saybrook.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "323 Main St",
+   "city": "Old Saybrook",
+   "state": "CT",
+   "zip": "06475"
+  }
+ },
+ {
+  "id": "ct-r9-john-brown-birthplace-site",
+  "name": "John Brown Birthplace Site",
+  "place": "Torrington, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this birthplace site at John Brown Rd, Torrington.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-joshua-hempsted-house",
+  "name": "Joshua Hempsted House",
+  "place": "New London, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 11 Hempsted Street, New London.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/8/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "11 Hempsted Street",
+   "city": "New London",
+   "state": "CT",
+   "zip": "06320"
+  }
+ },
+ {
+  "id": "ct-r9-lemuel-r-custis-gravesite",
+  "name": "Lemuel R. Custis Gravesite",
+  "place": "Hartford, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at 453 Fairfield Ave, Hartford.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "453 Fairfield Ave",
+   "city": "Hartford",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-leverett-beman-historic-district",
+  "name": "Leverett Beman Historic District",
+  "place": "Middletown, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic district at Cross and Vine Streets, Middletown.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-lighthouse-archaeological-site",
+  "name": "Lighthouse Archaeological Site",
+  "place": "Barkhamsted, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this archaeological site at 106 East River Road, Barkhamsted.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "106 East River Road",
+   "city": "Barkhamsted",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-little-bethel-ame-church",
+  "name": "Little Bethel AME Church",
+  "place": "Greenwich, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 44 Lake Avenue, Greenwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "44 Lake Avenue",
+   "city": "Greenwich",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-lucy-and-lois-tritton-memorial-at-the-new-haven-green",
+  "name": "Lucy and Lois Tritton Memorial at the New Haven Green",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this memorial on the New Haven Green at 250 Temple Street, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "250 Temple Street",
+   "city": "New Haven",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-marian-anderson-studio",
+  "name": "Marian Anderson Studio",
+  "place": "Danbury, Connecticut",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this studio site at 43 Main Street, Danbury.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/9/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "43 Main Street",
+   "city": "Danbury",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-primus-mural",
+  "name": "Primus Mural",
+  "place": "Norwich, Connecticut",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this mural at 55 Town Street, Norwich.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "55 Town Street",
+   "city": "Norwich",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-prudence-crandall-museum",
+  "name": "Prudence Crandall Museum",
+  "place": "Canterbury, Connecticut",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this museum at 1 South Canterbury Rd (Routes 14 and 169), Canterbury.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1 South Canterbury Rd (Routes 14 and 169)",
+   "city": "Canterbury",
+   "state": "CT",
+   "zip": "06331"
+  }
+ },
+ {
+  "id": "ct-r9-pvt-leverett-holden-gravesite-east-avon-cemetery",
+  "name": "Pvt. Leverett Holden Gravesite, East Avon Cemetery",
+  "place": "Avon, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite of a soldier of the 29th Connecticut regiment in East Avon Cemetery at 6 West Main Street, Avon.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6 West Main Street",
+   "city": "Avon",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-quentin-q-williams-gravesite",
+  "name": "Quentin \"Q\" Williams Gravesite",
+  "place": "Middletown, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at 383 Washington Street, Middletown.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "383 Washington Street",
+   "city": "Middletown",
+   "state": "CT",
+   "zip": "06457"
+  }
+ },
+ {
+  "id": "ct-r9-redeemers-ame-zion-church",
+  "name": "Redeemers AME Zion Church",
+  "place": "Plainville, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 110 Whiting St, Plainville.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/12/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "110 Whiting St",
+   "city": "Plainville",
+   "state": "CT",
+   "zip": "06062"
+  }
+ },
+ {
+  "id": "ct-r9-varick-ame-zion-church",
+  "name": "Varick AME Zion Church",
+  "place": "New Haven, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 242 Dixwell Avenue, New Haven.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "242 Dixwell Avenue",
+   "city": "New Haven",
+   "state": "CT",
+   "zip": "06511"
+  }
+ },
+ {
+  "id": "ct-r9-venture-smith-gravesite",
+  "name": "Venture Smith Gravesite",
+  "place": "East Haddam, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this gravesite at 489 Town Street, East Haddam.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "489 Town Street",
+   "city": "East Haddam",
+   "state": "CT",
+   "zip": "06423"
+  }
+ },
+ {
+  "id": "ct-r9-walters-memorial-ame-zion-church",
+  "name": "Walters Memorial AME Zion Church",
+  "place": "Bridgeport, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic church at 12 Gregory Street, Bridgeport.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "12 Gregory Street",
+   "city": "Bridgeport",
+   "state": "CT",
+   "zip": "06604"
+  }
+ },
+ {
+  "id": "ct-r9-waterbury-colored-burying-ground",
+  "name": "Waterbury Colored Burying Ground",
+  "place": "Waterbury, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic burying ground at 267 Grand St, Waterbury.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "267 Grand St",
+   "city": "Waterbury",
+   "state": "CT",
+   "zip": "06702"
+  }
+ },
+ {
+  "id": "ct-r9-william-best-house",
+  "name": "William Best House",
+  "place": "Windsor, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic house at 377 Hayden Station Road, Windsor.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "377 Hayden Station Road",
+   "city": "Windsor",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-william-winters-neighborhood",
+  "name": "William Winters Neighborhood",
+  "place": "Deep River, Connecticut",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Connecticut Freedom Trail, the State Historic Preservation Office's trail of African American heritage sites, lists this historic neighborhood at 61 Mitchell Lane and Winter Avenue, Deep River.",
+  "who": "Connecticut families, schools and visitors",
+  "start": "Open the Connecticut Freedom Trail page for the site's story, then plan a visit.",
+  "phone": "",
+  "url": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "source": "https://ctfreedomtrail.org/connecticut-freedom-trail-sites/page/16/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "61 Mitchell Lane and Winter Avenue",
+   "city": "Deep River",
+   "state": "CT"
+  }
+ },
+ {
+  "id": "ct-r9-the-links-incorporated-new-haven-ct-chapter",
+  "name": "The Links, Incorporated, New Haven (CT) Chapter",
+  "place": "New Haven, Connecticut",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, chartered in 1972, that runs community service programs in Greater New Haven, including support for a local school. Its own site gives a Hamden PO box for mail.",
+  "who": "Black women and families in Greater New Haven",
+  "start": "Check its website for programs and how to get in touch.",
+  "phone": "",
+  "url": "https://www.nhlinksinc.org/",
+  "source": "https://www.nhlinksinc.org/about-us/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-r9-the-links-incorporated-fairfield-county-ct-chapter",
+  "name": "The Links, Incorporated, Fairfield County (CT) Chapter",
+  "place": "Fairfield County, Connecticut",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, founded in 1976, whose members volunteer in youth services, the arts, and health and human services in Fairfield County. Its foundation arm gives grants and scholarships.",
+  "who": "Black women and families in Fairfield County",
+  "start": "Use the contact page on its website to reach the chapter.",
+  "phone": "",
+  "url": "https://thefairfieldcountylinks.org/",
+  "source": "https://thefairfieldcountylinks.org/",
+  "checked": "2026-12-13"
  }
 ]
