@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-13",
- "listings_with_a_city_point": 4342,
- "placed_at_an_address": 1741,
+ "listings_with_a_city_point": 4391,
+ "placed_at_an_address": 1757,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -19968,6 +19968,42 @@
    }
   },
   "fl-famu": {
+   "site": {
+    "street": "1601 S. Martin Luther King Jr Blvd",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "32307",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "CollegeOrUniversity",
+     "@id": "https://www.famu.edu/#org",
+     "name": "Florida Agricultural and Mechanical University",
+     "alternateName": "FAMU",
+     "url": "https://www.famu.edu/",
+     "logo": "LOGO_URL_PLACEHOLDER",
+     "image": "LOGO_URL_PLACEHOLDER",
+     "description": "Florida A&M University (FAMU) is a public historically Black university in Tallahassee, Florida, part of the State University System of Florida, offering undergraduate, graduate, and professional programs across 14 colleges and schools.",
+     "foundingDate": "1887",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1601 S. Martin Luther King Jr Blvd",
+      "addressLocality": "Tallahassee",
+      "addressRegion": "FL",
+      "postalCode": "32307",
+      "addressCountry": "US"
+     },
+     "telephone": "+1-850-599-3000",
+     "sameAs": [
+      "https://www.facebook.com/FAMU1887",
+      "https://www.instagram.com/famu_1887",
+      "https://x.com/FAMU_1887",
+      "https://www.youtube.com/user/FAMUTube1887"
+     ]
+    },
+    "url": "https://www.famu.edu/",
+    "read": "2026-12-13"
+   },
    "irs_bmf": {
     "EIN": "237031514",
     "NAME": "PSI CHI THE NATIONAL HONOR SOCIETY IN PSYCHOLOGY",
@@ -19997,6 +20033,15 @@
     "SORT_NAME": "FLORIDA A AND M UNIVERSITY",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1601 S. Martin Luther King Jr Blvd, Tallahassee, FL, 32307",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
    }
   },
   "fl-famu-fcu": {
@@ -26327,6 +26372,48 @@
     "match": "Exact"
    }
   },
+  "fl-r10-mount-pleasant-cemetery": {
+   "site": {
+    "street": "2837 NW 13th Street",
+    "city": "Gainesville",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2837 NW 13th Street, Gainesville, FL, ",
+     "type": "Non_Exact",
+     "matched": "2837 NW 13TH CT, GAINESVILLE, FL, 32605",
+     "lat": 29.664407,
+     "lon": -82.365216,
+     "tiger_line_id": "6805208",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "001",
+     "tract": "001000",
+     "block": "4003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2837 NW 13th Street",
+    "city": "Gainesville",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "2837 NW 13th Street, Gainesville, FL"
+   },
+   "point": {
+    "lat": 29.664407,
+    "lon": -82.365216,
+    "match": "Non_Exact"
+   }
+  },
   "fl-riley-center-museum": {
    "site": {
     "street": "419 East Jefferson Street",
@@ -31844,6 +31931,48 @@
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
+   }
+  },
+  "ga-r10-zeta-xi-omega-chapter-of-alpha-kappa-alpha-sorority-inc": {
+   "site": {
+    "street": "1108 Phillips St",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "30901",
+    "url": "https://www.akazetaxiomega.org/?p=494",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1108 Phillips St, Augusta, GA, 30901",
+     "type": "Exact",
+     "matched": "1108 PHILLIPS ST, AUGUSTA, GA, 30901",
+     "lat": 33.467659,
+     "lon": -81.981182,
+     "tiger_line_id": "55639967",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "000700",
+     "block": "1044",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1108 Phillips St",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "30901",
+    "from": "listing source",
+    "line": "1108 Phillips St, Augusta, GA 30901"
+   },
+   "point": {
+    "lat": 33.467659,
+    "lon": -81.981182,
+    "match": "Exact"
    }
   },
   "ga-r7-alonzo-herndon-historical-marker": {
@@ -57741,36 +57870,6 @@
     "match": "Exact"
    }
   },
-  "ms-mississippi-civil-rights-museum": {
-   "site": {
-    "street": "150 Rust Avenue",
-    "city": "Holly Springs",
-    "state": "MS",
-    "zip": "38635",
-    "how": "street address printed on the page",
-    "url": "https://mcrm.mdah.ms.gov/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "150 Rust Avenue, Holly Springs, MS, 38635",
-     "type": "Exact",
-     "matched": "150 RUST AVE, HOLLY SPRINGS, MS, 38635",
-     "lat": 34.774306,
-     "lon": -89.445771,
-     "tiger_line_id": "640172876",
-     "side": "L",
-     "state_fips": "28",
-     "county_fips": "093",
-     "tract": "950402",
-     "block": "3034",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   }
-  },
   "ms-mississippi-sickle-cell-foundation": {
    "site": {
     "street": "350 West Woodrow Wilson Avenue",
@@ -58954,6 +59053,49 @@
     "lat": 35.303291,
     "lon": -80.756706,
     "match": "Exact"
+   }
+  },
+  "nc-body-and-soul": {
+   "site": {
+    "street": "545 N Trade St, Suite 1H",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27101",
+    "how": "street address printed on the page",
+    "url": "https://bodyandsoulncstore.com",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "545 N Trade St, Suite 1H, Winston-Salem, NC, 27101",
+     "type": "Non_Exact",
+     "matched": "545 TRADE ST, WINSTON SALEM, NC, 27101",
+     "lat": 36.100524,
+     "lon": -80.246031,
+     "tiger_line_id": "84609208",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "067",
+     "tract": "000100",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "545 N Trade St, Suite 1H",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27101",
+    "from": "own website",
+    "line": "545 N Trade St, Suite 1H, Winston-Salem, NC 27101"
+   },
+   "point": {
+    "lat": 36.100524,
+    "lon": -80.246031,
+    "match": "Non_Exact"
    }
   },
   "nc-charlotte-hawkins-brown-museum": {
@@ -63377,6 +63519,15 @@
    }
   },
   "ne-union-for-contemporary-art": {
+   "site": {
+    "street": "2423 North 24th Street",
+    "city": "Omaha",
+    "state": "NE",
+    "zip": "68110",
+    "how": "street address printed on the page",
+    "url": "https://www.u-ca.org/",
+    "read": "2026-12-13"
+   },
    "irs_bmf": {
     "EIN": "452274312",
     "NAME": "UNION FOR CONTEMPORARY ART INC",
@@ -63408,6 +63559,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ne.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2423 North 24th Street, Omaha, NE, 68110",
+     "type": "Exact",
+     "matched": "2423 N 24TH ST, OMAHA, NE, 68110",
+     "lat": 41.281043,
+     "lon": -95.946949,
+     "tiger_line_id": "116987325",
+     "side": "R",
+     "state_fips": "31",
+     "county_fips": "055",
+     "tract": "001200",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    },
     "bmf": {
      "status": "Match",
      "input": "2423 N 24TH ST, Omaha, NE, 68110",
@@ -63427,12 +63595,12 @@
     }
    },
    "address": {
-    "street": "2423 N 24TH ST",
+    "street": "2423 North 24th Street",
     "city": "Omaha",
     "state": "NE",
     "zip": "68110",
-    "from": "IRS record",
-    "line": "2423 N 24TH ST, Omaha, NE 68110"
+    "from": "own website",
+    "line": "2423 North 24th Street, Omaha, NE 68110"
    },
    "point": {
     "lat": 41.281043,
@@ -70513,6 +70681,48 @@
    "point": {
     "lat": 40.709609,
     "lon": -73.627709,
+    "match": "Non_Exact"
+   }
+  },
+  "ny-r10-niagara-falls-underground-railroad-heritage-center": {
+   "site": {
+    "street": "825 Depot Avenue West",
+    "city": "Niagara Falls",
+    "state": "NY",
+    "zip": "14305",
+    "url": "https://www.iloveny.com/listing/niagara-falls-underground-railroad-heritage-center/126265/",
+    "read": "2026-11-03"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "825 Depot Avenue West, Niagara Falls, NY, 14305",
+     "type": "Non_Exact",
+     "matched": "825 DEPOT AVE, NIAGARA FALLS, NY, 14305",
+     "lat": 43.110402,
+     "lon": -79.053967,
+     "tiger_line_id": "48683509",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "063",
+     "tract": "020200",
+     "block": "1023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "825 Depot Avenue West",
+    "city": "Niagara Falls",
+    "state": "NY",
+    "zip": "14305",
+    "from": "listing source",
+    "line": "825 Depot Avenue West, Niagara Falls, NY 14305"
+   },
+   "point": {
+    "lat": 43.110402,
+    "lon": -79.053967,
     "match": "Non_Exact"
    }
   },
@@ -79978,49 +80188,6 @@
     "match": "Non_Exact"
    }
   },
-  "oh-greene-county-health": {
-   "site": {
-    "street": "360 Wilson Drive",
-    "city": "Xenia",
-    "state": "OH",
-    "zip": "45385",
-    "how": "street address printed on the page",
-    "url": "https://www.gcph.info",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "360 Wilson Drive, Xenia, OH, 45385",
-     "type": "Exact",
-     "matched": "360 WILSON DR, XENIA, OH, 45385",
-     "lat": 39.699433,
-     "lon": -83.926144,
-     "tiger_line_id": "637167612",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "057",
-     "tract": "240500",
-     "block": "3010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "360 Wilson Drive",
-    "city": "Xenia",
-    "state": "OH",
-    "zip": "45385",
-    "from": "own website",
-    "line": "360 Wilson Drive, Xenia, OH 45385"
-   },
-   "point": {
-    "lat": 39.699433,
-    "lon": -83.926144,
-    "match": "Exact"
-   }
-  },
   "oh-hamilton-booker-t-washington-center": {
    "site": {
     "street": "1140 S Front Street",
@@ -83763,6 +83930,690 @@
    "point": {
     "lat": 35.754239,
     "lon": -95.383722,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-attucks-community-center": {
+   "site": {
+    "street": "1001 South 12th Street",
+    "city": "Ponca City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/14",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 South 12th Street, Ponca City, OK, ",
+     "type": "Exact",
+     "matched": "1001 S 12TH ST, PONCA CITY, OK, 74601",
+     "lat": 36.692448,
+     "lon": -97.06979,
+     "tiger_line_id": "115893547",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "071",
+     "tract": "000400",
+     "block": "1042",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1001 South 12th Street",
+    "city": "Ponca City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "1001 South 12th Street, Ponca City, OK"
+   },
+   "point": {
+    "lat": 36.692448,
+    "lon": -97.06979,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-attucks-school-now-attucks-alternative-academy": {
+   "site": {
+    "street": "346 South Fourth",
+    "city": "Vinita",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1229",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "346 South Fourth, Vinita, OK, ",
+     "type": "Non_Exact",
+     "matched": "346 S 4TH ST, VINITA, OK, 74301",
+     "lat": 36.631829,
+     "lon": -95.151001,
+     "tiger_line_id": "20645276",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "035",
+     "tract": "373400",
+     "block": "1070",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "346 South Fourth",
+    "city": "Vinita",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "346 South Fourth, Vinita, OK"
+   },
+   "point": {
+    "lat": 36.631829,
+    "lon": -95.151001,
+    "match": "Non_Exact"
+   }
+  },
+  "ok-r10-booker-t-washington-school-now-booker-t-washington-community": {
+   "site": {
+    "street": "801 Pastor Alfred Baldwin Jr. Way",
+    "city": "Enid",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1395",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "801 Pastor Alfred Baldwin Jr. Way, Enid, OK, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ok-r10-brockway-community-center": {
+   "site": {
+    "street": "1440 North Everest Avenue",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1351",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1440 North Everest Avenue, Oklahoma City, OK, ",
+     "type": "Exact",
+     "matched": "1440 N EVEREST AVE, OKLAHOMA CITY, OK, 73117",
+     "lat": 35.483556,
+     "lon": -97.491324,
+     "tiger_line_id": "606087116",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "109",
+     "tract": "101400",
+     "block": "1053",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1440 North Everest Avenue",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "1440 North Everest Avenue, Oklahoma City, OK"
+   },
+   "point": {
+    "lat": 35.483556,
+    "lon": -97.491324,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-daniel-webster-high-school-historic-district": {
+   "site": {
+    "street": "1919 West 40th Street",
+    "city": "Tulsa",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1448",
+    "read": "2026-10-08"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1919 West 40th Street, Tulsa, OK, ",
+     "type": "Exact",
+     "matched": "1919 W 40TH ST, TULSA, OK, 74107",
+     "lat": 36.105466,
+     "lon": -96.014293,
+     "tiger_line_id": "166440556",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "143",
+     "tract": "004800",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1919 West 40th Street",
+    "city": "Tulsa",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "1919 West 40th Street, Tulsa, OK"
+   },
+   "point": {
+    "lat": 36.105466,
+    "lon": -96.014293,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-douglass-school": {
+   "site": {
+    "street": "102 E. Gore Blvd",
+    "city": "Lawton",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/37",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "102 E. Gore Blvd, Lawton, OK, ",
+     "type": "Non_Exact",
+     "matched": "102 W GORE BLVD, LAWTON, OK, 73501",
+     "lat": 34.6086,
+     "lon": -98.388937,
+     "tiger_line_id": "14995718",
+     "side": "L",
+     "state_fips": "40",
+     "county_fips": "031",
+     "tract": "002500",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "102 E. Gore Blvd",
+    "city": "Lawton",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "102 E. Gore Blvd, Lawton, OK"
+   },
+   "point": {
+    "lat": 34.6086,
+    "lon": -98.388937,
+    "match": "Non_Exact"
+   }
+  },
+  "ok-r10-dr-william-l-and-susie-price-haywood-estate": {
+   "site": {
+    "street": "7100 North Sooner Road",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1366",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7100 North Sooner Road, Oklahoma City, OK, ",
+     "type": "Exact",
+     "matched": "7100 N SOONER RD, OKLAHOMA CITY, OK, 73141",
+     "lat": 35.543562,
+     "lon": -97.424089,
+     "tiger_line_id": "100411443",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "109",
+     "tract": "108005",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "7100 North Sooner Road",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "7100 North Sooner Road, Oklahoma City, OK"
+   },
+   "point": {
+    "lat": 35.543562,
+    "lon": -97.424089,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-excelsior-library": {
+   "site": {
+    "street": "323 South Second Street",
+    "city": "Guthrie",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1321",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "323 South Second Street, Guthrie, OK, ",
+     "type": "Exact",
+     "matched": "323 S 2ND ST, GUTHRIE, OK, 73044",
+     "lat": 35.875664,
+     "lon": -97.427642,
+     "tiger_line_id": "121959452",
+     "side": "L",
+     "state_fips": "40",
+     "county_fips": "083",
+     "tract": "601000",
+     "block": "3031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "323 South Second Street",
+    "city": "Guthrie",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "323 South Second Street, Guthrie, OK"
+   },
+   "point": {
+    "lat": 35.875664,
+    "lon": -97.427642,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-jewel-theater": {
+   "site": {
+    "street": "904 Northeast 4th Street",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/74",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "904 Northeast 4th Street, Oklahoma City, OK, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ok-r10-kimbrough-temple-c-m-e-church": {
+   "site": {
+    "street": "1029 South 12th Street",
+    "city": "Ponca City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1443",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1029 South 12th Street, Ponca City, OK, ",
+     "type": "Exact",
+     "matched": "1029 S 12TH ST, PONCA CITY, OK, 74601",
+     "lat": 36.692165,
+     "lon": -97.069797,
+     "tiger_line_id": "115893547",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "071",
+     "tract": "000400",
+     "block": "1042",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1029 South 12th Street",
+    "city": "Ponca City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "1029 South 12th Street, Ponca City, OK"
+   },
+   "point": {
+    "lat": 36.692165,
+    "lon": -97.069797,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-langston-jail": {
+   "site": {
+    "street": "205 Drexel Street",
+    "city": "Langston",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1370",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "205 Drexel Street, Langston, OK, ",
+     "type": "Non_Exact",
+     "matched": "205 W DREXAL ST, LANGSTON, OK, 73050",
+     "lat": 35.943026,
+     "lon": -97.253294,
+     "tiger_line_id": "121957240",
+     "side": "L",
+     "state_fips": "40",
+     "county_fips": "083",
+     "tract": "600600",
+     "block": "1088",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "205 Drexel Street",
+    "city": "Langston",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "205 Drexel Street, Langston, OK"
+   },
+   "point": {
+    "lat": 35.943026,
+    "lon": -97.253294,
+    "match": "Non_Exact"
+   }
+  },
+  "ok-r10-mount-zion-baptist-church": {
+   "site": {
+    "street": "419 North Elgin East Avenue",
+    "city": "Tulsa",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1188",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "419 North Elgin East Avenue, Tulsa, OK, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ok-r10-new-hope-baptist-church": {
+   "site": {
+    "street": "1202 South Shepherd Street",
+    "city": "Chickasha",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/896",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "731349870",
+    "NAME": "NEW HOPE BAPTIST CHURCH",
+    "CITY": "CHICKASHA",
+    "STATE": "OK",
+    "ZIP": "73023-2112",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "200511",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X21",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ok.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1202 South Shepherd Street, Chickasha, OK, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ok-r10-old-douglass-high-school": {
+   "site": {
+    "street": "600 N High Avenue",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/107",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "600 N High Avenue, Oklahoma City, OK, ",
+     "type": "Exact",
+     "matched": "600 N HIGH AVE, OKLAHOMA CITY, OK, 73117",
+     "lat": 35.472762,
+     "lon": -97.494526,
+     "tiger_line_id": "100403428",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "109",
+     "tract": "109700",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "600 N High Avenue",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "600 N High Avenue, Oklahoma City, OK"
+   },
+   "point": {
+    "lat": 35.472762,
+    "lon": -97.494526,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-st-philip-s-episcopal-church-now-lane-chapel-cme-church": {
+   "site": {
+    "street": "502 North 9th Street",
+    "city": "Muskogee",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1207",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "502 North 9th Street, Muskogee, OK, ",
+     "type": "Exact",
+     "matched": "502 N 9TH ST, MUSKOGEE, OK, 74401",
+     "lat": 35.755625,
+     "lon": -95.377175,
+     "tiger_line_id": "91926787",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "101",
+     "tract": "000300",
+     "block": "3018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "502 North 9th Street",
+    "city": "Muskogee",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "502 North 9th Street, Muskogee, OK"
+   },
+   "point": {
+    "lat": 35.755625,
+    "lon": -95.377175,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-threatt-filling-station": {
+   "irs_bmf": {
+    "EIN": "834091024",
+    "NAME": "THREATT FILLING STATION",
+    "STREET": "PO BOX 325",
+    "CITY": "LUTHER",
+    "STATE": "OK",
+    "ZIP": "73054-0325",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202501",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "266914",
+    "INCOME_AMT": "170189",
+    "REVENUE_AMT": "169751",
+    "NTEE_CD": "S20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ok.csv"
+   }
+  },
+  "ok-r10-trinity-united-presbyterian-church": {
+   "site": {
+    "street": "2301 Northeast 23rd Street",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1392",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2301 Northeast 23rd Street, Oklahoma City, OK, ",
+     "type": "Exact",
+     "matched": "2301 NE 23RD ST, OKLAHOMA CITY, OK, 73111",
+     "lat": 35.49319,
+     "lon": -97.470624,
+     "tiger_line_id": "100412007",
+     "side": "L",
+     "state_fips": "40",
+     "county_fips": "109",
+     "tract": "106100",
+     "block": "1011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2301 Northeast 23rd Street",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "2301 Northeast 23rd Street, Oklahoma City, OK"
+   },
+   "point": {
+    "lat": 35.49319,
+    "lon": -97.470624,
+    "match": "Exact"
+   }
+  },
+  "ok-r10-vernon-a-m-e-church": {
+   "site": {
+    "street": "311 North Greenwood Avenue",
+    "city": "Tulsa",
+    "state": "OK",
+    "zip": "",
+    "url": "https://okshpo-share.org/NR_Record/1403",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "311 North Greenwood Avenue, Tulsa, OK, ",
+     "type": "Exact",
+     "matched": "311 N GREENWOOD AVE, TULSA, OK, 74120",
+     "lat": 36.161356,
+     "lon": -95.986501,
+     "tiger_line_id": "641653128",
+     "side": "R",
+     "state_fips": "40",
+     "county_fips": "143",
+     "tract": "001000",
+     "block": "1031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "311 North Greenwood Avenue",
+    "city": "Tulsa",
+    "state": "OK",
+    "zip": "",
+    "from": "listing source",
+    "line": "311 North Greenwood Avenue, Tulsa, OK"
+   },
+   "point": {
+    "lat": 36.161356,
+    "lon": -95.986501,
     "match": "Exact"
    }
   },
@@ -109932,15 +110783,6 @@
    }
   },
   "wi-urban-league-greater-madison": {
-   "site": {
-    "street": "2352 S Park St",
-    "city": "Madison",
-    "state": "WI",
-    "zip": "53713",
-    "how": "street address printed on the page",
-    "url": "https://www.ulgm.org/",
-    "read": "2026-12-13"
-   },
    "irs_bmf": {
     "EIN": "391098146",
     "NAME": "URBAN LEAGUE OF GREATER MADISON INC",
@@ -109972,23 +110814,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "2352 S Park St, Madison, WI, 53713",
-     "type": "Exact",
-     "matched": "2352 S PARK ST, MADISON, WI, 53713",
-     "lat": 43.040323,
-     "lon": -89.394092,
-     "tiger_line_id": "647209191",
-     "side": "R",
-     "state_fips": "55",
-     "county_fips": "025",
-     "tract": "001401",
-     "block": "3012",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    },
     "bmf": {
      "status": "Match",
      "input": "2222 S PARK ST STE 200, Madison, WI, 53713",
@@ -110008,16 +110833,16 @@
     }
    },
    "address": {
-    "street": "2352 S Park St",
+    "street": "2222 S PARK ST STE 200",
     "city": "Madison",
     "state": "WI",
     "zip": "53713",
-    "from": "own website",
-    "line": "2352 S Park St, Madison, WI 53713"
+    "from": "IRS record",
+    "line": "2222 S PARK ST STE 200, Madison, WI 53713"
    },
    "point": {
-    "lat": 43.040323,
-    "lon": -89.394092,
+    "lat": 43.041542,
+    "lon": -89.394108,
     "match": "Exact"
    }
   },
