@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-13",
- "listings_with_a_city_point": 3519,
- "placed_at_an_address": 1465,
+ "listings_with_a_city_point": 3809,
+ "placed_at_an_address": 1563,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -11308,44 +11308,60 @@
   },
   "columbus-linden-community-center": {
    "site": {
-    "street": "1350 Briarwood Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43211",
-    "how": "street address printed on the page",
+    "zip": "43203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Place",
+     "name": "Beatty Community Center",
+     "description": "",
+     "url": "https://columbusrecparks.com/venue/beatty-community-center/",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "247 N. Ohio Ave.",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH",
+      "postalCode": "43203",
+      "addressCountry": "United States"
+     },
+     "telephone": "(614) 645-3218",
+     "sameAs": "https://columbusrecparks.com/community-center/beatty/"
+    },
     "url": "https://columbusrecparks.com/community-center/linden/",
     "read": "2026-12-13"
    },
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "1350 Briarwood Ave., Columbus, OH, 43211",
+     "input": "247 N. Ohio Ave., Columbus, OH, 43203",
      "type": "Exact",
-     "matched": "1350 BRIARWOOD AVE, COLUMBUS, OH, 43211",
-     "lat": 40.016745,
-     "lon": -82.972978,
-     "tiger_line_id": "218655139",
+     "matched": "247 N OHIO AVE, COLUMBUS, OH, 43203",
+     "lat": 39.971426,
+     "lon": -82.969563,
+     "tiger_line_id": "135709053",
      "side": "L",
      "state_fips": "39",
      "county_fips": "049",
-     "tract": "000910",
-     "block": "2020",
+     "tract": "003600",
+     "block": "1005",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
    },
    "address": {
-    "street": "1350 Briarwood Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43211",
+    "zip": "43203",
     "from": "own website",
-    "line": "1350 Briarwood Ave., Columbus, OH 43211"
+    "line": "247 N. Ohio Ave., Columbus, OH 43203"
    },
    "point": {
-    "lat": 40.016745,
-    "lon": -82.972978,
+    "lat": 39.971426,
+    "lon": -82.969563,
     "match": "Exact"
    }
   },
@@ -11458,44 +11474,60 @@
   },
   "columbus-livingston-avenue-area-driving-park-community-center": {
    "site": {
-    "street": "1100 Rhoads Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43206",
-    "how": "street address printed on the page",
+    "zip": "43203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Place",
+     "name": "Beatty Community Center",
+     "description": "",
+     "url": "https://columbusrecparks.com/venue/beatty-community-center/",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "247 N. Ohio Ave.",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH",
+      "postalCode": "43203",
+      "addressCountry": "United States"
+     },
+     "telephone": "(614) 645-3218",
+     "sameAs": "https://columbusrecparks.com/community-center/beatty/"
+    },
     "url": "https://columbusrecparks.com/community-center/driving-park/",
     "read": "2026-12-13"
    },
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "1100 Rhoads Ave., Columbus, OH, 43206",
+     "input": "247 N. Ohio Ave., Columbus, OH, 43203",
      "type": "Exact",
-     "matched": "1100 RHOADS AVE, COLUMBUS, OH, 43206",
-     "lat": 39.944342,
-     "lon": -82.949665,
-     "tiger_line_id": "135582192",
+     "matched": "247 N OHIO AVE, COLUMBUS, OH, 43203",
+     "lat": 39.971426,
+     "lon": -82.969563,
+     "tiger_line_id": "135709053",
      "side": "L",
      "state_fips": "39",
      "county_fips": "049",
-     "tract": "005500",
-     "block": "1000",
+     "tract": "003600",
+     "block": "1005",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
    },
    "address": {
-    "street": "1100 Rhoads Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43206",
+    "zip": "43203",
     "from": "own website",
-    "line": "1100 Rhoads Ave., Columbus, OH 43206"
+    "line": "247 N. Ohio Ave., Columbus, OH 43203"
    },
    "point": {
-    "lat": 39.944342,
-    "lon": -82.949665,
+    "lat": 39.971426,
+    "lon": -82.969563,
     "match": "Exact"
    }
   },
@@ -11544,44 +11576,60 @@
   },
   "columbus-milo-grogan-community-center": {
    "site": {
-    "street": "862 E. 2nd Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43201",
-    "how": "street address printed on the page",
+    "zip": "43203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Place",
+     "name": "Beatty Community Center",
+     "description": "",
+     "url": "https://columbusrecparks.com/venue/beatty-community-center/",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "247 N. Ohio Ave.",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH",
+      "postalCode": "43203",
+      "addressCountry": "United States"
+     },
+     "telephone": "(614) 645-3218",
+     "sameAs": "https://columbusrecparks.com/community-center/beatty/"
+    },
     "url": "https://columbusrecparks.com/community-center/milo-grogan",
     "read": "2026-12-13"
    },
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "862 E. 2nd Ave., Columbus, OH, 43201",
+     "input": "247 N. Ohio Ave., Columbus, OH, 43203",
      "type": "Exact",
-     "matched": "862 E 2ND AVE, COLUMBUS, OH, 43201",
-     "lat": 39.981531,
-     "lon": -82.982098,
-     "tiger_line_id": "218681227",
+     "matched": "247 N OHIO AVE, COLUMBUS, OH, 43203",
+     "lat": 39.971426,
+     "lon": -82.969563,
+     "tiger_line_id": "135709053",
      "side": "L",
      "state_fips": "39",
      "county_fips": "049",
-     "tract": "002300",
-     "block": "2028",
+     "tract": "003600",
+     "block": "1005",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
    },
    "address": {
-    "street": "862 E. 2nd Ave.",
+    "street": "247 N. Ohio Ave.",
     "city": "Columbus",
     "state": "OH",
-    "zip": "43201",
+    "zip": "43203",
     "from": "own website",
-    "line": "862 E. 2nd Ave., Columbus, OH 43201"
+    "line": "247 N. Ohio Ave., Columbus, OH 43203"
    },
    "point": {
-    "lat": 39.981531,
-    "lon": -82.982098,
+    "lat": 39.971426,
+    "lon": -82.969563,
     "match": "Exact"
    }
   },
@@ -13095,49 +13143,6 @@
    "point": {
     "lat": 39.772358,
     "lon": -84.214333,
-    "match": "Exact"
-   }
-  },
-  "dayton-nli": {
-   "site": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "how": "street address printed on the page",
-    "url": "https://www.daytonohio.gov/228/Neighborhood-Leadership-Institute",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "101 W 3rd Street, Dayton, OH, 45402",
-     "type": "Exact",
-     "matched": "101 W 3RD ST, DAYTON, OH, 45402",
-     "lat": 39.759285,
-     "lon": -84.193692,
-     "tiger_line_id": "143571354",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "113",
-     "tract": "001501",
-     "block": "3026",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "from": "own website",
-    "line": "101 W 3rd Street, Dayton, OH 45402"
-   },
-   "point": {
-    "lat": 39.759285,
-    "lon": -84.193692,
     "match": "Exact"
    }
   },
@@ -16268,6 +16273,42 @@
    }
   },
   "fl-famu": {
+   "site": {
+    "street": "1601 S. Martin Luther King Jr Blvd",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "32307",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "CollegeOrUniversity",
+     "@id": "https://www.famu.edu/#org",
+     "name": "Florida Agricultural and Mechanical University",
+     "alternateName": "FAMU",
+     "url": "https://www.famu.edu/",
+     "logo": "LOGO_URL_PLACEHOLDER",
+     "image": "LOGO_URL_PLACEHOLDER",
+     "description": "Florida A&M University (FAMU) is a public historically Black university in Tallahassee, Florida, part of the State University System of Florida, offering undergraduate, graduate, and professional programs across 14 colleges and schools.",
+     "foundingDate": "1887",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1601 S. Martin Luther King Jr Blvd",
+      "addressLocality": "Tallahassee",
+      "addressRegion": "FL",
+      "postalCode": "32307",
+      "addressCountry": "US"
+     },
+     "telephone": "+1-850-599-3000",
+     "sameAs": [
+      "https://www.facebook.com/FAMU1887",
+      "https://www.instagram.com/famu_1887",
+      "https://x.com/FAMU_1887",
+      "https://www.youtube.com/user/FAMUTube1887"
+     ]
+    },
+    "url": "https://www.famu.edu/",
+    "read": "2026-12-13"
+   },
    "irs_bmf": {
     "EIN": "237031514",
     "NAME": "PSI CHI THE NATIONAL HONOR SOCIETY IN PSYCHOLOGY",
@@ -16297,6 +16338,15 @@
     "SORT_NAME": "FLORIDA A AND M UNIVERSITY",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1601 S. Martin Luther King Jr Blvd, Tallahassee, FL, 32307",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
    }
   },
   "fl-famu-fcu": {
@@ -28146,6 +28196,571 @@
     }
    }
   },
+  "ga-r7-alonzo-herndon-historical-marker": {
+   "site": {
+    "street": "100 Auburn Ave NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/alonzo-herndon-1858-1927/",
+    "read": "2026-11-08"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 Auburn Ave NE, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "100 AUBURN AVE NE, ATLANTA, GA, 30303",
+     "lat": 33.755628,
+     "lon": -84.384198,
+     "tiger_line_id": "17344655",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "002802",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "100 Auburn Ave NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "100 Auburn Ave NE, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.755628,
+    "lon": -84.384198,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-americus-colored-hospital-historical-marker": {
+   "site": {
+    "street": "133 J.R. Campbell Sr. Street",
+    "city": "Americus",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/americus-colored-hospital/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "133 J.R. Campbell Sr. Street, Americus, GA, ",
+     "type": "Exact",
+     "matched": "133 J R CAMPBELL SR ST, AMERICUS, GA, 31709",
+     "lat": 32.077077,
+     "lon": -84.233898,
+     "tiger_line_id": "30739543",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "261",
+     "tract": "950300",
+     "block": "4042",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "133 J.R. Campbell Sr. Street",
+    "city": "Americus",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "133 J.R. Campbell Sr. Street, Americus, GA"
+   },
+   "point": {
+    "lat": 32.077077,
+    "lon": -84.233898,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-booker-t-washington-high-school-historical-marker": {
+   "site": {
+    "street": "45 Whitehouse Drive SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/booker-t-washington-high-school/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "45 Whitehouse Drive SW, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "45 WHITEHOUSE DR SW, ATLANTA, GA, 30314",
+     "lat": 33.754226,
+     "lon": -84.419939,
+     "tiger_line_id": "17342475",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "003900",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "45 Whitehouse Drive SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "45 Whitehouse Drive SW, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.754226,
+    "lon": -84.419939,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-camilla-massacre-historical-marker": {
+   "site": {
+    "street": "11 West Broad Street",
+    "city": "Camilla",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/camilla-massacre/",
+    "read": "2026-11-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "11 West Broad Street, Camilla, GA, ",
+     "type": "Exact",
+     "matched": "11 W BROAD ST, CAMILLA, GA, 31730",
+     "lat": 31.231156,
+     "lon": -84.212046,
+     "tiger_line_id": "84150951",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "205",
+     "tract": "090300",
+     "block": "3021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "11 West Broad Street",
+    "city": "Camilla",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "11 West Broad Street, Camilla, GA"
+   },
+   "point": {
+    "lat": 31.231156,
+    "lon": -84.212046,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-charity-hospital-and-training-school-for-nurses-historical-m": {
+   "site": {
+    "street": "644 West 36th Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/charity-hospital-and-training-school-for-nurses/",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "644 West 36th Street, Savannah, GA, ",
+     "type": "Exact",
+     "matched": "644 W 36TH ST, SAVANNAH, GA, 31415",
+     "lat": 32.059958,
+     "lon": -81.107109,
+     "tiger_line_id": "6171260",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "051",
+     "tract": "001200",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "644 West 36th Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "644 West 36th Street, Savannah, GA"
+   },
+   "point": {
+    "lat": 32.059958,
+    "lon": -81.107109,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-freedom-alley-and-city-hall-historical-marker": {
+   "site": {
+    "street": "230/240 Pine Avenue",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/freedom-alley-and-city-hall/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "230/240 Pine Avenue, Albany, GA, ",
+     "type": "Non_Exact",
+     "matched": "240 PINE AVE, ALBANY, GA, 31701",
+     "lat": 31.578352,
+     "lon": -84.15299,
+     "tiger_line_id": "84314859",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "095",
+     "tract": "011400",
+     "block": "2043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "230/240 Pine Avenue",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "230/240 Pine Avenue, Albany, GA"
+   },
+   "point": {
+    "lat": 31.578352,
+    "lon": -84.15299,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r7-h-j-russell-company-historical-marker": {
+   "site": {
+    "street": "504 Fair Street SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/h-j-russell-company/",
+    "read": "2026-09-26"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "504 Fair Street SW, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "504 FAIR ST SW, ATLANTA, GA, 30313",
+     "lat": 33.748738,
+     "lon": -84.403766,
+     "tiger_line_id": "618356421",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "004300",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "504 Fair Street SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "504 Fair Street SW, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.748738,
+    "lon": -84.403766,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-mildred-l-terry-branch-library-historical-marker": {
+   "site": {
+    "street": "640 Veterans Parkway",
+    "city": "Columbus",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/mildred-l-terry-branch-library/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "640 Veterans Parkway, Columbus, GA, ",
+     "type": "Exact",
+     "matched": "640 VETERANS PKWY, COLUMBUS, GA, 31901",
+     "lat": 32.457932,
+     "lon": -84.987468,
+     "tiger_line_id": "98941609",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "215",
+     "tract": "002500",
+     "block": "1039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "640 Veterans Parkway",
+    "city": "Columbus",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "640 Veterans Parkway, Columbus, GA"
+   },
+   "point": {
+    "lat": 32.457932,
+    "lon": -84.987468,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-primus-king-and-the-civil-rights-movement-historical-marker": {
+   "site": {
+    "street": "100 10th Street",
+    "city": "Columbus",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/primus-king-and-the-civil-rights-movement/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 10th Street, Columbus, GA, ",
+     "type": "Exact",
+     "matched": "100 10TH ST, COLUMBUS, GA, 31901",
+     "lat": 32.464703,
+     "lon": -84.991681,
+     "tiger_line_id": "98937891",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "215",
+     "tract": "011100",
+     "block": "1029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "100 10th Street",
+    "city": "Columbus",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "100 10th Street, Columbus, GA"
+   },
+   "point": {
+    "lat": 32.464703,
+    "lon": -84.991681,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-southern-christian-leadership-conference-historical-marker": {
+   "site": {
+    "street": "320 Auburn Avenue NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/southern-christian-leadership-conference/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "320 Auburn Avenue NE, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "320 AUBURN AVE NE, ATLANTA, GA, 30303",
+     "lat": 33.755571,
+     "lon": -84.377212,
+     "tiger_line_id": "17357188",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "002802",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "320 Auburn Avenue NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "320 Auburn Avenue NE, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.755571,
+    "lon": -84.377212,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-st-benedict-the-moor-catholic-church-historical-marker": {
+   "site": {
+    "street": "556 East Gordon Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/st-benedict-the-moor-catholic-church/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "556 East Gordon Street, Savannah, GA, ",
+     "type": "Exact",
+     "matched": "556 E GORDON ST, SAVANNAH, GA, 31401",
+     "lat": 32.069436,
+     "lon": -81.088506,
+     "tiger_line_id": "6175911",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "051",
+     "tract": "001100",
+     "block": "1013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "556 East Gordon Street",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "556 East Gordon Street, Savannah, GA"
+   },
+   "point": {
+    "lat": 32.069436,
+    "lon": -81.088506,
+    "match": "Exact"
+   }
+  },
+  "ga-r7-the-albany-movement-historical-marker": {
+   "site": {
+    "street": "325 Whitney Ave",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/the-albany-movement/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "325 Whitney Ave, Albany, GA, ",
+     "type": "Non_Exact",
+     "matched": "325 W WHITNEY AVE, ALBANY, GA, 31701",
+     "lat": 31.572339,
+     "lon": -84.154262,
+     "tiger_line_id": "84324000",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "095",
+     "tract": "001403",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "325 Whitney Ave",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "325 Whitney Ave, Albany, GA"
+   },
+   "point": {
+    "lat": 31.572339,
+    "lon": -84.154262,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r7-tunis-g-campbell-historical-marker": {
+   "site": {
+    "street": "501 Martin Luther King Jr. Blvd.",
+    "city": "Darien",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/tunis-g-campbell-1812-1891/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "501 Martin Luther King Jr. Blvd., Darien, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ga-r7-vienna-high-and-industrial-school-historical-marker": {
+   "site": {
+    "street": "216 Ninth St",
+    "city": "Vienna",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/vienna-high-and-industrial-school-a-georgia-equalization-school/",
+    "read": "2026-11-06"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "216 Ninth St, Vienna, GA, ",
+     "type": "Exact",
+     "matched": "216 9TH ST, VIENNA, GA, 31092",
+     "lat": 32.092176,
+     "lon": -83.784682,
+     "tiger_line_id": "656399098",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "093",
+     "tract": "970300",
+     "block": "2046",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "216 Ninth St",
+    "city": "Vienna",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "216 Ninth St, Vienna, GA"
+   },
+   "point": {
+    "lat": 32.092176,
+    "lon": -83.784682,
+    "match": "Exact"
+   }
+  },
   "ga-savannah-association-of-realtists": {
    "irs_bmf": {
     "EIN": "421724360",
@@ -28675,49 +29290,6 @@
    "point": {
     "lat": 41.503344,
     "lon": -81.622885,
-    "match": "Exact"
-   }
-  },
-  "garfield-heights-parks-recreation": {
-   "site": {
-    "street": "5407 Turney Road",
-    "city": "Garfield Heights",
-    "state": "OH",
-    "zip": "44125",
-    "how": "street address printed on the page",
-    "url": "https://www.garfieldhts.org/178/Parks-Recreation",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5407 Turney Road, Garfield Heights, OH, 44125",
-     "type": "Exact",
-     "matched": "5407 TURNEY RD, GARFIELD HEIGHTS, OH, 44125",
-     "lat": 41.414999,
-     "lon": -81.604501,
-     "tiger_line_id": "61127983",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "154603",
-     "block": "4004",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "5407 Turney Road",
-    "city": "Garfield Heights",
-    "state": "OH",
-    "zip": "44125",
-    "from": "own website",
-    "line": "5407 Turney Road, Garfield Heights, OH 44125"
-   },
-   "point": {
-    "lat": 41.414999,
-    "lon": -81.604501,
     "match": "Exact"
    }
   },
@@ -29664,6 +30236,175 @@
     "match": "Non_Exact"
    }
   },
+  "ia-r7-a-monumental-journey-sculpture": {
+   "site": {
+    "street": "400 Locust Street, Suite 265",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.catchdesmoines.com/#organization",
+     "name": "Catch Des Moines",
+     "url": "https://www.catchdesmoines.com/",
+     "telephone": "800-451-2625",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 Locust Street, Suite 265",
+      "addressLocality": "Des Moines",
+      "addressRegion": "Iowa",
+      "postalCode": "50309"
+     }
+    },
+    "url": "https://www.catchdesmoines.com/blog/stories/post/history-of-progress-in-greater-des-moines/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 Locust Street, Suite 265, Des Moines, IA, 50309",
+     "type": "Exact",
+     "matched": "400 LOCUST ST, DES MOINES, IA, 50309",
+     "lat": 41.587213,
+     "lon": -93.622911,
+     "tiger_line_id": "656998052",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005101",
+     "block": "4018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "400 Locust Street, Suite 265",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "from": "own website",
+    "line": "400 Locust Street, Suite 265, Des Moines, IA 50309"
+   },
+   "point": {
+    "lat": 41.587213,
+    "lon": -93.622911,
+    "match": "Exact"
+   }
+  },
+  "ia-r7-historic-jordan-house": {
+   "site": {
+    "street": "2001 Fuller Road",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50265",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Museum",
+     "@id": "https://www.catchdesmoines.com/listing/historic-jordan-house/220/#localbusiness",
+     "name": "Historic Jordan House",
+     "description": "This 1850s Victorian house was an official site on the National Underground Railroad Network to Freedom. Its 16 rooms tell the history of Senator James C. Jordan and the growth of the Historic Valley Junction into West Des Moines.",
+     "telephone": "(515) 225-1286",
+     "url": "https://www.catchdesmoines.com/listing/historic-jordan-house/220/",
+     "email": "info@wdmhs.org",
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://assets.simpleviewinc.com/sv-desmoines/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/desmoines/West-Des-Moines-Historical-Society-Logo_RESIZED_BF65B9CC-D8F2-488F-36C09DCC97328B0F-bf65b872ff0ce11_bf65c59b-c128-bd72-af62a8e96d9b5b70.jpg"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2001 Fuller Road",
+      "addressLocality": "West Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50265",
+      "addressCountry": "UNITED STATES"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 41.559998,
+      "longitude": -93.733998
+     }
+    },
+    "url": "https://www.catchdesmoines.com/listing/historic-jordan-house/220/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2001 Fuller Road, West Des Moines, IA, 50265",
+     "type": "Exact",
+     "matched": "2001 FULLER RD, WEST DES MOINES, IA, 50265",
+     "lat": 41.559945,
+     "lon": -93.733601,
+     "tiger_line_id": "65852486",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "011028",
+     "block": "3019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2001 Fuller Road",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50265",
+    "from": "own website",
+    "line": "2001 Fuller Road, West Des Moines, IA 50265"
+   },
+   "point": {
+    "lat": 41.559945,
+    "lon": -93.733601,
+    "match": "Exact"
+   }
+  },
+  "ia-r7-nsbe-des-moines-professional-chapter": {
+   "site": {
+    "street": "700 Locust St., Ste. 100",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "how": "street address printed on the page",
+    "url": "https://www.dsmpartnership.com/stories/des-moines-chapter-of-nsbe-connects-black-engineers-in-the-region",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "700 Locust St., Ste. 100, Des Moines, IA, 50309",
+     "type": "Exact",
+     "matched": "700 LOCUST ST, DES MOINES, IA, 50309",
+     "lat": 41.586503,
+     "lon": -93.626238,
+     "tiger_line_id": "65782940",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005101",
+     "block": "4031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "700 Locust St., Ste. 100",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "from": "own website",
+    "line": "700 Locust St., Ste. 100, Des Moines, IA 50309"
+   },
+   "point": {
+    "lat": 41.586503,
+    "lon": -93.626238,
+    "match": "Exact"
+   }
+  },
   "id-brown-like-me": {
    "irs_bmf": {
     "EIN": "834485388",
@@ -30473,62 +31214,6 @@
    }
   },
   "il-black-united-fund-of-illinois": {
-   "site": {
-    "street": "1809 E 71st",
-    "city": "Chicago",
-    "state": "IL",
-    "zip": "60649",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "https://schema.org",
-     "@type": "LocalBusiness",
-     "image": [
-      "http:https://i.vimeocdn.com/video/2209686410-8fa99612c8348f1d9a90a00a0eb2630237a781b6a427ff070045dfe02b84e001-d_295x166?region=us"
-     ],
-     "@id": "http://d7befb54.e9e5.4bc7.a119.ce4038139900.com",
-     "url": "bufi.org",
-     "name": "Black United Fund of Illinois",
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1809 E 71st",
-      "addressLocality": "Chicago",
-      "addressRegion": "IL",
-      "postalCode": "60649",
-      "addressCountry": "United States"
-     },
-     "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "41.76591579999999",
-      "longitude": "-87.5809086"
-     },
-     "telephone": "+1 773 324 0494",
-     "openingHoursSpecification": [
-      {
-       "@type": "OpeningHoursSpecification",
-       "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-       ],
-       "opens": "09:00",
-       "closes": "17:00"
-      },
-      {
-       "@type": "OpeningHoursSpecification",
-       "dayOfWeek": [
-        "Saturday",
-        "Sunday"
-       ],
-       "opens": "00:00",
-       "closes": "00:00"
-      }
-     ]
-    },
-    "url": "https://www.bufi.org/",
-    "read": "2026-12-13"
-   },
    "irs_bmf": {
     "EIN": "363397908",
     "NAME": "BLACK UNITED FUND OF ILLINOIS INC",
@@ -30560,23 +31245,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_il.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1809 E 71st, Chicago, IL, 60649",
-     "type": "Non_Exact",
-     "matched": "1809 E 71ST ST, CHICAGO, IL, 60649",
-     "lat": 41.765971,
-     "lon": -87.580929,
-     "tiger_line_id": "641753704",
-     "side": "L",
-     "state_fips": "17",
-     "county_fips": "031",
-     "tract": "430500",
-     "block": "2002",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    },
     "bmf": {
      "status": "Match",
      "input": "1809 E 71ST ST STE 200, Chicago, IL, 60649",
@@ -30596,17 +31264,17 @@
     }
    },
    "address": {
-    "street": "1809 E 71st",
+    "street": "1809 E 71ST ST STE 200",
     "city": "Chicago",
     "state": "IL",
     "zip": "60649",
-    "from": "own website",
-    "line": "1809 E 71st, Chicago, IL 60649"
+    "from": "IRS record",
+    "line": "1809 E 71ST ST STE 200, Chicago, IL 60649"
    },
    "point": {
     "lat": 41.765971,
     "lon": -87.580929,
-    "match": "Non_Exact"
+    "match": "Exact"
    }
   },
   "il-blacks-in-green": {
@@ -35141,6 +35809,49 @@
     "match": "Exact"
    }
   },
+  "in-zeta-iota-zeta": {
+   "site": {
+    "street": "3000 N. Meridian St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "how": "street address printed on the page",
+    "url": "https://iotazeta1920.org/Home",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3000 N. Meridian St., Indianapolis, IN, 46208",
+     "type": "Exact",
+     "matched": "3000 N MERIDIAN ST, INDIANAPOLIS, IN, 46208",
+     "lat": 39.810223,
+     "lon": -86.156783,
+     "tiger_line_id": "107989094",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "351000",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3000 N. Meridian St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "from": "own website",
+    "line": "3000 N. Meridian St., Indianapolis, IN 46208"
+   },
+   "point": {
+    "lat": 39.810223,
+    "lon": -86.156783,
+    "match": "Exact"
+   }
+  },
   "karamu-house": {
    "site": {
     "street": "2355 East 89th Street",
@@ -37415,6 +38126,2288 @@
     "match": "Exact"
    }
   },
+  "la-r7-1953-baton-rouge-bus-boycott-marker": {
+   "site": {
+    "street": "100 North Blvd",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 North Blvd, Baton Rouge, LA, 70801",
+     "type": "Non_Exact",
+     "matched": "100 NORTH BLVD, BATON ROUGE, LA, 70802",
+     "lat": 30.447042,
+     "lon": -91.189269,
+     "tiger_line_id": "92179559",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005200",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "100 North Blvd",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "listing source",
+    "line": "100 North Blvd, Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.447042,
+    "lon": -91.189269,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-a-z-young-house": {
+   "site": {
+    "street": "1112 Young Brothers Road",
+    "city": "Bogalusa",
+    "state": "LA",
+    "zip": "",
+    "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1112 Young Brothers Road, Bogalusa, LA, ",
+     "type": "Non_Exact",
+     "matched": "1112 YOUNG BROTHERS DR, BOGALUSA, LA, 70427",
+     "lat": 30.7729,
+     "lon": -89.843674,
+     "tiger_line_id": "82463302",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "117",
+     "tract": "950800",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1112 Young Brothers Road",
+    "city": "Bogalusa",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1112 Young Brothers Road, Bogalusa, LA"
+   },
+   "point": {
+    "lat": 30.7729,
+    "lon": -89.843674,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-a-z-young-park": {
+   "site": {
+    "street": "800 Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "800 Third Street, Baton Rouge, LA, 70801",
+     "type": "Non_Exact",
+     "matched": "800 N 3RD ST, BATON ROUGE, LA, 70802",
+     "lat": 30.45465,
+     "lon": -91.188402,
+     "tiger_line_id": "640185283",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "800 Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "listing source",
+    "line": "800 Third Street, Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.45465,
+    "lon": -91.188402,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-anthony-lawrence-collection": {
+   "site": {
+    "street": "3060 Monterrey Dr",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70814",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3060 Monterrey Dr, Baton Rouge, LA, 70814",
+     "type": "Exact",
+     "matched": "3060 MONTERREY DR, BATON ROUGE, LA, 70814",
+     "lat": 30.476822,
+     "lon": -91.083609,
+     "tiger_line_id": "92190214",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "003506",
+     "block": "5007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3060 Monterrey Dr",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70814",
+    "from": "listing source",
+    "line": "3060 Monterrey Dr, Baton Rouge, LA 70814"
+   },
+   "point": {
+    "lat": 30.476822,
+    "lon": -91.083609,
+    "match": "Exact"
+   }
+  },
+  "la-r7-antioch-baptist-church": {
+   "site": {
+    "street": "1057 Texas Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/05.html",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "720797968",
+    "NAME": "ANTIOCH BAPTIST CHURCH",
+    "CITY": "SHREVEPORT",
+    "STATE": "LA",
+    "ZIP": "71101-3340",
+    "GROUP": "3125",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "7000",
+    "RULING": "195504",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "001000000",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X20Z",
+    "SORT_NAME": "4582",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1057 Texas Avenue, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1057 TEXAS AVE, SHREVEPORT, LA, 71101",
+     "lat": 32.504445,
+     "lon": -93.753552,
+     "tiger_line_id": "57436418",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1057 Texas Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1057 Texas Avenue, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.504445,
+    "lon": -93.753552,
+    "match": "Exact"
+   }
+  },
+  "la-r7-baton-rouge-african-american-museum": {
+   "site": {
+    "street": "805 Saint Louis Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "805 Saint Louis Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "805 ST LOUIS ST, BATON ROUGE, LA, 70802",
+     "lat": 30.440663,
+     "lon": -91.187343,
+     "tiger_line_id": "92182072",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005200",
+     "block": "2070",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "805 Saint Louis Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "805 Saint Louis Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.440663,
+    "lon": -91.187343,
+    "match": "Exact"
+   }
+  },
+  "la-r7-baton-rouge-sigma-alumnae-chapter-of-delta-sigma-theta": {
+   "site": {
+    "street": "688 Harding Boulevard",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70807",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Baton Rouge Sigma Alumnae Chapter",
+     "url": "https://www.brsigma.org",
+     "image": "https://static.wixstatic.com/media/8db17f_2b7947893e9844d9a9a2ab23944da7c9~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Baton Rouge",
+      "addressRegion": "LA",
+      "postalCode": "70807",
+      "streetAddress": "688 Harding Boulevard"
+     }
+    },
+    "url": "https://www.brsigma.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "688 Harding Boulevard, Baton Rouge, LA, 70807",
+     "type": "Exact",
+     "matched": "688 HARDING BLVD, BATON ROUGE, LA, 70807",
+     "lat": 30.520159,
+     "lon": -91.190161,
+     "tiger_line_id": "640182505",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "003000",
+     "block": "1031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "688 Harding Boulevard",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70807",
+    "from": "own website",
+    "line": "688 Harding Boulevard, Baton Rouge, LA 70807"
+   },
+   "point": {
+    "lat": 30.520159,
+    "lon": -91.190161,
+    "match": "Exact"
+   }
+  },
+  "la-r7-booker-t-washington-high-school": {
+   "site": {
+    "street": "2104 Milam St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/23.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2104 Milam St., Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "2104 MILAM ST, SHREVEPORT, LA, 71103",
+     "lat": 32.503633,
+     "lon": -93.772849,
+     "tiger_line_id": "57435936",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "020700",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2104 Milam St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2104 Milam St., Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.503633,
+    "lon": -93.772849,
+    "match": "Exact"
+   }
+  },
+  "la-r7-city-brooks-park": {
+   "site": {
+    "street": "1515 Dalrymple Drive",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70808",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1515 Dalrymple Drive, Baton Rouge, LA, 70808",
+     "type": "Exact",
+     "matched": "1515 DALRYMPLE DR, BATON ROUGE, LA, 70808",
+     "lat": 30.434935,
+     "lon": -91.168611,
+     "tiger_line_id": "640182312",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "002300",
+     "block": "3009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1515 Dalrymple Drive",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70808",
+    "from": "listing source",
+    "line": "1515 Dalrymple Drive, Baton Rouge, LA 70808"
+   },
+   "point": {
+    "lat": 30.434935,
+    "lon": -91.168611,
+    "match": "Exact"
+   }
+  },
+  "la-r7-dew-drop-inn": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/dew-drop-inn-hotel-%26-lounge/46575/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-dooky-chase-s-restaurant": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/dooky-chases-restaurant/32151/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-downtown-baton-rouge-civil-rights-trail": {
+   "site": {
+    "street": "247 Florida St.",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "how": "street address printed on the page",
+    "url": "https://downtownbatonrouge.org/discover-downtown/places/civil-rights-trail-1",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "247 Florida St., Baton Rouge, LA, 70801",
+     "type": "Exact",
+     "matched": "247 FLORIDA ST, BATON ROUGE, LA, 70801",
+     "lat": 30.449349,
+     "lon": -91.188873,
+     "tiger_line_id": "92179552",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3053",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "247 Florida St.",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "own website",
+    "line": "247 Florida St., Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.449349,
+    "lon": -91.188873,
+    "match": "Exact"
+   }
+  },
+  "la-r7-firehaus": {
+   "site": {
+    "street": "1700 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1700 Government Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "1700 GOVERNMENT ST, BATON ROUGE, LA, 70802",
+     "lat": 30.443699,
+     "lon": -91.17149,
+     "tiger_line_id": "92182677",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005300",
+     "block": "2025",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1700 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "1700 Government Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.443699,
+    "lon": -91.17149,
+    "match": "Exact"
+   }
+  },
+  "la-r7-freeman-and-harris-cafe": {
+   "site": {
+    "street": "317 Pete Harris Drive",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/12.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "317 Pete Harris Drive, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "317 PETE HARRIS DR, SHREVEPORT, LA, 71101",
+     "lat": 32.508958,
+     "lon": -93.758854,
+     "tiger_line_id": "57436239",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025300",
+     "block": "2028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "317 Pete Harris Drive",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "317 Pete Harris Drive, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.508958,
+    "lon": -93.758854,
+    "match": "Exact"
+   }
+  },
+  "la-r7-get-signatured": {
+   "site": {
+    "street": "11445 Coursey Blvd, Suite O",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70816",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "11445 Coursey Blvd, Suite O, Baton Rouge, LA, 70816",
+     "type": "Non_Exact",
+     "matched": "11445 COURSEY BLVD, BATON ROUGE, LA, 70816",
+     "lat": 30.414983,
+     "lon": -91.057982,
+     "tiger_line_id": "92208053",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "003910",
+     "block": "2017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "11445 Coursey Blvd, Suite O",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70816",
+    "from": "listing source",
+    "line": "11445 Coursey Blvd, Suite O, Baton Rouge, LA 70816"
+   },
+   "point": {
+    "lat": 30.414983,
+    "lon": -91.057982,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-henry-turner-jr-s-listening-room-heritage-museum": {
+   "site": {
+    "street": "2733 North Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2733 North Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "2733 NORTH ST, BATON ROUGE, LA, 70802",
+     "lat": 30.453365,
+     "lon": -91.160806,
+     "tiger_line_id": "92183777",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "000900",
+     "block": "2072",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2733 North Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "2733 North Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.453365,
+    "lon": -91.160806,
+    "match": "Exact"
+   }
+  },
+  "la-r7-holy-family-catholic-school": {
+   "site": {
+    "street": "200 St John St",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 St John St, Lafayette, LA, 70501",
+     "type": "Exact",
+     "matched": "200 SAINT JOHN ST, LAFAYETTE, LA, 70501",
+     "lat": 30.232511,
+     "lon": -92.022911,
+     "tiger_line_id": "85615549",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "000800",
+     "block": "4003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "200 St John St",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "from": "listing source",
+    "line": "200 St John St, Lafayette, LA 70501"
+   },
+   "point": {
+    "lat": 30.232511,
+    "lon": -92.022911,
+    "match": "Exact"
+   }
+  },
+  "la-r7-house-of-dance-feathers": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/house-of-dance-and-feathers/32831/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-j-s-williams-funeral-home": {
+   "site": {
+    "street": "1104 Pierre Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/19.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1104 Pierre Avenue, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1104 PIERRE AVE, SHREVEPORT, LA, 71103",
+     "lat": 32.501682,
+     "lon": -93.76321,
+     "tiger_line_id": "57436053",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1104 Pierre Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1104 Pierre Avenue, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.501682,
+    "lon": -93.76321,
+    "match": "Exact"
+   }
+  },
+  "la-r7-kress-building-1960-baton-rouge-sit-ins": {
+   "site": {
+    "street": "445 Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "445 Third Street, Baton Rouge, LA, 70801",
+     "type": "Non_Exact",
+     "matched": "445 3RD ST, BATON ROUGE, LA, 70802",
+     "lat": 30.450844,
+     "lon": -91.188374,
+     "tiger_line_id": "92179529",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "445 Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "listing source",
+    "line": "445 Third Street, Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.450844,
+    "lon": -91.188374,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-lakeside-park-golf-course": {
+   "site": {
+    "street": "2200 Milam Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/29.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2200 Milam Street, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "2200 MILAM ST, SHREVEPORT, LA, 71103",
+     "lat": 32.503631,
+     "lon": -93.77761,
+     "tiger_line_id": "57434977",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "020700",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2200 Milam Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2200 Milam Street, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.503631,
+    "lon": -93.77761,
+    "match": "Exact"
+   }
+  },
+  "la-r7-laura-s-ii": {
+   "site": {
+    "street": "1904 W University Ave",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1904 W University Ave, Lafayette, LA, ",
+     "type": "Exact",
+     "matched": "1904 W UNIVERSITY AVE, LAFAYETTE, LA, 70506",
+     "lat": 30.230487,
+     "lon": -92.031176,
+     "tiger_line_id": "85615388",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "000800",
+     "block": "6016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1904 W University Ave",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1904 W University Ave, Lafayette, LA"
+   },
+   "point": {
+    "lat": 30.230487,
+    "lon": -92.031176,
+    "match": "Exact"
+   }
+  },
+  "la-r7-lincoln-theater": {
+   "site": {
+    "street": "1305 Myrtle Walk Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1305 Myrtle Walk Street, Baton Rouge, LA, 70802",
+     "type": "Non_Exact",
+     "matched": "1305 MYRTLE WALK, BATON ROUGE, LA, 70802",
+     "lat": 30.438449,
+     "lon": -91.175389,
+     "tiger_line_id": "92183342",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "002200",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1305 Myrtle Walk Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "1305 Myrtle Walk Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.438449,
+    "lon": -91.175389,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-little-union-baptist-church": {
+   "site": {
+    "street": "1846 Milam Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/25.html",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "721007872",
+    "NAME": "LITTLE UNION BAPTIST CHURCH",
+    "CITY": "SHREVEPORT",
+    "STATE": "LA",
+    "ZIP": "71103-2610",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "199901",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1846 Milam Street, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1846 MILAM ST, SHREVEPORT, LA, 71103",
+     "lat": 32.503609,
+     "lon": -93.76848,
+     "tiger_line_id": "57435956",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "020700",
+     "block": "1026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1846 Milam Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1846 Milam Street, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.503609,
+    "lon": -93.76848,
+    "match": "Exact"
+   }
+  },
+  "la-r7-louisiana-civil-rights-museum": {
+   "site": {
+    "street": "900 Convention Center Blvd",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "url": "https://www.neworleans.com/listing/louisiana-civil-rights-museum/46826/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "900 Convention Center Blvd, New Orleans, LA, ",
+     "type": "Exact",
+     "matched": "900 CONVENTION CENTER BLVD, NEW ORLEANS, LA, 70130",
+     "lat": 29.942129,
+     "lon": -90.064339,
+     "tiger_line_id": "191714592",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "007700",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "900 Convention Center Blvd",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "900 Convention Center Blvd, New Orleans, LA"
+   },
+   "point": {
+    "lat": 29.942129,
+    "lon": -90.064339,
+    "match": "Exact"
+   }
+  },
+  "la-r7-magnolia-mound": {
+   "site": {
+    "street": "2161 Nicholson Dr",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2161 Nicholson Dr, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "2161 NICHOLSON DR, BATON ROUGE, LA, 70802",
+     "lat": 30.426883,
+     "lon": -91.187875,
+     "tiger_line_id": "657050633",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "002400",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2161 Nicholson Dr",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "2161 Nicholson Dr, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.426883,
+    "lon": -91.187875,
+    "match": "Exact"
+   }
+  },
+  "la-r7-maison-freetown": {
+   "site": {
+    "street": "800 E Vermilion St",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "800 E Vermilion St, Lafayette, LA, 70501",
+     "type": "Exact",
+     "matched": "800 E VERMILION ST, LAFAYETTE, LA, 70501",
+     "lat": 30.220155,
+     "lon": -92.010966,
+     "tiger_line_id": "85639444",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "002200",
+     "block": "9006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "800 E Vermilion St",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "from": "listing source",
+    "line": "800 E Vermilion St, Lafayette, LA 70501"
+   },
+   "point": {
+    "lat": 30.220155,
+    "lon": -92.010966,
+    "match": "Exact"
+   }
+  },
+  "la-r7-mccrory-s-lunch-counter-site": {
+   "site": {
+    "street": "1005 Canal Street",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1005 Canal Street, New Orleans, LA, ",
+     "type": "Exact",
+     "matched": "1005 CANAL ST, NEW ORLEANS, LA, 70112",
+     "lat": 29.955196,
+     "lon": -90.071733,
+     "tiger_line_id": "191710784",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "013400",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1005 Canal Street",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1005 Canal Street, New Orleans, LA"
+   },
+   "point": {
+    "lat": 29.955196,
+    "lon": -90.071733,
+    "match": "Exact"
+   }
+  },
+  "la-r7-mt-zion-first-baptist-church": {
+   "site": {
+    "street": "356 T. J. Jemison Blvd.",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "356 T. J. Jemison Blvd., Baton Rouge, LA, 70802",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-r7-new-orleans-regional-black-chamber-of-commerce": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/new-orleans-regional-black-chamber-of-commerce/41280/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-nu-gamma-omega-chapter-of-alpha-kappa-alpha": {
+   "site": {
+    "street": "1747 Main Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://akanugammaomega.com/Chapter-History",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1747 Main Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "1747 MAIN ST, BATON ROUGE, LA, 70802",
+     "lat": 30.451996,
+     "lon": -91.171109,
+     "tiger_line_id": "92182408",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005300",
+     "block": "3045",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1747 Main Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "1747 Main Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.451996,
+    "lon": -91.171109,
+    "match": "Exact"
+   }
+  },
+  "la-r7-old-central-colored-high-school": {
+   "site": {
+    "street": "1627 Weinstock Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/21.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1627 Weinstock Street, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1627 WEINSTOCK ST, SHREVEPORT, LA, 71103",
+     "lat": 32.50079,
+     "lon": -93.76376,
+     "tiger_line_id": "57482317",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1627 Weinstock Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1627 Weinstock Street, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.50079,
+    "lon": -93.76376,
+    "match": "Exact"
+   }
+  },
+  "la-r7-old-galilee-baptist-church": {
+   "site": {
+    "street": "854 Williamson Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/08.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "854 Williamson Street, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "854 WILLIAMSON ST, SHREVEPORT, LA, 71103",
+     "lat": 32.501375,
+     "lon": -93.757431,
+     "tiger_line_id": "57467335",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "1025",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "854 Williamson Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "854 Williamson Street, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.501375,
+    "lon": -93.757431,
+    "match": "Exact"
+   }
+  },
+  "la-r7-our-lady-of-good-hope-chapel": {
+   "site": {
+    "street": "301 East Convent Street",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "301 East Convent Street, Lafayette, LA, 70501",
+     "type": "Exact",
+     "matched": "301 E CONVENT ST, LAFAYETTE, LA, 70501",
+     "lat": 30.219563,
+     "lon": -92.015437,
+     "tiger_line_id": "85616271",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "002200",
+     "block": "7000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "301 East Convent Street",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "from": "listing source",
+    "line": "301 East Convent Street, Lafayette, LA 70501"
+   },
+   "point": {
+    "lat": 30.219563,
+    "lon": -92.015437,
+    "match": "Exact"
+   }
+  },
+  "la-r7-our-lady-of-the-blessed-sacrament-church": {
+   "site": {
+    "street": "1558 Buena Vista",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/20.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1558 Buena Vista, Shreveport, LA, ",
+     "type": "Non_Exact",
+     "matched": "1558 BUENA VISTA ST, SHREVEPORT, LA, 71101",
+     "lat": 32.511901,
+     "lon": -93.762333,
+     "tiger_line_id": "57435999",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "020600",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1558 Buena Vista",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1558 Buena Vista, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.511901,
+    "lon": -93.762333,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-robert-bob-hicks-house": {
+   "site": {
+    "street": "920 Robert \"Bob\" Hicks St",
+    "city": "Bogalusa",
+    "state": "LA",
+    "zip": "70427",
+    "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "920 Robert \"Bob\" Hicks St, Bogalusa, LA, 70427",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-r7-rural-african-american-museum": {
+   "site": {
+    "street": "1414 N Main St",
+    "city": "Opelousas",
+    "state": "LA",
+    "zip": "70570",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1414 N Main St, Opelousas, LA, 70570",
+     "type": "Exact",
+     "matched": "1414 N MAIN ST, OPELOUSAS, LA, 70570",
+     "lat": 30.548154,
+     "lon": -92.07855,
+     "tiger_line_id": "647788345",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "097",
+     "tract": "961401",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1414 N Main St",
+    "city": "Opelousas",
+    "state": "LA",
+    "zip": "70570",
+    "from": "listing source",
+    "line": "1414 N Main St, Opelousas, LA 70570"
+   },
+   "point": {
+    "lat": 30.548154,
+    "lon": -92.07855,
+    "match": "Exact"
+   }
+  },
+  "la-r7-st-martinville-african-american-museum": {
+   "site": {
+    "street": "125 N New Market Street",
+    "city": "St. Martinville",
+    "state": "LA",
+    "zip": "70582",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "125 N New Market Street, St. Martinville, LA, 70582",
+     "type": "Exact",
+     "matched": "125 N NEW MARKET ST, SAINT MARTINVILLE, LA, 70582",
+     "lat": 30.123553,
+     "lon": -91.82698,
+     "tiger_line_id": "85824113",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "099",
+     "tract": "020602",
+     "block": "6006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "125 N New Market Street",
+    "city": "St. Martinville",
+    "state": "LA",
+    "zip": "70582",
+    "from": "listing source",
+    "line": "125 N New Market Street, St. Martinville, LA 70582"
+   },
+   "point": {
+    "lat": 30.123553,
+    "lon": -91.82698,
+    "match": "Exact"
+   }
+  },
+  "la-r7-st-matthew-a-m-e-church": {
+   "site": {
+    "street": "1610 Murphy St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/18.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1610 Murphy St., Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1610 MURPHY ST, SHREVEPORT, LA, 71103",
+     "lat": 32.499963,
+     "lon": -93.763449,
+     "tiger_line_id": "57482319",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1610 Murphy St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1610 Murphy St., Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.499963,
+    "lon": -93.763449,
+    "match": "Exact"
+   }
+  },
+  "la-r7-st-paul-the-apostle-catholic-church": {
+   "site": {
+    "street": "326 South Washington St.",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "326 South Washington St., Lafayette, LA, 70501",
+     "type": "Exact",
+     "matched": "326 S WASHINGTON ST, LAFAYETTE, LA, 70501",
+     "lat": 30.231577,
+     "lon": -92.021892,
+     "tiger_line_id": "85615583",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "000800",
+     "block": "6007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "326 South Washington St.",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "from": "listing source",
+    "line": "326 South Washington St., Lafayette, LA 70501"
+   },
+   "point": {
+    "lat": 30.231577,
+    "lon": -92.021892,
+    "match": "Exact"
+   }
+  },
+  "la-r7-st-paul-united-methodist-church": {
+   "site": {
+    "street": "1001 Pierre Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/17.html",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "721192152",
+    "NAME": "ST PAUL UNITED METHODIST CHURCH",
+    "CITY": "SHREVEPORT",
+    "STATE": "LA",
+    "ZIP": "71103-2829",
+    "GROUP": "2573",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "7100",
+    "RULING": "197410",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 Pierre Avenue, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "1001 PIERRE AVE, SHREVEPORT, LA, 71103",
+     "lat": 32.502608,
+     "lon": -93.763081,
+     "tiger_line_id": "57436045",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1001 Pierre Avenue",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1001 Pierre Avenue, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.502608,
+    "lon": -93.763081,
+    "match": "Exact"
+   }
+  },
+  "la-r7-star-of-hope-grand-chapter-masonic-lodge-building": {
+   "site": {
+    "street": "805 Williamson Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "url": "https://nsula.edu/regionalfolklife/aamct/pages/09.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "805 Williamson Street, Shreveport, LA, ",
+     "type": "Exact",
+     "matched": "805 WILLIAMSON ST, SHREVEPORT, LA, 71103",
+     "lat": 32.501901,
+     "lon": -93.758061,
+     "tiger_line_id": "57467335",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025200",
+     "block": "1013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "805 Williamson Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "805 Williamson Street, Shreveport, LA"
+   },
+   "point": {
+    "lat": 32.501901,
+    "lon": -93.758061,
+    "match": "Exact"
+   }
+  },
+  "la-r7-studio-be": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/studiobe/36371/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-teddy-s-juke-joint": {
+   "site": {
+    "street": "16999 Old Scenic Highway",
+    "city": "Zachary",
+    "state": "LA",
+    "zip": "70791",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "16999 Old Scenic Highway, Zachary, LA, 70791",
+     "type": "Exact",
+     "matched": "16999 OLD SCENIC HWY, ZACHARY, LA, 70791",
+     "lat": 30.613645,
+     "lon": -91.20193,
+     "tiger_line_id": "606201718",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "004603",
+     "block": "2034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "16999 Old Scenic Highway",
+    "city": "Zachary",
+    "state": "LA",
+    "zip": "70791",
+    "from": "listing source",
+    "line": "16999 Old Scenic Highway, Zachary, LA 70791"
+   },
+   "point": {
+    "lat": 30.613645,
+    "lon": -91.20193,
+    "match": "Exact"
+   }
+  },
+  "la-r7-tep-center-mcdonogh-19": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "street address printed on the page",
+    "url": "https://www.neworleans.com/listing/tep-center/42539/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r7-the-executive-center": {
+   "site": {
+    "street": "250 South Foster Drive, Suite A",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "250 South Foster Drive, Suite A, Baton Rouge, LA, 70806",
+     "type": "Non_Exact",
+     "matched": "250 S FOSTER DR, BATON ROUGE, LA, 70806",
+     "lat": 30.447064,
+     "lon": -91.138915,
+     "tiger_line_id": "92184361",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "001700",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "250 South Foster Drive, Suite A",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "from": "listing source",
+    "line": "250 South Foster Drive, Suite A, Baton Rouge, LA 70806"
+   },
+   "point": {
+    "lat": 30.447064,
+    "lon": -91.138915,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-the-main-lobby": {
+   "site": {
+    "street": "668 Main Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "668 Main Street, Baton Rouge, LA, 70801",
+     "type": "Exact",
+     "matched": "668 MAIN ST, BATON ROUGE, LA, 70801",
+     "lat": 30.451501,
+     "lon": -91.183947,
+     "tiger_line_id": "92181858",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "668 Main Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "listing source",
+    "line": "668 Main Street, Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.451501,
+    "lon": -91.183947,
+    "match": "Exact"
+   }
+  },
+  "la-r7-the-new-orleans-tribune": {
+   "site": {
+    "street": "2317 Esplanade Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70119",
+    "how": "street address printed on the page",
+    "url": "https://www.theneworleanstribune.com/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2317 Esplanade Avenue, New Orleans, LA, 70119",
+     "type": "Exact",
+     "matched": "2317 ESPLANADE AVE, NEW ORLEANS, LA, 70119",
+     "lat": 29.973762,
+     "lon": -90.074922,
+     "tiger_line_id": "191709573",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "003600",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2317 Esplanade Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70119",
+    "from": "own website",
+    "line": "2317 Esplanade Avenue, New Orleans, LA 70119"
+   },
+   "point": {
+    "lat": 29.973762,
+    "lon": -90.074922,
+    "match": "Exact"
+   }
+  },
+  "la-r7-the-silly-rabbit-comedy-club": {
+   "site": {
+    "street": "9945 Airline Hwy, Suite C",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70816",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9945 Airline Hwy, Suite C, Baton Rouge, LA, 70816",
+     "type": "Non_Exact",
+     "matched": "9945 AIRLINE HWY, BATON ROUGE, LA, 70816",
+     "lat": 30.428599,
+     "lon": -91.078329,
+     "tiger_line_id": "92191230",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "003909",
+     "block": "4026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "9945 Airline Hwy, Suite C",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70816",
+    "from": "listing source",
+    "line": "9945 Airline Hwy, Suite C, Baton Rouge, LA 70816"
+   },
+   "point": {
+    "lat": 30.428599,
+    "lon": -91.078329,
+    "match": "Non_Exact"
+   }
+  },
+  "la-r7-trinity-christian-methodist-episcopal-church": {
+   "site": {
+    "street": "604 Lee Avenue",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "604 Lee Avenue, Lafayette, LA, 70501",
+     "type": "Exact",
+     "matched": "604 LEE AVE, LAFAYETTE, LA, 70501",
+     "lat": 30.223431,
+     "lon": -92.017027,
+     "tiger_line_id": "85616048",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "055",
+     "tract": "000100",
+     "block": "3021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "604 Lee Avenue",
+    "city": "Lafayette",
+    "state": "LA",
+    "zip": "70501",
+    "from": "listing source",
+    "line": "604 Lee Avenue, Lafayette, LA 70501"
+   },
+   "point": {
+    "lat": 30.223431,
+    "lon": -92.017027,
+    "match": "Exact"
+   }
+  },
+  "la-r7-upstage-theatre-company": {
+   "site": {
+    "street": "1713 Wooddale Boulevard",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "542090563",
+    "NAME": "UPSTAGE THEATRE COMPANY",
+    "CITY": "BATON ROUGE",
+    "STATE": "LA",
+    "ZIP": "70806-1570",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200703",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A61",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1713 Wooddale Boulevard, Baton Rouge, LA, 70806",
+     "type": "Exact",
+     "matched": "1713 WOODDALE BLVD, BATON ROUGE, LA, 70806",
+     "lat": 30.463999,
+     "lon": -91.11248,
+     "tiger_line_id": "606175703",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "001102",
+     "block": "1011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1713 Wooddale Boulevard",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "from": "listing source",
+    "line": "1713 Wooddale Boulevard, Baton Rouge, LA 70806"
+   },
+   "point": {
+    "lat": 30.463999,
+    "lon": -91.11248,
+    "match": "Exact"
+   }
+  },
+  "la-r7-william-frantz-elementary-school": {
+   "site": {
+    "street": "3811 North Galvez Street",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70117",
+    "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3811 North Galvez Street, New Orleans, LA, 70117",
+     "type": "Exact",
+     "matched": "3811 N GALVEZ ST, NEW ORLEANS, LA, 70117",
+     "lat": 29.976352,
+     "lon": -90.034028,
+     "tiger_line_id": "191717679",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "001401",
+     "block": "1079",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3811 North Galvez Street",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70117",
+    "from": "listing source",
+    "line": "3811 North Galvez Street, New Orleans, LA 70117"
+   },
+   "point": {
+    "lat": 29.976352,
+    "lon": -90.034028,
+    "match": "Exact"
+   }
+  },
   "la-sankofa-cdc": {
    "irs_bmf": {
     "EIN": "263471054",
@@ -39554,49 +42547,6 @@
     "match": "Non_Exact"
    }
   },
-  "lorain-county-land-bank": {
-   "site": {
-    "street": "226 Middle Avenue, Room 400",
-    "city": "Elyria",
-    "state": "OH",
-    "zip": "44035",
-    "how": "street address printed on the page",
-    "url": "https://loraincountyohio.gov/728/Lorain-County-Land-Bank",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "226 Middle Avenue, Room 400, Elyria, OH, 44035",
-     "type": "Exact",
-     "matched": "226 MIDDLE AVE, ELYRIA, OH, 44035",
-     "lat": 41.366382,
-     "lon": -82.10678,
-     "tiger_line_id": "55449752",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "093",
-     "tract": "097600",
-     "block": "4036",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "226 Middle Avenue, Room 400",
-    "city": "Elyria",
-    "state": "OH",
-    "zip": "44035",
-    "from": "own website",
-    "line": "226 Middle Avenue, Room 400, Elyria, OH 44035"
-   },
-   "point": {
-    "lat": 41.366382,
-    "lon": -82.10678,
-    "match": "Exact"
-   }
-  },
   "lorain-county-veterans-service-commission": {
    "site": {
     "street": "1230 North Abbe Road",
@@ -39770,49 +42720,6 @@
    "point": {
     "lat": 41.464878,
     "lon": -82.17721,
-    "match": "Exact"
-   }
-  },
-  "lorain-ohiomeansjobs": {
-   "site": {
-    "street": "226 Middle Avenue, Room 400",
-    "city": "Elyria",
-    "state": "OH",
-    "zip": "44035",
-    "how": "street address printed on the page",
-    "url": "https://loraincountyohio.gov/225/Workforce-Development-Agency",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "226 Middle Avenue, Room 400, Elyria, OH, 44035",
-     "type": "Exact",
-     "matched": "226 MIDDLE AVE, ELYRIA, OH, 44035",
-     "lat": 41.366382,
-     "lon": -82.10678,
-     "tiger_line_id": "55449752",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "093",
-     "tract": "097600",
-     "block": "4036",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "226 Middle Avenue, Room 400",
-    "city": "Elyria",
-    "state": "OH",
-    "zip": "44035",
-    "from": "own website",
-    "line": "226 Middle Avenue, Room 400, Elyria, OH 44035"
-   },
-   "point": {
-    "lat": 41.366382,
-    "lon": -82.10678,
     "match": "Exact"
    }
   },
@@ -47768,6 +50675,279 @@
     "match": "Exact"
    }
   },
+  "mo-r7-battle-of-island-mound-state-historic-site": {
+   "site": {
+    "street": "4837 NW County Road 1002",
+    "city": "Butler",
+    "state": "MO",
+    "zip": "64730",
+    "url": "https://mostateparks.com/historic-site/battle-island-mound-state-historic-site",
+    "read": "2026-11-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "4837 NW County Road 1002, Butler, MO, 64730",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "mo-r7-george-washington-carver-national-monument": {
+   "site": {
+    "street": "5646 Carver Road",
+    "city": "Diamond",
+    "state": "MO",
+    "zip": "64840",
+    "url": "https://www.nps.gov/gwca/",
+    "read": "2026-12-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "5646 Carver Road, Diamond, MO, 64840",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "mo-r7-jefferson-barracks-national-cemetery": {
+   "site": {
+    "street": "2900 Sheridan Road",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63125",
+    "how": "street address printed on the page",
+    "url": "https://www.cem.va.gov/cems/nchp/jeffersonbarracks.asp",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2900 Sheridan Road, St. Louis, MO, 63125",
+     "type": "Exact",
+     "matched": "2900 SHERIDAN RD, SAINT LOUIS, MO, 63125",
+     "lat": 38.502087,
+     "lon": -90.287738,
+     "tiger_line_id": "604545330",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "189",
+     "tract": "220300",
+     "block": "1037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2900 Sheridan Road",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63125",
+    "from": "own website",
+    "line": "2900 Sheridan Road, St. Louis, MO 63125"
+   },
+   "point": {
+    "lat": 38.502087,
+    "lon": -90.287738,
+    "match": "Exact"
+   }
+  },
+  "mo-r7-mary-meachum-freedom-crossing": {
+   "site": {
+    "street": "701 Convention Plaza, Suite 300",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63101",
+    "how": "street address printed on the page",
+    "url": "https://explorestlouis.com/whats-new/black-history-comes-to-life-at-the-mary-meachum-celebration-in-st-louis/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "701 Convention Plaza, Suite 300, St. Louis, MO, 63101",
+     "type": "Exact",
+     "matched": "701 CONVENTION PLZ, SAINT LOUIS, MO, 63101",
+     "lat": 38.631904,
+     "lon": -90.189892,
+     "tiger_line_id": "605113363",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "125600",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "701 Convention Plaza, Suite 300",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63101",
+    "from": "own website",
+    "line": "701 Convention Plaza, Suite 300, St. Louis, MO 63101"
+   },
+   "point": {
+    "lat": 38.631904,
+    "lon": -90.189892,
+    "match": "Exact"
+   }
+  },
+  "mo-r7-national-blues-museum": {
+   "irs_bmf": {
+    "EIN": "274259743",
+    "NAME": "NATIONAL BLUES MUSEUM",
+    "STREET": "615 WASHINGTON AVE",
+    "CITY": "SAINT LOUIS",
+    "STATE": "MO",
+    "ZIP": "63101-1207",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "201110",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202312",
+    "ASSET_CD": "4",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "202705",
+    "INCOME_AMT": "1141715",
+    "REVENUE_AMT": "1056624",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_mo.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "615 WASHINGTON AVE, Saint Louis, MO, 63101",
+     "type": "Exact",
+     "matched": "615 WASHINGTON AVE, SAINT LOUIS, MO, 63101",
+     "lat": 38.630339,
+     "lon": -90.189584,
+     "tiger_line_id": "107605133",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "125600",
+     "block": "1023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "615 WASHINGTON AVE",
+    "city": "Saint Louis",
+    "state": "MO",
+    "zip": "63101",
+    "from": "IRS record",
+    "line": "615 WASHINGTON AVE, Saint Louis, MO 63101"
+   },
+   "point": {
+    "lat": 38.630339,
+    "lon": -90.189584,
+    "match": "Exact"
+   }
+  },
+  "mo-r7-scott-joplin-house-state-historic-site": {
+   "site": {
+    "street": "2658 Delmar Blvd.",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63103",
+    "url": "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2658 Delmar Blvd., St. Louis, MO, 63103",
+     "type": "Exact",
+     "matched": "2658 DELMAR BLVD, SAINT LOUIS, MO, 63103",
+     "lat": 38.637047,
+     "lon": -90.214249,
+     "tiger_line_id": "107598100",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "127500",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2658 Delmar Blvd.",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63103",
+    "from": "listing source",
+    "line": "2658 Delmar Blvd., St. Louis, MO 63103"
+   },
+   "point": {
+    "lat": 38.637047,
+    "lon": -90.214249,
+    "match": "Exact"
+   }
+  },
+  "mo-r7-st-louis-wall-of-fame-mural": {
+   "site": {
+    "street": "4263 Manchester Ave",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63110",
+    "how": "street address printed on the page",
+    "url": "https://racstl.org/public-art/st-louis-wall-of-fame-mural/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4263 Manchester Ave, St. Louis, MO, 63110",
+     "type": "Exact",
+     "matched": "4263 MANCHESTER AVE, SAINT LOUIS, MO, 63110",
+     "lat": 38.627147,
+     "lon": -90.256028,
+     "tiger_line_id": "107597074",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "118600",
+     "block": "1086",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "4263 Manchester Ave",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63110",
+    "from": "own website",
+    "line": "4263 Manchester Ave, St. Louis, MO 63110"
+   },
+   "point": {
+    "lat": 38.627147,
+    "lon": -90.256028,
+    "match": "Exact"
+   }
+  },
   "mo-st-louis-black-repertory-company": {
    "site": {
     "street": "813 N. Skinker Blvd.",
@@ -52283,6 +55463,1809 @@
     "lat": 35.995046,
     "lon": -78.900559,
     "match": "Exact"
+   }
+  },
+  "nc-r7-1898-monument-and-memorial-park": {
+   "site": {
+    "street": "1074 N. 3rd St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "url": "https://www.wilmingtonandbeaches.com/blog/post/a-guide-to-wilmingtons-black-history-tours-and-attractions/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1074 N. 3rd St., Wilmington, NC, ",
+     "type": "Exact",
+     "matched": "1074 N 3RD ST, WILMINGTON, NC, 28401",
+     "lat": 34.247954,
+     "lon": -77.947397,
+     "tiger_line_id": "656904350",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "129",
+     "tract": "011400",
+     "block": "1025",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1074 N. 3rd St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1074 N. 3rd St., Wilmington, NC"
+   },
+   "point": {
+    "lat": 34.247954,
+    "lon": -77.947397,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-african-american-atelier": {
+   "site": {
+    "street": "200 N. Davie St., #14",
+    "city": "Greensboro",
+    "state": "NC",
+    "zip": "27401",
+    "url": "https://aahc.nc.gov/places/art-museums-and-galleries",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 N. Davie St., #14, Greensboro, NC, 27401",
+     "type": "Exact",
+     "matched": "200 N DAVIE ST, GREENSBORO, NC, 27401",
+     "lat": 36.073432,
+     "lon": -79.788936,
+     "tiger_line_id": "640600495",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "081",
+     "tract": "010800",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "200 N. Davie St., #14",
+    "city": "Greensboro",
+    "state": "NC",
+    "zip": "27401",
+    "from": "listing source",
+    "line": "200 N. Davie St., #14, Greensboro, NC 27401"
+   },
+   "point": {
+    "lat": 36.073432,
+    "lon": -79.788936,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-african-american-cultural-complex-museum": {
+   "site": {
+    "street": "119 Sunnybrook Rd.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "119 Sunnybrook Rd., Raleigh, NC, 27601",
+     "type": "Non_Exact",
+     "matched": "119 SUNNYBROOK RD, RALEIGH, NC, 27610",
+     "lat": 35.779052,
+     "lon": -78.583293,
+     "tiger_line_id": "72544988",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "052001",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "119 Sunnybrook Rd.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "listing source",
+    "line": "119 Sunnybrook Rd., Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.779052,
+    "lon": -78.583293,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r7-alexander-rock-house-charlotte-museum-of-history": {
+   "site": {
+    "street": "3500 Shamrock Drive",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28215",
+    "how": "street address printed on the page",
+    "url": "https://www.charlottemuseum.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3500 Shamrock Drive, Charlotte, NC, 28215",
+     "type": "Exact",
+     "matched": "3500 SHAMROCK DR, CHARLOTTE, NC, 28215",
+     "lat": 35.23442,
+     "lon": -80.766829,
+     "tiger_line_id": "647271810",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "001603",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3500 Shamrock Drive",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28215",
+    "from": "own website",
+    "line": "3500 Shamrock Drive, Charlotte, NC 28215"
+   },
+   "point": {
+    "lat": 35.23442,
+    "lon": -80.766829,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-bellamy-mansion-museum": {
+   "site": {
+    "street": "503 Market Street",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "28401",
+    "url": "https://aahc.nc.gov/places/house-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "503 Market Street, Wilmington, NC, 28401",
+     "type": "Exact",
+     "matched": "503 MARKET ST, WILMINGTON, NC, 28401",
+     "lat": 34.235911,
+     "lon": -77.943181,
+     "tiger_line_id": "152762265",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "129",
+     "tract": "010100",
+     "block": "2043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "503 Market Street",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "28401",
+    "from": "listing source",
+    "line": "503 Market Street, Wilmington, NC 28401"
+   },
+   "point": {
+    "lat": 34.235911,
+    "lon": -77.943181,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-c-s-brown-cultural-arts-center": {
+   "site": {
+    "street": "511 S. Main St.",
+    "city": "Winton",
+    "state": "NC",
+    "zip": "27986",
+    "url": "https://aahc.nc.gov/places/art-museums-and-galleries",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "511 S. Main St., Winton, NC, 27986",
+     "type": "Exact",
+     "matched": "511 S MAIN ST, WINTON, NC, 27986",
+     "lat": 36.385882,
+     "lon": -76.939454,
+     "tiger_line_id": "56776214",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "091",
+     "tract": "950202",
+     "block": "1045",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "511 S. Main St.",
+    "city": "Winton",
+    "state": "NC",
+    "zip": "27986",
+    "from": "listing source",
+    "line": "511 S. Main St., Winton, NC 27986"
+   },
+   "point": {
+    "lat": 36.385882,
+    "lon": -76.939454,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-cherry-hospital-museum": {
+   "site": {
+    "street": "1401 W. Ash St.",
+    "city": "Goldsboro",
+    "state": "NC",
+    "zip": "27530",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1401 W. Ash St., Goldsboro, NC, 27530",
+     "type": "Exact",
+     "matched": "1401 W ASH ST, GOLDSBORO, NC, 27530",
+     "lat": 35.39396,
+     "lon": -78.022307,
+     "tiger_line_id": "639665595",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "191",
+     "tract": "001800",
+     "block": "1032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1401 W. Ash St.",
+    "city": "Goldsboro",
+    "state": "NC",
+    "zip": "27530",
+    "from": "listing source",
+    "line": "1401 W. Ash St., Goldsboro, NC 27530"
+   },
+   "point": {
+    "lat": 35.39396,
+    "lon": -78.022307,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-concerned-citizens-of-tillery-history-house": {
+   "site": {
+    "street": "321 Community Center Rd.",
+    "city": "Halifax",
+    "state": "NC",
+    "zip": "27839",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "321 Community Center Rd., Halifax, NC, 27839",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "nc-r7-first-united-presbyterian-church": {
+   "site": {
+    "street": "201 E. Seventh Street",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "how": "street address printed on the page",
+    "url": "https://fupcc.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "201 E. Seventh Street, Charlotte, NC, 28202",
+     "type": "Exact",
+     "matched": "201 E 7TH ST, CHARLOTTE, NC, 28202",
+     "lat": 35.228582,
+     "lon": -80.838601,
+     "tiger_line_id": "70479202",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "000104",
+     "block": "1023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "201 E. Seventh Street",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "from": "own website",
+    "line": "201 E. Seventh Street, Charlotte, NC 28202"
+   },
+   "point": {
+    "lat": 35.228582,
+    "lon": -80.838601,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-freedom-house-golden-and-ruth-frinks-home": {
+   "site": {
+    "street": "122 W. Peterson Street",
+    "city": "Edenton",
+    "state": "NC",
+    "zip": "",
+    "url": "https://aahc.nc.gov/programs/nc-civil-rights-trail/nc-civil-rights-virtual-trail/freedom-house",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "122 W. Peterson Street, Edenton, NC, ",
+     "type": "Exact",
+     "matched": "122 W PETERSON ST, EDENTON, NC, 27932",
+     "lat": 36.066283,
+     "lon": -76.607303,
+     "tiger_line_id": "18468679",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "041",
+     "tract": "930101",
+     "block": "3033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "122 W. Peterson Street",
+    "city": "Edenton",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "122 W. Peterson Street, Edenton, NC"
+   },
+   "point": {
+    "lat": 36.066283,
+    "lon": -76.607303,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-george-c-shaw-museum": {
+   "site": {
+    "street": "202 E McClanahan Street",
+    "city": "Oxford",
+    "state": "NC",
+    "zip": "27565",
+    "url": "https://aahc.nc.gov/places/house-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "202 E McClanahan Street, Oxford, NC, 27565",
+     "type": "Exact",
+     "matched": "202 E MCCLANAHAN ST, OXFORD, NC, 27565",
+     "lat": 36.314195,
+     "lon": -78.587856,
+     "tiger_line_id": "77102622",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "077",
+     "tract": "970200",
+     "block": "2016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "202 E McClanahan Street",
+    "city": "Oxford",
+    "state": "NC",
+    "zip": "27565",
+    "from": "listing source",
+    "line": "202 E McClanahan Street, Oxford, NC 27565"
+   },
+   "point": {
+    "lat": 36.314195,
+    "lon": -78.587856,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-hammocks-beach-state-park": {
+   "site": {
+    "street": "1572 Hammocks Beach Rd.",
+    "city": "Swansboro",
+    "state": "NC",
+    "zip": "28584",
+    "url": "https://aahc.nc.gov/places/parks",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1572 Hammocks Beach Rd., Swansboro, NC, 28584",
+     "type": "Non_Exact",
+     "matched": "1572 HAMMOCK BEACH RD, SWANSBORO, NC, 28584",
+     "lat": 34.671743,
+     "lon": -77.138828,
+     "tiger_line_id": "636608672",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "133",
+     "tract": "000105",
+     "block": "3023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1572 Hammocks Beach Rd.",
+    "city": "Swansboro",
+    "state": "NC",
+    "zip": "28584",
+    "from": "listing source",
+    "line": "1572 Hammocks Beach Rd., Swansboro, NC 28584"
+   },
+   "point": {
+    "lat": 34.671743,
+    "lon": -77.138828,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r7-henderson-institute-historical-museum": {
+   "site": {
+    "street": "629 W Rock Spring St.",
+    "city": "Henderson",
+    "state": "NC",
+    "zip": "27536",
+    "url": "https://aahc.nc.gov/places/alumni-groups-and-foundations",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "629 W Rock Spring St., Henderson, NC, 27536",
+     "type": "Exact",
+     "matched": "629 W ROCK SPRING ST, HENDERSON, NC, 27536",
+     "lat": 36.338485,
+     "lon": -78.3998,
+     "tiger_line_id": "90270706",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "181",
+     "tract": "960500",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "629 W Rock Spring St.",
+    "city": "Henderson",
+    "state": "NC",
+    "zip": "27536",
+    "from": "listing source",
+    "line": "629 W Rock Spring St., Henderson, NC 27536"
+   },
+   "point": {
+    "lat": 36.338485,
+    "lon": -78.3998,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-historic-magnolia-house": {
+   "site": {
+    "street": "438 Gorrell Street",
+    "city": "Greensboro",
+    "state": "NC",
+    "zip": "",
+    "url": "https://aahc.nc.gov/programs/nc-civil-rights-trail/nc-civil-rights-virtual-trail/magnolia-house-1949",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "438 Gorrell Street, Greensboro, NC, ",
+     "type": "Exact",
+     "matched": "438 GORRELL ST, GREENSBORO, NC, 27406",
+     "lat": 36.066592,
+     "lon": -79.783476,
+     "tiger_line_id": "131033554",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "081",
+     "tract": "011201",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "438 Gorrell Street",
+    "city": "Greensboro",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "438 Gorrell Street, Greensboro, NC"
+   },
+   "point": {
+    "lat": 36.066592,
+    "lon": -79.783476,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-jones-lake-state-park": {
+   "site": {
+    "street": "4117 NC-242",
+    "city": "Elizabethtown",
+    "state": "NC",
+    "zip": "28337",
+    "url": "https://aahc.nc.gov/places/parks",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4117 NC-242, Elizabethtown, NC, 28337",
+     "type": "Exact",
+     "matched": "4117 STATE HWY 242, ELIZABETHTOWN, NC, 28337",
+     "lat": 34.683531,
+     "lon": -78.594744,
+     "tiger_line_id": "63872141",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "017",
+     "tract": "950200",
+     "block": "1032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "4117 NC-242",
+    "city": "Elizabethtown",
+    "state": "NC",
+    "zip": "28337",
+    "from": "listing source",
+    "line": "4117 NC-242, Elizabethtown, NC 28337"
+   },
+   "point": {
+    "lat": 34.683531,
+    "lon": -78.594744,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-journeys-wilmington-african-american-history-tours": {
+   "site": {
+    "street": "410 N. 7th St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "28401",
+    "how": "street address printed on the page",
+    "url": "https://journeyswilmington.com/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "410 N. 7th St., Wilmington, NC, 28401",
+     "type": "Exact",
+     "matched": "410 N 7TH ST, WILMINGTON, NC, 28401",
+     "lat": 34.240711,
+     "lon": -77.941163,
+     "tiger_line_id": "152730763",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "129",
+     "tract": "010100",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "410 N. 7th St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "28401",
+    "from": "own website",
+    "line": "410 N. 7th St., Wilmington, NC 28401"
+   },
+   "point": {
+    "lat": 34.240711,
+    "lon": -77.941163,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-ledonia-wright-cultural-center-east-carolina-university": {
+   "site": {
+    "street": "501 East 10th Street",
+    "city": "Greenville",
+    "state": "NC",
+    "zip": "27858",
+    "how": "street address printed on the page",
+    "url": "https://lwcc.ecu.edu/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "501 East 10th Street, Greenville, NC, 27858",
+     "type": "Exact",
+     "matched": "501 E 10TH ST, GREENVILLE, NC, 27858",
+     "lat": 35.60535,
+     "lon": -77.370171,
+     "tiger_line_id": "80011609",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "147",
+     "tract": "000101",
+     "block": "3066",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "501 East 10th Street",
+    "city": "Greenville",
+    "state": "NC",
+    "zip": "27858",
+    "from": "own website",
+    "line": "501 East 10th Street, Greenville, NC 27858"
+   },
+   "point": {
+    "lat": 35.60535,
+    "lon": -77.370171,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-maimy-etta-black-fine-arts-museum-and-historical-society": {
+   "site": {
+    "street": "404 Hardin Road",
+    "city": "Forest City",
+    "state": "NC",
+    "zip": "28043",
+    "url": "https://aahc.nc.gov/places/art-museums-and-galleries",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "404 Hardin Road, Forest City, NC, 28043",
+     "type": "Exact",
+     "matched": "404 HARDIN RD, FOREST CITY, NC, 28043",
+     "lat": 35.330923,
+     "lon": -81.880161,
+     "tiger_line_id": "19387493",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "161",
+     "tract": "960800",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "404 Hardin Road",
+    "city": "Forest City",
+    "state": "NC",
+    "zip": "28043",
+    "from": "listing source",
+    "line": "404 Hardin Road, Forest City, NC 28043"
+   },
+   "point": {
+    "lat": 35.330923,
+    "lon": -81.880161,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-minnie-evans-tribute-garden-bottle-chapel-airlie-gardens": {
+   "site": {
+    "street": "300 Airlie Rd.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "url": "https://www.wilmingtonandbeaches.com/blog/post/a-guide-to-wilmingtons-black-history-tours-and-attractions/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "300 Airlie Rd., Wilmington, NC, ",
+     "type": "Exact",
+     "matched": "300 AIRLIE RD, WILMINGTON, NC, 28403",
+     "lat": 34.217799,
+     "lon": -77.829014,
+     "tiger_line_id": "152761880",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "129",
+     "tract": "012012",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "300 Airlie Rd.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "300 Airlie Rd., Wilmington, NC"
+   },
+   "point": {
+    "lat": 34.217799,
+    "lon": -77.829014,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-mount-hope-cemetery": {
+   "site": {
+    "street": "1100 Fayetteville St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitraleigh.com/listing/mount-hope-cemetery/69179/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1100 Fayetteville St., Raleigh, NC, 27601",
+     "type": "Non_Exact",
+     "matched": "1100 FAYETTEVILLE ST, RALEIGH, NC, 27603",
+     "lat": 35.765779,
+     "lon": -78.643098,
+     "tiger_line_id": "72508674",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "054502",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1100 Fayetteville St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "own website",
+    "line": "1100 Fayetteville St., Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.765779,
+    "lon": -78.643098,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r7-nina-simone-birthplace": {
+   "site": {
+    "street": "30 E. Livingston St.",
+    "city": "Tryon",
+    "state": "NC",
+    "zip": "28782",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "30 E. Livingston St., Tryon, NC, 28782",
+     "type": "Exact",
+     "matched": "30 E LIVINGSTON ST, TRYON, NC, 28782",
+     "lat": 35.214067,
+     "lon": -82.232121,
+     "tiger_line_id": "606319451",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "149",
+     "tract": "920304",
+     "block": "3016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "nc-r7-north-carolina-freedom-park": {
+   "site": {
+    "street": "218 N. Wilmington St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "how": "street address printed on the page",
+    "url": "https://ncfreedompark.com/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "020733001",
+    "NAME": "NORTH CAROLINA FREEDOM PARK",
+    "STREET": "PO BOX 146",
+    "CITY": "RALEIGH",
+    "STATE": "NC",
+    "ZIP": "27602-0146",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200512",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "2",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "248863",
+    "INCOME_AMT": "23391",
+    "REVENUE_AMT": "23391",
+    "NTEE_CD": "A84",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "218 N. Wilmington St., Raleigh, NC, 27601",
+     "type": "Exact",
+     "matched": "218 N WILMINGTON ST, RALEIGH, NC, 27601",
+     "lat": 35.782789,
+     "lon": -78.637904,
+     "tiger_line_id": "72508463",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050100",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "218 N. Wilmington St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "own website",
+    "line": "218 N. Wilmington St., Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.782789,
+    "lon": -78.637904,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-north-carolina-state-university-african-american-cultural-ce": {
+   "site": {
+    "street": "355 Witherspoon Student Center",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27695",
+    "url": "https://aahc.nc.gov/places/cultural-and-heritage-centers",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "355 Witherspoon Student Center, Raleigh, NC, 27695",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "nc-r7-oak-hill-heritage-house-museum-and-research-library": {
+   "site": {
+    "street": "7686 Goshen Road",
+    "city": "Oxford",
+    "state": "NC",
+    "zip": "27565",
+    "url": "https://aahc.nc.gov/places/house-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7686 Goshen Road, Oxford, NC, 27565",
+     "type": "Exact",
+     "matched": "7686 GOSHEN RD, OXFORD, NC, 27565",
+     "lat": 36.43339,
+     "lon": -78.724527,
+     "tiger_line_id": "656831662",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "077",
+     "tract": "970102",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "7686 Goshen Road",
+    "city": "Oxford",
+    "state": "NC",
+    "zip": "27565",
+    "from": "listing source",
+    "line": "7686 Goshen Road, Oxford, NC 27565"
+   },
+   "point": {
+    "lat": 36.43339,
+    "lon": -78.724527,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-oliver-nestus-freeman-roundhouse-museum": {
+   "site": {
+    "street": "1202 Nash Street East",
+    "city": "Wilson",
+    "state": "NC",
+    "zip": "27893",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1202 Nash Street East, Wilson, NC, 27893",
+     "type": "Exact",
+     "matched": "1202 NASH ST E, WILSON, NC, 27893",
+     "lat": 35.717239,
+     "lon": -77.899533,
+     "tiger_line_id": "26705635",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "195",
+     "tract": "000801",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1202 Nash Street East",
+    "city": "Wilson",
+    "state": "NC",
+    "zip": "27893",
+    "from": "listing source",
+    "line": "1202 Nash Street East, Wilson, NC 27893"
+   },
+   "point": {
+    "lat": 35.717239,
+    "lon": -77.899533,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-pauli-murray-center-for-history-and-social-justice": {
+   "site": {
+    "street": "906 Carroll Street",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "url": "https://www.paulimurraycenter.com/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "454926223",
+    "NAME": "PAULI MURRAY CENTER FOR HISTORY AND SOCIAL JUSTICE",
+    "STREET": "PO BOX 541",
+    "CITY": "DURHAM",
+    "STATE": "NC",
+    "ZIP": "27702-0541",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2100",
+    "RULING": "201307",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202412",
+    "ASSET_CD": "6",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "1925887",
+    "INCOME_AMT": "883130",
+    "REVENUE_AMT": "883130",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "906 Carroll Street, Durham, NC, 27701",
+     "type": "Exact",
+     "matched": "906 CARROLL ST, DURHAM, NC, 27701",
+     "lat": 35.992813,
+     "lon": -78.915922,
+     "tiger_line_id": "635784533",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "000500",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "906 Carroll Street",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "from": "listing source",
+    "line": "906 Carroll Street, Durham, NC 27701"
+   },
+   "point": {
+    "lat": 35.992813,
+    "lon": -78.915922,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-pea-island-life-saving-station": {
+   "site": {
+    "street": "1500 Fort Raleigh Road",
+    "city": "Manteo",
+    "state": "NC",
+    "zip": "27954",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1500 Fort Raleigh Road, Manteo, NC, 27954",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "nc-r7-picot-armistead-pettiford-house": {
+   "site": {
+    "street": "302 W. Main St.",
+    "city": "Plymouth",
+    "state": "NC",
+    "zip": "27962",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "302 W. Main St., Plymouth, NC, 27962",
+     "type": "Exact",
+     "matched": "302 W MAIN ST, PLYMOUTH, NC, 27962",
+     "lat": 35.864747,
+     "lon": -76.753225,
+     "tiger_line_id": "18681403",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "187",
+     "tract": "950201",
+     "block": "3027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "302 W. Main St.",
+    "city": "Plymouth",
+    "state": "NC",
+    "zip": "27962",
+    "from": "listing source",
+    "line": "302 W. Main St., Plymouth, NC 27962"
+   },
+   "point": {
+    "lat": 35.864747,
+    "lon": -76.753225,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-plummer-hook-and-ladder-museum": {
+   "site": {
+    "street": "115 N. Front St.",
+    "city": "Warrenton",
+    "state": "NC",
+    "zip": "27589",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "115 N. Front St., Warrenton, NC, 27589",
+     "type": "Exact",
+     "matched": "115 N FRONT ST, WARRENTON, NC, 27589",
+     "lat": 36.399477,
+     "lon": -78.155905,
+     "tiger_line_id": "54108970",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "185",
+     "tract": "950300",
+     "block": "3017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "115 N. Front St.",
+    "city": "Warrenton",
+    "state": "NC",
+    "zip": "27589",
+    "from": "listing source",
+    "line": "115 N. Front St., Warrenton, NC 27589"
+   },
+   "point": {
+    "lat": 36.399477,
+    "lon": -78.155905,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-princeville-heritage-museum-welcome-center": {
+   "site": {
+    "street": "310 Mutual Blvd.",
+    "city": "Princeville",
+    "state": "NC",
+    "zip": "27886",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "310 Mutual Blvd., Princeville, NC, 27886",
+     "type": "Exact",
+     "matched": "310 MUTUAL BLVD, PRINCEVILLE, NC, 27886",
+     "lat": 35.890269,
+     "lon": -77.528197,
+     "tiger_line_id": "90179018",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "065",
+     "tract": "020900",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "310 Mutual Blvd.",
+    "city": "Princeville",
+    "state": "NC",
+    "zip": "27886",
+    "from": "listing source",
+    "line": "310 Mutual Blvd., Princeville, NC 27886"
+   },
+   "point": {
+    "lat": 35.890269,
+    "lon": -77.528197,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-quigless-clinic": {
+   "site": {
+    "street": "99 N Main St.",
+    "city": "Tarboro",
+    "state": "NC",
+    "zip": "27886",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "99 N Main St., Tarboro, NC, 27886",
+     "type": "Exact",
+     "matched": "99 N MAIN ST, TARBORO, NC, 27886",
+     "lat": 35.894669,
+     "lon": -77.532903,
+     "tiger_line_id": "90179173",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "065",
+     "tract": "021000",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "99 N Main St.",
+    "city": "Tarboro",
+    "state": "NC",
+    "zip": "27886",
+    "from": "listing source",
+    "line": "99 N Main St., Tarboro, NC 27886"
+   },
+   "point": {
+    "lat": 35.894669,
+    "lon": -77.532903,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-richard-b-harrison-community-library": {
+   "site": {
+    "street": "1313 New Bern Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27610",
+    "how": "street address printed on the page",
+    "url": "https://www.visitraleigh.com/listing/richard-b-harrison-community-library/59880/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1313 New Bern Ave., Raleigh, NC, 27610",
+     "type": "Exact",
+     "matched": "1313 NEW BERN AVE, RALEIGH, NC, 27610",
+     "lat": 35.780004,
+     "lon": -78.618767,
+     "tiger_line_id": "208353009",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050600",
+     "block": "2025",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1313 New Bern Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27610",
+    "from": "own website",
+    "line": "1313 New Bern Ave., Raleigh, NC 27610"
+   },
+   "point": {
+    "lat": 35.780004,
+    "lon": -78.618767,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-romare-bearden-park": {
+   "site": {
+    "street": "300 S. Church St.",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "url": "https://aahc.nc.gov/places/parks",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "300 S. Church St., Charlotte, NC, 28202",
+     "type": "Exact",
+     "matched": "300 S CHURCH ST, CHARLOTTE, NC, 28202",
+     "lat": 35.226582,
+     "lon": -80.846502,
+     "tiger_line_id": "70525067",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "000102",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "300 S. Church St.",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "from": "listing source",
+    "line": "300 S. Church St., Charlotte, NC 28202"
+   },
+   "point": {
+    "lat": 35.226582,
+    "lon": -80.846502,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-rosetta-c-baldwin-african-american-museum": {
+   "site": {
+    "street": "1408 Olga Ave.",
+    "city": "High Point",
+    "state": "NC",
+    "zip": "27260",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1408 Olga Ave., High Point, NC, 27260",
+     "type": "Exact",
+     "matched": "1408 OLGA AVE, HIGH POINT, NC, 27260",
+     "lat": 35.958009,
+     "lon": -79.98772,
+     "tiger_line_id": "131040484",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "081",
+     "tract": "013900",
+     "block": "3026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1408 Olga Ave.",
+    "city": "High Point",
+    "state": "NC",
+    "zip": "27260",
+    "from": "listing source",
+    "line": "1408 Olga Ave., High Point, NC 27260"
+   },
+   "point": {
+    "lat": 35.958009,
+    "lon": -79.98772,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-saint-augustine-s-university-historic-chapel": {
+   "site": {
+    "street": "1315 Oakwood Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27610",
+    "how": "street address printed on the page",
+    "url": "https://www.visitraleigh.com/listing/saint-augustines-university-historic-chapel/57804/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1315 Oakwood Ave., Raleigh, NC, 27610",
+     "type": "Non_Exact",
+     "matched": "1315 OAKWOOD AVE, RALEIGH, NC, 27601",
+     "lat": 35.78455,
+     "lon": -78.622632,
+     "tiger_line_id": "72508926",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050600",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1315 Oakwood Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27610",
+    "from": "own website",
+    "line": "1315 Oakwood Ave., Raleigh, NC 27610"
+   },
+   "point": {
+    "lat": 35.78455,
+    "lon": -78.622632,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r7-sandhills-family-heritage-association": {
+   "site": {
+    "street": "255 Vass Rd.",
+    "city": "Spring Lake",
+    "state": "NC",
+    "zip": "28390",
+    "url": "https://aahc.nc.gov/places/alumni-groups-and-foundations",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "562243711",
+    "NAME": "SANDHILLS FAMILY HERITAGE ASSOCIATION",
+    "STREET": "PO BOX 754",
+    "CITY": "SPRING LAKE",
+    "STATE": "NC",
+    "ZIP": "28390-0754",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200204",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202606",
+    "ASSET_CD": "5",
+    "INCOME_CD": "3",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "525234",
+    "INCOME_AMT": "72726",
+    "REVENUE_AMT": "72726",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "255 Vass Rd., Spring Lake, NC, 28390",
+     "type": "Exact",
+     "matched": "255 VASS RD, SPRING LAKE, NC, 28390",
+     "lat": 35.195549,
+     "lon": -78.991864,
+     "tiger_line_id": "640607583",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "051",
+     "tract": "003602",
+     "block": "1021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "255 Vass Rd.",
+    "city": "Spring Lake",
+    "state": "NC",
+    "zip": "28390",
+    "from": "listing source",
+    "line": "255 Vass Rd., Spring Lake, NC 28390"
+   },
+   "point": {
+    "lat": 35.195549,
+    "lon": -78.991864,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-second-ward-high-school-national-alumni-foundation-and-museu": {
+   "site": {
+    "street": "1905 Beatties Ford Rd.",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28216",
+    "url": "https://aahc.nc.gov/places/alumni-groups-and-foundations",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1905 Beatties Ford Rd., Charlotte, NC, 28216",
+     "type": "Exact",
+     "matched": "1905 BEATTIES FORD RD, CHARLOTTE, NC, 28216",
+     "lat": 35.261501,
+     "lon": -80.855077,
+     "tiger_line_id": "70477258",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "004600",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1905 Beatties Ford Rd.",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28216",
+    "from": "listing source",
+    "line": "1905 Beatties Ford Rd., Charlotte, NC 28216"
+   },
+   "point": {
+    "lat": 35.261501,
+    "lon": -80.855077,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-shelby-sit-ins-nc-civil-rights-trail": {
+   "site": {
+    "street": "104 E. Warren Street",
+    "city": "Shelby",
+    "state": "NC",
+    "zip": "",
+    "url": "https://aahc.nc.gov/programs/nc-civil-rights-trail/nc-civil-rights-virtual-trail/shelby-sit-ins-february-1960",
+    "read": "2026-11-21"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "104 E. Warren Street, Shelby, NC, ",
+     "type": "Exact",
+     "matched": "104 E WARREN ST, SHELBY, NC, 28150",
+     "lat": 35.290779,
+     "lon": -81.539273,
+     "tiger_line_id": "19318124",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "045",
+     "tract": "951000",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "104 E. Warren Street",
+    "city": "Shelby",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "104 E. Warren Street, Shelby, NC"
+   },
+   "point": {
+    "lat": 35.290779,
+    "lon": -81.539273,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-shotgun-house-legacy-site": {
+   "site": {
+    "street": "716 Humphrey Street",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27127",
+    "url": "https://aahc.nc.gov/places/house-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "716 Humphrey Street, Winston-Salem, NC, 27127",
+     "type": "Exact",
+     "matched": "716 HUMPHREY ST, WINSTON SALEM, NC, 27127",
+     "lat": 36.084609,
+     "lon": -80.232367,
+     "tiger_line_id": "84634823",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "067",
+     "tract": "000802",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "716 Humphrey Street",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "zip": "27127",
+    "from": "listing source",
+    "line": "716 Humphrey Street, Winston-Salem, NC 27127"
+   },
+   "point": {
+    "lat": 36.084609,
+    "lon": -80.232367,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-st-peter-s-ame-zion-church-nc-civil-rights-trail": {
+   "irs_bmf": {
+    "EIN": "561856651",
+    "NAME": "ST PETERS AME ZION CHURCH",
+    "CITY": "NEW BERN",
+    "STATE": "NC",
+    "ZIP": "28560-4068",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "199802",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "001000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X99Z",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "nc-r7-the-brooklyn-collective": {
+   "site": {
+    "street": "229 S Brevard St",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "how": "street address printed on the page",
+    "url": "https://www.charlottesgotalot.com/things-to-do/attractions/the-brooklyn-collective",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "229 S Brevard St, Charlotte, NC, 28202",
+     "type": "Exact",
+     "matched": "229 S BREVARD ST, CHARLOTTE, NC, 28202",
+     "lat": 35.22352,
+     "lon": -80.841471,
+     "tiger_line_id": "70487440",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "119",
+     "tract": "000101",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "229 S Brevard St",
+    "city": "Charlotte",
+    "state": "NC",
+    "zip": "28202",
+    "from": "own website",
+    "line": "229 S Brevard St, Charlotte, NC 28202"
+   },
+   "point": {
+    "lat": 35.22352,
+    "lon": -80.841471,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-usct-sculpture-park-at-forks-road": {
+   "site": {
+    "street": "3201 S. 17th St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "url": "https://www.wilmingtonandbeaches.com/blog/post/a-guide-to-wilmingtons-black-history-tours-and-attractions/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3201 S. 17th St., Wilmington, NC, ",
+     "type": "Exact",
+     "matched": "3201 S 17TH ST, WILMINGTON, NC, 28412",
+     "lat": 34.184208,
+     "lon": -77.91652,
+     "tiger_line_id": "637568447",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "129",
+     "tract": "012006",
+     "block": "2019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3201 S. 17th St.",
+    "city": "Wilmington",
+    "state": "NC",
+    "zip": "",
+    "from": "listing source",
+    "line": "3201 S. 17th St., Wilmington, NC"
+   },
+   "point": {
+    "lat": 34.184208,
+    "lon": -77.91652,
+    "match": "Exact"
+   }
+  },
+  "nc-r7-warren-county-community-center-nc-civil-rights-trail": {
+   "irs_bmf": {
+    "EIN": "464166839",
+    "NAME": "WARREN COUNTY COMMUNITY CENTER INCORPORATED",
+    "STREET": "PO BOX 5",
+    "CITY": "WARRENTON",
+    "STATE": "NC",
+    "ZIP": "27589-0005",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1230",
+    "RULING": "201502",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "5",
+    "INCOME_CD": "2",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "773089",
+    "INCOME_AMT": "24980",
+    "REVENUE_AMT": "24980",
+    "NTEE_CD": "S99",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
    }
   },
   "nc-shaw-university": {
@@ -69120,49 +74103,6 @@
     "match": "Exact"
    }
   },
-  "oh-fairfield-county-lancaster-housing-rehabilitation": {
-   "site": {
-    "street": "104 E Main Street",
-    "city": "Lancaster",
-    "state": "OH",
-    "zip": "43130",
-    "how": "street address printed on the page",
-    "url": "https://www.lancasterohio.gov/161/Community-Development",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "104 E Main Street, Lancaster, OH, 43130",
-     "type": "Exact",
-     "matched": "104 E MAIN ST, LANCASTER, OH, 43130",
-     "lat": 39.713674,
-     "lon": -82.60172,
-     "tiger_line_id": "37242664",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "045",
-     "tract": "032000",
-     "block": "4027",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "104 E Main Street",
-    "city": "Lancaster",
-    "state": "OH",
-    "zip": "43130",
-    "from": "own website",
-    "line": "104 E Main Street, Lancaster, OH 43130"
-   },
-   "point": {
-    "lat": 39.713674,
-    "lon": -82.60172,
-    "match": "Exact"
-   }
-  },
   "oh-fairfield-county-link-transit": {
    "site": {
     "street": "746 Lawrence Street",
@@ -70179,49 +75119,6 @@
     "lat": 41.236103,
     "lon": -80.822387,
     "match": "Non_Exact"
-   }
-  },
-  "oh-greene-county-health": {
-   "site": {
-    "street": "360 Wilson Drive",
-    "city": "Xenia",
-    "state": "OH",
-    "zip": "45385",
-    "how": "street address printed on the page",
-    "url": "https://www.gcph.info",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "360 Wilson Drive, Xenia, OH, 45385",
-     "type": "Exact",
-     "matched": "360 WILSON DR, XENIA, OH, 45385",
-     "lat": 39.699433,
-     "lon": -83.926144,
-     "tiger_line_id": "637167612",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "057",
-     "tract": "240500",
-     "block": "3010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "360 Wilson Drive",
-    "city": "Xenia",
-    "state": "OH",
-    "zip": "45385",
-    "from": "own website",
-    "line": "360 Wilson Drive, Xenia, OH 45385"
-   },
-   "point": {
-    "lat": 39.699433,
-    "lon": -83.926144,
-    "match": "Exact"
    }
   },
   "oh-hamilton-booker-t-washington-center": {
@@ -71326,6 +76223,49 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "oh-perry-county-district-library-rooms": {
+   "site": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "how": "street address printed on the page",
+    "url": "https://pcdl.org/node/102",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
+     "type": "Exact",
+     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
+     "lat": 39.713817,
+     "lon": -82.205983,
+     "tiger_line_id": "37366371",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "127",
+     "tract": "966200",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "from": "own website",
+    "line": "117 S. Jackson Street, New Lexington, OH 43764"
+   },
+   "point": {
+    "lat": 39.713817,
+    "lon": -82.205983,
+    "match": "Exact"
+   }
+  },
   "oh-perry-county-health": {
    "site": {
     "street": "2235 OH-13",
@@ -71477,47 +76417,6 @@
     "lat": 41.103115,
     "lon": -80.646866,
     "match": "Exact"
-   }
-  },
-  "oh-prince-hall-grand-lodge-of-ohio": {
-   "site": {
-    "street": "MWPHGLOH",
-    "city": "",
-    "state": "OH",
-    "zip": "",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "https://schema.org",
-     "@type": "LocalBusiness",
-     "image": [
-      "https://img1.wsimg.com/isteam/ip/c2ba069a-958f-4ba2-8069-7430b095262b/Hon.%20Maurio%20D%20Powell%2C%20I-44c5099.jpg"
-     ],
-     "@id": "http://c2ba069a.958f.4ba2.8069.7430b095262b.com",
-     "url": "https://phaohio.org",
-     "name": "Most Worshipful Prince Hall Grand Lodge of Ohio",
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "MWPHGLOH",
-      "addressCountry": ""
-     },
-     "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "39.9656482",
-      "longitude": "-82.98085170000002"
-     },
-     "telephone": "+1 614 221 6197"
-    },
-    "url": "https://phaohio.org/home",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "MWPHGLOH, , OH, ",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
    }
   },
   "oh-roott": {
@@ -73021,49 +77920,6 @@
    "point": {
     "lat": 41.517006,
     "lon": -81.615518,
-    "match": "Exact"
-   }
-  },
-  "oh-thriving-communities": {
-   "site": {
-    "street": "3850 Chagrin River Road",
-    "city": "Moreland Hills",
-    "state": "OH",
-    "zip": "44022",
-    "how": "street address printed on the page",
-    "url": "https://wrlandconservancy.org/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "3850 Chagrin River Road, Moreland Hills, OH, 44022",
-     "type": "Exact",
-     "matched": "3850 CHAGRIN RIVER RD, MORELAND HILLS, OH, 44022",
-     "lat": 41.453402,
-     "lon": -81.409185,
-     "tiger_line_id": "650916043",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "196300",
-     "block": "2007",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "3850 Chagrin River Road",
-    "city": "Moreland Hills",
-    "state": "OH",
-    "zip": "44022",
-    "from": "own website",
-    "line": "3850 Chagrin River Road, Moreland Hills, OH 44022"
-   },
-   "point": {
-    "lat": 41.453402,
-    "lon": -81.409185,
     "match": "Exact"
    }
   },
@@ -81837,49 +86693,6 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
-  "sd-brookings-juneteenth": {
-   "site": {
-    "street": "520 3rd Street, Suite 230",
-    "city": "Brookings",
-    "state": "SD",
-    "zip": "57006",
-    "how": "street address printed on the page",
-    "url": "https://www.cityofbrookings-sd.gov/m/newsflash/Home/Detail/5596",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "520 3rd Street, Suite 230, Brookings, SD, 57006",
-     "type": "Exact",
-     "matched": "520 3RD ST, BROOKINGS, SD, 57006",
-     "lat": 44.307851,
-     "lon": -96.796526,
-     "tiger_line_id": "193622965",
-     "side": "L",
-     "state_fips": "46",
-     "county_fips": "011",
-     "tract": "958804",
-     "block": "3015",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "520 3rd Street, Suite 230",
-    "city": "Brookings",
-    "state": "SD",
-    "zip": "57006",
-    "from": "own website",
-    "line": "520 3rd Street, Suite 230, Brookings, SD 57006"
-   },
-   "point": {
-    "lat": 44.307851,
-    "lon": -96.796526,
-    "match": "Exact"
-   }
-  },
   "sd-lss-center-for-new-americans": {
    "site": {
     "street": "705 East 41st Street, Suite 200, Sioux Falls, SD 57105",
@@ -87622,49 +92435,6 @@
    "point": {
     "lat": 33.027288,
     "lon": -96.711657,
-    "match": "Exact"
-   }
-  },
-  "tx-oak-cliff-christian-fcu": {
-   "site": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "how": "street address printed on the page",
-    "url": "https://occfcu.org/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1130 W. Camp Wisdom Road, Dallas, TX, 75232",
-     "type": "Exact",
-     "matched": "1130 W CAMP WISDOM RD, DALLAS, TX, 75232",
-     "lat": 32.662011,
-     "lon": -96.840538,
-     "tiger_line_id": "102952882",
-     "side": "L",
-     "state_fips": "48",
-     "county_fips": "113",
-     "tract": "011101",
-     "block": "2010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "from": "own website",
-    "line": "1130 W. Camp Wisdom Road, Dallas, TX 75232"
-   },
-   "point": {
-    "lat": 32.662011,
-    "lon": -96.840538,
     "match": "Exact"
    }
   },
@@ -95159,49 +99929,6 @@
     "match": "Exact"
    }
   },
-  "warrensville-heights-civic-senior-center": {
-   "site": {
-    "street": "4743 Richmond Road",
-    "city": "Warrensville Heights",
-    "state": "OH",
-    "zip": "44128",
-    "how": "street address printed on the page",
-    "url": "https://cityofwarrensville.com/201/Civic-Senior-Center",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "4743 Richmond Road, Warrensville Heights, OH, 44128",
-     "type": "Exact",
-     "matched": "4743 RICHMOND RD, WARRENSVILLE HEIGHTS, OH, 44128",
-     "lat": 41.431345,
-     "lon": -81.497821,
-     "tiger_line_id": "638213466",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "188107",
-     "block": "3001",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "4743 Richmond Road",
-    "city": "Warrensville Heights",
-    "state": "OH",
-    "zip": "44128",
-    "from": "own website",
-    "line": "4743 Richmond Road, Warrensville Heights, OH 44128"
-   },
-   "point": {
-    "lat": 41.431345,
-    "lon": -81.497821,
-    "match": "Exact"
-   }
-  },
   "warrensville-heights-library": {
    "site": {
     "street": "4415 Northfield Road",
@@ -95408,49 +100135,6 @@
     "match": "Exact"
    }
   },
-  "west-dayton-development-trust-fund-board": {
-   "site": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "how": "street address printed on the page",
-    "url": "https://daytonohio.gov/1339/West-Dayton-Development-Trust-Fund-Advis",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "101 W 3rd Street, Dayton, OH, 45402",
-     "type": "Exact",
-     "matched": "101 W 3RD ST, DAYTON, OH, 45402",
-     "lat": 39.759285,
-     "lon": -84.193692,
-     "tiger_line_id": "143571354",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "113",
-     "tract": "001501",
-     "block": "3026",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "from": "own website",
-    "line": "101 W 3rd Street, Dayton, OH 45402"
-   },
-   "point": {
-    "lat": 39.759285,
-    "lon": -84.193692,
-    "match": "Exact"
-   }
-  },
   "west-dayton-dml-west-branch": {
    "site": {
     "street": "300 Abbey Ave.",
@@ -95648,49 +100332,6 @@
    "point": {
     "lat": 39.74816,
     "lon": -84.239822,
-    "match": "Exact"
-   }
-  },
-  "west-dayton-gdrc": {
-   "site": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "how": "street address printed on the page",
-    "url": "https://www.daytonohio.gov/422",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "101 W 3rd Street, Dayton, OH, 45402",
-     "type": "Exact",
-     "matched": "101 W 3RD ST, DAYTON, OH, 45402",
-     "lat": 39.759285,
-     "lon": -84.193692,
-     "tiger_line_id": "143571354",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "113",
-     "tract": "001501",
-     "block": "3026",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "101 W 3rd Street",
-    "city": "Dayton",
-    "state": "OH",
-    "zip": "45402",
-    "from": "own website",
-    "line": "101 W 3rd Street, Dayton, OH 45402"
-   },
-   "point": {
-    "lat": 39.759285,
-    "lon": -84.193692,
     "match": "Exact"
    }
   },
