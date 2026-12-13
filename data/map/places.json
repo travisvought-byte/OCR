@@ -628,13 +628,6 @@
 ]
 ],
 "FL|American Beach (Amelia Island), Nassau County, Florida": [],
-"FL|Apopka, Florida": [
-[
-28.6762,
--81.5119,
-"Apopka"
-]
-],
 "FL|Bartow, Florida": [
 [
 27.8964,
@@ -647,13 +640,6 @@
 28.9169,
 -82.4582,
 "Beverly Hills"
-]
-],
-"FL|Boynton Beach, Florida": [
-[
-26.5253,
--80.0664,
-"Boynton Beach"
 ]
 ],
 "FL|Bradenton, Florida": [
@@ -698,20 +684,6 @@
 "Cocoa"
 ]
 ],
-"FL|Coral Springs, Florida": [
-[
-26.2712,
--80.2706,
-"Coral Springs"
-]
-],
-"FL|Davie, Florida": [
-[
-26.0629,
--80.2331,
-"Davie"
-]
-],
 "FL|Daytona Beach, Florida": [
 [
 29.2108,
@@ -747,14 +719,6 @@
 "Eatonville"
 ]
 ],
-"FL|Edgewater, Florida": [
-[
-28.9889,
--80.9023,
-"Edgewater"
-]
-],
-"FL|Fern Beach, Florida": [],
 "FL|Fort Lauderdale, Florida": [
 [
 26.1223,
@@ -790,13 +754,6 @@
 "Gainesville"
 ]
 ],
-"FL|Greenwood, Florida": [
-[
-30.8702,
--85.1619,
-"Greenwood"
-]
-],
 "FL|Hialeah, Florida": [
 [
 25.8576,
@@ -809,20 +766,6 @@
 26.0112,
 -80.1495,
 "Hollywood"
-]
-],
-"FL|Homestead, Florida": [
-[
-25.4687,
--80.4776,
-"Homestead"
-]
-],
-"FL|Inverness, Florida": [
-[
-28.8358,
--82.3304,
-"Inverness"
 ]
 ],
 "FL|Jacksonville, Florida": [
@@ -846,14 +789,6 @@
 "Lake Placid"
 ]
 ],
-"FL|Land O Lakes, Florida": [],
-"FL|Lauderdale Lakes, Florida": [
-[
-26.1665,
--80.2084,
-"Lauderdale Lakes"
-]
-],
 "FL|Lauderhill, Florida": [
 [
 26.1404,
@@ -868,26 +803,11 @@
 "Leesburg"
 ]
 ],
-"FL|Lehigh Acres, Florida": [
-[
-26.6254,
--81.6248,
-"Lehigh Acres"
-]
-],
-"FL|Lithia, Florida": [],
 "FL|Live Oak, Florida": [
 [
 30.295,
 -82.984,
 "Live Oak"
-]
-],
-"FL|Melbourne, Florida": [
-[
-28.0836,
--80.6081,
-"Melbourne"
 ]
 ],
 "FL|Miami Gardens, Florida": [
@@ -925,7 +845,6 @@
 "Miramar"
 ]
 ],
-"FL|New Smyrna, Florida": [],
 "FL|North Miami, Florida": [
 [
 25.8901,
@@ -940,7 +859,6 @@
 "North Palm Beach"
 ]
 ],
-"FL|Oneco, Florida": [],
 "FL|Opa-locka, Florida": [
 [
 25.9023,
@@ -953,13 +871,6 @@
 25.9023,
 -80.2503,
 "Opa-locka"
-]
-],
-"FL|Orange Park, Florida": [
-[
-30.1661,
--81.7065,
-"Orange Park"
 ]
 ],
 "FL|Orlando, Florida": [
@@ -997,7 +908,6 @@
 "Palm Coast"
 ]
 ],
-"FL|Patrick AFB, Florida": [],
 "FL|Pensacola, Florida": [
 [
 30.4213,
@@ -1012,20 +922,6 @@
 "Plantation"
 ]
 ],
-"FL|Pompano Beach, Florida": [
-[
-26.2379,
--80.1248,
-"Pompano Beach"
-]
-],
-"FL|Port Orange, Florida": [
-[
-29.1383,
--80.9956,
-"Port Orange"
-]
-],
 "FL|Port St. Lucie, Florida": [
 [
 27.2939,
@@ -1033,39 +929,11 @@
 "Port Saint Lucie"
 ]
 ],
-"FL|Quincy, Florida": [
-[
-30.5871,
--84.5833,
-"Quincy"
-]
-],
-"FL|Riverview, Florida": [
-[
-27.8661,
--82.3265,
-"Riverview"
-]
-],
-"FL|Rockledge, Florida": [
-[
-28.3508,
--80.7253,
-"Rockledge"
-]
-],
 "FL|Royal Palm Beach, Florida": [
 [
 26.7084,
 -80.2306,
 "Royal Palm Beach"
-]
-],
-"FL|Sanford, Florida": [
-[
-28.8006,
--81.2731,
-"Sanford"
 ]
 ],
 "FL|Sarasota, Florida": [
@@ -1118,39 +986,11 @@
 "Tallahassee"
 ]
 ],
-"FL|Tamarac, Florida": [
-[
-26.2129,
--80.2498,
-"Tamarac"
-]
-],
 "FL|Tampa, Florida": [
 [
 27.9475,
 -82.4584,
 "Tampa"
-]
-],
-"FL|Temple Terrace, Florida": [
-[
-28.0353,
--82.3893,
-"Temple Terrace"
-]
-],
-"FL|Valrico, Florida": [
-[
-27.9379,
--82.2364,
-"Valrico"
-]
-],
-"FL|Vero Beach, Florida": [
-[
-27.6386,
--80.3973,
-"Vero Beach"
 ]
 ],
 "FL|West Palm Beach, Florida": [
@@ -3182,25 +3022,11 @@
 "Albany"
 ]
 ],
-"NY|Amherst, New York": [
-[
-42.9784,
--78.7998,
-"Amherst"
-]
-],
 "NY|Auburn, New York": [
 [
 42.9317,
 -76.5661,
 "Auburn"
-]
-],
-"NY|Bay Shore, New York": [
-[
-40.7251,
--73.2454,
-"Bay Shore"
 ]
 ],
 "NY|Binghamton, New York": [
@@ -3301,13 +3127,6 @@
 "Chappaqua"
 ]
 ],
-"NY|Clifton Park, New York": [
-[
-42.8656,
--73.7709,
-"Clifton Park"
-]
-],
 "NY|Corona, New York": [
 [
 40.7471,
@@ -3329,13 +3148,6 @@
 "Elmont"
 ]
 ],
-"NY|Elmsford, New York": [
-[
-41.0551,
--73.8201,
-"Elmsford"
-]
-],
 "NY|Far Rockaway, New York": [
 [
 40.6054,
@@ -3350,13 +3162,6 @@
 "New York City"
 ]
 ],
-"NY|Freeport, New York": [
-[
-40.6576,
--73.5832,
-"Freeport"
-]
-],
 "NY|Garden City, New York": [
 [
 40.7268,
@@ -3369,13 +3174,6 @@
 43.3095,
 -73.644,
 "Glens Falls"
-]
-],
-"NY|Great Neck, New York": [
-[
-40.8007,
--73.7285,
-"Great Neck"
 ]
 ],
 "NY|Harlem, Brooklyn and Queens, New York": [
@@ -3434,13 +3232,6 @@
 "Hollis"
 ]
 ],
-"NY|Hudson, New York": [
-[
-42.2529,
--73.791,
-"Hudson"
-]
-],
 "NY|Huntington, New York": [
 [
 40.8681,
@@ -3476,13 +3267,6 @@
 "Laurelton"
 ]
 ],
-"NY|Lawrence, New York": [
-[
-40.6157,
--73.7296,
-"Lawrence"
-]
-],
 "NY|Menands, New York": [
 [
 42.692,
@@ -3509,13 +3293,6 @@
 40.9126,
 -73.8371,
 "Mount Vernon"
-]
-],
-"NY|New City, New York": [
-[
-41.1476,
--73.9893,
-"New City"
 ]
 ],
 "NY|New Hyde Park, New York": [
@@ -3631,13 +3408,6 @@
 "Queens"
 ]
 ],
-"NY|Riverhead, New York": [
-[
-40.917,
--72.662,
-"Riverhead"
-]
-],
 "NY|Rochester, New York": [
 [
 43.1548,
@@ -3673,25 +3443,11 @@
 "New York City"
 ]
 ],
-"NY|Scarsdale, New York": [
-[
-41.0051,
--73.7846,
-"Scarsdale"
-]
-],
 "NY|Shoreham, New York": [
 [
 40.9573,
 -72.9076,
 "Shoreham"
-]
-],
-"NY|Southampton, New York": [
-[
-40.8843,
--72.3895,
-"Southampton"
 ]
 ],
 "NY|Spring Valley, New York": [
@@ -3749,20 +3505,6 @@
 40.8499,
 -73.8664,
 "The Bronx"
-]
-],
-"NY|Tuxedo Park, New York": [
-[
-41.201,
--74.21,
-"Tuxedo Park"
-]
-],
-"NY|Westbury, New York": [
-[
-40.7557,
--73.5876,
-"Westbury"
 ]
 ],
 "NY|Westchester County, New York": [
@@ -4328,13 +4070,6 @@
 "Abilene"
 ]
 ],
-"TX|Amarillo, Texas": [
-[
-35.222,
--101.8313,
-"Amarillo"
-]
-],
 "TX|Arlington, Texas": [
 [
 32.7357,
@@ -4405,7 +4140,6 @@
 "Coppell"
 ]
 ],
-"TX|Corp Christi, Texas": [],
 "TX|Crosby, Texas": [
 [
 29.9119,
@@ -4449,13 +4183,6 @@
 "El Paso"
 ]
 ],
-"TX|Forney, Texas": [
-[
-32.7482,
--96.4719,
-"Forney"
-]
-],
 "TX|Fort Davis, Texas": [
 [
 30.5882,
@@ -4470,25 +4197,11 @@
 "Fort Worth"
 ]
 ],
-"TX|Frisco, Texas": [
-[
-33.1507,
--96.8236,
-"Frisco"
-]
-],
 "TX|Galveston, Texas": [
 [
 29.3013,
 -94.7977,
 "Galveston"
-]
-],
-"TX|Garland, Texas": [
-[
-32.9126,
--96.6389,
-"Garland"
 ]
 ],
 "TX|Hawkins, Texas": [
@@ -4547,27 +4260,6 @@
 "Killeen"
 ]
 ],
-"TX|Lancaster, Texas": [
-[
-32.5921,
--96.7561,
-"Lancaster"
-]
-],
-"TX|Lewisville, Texas": [
-[
-33.0462,
--96.9942,
-"Lewisville"
-]
-],
-"TX|Mansfield, Texas": [
-[
-32.5632,
--97.1417,
-"Mansfield"
-]
-],
 "TX|Marshall, Texas": [
 [
 32.5449,
@@ -4582,25 +4274,11 @@
 "Melissa"
 ]
 ],
-"TX|Mesquite, Texas": [
-[
-32.7668,
--96.5992,
-"Mesquite"
-]
-],
 "TX|Missouri City, Texas": [
 [
 29.6186,
 -95.5377,
 "Missouri City"
-]
-],
-"TX|New Boston, Texas": [
-[
-33.4598,
--94.4155,
-"New Boston"
 ]
 ],
 "TX|Pflugerville, Texas": [
@@ -4652,13 +4330,6 @@
 "Rosenberg"
 ]
 ],
-"TX|Rowlett, Texas": [
-[
-32.9029,
--96.5639,
-"Rowlett"
-]
-],
 "TX|San Antonio, Texas": [
 [
 29.4241,
@@ -4680,26 +4351,12 @@
 "Southlake"
 ]
 ],
-"TX|Spring, Texas": [
-[
-30.0799,
--95.4172,
-"Spring"
-]
-],
 "TX|Statewide": [],
 "TX|Terrell, Texas": [
 [
 32.736,
 -96.2753,
 "Terrell"
-]
-],
-"TX|Tomball, Texas": [
-[
-30.0972,
--95.6161,
-"Tomball"
 ]
 ],
 "TX|Tyler, Texas": [
@@ -4709,19 +4366,11 @@
 "Tyler"
 ]
 ],
-"TX|Universal Cty, Texas": [],
 "TX|Waco, Texas": [
 [
 31.5493,
 -97.1467,
 "Waco"
-]
-],
-"TX|Wylie, Texas": [
-[
-33.0151,
--96.5389,
-"Wylie"
 ]
 ],
 "UT|Holladay, Utah": [
