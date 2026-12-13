@@ -17,7 +17,8 @@ one of the named Black organizations: NAACP branches, Urban Leagues, the Divine 
 Jack and Jill and the like), it is a charity, civic group, business league, social club, fraternal society or
 veterans' group in good standing, it is not a private foundation or a congregation, its name does not say its work is
 in another country, it has filed with the IRS since 2022, and either its own website loads over https or it gave the
-IRS a phone number. A small group's street (income and assets both under $50,000) is never kept: it is often a home.
+IRS a phone number (a chapter of a national Black organization with neither is listed with the national website,
+which points people to chapters). A small group's street (income and assets both under $50,000) is never kept: it is often a home.
 The in-care-of name names a person and is never kept. PO boxes get no map point.
 
 Colleges are listed when the federal file flags them as an HBCU, or at least 40 percent of their undergraduates are
@@ -866,7 +867,34 @@ def place_of(city, st):
     return f'{city_name(city)}, {STATES[st]["name"]}'
 
 
-def group_listing(o, site, st):
+# A chapter of a national Black organization that gives the IRS no phone or website (most file the short 990-N) is
+# still listed, with a way to reach it: the national organization's own website, which points people to chapters.
+# The national site has to load when the build runs, or the chapter is left out as before.
+PARENTS = (
+    (r"\bnaacp\b|advancement of colored people", 'the NAACP', 'https://naacp.org/'),
+    (r"\burban league\b", 'the National Urban League', 'https://nul.org/'),
+    (r"\b(100|one hundred) black men\b", '100 Black Men of America', 'https://100blackmen.org/'),
+    (r"\bnational council of negro women\b", 'the National Council of Negro Women', 'https://ncnw.org/'),
+    (r"\balpha phi alpha\b", 'Alpha Phi Alpha', 'https://apa1906.net/'),
+    (r"\balpha kappa alpha\b", 'Alpha Kappa Alpha', 'https://aka1908.com/'),
+    (r"\bkappa alpha psi\b", 'Kappa Alpha Psi', 'https://kappaalphapsi1911.com/'),
+    (r"\bomega psi phi\b", 'Omega Psi Phi', 'https://oppf.org/'),
+    (r"\bdelta sigma theta\b", 'Delta Sigma Theta', 'https://www.deltasigmatheta.org/'),
+    (r"\bphi beta sigma\b", 'Phi Beta Sigma', 'https://pbs1914.org/'),
+    (r"\bzeta phi beta\b", 'Zeta Phi Beta', 'https://zphib1920.org/'),
+    (r"\bsigma gamma rho\b", 'Sigma Gamma Rho', 'https://sgrho1922.org/'),
+    (r"\biota phi theta\b", 'Iota Phi Theta', 'https://iotaphitheta.org/'),
+    (r"\bthe links\b|\blinks,? inc", 'The Links', 'https://linksinc.org/'),
+    (r"\bjack (and|&) jill\b", 'Jack and Jill of America', 'https://jackandjillinc.org/'),
+)
+
+
+def parent_of(o):
+    text = f"{o.get('name990', '')} {o['name']} {o['alt']}"
+    return next(((label, url) for rx, label, url in PARENTS if re.search(rx, text, re.I)), None)
+
+
+def group_listing(o, site, st, parent=None):
     city = city_name(o['city'])
     sub = o['sub']
     need = need_for(f"{o['name']} {o['alt']}", o['ntee'], sub)
@@ -881,12 +909,17 @@ def group_listing(o, site, st):
         start = f'Visit its website, or call {o["phone"]}.'
     elif site:
         start = 'Visit its website for programs, meetings and how to take part.'
-    else:
+    elif o['phone']:
         start = f'Call {o["phone"]}.'
+    else:
+        start = (f'It gives the IRS no phone or website of its own: reach it through {parent[0]}, whose national website '
+                 'points people to local chapters.')
     row = {'id': f'{st.lower()}-irs-{o["ein"]}', 'name': display_name(o), 'place': place_of(o['city'], st), 'need': need,
            'what': what, 'who': f'Based in {city} (IRS record)', 'start': start, 'phone': o['phone'],
-           'url': site or IRS_SEARCH, 'site': site, 'source': BMF.format(st=st.lower()), 'checked': TODAY,
-           'reg': 'irs', 'ein': o['ein'], 'bmf': o['bmf']}
+           'url': site or (parent[1] if parent and not o['phone'] else IRS_SEARCH), 'site': site,
+           'source': BMF.format(st=st.lower()), 'checked': TODAY, 'reg': 'irs', 'ein': o['ein'], 'bmf': o['bmf']}
+    if parent and not site and not o['phone']:
+        row['parent'] = {'name': parent[0], 'url': parent[1]}
     for k in ('mission', 'filed', 'return', 'postcard', 'name990'):
         if o.get(k):
             row.setdefault('irs_returns', {})[k] = html.unescape(o[k]) if isinstance(o[k], str) else o[k]
@@ -941,7 +974,7 @@ def build(src, states):
     for o in living.values():
         if o['url'] and uses[o['url']] > 2:
             o['url'] = ''
-    urls = sorted({o['url'] for o in living.values() if o['url']} |
+    urls = sorted({o['url'] for o in living.values() if o['url']} | {url for _, _, url in PARENTS} |
                   {clean_url(c['ipeds'].get('WEBADDR', '')) for rows in colleges.values() for c in rows} - {''})
     answers = check_all(urls)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -950,13 +983,22 @@ def build(src, states):
         for o in sorted((o for o in living.values() if o['state'] == st), key=lambda o: o['ein']):
             site = o['url'] if answers.get(o['url']) else ''
             # Some false matches only show once the name is title-cased ("AME Rican Legion").
-            if (site or o['phone']) and not NOT_HERE.search(display_name(o)):
-                rows.append(group_listing(o, site, st))
+            parent = None if (site or o['phone']) else parent_of(o)
+            if parent and not answers.get(parent[1]):
+                parent = None
+            if (site or o['phone'] or parent) and not NOT_HERE.search(display_name(o)):
+                rows.append(group_listing(o, site, st, parent))
+        # Chapters filed at their national office (all of a sorority's chapters at its Chicago headquarters ZIP, say) do
+        # not say where the chapter meets, so they are left out.
+        central = Counter((r['parent']['name'], r['bmf'].get('ZIP', '')) for r in rows if 'parent' in r)
+        rows = [r for r in rows if 'parent' not in r or central[(r['parent']['name'], r['bmf'].get('ZIP', ''))] <= 3]
         # The same group under two EINs (a chapter and its foundation filing alike) is listed once.
         seen, kept = {}, []
         for r in sorted(rows, key=lambda r: (-bool(r['site']), -bool(r['phone']), r['id'])):
             legal = re.sub(r'\b(inc|incorporated|corp|corporation|the)\b', '', r['bmf'].get('NAME', r['name']).lower())
             k = (re.sub(r'[^a-z0-9]', '', legal), r['place'])
+            if 'parent' in r:   # chapters share the national legal name: tell them apart by their chapter name
+                k = k + (r['name'].lower(),)
             # Projects of one group filed under its name (housing funds, chapters' foundations) share its phone.
             k2 = (r['phone'], re.sub(r'[^a-z0-9]', '', legal)[:24], r['place']) if r['phone'] else None
             if k not in seen and (k2 is None or k2 not in seen):

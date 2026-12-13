@@ -821,5 +821,753 @@
   "url": "https://100blackmenmetrobr.org/",
   "source": "https://100blackmenmetrobr.org/programs/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "la-trail-saint-augustine-catholic-church",
+  "name": "Saint Augustine Catholic Church",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Built in 1841-1842 at the request of Free People of Color and others, the church is described by the state trail page as one of the oldest U.S. churches for Black Catholics. In the 'War of the Pews' before its 1842 dedication, Free People of Color bought most of the pews and gave the side-aisle pews to enslaved people for worship. Homer Plessy and civil rights attorney A. P. Tureaud Sr. were members, and the church became the spiritual center of Faubourg Treme. It stands at 1210 Governor Nicholls St., New Orleans, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "504-525-5934",
+  "url": "https://www.staugchurch.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/saint-augustine-catholic-church",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1210 Governor Nicholls St.",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70116"
+  }
+ },
+ {
+  "id": "la-trail-st-louis-cemeteries-no-1-2",
+  "name": "St. Louis Cemeteries No. 1 & 2",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "St. Louis Cemetery No. 1 opened in 1789 and No. 2 in 1823; both are on the National Register of Historic Places. Ernest 'Dutch' Morial, the first African American mayor of New Orleans, is buried here. Homer Plessy, whose arrest in a 'whites only' rail car led to the 1896 Plessy v. Ferguson ruling, is buried in No. 1. It stands at 425 Basin St., New Orleans, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "504-596-3050",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/st-louis-cemeteries-no-1-2",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/st-louis-cemeteries-no-1-2",
+  "checked": "2026-11-26",
+  "given_address": {
+   "street": "425 Basin St.",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70112"
+  }
+ },
+ {
+  "id": "la-trail-french-market",
+  "name": "The French Market",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The market has stood on the same site since 1791, and the trail page says enslaved Black people, Free People of Color, Native Americans and white residents traded goods there as early as the 1700s. It quotes historian Mary Gehman on the uncommon careers open to free men of color in New Orleans. The Bazaar section, designed by architect Joseph Abeilard, was built in 1870, destroyed by a 1915 hurricane and rebuilt in 1930. It stands at 1008 N. Peters St., New Orleans, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "504-522-2621",
+  "url": "https://www.frenchmarket.org",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/french-market",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1008 N. Peters St.",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70116"
+  }
+ },
+ {
+  "id": "la-trail-congo-square",
+  "name": "Congo Square",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "In colonial times enslaved and free Black people gathered at Congo Square on Sundays to trade, perform African songs and dances and play drums, which the trail page credits with helping lay the foundations of jazz. Many of those brought to French and Spanish Louisiana came from the Senegambia region and kept its culture. The square now sits inside Armstrong Park in Faubourg Treme. It stands at 901 N. Rampart St., New Orleans, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "504-589-4841",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/congo-square",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/congo-square",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "901 N. Rampart St.",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70116"
+  }
+ },
+ {
+  "id": "la-trail-george-and-leah-mckenna-museum-african-american-ar",
+  "name": "The George and Leah McKenna Museum of African American Art",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum collects, interprets and preserves visual art by people of African descent in North America and beyond. It shows emerging artists alongside established masters of African Diaspora fine art. It stands at 2003 Carondelet St., New Orleans, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "504-323-5074",
+  "url": "https://www.mckennamuseum.com/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/george-and-leah-mckenna-museum-african-american-art",
+  "checked": "2026-11-04",
+  "given_address": {
+   "street": "2003 Carondelet St.",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70130"
+  }
+ },
+ {
+  "id": "la-trail-mahalia-jacksons-gravesite",
+  "name": "Mahalia Jackson's gravesite, Providence Park Cemetery",
+  "place": "Metairie, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Gospel singer Mahalia Jackson grew up in New Orleans' Carrollton neighborhood and began singing at Mt. Moriah Baptist Church before moving to Chicago at 16. Her 1948 recording 'Move On Up A Little Higher' made her famous; she was the first gospel singer to perform at Carnegie Hall (1952) and sang at the 1963 March on Washington and Dr. Martin Luther King Jr.'s funeral. She died in 1972 and is buried at Providence Park Cemetery. It stands at 8200 Airline Dr., Metairie, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "504-464-0541",
+  "url": "https://www.providenceparknola.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/mahalia-jacksons-gravesite",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8200 Airline Dr.",
+   "city": "Metairie",
+   "state": "LA",
+   "zip": "70003"
+  }
+ },
+ {
+  "id": "la-trail-laura-plantation",
+  "name": "Laura Plantation",
+  "place": "Vacherie, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Built in 1805, the French Creole plantation's tour covers the white and Black Creole families who lived there and the skilled work of enslaved West Africans. Several original slave cabins are preserved among eleven buildings on the National Register of Historic Places. Folklorist Alcee Fortier recorded the West African Compair Lapin (Br'er Rabbit) stories here in the 1870s. It stands at 2247 Hwy. 18, Vacherie, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "888-799-7690",
+  "url": "https://www.lauraplantation.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/laura-plantation",
+  "checked": "2026-11-11",
+  "given_address": {
+   "street": "2247 Hwy. 18",
+   "city": "Vacherie",
+   "state": "LA",
+   "zip": "70090"
+  }
+ },
+ {
+  "id": "la-trail-river-road-african-american-museum",
+  "name": "River Road African American Museum",
+  "place": "Donaldsonville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum covers slavery and African American life in the sugar parishes around Donaldsonville, including freedom stories from Southeastern Louisiana's Underground Railroad. Exhibits address rural Black doctors, Creole life, the rural roots of jazz, Black inventors, folk artists and Reconstruction. For genealogy research it holds inventories naming more than 5,000 enslaved people from Louisiana plantations. It stands at 406 Charles St., Donaldsonville, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-474-5553",
+  "url": "https://www.riverroadaam.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/river-road-african-american-museum",
+  "checked": "2026-11-30",
+  "given_address": {
+   "street": "406 Charles St.",
+   "city": "Donaldsonville",
+   "state": "LA",
+   "zip": "70346"
+  }
+ },
+ {
+  "id": "la-trail-tangipahoa-african-american-heritage-museum",
+  "name": "Tangipahoa African American Heritage Museum",
+  "place": "Hammond, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum has eight galleries covering the Florida Parishes, the Underground Railroad, African American figures in music and sports, inventors such as Garrett Morgan, and early African cultures, plus a genealogy lab built by Southeastern Louisiana University. A set of 26 murals traces African American history from West Africa and the Middle Passage through Reconstruction, Jim Crow and the Civil Rights movement. It stands at 1600 Phoenix Square, Hammond, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "985-542-4259",
+  "url": "https://www.taahm.org",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/tangipahoa-african-american-heritage-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1600 Phoenix Square",
+   "city": "Hammond",
+   "state": "LA",
+   "zip": "70404"
+  }
+ },
+ {
+  "id": "la-trail-louisiana-state-capitol",
+  "name": "Louisiana State Capitol",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "In August 1967 the Bogalusa to Baton Rouge March, led by civil rights leader A. Z. Young to protest racial injustice, ended on the Capitol steps. A bust of P. B. S. Pinchback stands in the front lobby; the trail page says he became the first African American governor in U.S. history, serving 35 days in 1872 after Governor Warmoth's removal. Pinchback had been a captain in the 1st Louisiana Native Guards and a state senator. It stands at 900 North Third Street, Baton Rouge, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-342-7317",
+  "url": "https://www.crt.state.la.us/tourism/welcome-centers/state-capitol/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/louisiana-state-capitol",
+  "checked": "2026-11-20",
+  "given_address": {
+   "street": "900 North Third Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-trail-port-hudson-state-historic-site-and-battlefield",
+  "name": "Port Hudson State Historic Site",
+  "place": "Jackson, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Port Hudson saw the first major combat use of African American troops in the Civil War, when Louisiana Native Guard regiments recruited from formerly enslaved people and free people of color in the New Orleans area joined the 1863 Union assaults. After the siege the garrison became a recruiting center for Black troops; the trail page says more than 180,000 African Americans eventually enlisted. It stands at 236 Hwy. 61, Jackson, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "888-677-3400",
+  "url": "https://www.lastateparks.com/port-hudson-state-historic-site",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/port-hudson-state-historic-site-and-battlefield",
+  "checked": "2026-11-19",
+  "given_address": {
+   "street": "236 Hwy. 61",
+   "city": "Jackson",
+   "state": "LA",
+   "zip": "70748"
+  }
+ },
+ {
+  "id": "la-trail-black-heritage-gallery",
+  "name": "Black Heritage Gallery",
+  "place": "Lake Charles, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The gallery, in the 1912 Central School Arts and Humanities Center, presents African American contributions to Southwest Louisiana's history and culture through rotating exhibits by local and national artists. Its foundation hosts the annual spring Black Heritage Festival with gospel, zydeco, blues and spoken word. It stands at 1001 Ryan St., Lake Charles, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "337-488-0567",
+  "url": "https://blackheritagegallery.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/black-heritage-gallery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1001 Ryan St.",
+   "city": "Lake Charles",
+   "state": "LA",
+   "zip": "70601"
+  }
+ },
+ {
+  "id": "la-trail-creole-heritage-folklife-center",
+  "name": "Creole Heritage Folklife Center",
+  "place": "Opelousas, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Folklorist Rebecca Henry, a sharecropper's daughter from Leonville, gathered family records, photographs and artifacts documenting her parents and grandparents, who were tenant farmers. The center, in a rustic old house, presents African American rural life in the first half of the 20th century for local youth and visitors. It stands at 1113 West Vine St., Opelousas, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "337-407-0250",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/creole-heritage-folklife-center",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/creole-heritage-folklife-center",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1113 West Vine St.",
+   "city": "Opelousas",
+   "state": "LA",
+   "zip": "70570"
+  }
+ },
+ {
+  "id": "la-trail-arna-bontemps-home",
+  "name": "Arna Bontemps Home",
+  "place": "Alexandria, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The turn-of-the-20th-century house is a memorial to writer Arna Wendell Bontemps, whose family left Alexandria when he was a boy. A novelist, poet, playwright and historian who opposed segregation, he was a leading figure of the 1920s Harlem Renaissance and later head librarian at Fisk University. The trail page says the museum is now closed, but the restored exterior and a marker can be viewed. It stands at 1327 3rd St., Alexandria, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "318-704-6462",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/arna-bontemps-home",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/arna-bontemps-home",
+  "checked": "2026-12-06",
+  "given_address": {
+   "street": "1327 3rd St.",
+   "city": "Alexandria",
+   "state": "LA",
+   "zip": "71301"
+  }
+ },
+ {
+  "id": "la-trail-st-augustine-church",
+  "name": "St. Augustine Church",
+  "place": "Natchez, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Built by Nicholas Augustin Metoyer, St. Augustine is described by the state trail page as the first Catholic church in the U.S. founded, financed and built by African Americans for their own use, by free people of color with their own money. Sacristy displays cover the Cane River Creoles, including Metoyer's land donation for the church, and his portrait hangs inside. It stands at 2262 Hwy. 484, Natchez, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "318-379-2521",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/st-augustine-church",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/st-augustine-church",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2262 Hwy. 484",
+   "city": "Natchez",
+   "state": "LA",
+   "zip": "71456"
+  }
+ },
+ {
+  "id": "la-trail-cane-river-creole-national-historic-park",
+  "name": "Cane River Creole National Historical Park",
+  "place": "Natchitoches, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Established by Congress in 1994, the park includes Oakland Plantation and parts of Magnolia Plantation, with 63 historic structures and plantation records. It interprets plantation slavery and the blend of French and African cultures that formed Cane River's Creole society, from colonial times through the Civil War and later out-migration. It stands at 400 Rapides Dr., Natchitoches, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-352-0383",
+  "url": "https://www.nps.gov/cari",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/cane-river-creole-national-historic-park",
+  "checked": "2026-11-13",
+  "given_address": {
+   "street": "400 Rapides Dr.",
+   "city": "Natchitoches",
+   "state": "LA",
+   "zip": "71457"
+  }
+ },
+ {
+  "id": "la-trail-melrose-plantation",
+  "name": "Melrose Plantation",
+  "place": "Melrose, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Melrose, formerly Yucca Plantation, was the original seat of the Afro-Creole Metoyer family, descended from Claude Thomas Pierre Metoyer and Marie-Therese Coin-Coin. Coin-Coin, formerly enslaved, owned and ran the plantation and became a wealthy landowner. The grounds include the African House, and folk artist Clementine Hunter later lived here and painted murals inside it. It stands at 533 Hwy. 119, Melrose, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-379-0055",
+  "url": "https://www.melroseplantation.org",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/melrose-plantation",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "533 Hwy. 119",
+   "city": "Melrose",
+   "state": "LA",
+   "zip": "71452"
+  }
+ },
+ {
+  "id": "la-trail-multicultural-center-south",
+  "name": "Multicultural Center of the South",
+  "place": "Shreveport, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The center's art exhibits include paintings by folk artist Clementine Hunter. It stands at 520 Spring Street, Shreveport, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "318-424-1380",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/multicultural-center-south",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/multicultural-center-south",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "520 Spring Street",
+   "city": "Shreveport",
+   "state": "LA",
+   "zip": "71101"
+  }
+ },
+ {
+  "id": "la-trail-southern-museum-art-shreveport",
+  "name": "Southern Museum of Art Shreveport",
+  "place": "Shreveport, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Southern University Museum of Art Shreveport is a downtown gallery of African and African American art and artifacts drawn from the Southern University Museum of Art collection in Baton Rouge. It shows works by Shreveport artist Bernard Swim, Keisha Knoxx, Larry Holston and other Louisiana artists. It stands at 610 Texas St., Shreveport, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-670-9631",
+  "url": "https://sumashreveport.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/southern-museum-art-shreveport",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "610 Texas St.",
+   "city": "Shreveport",
+   "state": "LA",
+   "zip": "71101"
+  }
+ },
+ {
+  "id": "la-trail-northeast-louisiana-delta-african-american-heritag",
+  "name": "Northeast Louisiana Delta African American Heritage Museum",
+  "place": "Monroe, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 1994, the museum holds seminars, events and research materials on the 1960s Civil Rights Movement in Northeast Louisiana. It displays work by Don Cincone, Bernard Menyweather and Agnes Hicks and promotes local artists. It stands at 1051 Chennault Park Dr., Monroe, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "318-342-8889",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/northeast-louisiana-delta-african-american-heritage-museum",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/northeast-louisiana-delta-african-american-heritage-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1051 Chennault Park Dr.",
+   "city": "Monroe",
+   "state": "LA",
+   "zip": "71203"
+  }
+ },
+ {
+  "id": "la-trail-rosedown-state-historic-site",
+  "name": "Rosedown State Historic Site",
+  "place": "St. Francisville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Rosedown was a Turnbull family cotton plantation of about 3,455 acres, and the trail page states that the forced labor of enslaved African Americans produced Daniel Turnbull's wealth. Around 450 enslaved people worked there in peak years. The site offers African American-influenced cooking demonstrations in its historic kitchen. It stands at 12501 Highway 10, St. Francisville, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-635-3332",
+  "url": "https://www.lastateparks.com/historic-sites/rosedown-plantation-state-historic-site",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/rosedown-state-historic-site",
+  "checked": "2026-11-07",
+  "given_address": {
+   "street": "12501 Highway 10",
+   "city": "St. Francisville",
+   "state": "LA",
+   "zip": "70775"
+  }
+ },
+ {
+  "id": "la-trail-audubon-state-historic-siteoakley-house",
+  "name": "Audubon State Historic Site/Oakley House",
+  "place": "St. Francisville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Two slave cabins behind the Oakley plantation house show the lives of enslaved people and host programs on African Americans' role in early America. The reconstructed kitchen building offers African American-influenced cooking demonstrations. It stands at 11788 Highway 965, St. Francisville, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-635-3739",
+  "url": "https://www.lastateparks.com/historic-sites/audubon-state-historic-site",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/audubon-state-historic-siteoakley-house",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "11788 Highway 965",
+   "city": "St. Francisville",
+   "state": "LA",
+   "zip": "70775"
+  }
+ },
+ {
+  "id": "la-trail-centenary-state-historic-site",
+  "name": "Centenary State Historic Site",
+  "place": "Jackson, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "During the Civil War the site was a Union recruiting and training center for formerly enslaved people, as well as a Confederate hospital. On August 3, 1863, Confederate cavalry ambushed Corps d'Afrique troops there in the Battle of Jackson. It stands at 3522 College St., Jackson, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-634-7925",
+  "url": "https://www.lastateparks.com/historic-sites/centenary-state-historic-site",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/centenary-state-historic-site",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3522 College St.",
+   "city": "Jackson",
+   "state": "LA",
+   "zip": "70748"
+  }
+ },
+ {
+  "id": "la-trail-longfellow-evangeline-state-historic-site",
+  "name": "Longfellow-Evangeline State Historic Site",
+  "place": "St. Martinville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Bayou Teche site explores the mix of Acadian, Creole, Native American, French, Spanish and African cultures in the early and mid-1800s, including the contributions of enslaved people and free people of color. The experiences of enslaved people are a major focus of the tour of the circa-1815 Maison Olivier plantation house. It stands at 200 N. Main Street, St. Martinville, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "337-394-3754",
+  "url": "https://www.lastateparks.com/historic-sites/longfellow-evangeline-state-historic-site",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/longfellow-evangeline-state-historic-site",
+  "checked": "2026-11-13",
+  "given_address": {
+   "street": "200 N. Main Street",
+   "city": "St. Martinville",
+   "state": "LA",
+   "zip": "70582"
+  }
+ },
+ {
+  "id": "la-trail-fontainebleau-state-park",
+  "name": "Fontainebleau State Park",
+  "place": "Mandeville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The park holds the brick ruins of a sugar mill built in 1829 by Bernard de Marigny de Mandeville, which ran as a sugar plantation until 1852. Visitor center exhibits cover the African Americans who were forced to labor at the mill. It stands at 62883 Hwy. 1089, Mandeville, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "985-624-4443",
+  "url": "https://www.lastateparks.com/parks-preserves/fontainebleau-state-park",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/fontainebleau-state-park",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "62883 Hwy. 1089",
+   "city": "Mandeville",
+   "state": "LA",
+   "zip": "70448"
+  }
+ },
+ {
+  "id": "la-trail-eddie-robinson-museum",
+  "name": "The Eddie G. Robinson Museum",
+  "place": "Grambling, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Eddie G. Robinson coached the Grambling State Tigers from 1941 to 1997 and retired with 408 wins, then the NCAA Division I record, plus 17 conference titles and nine Black College Football National Championships. More than 200 of his players went pro, including Doug Williams, the first Black quarterback to win a Super Bowl. The museum holds photographs, trophies, uniforms and memorabilia. It stands at 126 Jones St., Grambling, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-548-1329",
+  "url": "https://www.robinsonmuseum.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/eddie-robinson-museum",
+  "checked": "2026-10-08",
+  "given_address": {
+   "street": "126 Jones St.",
+   "city": "Grambling",
+   "state": "LA",
+   "zip": "71245"
+  }
+ },
+ {
+  "id": "la-trail-frogmore-cotton-plantation-gins",
+  "name": "Frogmore Cotton Plantation & Gins",
+  "place": "Frogmore, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Frogmore is an early-1800s cotton plantation across the Mississippi from Natchez with 19 restored buildings, including slave quarters. Tours cover plantation life before and during the Civil War, the laws governing slavery, enslaved people's customs and 'secret songs of communication,' and post-war sharecropping. It stands at 11656 U.S. Highway 84, Frogmore, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-757-2453",
+  "url": "https://www.frogmoreplantation.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/frogmore-cotton-plantation-gins",
+  "checked": "2026-11-07",
+  "given_address": {
+   "street": "11656 U.S. Highway 84",
+   "city": "Frogmore",
+   "state": "LA",
+   "zip": "71334"
+  }
+ },
+ {
+  "id": "la-trail-delta-music-museum",
+  "name": "Delta Music Museum",
+  "place": "Ferriday, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum's Hall of Fame includes Fats Domino, Percy Sledge, Aaron Neville, Irma Thomas and Leon 'Pee Wee' Whitaker. It features William Haney, who ran Haney's Big House, a 1950s chitlin' circuit juke joint that burned in 1966, and the region's role in blues, R&B and gospel. It stands at 218 Louisiana Avenue, Ferriday, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "318-757-4297",
+  "url": "https://www.deltamusicmuseum.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/delta-music-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "218 Louisiana Avenue",
+   "city": "Ferriday",
+   "state": "LA",
+   "zip": "71334"
+  }
+ },
+ {
+  "id": "la-trail-west-baton-rouge-museum",
+  "name": "West Baton Rouge Museum",
+  "place": "Port Allen, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum presents rural plantation life before the Civil War, and its grounds include pre-Civil War slave cabins, one group dating to the 1850s from Allendale Plantation. It also has a circa-1830 Creole house, a 1938 shotgun house and a permanent exhibit on about 300 years of parish history. It stands at 845 N. Jefferson Avenue, Port Allen, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-336-2422",
+  "url": "https://www.westbatonrougemuseum.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/west-baton-rouge-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "845 N. Jefferson Avenue",
+   "city": "Port Allen",
+   "state": "LA",
+   "zip": "70767"
+  }
+ },
+ {
+  "id": "la-trail-our-lady-grace-historic-sanctuary",
+  "name": "Our Lady Of Grace Historic Sanctuary",
+  "place": "Reserve, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Our Lady of Grace was the only Catholic church in Reserve that served African American parishioners exclusively; before it opened, Black worshippers were limited to rear pews at segregated St. Peter's. It was completed in 1936 under Father Roderick Auclair, and a Catholic school for Black children followed. Slated for demolition in 1992, it was moved to the former Cornland Plantation grounds. It stands at 123 Redemption Way, Reserve, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "985-536-4717",
+  "url": "https://www.historicriverlands.com",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/our-lady-grace-historic-sanctuary",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "123 Redemption Way",
+   "city": "Reserve",
+   "state": "LA",
+   "zip": "70084"
+  }
+ },
+ {
+  "id": "la-trail-ebenezer-baptist-church",
+  "name": "Ebenezer Baptist Church",
+  "place": "Bogalusa, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The trail page describes Ebenezer Baptist as the only church in Bogalusa that let civil rights leaders hold activism and community meetings in the 1960s. Civil rights leader Gail Jenkins was a member, and the church still hosts grassroots activists. It stands at 1104 Poplas Street, Bogalusa, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "985-735-6791",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/ebenezer-baptist-church",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/ebenezer-baptist-church",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1104 Poplas Street",
+   "city": "Bogalusa",
+   "state": "LA",
+   "zip": "70427"
+  }
+ },
+ {
+  "id": "la-trail-whitney-plantation",
+  "name": "Whitney Plantation",
+  "place": "Wallace, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Established in 1752 as a sugar, rice and indigo plantation, Whitney is described by the state trail page as the only plantation museum focused exclusively on the lives of the enslaved. The trail page says 350 people were held in bondage there over more than 100 years, and the museum uses exhibits, memorial art, restored buildings and first-person narratives to tell their stories. It stands at 5099 Highway 18, Wallace, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "225-265-3300",
+  "url": "https://www.whitneyplantation.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/whitney-plantation",
+  "checked": "2026-12-07",
+  "given_address": {
+   "street": "5099 Highway 18",
+   "city": "Wallace",
+   "state": "LA",
+   "zip": "70049"
+  }
+ },
+ {
+  "id": "la-trail-destrehan-plantation-river-road-historical-society",
+  "name": "Destrehan Plantation",
+  "place": "Destrehan, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Destrehan was a landmark of the 1811 German Coast Uprising, in which Charles Deslondes led hundreds of enslaved people marching toward New Orleans to demand an end to slavery. The plantation hosted the first trials of more than 150 accused men, with Jean Noel Destrehan on the tribunal that sentenced many to death. An exhibit in the overseer's cabin covers the revolt. It stands at 13034 River Rd., Destrehan, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "985-764-9315",
+  "url": "https://www.destrehanplantation.org/",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/destrehan-plantation-river-road-historical-society",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "13034 River Rd.",
+   "city": "Destrehan",
+   "state": "LA",
+   "zip": "70047"
+  }
+ },
+ {
+  "id": "la-trail-lutheran-benevolent-society-cemetery",
+  "name": "Lutheran Benevolent Society Cemetery",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Lutheran Benevolent Society, a mutual aid society the trail page dates to 1858 and chartered in 1872, counted Beverly Victor Baranco of a prominent African American family among its incorporators. The trail page says such societies formed after the Civil War, were not tied to the Lutheran Church, and that the society bought the roughly six acres of the current cemetery from William Garig in 1899. It stands at 1735 Eddie Robinson Sr. Dr., Baton Rouge, and is a stop on the state's African American Heritage Trail.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Call ahead for hours and tours.",
+  "phone": "225-241-4533",
+  "url": "https://www.explorelouisiana.com/african-american-heritage-trail/lutheran-benevolent-society-cemetery",
+  "source": "https://www.explorelouisiana.com/african-american-heritage-trail/lutheran-benevolent-society-cemetery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1735 Eddie Robinson Sr. Dr.",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
  }
 ]
