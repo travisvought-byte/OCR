@@ -11,13 +11,13 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 136,
+"groups": 135,
 "colleges": 6,
-"at_a_street_address": 44,
+"at_a_street_address": 43,
 "by_section": {
 "aid": 7,
 "business": 5,
-"culture": 32,
+"culture": 31,
 "fund": 1,
 "gather": 2,
 "health": 6,
@@ -2347,81 +2347,6 @@
 },
 "irs_returns": {
 "postcard": "2024"
-}
-},
-{
-"id": "pa-irs-821799550",
-"name": "Sankofa African American Theatre Company",
-"place": "Lemoyne, Pennsylvania",
-"need": "culture",
-"what": "A nonprofit in Lemoyne that the IRS files under arts, culture and humanities.",
-"who": "Based in Lemoyne (IRS record)",
-"start": "Visit its website for programs, meetings and how to take part.",
-"phone": "",
-"url": "https://sankofaaatc.org",
-"site": "https://sankofaaatc.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_pa.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "821799550",
-"bmf": {
-"EIN": "821799550",
-"NAME": "SANKOFA AFRICAN AMERICAN THEATRE COMPANY",
-"STREET": "905 INDIANA AVE",
-"CITY": "LEMOYNE",
-"STATE": "PA",
-"ZIP": "17043-1407",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "201711",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202506",
-"ASSET_CD": "4",
-"INCOME_CD": "4",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "06",
-"ASSET_AMT": "167670",
-"INCOME_AMT": "120714",
-"REVENUE_AMT": "118752",
-"NTEE_CD": "A65",
-"SORT_NAME": ""
-},
-"irs_returns": {
-"filed": "202506",
-"return": "990EZ",
-"postcard": "2021"
-},
-"geocode": {
-"type": "Exact",
-"matched": "905 INDIANA AVE, LEMOYNE, PA, 17043",
-"lat": 40.245892,
-"lon": -76.906794,
-"tiger_line_id": "647963376",
-"side": "R",
-"state_fips": "42",
-"county_fips": "041",
-"tract": "010600",
-"block": "4006"
-},
-"address": {
-"street": "905 Indiana Ave",
-"city": "Lemoyne",
-"state": "PA",
-"zip": "17043",
-"from": "IRS record",
-"line": "905 Indiana Ave, Lemoyne, PA 17043"
-},
-"point": {
-"lat": 40.245892,
-"lon": -76.906794,
-"match": "Exact"
 }
 },
 {
