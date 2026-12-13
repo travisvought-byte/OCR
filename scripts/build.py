@@ -258,6 +258,8 @@ def reg_card(r, up, h, irs):
         acts.append(f'<a href="tel:{tel(r["phone"])}">{icon("phone", up, "ico tico")}{E(r["phone"])}</a>')
     if r.get('site'):
         acts.append(f'<a href="{E(r["site"])}" rel="noopener">{icon("arrow", up, "ico tico")}Website<span class="sr"> for {E(r["name"])}</span></a>')
+    if r.get('parent') and not r.get('site') and not r.get('phone'):
+        acts.append(f'<a href="{E(r["parent"]["url"])}" rel="noopener">{icon("arrow", up, "ico tico")}{E(r["parent"]["name"][0].upper() + r["parent"]["name"][1:])} national website<span class="sr">, which lists chapters</span></a>')
     src_name = 'federal college directory' if r.get('reg') == 'college' else 'IRS exempt organizations file'
     return (f'<article class="card mini reg" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
             f'<{h}>{title}</{h}><p>{icon("pin", up, "ico tico")}{E(where)}</p><p>{E(r["what"])}</p>'
@@ -1626,7 +1628,8 @@ def build_state(code):
             + (f'<p class="meta">{REGISTRY[code]["n"]:,} of these are Black community groups and colleges from the '
                f'<a href="{E(REGISTRY[code]["sources"].get("irs_bmf", ""))}" rel="noopener">IRS exempt organizations file</a> and the '
                f'<a href="{E(REGISTRY[code]["sources"].get("ipeds", ""))}" rel="noopener">federal college directory</a>, read {E(REGISTRY[code]["built_on"])}: '
-               'each has filed with the IRS since 2022 and has a website that loads or a phone number. They come after the hand-checked listings in each section and are rebuilt every month.</p>'
+               'each has filed with the IRS since 2022 and has a website that loads or a phone number, or is a chapter of a national '
+               'Black organization whose national website points people to chapters. They come after the hand-checked listings in each section and are rebuilt every month.</p>'
                if REGISTRY.get(code, {}).get('n') else '')
             + f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
