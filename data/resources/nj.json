@@ -2064,5 +2064,943 @@
   "url": "https://libertyhall.kean.edu/history/enslavement/",
   "source": "https://nj.gov/state/historical/his-black-heritage-trail-all-approved-sites.shtml",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-asbury-park-neptune-branch",
+  "name": "NAACP Asbury Park/Neptune Branch",
+  "place": "Asbury Park, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Asbury Park and Neptune.",
+  "who": "Residents of Asbury Park and Neptune who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "(800) 719-0912",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-bayonne-branch",
+  "name": "NAACP Bayonne Branch",
+  "place": "Bayonne, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Bayonne.",
+  "who": "Residents of Bayonne who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-bayshore-branch",
+  "name": "NAACP Bayshore Branch",
+  "place": "Matawan, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Bayshore towns of Monmouth County, from Aberdeen and Matawan to Middletown, Keansburg and Sea Bright.",
+  "who": "Residents of Bayshore towns of Monmouth County, from Aberdeen and Matawan to Middletown, Keansburg and Sea Bright who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-bergen-county-branch",
+  "name": "NAACP Bergen County Branch",
+  "place": "Teaneck, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving about 70 Bergen County municipalities. Its own site describes work on criminal justice, health care, education, climate, the economy and voter information.",
+  "who": "Residents of about 70 Bergen County municipalities who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://bergennaacp.org/",
+  "source": "https://bergennaacp.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-camden-county-east-branch",
+  "name": "NAACP Camden County East Branch",
+  "place": "Lawnside, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Cherry Hill, Clementon, Gibbsboro, Glendora, Haddon Heights, Haddonfield, Lawnside, Magnolia, Somerdale and Voorhees. The state listing also shows a youth council for the same area.",
+  "who": "Residents of Cherry Hill, Clementon, Gibbsboro, Glendora, Haddon Heights, Haddonfield, Lawnside, Magnolia, Somerdale and Voorhees who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-cape-may-county-branch",
+  "name": "NAACP Cape May County Branch",
+  "place": "Whitesboro, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Cape May County.",
+  "who": "Residents of Cape May County who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-elizabeth-branch",
+  "name": "NAACP Elizabeth Branch",
+  "place": "Elizabeth, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Elizabeth.",
+  "who": "Residents of Elizabeth who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-gloucester-county-branch",
+  "name": "NAACP Gloucester County Branch",
+  "place": "Williamstown, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Gloucester County.",
+  "who": "Residents of Gloucester County who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-greater-delaware-valley-naacp",
+  "name": "Greater Delaware Valley NAACP",
+  "place": "Browns Mills, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "An NAACP branch with a Browns Mills mailing address. Its site lists monthly meetings, a voter FAQ, a complaint form and Saturday movie events at the Pemberton library.",
+  "who": "Burlington County residents around Browns Mills and Pemberton",
+  "start": "Check its website for meeting dates, the complaint form and membership.",
+  "phone": "609-893-3313",
+  "url": "https://www.gdvnaacp.org/",
+  "source": "https://www.gdvnaacp.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-greater-freehold-branch",
+  "name": "NAACP Greater Freehold Branch",
+  "place": "Freehold, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Freehold area.",
+  "who": "Residents of the Freehold area who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-greater-long-branch-branch",
+  "name": "NAACP Greater Long Branch Branch",
+  "place": "Long Branch, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Long Branch area.",
+  "who": "Residents of the Long Branch area who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-greater-red-bank-branch",
+  "name": "NAACP Greater Red Bank Branch",
+  "place": "Red Bank, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Red Bank area.",
+  "who": "Residents of the Red Bank area who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-greater-vineland-branch",
+  "name": "NAACP Greater Vineland Branch",
+  "place": "Vineland, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Vineland area.",
+  "who": "Residents of the Vineland area who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-hillside-branch",
+  "name": "NAACP Hillside Branch",
+  "place": "Hillside, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A Hillside NAACP branch listed by the state conference. Its own site describes a township Ruby Bridges Community Walk, a racial justice podcast and community events.",
+  "who": "Hillside residents who want to join civil rights work",
+  "start": "Check its website for events and how to join.",
+  "phone": "",
+  "url": "https://naacphillsidenj.org/",
+  "source": "https://naacphillsidenj.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-hoboken-branch",
+  "name": "NAACP Hoboken Branch",
+  "place": "Hoboken, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Hoboken.",
+  "who": "Residents of Hoboken who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-mainland-pleasantville-branch",
+  "name": "NAACP Mainland/Pleasantville Branch",
+  "place": "Pleasantville, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Mainland communities and Pleasantville.",
+  "who": "Residents of the Mainland communities and Pleasantville who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-metuchen-edison-area-branch",
+  "name": "NAACP Metuchen-Edison Area Branch",
+  "place": "Edison, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Metuchen and Edison.",
+  "who": "Residents of Metuchen and Edison who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-mizpah-branch",
+  "name": "NAACP Mizpah Branch",
+  "place": "Mizpah, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Mizpah in Atlantic County.",
+  "who": "Residents of Mizpah in Atlantic County who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-morris-county-branch",
+  "name": "NAACP Morris County Branch",
+  "place": "Morristown, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving about 80 Morris County municipalities.",
+  "who": "Residents of about 80 Morris County municipalities who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-new-brunswick-area-branch",
+  "name": "NAACP New Brunswick Area Branch",
+  "place": "New Brunswick, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving New Brunswick, Piscataway, Highland Park, Franklin Township, the Brunswicks, Somerville and nearby towns.",
+  "who": "Residents of New Brunswick, Piscataway, Highland Park, Franklin Township, the Brunswicks, Somerville and nearby towns who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-newark-branch",
+  "name": "NAACP Newark Branch",
+  "place": "Newark, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "Newark's NAACP branch, with an office at 697-703 South 12th St. Its site lists the ACT-SO youth achievement program, a Freedom Fund, a discrimination complaint option, events and membership.",
+  "who": "Newark residents and students",
+  "start": "Visit or call the branch office, or check its website for ACT-SO and meetings.",
+  "phone": "(973) 624-6400",
+  "url": "https://naacpnewark.org/",
+  "source": "https://naacpnewark.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "697-703 South 12th St.",
+   "city": "Newark",
+   "state": "NJ",
+   "zip": "07103"
+  }
+ },
+ {
+  "id": "nj-r11-naacp-oranges-and-maplewood-branch",
+  "name": "NAACP Oranges and Maplewood Branch",
+  "place": "Orange, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Belleville, Bloomfield, East Orange, Livingston, Maplewood, Millburn, Nutley, Orange, South Orange, Verona and West Orange.",
+  "who": "Residents of Belleville, Bloomfield, East Orange, Livingston, Maplewood, Millburn, Nutley, Orange, South Orange, Verona and West Orange who want to join civil rights work",
+  "start": "Check the branch listing for its mailing address and contact, then ask about meetings and membership.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-willingboro-vicinity-branch",
+  "name": "NAACP Willingboro & Vicinity Branch",
+  "place": "Willingboro, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "An NAACP branch serving Willingboro and nearby Burlington County towns such as Burlington, Mount Holly and Riverside. Its site lists scholarships, a Freedom Fund, discrimination reporting and an events calendar.",
+  "who": "Residents of Willingboro and nearby Burlington County towns",
+  "start": "Check its website for the events calendar, scholarships and membership.",
+  "phone": "",
+  "url": "https://www.naacp-willingboro.org/",
+  "source": "https://www.naacp-willingboro.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-irvington-branch",
+  "name": "NAACP Irvington Branch",
+  "place": "Irvington, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Irvington.",
+  "who": "Residents of Irvington who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-passaic-branch",
+  "name": "NAACP Passaic Branch",
+  "place": "Passaic, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Passaic.",
+  "who": "Residents of Passaic who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-paterson-branch",
+  "name": "NAACP Paterson Branch",
+  "place": "Paterson, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Paterson.",
+  "who": "Residents of Paterson who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-perth-amboy-branch",
+  "name": "NAACP Perth Amboy Branch",
+  "place": "Perth Amboy, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Perth Amboy.",
+  "who": "Residents of Perth Amboy who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-plainfield-area-branch",
+  "name": "NAACP Plainfield Area Branch",
+  "place": "Plainfield, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving the Plainfield area.",
+  "who": "Residents of the Plainfield area who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-rahway-branch",
+  "name": "NAACP Rahway Branch",
+  "place": "Rahway, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Rahway.",
+  "who": "Residents of Rahway who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-roselle-branch",
+  "name": "NAACP Roselle Branch",
+  "place": "Roselle, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Roselle.",
+  "who": "Residents of Roselle who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-toms-river-branch",
+  "name": "NAACP Toms River Branch",
+  "place": "Toms River, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Toms River.",
+  "who": "Residents of Toms River who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-naacp-salem-county-branch",
+  "name": "NAACP Salem County Branch",
+  "place": "Salem, New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch listed by the NAACP New Jersey State Conference, serving Salem County.",
+  "who": "Residents of Salem County who want to join civil rights work",
+  "start": "The state conference listing names this branch; use it to find the branch's contact and ask about meetings.",
+  "phone": "",
+  "url": "https://www.naacpnj.org/branches",
+  "source": "https://www.naacpnj.org/branches",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-nj-manual-training-and-industrial-school-for-colored-youth-s",
+  "name": "NJ Manual Training and Industrial School for Colored Youth (site)",
+  "place": "Bordentown, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Burlington County's African American historic sites guide lists this state-supported coeducational boarding school for Black secondary students, which ran from 1886 to 1955. The guide gives no street address.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-william-r-allen-school",
+  "name": "William R. Allen School",
+  "place": "Burlington, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county guide lists this as Burlington City's Black elementary school from 1900 until the 1960s, at Wall Street and Mitchell Avenue.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-wesley-ame-zion-church",
+  "name": "Wesley AME Zion Church",
+  "place": "Burlington Township, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county guide lists this church at 204 Sunset Road, founded by residents of Timbuctoo and described as the county's oldest AME Zion church.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "204 Sunset Road",
+   "city": "Burlington Township",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-underground-railroad-museum-of-burlington-county",
+  "name": "Underground Railroad Museum of Burlington County",
+  "place": "Mount Holly, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The county guide lists this museum in Historic Smithville Park, with exhibits on the Underground Railroad and Black history in the county, state and nation.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-jacob-s-chapel-ame-church",
+  "name": "Jacob's Chapel AME Church",
+  "place": "Mount Laurel, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county guide lists this church at 318 Elbo Lane as among the first AME churches in the country, with a historic cemetery and remnants of the Colemantown settlement.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "318 Elbo Lane",
+   "city": "Mount Laurel",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-trinity-ame-church-and-cemetery",
+  "name": "Trinity AME Church and Cemetery",
+  "place": "Cinnaminson, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county guide lists this church and cemetery at 307 North Fork Landing Road as what remains of the Wrightsville community founded after the Civil War.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "307 North Fork Landing Road",
+   "city": "Cinnaminson",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-burlington-pharmacy",
+  "name": "Burlington Pharmacy",
+  "place": "Burlington, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county guide lists this pharmacy at 301 High Street as the state's oldest continuously operating pharmacy, said in oral tradition to have sheltered freedom seekers.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Use the county guide to plan a visit, and check opening times before you go.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 High Street",
+   "city": "Burlington",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-queen-esther-household-of-ruth-cemetery",
+  "name": "Queen Esther Household of Ruth Cemetery",
+  "place": "Whitesboro, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists this cemetery on Pennsylvania Avenue in Whitesboro, established around 1917 by Black women in the town George Henry White and others founded as a safe haven.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/queen-esther-household-of-ruth-cemetery",
+  "source": "https://blackcemeterynetwork.org/bcnsites/queen-esther-household-of-ruth-cemetery",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-union-bethel-cemetery",
+  "name": "Union Bethel Cemetery",
+  "place": "Lower Township, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists this 1831 burying ground for free African Americans at 252 Tabernacle Rd, cared for by the Lower Township Historic Preservation Commission. It holds 16 Civil War veterans, most of them U.S. Colored Troops.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/union-bethel-cemeterynj",
+  "source": "https://blackcemeterynetwork.org/bcnsites/union-bethel-cemeterynj",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "252 Tabernacle Rd",
+   "city": "Lower Township",
+   "state": "NJ",
+   "zip": "08204"
+  }
+ },
+ {
+  "id": "nj-r11-union-ame-church-cemetery-allentown",
+  "name": "Union AME Church Cemetery (Allentown)",
+  "place": "Allentown, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists this cemetery at 25 Hamilton Street, used by the Union AME church from 1862 to 1946. Sergeant George Ashby, the state's last surviving Civil War veteran, is buried there.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/union-african-methodist-episcopal-church-cemetery",
+  "source": "https://blackcemeterynetwork.org/bcnsites/union-african-methodist-episcopal-church-cemetery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "25 Hamilton Street",
+   "city": "Allentown",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-enslaved-cemetery-mahwah",
+  "name": "Enslaved Cemetery, Mahwah",
+  "place": "Mahwah, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists this small walled burial ground along the Ramapo River, believed to hold enslaved people, freedmen and workers from the 1700s and 1800s.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/enslaved-cemetery-mahwah",
+  "source": "https://blackcemeterynetwork.org/bcnsites/enslaved-cemetery-mahwah",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-fisher-road-cemetery-cynthia-hesdra-grave",
+  "name": "Fisher Road Cemetery (Cynthia Hesdra grave)",
+  "place": "Mahwah, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists this early-1800s family burial ground in a wooded lot, holding the grave of Cynthia Hesdra, a formerly enslaved entrepreneur honored as an Underground Railroad conductor.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/fisher-road-cemetery",
+  "source": "https://blackcemeterynetwork.org/bcnsites/fisher-road-cemetery",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-brainerd-cemetery-historic-black-section",
+  "name": "Brainerd Cemetery (historic Black section)",
+  "place": "Cranbury, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Black Cemetery Network lists the segregated section of this cemetery run by the First Presbyterian Church of Cranbury at 22 South Main Street, with burials from 1846 to 2010, including formerly enslaved women.",
+  "who": "Descendants, researchers and visitors in New Jersey",
+  "start": "Read the network's listing for history and contacts before visiting.",
+  "phone": "",
+  "url": "https://blackcemeterynetwork.org/bcnsites/brainerd-cemetery",
+  "source": "https://blackcemeterynetwork.org/bcnsites/brainerd-cemetery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "22 South Main Street",
+   "city": "Cranbury",
+   "state": "NJ",
+   "zip": "08512"
+  }
+ },
+ {
+  "id": "nj-r11-harriet-tubman-museum-of-new-jersey",
+  "name": "Harriet Tubman Museum of New Jersey",
+  "place": "Cape May, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum at 632 Lafayette Street offering guided and self-guided tours with timed entry; its site says the building is wheelchair accessible.",
+  "who": "Families, schools and visitors to Cape May",
+  "start": "Check its website for seasonal hours and buy timed tickets ahead.",
+  "phone": "",
+  "url": "https://www.harriettubmanmuseum.org/",
+  "source": "https://www.harriettubmanmuseum.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "632 Lafayette Street",
+   "city": "Cape May",
+   "state": "NJ",
+   "zip": "08204"
+  }
+ },
+ {
+  "id": "nj-r11-witherspoon-jackson-historical-and-cultural-society",
+  "name": "Witherspoon-Jackson Historical and Cultural Society",
+  "place": "Princeton, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit founded in 2016 that researches and preserves African American history in Princeton, with an office at 190 Witherspoon St. It runs neighborhood tours and a heritage plaque tour.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Check its website for tours, events and volunteer guide roles.",
+  "phone": "(609) 688-9999",
+  "url": "https://princetonwjhcs.org/",
+  "source": "https://princetonwjhcs.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "190 Witherspoon St",
+   "city": "Princeton",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r11-first-baptist-church-of-princeton",
+  "name": "First Baptist Church of Princeton",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Witherspoon-Jackson Historical and Cultural Society lists this as a stop on its Princeton heritage plaque tour. The tour page gives no street address.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Use the society's heritage tour page or a guided tour to find the plaque.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour",
+  "source": "https://princetonwjhcs.org/heritage-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-witherspoon-street-presbyterian-church",
+  "name": "Witherspoon Street Presbyterian Church",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Witherspoon-Jackson Historical and Cultural Society lists this as a stop on its Princeton heritage plaque tour. The tour page gives no street address.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Use the society's heritage tour page or a guided tour to find the plaque.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour",
+  "source": "https://princetonwjhcs.org/heritage-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-mt-pisgah-ame-church-princeton",
+  "name": "Mt. Pisgah AME Church (Princeton)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Witherspoon-Jackson Historical and Cultural Society lists this as a stop on its Princeton heritage plaque tour. The tour page gives no street address.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Use the society's heritage tour page or a guided tour to find the plaque.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour",
+  "source": "https://princetonwjhcs.org/heritage-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-witherspoon-school-for-colored-children-site",
+  "name": "Witherspoon School for Colored Children (site)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Witherspoon-Jackson Historical and Cultural Society lists this as a stop on its Princeton heritage plaque tour, alongside the site of the first Witherspoon school. The tour page gives no street address.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Use the society's heritage tour page or a guided tour to find the plaque.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour",
+  "source": "https://princetonwjhcs.org/heritage-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-paul-robeson-house-princeton",
+  "name": "Paul Robeson House (Princeton)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Witherspoon-Jackson Historical and Cultural Society lists this as a stop on its Princeton heritage plaque tour, with the Robeson family house also on the tour. The tour page gives no street address.",
+  "who": "Princeton residents, schools and visitors",
+  "start": "Use the society's heritage tour page or a guided tour to find the plaque.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour",
+  "source": "https://princetonwjhcs.org/heritage-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-african-american-history-project-dr-martin-luther-king-jr-as",
+  "name": "African American History Project (Dr. Martin Luther King, Jr. Association of Westfield)",
+  "place": "Westfield, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A project of the King Association of Westfield, a 501(c)(3), offering self-guided tours on the Clio app, guided walking and driving tours, public bus tours and school presentations on Westfield's Black history.",
+  "who": "Westfield families, schools and groups",
+  "start": "Use the free self-guided tour or check the site to book a guided tour or talk.",
+  "phone": "",
+  "url": "https://www.mlkwestfield.org/aahp",
+  "source": "https://www.mlkwestfield.org/aahp",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-borough-of-lawnside",
+  "name": "Borough of Lawnside",
+  "place": "Lawnside, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Lawnside is marked on the New Jersey Black Heritage Trail as a historically Black borough; the borough's site gives Borough Hall at 4 Dr. Martin Luther King Jr. Road.",
+  "who": "Visitors, researchers and South Jersey families",
+  "start": "Check the borough site for its centennial events and community calendar.",
+  "phone": "856-573-6200",
+  "url": "https://www.lawnside.net/",
+  "source": "https://www.lawnside.net/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4 Dr. Martin Luther King Jr. Road",
+   "city": "Lawnside",
+   "state": "NJ",
+   "zip": "08045"
+  }
+ },
+ {
+  "id": "nj-r11-7-steps-to-freedom-salem-county-culture-heritage",
+  "name": "7 Steps to Freedom (Salem County Culture & Heritage)",
+  "place": "Salem, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Salem County heritage tour of Underground Railroad and freedom sites, including the house of Dr. John Stewart Rock, Mt. Pisgah Cemetery and Spencer UAME Cemetery. The page points to maps for locations.",
+  "who": "Salem County families, schools and visitors",
+  "start": "Use the county page and its maps to plan the tour.",
+  "phone": "",
+  "url": "https://culture.salemcountynj.gov/7-steps-to-freedom/",
+  "source": "https://culture.salemcountynj.gov/7-steps-to-freedom/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-cape-may-mac-underground-railroad-and-historic-district-trol",
+  "name": "Cape May MAC Underground Railroad and Historic District trolley tours",
+  "place": "Cape May, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The state's Black history tours guide lists Cape May MAC's Underground Railroad trolley tour; MAC's site says its historic district trolley tour now includes the contributions of Cape May's Black community.",
+  "who": "Visitors and families in Cape May",
+  "start": "Check MAC's site for the tour schedule and tickets.",
+  "phone": "(609) 884-5404",
+  "url": "https://capemaymac.org/",
+  "source": "https://capemaymac.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-albert-e-hinds-memorial-walking-tour",
+  "name": "Albert E. Hinds Memorial Walking Tour",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The New Jersey Historical Commission's Black history tours guide lists this walking tour of African American life in Princeton, run through the Historical Society of Princeton.",
+  "who": "Princeton visitors, schools and families",
+  "start": "Check the Historical Society of Princeton's tour page for dates.",
+  "phone": "",
+  "url": "https://www.princetonhistory.org/tour/",
+  "source": "https://nj.gov/state/historical/assets/pdf/african-american/2025-8-black-history-tours-new-jersey.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-new-jersey-black-issues-convention",
+  "name": "New Jersey Black Issues Convention",
+  "place": "New Jersey",
+  "need": "organize",
+  "also": [],
+  "what": "A statewide group focused on advocacy, education and community engagement for Black New Jerseyans, with a youth symposium, an annual retreat and membership.",
+  "who": "Black residents and advocates across New Jersey",
+  "start": "Use the Get Involved page on its website to join or attend the retreat.",
+  "phone": "",
+  "url": "https://www.njbic.org/",
+  "source": "https://www.njbic.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r11-asalh-dr-carter-g-woodson-branch-greater-trenton",
+  "name": "ASALH Dr. Carter G. Woodson Branch, Greater Trenton",
+  "place": "Trenton, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A branch of the Association for the Study of African American Life and History serving Greater Trenton and Mercer County, listed in ASALH's branch directory.",
+  "who": "Mercer County residents interested in Black history",
+  "start": "Contact ASALH through its branch directory to reach the branch.",
+  "phone": "",
+  "url": "https://asalh.org/branches/",
+  "source": "https://asalh.org/branches/",
+  "checked": "2026-12-13"
  }
 ]

@@ -5629,5 +5629,945 @@
   "url": "https://dallaspvalumni.com/",
   "source": "https://www.northtexasgivingday.org/organization/Pvamu-Dallasalumnichapter",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-dr-beadie-eugene-connor-office-green-book-site",
+  "name": "Dr. Beadie Eugene Connor Office (Green Book site)",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this physician's office at 607 San Jacinto St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Austin families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "607 San Jacinto St",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-everett-h-givens-dental-office-green-book-site",
+  "name": "Everett H. Givens Dental Office (Green Book site)",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this dentist's office at 419 1/2 E 6th St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Austin families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-king-funeral-home-green-book-site",
+  "name": "King Funeral Home (Green Book site)",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this funeral home at 1107 E 6th St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Austin families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1107 E 6th St",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-southern-dinette-green-book-site",
+  "name": "Southern Dinette (Green Book site)",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this restaurant at 1010 E 11th St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Austin families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1010 E 11th St",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-beau-brummel-tonsorial-green-book-site",
+  "name": "Beau Brummel Tonsorial (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this barber shop at 4036 Lyons/1512 Benson among places that served Black travelers in guides like the Green Book, and marks the building as still standing. The survey gives two addresses for it, 4036 Lyons and 1512 Benson.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-cooper-s-hotel-green-book-site",
+  "name": "Cooper's Hotel (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this hotel at 1011 Dart/1102 Dart among places that served Black travelers in guides like the Green Book, and marks the building as still standing. The survey gives two addresses for it, 1011 and 1102 Dart.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-kirk-courts-motel-green-book-site",
+  "name": "Kirk Courts Motel (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this motel at 2121 Kirk among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2121 Kirk",
+   "city": "Houston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-martin-s-beauty-parlor-green-book-site",
+  "name": "Martin's Beauty Parlor (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this beauty parlor at 1714 Worms/3805 Lyons among places that served Black travelers in guides like the Green Book, and marks the building as still standing. The survey gives two addresses for it, 1714 Worms and 3805 Lyons.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-mingo-motel-green-book-site",
+  "name": "Mingo Motel (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this motel at 4749 Reed among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4749 Reed",
+   "city": "Houston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-ralston-drugs-green-book-site",
+  "name": "Ralston Drugs (Green Book site)",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this drugstore at 3318 Lyons among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "Houston families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3318 Lyons",
+   "city": "Houston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-harry-v-burns-naacp-office-green-book-site",
+  "name": "Harry V. Burns NAACP Office (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this NAACP office at 423 Belmont St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "423 Belmont St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-carter-undertaking-company-green-book-site",
+  "name": "Carter Undertaking Company (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this funeral home at 601 N Center St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "601 N Center St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-the-keyhole-green-book-site",
+  "name": "The Keyhole (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this club at 1619 W Poplar St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1619 W Poplar St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-dr-charles-austin-whittier-office-green-book-site",
+  "name": "Dr. Charles Austin Whittier Office (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this physician's office at 928 E Crockett St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "928 E Crockett St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-catholic-interracial-council-green-book-site",
+  "name": "Catholic Interracial Council (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this organization office at 1739 Clower St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1739 Clower St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-deluxe-hotel-green-book-site",
+  "name": "DeLuxe Hotel (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this hotel at 628 E Commerce St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "628 E Commerce St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-fred-brock-american-legion-post-no-428-green-book-site",
+  "name": "Fred Brock American Legion Post No. 428 (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this American Legion post at 2000 E Commerce St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2000 E Commerce St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-mamie-s-restaurant-green-book-site",
+  "name": "Mamie's Restaurant (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's travel guide survey lists this restaurant at 1833 E Houston St among places that served Black travelers in guides like the Green Book, and marks the building as still standing.",
+  "who": "San Antonio families, students and heritage visitors",
+  "start": "This is a historic building, not a current business; view it from the street and see the Texas Historical Commission page for the travel guide history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1833 E Houston St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-moorland-ymca-building",
+  "name": "Moorland YMCA Building",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission says this 1930 building at 2700 Flora Street was the home of Dallas's Black YMCA until the branch moved in the 1970s; it still stands and has been a Recorded Texas Historic Landmark since 2011.",
+  "who": "Dallas families, students and heritage visitors",
+  "start": "See the Texas Historical Commission page for its history before visiting the Arts District.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "2700 Flora St",
+   "city": "Dallas",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-trinity-street-branch-ymca-building-sol-white-building",
+  "name": "Trinity Street Branch YMCA Building (Sol White Building)",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission says Beaumont's Black YMCA rented space in 1929 in the Sol White building at 695 Forsythe Street, and lists the building as still standing.",
+  "who": "Beaumont families and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Beaumont's Black YMCA branches.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "695 Forsythe St",
+   "city": "Beaumont",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-davis-scott-family-ymca",
+  "name": "Davis-Scott Family YMCA",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "The Texas Historical Commission traces this branch to San Antonio's Alamo City Branch, the city's Black YMCA founded in 1944; it moved to 1213 Iowa Street in Pittman-Sullivan Park in 1979 and took the Davis-Scott name in 1994.",
+  "who": "East Side San Antonio families",
+  "start": "Contact the YMCA of Greater San Antonio for current programs at this branch.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "1213 Iowa St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-pine-street-ywca-building-myra-davis-hemmings-resource-cente",
+  "name": "Pine Street YWCA Building (Myra Davis Hemmings Resource Center)",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission says San Antonio's Black YWCA branch, founded in 1918, used this building at 328 N. Pine Street; it is now the Myra Davis Hemmings Resource Center and a Recorded Texas Historic Landmark (2012).",
+  "who": "San Antonio families, women's groups and heritage visitors",
+  "start": "See the Texas Historical Commission page for the branch history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ywcas-african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ywcas-african-american",
+  "checked": "2026-11-21",
+  "given_address": {
+   "street": "328 N Pine St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-bishop-college-site-marshall-campus",
+  "name": "Bishop College Site (Marshall campus)",
+  "place": "Marshall, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists Bishop College, founded in 1881, at 301 N Bishop St in Marshall; the college later also had a Dallas campus and closed in 1988.",
+  "who": "Marshall families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "301 N Bishop St",
+   "city": "Marshall",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-butler-college-site",
+  "name": "Butler College Site",
+  "place": "Tyler, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists Butler College, a Black college founded in 1905, in the 1900 block of Bellwood Road in Tyler; it closed in 1972.",
+  "who": "Tyler families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "tx-r11-conroe-normal-and-industrial-college-site",
+  "name": "Conroe Normal and Industrial College Site",
+  "place": "Conroe, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists this Black college, founded in 1903, at 610 N 10th St in Conroe; it stopped operating in the 1980s and the campus is vacant.",
+  "who": "Conroe families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "610 N 10th St",
+   "city": "Conroe",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-guadalupe-college-site",
+  "name": "Guadalupe College Site",
+  "place": "Seguin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists Guadalupe College, founded in 1884, at 550 Brackenridge Lane in Seguin, and names its Brackenridge Hall.",
+  "who": "Seguin families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "550 Brackenridge Lane",
+   "city": "Seguin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-mary-allen-junior-college-site",
+  "name": "Mary Allen Junior College Site",
+  "place": "Crockett, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists Mary Allen College, founded in 1871 for Black women and later coeducational, at 1042 N 4th St in Crockett; its Administration Building is on the National Register.",
+  "who": "Crockett families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "1042 N 4th St",
+   "city": "Crockett",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-mary-allen-museum",
+  "name": "Mary Allen Museum",
+  "place": "Crockett, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission says the Mary Allen Museum, which keeps the history of Mary Allen College, is headquartered at 1503 South Fourth Street in Crockett.",
+  "who": "Crockett families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "1503 S Fourth St",
+   "city": "Crockett",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-samuel-huston-college-site",
+  "name": "Samuel Huston College Site",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists the former Samuel Huston College campus at 800 E 12th St in Austin, marked by a historical marker; the college merged with Tillotson in 1952 to form Huston-Tillotson.",
+  "who": "Austin families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "800 E 12th St",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-paul-quinn-college-original-waco-campus-site",
+  "name": "Paul Quinn College Original Waco Campus Site",
+  "place": "Waco, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission gives 1010 Elm Ave as Paul Quinn College's Waco address; the college was founded in 1872 and moved to Dallas in 1990.",
+  "who": "Waco families, alumni and heritage visitors",
+  "start": "Read the Texas Historical Commission history of Texas HBCUs before visiting the site.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "1010 Elm Ave",
+   "city": "Waco",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r11-st-james-ame-church-site-at-san-pedro-creek",
+  "name": "St. James AME Church Site at San Pedro Creek",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "San Antonio's first AME congregation; the church site was uncovered along San Pedro Creek in 2020 and now has the public art installation Presence of the Past. Visit San Antonio lists it on its Black heritage page.",
+  "who": "San Antonio residents and heritage visitors",
+  "start": "Visit the San Pedro Creek site and see the San Antonio River Foundation page for its history.",
+  "phone": "",
+  "url": "https://sariverfound.org/donate/stjamesame/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-san-antonio-zulu-association-saza",
+  "name": "San Antonio Zulu Association (SAZA)",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A Mardi Gras-themed community group that has hosted A Taste of New Orleans during Fiesta for over 35 years and runs a members' memorial scholarship. Visit San Antonio lists it; its own site gives a public phone.",
+  "who": "San Antonio families and community members",
+  "start": "Check its website for event dates and sponsorship.",
+  "phone": "(210) 531-9464",
+  "url": "https://www.saza.org/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-pan-african-cultural-festival-and-kwanzaa-market",
+  "name": "Pan African Cultural Festival and Kwanzaa Market",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A free cultural festival on the first Saturday in May and a December Kwanzaa market for Black businesses, both hosted by the Pan African Community. Visit San Antonio lists them.",
+  "who": "San Antonio families and Black entrepreneurs",
+  "start": "Follow the Pan African Community's social pages for dates and vendor spots.",
+  "phone": "",
+  "url": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-bexar-county-juneteenth",
+  "name": "Bexar County Juneteenth",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "Runs San Antonio's Juneteenth festival, parade and neighborhood events, including the multi-day Freedom Family Fest across Bexar County. Visit San Antonio lists it.",
+  "who": "Bexar County families",
+  "start": "Check its website each spring for the Juneteenth events schedule.",
+  "phone": "",
+  "url": "https://www.bexarcountyjuneteenth.com/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-san-antonio-black-history-tours",
+  "name": "San Antonio Black History Tours",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Offers bus, walking and virtual tours of Black history sites in San Antonio and made the film Walk on the River. Visit San Antonio lists it among its Soul of San Antonio experiences.",
+  "who": "San Antonio residents, schools and visitors",
+  "start": "Book a tour through its website.",
+  "phone": "",
+  "url": "https://sanantonioblackhistorytours.com/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-williams-historical-museum",
+  "name": "Williams Historical Museum",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum that Visit San Antonio names as a stop on the Real & True History Experience, a Black history tour.",
+  "who": "San Antonio residents and visitors",
+  "start": "Ask Visit San Antonio or SAAACAM about tour dates that include the museum.",
+  "phone": "",
+  "url": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-in-the-eye-of-the-beholder-art-gallery-and-studio",
+  "name": "In the Eye of the Beholder Art Gallery and Studio",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A gallery in the Government Hill neighborhood that Visit San Antonio says shows work by local and internationally known Black artists.",
+  "who": "San Antonio art lovers and visitors",
+  "start": "Ask Visit San Antonio about the gallery's Art & Soul tour stops.",
+  "phone": "",
+  "url": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-black-restaurant-week-san-antonio",
+  "name": "Black Restaurant Week San Antonio",
+  "place": "San Antonio, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A yearly event that features Black-owned restaurants, food trucks and culinary professionals; Visit San Antonio lists it in late February.",
+  "who": "San Antonio diners and Black food businesses",
+  "start": "Check its website for participating restaurants each year.",
+  "phone": "",
+  "url": "https://www.blackrestaurantweeksanantonio.com/",
+  "source": "https://www.visitsanantonio.com/blog/post/celebrating-black-history-month-in-san-antonio/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "tx-r11-st-paul-square",
+  "name": "St. Paul Square",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic area that Visit San Antonio says has cultural and business significance to the city's African American community; it is a stop on San Antonio Black History Tours.",
+  "who": "San Antonio residents and heritage visitors",
+  "start": "Visit on a Black history tour or on your own.",
+  "phone": "",
+  "url": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/the-soul-of-san-antonio-experiences/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-bishop-arts-theatre-center",
+  "name": "Bishop Arts Theatre Center",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A theater and arts center in Oak Cliff that stages plays, runs youth programs and summer camps, and uses theater for social change. Visit Dallas lists it on its African American experiences page.",
+  "who": "Dallas families, artists and young people",
+  "start": "Check its website for shows, camps and office hours (Mon-Fri, 10 am-6 pm).",
+  "phone": "214-948-0716",
+  "url": "https://bishopartstheatre.org/",
+  "source": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-r11-hamilton-park",
+  "name": "Hamilton Park",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic Black neighborhood in Dallas that Visit Dallas names on its African American experiences page.",
+  "who": "Dallas residents and heritage visitors",
+  "start": "See the Visit Dallas page for neighborhood context.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "source": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-r11-south-boulevard-park-row-historic-district",
+  "name": "South Boulevard-Park Row Historic District",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Dallas historic district that Visit Dallas names on its African American experiences page.",
+  "who": "Dallas residents and heritage visitors",
+  "start": "See the Visit Dallas page before visiting.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "source": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-r11-griggs-park",
+  "name": "Griggs Park",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Dallas park that Visit Dallas features in its African American experiences video series.",
+  "who": "Dallas residents and visitors",
+  "start": "See the Visit Dallas page for its place in the series.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "source": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-r11-kathlyn-joy-gilliam-museum",
+  "name": "Kathlyn Joy Gilliam Museum",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Dallas museum that Visit Dallas features in its African American experiences video series.",
+  "who": "Dallas families and students",
+  "start": "See the Visit Dallas page, then contact the museum for visiting hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "source": "https://www.visitdallas.com/explore/experiences/cultural-experiences/african-american-black/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tx-r11-sankofa-kitchen",
+  "name": "Sankofa Kitchen",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned spot in Oak Cliff for smoothies and food with vegan and meat options, listed in Visit Dallas's African American cultural itinerary.",
+  "who": "Dallas diners",
+  "start": "Check its website for hours and menu.",
+  "phone": "",
+  "url": "https://www.sankofakitchen.com/",
+  "source": "https://www.visitdallas.com/plan/itineraries/an-african-american-cultural-experience-in-dallas/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-opportunity-park",
+  "name": "Opportunity Park",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A South Dallas park with basketball courts, a playground and public art about African American Dallas history, listed in Visit Dallas's African American cultural itinerary.",
+  "who": "South Dallas families and visitors",
+  "start": "See the Dallas Parks page for location and amenities.",
+  "phone": "",
+  "url": "https://www.dallasparks.org/facilities/facility/details/Opportunity-Park-607",
+  "source": "https://www.visitdallas.com/plan/itineraries/an-african-american-cultural-experience-in-dallas/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-third-ward-cultural-district",
+  "name": "Third Ward Cultural District",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A state-designated cultural district created in 2020 that supports Third Ward residents and artists; Visit Houston says Project Row Houses manages it. Its site lists a murals project and Yates High School initiatives.",
+  "who": "Third Ward residents, artists and visitors",
+  "start": "Check its calendar for events and ways to get involved.",
+  "phone": "",
+  "url": "https://thirdwardculture.org",
+  "source": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/third-ward/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-5th-ward-cultural-arts-district",
+  "name": "5th Ward Cultural Arts District",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Works to preserve Fifth Ward's cultural legacy through public art and events, including the Lyons Avenue Renaissance Festival and Black Theater Week. Visit Houston lists it.",
+  "who": "Fifth Ward residents, artists and visitors",
+  "start": "Check its events page for the festival and weekly programs.",
+  "phone": "",
+  "url": "https://www.5thwardarts.com/events-2",
+  "source": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-historic-deluxe-theater",
+  "name": "Historic DeLuxe Theater",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A restored historic theater and gathering space in Fifth Ward that Visit Houston lists on its Fifth Ward cultural district page.",
+  "who": "Fifth Ward residents and heritage visitors",
+  "start": "See the Visit Houston page, then check Fifth Ward event listings for programs there.",
+  "phone": "",
+  "url": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
+  "source": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r11-galveston-african-american-lifeguards-historical-marker",
+  "name": "Galveston African American Lifeguards Historical Marker",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Galveston lists this historical marker honoring Galveston's African American lifeguards at 2700-2798 Seawall Blvd.",
+  "who": "Galveston families and heritage visitors",
+  "start": "Visit it along the Seawall near the African American Beachfront monument.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/things-to-do/history-heritage/",
+  "source": "https://www.visitgalveston.com/things-to-do/history-heritage/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2700-2798 Seawall Blvd",
+   "city": "Galveston",
+   "state": "TX",
+   "zip": "77550"
+  }
+ },
+ {
+  "id": "tx-r11-norris-wright-cuney-park",
+  "name": "Norris Wright Cuney Park",
+  "place": "Galveston, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "Visit Galveston lists this park at 718 41st St, named for civic leader Norris Wright Cuney, as a place for Juneteenth and other community events.",
+  "who": "Galveston families",
+  "start": "Check city or community calendars for Juneteenth events at the park.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "718 41st St",
+   "city": "Galveston",
+   "state": "TX"
+  }
  }
 ]
