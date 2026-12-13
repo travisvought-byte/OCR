@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-13",
- "listings_with_a_city_point": 2694,
- "placed_at_an_address": 1028,
+ "listings_with_a_city_point": 2789,
+ "placed_at_an_address": 1079,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -1260,6 +1260,73 @@
    "point": {
     "lat": 34.770501,
     "lon": -86.572527,
+    "match": "Exact"
+   }
+  },
+  "al-gulf-coast-fcu": {
+   "site": {
+    "street": "1001 Springhill Ave.",
+    "city": "Mobile",
+    "state": "AL",
+    "zip": "36604",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "http://www.schema.org",
+     "@type": "BankOrCreditUnion",
+     "name": "Gulf Coast Federal Credit Union",
+     "logo": "https://www.gulfcoastfcu.org/site_content/site_theme/images/gcfcu_logo_1x1.png",
+     "url": "https://www.gulfcoastfcu.org",
+     "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.gulfcoastfcu.org"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1001 Springhill Ave.",
+      "addressLocality": "Mobile",
+      "addressRegion": "AL",
+      "postalCode": "36604"
+     },
+     "telephone": "251-438-7464",
+     "hasMap": "https://goo.gl/maps/Y82vKwPrGRPb1s6SA",
+     "sameAs": [
+      "https://www.facebook.com/people/Gulf-Coast-Federal-Credit-Union/100078164484119/",
+      "https://www.instagram.com/gulfcoastcu/"
+     ]
+    },
+    "url": "https://gulfcoastfcu.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 Springhill Ave., Mobile, AL, 36604",
+     "type": "Exact",
+     "matched": "1001 SPRING HILL AVE, MOBILE, AL, 36604",
+     "lat": 30.690918,
+     "lon": -88.058953,
+     "tiger_line_id": "639044675",
+     "side": "L",
+     "state_fips": "01",
+     "county_fips": "097",
+     "tract": "001001",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1001 Springhill Ave.",
+    "city": "Mobile",
+    "state": "AL",
+    "zip": "36604",
+    "from": "own website",
+    "line": "1001 Springhill Ave., Mobile, AL 36604"
+   },
+   "point": {
+    "lat": 30.690918,
+    "lon": -88.058953,
     "match": "Exact"
    }
   },
@@ -3353,49 +3420,6 @@
    "point": {
     "lat": 32.247664,
     "lon": -110.968747,
-    "match": "Exact"
-   }
-  },
-  "az-tucson-sierra-vista-alumni-kappa-alpha-psi": {
-   "site": {
-    "street": "325 W 2nd St",
-    "city": "Tucson",
-    "state": "AZ",
-    "zip": "85705",
-    "how": "street address printed on the page",
-    "url": "https://tsvalumni.com/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "325 W 2nd St, Tucson, AZ, 85705",
-     "type": "Exact",
-     "matched": "325 W 2ND ST, TUCSON, AZ, 85705",
-     "lat": 32.232835,
-     "lon": -110.976604,
-     "tiger_line_id": "121169446",
-     "side": "L",
-     "state_fips": "04",
-     "county_fips": "019",
-     "tract": "000300",
-     "block": "1018",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "325 W 2nd St",
-    "city": "Tucson",
-    "state": "AZ",
-    "zip": "85705",
-    "from": "own website",
-    "line": "325 W 2nd St, Tucson, AZ 85705"
-   },
-   "point": {
-    "lat": 32.232835,
-    "lon": -110.976604,
     "match": "Exact"
    }
   },
@@ -9651,6 +9675,38 @@
     "lat": 39.778055,
     "lon": -104.850521,
     "match": "Exact"
+   }
+  },
+  "co-urban-league-metro-denver": {
+   "irs_bmf": {
+    "EIN": "840404264",
+    "NAME": "URBAN LEAGUE OF METROPOLITAN DENVER",
+    "CITY": "DENVER",
+    "STATE": "CO",
+    "ZIP": "80205-2982",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202211",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "059566399",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "P22",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_co.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
    }
   },
   "co-visit-cos-black-owned": {
@@ -25609,49 +25665,6 @@
     "match": "Exact"
    }
   },
-  "in-zeta-iota-zeta": {
-   "site": {
-    "street": "3000 N. Meridian St.",
-    "city": "Indianapolis",
-    "state": "IN",
-    "zip": "46208",
-    "how": "street address printed on the page",
-    "url": "https://iotazeta1920.org/Home",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "3000 N. Meridian St., Indianapolis, IN, 46208",
-     "type": "Exact",
-     "matched": "3000 N MERIDIAN ST, INDIANAPOLIS, IN, 46208",
-     "lat": 39.810223,
-     "lon": -86.156783,
-     "tiger_line_id": "107989094",
-     "side": "L",
-     "state_fips": "18",
-     "county_fips": "097",
-     "tract": "351000",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "3000 N. Meridian St.",
-    "city": "Indianapolis",
-    "state": "IN",
-    "zip": "46208",
-    "from": "own website",
-    "line": "3000 N. Meridian St., Indianapolis, IN 46208"
-   },
-   "point": {
-    "lat": 39.810223,
-    "lon": -86.156783,
-    "match": "Exact"
-   }
-  },
   "karamu-house": {
    "site": {
     "street": "2355 East 89th Street",
@@ -28159,6 +28172,1224 @@
     "SORT_NAME": "SOUTHERN UNIVERSITY AT NEW ORLEANS",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "la-trail-arna-bontemps-home": {
+   "site": {
+    "street": "1327 3rd St.",
+    "city": "Alexandria",
+    "state": "LA",
+    "zip": "71301",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/arna-bontemps-home",
+    "read": "2026-12-06"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1327 3rd St., Alexandria, LA, 71301",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-audubon-state-historic-siteoakley-house": {
+   "site": {
+    "street": "11788 Highway 965",
+    "city": "St. Francisville",
+    "state": "LA",
+    "zip": "70775",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/audubon-state-historic-siteoakley-house",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "11788 Highway 965, St. Francisville, LA, 70775",
+     "type": "Exact",
+     "matched": "11788 HWY 965, SAINT FRANCISVILLE, LA, 70775",
+     "lat": 30.802449,
+     "lon": -91.304759,
+     "tiger_line_id": "84900673",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "125",
+     "tract": "951803",
+     "block": "2016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "11788 Highway 965",
+    "city": "St. Francisville",
+    "state": "LA",
+    "zip": "70775",
+    "from": "listing source",
+    "line": "11788 Highway 965, St. Francisville, LA 70775"
+   },
+   "point": {
+    "lat": 30.802449,
+    "lon": -91.304759,
+    "match": "Exact"
+   }
+  },
+  "la-trail-black-heritage-gallery": {
+   "site": {
+    "street": "1001 Ryan St.",
+    "city": "Lake Charles",
+    "state": "LA",
+    "zip": "70601",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/black-heritage-gallery",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "843114106",
+    "NAME": "BLACK HERITAGE GALLERY",
+    "CITY": "LAKE CHARLES",
+    "STATE": "LA",
+    "ZIP": "70607-1925",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202110",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 Ryan St., Lake Charles, LA, 70601",
+     "type": "Exact",
+     "matched": "1001 RYAN ST, LAKE CHARLES, LA, 70601",
+     "lat": 30.226393,
+     "lon": -93.217624,
+     "tiger_line_id": "88435207",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "019",
+     "tract": "000100",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1001 Ryan St.",
+    "city": "Lake Charles",
+    "state": "LA",
+    "zip": "70601",
+    "from": "listing source",
+    "line": "1001 Ryan St., Lake Charles, LA 70601"
+   },
+   "point": {
+    "lat": 30.226393,
+    "lon": -93.217624,
+    "match": "Exact"
+   }
+  },
+  "la-trail-cane-river-creole-national-historic-park": {
+   "site": {
+    "street": "400 Rapides Dr.",
+    "city": "Natchitoches",
+    "state": "LA",
+    "zip": "71457",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/cane-river-creole-national-historic-park",
+    "read": "2026-11-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 Rapides Dr., Natchitoches, LA, 71457",
+     "type": "Exact",
+     "matched": "400 RAPIDES DR, NATCHITOCHES, LA, 71457",
+     "lat": 31.742855,
+     "lon": -93.085983,
+     "tiger_line_id": "13352838",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "069",
+     "tract": "000601",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "400 Rapides Dr.",
+    "city": "Natchitoches",
+    "state": "LA",
+    "zip": "71457",
+    "from": "listing source",
+    "line": "400 Rapides Dr., Natchitoches, LA 71457"
+   },
+   "point": {
+    "lat": 31.742855,
+    "lon": -93.085983,
+    "match": "Exact"
+   }
+  },
+  "la-trail-centenary-state-historic-site": {
+   "site": {
+    "street": "3522 College St.",
+    "city": "Jackson",
+    "state": "LA",
+    "zip": "70748",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/centenary-state-historic-site",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3522 College St., Jackson, LA, 70748",
+     "type": "Exact",
+     "matched": "3522 COLLEGE ST, JACKSON, LA, 70748",
+     "lat": 30.84546,
+     "lon": -91.2126,
+     "tiger_line_id": "75681385",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "037",
+     "tract": "951400",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3522 College St.",
+    "city": "Jackson",
+    "state": "LA",
+    "zip": "70748",
+    "from": "listing source",
+    "line": "3522 College St., Jackson, LA 70748"
+   },
+   "point": {
+    "lat": 30.84546,
+    "lon": -91.2126,
+    "match": "Exact"
+   }
+  },
+  "la-trail-congo-square": {
+   "site": {
+    "street": "901 N. Rampart St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70116",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/congo-square",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "901 N. Rampart St., New Orleans, LA, 70116",
+     "type": "Exact",
+     "matched": "901 N RAMPART ST, NEW ORLEANS, LA, 70116",
+     "lat": 29.96227,
+     "lon": -90.067024,
+     "tiger_line_id": "191710875",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "003900",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "901 N. Rampart St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70116",
+    "from": "listing source",
+    "line": "901 N. Rampart St., New Orleans, LA 70116"
+   },
+   "point": {
+    "lat": 29.96227,
+    "lon": -90.067024,
+    "match": "Exact"
+   }
+  },
+  "la-trail-creole-heritage-folklife-center": {
+   "site": {
+    "street": "1113 West Vine St.",
+    "city": "Opelousas",
+    "state": "LA",
+    "zip": "70570",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/creole-heritage-folklife-center",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1113 West Vine St., Opelousas, LA, 70570",
+     "type": "Exact",
+     "matched": "1113 W VINE ST, OPELOUSAS, LA, 70570",
+     "lat": 30.533512,
+     "lon": -92.095096,
+     "tiger_line_id": "106434746",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "097",
+     "tract": "961601",
+     "block": "1017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1113 West Vine St.",
+    "city": "Opelousas",
+    "state": "LA",
+    "zip": "70570",
+    "from": "listing source",
+    "line": "1113 West Vine St., Opelousas, LA 70570"
+   },
+   "point": {
+    "lat": 30.533512,
+    "lon": -92.095096,
+    "match": "Exact"
+   }
+  },
+  "la-trail-delta-music-museum": {
+   "site": {
+    "street": "218 Louisiana Avenue",
+    "city": "Ferriday",
+    "state": "LA",
+    "zip": "71334",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/delta-music-museum",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "218 Louisiana Avenue, Ferriday, LA, 71334",
+     "type": "Exact",
+     "matched": "218 LOUISIANA AVE, FERRIDAY, LA, 71334",
+     "lat": 31.629779,
+     "lon": -91.552948,
+     "tiger_line_id": "84863387",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "029",
+     "tract": "000202",
+     "block": "3035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "218 Louisiana Avenue",
+    "city": "Ferriday",
+    "state": "LA",
+    "zip": "71334",
+    "from": "listing source",
+    "line": "218 Louisiana Avenue, Ferriday, LA 71334"
+   },
+   "point": {
+    "lat": 31.629779,
+    "lon": -91.552948,
+    "match": "Exact"
+   }
+  },
+  "la-trail-destrehan-plantation-river-road-historical-society": {
+   "site": {
+    "street": "13034 River Rd.",
+    "city": "Destrehan",
+    "state": "LA",
+    "zip": "70047",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/destrehan-plantation-river-road-historical-society",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "13034 River Rd., Destrehan, LA, 70047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-ebenezer-baptist-church": {
+   "site": {
+    "street": "1104 Poplas Street",
+    "city": "Bogalusa",
+    "state": "LA",
+    "zip": "70427",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/ebenezer-baptist-church",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1104 Poplas Street, Bogalusa, LA, 70427",
+     "type": "Exact",
+     "matched": "1104 POPLAS ST, BOGALUSA, LA, 70427",
+     "lat": 30.797947,
+     "lon": -89.852857,
+     "tiger_line_id": "82461772",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "117",
+     "tract": "950800",
+     "block": "1087",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1104 Poplas Street",
+    "city": "Bogalusa",
+    "state": "LA",
+    "zip": "70427",
+    "from": "listing source",
+    "line": "1104 Poplas Street, Bogalusa, LA 70427"
+   },
+   "point": {
+    "lat": 30.797947,
+    "lon": -89.852857,
+    "match": "Exact"
+   }
+  },
+  "la-trail-eddie-robinson-museum": {
+   "site": {
+    "street": "126 Jones St.",
+    "city": "Grambling",
+    "state": "LA",
+    "zip": "71245",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/eddie-robinson-museum",
+    "read": "2026-10-08"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "126 Jones St., Grambling, LA, 71245",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-fontainebleau-state-park": {
+   "site": {
+    "street": "62883 Hwy. 1089",
+    "city": "Mandeville",
+    "state": "LA",
+    "zip": "70448",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/fontainebleau-state-park",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "62883 Hwy. 1089, Mandeville, LA, 70448",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-french-market": {
+   "site": {
+    "street": "1008 N. Peters St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70116",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/french-market",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1008 N. Peters St., New Orleans, LA, 70116",
+     "type": "Exact",
+     "matched": "1008 N PETERS ST, NEW ORLEANS, LA, 70116",
+     "lat": 29.959011,
+     "lon": -90.060337,
+     "tiger_line_id": "191716774",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "003800",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1008 N. Peters St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70116",
+    "from": "listing source",
+    "line": "1008 N. Peters St., New Orleans, LA 70116"
+   },
+   "point": {
+    "lat": 29.959011,
+    "lon": -90.060337,
+    "match": "Exact"
+   }
+  },
+  "la-trail-george-and-leah-mckenna-museum-african-american-ar": {
+   "site": {
+    "street": "2003 Carondelet St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/george-and-leah-mckenna-museum-african-american-art",
+    "read": "2026-11-04"
+   },
+   "irs_bmf": {
+    "EIN": "201080155",
+    "NAME": "GEORGE & LEAH MCKENNA MUSEUM OF AFRICAN AMERICAN ART",
+    "STREET": "2336 ESPLANADE AVE",
+    "CITY": "NEW ORLEANS",
+    "STATE": "LA",
+    "ZIP": "70119-2502",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201101",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "7",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "6204252",
+    "INCOME_AMT": "292134",
+    "REVENUE_AMT": "292134",
+    "NTEE_CD": "A51",
+    "SORT_NAME": "MCKENNA MUSEUM",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2003 Carondelet St., New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2003 CARONDELET ST, NEW ORLEANS, LA, 70130",
+     "lat": 29.936384,
+     "lon": -90.079832,
+     "tiger_line_id": "191714067",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008400",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "2336 ESPLANADE AVE, New Orleans, LA, 70119",
+     "type": "Exact",
+     "matched": "2336 ESPLANADE AVE, NEW ORLEANS, LA, 70119",
+     "lat": 29.973798,
+     "lon": -90.075162,
+     "tiger_line_id": "191709573",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "004000",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2003 Carondelet St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "listing source",
+    "line": "2003 Carondelet St., New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.936384,
+    "lon": -90.079832,
+    "match": "Exact"
+   }
+  },
+  "la-trail-longfellow-evangeline-state-historic-site": {
+   "site": {
+    "street": "200 N. Main Street",
+    "city": "St. Martinville",
+    "state": "LA",
+    "zip": "70582",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/longfellow-evangeline-state-historic-site",
+    "read": "2026-11-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 N. Main Street, St. Martinville, LA, 70582",
+     "type": "Exact",
+     "matched": "200 N MAIN ST, SAINT MARTINVILLE, LA, 70582",
+     "lat": 30.124817,
+     "lon": -91.828811,
+     "tiger_line_id": "85831224",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "099",
+     "tract": "020602",
+     "block": "6008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "200 N. Main Street",
+    "city": "St. Martinville",
+    "state": "LA",
+    "zip": "70582",
+    "from": "listing source",
+    "line": "200 N. Main Street, St. Martinville, LA 70582"
+   },
+   "point": {
+    "lat": 30.124817,
+    "lon": -91.828811,
+    "match": "Exact"
+   }
+  },
+  "la-trail-louisiana-state-capitol": {
+   "site": {
+    "street": "900 North Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/louisiana-state-capitol",
+    "read": "2026-11-20"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "900 North Third Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "900 N 3RD ST, BATON ROUGE, LA, 70802",
+     "lat": 30.456451,
+     "lon": -91.188485,
+     "tiger_line_id": "92179512",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "900 North Third Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "900 North Third Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.456451,
+    "lon": -91.188485,
+    "match": "Exact"
+   }
+  },
+  "la-trail-lutheran-benevolent-society-cemetery": {
+   "site": {
+    "street": "1735 Eddie Robinson Sr. Dr.",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/lutheran-benevolent-society-cemetery",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1735 Eddie Robinson Sr. Dr., Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "1735 EDDIE ROBINSON SR DR, BATON ROUGE, LA, 70802",
+     "lat": 30.432013,
+     "lon": -91.172513,
+     "tiger_line_id": "92183382",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "002200",
+     "block": "2034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1735 Eddie Robinson Sr. Dr.",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "1735 Eddie Robinson Sr. Dr., Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.432013,
+    "lon": -91.172513,
+    "match": "Exact"
+   }
+  },
+  "la-trail-mahalia-jacksons-gravesite": {
+   "site": {
+    "street": "8200 Airline Dr.",
+    "city": "Metairie",
+    "state": "LA",
+    "zip": "70003",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/mahalia-jacksons-gravesite",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "8200 Airline Dr., Metairie, LA, 70003",
+     "type": "Exact",
+     "matched": "8200 AIRLINE DR, METAIRIE, LA, 70003",
+     "lat": 29.978365,
+     "lon": -90.221369,
+     "tiger_line_id": "93556874",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "051",
+     "tract": "023700",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "8200 Airline Dr.",
+    "city": "Metairie",
+    "state": "LA",
+    "zip": "70003",
+    "from": "listing source",
+    "line": "8200 Airline Dr., Metairie, LA 70003"
+   },
+   "point": {
+    "lat": 29.978365,
+    "lon": -90.221369,
+    "match": "Exact"
+   }
+  },
+  "la-trail-multicultural-center-south": {
+   "site": {
+    "street": "520 Spring Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "71101",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/multicultural-center-south",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "520 Spring Street, Shreveport, LA, 71101",
+     "type": "Non_Exact",
+     "matched": "520 N SPRING ST, SHREVEPORT, LA, 71101",
+     "lat": 32.514715,
+     "lon": -93.746618,
+     "tiger_line_id": "57437274",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025300",
+     "block": "3037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "520 Spring Street",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "71101",
+    "from": "listing source",
+    "line": "520 Spring Street, Shreveport, LA 71101"
+   },
+   "point": {
+    "lat": 32.514715,
+    "lon": -93.746618,
+    "match": "Non_Exact"
+   }
+  },
+  "la-trail-northeast-louisiana-delta-african-american-heritag": {
+   "site": {
+    "street": "1051 Chennault Park Dr.",
+    "city": "Monroe",
+    "state": "LA",
+    "zip": "71203",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/northeast-louisiana-delta-african-american-heritage-museum",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1051 Chennault Park Dr., Monroe, LA, 71203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-our-lady-grace-historic-sanctuary": {
+   "site": {
+    "street": "123 Redemption Way",
+    "city": "Reserve",
+    "state": "LA",
+    "zip": "70084",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/our-lady-grace-historic-sanctuary",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "123 Redemption Way, Reserve, LA, 70084",
+     "type": "Exact",
+     "matched": "123 REDEMPTION WAY, RESERVE, LA, 70084",
+     "lat": 30.074273,
+     "lon": -90.556734,
+     "tiger_line_id": "93700753",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "095",
+     "tract": "070500",
+     "block": "1033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "123 Redemption Way",
+    "city": "Reserve",
+    "state": "LA",
+    "zip": "70084",
+    "from": "listing source",
+    "line": "123 Redemption Way, Reserve, LA 70084"
+   },
+   "point": {
+    "lat": 30.074273,
+    "lon": -90.556734,
+    "match": "Exact"
+   }
+  },
+  "la-trail-port-hudson-state-historic-site-and-battlefield": {
+   "site": {
+    "street": "236 Hwy. 61",
+    "city": "Jackson",
+    "state": "LA",
+    "zip": "70748",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/port-hudson-state-historic-site-and-battlefield",
+    "read": "2026-11-19"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "236 Hwy. 61, Jackson, LA, 70748",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-river-road-african-american-museum": {
+   "site": {
+    "street": "406 Charles St.",
+    "city": "Donaldsonville",
+    "state": "LA",
+    "zip": "70346",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/river-road-african-american-museum",
+    "read": "2026-11-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "406 Charles St., Donaldsonville, LA, 70346",
+     "type": "Exact",
+     "matched": "406 CHARLES ST, DONALDSONVILLE, LA, 70346",
+     "lat": 30.10152,
+     "lon": -90.990242,
+     "tiger_line_id": "115028951",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "005",
+     "tract": "031001",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "406 Charles St.",
+    "city": "Donaldsonville",
+    "state": "LA",
+    "zip": "70346",
+    "from": "listing source",
+    "line": "406 Charles St., Donaldsonville, LA 70346"
+   },
+   "point": {
+    "lat": 30.10152,
+    "lon": -90.990242,
+    "match": "Exact"
+   }
+  },
+  "la-trail-rosedown-state-historic-site": {
+   "site": {
+    "street": "12501 Highway 10",
+    "city": "St. Francisville",
+    "state": "LA",
+    "zip": "70775",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/rosedown-state-historic-site",
+    "read": "2026-11-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "12501 Highway 10, St. Francisville, LA, 70775",
+     "type": "Exact",
+     "matched": "12501 STATE RTE 10, SAINT FRANCISVILLE, LA, 70775",
+     "lat": 30.790712,
+     "lon": -91.3725,
+     "tiger_line_id": "84902660",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "125",
+     "tract": "951801",
+     "block": "1030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "12501 Highway 10",
+    "city": "St. Francisville",
+    "state": "LA",
+    "zip": "70775",
+    "from": "listing source",
+    "line": "12501 Highway 10, St. Francisville, LA 70775"
+   },
+   "point": {
+    "lat": 30.790712,
+    "lon": -91.3725,
+    "match": "Exact"
+   }
+  },
+  "la-trail-saint-augustine-catholic-church": {
+   "site": {
+    "street": "1210 Governor Nicholls St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70116",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/saint-augustine-catholic-church",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "1210 Governor Nicholls St., New Orleans, LA, 70116",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "la-trail-southern-museum-art-shreveport": {
+   "site": {
+    "street": "610 Texas St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "71101",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/southern-museum-art-shreveport",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 Texas St., Shreveport, LA, 71101",
+     "type": "Exact",
+     "matched": "610 TEXAS ST, SHREVEPORT, LA, 71101",
+     "lat": 32.512107,
+     "lon": -93.750835,
+     "tiger_line_id": "57436361",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "017",
+     "tract": "025300",
+     "block": "3043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "610 Texas St.",
+    "city": "Shreveport",
+    "state": "LA",
+    "zip": "71101",
+    "from": "listing source",
+    "line": "610 Texas St., Shreveport, LA 71101"
+   },
+   "point": {
+    "lat": 32.512107,
+    "lon": -93.750835,
+    "match": "Exact"
+   }
+  },
+  "la-trail-st-augustine-church": {
+   "site": {
+    "street": "2262 Hwy. 484",
+    "city": "Natchez",
+    "state": "LA",
+    "zip": "71456",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/st-augustine-church",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2262 Hwy. 484, Natchez, LA, 71456",
+     "type": "Exact",
+     "matched": "2262 STATE RTE 484, NATCHEZ, LA, 71456",
+     "lat": 31.594069,
+     "lon": -92.972802,
+     "tiger_line_id": "13366797",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "069",
+     "tract": "000902",
+     "block": "3088",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2262 Hwy. 484",
+    "city": "Natchez",
+    "state": "LA",
+    "zip": "71456",
+    "from": "listing source",
+    "line": "2262 Hwy. 484, Natchez, LA 71456"
+   },
+   "point": {
+    "lat": 31.594069,
+    "lon": -92.972802,
+    "match": "Exact"
+   }
+  },
+  "la-trail-st-louis-cemeteries-no-1-2": {
+   "site": {
+    "street": "425 Basin St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70112",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/st-louis-cemeteries-no-1-2",
+    "read": "2026-11-26"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "425 Basin St., New Orleans, LA, 70112",
+     "type": "Exact",
+     "matched": "425 BASIN ST, NEW ORLEANS, LA, 70112",
+     "lat": 29.958942,
+     "lon": -90.071172,
+     "tiger_line_id": "191710711",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "004800",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "425 Basin St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70112",
+    "from": "listing source",
+    "line": "425 Basin St., New Orleans, LA 70112"
+   },
+   "point": {
+    "lat": 29.958942,
+    "lon": -90.071172,
+    "match": "Exact"
+   }
+  },
+  "la-trail-tangipahoa-african-american-heritage-museum": {
+   "site": {
+    "street": "1600 Phoenix Square",
+    "city": "Hammond",
+    "state": "LA",
+    "zip": "70404",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/tangipahoa-african-american-heritage-museum",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1600 Phoenix Square, Hammond, LA, 70404",
+     "type": "Non_Exact",
+     "matched": "1600 PHOENIX SQ, HAMMOND, LA, 70403",
+     "lat": 30.493755,
+     "lon": -90.473408,
+     "tiger_line_id": "75755058",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "105",
+     "tract": "954300",
+     "block": "4031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1600 Phoenix Square",
+    "city": "Hammond",
+    "state": "LA",
+    "zip": "70404",
+    "from": "listing source",
+    "line": "1600 Phoenix Square, Hammond, LA 70404"
+   },
+   "point": {
+    "lat": 30.493755,
+    "lon": -90.473408,
+    "match": "Non_Exact"
+   }
+  },
+  "la-trail-west-baton-rouge-museum": {
+   "site": {
+    "street": "845 N. Jefferson Avenue",
+    "city": "Port Allen",
+    "state": "LA",
+    "zip": "70767",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/west-baton-rouge-museum",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "845 N. Jefferson Avenue, Port Allen, LA, 70767",
+     "type": "Exact",
+     "matched": "845 N JEFFERSON AVE, PORT ALLEN, LA, 70767",
+     "lat": 30.46061,
+     "lon": -91.205998,
+     "tiger_line_id": "92291922",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "121",
+     "tract": "020100",
+     "block": "2026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "845 N. Jefferson Avenue",
+    "city": "Port Allen",
+    "state": "LA",
+    "zip": "70767",
+    "from": "listing source",
+    "line": "845 N. Jefferson Avenue, Port Allen, LA 70767"
+   },
+   "point": {
+    "lat": 30.46061,
+    "lon": -91.205998,
+    "match": "Exact"
+   }
+  },
+  "la-trail-whitney-plantation": {
+   "site": {
+    "street": "5099 Highway 18",
+    "city": "Wallace",
+    "state": "LA",
+    "zip": "70049",
+    "url": "https://www.explorelouisiana.com/african-american-heritage-trail/whitney-plantation",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5099 Highway 18, Wallace, LA, 70049",
+     "type": "Non_Exact",
+     "matched": "5099 HWY 18, EDGARD, LA, 70049",
+     "lat": 30.042324,
+     "lon": -90.650569,
+     "tiger_line_id": "93686876",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "095",
+     "tract": "071100",
+     "block": "1033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "5099 Highway 18",
+    "city": "Wallace",
+    "state": "LA",
+    "zip": "70049",
+    "from": "listing source",
+    "line": "5099 Highway 18, Wallace, LA 70049"
+   },
+   "point": {
+    "lat": 30.042324,
+    "lon": -90.650569,
+    "match": "Non_Exact"
    }
   },
   "la-urban-league-of-louisiana": {
@@ -36672,6 +37903,1496 @@
     "match": "Exact"
    }
   },
+  "ms-freedom-trail-aaron-henry": {
+   "site": {
+    "street": "213 Martin Luther King Boulevard",
+    "city": "Clarksdale",
+    "state": "MS",
+    "zip": "38614",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aaron-henry/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "213 Martin Luther King Boulevard, Clarksdale, MS, 38614",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-alexander-vs-holmes-county": {
+   "site": {
+    "street": "12572 MS-12",
+    "city": "Lexington",
+    "state": "MS",
+    "zip": "39095",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-alexander-vs-holmes-county/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "12572 MS-12, Lexington, MS, 39095",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-amzie-moore-home": {
+   "site": {
+    "street": "614 South Chrisman Avenue",
+    "city": "Cleveland",
+    "state": "MS",
+    "zip": "38732",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-amzie-moore-home/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "614 South Chrisman Avenue, Cleveland, MS, 38732",
+     "type": "Exact",
+     "matched": "614 S CHRISMAN AVE, CLEVELAND, MS, 38732",
+     "lat": 33.739625,
+     "lon": -90.71925,
+     "tiger_line_id": "843239",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "011",
+     "tract": "950702",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "614 South Chrisman Avenue",
+    "city": "Cleveland",
+    "state": "MS",
+    "zip": "38732",
+    "from": "listing source",
+    "line": "614 South Chrisman Avenue, Cleveland, MS 38732"
+   },
+   "point": {
+    "lat": 33.739625,
+    "lon": -90.71925,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-anne-moody": {
+   "site": {
+    "street": "8786 MS-24",
+    "city": "Centreville",
+    "state": "MS",
+    "zip": "39631",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-anne-moody/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "8786 MS-24, Centreville, MS, 39631",
+     "type": "Non_Exact",
+     "matched": "8786 HWY 24 E, CENTREVILLE, MS, 39631",
+     "lat": 31.079122,
+     "lon": -91.152049,
+     "tiger_line_id": "75904488",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "157",
+     "tract": "950100",
+     "block": "2036",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "8786 MS-24",
+    "city": "Centreville",
+    "state": "MS",
+    "zip": "39631",
+    "from": "listing source",
+    "line": "8786 MS-24, Centreville, MS 39631"
+   },
+   "point": {
+    "lat": 31.079122,
+    "lon": -91.152049,
+    "match": "Non_Exact"
+   }
+  },
+  "ms-freedom-trail-aylene-quin": {
+   "site": {
+    "street": "304 M.L.K. Jr Dr",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aylene-quin/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "304 M.L.K. Jr Dr, McComb, MS, ",
+     "type": "Exact",
+     "matched": "304 MARTIN LUTHER KING DR, MCCOMB, MS, 39648",
+     "lat": 31.261418,
+     "lon": -90.45715,
+     "tiger_line_id": "75867652",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "113",
+     "tract": "950300",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "304 M.L.K. Jr Dr",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "304 M.L.K. Jr Dr, McComb, MS"
+   },
+   "point": {
+    "lat": 31.261418,
+    "lon": -90.45715,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-benjamin-murph": {
+   "site": {
+    "street": "118 Oak Park Blvd.",
+    "city": "Laurel",
+    "state": "MS",
+    "zip": "39440",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-benjamin-murph/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "118 Oak Park Blvd., Laurel, MS, 39440",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-biloxi-beach": {
+   "site": {
+    "street": "1050 Beach Blvd",
+    "city": "Biloxi",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-biloxi-beach/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1050 Beach Blvd, Biloxi, MS, ",
+     "type": "Exact",
+     "matched": "1050 BEACH BLVD, BILOXI, MS, 39530",
+     "lat": 30.394613,
+     "lon": -88.901707,
+     "tiger_line_id": "657498127",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "047",
+     "tract": "000600",
+     "block": "1027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1050 Beach Blvd",
+    "city": "Biloxi",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "1050 Beach Blvd, Biloxi, MS"
+   },
+   "point": {
+    "lat": 30.394613,
+    "lon": -88.901707,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-black-power-speech": {
+   "site": {
+    "street": "800 Broad Street",
+    "city": "Greenwood",
+    "state": "MS",
+    "zip": "38930",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-black-power-speech/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "800 Broad Street, Greenwood, MS, 38930",
+     "type": "Exact",
+     "matched": "800 BROAD ST, GREENWOOD, MS, 38930",
+     "lat": 33.511588,
+     "lon": -90.166099,
+     "tiger_line_id": "1048845",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "083",
+     "tract": "950900",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "800 Broad Street",
+    "city": "Greenwood",
+    "state": "MS",
+    "zip": "38930",
+    "from": "listing source",
+    "line": "800 Broad Street, Greenwood, MS 38930"
+   },
+   "point": {
+    "lat": 33.511588,
+    "lon": -90.166099,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-bombings-in-jewish-community": {
+   "site": {
+    "street": "5315 Old Canton Road",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39211",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-bombings-in-jewish-community/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5315 Old Canton Road, Jackson, MS, 39211",
+     "type": "Exact",
+     "matched": "5315 OLD CANTON RD, JACKSON, MS, 39211",
+     "lat": 32.369927,
+     "lon": -90.13262,
+     "tiger_line_id": "65361443",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "000100",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "5315 Old Canton Road",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39211",
+    "from": "listing source",
+    "line": "5315 Old Canton Road, Jackson, MS 39211"
+   },
+   "point": {
+    "lat": 32.369927,
+    "lon": -90.13262,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-brutality-in-winona": {
+   "site": {
+    "street": "514 Campbell Street",
+    "city": "Winona",
+    "state": "MS",
+    "zip": "38967",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-brutality-in-winona/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "514 Campbell Street, Winona, MS, 38967",
+     "type": "Exact",
+     "matched": "514 CAMPBELL ST, WINONA, MS, 38967",
+     "lat": 33.480406,
+     "lon": -89.734677,
+     "tiger_line_id": "161382598",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "097",
+     "tract": "950302",
+     "block": "1041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "514 Campbell Street",
+    "city": "Winona",
+    "state": "MS",
+    "zip": "38967",
+    "from": "listing source",
+    "line": "514 Campbell Street, Winona, MS 38967"
+   },
+   "point": {
+    "lat": 33.480406,
+    "lon": -89.734677,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-burglund-student-protests": {
+   "site": {
+    "street": "1000 Elmwood Street",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-burglund-student-protests/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1000 Elmwood Street, McComb, MS, ",
+     "type": "Exact",
+     "matched": "1000 ELMWOOD ST, MCCOMB, MS, 39648",
+     "lat": 31.260351,
+     "lon": -90.450932,
+     "tiger_line_id": "612509567",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "113",
+     "tract": "950300",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1000 Elmwood Street",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "1000 Elmwood Street, McComb, MS"
+   },
+   "point": {
+    "lat": 31.260351,
+    "lon": -90.450932,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-canton-freedom-house": {
+   "site": {
+    "street": "838 George Washington Avenue",
+    "city": "Canton",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-canton-freedom-house/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "838 George Washington Avenue, Canton, MS, ",
+     "type": "Exact",
+     "matched": "838 GEORGE WASHINGTON AVE, CANTON, MS, 39046",
+     "lat": 32.618588,
+     "lon": -90.046884,
+     "tiger_line_id": "152476142",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "089",
+     "tract": "030502",
+     "block": "1030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "838 George Washington Avenue",
+    "city": "Canton",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "838 George Washington Avenue, Canton, MS"
+   },
+   "point": {
+    "lat": 32.618588,
+    "lon": -90.046884,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-capitol-rally": {
+   "site": {
+    "street": "400 High Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-capitol-rally/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 High Street, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "400 HIGH ST, JACKSON, MS, 39201",
+     "lat": 32.305109,
+     "lon": -90.183039,
+     "tiger_line_id": "65372532",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "001600",
+     "block": "3014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "400 High Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "listing source",
+    "line": "400 High Street, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.305109,
+    "lon": -90.183039,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-charles-evers": {
+   "site": {
+    "street": "309 Main Street",
+    "city": "Fayette",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-charles-evers/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "309 Main Street, Fayette, MS, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-cofo-central-offices": {
+   "site": {
+    "street": "1013 John R. Lynch Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39203",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-cofo-central-offices/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1013 John R. Lynch Street, Jackson, MS, 39203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-deacons-for-defense-and-justice": {
+   "site": {
+    "street": "300 N Doctor M.L.K. Jr St",
+    "city": "Natchez",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-deacons-for-defense-and-justice/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "300 N Doctor M.L.K. Jr St, Natchez, MS, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-delta-state-college-1969-sit-in": {
+   "site": {
+    "street": "1003 West Sunflower Road",
+    "city": "Cleveland",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-delta-state-college-1969-sit-in/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "1003 West Sunflower Road, Cleveland, MS, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-dorie-and-joyce-ladner": {
+   "site": {
+    "street": "507 Mobile St.",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "zip": "39401",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dorie-and-joyce-ladner/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "507 Mobile St., Hattiesburg, MS, 39401",
+     "type": "Exact",
+     "matched": "507 MOBILE ST, HATTIESBURG, MS, 39401",
+     "lat": 31.333414,
+     "lon": -89.289945,
+     "tiger_line_id": "326641",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "035",
+     "tract": "010700",
+     "block": "3035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "507 Mobile St.",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "zip": "39401",
+    "from": "listing source",
+    "line": "507 Mobile St., Hattiesburg, MS 39401"
+   },
+   "point": {
+    "lat": 31.333414,
+    "lon": -89.289945,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-dovie-and-winson-hudson": {
+   "site": {
+    "street": "1867 Galilee Road",
+    "city": "Carthage",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dovie-and-winson-hudson/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1867 Galilee Road, Carthage, MS, ",
+     "type": "Exact",
+     "matched": "1867 GALILEE RD, CARTHAGE, MS, 39051",
+     "lat": 32.724011,
+     "lon": -89.40867,
+     "tiger_line_id": "157731952",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "079",
+     "tract": "040401",
+     "block": "1049",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1867 Galilee Road",
+    "city": "Carthage",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "1867 Galilee Road, Carthage, MS"
+   },
+   "point": {
+    "lat": 32.724011,
+    "lon": -89.40867,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-dr-clinton-battle": {
+   "site": {
+    "street": "310 Church Avenue",
+    "city": "Indianola",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-clinton-battle/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "310 Church Avenue, Indianola, MS, ",
+     "type": "Non_Exact",
+     "matched": "310 CHURCH ST, INDIANOLA, MS, 38751",
+     "lat": 33.448281,
+     "lon": -90.650529,
+     "tiger_line_id": "2719739",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "133",
+     "tract": "950402",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "310 Church Avenue",
+    "city": "Indianola",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "310 Church Avenue, Indianola, MS"
+   },
+   "point": {
+    "lat": 33.448281,
+    "lon": -90.650529,
+    "match": "Non_Exact"
+   }
+  },
+  "ms-freedom-trail-dr-emmett-stringer": {
+   "site": {
+    "street": "4th Street South",
+    "city": "Columbus",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-emmett-stringer/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "4th Street South, Columbus, MS, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-fannie-lou-hamer": {
+   "site": {
+    "street": "929 Byron St.",
+    "city": "Ruleville",
+    "state": "MS",
+    "zip": "38771",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-fannie-lou-hamer/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "929 Byron St., Ruleville, MS, 38771",
+     "type": "Exact",
+     "matched": "929 BYRON ST, RULEVILLE, MS, 38771",
+     "lat": 33.733408,
+     "lon": -90.540891,
+     "tiger_line_id": "2736655",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "133",
+     "tract": "950200",
+     "block": "4107",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "929 Byron St.",
+    "city": "Ruleville",
+    "state": "MS",
+    "zip": "38771",
+    "from": "listing source",
+    "line": "929 Byron St., Ruleville, MS 38771"
+   },
+   "point": {
+    "lat": 33.733408,
+    "lon": -90.540891,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-grenada-school-integration": {
+   "site": {
+    "street": "320 S Line St",
+    "city": "Grenada",
+    "state": "MS",
+    "zip": "38901",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-grenada-school-integration/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "320 S Line St, Grenada, MS, 38901",
+     "type": "Exact",
+     "matched": "320 S LINE ST, GRENADA, MS, 38901",
+     "lat": 33.782086,
+     "lon": -89.804477,
+     "tiger_line_id": "7555372",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "043",
+     "tract": "950400",
+     "block": "3002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "320 S Line St",
+    "city": "Grenada",
+    "state": "MS",
+    "zip": "38901",
+    "from": "listing source",
+    "line": "320 S Line St, Grenada, MS 38901"
+   },
+   "point": {
+    "lat": 33.782086,
+    "lon": -89.804477,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-greyhound-bus-station": {
+   "site": {
+    "street": "219 North Lamar Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-greyhound-bus-station/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "219 North Lamar Street, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "219 N LAMAR ST, JACKSON, MS, 39201",
+     "lat": 32.301528,
+     "lon": -90.185641,
+     "tiger_line_id": "65372533",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "219 North Lamar Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "listing source",
+    "line": "219 North Lamar Street, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.301528,
+    "lon": -90.185641,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-hopewell-missionary-baptist-church": {
+   "site": {
+    "street": "403 Douglas St.",
+    "city": "Itta Bena",
+    "state": "MS",
+    "zip": "38941",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-hopewell-missionary-baptist-church/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "403 Douglas St., Itta Bena, MS, 38941",
+     "type": "Exact",
+     "matched": "403 DOUGLAS ST, ITTA BENA, MS, 38941",
+     "lat": 33.495975,
+     "lon": -90.328986,
+     "tiger_line_id": "1058183",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "083",
+     "tract": "950300",
+     "block": "2040",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "403 Douglas St.",
+    "city": "Itta Bena",
+    "state": "MS",
+    "zip": "38941",
+    "from": "listing source",
+    "line": "403 Douglas St., Itta Bena, MS 38941"
+   },
+   "point": {
+    "lat": 33.495975,
+    "lon": -90.328986,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-jackson-civil-rights-lawyers-hall-brown-young": {
+   "site": {
+    "street": "509 N Farish St",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39202",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-civil-rights-lawyers-hall-brown-young/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "509 N Farish St, Jackson, MS, 39202",
+     "type": "Exact",
+     "matched": "509 N FARISH ST, JACKSON, MS, 39202",
+     "lat": 32.304811,
+     "lon": -90.18868,
+     "tiger_line_id": "65372490",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "011400",
+     "block": "1060",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "509 N Farish St",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39202",
+    "from": "listing source",
+    "line": "509 N Farish St, Jackson, MS 39202"
+   },
+   "point": {
+    "lat": 32.304811,
+    "lon": -90.18868,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-jackson-municipal-library-sit-in": {
+   "site": {
+    "street": "301 North State Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-municipal-library-sit-in/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "301 North State Street, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "301 N STATE ST, JACKSON, MS, 39201",
+     "lat": 32.30143,
+     "lon": -90.180113,
+     "tiger_line_id": "65372614",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "301 North State Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "listing source",
+    "line": "301 North State Street, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.30143,
+    "lon": -90.180113,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-jackson-state-tragedy": {
+   "site": {
+    "street": "1400 John R. Lynch St",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39217",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-state-tragedy/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1400 John R. Lynch St, Jackson, MS, 39217",
+     "type": "Exact",
+     "matched": "1400 JOHN R LYNCH ST, JACKSON, MS, 39217",
+     "lat": 32.297575,
+     "lon": -90.205869,
+     "tiger_line_id": "647875433",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "011500",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1400 John R. Lynch St",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39217",
+    "from": "listing source",
+    "line": "1400 John R. Lynch St, Jackson, MS 39217"
+   },
+   "point": {
+    "lat": 32.297575,
+    "lon": -90.205869,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-lawrence-guyot": {
+   "site": {
+    "street": "257 Davis Ave",
+    "city": "Pass Christian",
+    "state": "MS",
+    "zip": "39571",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-lawrence-guyot/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "257 Davis Ave, Pass Christian, MS, 39571",
+     "type": "Exact",
+     "matched": "257 DAVIS AVE, PASS CHRISTIAN, MS, 39571",
+     "lat": 30.31952,
+     "lon": -89.243427,
+     "tiger_line_id": "111374722",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "047",
+     "tract": "002900",
+     "block": "2017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "257 Davis Ave",
+    "city": "Pass Christian",
+    "state": "MS",
+    "zip": "39571",
+    "from": "listing source",
+    "line": "257 Davis Ave, Pass Christian, MS 39571"
+   },
+   "point": {
+    "lat": 30.31952,
+    "lon": -89.243427,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-m-w-stringer-grand-lodge": {
+   "site": {
+    "street": "1072 John R. Lynch Street",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39203",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-m-w-stringer-grand-lodge/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1072 John R. Lynch Street, Jackson, MS, 39203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-march-against-fear": {
+   "site": {
+    "street": "4243 US-51",
+    "city": "Hernando",
+    "state": "MS",
+    "zip": "38632",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-march-against-fear/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "4243 US-51, Hernando, MS, 38632",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-marks-mule-train-and-poor-people-s-march": {
+   "site": {
+    "street": "1218 MLK Jr. Dr.",
+    "city": "Marks",
+    "state": "MS",
+    "zip": "38646",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-marks-mule-train-and-poor-peoples/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1218 MLK Jr. Dr., Marks, MS, 38646",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-mccomb-bombings": {
+   "site": {
+    "street": "702 Wall Street",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-bombings/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "702 Wall Street, McComb, MS, ",
+     "type": "Exact",
+     "matched": "702 WALL ST, MCCOMB, MS, 39648",
+     "lat": 31.254421,
+     "lon": -90.454741,
+     "tiger_line_id": "75855864",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "113",
+     "tract": "950300",
+     "block": "3008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "702 Wall Street",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "702 Wall Street, McComb, MS"
+   },
+   "point": {
+    "lat": 31.254421,
+    "lon": -90.454741,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-mccomb-masonic-temple": {
+   "site": {
+    "street": "630 Dyson Drive",
+    "city": "McComb",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-masonic-temple/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "630 Dyson Drive, McComb, MS, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-natchez-naacp-headquarters": {
+   "site": {
+    "street": "9 St. Catherine St.",
+    "city": "Natchez",
+    "state": "MS",
+    "zip": "39120",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-natchez-naacp-headquarters/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9 St. Catherine St., Natchez, MS, 39120",
+     "type": "Exact",
+     "matched": "9 SAINT CATHERINE ST, NATCHEZ, MS, 39120",
+     "lat": 31.55879,
+     "lon": -91.396726,
+     "tiger_line_id": "79845204",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "001",
+     "tract": "000400",
+     "block": "1017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "9 St. Catherine St.",
+    "city": "Natchez",
+    "state": "MS",
+    "zip": "39120",
+    "from": "listing source",
+    "line": "9 St. Catherine St., Natchez, MS 39120"
+   },
+   "point": {
+    "lat": 31.55879,
+    "lon": -91.396726,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-neshoba-county-murders": {
+   "site": {
+    "street": "401-413 E Myrtle St",
+    "city": "Philadelphia",
+    "state": "MS",
+    "zip": "39350",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-neshoba-county-murders/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "401-413 E Myrtle St, Philadelphia, MS, 39350",
+     "type": "Non_Exact",
+     "matched": "413 E MYRTLE ST, PHILADELPHIA, MS, 39350",
+     "lat": 32.772323,
+     "lon": -89.10625,
+     "tiger_line_id": "157770672",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "099",
+     "tract": "010400",
+     "block": "1029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "401-413 E Myrtle St",
+    "city": "Philadelphia",
+    "state": "MS",
+    "zip": "39350",
+    "from": "listing source",
+    "line": "401-413 E Myrtle St, Philadelphia, MS 39350"
+   },
+   "point": {
+    "lat": 32.772323,
+    "lon": -89.10625,
+    "match": "Non_Exact"
+   }
+  },
+  "ms-freedom-trail-rust-college": {
+   "site": {
+    "street": "135 Rust Avenue",
+    "city": "Holly Springs",
+    "state": "MS",
+    "zip": "38635",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-rust-college/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "135 Rust Avenue, Holly Springs, MS, 38635",
+     "type": "Exact",
+     "matched": "135 RUST AVE, HOLLY SPRINGS, MS, 38635",
+     "lat": 34.774179,
+     "lon": -89.447697,
+     "tiger_line_id": "639388981",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "093",
+     "tract": "950402",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-the-meridian-movement": {
+   "site": {
+    "street": "5th Street & 25th Avenue",
+    "city": "Meridian",
+    "state": "MS",
+    "zip": "",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-meridian-movement/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5th Street & 25th Avenue, Meridian, MS, ",
+     "type": "Exact",
+     "matched": "5TH ST & 25TH AVE, MERIDIAN, MS, 39301",
+     "lat": 32.362446,
+     "lon": -88.70219,
+     "tiger_line_id": "",
+     "side": "",
+     "state_fips": "28",
+     "county_fips": "075",
+     "tract": "010700",
+     "block": "2109",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "5th Street & 25th Avenue",
+    "city": "Meridian",
+    "state": "MS",
+    "zip": "",
+    "from": "listing source",
+    "line": "5th Street & 25th Avenue, Meridian, MS"
+   },
+   "point": {
+    "lat": 32.362446,
+    "lon": -88.70219,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-the-reverend-george-lee": {
+   "site": {
+    "street": "603 Church Street",
+    "city": "Belzoni",
+    "state": "MS",
+    "zip": "39038",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-reverend-george-lee/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "603 Church Street, Belzoni, MS, 39038",
+     "type": "Exact",
+     "matched": "603 CHURCH ST, BELZONI, MS, 39038",
+     "lat": 33.184109,
+     "lon": -90.48832,
+     "tiger_line_id": "1010500",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "053",
+     "tract": "950300",
+     "block": "2060",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "603 Church Street",
+    "city": "Belzoni",
+    "state": "MS",
+    "zip": "39038",
+    "from": "listing source",
+    "line": "603 Church Street, Belzoni, MS 39038"
+   },
+   "point": {
+    "lat": 33.184109,
+    "lon": -90.48832,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-tougaloo-college": {
+   "site": {
+    "street": "6550 Tougaloo Boulevard",
+    "city": "Tougaloo",
+    "state": "MS",
+    "zip": "39174",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-tougaloo-college/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "6550 Tougaloo Boulevard, Tougaloo, MS, 39174",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-unita-blackwell": {
+   "site": {
+    "street": "132 Court St.",
+    "city": "Mayersville",
+    "state": "MS",
+    "zip": "39113",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-unita-blackwell/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "132 Court St., Mayersville, MS, 39113",
+     "type": "Exact",
+     "matched": "132 COURT ST, MAYERSVILLE, MS, 39113",
+     "lat": 32.901977,
+     "lon": -91.051594,
+     "tiger_line_id": "71276595",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "055",
+     "tract": "950100",
+     "block": "2051",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "132 Court St.",
+    "city": "Mayersville",
+    "state": "MS",
+    "zip": "39113",
+    "from": "listing source",
+    "line": "132 Court St., Mayersville, MS 39113"
+   },
+   "point": {
+    "lat": 32.901977,
+    "lon": -91.051594,
+    "match": "Exact"
+   }
+  },
+  "ms-freedom-trail-university-of-mississippi": {
+   "site": {
+    "street": "1 Library Loop",
+    "city": "University",
+    "state": "MS",
+    "zip": "38677",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-university-of-mississippi/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1 Library Loop, University, MS, 38677",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-william-chapel": {
+   "site": {
+    "street": "915 Elisha and Everetter Langdon St",
+    "city": "Ruleville",
+    "state": "MS",
+    "zip": "38771",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-william-chapel/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "915 Elisha and Everetter Langdon St, Ruleville, MS, 38771",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ms-freedom-trail-wlbt-tv": {
+   "site": {
+    "street": "715 S. Jefferson St.",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-wlbt-tv/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "715 S. Jefferson St., Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "715 S JEFFERSON ST, JACKSON, MS, 39201",
+     "lat": 32.290995,
+     "lon": -90.179389,
+     "tiger_line_id": "65372857",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2115",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "715 S. Jefferson St.",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "listing source",
+    "line": "715 S. Jefferson St., Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.290995,
+    "lon": -90.179389,
+    "match": "Exact"
+   }
+  },
   "ms-international-museum-of-muslim-cultures": {
    "site": {
     "street": "201 E Pascagoula St.",
@@ -36723,49 +39444,6 @@
     "zip": "39217",
     "how": "street address printed on the page",
     "url": "https://www.jsums.edu/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1400 John R. Lynch St., Jackson, MS, 39217",
-     "type": "Exact",
-     "matched": "1400 JOHN R LYNCH ST, JACKSON, MS, 39217",
-     "lat": 32.297575,
-     "lon": -90.205869,
-     "tiger_line_id": "647875433",
-     "side": "R",
-     "state_fips": "28",
-     "county_fips": "049",
-     "tract": "011500",
-     "block": "2021",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "1400 John R. Lynch St.",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39217",
-    "from": "own website",
-    "line": "1400 John R. Lynch St., Jackson, MS 39217"
-   },
-   "point": {
-    "lat": 32.297575,
-    "lon": -90.205869,
-    "match": "Exact"
-   }
-  },
-  "ms-margaret-walker-center": {
-   "site": {
-    "street": "1400 John R. Lynch St.",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39217",
-    "how": "street address printed on the page",
-    "url": "https://www.jsums.edu/margaretwalkercenter/",
     "read": "2026-12-13"
    },
    "geocode": {
@@ -53220,6 +55898,112 @@
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
+   }
+  },
+  "oh-greater-warren-youngstown-urban-league": {
+   "site": {
+    "street": "290 West Market Street",
+    "city": "Warren",
+    "state": "OH",
+    "zip": "44481-1025",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Greater Warren-Youngstown Urban Leage",
+     "url": "https://www.wyul.org",
+     "image": "https://static.wixstatic.com/media/98b5ef_53edcfd4c1004a279c4ead55ccd429ff~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Warren",
+      "addressRegion": "OH",
+      "postalCode": "44481-1025",
+      "streetAddress": "290 West Market Street"
+     },
+     "telephone": "(330) 394-4316"
+    },
+    "url": "https://www.wyul.org",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "340714784",
+    "NAME": "GREATER WARREN-YOUNGSTOWN URBAN LEAGUE INC",
+    "STREET": "290 W MARKET ST",
+    "CITY": "WARREN",
+    "STATE": "OH",
+    "ZIP": "44481-1025",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202402",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "566000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "196170",
+    "INCOME_AMT": "517911",
+    "REVENUE_AMT": "480498",
+    "NTEE_CD": "P20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "290 West Market Street, Warren, OH, 44481-1025",
+     "type": "Non_Exact",
+     "matched": "290 W MARKET ST, WARREN, OH, 44481",
+     "lat": 41.236103,
+     "lon": -80.822387,
+     "tiger_line_id": "645770196",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "155",
+     "tract": "920800",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "290 W MARKET ST, Warren, OH, 44481",
+     "type": "Exact",
+     "matched": "290 W MARKET ST, WARREN, OH, 44481",
+     "lat": 41.236103,
+     "lon": -80.822387,
+     "tiger_line_id": "645770196",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "155",
+     "tract": "920800",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "290 West Market Street",
+    "city": "Warren",
+    "state": "OH",
+    "zip": "44481",
+    "from": "own website",
+    "line": "290 West Market Street, Warren, OH 44481"
+   },
+   "point": {
+    "lat": 41.236103,
+    "lon": -80.822387,
+    "match": "Non_Exact"
    }
   },
   "oh-greene-county-health": {
