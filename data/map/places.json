@@ -2378,6 +2378,13 @@
 "Winter Park"
 ]
 ],
+"GA|Acworth, Georgia": [
+[
+34.0663,
+-84.6784,
+"Acworth"
+]
+],
 "GA|Albany, Georgia": [
 [
 31.5785,
@@ -2476,6 +2483,13 @@
 "Buford"
 ]
 ],
+"GA|Calhoun, Georgia": [
+[
+34.5026,
+-84.951,
+"Calhoun"
+]
+],
 "GA|Carrollton, Georgia": [
 [
 33.5801,
@@ -2483,6 +2497,7 @@
 "Carrollton"
 ]
 ],
+"GA|Cassville, Georgia": [],
 "GA|Centerville, Georgia": [
 [
 32.6301,
@@ -2572,6 +2587,13 @@
 33.9237,
 -84.8408,
 "Dallas"
+]
+],
+"GA|Darien, Georgia": [
+[
+31.3702,
+-81.434,
+"Darien"
 ]
 ],
 "GA|Decatur, Georgia": [
@@ -2683,6 +2705,13 @@
 33.0096,
 -83.5338,
 "Gray"
+]
+],
+"GA|Greensboro, Georgia": [
+[
+33.5757,
+-83.1824,
+"Greensboro"
 ]
 ],
 "GA|Griffin, Georgia": [
@@ -2840,11 +2869,39 @@
 "McDonough"
 ]
 ],
+"GA|Midway, Georgia": [
+[
+31.8058,
+-81.4307,
+"Midway"
+]
+],
+"GA|Milledgeville, Georgia": [
+[
+33.0801,
+-83.2321,
+"Milledgeville"
+]
+],
+"GA|Montezuma, Georgia": [
+[
+32.3052,
+-84.0274,
+"Montezuma"
+]
+],
 "GA|Morrow, Georgia": [
 [
 33.5832,
 -84.3394,
 "Morrow"
+]
+],
+"GA|Mount Vernon, Georgia": [
+[
+32.1785,
+-82.5946,
+"Mount Vernon"
 ]
 ],
 "GA|Newnan, Georgia": [
@@ -2866,6 +2923,13 @@
 30.9742,
 -84.055,
 "Ochlocknee"
+]
+],
+"GA|Oxford, Georgia": [
+[
+33.619,
+-83.8674,
+"Oxford"
 ]
 ],
 "GA|Peachtree City, Georgia": [
@@ -2895,6 +2959,14 @@
 33.7454,
 -84.1316,
 "Redan"
+]
+],
+"GA|Rex, Georgia": [],
+"GA|Riceboro, Georgia": [
+[
+31.7355,
+-81.4334,
+"Riceboro"
 ]
 ],
 "GA|Richland, Georgia": [
@@ -2934,6 +3006,7 @@
 ],
 "GA|Sapelo Island and McIntosh County, Georgia": [],
 "GA|Sapelo Island, Georgia": [],
+"GA|Sautee Nacoochee, Georgia": [],
 "GA|Savannah, Georgia": [
 [
 32.0835,
@@ -3011,6 +3084,13 @@
 30.8366,
 -83.9788,
 "Thomasville"
+]
+],
+"GA|Thomson, Georgia": [
+[
+33.4707,
+-82.5046,
+"Thomson"
 ]
 ],
 "GA|Toccoa, Georgia": [
@@ -6891,6 +6971,13 @@
 "Absecon"
 ]
 ],
+"NJ|Alpine, New Jersey": [
+[
+40.9559,
+-73.9313,
+"Alpine"
+]
+],
 "NJ|Asbury Park, New Jersey": [
 [
 40.2204,
@@ -6912,6 +6999,7 @@
 "Hackensack"
 ]
 ],
+"NJ|Berkeley Township, New Jersey": [],
 "NJ|Bloomfield, New Jersey": [
 [
 40.8068,
@@ -6940,11 +7028,25 @@
 "Camden"
 ]
 ],
+"NJ|Cape May, New Jersey": [
+[
+38.9351,
+-74.906,
+"Cape May"
+]
+],
 "NJ|Cherry Hill, New Jersey": [
 [
 39.9348,
 -75.0307,
 "Cherry Hill"
+]
+],
+"NJ|Clark, New Jersey": [
+[
+40.63,
+-74.31,
+"Clark"
 ]
 ],
 "NJ|East Brunswick, New Jersey": [
@@ -6968,6 +7070,7 @@
 "Edison"
 ]
 ],
+"NJ|Egg Harbor Township, New Jersey": [],
 "NJ|Elizabeth, New Jersey": [
 [
 40.664,
@@ -6989,6 +7092,14 @@
 "Newark"
 ]
 ],
+"NJ|Evesham, New Jersey": [],
+"NJ|Fair Lawn, New Jersey": [
+[
+40.9404,
+-74.1318,
+"Fair Lawn"
+]
+],
 "NJ|Glassboro, New Jersey": [
 [
 39.7029,
@@ -7001,6 +7112,13 @@
 40.8859,
 -74.0435,
 "Hackensack"
+]
+],
+"NJ|Haddonfield, New Jersey": [
+[
+39.8915,
+-75.0377,
+"Haddonfield"
 ]
 ],
 "NJ|Hillside, New Jersey": [
@@ -7046,6 +7164,13 @@
 "Lawnside"
 ]
 ],
+"NJ|Lincroft, New Jersey": [
+[
+40.3307,
+-74.121,
+"Lincroft"
+]
+],
 "NJ|Linden, New Jersey": [
 [
 40.6221,
@@ -7054,12 +7179,35 @@
 ]
 ],
 "NJ|Lyons, New Jersey": [],
+"NJ|Madison, New Jersey": [
+[
+40.7598,
+-74.4171,
+"Madison"
+]
+],
 "NJ|Mantua, New Jersey": [],
 "NJ|Maplewood, New Jersey": [
 [
 40.7312,
 -74.2735,
 "Maplewood"
+]
+],
+"NJ|Medford, New Jersey": [],
+"NJ|Metuchen, New Jersey": [
+[
+40.5432,
+-74.3632,
+"Metuchen"
+]
+],
+"NJ|Middle Township, New Jersey": [],
+"NJ|Middletown, New Jersey": [
+[
+40.3943,
+-74.1171,
+"Middletown"
 ]
 ],
 "NJ|Montclair, New Jersey": [
@@ -7069,6 +7217,14 @@
 "Montclair"
 ]
 ],
+"NJ|Mount Holly, New Jersey": [
+[
+39.9929,
+-74.7877,
+"Mount Holly"
+]
+],
+"NJ|National Park, New Jersey": [],
 "NJ|Neptune, New Jersey": [],
 "NJ|New Brunswick, New Jersey": [
 [
@@ -7120,6 +7276,13 @@
 "Palmyra"
 ]
 ],
+"NJ|Passaic, New Jersey": [
+[
+40.8568,
+-74.1285,
+"Passaic"
+]
+],
 "NJ|Paterson, New Jersey": [
 [
 40.9168,
@@ -7148,6 +7311,13 @@
 "Pennsauken"
 ]
 ],
+"NJ|Perth Amboy, New Jersey": [
+[
+40.5068,
+-74.2654,
+"Perth Amboy"
+]
+],
 "NJ|Piscataway, New Jersey": [
 [
 40.4993,
@@ -7168,6 +7338,14 @@
 39.3898,
 -74.524,
 "Pleasantville"
+]
+],
+"NJ|Pompton Plains, New Jersey": [],
+"NJ|Port Norris, New Jersey": [
+[
+39.246,
+-75.0352,
+"Port Norris"
 ]
 ],
 "NJ|Princeton, New Jersey": [
@@ -7240,6 +7418,13 @@
 "Scotch Plains"
 ]
 ],
+"NJ|Sea Isle City, New Jersey": [
+[
+39.1534,
+-74.6929,
+"Sea Isle City"
+]
+],
 "NJ|Sewell, New Jersey": [
 [
 39.7665,
@@ -7278,6 +7463,14 @@
 ],
 "NJ|Statewide": [],
 "NJ|Statewide (including Newark and Camden)": [],
+"NJ|Swedesboro, New Jersey": [
+[
+39.7476,
+-75.3105,
+"Swedesboro"
+]
+],
+"NJ|Tabernacle, New Jersey": [],
 "NJ|Teaneck, New Jersey": [
 [
 40.8976,
@@ -7290,6 +7483,13 @@
 40.9254,
 -73.9629,
 "Tenafly"
+]
+],
+"NJ|Tinton Falls, New Jersey": [
+[
+40.3043,
+-74.1004,
+"Tinton Falls"
 ]
 ],
 "NJ|Trenton, New Jersey": [
@@ -7322,11 +7522,19 @@
 "Vineland"
 ]
 ],
+"NJ|Wall Township, New Jersey": [],
 "NJ|Wenonah, New Jersey": [
 [
 39.7946,
 -75.1488,
 "Wenonah"
+]
+],
+"NJ|West Long Branch, New Jersey": [
+[
+40.2904,
+-74.0176,
+"West Long Branch"
 ]
 ],
 "NJ|West Orange, New Jersey": [
@@ -7343,6 +7551,7 @@
 "Trenton"
 ]
 ],
+"NJ|Westampton Township, New Jersey": [],
 "NJ|Whitesboro, Middle Township, Cape May County, New Jersey": [
 [
 39.039,

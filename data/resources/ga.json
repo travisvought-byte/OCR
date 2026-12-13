@@ -1717,5 +1717,1125 @@
   "checked": "2026-12-10",
   "address": "291 South Harrington Road, St. Simons Island, GA 31522",
   "ein": "582629600"
+ },
+ {
+  "id": "ga-eg-national-center-for-civil-and-human-rights",
+  "name": "National Center for Civil and Human Rights",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Downtown Atlanta attraction linking the American civil rights movement to today's global human rights movements. Georgia's official tourism site lists it among the state's African American heritage places, at 100 Ivan Allen Jr. Blvd., Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(678) 999-8990",
+  "url": "https://www.civilandhumanrights.org",
+  "source": "https://exploregeorgia.org/atlanta/arts-culture/museums/national-center-for-civil-and-human-rights",
+  "checked": "2026-12-05",
+  "given_address": {
+   "street": "100 Ivan Allen Jr. Blvd.",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30313"
+  }
+ },
+ {
+  "id": "ga-eg-martin-luther-king-jr-national-historical-park",
+  "name": "Martin Luther King, Jr. National Historical Park",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National park site where Dr. King was born, lived, worshiped and is buried, with ranger programs on his life and the civil rights movement. Georgia's official tourism site lists it among the state's African American heritage places, at 450 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 331-5190",
+  "url": "https://www.nps.gov/malu/index.htm",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/martin-luther-king-jr-national-historical-park",
+  "checked": "2026-10-22",
+  "given_address": {
+   "street": "450 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30312"
+  }
+ },
+ {
+  "id": "ga-eg-african-american-heritage-site-at-snca",
+  "name": "African American Heritage Site at SNCA",
+  "place": "Sautee Nacoochee, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Heritage site centered on a circa-1850 slave cabin telling the story of enslaved Black people in the Sautee and Nacoochee valleys. Georgia's official tourism site lists it among the state's African American heritage places, at 283 GA Hwy. 255 N., Sautee Nacoochee.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 878-3300",
+  "url": "https://www.snca.org/snc/museums/heritage/index.php",
+  "source": "https://exploregeorgia.org/sautee-nacoochee/history-heritage/african-american/african-american-heritage-site-at-snca",
+  "checked": "2026-12-08",
+  "given_address": {
+   "street": "283 GA Hwy. 255 N.",
+   "city": "Sautee Nacoochee",
+   "state": "GA",
+   "zip": "30571"
+  }
+ },
+ {
+  "id": "ga-eg-sweet-auburn-historic-district",
+  "name": "Sweet Auburn Historic District",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic district along Auburn Avenue, one of Atlanta's most important historic African American communities with many Black-owned businesses and schools. Georgia's official tourism site lists it among the state's African American heritage places, at 522 Auburn Ave., Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(470) 240-4909",
+  "url": "https://sweetauburnworks.com",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/sweet-auburn-historic-district",
+  "checked": "2026-11-06",
+  "given_address": {
+   "street": "522 Auburn Ave.",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30312"
+  }
+ },
+ {
+  "id": "ga-eg-first-african-baptist-church-of-darien",
+  "name": "First African Baptist Church of Darien",
+  "place": "Darien, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church built in 1868 in Darien, replacing an 1834 church that stood on the same site. Georgia's official tourism site lists it among the state's African American heritage places, at 500 Market S., Darien.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 437-6558",
+  "url": "https://www.fabdarien.com/",
+  "source": "https://exploregeorgia.org/darien/history-heritage/african-american/first-african-baptist-church-of-darien",
+  "checked": "2026-10-17",
+  "given_address": {
+   "street": "500 Market S.",
+   "city": "Darien",
+   "state": "GA",
+   "zip": "31305"
+  }
+ },
+ {
+  "id": "ga-eg-george-washington-carver-park",
+  "name": "George Washington Carver Park",
+  "place": "Acworth, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Lake Allatoona park founded in 1950 as Georgia's first state park for African Americans, with a seasonal beach and event pavilion. Georgia's official tourism site lists it among the state's African American heritage places, at 3900 Bartow Carver Rd., Acworth.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 387-1357",
+  "url": "https://VisitCartersvilleGA.org/gwcp",
+  "source": "https://exploregeorgia.org/cartersville/arts-culture/cultural-trails-tours/george-washington-carver-park",
+  "checked": "2026-12-05",
+  "given_address": {
+   "street": "3900 Bartow Carver Rd.",
+   "city": "Acworth",
+   "state": "GA",
+   "zip": "30102"
+  }
+ },
+ {
+  "id": "ga-eg-beach-institute-african-american-cultural-center",
+  "name": "Beach Institute African American Cultural Center",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Savannah's first school built for African Americans (1865), now an African-American cultural center with exhibits and Ulysses Davis wood sculptures. Georgia's official tourism site lists it among the state's African American heritage places, at 502 E. Harris St., Savannah.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 335-8868",
+  "url": "https://www.beachinstitute.org",
+  "source": "https://exploregeorgia.org/savannah/arts-culture/galleries/beach-institute-african-american-cultural-center",
+  "checked": "2026-12-06",
+  "given_address": {
+   "street": "502 E. Harris St.",
+   "city": "Savannah",
+   "state": "GA",
+   "zip": "31401"
+  }
+ },
+ {
+  "id": "ga-eg-our-legacy-museum",
+  "name": "Our Legacy Museum",
+  "place": "Griffin, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in a restored Rosenwald School presenting local African American history, culture, Black businesses and the community's journey to civil rights. Georgia's official tourism site lists it among the state's African American heritage places, at 547 North 3rd Street, Griffin.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 228-4120",
+  "url": "https://www.ourlegacymuseum.com/",
+  "source": "https://exploregeorgia.org/griffin/arts-culture/cultural-trails-tours/our-legacy-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "547 North 3rd Street",
+   "city": "Griffin",
+   "state": "GA",
+   "zip": "30223"
+  }
+ },
+ {
+  "id": "ga-eg-martin-luther-king-jr-monument-park",
+  "name": "Martin Luther King, Jr. Monument Park",
+  "place": "Dublin, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dublin park marking young Martin Luther King Jr.'s visit to the city, celebrating African American achievement and the civil rights movement. Georgia's official tourism site lists it among the state's African American heritage places, at 317 Telfair St., Dublin.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 272-4002",
+  "url": "https://exploregeorgia.org/dublin/history-heritage/african-american/martin-luther-king-jr-monument-park",
+  "source": "https://exploregeorgia.org/dublin/history-heritage/african-american/martin-luther-king-jr-monument-park",
+  "checked": "2026-11-06",
+  "given_address": {
+   "street": "317 Telfair St.",
+   "city": "Dublin",
+   "state": "GA",
+   "zip": "31021"
+  }
+ },
+ {
+  "id": "ga-eg-warren-c-crawley-sr-monument",
+  "name": "Warren C. Crawley, Sr. Monument",
+  "place": "Mount Vernon, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Monument to a formerly enslaved man who donated land for the original college campus in 1904, though segregation barred his grandchildren. Georgia's official tourism site lists it among the state's African American heritage places, at 201 David Eliza Fountain Circle, Mount Vernon.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 583-2241",
+  "url": "https://bpc.edu/",
+  "source": "https://exploregeorgia.org/mount-vernon/history-heritage/african-american/warren-c-crawley-sr-monument",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "201 David Eliza Fountain Circle",
+   "city": "Mount Vernon",
+   "state": "GA",
+   "zip": "30445"
+  }
+ },
+ {
+  "id": "ga-eg-jack-hadley-black-history-museum",
+  "name": "Jack Hadley Black History Museum",
+  "place": "Thomasville, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum of thousands of artifacts on African American history and achievement, plus a Black Heritage Trail of 68 Thomasville sites. Georgia's official tourism site lists it among the state's African American heritage places, at 214 Alexander St., Thomasville.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(229) 226-5029",
+  "url": "https://www.jackhadleyblackhistorymuseum.com",
+  "source": "https://exploregeorgia.org/thomasville/arts-culture/museums/jack-hadley-black-history-museum",
+  "checked": "2026-11-29",
+  "given_address": {
+   "street": "214 Alexander St.",
+   "city": "Thomasville",
+   "state": "GA",
+   "zip": "31792"
+  }
+ },
+ {
+  "id": "ga-eg-atlanta-university-center-robert-w-woodruff-library",
+  "name": "Atlanta University Center, Robert W. Woodruff Library",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Research library holding the Morehouse College Martin Luther King Jr. Collection and the John Henrik Clarke Africana and African American collection. Georgia's official tourism site lists it among the state's African American heritage places, at 111 James P. Brawley Dr. SW, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 978-2000",
+  "url": "https://auctr.edu",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/atlanta-university-center-robert-w-woodruff-library",
+  "checked": "2026-11-01",
+  "given_address": {
+   "street": "111 James P. Brawley Dr. SW",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30314"
+  }
+ },
+ {
+  "id": "ga-eg-floyd-chapel-baptist-church",
+  "name": "Floyd Chapel Baptist Church",
+  "place": "Stockbridge, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Longtime haven for Black worshipers in Stockbridge where Martin Luther King Sr. worshiped as a child and preached his first sermon. Georgia's official tourism site lists it among the state's African American heritage places, at 104 First St., Stockbridge.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(678) 782-3448",
+  "url": "https://floydchapelbaptistchurch.com",
+  "source": "https://exploregeorgia.org/stockbridge/history-heritage/african-american/floyd-chapel-baptist-church",
+  "checked": "2026-11-20",
+  "given_address": {
+   "street": "104 First St.",
+   "city": "Stockbridge",
+   "state": "GA",
+   "zip": "30281"
+  }
+ },
+ {
+  "id": "ga-eg-beulah-rucker-museum",
+  "name": "Beulah Rucker Museum",
+  "place": "Gainesville, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed museum honoring educator Beulah Rucker Oliver, a sharecroppers' daughter who founded a school for her race. Georgia's official tourism site lists it among the state's African American heritage places, at 2101 Athens Hwy., Gainesville.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(901) 337-2361",
+  "url": "https://www.beulahruckermuseum.org",
+  "source": "https://exploregeorgia.org/gainesville/history-heritage/african-american/beulah-rucker-museum",
+  "checked": "2026-10-26",
+  "given_address": {
+   "street": "2101 Athens Hwy.",
+   "city": "Gainesville",
+   "state": "GA",
+   "zip": "30507"
+  }
+ },
+ {
+  "id": "ga-eg-ma-rainey-house-and-blues-museum",
+  "name": "Ma Rainey House and Blues Museum",
+  "place": "Columbus, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Restored home of Gertrude \"Ma\" Rainey with exhibits on her life and the blues tradition of the lower Chattahoochee River Valley. Georgia's official tourism site lists it among the state's African American heritage places, at 805 Fifth Ave., Columbus.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 641-5933",
+  "url": "https://parks.columbusga.gov/Parks/MA-Rainey-Home",
+  "source": "https://exploregeorgia.org/columbus/arts-culture/cultural-trails-tours/ma-rainey-house-and-blues-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "805 Fifth Ave.",
+   "city": "Columbus",
+   "state": "GA",
+   "zip": "31901"
+  }
+ },
+ {
+  "id": "ga-eg-sallie-ellis-davis-house",
+  "name": "Sallie Ellis Davis House",
+  "place": "Milledgeville, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Home of an educator who taught hundreds of African American children in segregated Milledgeville and was a community pillar. Georgia's official tourism site lists it among the state's African American heritage places, at 301 Clarke St, Milledgeville.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 445-5889",
+  "url": "https://exploregeorgia.org/milledgeville/history-heritage/african-american/sallie-ellis-davis-house",
+  "source": "https://exploregeorgia.org/milledgeville/history-heritage/african-american/sallie-ellis-davis-house",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 Clarke St",
+   "city": "Milledgeville",
+   "state": "GA",
+   "zip": "31061"
+  }
+ },
+ {
+  "id": "ga-eg-seabrook-village-and-living-history-museum",
+  "name": "Seabrook Village and Living History Museum",
+  "place": "Midway, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "African-American living history museum of eight buildings showing Black life and culture from 1865 to 1930. Georgia's official tourism site lists it among the state's African American heritage places, at 660 Trade Hill Rd., Midway.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 884-7008",
+  "url": "https://seabrookvillagefoundation.org/",
+  "source": "https://exploregeorgia.org/midway/arts-culture/cultural-trails-tours/seabrook-village-and-living-history-museum",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "660 Trade Hill Rd.",
+   "city": "Midway",
+   "state": "GA",
+   "zip": "31320"
+  }
+ },
+ {
+  "id": "ga-eg-melvinia-shields-monument",
+  "name": "Melvinia Shields Monument",
+  "place": "Rex, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Monument honoring Melvinia Shields, born enslaved in 1844, and her family's five-generation journey within the African American experience. Georgia's official tourism site lists it among the state's African American heritage places, at 3724 Mill Walk, Rex.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 478-4800",
+  "url": "https://exploregeorgia.org/rex/history-heritage/african-american/melvinia-shields-monument",
+  "source": "https://exploregeorgia.org/rex/history-heritage/african-american/melvinia-shields-monument",
+  "checked": "2026-10-25",
+  "given_address": {
+   "street": "3724 Mill Walk",
+   "city": "Rex",
+   "state": "GA",
+   "zip": "30273"
+  }
+ },
+ {
+  "id": "ga-eg-gospel-pilgrim-cemetery",
+  "name": "Gospel Pilgrim Cemetery",
+  "place": "Athens, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed cemetery where many prominent African-American citizens of Athens were buried from the late 1880s, with an audio tour. Georgia's official tourism site lists it among the state's African American heritage places, at 530 Fourth St., Athens.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 208-0048",
+  "url": "https://www.gospelpilgrimcemetery.com",
+  "source": "https://exploregeorgia.org/athens/history-heritage/african-american/gospel-pilgrim-cemetery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "530 Fourth St.",
+   "city": "Athens",
+   "state": "GA",
+   "zip": "30603"
+  }
+ },
+ {
+  "id": "ga-eg-martin-luther-king-jr-statue-at-the-georgia-state-capitol",
+  "name": "Martin Luther King, Jr. Statue at the Georgia State Capitol",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Eight-foot bronze statue of Dr. Martin Luther King Jr. on the Georgia State Capitol grounds, unveiled August 28, 2017. Georgia's official tourism site lists it among the state's African American heritage places, at Martin Luther King, Jr. Dr. / Capitol Ave., Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 656-2846",
+  "url": "https://mlkcouncil.org",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/martin-luther-king-jr-statue-at-the-georgia-state-capitol",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-eg-greene-county-african-american-museum",
+  "name": "Greene County African American Museum",
+  "place": "Greensboro, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum dedicated to telling the story of African American lives and contributions in Greene County, Georgia. Georgia's official tourism site lists it among the state's African American heritage places, at 1415 North East Street, Greensboro.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 372-4562",
+  "url": "https://exploregeorgia.org/greensboro/history-heritage/african-american/greene-county-african-american-museum",
+  "source": "https://exploregeorgia.org/greensboro/history-heritage/african-american/greene-county-african-american-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1415 North East Street",
+   "city": "Greensboro",
+   "state": "GA",
+   "zip": "30642"
+  }
+ },
+ {
+  "id": "ga-eg-wheat-street-baptist-church",
+  "name": "Wheat Street Baptist Church",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Auburn Avenue church organized during Reconstruction to serve Atlanta's African American community, later prominent in the civil rights era under Rev. William Holmes Borders. Georgia's official tourism site lists it among the state's African American heritage places, at 359 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 659-4328",
+  "url": "https://wearewheatstreet.org",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/wheat-street-baptist-church",
+  "checked": "2026-11-14",
+  "given_address": {
+   "street": "359 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30312"
+  }
+ },
+ {
+  "id": "ga-eg-noble-hill-wheeler-memorial-center",
+  "name": "Noble Hill-Wheeler Memorial Center",
+  "place": "Cassville, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black history museum and cultural center in the 1923 Noble Hill Rosenwald School, northwest Georgia's first Rosenwald-funded school. Georgia's official tourism site lists it among the state's African American heritage places, at 2361 Joe Frank Harris Pkwy., Cassville.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 382-3392",
+  "url": "https://noblehillwheeler.org/",
+  "source": "https://exploregeorgia.org/cartersville/arts-culture/museums/noble-hill-wheeler-memorial-center",
+  "checked": "2026-12-04",
+  "given_address": {
+   "street": "2361 Joe Frank Harris Pkwy.",
+   "city": "Cassville",
+   "state": "GA",
+   "zip": "30123"
+  }
+ },
+ {
+  "id": "ga-eg-savannah-archaeological-alliance",
+  "name": "Savannah Archaeological Alliance",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Offers a free digital walking and driving tour, Buried History, sharing stories of Black Savannahians through archaeological and historic sites. Georgia's official tourism site lists it among the state's African American heritage places, at Savannah.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 660-2146",
+  "url": "https://savarchaeoalliance.org/",
+  "source": "https://exploregeorgia.org/savannah/arts-culture/cultural-trails-tours/savannah-archaeological-alliance",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-eg-hammonds-house-museum",
+  "name": "Hammonds House Museum",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Art museum and resource center in a Victorian house, the Atlanta area's fine arts museum focused on arts of the African Diaspora. Georgia's official tourism site lists it among the state's African American heritage places, at 503 Peeples St. SW, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 612-0500",
+  "url": "https://www.hammondshousemuseum.org/",
+  "source": "https://exploregeorgia.org/atlanta/arts-culture/galleries/hammonds-house-museum",
+  "checked": "2026-12-05",
+  "given_address": {
+   "street": "503 Peeples St. SW",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30310"
+  }
+ },
+ {
+  "id": "ga-eg-big-bethel-a-m-e-church",
+  "name": "Big Bethel A.M.E. Church",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Sweet Auburn church founded in 1840 for enslaved worshippers, later home to Atlanta's first public school for African Americans and long civil rights ministry. Georgia's official tourism site lists it among the state's African American heritage places, at 220 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 827-9707",
+  "url": "https://bigbethelame.org",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/big-bethel-ame-church",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "220 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303"
+  }
+ },
+ {
+  "id": "ga-eg-springfield-baptist-church",
+  "name": "Springfield Baptist Church",
+  "place": "Augusta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church founded by African Americans in 1787, described as the oldest Black church in the United States, where Morehouse College was organized. Georgia's official tourism site lists it among the state's African American heritage places, at 114 12th St., Augusta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 724-1056",
+  "url": "https://exploregeorgia.org/augusta/history-heritage/african-american/springfield-baptist-church",
+  "source": "https://exploregeorgia.org/augusta/history-heritage/african-american/springfield-baptist-church",
+  "checked": "2026-11-21",
+  "given_address": {
+   "street": "114 12th St.",
+   "city": "Augusta",
+   "state": "GA",
+   "zip": "30901"
+  }
+ },
+ {
+  "id": "ga-eg-king-wehadkee-covered-bridge",
+  "name": "King Wehadkee Covered Bridge",
+  "place": "LaGrange, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1890 covered bridge built by George King, son of Horace King, reinstalled in 2022 at Mulberry Street Cemetery linking to The Thread trail. Georgia's official tourism site lists it among the state's African American heritage places, at 101 W. Mulberry Street, LaGrange.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://mulberrystreetcemetery.org/horace-king/",
+  "source": "https://exploregeorgia.org/lagrange/history-heritage/african-american/king-wehadkee-covered-bridge",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "101 W. Mulberry Street",
+   "city": "LaGrange",
+   "state": "GA",
+   "zip": "30240"
+  }
+ },
+ {
+  "id": "ga-eg-thomasville-black-heritage-trail-tour",
+  "name": "Thomasville Black Heritage Trail Tour",
+  "place": "Thomasville, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Self-guided tour of Thomasville's African American history and civil rights figures, with a free booklet from the Jack Hadley Black History Museum. Georgia's official tourism site lists it among the state's African American heritage places, at 214 Alexander St., Thomasville.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(229) 226-5029",
+  "url": "https://jackhadleyblackhistorymuseum.com",
+  "source": "https://exploregeorgia.org/thomasville/arts-culture/cultural-trails-tours/thomasville-black-heritage-trail-tour",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "214 Alexander St.",
+   "city": "Thomasville",
+   "state": "GA",
+   "zip": "31792"
+  }
+ },
+ {
+  "id": "ga-eg-historic-baptismal-trail",
+  "name": "Historic Baptismal Trail",
+  "place": "Riceboro, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Riverside baptism site used for about a century by an enslaved congregation that became First African Baptist Church, with boardwalk and interpretive signs. Georgia's official tourism site lists it among the state's African American heritage places, at 8805 E.B. Cooper Hwy., Riceboro.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 884-2986",
+  "url": "https://libertycounty.org/historic-baptismal-trail",
+  "source": "https://exploregeorgia.org/riceboro/outdoors-nature/trails-tours/historic-baptismal-trail",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8805 E.B. Cooper Hwy.",
+   "city": "Riceboro",
+   "state": "GA",
+   "zip": "31323"
+  }
+ },
+ {
+  "id": "ga-eg-old-church-kittys-cottage",
+  "name": "Old Church & Kitty's Cottage",
+  "place": "Oxford, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Emory University's first chapel, built 1841, and the cottage home of Kitty, a freed slave, both toured by arrangement. Georgia's official tourism site lists it among the state's African American heritage places, at Wesley St., Oxford.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 786-7004",
+  "url": "https://www.oxfordgeorgia.org/OldChurch.aspx",
+  "source": "https://exploregeorgia.org/oxford/history-heritage/african-american/old-church-kittys-cottage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-eg-flint-river-farm-school-community-park",
+  "name": "Flint River Farm School Community Park",
+  "place": "Montezuma, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park on the site of a 1937 New Deal resettlement project that let Black farmers become independent landowners. Georgia's official tourism site lists it among the state's African American heritage places, at Hwy. 224 E., Montezuma.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 472-2391",
+  "url": "https://www.flintriverfarms.org",
+  "source": "https://exploregeorgia.org/montezuma/arts-culture/museums/flint-river-farm-school-community-park",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-eg-telling-our-story-black-history-museum",
+  "name": "Telling Our Story: Black History Museum",
+  "place": "Forsyth, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Forsyth and Monroe County's first Black history museum, founded 2008, with over 300 local African American artifacts. Georgia's official tourism site lists it among the state's African American heritage places, at 500 MLK JR Dr., Forsyth.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 394-2972",
+  "url": "https://www.forsythmonroeblackhistory.com",
+  "source": "https://exploregeorgia.org/forsyth/history-heritage/african-american/telling-our-story-black-history-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "500 MLK JR Dr.",
+   "city": "Forsyth",
+   "state": "GA",
+   "zip": "31029"
+  }
+ },
+ {
+  "id": "ga-eg-black-heritage-walking-tour",
+  "name": "Black Heritage Walking Tour",
+  "place": "Marietta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Walking tour of historically significant sites in Marietta's Black community, from the Civil War through the civil rights movement. Georgia's official tourism site lists it among the state's African American heritage places, at 4 Depot Street NE, Marietta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 429-1115",
+  "url": "https://visitmariettaga.com/what-to-see-and-do/",
+  "source": "https://exploregeorgia.org/marietta/outdoors-nature/trails-tours/black-heritage-walking-tour",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4 Depot Street NE",
+   "city": "Marietta",
+   "state": "GA",
+   "zip": "30060"
+  }
+ },
+ {
+  "id": "ga-eg-blind-willie-mctell-grave-site",
+  "name": "Blind Willie McTell Grave Site",
+  "place": "Thomson, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Grave of blues musician Blind Willie McTell, writer of Statesboro Blues and Blues Hall of Fame inductee, open free year round. Georgia's official tourism site lists it among the state's African American heritage places, at 1062 Happy Valley Rd., SW, Thomson.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 597-1000",
+  "url": "https://exploregeorgia.org/thomson/history-heritage/african-american/blind-willie-mctell-grave-site",
+  "source": "https://exploregeorgia.org/thomson/history-heritage/african-american/blind-willie-mctell-grave-site",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1062 Happy Valley Rd., SW",
+   "city": "Thomson",
+   "state": "GA",
+   "zip": "30824"
+  }
+ },
+ {
+  "id": "ga-eg-heritage-tours-of-brunswick",
+  "name": "Heritage Tours of Brunswick",
+  "place": "Brunswick, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Guided tours of Black heritage sites in the Golden Isles, Brunswick and Darien, covering slavery, freedom and Gullah-Geechee culture. Georgia's official tourism site lists it among the state's African American heritage places, at 1621 Albany Street, Brunswick.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 254-5583",
+  "url": "https://theheritage.tours/",
+  "source": "https://exploregeorgia.org/brunswick/history-heritage/african-american/heritage-tours-of-brunswick",
+  "checked": "2026-11-25",
+  "given_address": {
+   "street": "1621 Albany Street",
+   "city": "Brunswick",
+   "state": "GA",
+   "zip": "31520"
+  }
+ },
+ {
+  "id": "ga-eg-coweta-county-african-american-heritage-museum",
+  "name": "Coweta County African American Heritage Museum",
+  "place": "Newnan, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum and genealogy workroom of African American artifacts and records in a restored shotgun house beside the historic Farmer Street Cemetery. Georgia's official tourism site lists it among the state's African American heritage places, at 92 Farmer St., Newnan.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(470) 414-2212",
+  "url": "https://exploregeorgia.org/newnan/history-heritage/african-american/coweta-county-african-american-heritage-museum",
+  "source": "https://exploregeorgia.org/newnan/history-heritage/african-american/coweta-county-african-american-heritage-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "92 Farmer St.",
+   "city": "Newnan",
+   "state": "GA",
+   "zip": "30263"
+  }
+ },
+ {
+  "id": "ga-eg-old-mount-zion-baptist-church",
+  "name": "Old Mount Zion Baptist Church",
+  "place": "Albany, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Albany's first African American Baptist congregation, founded 1866, where Dr. King spoke in 1961; the building later became a civil rights museum. Georgia's official tourism site lists it among the state's African American heritage places, at 901 S. Westover Blvd., Albany.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://exploregeorgia.org/albany/history-heritage/african-american/old-mount-zion-baptist-church",
+  "source": "https://exploregeorgia.org/albany/history-heritage/african-american/old-mount-zion-baptist-church",
+  "checked": "2026-10-29",
+  "given_address": {
+   "street": "901 S. Westover Blvd.",
+   "city": "Albany",
+   "state": "GA",
+   "zip": "31721"
+  }
+ },
+ {
+  "id": "ga-eg-hubbard-museum-cultural-center",
+  "name": "Hubbard Museum & Cultural Center",
+  "place": "Forsyth, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum on the legacy of the school William Merida Hubbard opened in 1900 to educate African American youth, later a teacher-training junior college. Georgia's official tourism site lists it among the state's African American heritage places, at 500 MLK JR Dr., Forsyth.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 974-1460",
+  "url": "https://www.hubbardalumni.org",
+  "source": "https://exploregeorgia.org/forsyth/history-heritage/african-american/hubbard-museum-cultural-center",
+  "checked": "2026-11-28",
+  "given_address": {
+   "street": "500 MLK JR Dr.",
+   "city": "Forsyth",
+   "state": "GA",
+   "zip": "31029"
+  }
+ },
+ {
+  "id": "ga-eg-king-tisdell-cottage",
+  "name": "King Tisdell Cottage",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Restored 1896 Victorian cottage museum highlighting African American contributions to U.S. history, named for its African American owners. Georgia's official tourism site lists it among the state's African American heritage places, at 514 E. Huntingdon St., Savannah.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(912) 335-8868",
+  "url": "https://www.beachinstitute.org/",
+  "source": "https://exploregeorgia.org/savannah/history-heritage/african-american/king-tisdell-cottage",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "514 E. Huntingdon St.",
+   "city": "Savannah",
+   "state": "GA",
+   "zip": "31401"
+  }
+ },
+ {
+  "id": "ga-eg-roland-hayes-museum",
+  "name": "Roland Hayes Museum",
+  "place": "Calhoun, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum honoring Calhoun native Roland Hayes, son of formerly enslaved parents and the first Black singer to win worldwide fame. Georgia's official tourism site lists it among the state's African American heritage places, at 212 S. Wall St., Calhoun.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 629-2599",
+  "url": "https://harrisartscenter.com/rolandhayes/",
+  "source": "https://exploregeorgia.org/calhoun/history-heritage/african-american/roland-hayes-museum",
+  "checked": "2026-10-21",
+  "given_address": {
+   "street": "212 S. Wall St.",
+   "city": "Calhoun",
+   "state": "GA",
+   "zip": "30701"
+  }
+ },
+ {
+  "id": "ga-eg-hammurabi-black-history-tours",
+  "name": "Hammurabi Black History Tours",
+  "place": "Columbus, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Tour of Black history in Columbus, including Porterdale Cemetery where over 360 Black veterans rest, from slavery through civil rights and the arts. Georgia's official tourism site lists it among the state's African American heritage places, at 1000 Victory Drive, Columbus.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 575-3646",
+  "url": "https://exploregeorgia.org/columbus/history-heritage/african-american/hammurabi-black-history-tours",
+  "source": "https://exploregeorgia.org/columbus/history-heritage/african-american/hammurabi-black-history-tours",
+  "checked": "2026-11-29",
+  "given_address": {
+   "street": "1000 Victory Drive",
+   "city": "Columbus",
+   "state": "GA",
+   "zip": "31901"
+  }
+ },
+ {
+  "id": "ga-eg-madame-c-j-walker-museum-werd-studio",
+  "name": "Madame C.J. Walker Museum/WERD Studio",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum honoring Madame C.J. Walker alongside WERD, the first U.S. radio station owned and operated by African Americans, in Sweet Auburn. Georgia's official tourism site lists it among the state's African American heritage places, at 54 Hilliard Street NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 518-2887",
+  "url": "https://www.madamecjwalkermuseum.com/",
+  "source": "https://exploregeorgia.org/atlanta/entertainment/tours/madame-cj-walker-museumwerd-studio",
+  "checked": "2026-11-25",
+  "given_address": {
+   "street": "54 Hilliard Street NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30312"
+  }
+ },
+ {
+  "id": "ga-eg-shiloh-missionary-baptist-church",
+  "name": "Shiloh Missionary Baptist Church",
+  "place": "Albany, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church that hosted mass meetings of the 1960s Albany civil rights movement, where Dr. King addressed crowds in 1961. Georgia's official tourism site lists it among the state's African American heritage places, at 325 W. Whitney Ave., Albany.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(229) 435-3114",
+  "url": "https://exploregeorgia.org/albany/history-heritage/african-american/shiloh-missionary-baptist-church",
+  "source": "https://exploregeorgia.org/albany/history-heritage/african-american/shiloh-missionary-baptist-church",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "325 W. Whitney Ave.",
+   "city": "Albany",
+   "state": "GA",
+   "zip": "31701"
+  }
+ },
+ {
+  "id": "ga-eg-civil-bikes",
+  "name": "Civil Bikes",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bike and walking tours of Atlanta history, art and culture focused on the African American experience and the civil rights movement. Georgia's official tourism site lists it among the state's African American heritage places, at 135 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 323-8754",
+  "url": "https://www.civilbikes.com",
+  "source": "https://exploregeorgia.org/atlanta/arts-culture/cultural-trails-tours/civil-bikes",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "135 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303"
+  }
+ },
+ {
+  "id": "ga-eg-prince-hall-masonic-temple",
+  "name": "Prince Hall Masonic Temple",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Sweet Auburn temple that housed the Southern Christian Leadership Conference headquarters in the 1960s, part of the MLK National Historical Park. Georgia's official tourism site lists it among the state's African American heritage places, at 330 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 331-5190",
+  "url": "https://nps.gov/malu",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/prince-hall-masonic-temple",
+  "checked": "2026-12-02",
+  "given_address": {
+   "street": "330 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303"
+  }
+ },
+ {
+  "id": "ga-eg-the-hiram-rosenwald-school-museum",
+  "name": "The Hiram Rosenwald School Museum",
+  "place": "Dallas, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in the 1930 Hiram Colored School, Paulding County's only Rosenwald school for Black students, which operated until 1955. Georgia's official tourism site lists it among the state's African American heritage places, at 732 Hiram Douglasville Highway, Dallas.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.hiramrosenwaldschool.org/",
+  "source": "https://exploregeorgia.org/hiram/arts-culture/museums/the-hiram-rosenwald-school-museum",
+  "checked": "2026-10-26",
+  "given_address": {
+   "street": "732 Hiram Douglasville Highway",
+   "city": "Dallas",
+   "state": "GA",
+   "zip": "30141"
+  }
+ },
+ {
+  "id": "ga-eg-cedar-grove-cemetery",
+  "name": "Cedar Grove Cemetery",
+  "place": "Augusta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Augusta cemetery rich in Black history, with marked graves dating to 1835 and many unmarked burials. Georgia's official tourism site lists it among the state's African American heritage places, at 120 Watkins St., Augusta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(706) 821-1748",
+  "url": "https://www.augustaga.gov/349/Cedar-Grove",
+  "source": "https://exploregeorgia.org/augusta/history-heritage/african-american/cedar-grove-cemetery",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "120 Watkins St.",
+   "city": "Augusta",
+   "state": "GA",
+   "zip": "30901"
+  }
+ },
+ {
+  "id": "ga-eg-historic-ebenezer-baptist-church",
+  "name": "Historic Ebenezer Baptist Church",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1922 church where Martin Luther King Sr. and Jr. pastored, now part of the Martin Luther King Jr. National Historic Site. Georgia's official tourism site lists it among the state's African American heritage places, at 450 Auburn Ave. NE, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 331-5190",
+  "url": "https://www.nps.gov/malu/index.htm",
+  "source": "https://exploregeorgia.org/atlanta/arts-culture/cultural-trails-tours/historic-ebenezer-baptist-church",
+  "checked": "2026-10-20",
+  "given_address": {
+   "street": "450 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30312"
+  }
+ },
+ {
+  "id": "ga-eg-atlanta-university-center",
+  "name": "Atlanta University Center",
+  "place": "Atlanta, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Consortium of Clark Atlanta University, Morehouse College, Morehouse School of Medicine and Spelman College in Atlanta's West End. Georgia's official tourism site lists it among the state's African American heritage places, at 156 Mildred St SW, Atlanta.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(404) 523-5148",
+  "url": "https://aucenter.edu/",
+  "source": "https://exploregeorgia.org/atlanta/history-heritage/african-american/atlanta-university-center",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "156 Mildred St SW",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30314"
+  }
+ },
+ {
+  "id": "ga-eg-prince-hall-masonic-temple-columbus",
+  "name": "Prince Hall Masonic Temple",
+  "place": "Columbus, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Columbus temple where Dr. King spoke in 1958 to promote Black voter registration; a stop on the MLK Jr. Outdoor Learning Trail. Georgia's official tourism site lists it among the state's African American heritage places, at 815 6th Ave., Columbus.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(770) 994-1569",
+  "url": "https://mwphglga.org/",
+  "source": "https://exploregeorgia.org/columbus/history-heritage/african-american/prince-hall-masonic-temple",
+  "checked": "2026-11-30",
+  "given_address": {
+   "street": "815 6th Ave.",
+   "city": "Columbus",
+   "state": "GA",
+   "zip": "31901"
+  }
+ },
+ {
+  "id": "ga-eg-first-african-baptist-church",
+  "name": "First African Baptist Church",
+  "place": "Dublin, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dublin's oldest Black congregation, founded 1867, linked to young Martin Luther King Jr.'s first public speech in 1944. Georgia's official tourism site lists it among the state's African American heritage places, at 405 Telfair St., Dublin.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(478) 272-4002",
+  "url": "https://visitdublinga.org/place/first-african-baptist-church/",
+  "source": "https://exploregeorgia.org/dublin/history-heritage/african-american/first-african-baptist-church",
+  "checked": "2026-11-29",
+  "given_address": {
+   "street": "405 Telfair St.",
+   "city": "Dublin",
+   "state": "GA",
+   "zip": "31021"
+  }
  }
 ]
