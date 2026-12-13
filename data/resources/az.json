@@ -456,5 +456,711 @@
   "url": "https://www.maricopanaacp.org/",
   "source": "https://www.maricopanaacp.org/savethedate",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "az-heritage-george-washington-carver-museum-and-cultural-center",
+  "name": "George Washington Carver Museum and Cultural Center",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in the 1926 Phoenix Union Colored High School building, a segregated school for Black students, preserving African American history and culture in Arizona and the West. Its own website lists it at 415 E. Grant Street, Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(602) 675-4755",
+  "url": "https://www.thecarveraz.org/",
+  "source": "https://www.thecarveraz.org/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "415 E. Grant Street",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": "85004"
+  }
+ },
+ {
+  "id": "az-heritage-eastlake-park-and-eastlake-community-center",
+  "name": "Eastlake Park and Eastlake Community Center",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City park and center long central to Phoenix's African American history; site of civil rights rallies, marches to the Capitol, Juneteenth celebrations and the Civil Rights Memorial. The City of Phoenix lists it at 1549 E. Jefferson St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "602-262-6759",
+  "url": "https://phoenix.gov/administration/departments/parks/activities-facilities/recreation-centers/eastlake-park-community-center.html",
+  "source": "https://phoenix.gov/administration/departments/parks/activities-facilities/recreation-centers/eastlake-park-community-center.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1549 E. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-tanner-chapel-a-m-e-church",
+  "name": "Tanner Chapel A.M.E. Church",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City-designated historic church; the city's 2004 African American survey calls it the most prominent early African American church in the Phoenix area, in this building since 1929. The City of Phoenix lists it at 20 S. Eighth St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "source": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "20 S. Eighth St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-lucy-phillips-memorial-c-m-e-church",
+  "name": "Lucy Phillips Memorial C.M.E. Church",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City-designated historic church of a congregation the city's 2004 survey traces to 1911 on Jefferson, moving to its Adams Street building in 1947. The City of Phoenix lists it at 1415 E. Adams St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "source": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "1415 E. Adams St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-booker-t-washington-school",
+  "name": "Booker T. Washington School",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City-designated historic school; the 2004 survey lists Booker T. Washington Elementary as a school for Black children that served the community until 1984. The City of Phoenix lists it at 1201 E. Jefferson St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "source": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "1201 E. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-paul-laurence-dunbar-school",
+  "name": "Paul Laurence Dunbar School",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City-designated historic school that opened in 1925 as a segregated elementary school for Black students on Phoenix's west side, per the city's 2004 survey. The City of Phoenix lists it at 701 S. Ninth Ave., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "source": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "701 S. Ninth Ave.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-swindall-tourist-inn",
+  "name": "Swindall Tourist Inn",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City-designated and National Register-listed lodging; the 2004 survey calls it the only surviving public accommodation for African Americans from the segregation era. The City of Phoenix lists it at 1021 E. Washington St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "source": "https://phoenix.gov/pdd/historic-preservation/historicmaps/historic-preservation-individually-designated-properties",
+  "checked": "2026-12-03",
+  "given_address": {
+   "street": "1021 E. Washington St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-arizona-informant",
+  "name": "Arizona Informant",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Family-owned newspaper published since 1971, described by Visit Phoenix as the state's only Black-owned weekly. Visit Phoenix, the city tourism office, lists it at 1301 E. Washington St., Suite 101, Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "602-257-9300",
+  "url": "https://azinformant.org",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1301 E. Washington St., Suite 101",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-mrs-whites-golden-rule-cafe",
+  "name": "Mrs. White's Golden Rule Cafe",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Soul food restaurant opened in 1964 by Elizabeth White, who welcomed everyone while parts of Phoenix were segregated; a city mural page credits it with helping desegregate dining. Visit Phoenix, the city tourism office, lists it at 808 E. Jefferson St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "602-262-9256",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "808 E. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-calvin-c-goode-mural",
+  "name": "Calvin C. Goode Mural",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Public mural honoring civil rights figure Calvin C. Goode, who served on the Phoenix City Council from 1972 to 1994, its longest-tenured member. Visit Phoenix, the city tourism office, lists it at 918 N. Second St., Phoenix.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "918 N. Second St.",
+   "city": "Phoenix",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-okemah-community-historic-foundation",
+  "name": "Okemah Community Historic Foundation",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Foundation preserving the history of Okemah, a South Phoenix community settled by Black migrants from Okemah and Boley, Oklahoma; offers scholarships, a book and a veterans project. Listed by its own website.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://okemahcommunity.com",
+  "source": "https://okemahcommunity.com/about-us/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-heritage-randolph-community-historic-district",
+  "name": "Randolph Community Historic District",
+  "place": "Coolidge, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Pinal County historic district listed on the National Register in March 2024; the Arizona Preservation Foundation and Tucson's context study tie Randolph to Arizona's Black history. The National Park Service lists it at Generally bounded by Highway 287, East Randolph Rd., East Kleck Rd., and Union Pacific Railroad Right-of-Way, Coolidge.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.nps.gov/subjects/nationalregister/weekly-list-2024-04-05.htm",
+  "source": "https://www.nps.gov/subjects/nationalregister/weekly-list-2024-04-05.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-heritage-buffalo-soldiers-memorial-plaza-at-quincie-douglas-center",
+  "name": "Buffalo Soldiers Memorial Plaza at Quincie Douglas Center",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Granite memorial unveiled in 2021 honoring Buffalo Soldiers' service and role in settling Southern Arizona, in what the city calls one of Tucson's oldest historically Black neighborhoods. The City of Tucson's African American historic context study lists it at 1575 E. 36th St, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(520) 791-2507",
+  "url": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Recreation-Centers/Quincie-Douglas-Center",
+  "source": "https://www.tucsonaz.gov/Departments/Parks-and-Recreation/Recreation-Centers/Quincie-Douglas-Center",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1575 E. 36th St",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": "85713"
+  }
+ },
+ {
+  "id": "az-heritage-stonecypher-bakery-building-tucsons-first-colored-school",
+  "name": "Stonecypher Bakery building (Tucson's first \"Colored School\")",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Extant building whose rear housed Tucson's first school for African American students in 1913, per the city's African American historic context (inventory also lists 221 E. 6th Street). The City of Tucson's African American historic context study lists it at 215 E. 6th Street, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "215 E. 6th Street",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-pilgrims-rest-elks-lodge-no-601",
+  "name": "Pilgrims Rest Elks Lodge No. 601",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "African American Elks lodge that used this building as its headquarters for about 50 years, per the City of Tucson's African American historic context. The City of Tucson's African American historic context study lists it at 380 S. Meyer Avenue, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "380 S. Meyer Avenue",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-prince-hall-masons-pima-lodge-no-10",
+  "name": "Prince Hall Masons, Pima Lodge No. 10",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Hall of a chapter of the African American Prince Hall Masonic order, in this building since 1963 and still in use, per the city's historic context. The City of Tucson's African American historic context study lists it at 936 S. 24th Street, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "936 S. 24th Street",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-mount-calvary-missionary-baptist-church",
+  "name": "Mount Calvary Missionary Baptist Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "African American church dating to 1906; city inventory lists sites at 101 W. 5th St., 641 N. 10th St., 217 E. Lester St., 2245 N. Flores Dr. Listed by the City of Tucson's African American historic context study.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-heritage-prince-chapel-african-methodist-episcopal-church",
+  "name": "Prince Chapel African Methodist Episcopal Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1910; the city's inventory lists sites at 531 S. Convent Avenue and 602 S. Stone Avenue. Listed by the City of Tucson's African American historic context study.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-heritage-phillips-chapel-colored-methodist-episcopal-church",
+  "name": "Phillips Chapel Colored Methodist Episcopal Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1931, listed in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 122 W. 4th Street, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "122 W. 4th Street",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-friendship-missionary-baptist-church",
+  "name": "Friendship Missionary Baptist Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1937, listed in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 850 N. 11th Avenue, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "850 N. 11th Avenue",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-mount-olive-church-of-god-in-christ",
+  "name": "Mount Olive Church of God in Christ",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1923, listed in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 403 E. Lee Street, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "403 E. Lee Street",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-gideon-missionary-baptist-church",
+  "name": "Gideon Missionary Baptist Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1967, listed in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 3085 S. Campbell Avenue, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3085 S. Campbell Avenue",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-trinity-temple-christian-methodist-episcopal-cme-church",
+  "name": "Trinity Temple Christian Methodist Episcopal (CME) Church",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic African American church founded in 1951, listed in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 1025 E. 30th Street, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1025 E. 30th Street",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-fred-archer-center",
+  "name": "Fred Archer Center",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Community center listed as a social property in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 1665 S. La Cholla Boulevard, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1665 S. La Cholla Boulevard",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-estevan-park",
+  "name": "Estevan Park",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park in the city's African American historic inventory, named for Estevan de Dorantes, the first non-Native person recorded traveling through the region. The City of Tucson's African American historic context study lists it at 1001 N. Main Avenue, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1001 N. Main Avenue",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-evergreen-cemetery",
+  "name": "Evergreen Cemetery",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Cemetery listed as a funerary property in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 3015 N. Oracle Road, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3015 N. Oracle Road",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-south-lawn-cemetery",
+  "name": "South Lawn Cemetery",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Cemetery listed as a funerary property in the City of Tucson's African American historic property inventory. The City of Tucson's African American historic context study lists it at 5401 S. Park Avenue, Tucson.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5401 S. Park Avenue",
+   "city": "Tucson",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-dunbar-john-spring-neighborhood",
+  "name": "Dunbar/John Spring neighborhood",
+  "place": "Tucson, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Neighborhood around the Dunbar School named in the City of Tucson's African American historic context and listed there as a historic district. Listed by the City of Tucson's African American historic context study.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "source": "https://tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/historic-context_cot_african-american-community_final.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-heritage-fort-huachuca-museum",
+  "name": "Fort Huachuca Museum",
+  "place": "Fort Huachuca, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Free public museum at the post that was home to Buffalo Soldier regiments and, in World War II, more than 30,000 Black soldiers. The U.S. Army lists it at Building 41401, Fort Huachuca.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "520.533.3638",
+  "url": "https://home.army.mil/huachuca/about/history",
+  "source": "https://home.army.mil/huachuca/about/history",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "az-heritage-murdoch-community-center-park",
+  "name": "Murdoch Community Center & Park",
+  "place": "Flagstaff, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Community center on the site of the 1926 segregated Dunbar School, renamed for former principal Cleo Wilson Murdoch; now a cultural center for Black heritage. Flagstaff's official tourism site, on its Green Book tour, lists it at 203 E. Brannen Ave., Flagstaff.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "203 E. Brannen Ave.",
+   "city": "Flagstaff",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-pearl-polks-fountain-ice-cream-shop-building",
+  "name": "Pearl Polk's Fountain/Ice Cream Shop building",
+  "place": "Flagstaff, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Remaining structure where Pearl Polk, a Black woman, ran an ice cream fountain and rooming house listed in the 1952 Green Book. Flagstaff's official tourism site, on its Green Book tour, lists it at 211 S. San Francisco St., Flagstaff.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "211 S. San Francisco St.",
+   "city": "Flagstaff",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-benevolent-and-protective-order-of-elks-of-the-world-lodge-site",
+  "name": "Benevolent and Protective Order of Elks of the World lodge site",
+  "place": "Flagstaff, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Site of a Black Elks lodge until 1946; Discover Flagstaff notes Black travelers sought Elks lodges for meals, lodging and advice. Flagstaff's official tourism site, on its Green Book tour, lists it at 106 S. WC Riles Dr., Flagstaff.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "106 S. WC Riles Dr.",
+   "city": "Flagstaff",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-motel-dubeau-travelers-inn",
+  "name": "Motel DuBeau Travelers Inn",
+  "place": "Flagstaff, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1929 motor court, still operating, listed in the 1952 Green Book for Black travelers. Flagstaff's official tourism site, on its Green Book tour, lists it at 19 W. Phoenix Ave., Flagstaff.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "19 W. Phoenix Ave.",
+   "city": "Flagstaff",
+   "state": "AZ",
+   "zip": ""
+  }
+ },
+ {
+  "id": "az-heritage-southside-mural",
+  "name": "Southside Mural",
+  "place": "Flagstaff, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Large pasted-photograph mural honoring Flagstaff's African American community and its contributions. Flagstaff's official tourism site, on its Green Book tour, lists it at alley behind 9 E. Cottage Ave., Flagstaff.",
+  "who": "Arizona families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
+  "checked": "2026-12-13"
  }
 ]

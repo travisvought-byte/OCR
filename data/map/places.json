@@ -497,6 +497,13 @@
 "Chandler"
 ]
 ],
+"AZ|Coolidge, Arizona": [
+[
+32.9778,
+-111.5176,
+"Coolidge"
+]
+],
 "AZ|Flagstaff, Arizona": [
 [
 35.1981,
@@ -504,6 +511,7 @@
 "Flagstaff"
 ]
 ],
+"AZ|Fort Huachuca, Arizona": [],
 "AZ|Glendale, Arizona": [
 [
 33.5386,
@@ -1663,6 +1671,13 @@
 "Apopka"
 ]
 ],
+"FL|Avon Park, Florida": [
+[
+27.5959,
+-81.5062,
+"Avon Park"
+]
+],
 "FL|Bartow, Florida": [
 [
 27.8964,
@@ -1670,6 +1685,7 @@
 "Bartow"
 ]
 ],
+"FL|Bealsville, Florida": [],
 "FL|Beverly Hills, Florida": [
 [
 28.9169,
@@ -1677,6 +1693,15 @@
 "Beverly Hills"
 ]
 ],
+"FL|Bland Community, Florida": [],
+"FL|Blountstown, Florida": [
+[
+30.4438,
+-85.0474,
+"Blountstown"
+]
+],
+"FL|Boca Grande, Florida": [],
 "FL|Boca Raton, Florida": [
 [
 26.3587,
@@ -1733,11 +1758,25 @@
 "Clermont"
 ]
 ],
+"FL|Cleveland, Florida": [
+[
+26.9617,
+-81.984,
+"Cleveland"
+]
+],
 "FL|Cocoa, Florida": [
 [
 28.3861,
 -80.742,
 "Cocoa"
+]
+],
+"FL|Coconut Grove, Florida": [
+[
+25.7126,
+-80.257,
+"Coconut Grove"
 ]
 ],
 "FL|Coral Gables, Florida": [
@@ -1768,6 +1807,15 @@
 "Crestview"
 ]
 ],
+"FL|Cross Creek, Florida": [],
+"FL|Dania Beach, Florida": [
+[
+26.0523,
+-80.1439,
+"Dania Beach"
+]
+],
+"FL|Dania, Florida": [],
 "FL|Davie, Florida": [
 [
 26.0629,
@@ -1874,11 +1922,25 @@
 "Gibsonton"
 ]
 ],
+"FL|Greenville, Florida": [
+[
+30.4694,
+-83.6302,
+"Greenville"
+]
+],
 "FL|Greenwood, Florida": [
 [
 30.8702,
 -85.1619,
 "Greenwood"
+]
+],
+"FL|Hawthorne, Florida": [
+[
+29.5919,
+-82.0873,
+"Hawthorne"
 ]
 ],
 "FL|Hialeah, Florida": [
@@ -1916,11 +1978,25 @@
 "Jacksonville"
 ]
 ],
+"FL|Key West, Florida": [
+[
+24.5552,
+-81.7816,
+"Key West"
+]
+],
 "FL|Kissimmee, Florida": [
 [
 28.3047,
 -81.4167,
 "Kissimmee"
+]
+],
+"FL|Lake City, Florida": [
+[
+30.1897,
+-82.6393,
+"Lake City"
 ]
 ],
 "FL|Lake Placid, Florida": [
@@ -1988,6 +2064,13 @@
 "Lynn Haven"
 ]
 ],
+"FL|Marathon, Florida": [
+[
+24.7138,
+-81.0904,
+"Marathon"
+]
+],
 "FL|Marianna, Florida": [
 [
 30.7744,
@@ -2000,6 +2083,13 @@
 28.0836,
 -80.6081,
 "Melbourne"
+]
+],
+"FL|Merritt Island, Florida": [
+[
+28.359,
+-80.69,
+"Merritt Island"
 ]
 ],
 "FL|Miami Gardens, Florida": [
@@ -2044,11 +2134,25 @@
 "Miami"
 ]
 ],
+"FL|Mims, Florida": [
+[
+28.6653,
+-80.8448,
+"Mims"
+]
+],
 "FL|Miramar, Florida": [
 [
 25.9873,
 -80.2323,
 "Miramar"
+]
+],
+"FL|Monticello, Florida": [
+[
+30.5451,
+-83.8713,
+"Monticello"
 ]
 ],
 "FL|Mount Dora, Florida": [
@@ -2101,6 +2205,7 @@
 "Ocoee"
 ]
 ],
+"FL|Olustee, Florida": [],
 "FL|Oneco, Florida": [],
 "FL|Opa-locka, Florida": [
 [
@@ -2172,6 +2277,13 @@
 "Palmetto"
 ]
 ],
+"FL|Panama City, Florida": [
+[
+30.1595,
+-85.6598,
+"Panama City"
+]
+],
 "FL|Patrick AFB, Florida": [],
 "FL|Pembroke Pnes, Florida": [],
 "FL|Pensacola, Florida": [
@@ -2179,6 +2291,14 @@
 30.4213,
 -87.2169,
 "Pensacola"
+]
+],
+"FL|Perdido Key, Florida": [],
+"FL|Plant City, Florida": [
+[
+28.0189,
+-82.1147,
+"Plant City"
 ]
 ],
 "FL|Plantation, Florida": [
@@ -2202,11 +2322,25 @@
 "Port Orange"
 ]
 ],
+"FL|Port St. Joe, Florida": [
+[
+29.8119,
+-85.303,
+"Port Saint Joe"
+]
+],
 "FL|Port St. Lucie, Florida": [
 [
 27.2939,
 -80.3503,
 "Port Saint Lucie"
+]
+],
+"FL|Punta Gorda, Florida": [
+[
+26.9298,
+-82.0454,
+"Punta Gorda"
 ]
 ],
 "FL|Quincy, Florida": [
@@ -2251,11 +2385,25 @@
 "Sarasota"
 ]
 ],
+"FL|Sebring, Florida": [
+[
+27.4956,
+-81.4409,
+"Sebring"
+]
+],
 "FL|South Palm Beach County, Florida": [
 [
 26.589,
 -80.0387,
 "South Palm Beach"
+]
+],
+"FL|St. Augustine Beach, Florida": [
+[
+29.8505,
+-81.2653,
+"Saint Augustine Beach"
 ]
 ],
 "FL|St. Augustine, Florida": [
@@ -2287,6 +2435,7 @@
 "Stuart"
 ]
 ],
+"FL|Sumatra, Florida": [],
 "FL|Tallahassee, Florida": [
 [
 30.4383,
@@ -2322,6 +2471,13 @@
 "The Villages"
 ]
 ],
+"FL|Titusville, Florida": [
+[
+28.6122,
+-80.8076,
+"Titusville"
+]
+],
 "FL|Valrico, Florida": [
 [
 27.9379,
@@ -2334,6 +2490,13 @@
 27.6386,
 -80.3973,
 "Vero Beach"
+]
+],
+"FL|Waldo, Florida": [
+[
+29.7897,
+-82.1673,
+"Waldo"
 ]
 ],
 "FL|Wesley Chapel, Florida": [
@@ -2355,6 +2518,13 @@
 26.1004,
 -80.3998,
 "Weston"
+]
+],
+"FL|Wildwood, Florida": [
+[
+28.8654,
+-82.0406,
+"Wildwood"
 ]
 ],
 "FL|Winter Garden, Florida": [
@@ -7805,6 +7975,13 @@
 "Cambria Heights"
 ]
 ],
+"NY|Center Moriches, New York": [
+[
+40.8004,
+-72.7898,
+"Center Moriches"
+]
+],
 "NY|Central Islip, New York": [
 [
 40.7906,
@@ -7838,6 +8015,13 @@
 40.7687,
 -73.7471,
 "Douglaston"
+]
+],
+"NY|Elmira, New York": [
+[
+42.0898,
+-76.8077,
+"Elmira"
 ]
 ],
 "NY|Elmont, New York": [
@@ -8008,6 +8192,13 @@
 "Jamaica"
 ]
 ],
+"NY|Kingston, New York": [
+[
+41.927,
+-73.9974,
+"Kingston"
+]
+],
 "NY|Laurelton, New York": [
 [
 40.6702,
@@ -8020,6 +8211,13 @@
 40.6157,
 -73.7296,
 "Lawrence"
+]
+],
+"NY|Manhattan, New York": [
+[
+40.7834,
+-73.9663,
+"Manhattan"
 ]
 ],
 "NY|Menands, New York": [
@@ -8156,6 +8354,13 @@
 "Ossining"
 ]
 ],
+"NY|Oswego, New York": [
+[
+43.4554,
+-76.5105,
+"Oswego"
+]
+],
 "NY|Peekskill, New York": [
 [
 41.2901,
@@ -8252,6 +8457,13 @@
 40.6587,
 -73.6412,
 "Rockville Centre"
+]
+],
+"NY|Sag Harbor, New York": [
+[
+40.9979,
+-72.2926,
+"Sag Harbor"
 ]
 ],
 "NY|Saint Albans, New York": [
