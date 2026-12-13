@@ -1906,5 +1906,3495 @@
   "checked": "2026-12-10",
   "address": "321 NW 10th Street, Gainesville, Florida",
   "ein": "592955251"
+ },
+ {
+  "id": "fl-heritage-damascus-cemetery",
+  "name": "Damascus Cemetery",
+  "place": "Bland Community, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black cemetery in the Bland community; a marker nearby shows the site of the old Damascus church. Visit Florida, the state's official tourism site, lists it at County Road 236, east of I-75 Exit 404, Bland Community.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 373-4062",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-marjorie-kinnan-rawlings-historic-state-park",
+  "name": "Marjorie Kinnan Rawlings Historic State Park",
+  "place": "Cross Creek, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "State park and National Historic Landmark that interprets Rawlings's farm and the lives of the people in her world, listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 18700 South County Road 325, Cross Creek.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 466-3672",
+  "url": "https://www.floridastateparks.org/parks-and-trails/marjorie-kinnan-rawlings-historic-state-park",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "18700 South County Road 325",
+   "city": "Cross Creek",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-a-quinn-jones-center",
+  "name": "A. Quinn Jones Center",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Building that opened in 1925 as Lincoln High School, an early accredited high school for Black students in Gainesville. Visit Florida, the state's official tourism site, lists it at 1108 NW 7th Avenue, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 955-6840",
+  "url": "https://www.sbac.edu/domain/134",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1108 NW 7th Avenue",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-chestnut-funeral-home",
+  "name": "Chestnut Funeral Home",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black family-run funeral home founded in 1914, one of Gainesville's oldest businesses. Visit Florida, the state's official tourism site, lists it at 18 NW 8th Avenue, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 372-2537",
+  "url": "https://www.chestnutfh.com/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "18 NW 8th Avenue",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-dunbar-hotel",
+  "name": "The Dunbar Hotel",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Gainesville's only hotel for Black travelers in the early 20th century; privately owned today. Visit Florida, the state's official tourism site, lists it at 732 NW 4th Street (private), Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "732 NW 4th Street (private)",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-first-morning-star-missionary-baptist-church",
+  "name": "First Morning Star Missionary Baptist Church",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church rooted in a Reconstruction-era Black community; the present building was completed in 1955. Visit Florida, the state's official tourism site, lists it at 115 NW 55th Street, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "115 NW 55th Street",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-friendship-baptist-church",
+  "name": "Friendship Baptist Church",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black Baptist congregation organized in 1888, worshipping in a church built in 1911. Visit Florida, the state's official tourism site, lists it at 426 NW 2nd Street, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 376-4302",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "426 NW 2nd Street",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-greater-liberty-hill-united-methodist-church",
+  "name": "Greater Liberty Hill United Methodist Church",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church serving since the 1850s, tied to the Farmer's Aide Society and the Liberty Hill School and Cemetery. Visit Florida, the state's official tourism site, lists it at 7600 NW 23rd Avenue, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 375-5984",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7600 NW 23rd Avenue",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-historic-haile-homestead-at-kanapaha-plantation",
+  "name": "The Historic Haile Homestead at Kanapaha Plantation",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1856 plantation house known for its writing-covered 'Talking Walls', listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 8500 SW Archer Road, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 336-9096",
+  "url": "https://www.hailehomestead.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8500 SW Archer Road",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-institute-of-black-culture",
+  "name": "Institute of Black Culture",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "University of Florida center created in 1971 holding artifacts and resources on the Black experience. Visit Florida, the state's official tourism site, lists it at 1510 West University Avenue, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://institutes.multicultural.ufl.edu/institute-black-culture/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1510 West University Avenue",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-jesse-aaron-house",
+  "name": "The Jesse Aaron House",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private home of Jesse Aaron, a Black folk artist known for wood carving. Visit Florida, the state's official tourism site, lists it at 1207 NW 7th Avenue (private), Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1207 NW 7th Avenue (private)",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mount-pleasant-united-methodist-church",
+  "name": "Mount Pleasant United Methodist Church",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Congregation organized in 1867 in a 1906 building, listed on Florida's Black heritage guide; its cemetery is at 2837 NW 13th Street. Visit Florida, the state's official tourism site, lists it at 630 NW 2nd Street, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 372-4872",
+  "url": "https://mt-pleasant-united.edan.io/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "630 NW 2nd Street",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-pleasant-street-historic-district",
+  "name": "Pleasant Street Historic District",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Gainesville's oldest continuously inhabited Black residential neighborhood. Visit Florida, the state's official tourism site, lists it at Bounded by 1st Ave, NW 8th Ave, NW 2nd Ave and NW 6th St, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-shady-grove-primitive-baptist-church",
+  "name": "Shady Grove Primitive Baptist Church",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed Black church that hosted NAACP meetings. Visit Florida, the state's official tourism site, lists it at 804 SW 5th Street, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.sg1church.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "804 SW 5th Street",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-smathers-library",
+  "name": "Smathers Library",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "University of Florida library with an extensive collection on African American history and culture. Visit Florida, the state's official tourism site, lists it at University of Florida, NE corner of the Plaza of the Americas, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://cms.uflib.ufl.edu/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-st-augustine-day-care",
+  "name": "St. Augustine Day Care",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Episcopal mission church built 1875-1889, later a school and day care; listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 405 NW 4th Avenue (private), Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "405 NW 4th Avenue (private)",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-union-academy",
+  "name": "Union Academy",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "School site established by the Freedmen's Bureau in 1865 to educate Black students. Visit Florida, the state's official tourism site, lists it at 524 NW 1st Street, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 334-2193",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "524 NW 1st Street",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-wabash-hall",
+  "name": "Wabash Hall",
+  "place": "Gainesville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former dance hall and grocery, site of school dances, listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 918 NW 5th Avenue, Gainesville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 334-5064",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "918 NW 5th Avenue",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-hawthorne-historical-museum-and-cultural-center",
+  "name": "Hawthorne Historical Museum and Cultural Center",
+  "place": "Hawthorne, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in the former New Hope Methodist Church building, listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 7225 SE 221st Street, Hawthorne.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 481-4491",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7225 SE 221st Street",
+   "city": "Hawthorne",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-waldo-cemetery",
+  "name": "Waldo Cemetery",
+  "place": "Waldo, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Waldo's Black cemetery, resting place of pioneer families and Civil War veterans. Visit Florida, the state's official tourism site, lists it at U.S. Highway 301, a mile north of town center, Waldo.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 334-5064",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-olustee-battlefield-historic-state-park",
+  "name": "Olustee Battlefield Historic State Park",
+  "place": "Olustee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Site of the 1864 Civil War battle in which Black Union regiments fought; an annual reenactment features them. Visit Florida, the state's official tourism site, lists it at Two miles east of Olustee on U.S. Highway 90, Olustee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(386) 758-0400",
+  "url": "https://www.floridastateparks.org/parks-and-trails/olustee-battlefield-historic-state-park",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-massalina-bayou",
+  "name": "Massalina Bayou",
+  "place": "Panama City, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bayou neighborhood named for a Black family, where many original homes remain. Visit Florida, the state's official tourism site, lists it at Off Business 98, Massalina Drive and Massalina Circle, Panama City.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-the-rosenwald-school",
+  "name": "The Rosenwald School",
+  "place": "Panama City, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "School that served Black students during segregation; the original building remains. Visit Florida, the state's official tourism site, lists it at 624 Bay Street, Panama City.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 872-4580",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "624 Bay Street",
+   "city": "Panama City",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-harry-t-moore-center",
+  "name": "Harry T. Moore Center",
+  "place": "Cocoa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former 1924 Cocoa Junior High School renamed for civil rights activist Harry T. Moore. Visit Florida, the state's official tourism site, lists it at 307 Blake Avenue, Cocoa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.harryharriettemoore.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "307 Blake Avenue",
+   "city": "Cocoa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-richard-e-stone-historic-district",
+  "name": "Richard E. Stone Historic District",
+  "place": "Cocoa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic district named for Richard E. Stone, a Black inventor and civic organizer. Visit Florida, the state's official tourism site, lists it at 121-304 Stone Street, Cocoa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "121-304 Stone Street",
+   "city": "Cocoa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-stone-funeral-home",
+  "name": "Stone Funeral Home",
+  "place": "Cocoa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black-owned funeral home founded in 1923 and still operating. Visit Florida, the state's official tourism site, lists it at 516 King Street, Cocoa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "516 King Street",
+   "city": "Cocoa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-wright-brothers-house",
+  "name": "Wright Brothers House",
+  "place": "Melbourne, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private frame house from about 1892 on an early Melbourne homestead, listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 2310 Lipscomb Street (private), Melbourne.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2310 Lipscomb Street (private)",
+   "city": "Melbourne",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-brothers-park",
+  "name": "Brothers Park",
+  "place": "Melbourne, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City park on the site of south Melbourne's first school for Black children, which burned in 1953. Visit Florida, the state's official tourism site, lists it at Corner of Church Street and Race Street, Melbourne.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(321) 255-4608",
+  "url": "https://www.melbourneflorida.org/Home/Components/FacilityDirectory/FacilityDirectory/32/1539",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-bethel-african-methodist-episcopal-church-community-cemetery",
+  "name": "Bethel African Methodist Episcopal Church Community Cemetery",
+  "place": "Merritt Island, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church cemetery, originally White Lily Cemetery, with graves dating from 1919. Visit Florida, the state's official tourism site, lists it at North Tropical Trail, Merritt Island.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-harry-t-and-harriette-v-moore-cultural-complex",
+  "name": "Harry T. and Harriette V. Moore Cultural Complex",
+  "place": "Mims, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Memorial park and museum honoring civil rights leaders Harry and Harriette Moore, killed when their home was bombed in 1951; free tours. Visit Florida, the state's official tourism site, lists it at 2180 Freedom Ave, Mims.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "321- 264-6595",
+  "url": "https://www.harryharriettemoore.org/",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2180 Freedom Ave",
+   "city": "Mims",
+   "state": "FL",
+   "zip": "32754"
+  }
+ },
+ {
+  "id": "fl-heritage-gibson-tenement-houses",
+  "name": "Gibson Tenement Houses",
+  "place": "Titusville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Three shotgun houses relocated from a Black-owned business district in Titusville. Visit Florida, the state's official tourism site, lists it at Chain of Lakes Heritage Park, Brevard Community College Titusville campus, Titusville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(321) 433-4415",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-von-d-mizell-eula-johnson-state-park",
+  "name": "Von D. Mizell-Eula Johnson State Park",
+  "place": "Dania Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former 'Colored Beach', the first Florida state park named for African Americans, honoring leaders of the 1961 wade-ins. Visit Florida, the state's official tourism site, lists it at 5603 North Ocean Drive, Dania Beach.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(951) 923-2833",
+  "url": "https://www.floridastateparks.org/mizell",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5603 North Ocean Drive",
+   "city": "Dania Beach",
+   "state": "FL",
+   "zip": "33004"
+  }
+ },
+ {
+  "id": "fl-heritage-st-ruth-missionary-baptist-church",
+  "name": "St. Ruth Missionary Baptist Church",
+  "place": "Dania, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dania's first Black church, founded in 1908. Visit Florida, the state's official tourism site, lists it at 145 NW 5th Avenue, Dania.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(954) 922-2529",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "145 NW 5th Avenue",
+   "city": "Dania",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-african-american-research-library-and-cultural-center",
+  "name": "African American Research Library and Cultural Center",
+  "place": "Fort Lauderdale, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Public research library and cultural center with large collections on Black history, an art gallery and an auditorium. Visit Florida, the state's official tourism site, lists it at 2650 Sistrunk Boulevard, Fort Lauderdale.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(954) 357-6282",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2650 Sistrunk Boulevard",
+   "city": "Fort Lauderdale",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-dillard-high-school",
+  "name": "Old Dillard High School",
+  "place": "Fort Lauderdale, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in Fort Lauderdale's first school for Black students, built in 1924, with local Black history and jazz exhibits. Visit Florida, the state's official tourism site, lists it at 1009 NW 4th Street, Fort Lauderdale.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(754) 322-8828",
+  "url": "https://www.broward.k12.fl.us/olddillardmuseum/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1009 NW 4th Street",
+   "city": "Fort Lauderdale",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mayhaw-community",
+  "name": "Mayhaw Community",
+  "place": "Blountstown, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Three 1930s Black tenant houses under restoration, with February Black heritage events nearby. Visit Florida, the state's official tourism site, lists it at River Street, Blountstown.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "850-674-4519",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-the-george-brown-house",
+  "name": "The George Brown House",
+  "place": "Cleveland, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private 1924 bungalow home of George Brown, a Black carpenter and businessman. Visit Florida, the state's official tourism site, lists it at 27430 Cleveland Avenue (private), Cleveland.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "27430 Cleveland Avenue (private)",
+   "city": "Cleveland",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-cleveland-steam-marine-ways",
+  "name": "Cleveland Steam Marine Ways",
+  "place": "Cleveland, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Boat-building business founded in 1916 by Black businessman George Brown; the building is now a recreation hall. Visit Florida, the state's official tourism site, lists it at 5400 Riverside Drive, Cleveland.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5400 Riverside Drive",
+   "city": "Cleveland",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-blanchard-house-museum-of-african-american-history-culture",
+  "name": "The Blanchard House Museum of African-American History & Culture",
+  "place": "Punta Gorda, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum of Charlotte County's African American history in a 1925 house built for Black sea captain Joseph Blanchard. Visit Florida, the state's official tourism site, lists it at 406 Dr. Martin Luther King Jr. Blvd, Punta Gorda.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "941-575-7518",
+  "url": "https://www.blanchardhousemuseum.org/",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "406 Dr. Martin Luther King Jr. Blvd",
+   "city": "Punta Gorda",
+   "state": "FL",
+   "zip": "33950"
+  }
+ },
+ {
+  "id": "fl-heritage-punta-gorda-railroad-depot-museum",
+  "name": "Punta Gorda Railroad Depot & Museum",
+  "place": "Punta Gorda, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Late-1920s depot preserved with its segregated waiting areas as designed. Visit Florida, the state's official tourism site, lists it at 1009 Taylor Road, Punta Gorda.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(941) 639-6774",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1009 Taylor Road",
+   "city": "Punta Gorda",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-niblack-elementary-school",
+  "name": "Niblack Elementary School",
+  "place": "Lake City, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "School built in 1954 to consolidate Lake City's Black elementary schools, named for educator Minnie Jones Niblack. Visit Florida, the state's official tourism site, lists it at 837 NE Broadway Avenue, Lake City.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "386-755-8200",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "837 NE Broadway Avenue",
+   "city": "Lake City",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-richardson-high-school",
+  "name": "Richardson High School",
+  "place": "Lake City, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black high school built in 1957 and closed in the early 1970s; its gym is now part of a community center. Visit Florida, the state's official tourism site, lists it at 255 NE Coach Anders Lane, Lake City.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "386-754-7095",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "255 NE Coach Anders Lane",
+   "city": "Lake City",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-lavilla-museum",
+  "name": "LaVilla Museum",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum at the Ritz Theatre on Jacksonville's historic Black LaVilla community, including Clara White's Mission and a lunch-counter sit-in. Visit Florida, the state's official tourism site, lists it at 829 North Davis Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "904-807-2010",
+  "url": "https://www.ritzjacksonville.com/",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "829 North Davis Street",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": "32202"
+  }
+ },
+ {
+  "id": "fl-heritage-j-p-small-memorial-stadium-durkee-field",
+  "name": "J.P. Small Memorial Stadium (Durkee Field)",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Ballpark where Henry Aaron played in 1953 when the league integrated; includes a Negro League museum. Visit Florida, the state's official tourism site, lists it at 1701 Myrtle Avenue, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1701 Myrtle Avenue",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-edward-waters-college",
+  "name": "Edward Waters College",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Reconstruction-era college for Black students, the oldest of its kind in Florida. Visit Florida, the state's official tourism site, lists it at 1658 Kings Road, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1658 Kings Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-brewster-hospital",
+  "name": "Old Brewster Hospital",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "First medical facility for Jacksonville's Black community, moved to this La Villa site in 2005. Visit Florida, the state's official tourism site, lists it at 843 West Monroe Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "843 West Monroe Street",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-durkeeville-historical-society-museum",
+  "name": "Durkeeville Historical Society Museum",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Appointment-only museum documenting the history of Jacksonville's Black Durkeeville neighborhood. Visit Florida, the state's official tourism site, lists it at 1293 W 19th St, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(904) 598-9567",
+  "url": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1293 W 19th St",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": "32209"
+  }
+ },
+ {
+  "id": "fl-heritage-the-eartha-m-m-white-museum",
+  "name": "The Eartha M.M. White Museum",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum on the work of Black humanitarians Clara White and Eartha White. Visit Florida, the state's official tourism site, lists it at 613 West Ashley Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "613 West Ashley Street",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-stanton-high-school",
+  "name": "Old Stanton High School",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Jacksonville's first public school for Black students, founded in 1868; now a private school. Visit Florida, the state's official tourism site, lists it at 521 W. Broad St. (private), Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "521 W. Broad St. (private)",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-lift-evry-voice-and-sing-park",
+  "name": "Lift Ev'ry Voice and Sing Park",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park at the birthplace of James Weldon Johnson, marking the song he and his brother wrote. Visit Florida, the state's official tourism site, lists it at Intersection of Houston and Lee Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-hemming-plaza-ax-handle-saturday",
+  "name": "Hemming Plaza ('Ax Handle Saturday')",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Plaza where civil rights demonstrators were attacked on 'Ax Handle Saturday' in 1960. Visit Florida, the state's official tourism site, lists it at 135 Monroe Street West, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "135 Monroe Street West",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mount-olive-ame-church",
+  "name": "Mount Olive AME Church",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church built in 1922 by pioneer Black builder Richard L. Brown. Visit Florida, the state's official tourism site, lists it at 841 Franklin Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "841 Franklin Street",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mandarin-school-house",
+  "name": "Mandarin School House",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Last one-room schoolhouse for Black children in Duval County; open Saturdays. Visit Florida, the state's official tourism site, lists it at 11964 Mandarin Road, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.mandarinmuseum.net/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "11964 Mandarin Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-city-cemetery",
+  "name": "Old City Cemetery",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1852 cemetery with a section for Black families and the graves of 50 Black veterans. Visit Florida, the state's official tourism site, lists it at East Union Street and Cemetery Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-norman-film-studios",
+  "name": "Norman Film Studios",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1920s studio that made silent 'race films' with all-Black casts. Visit Florida, the state's official tourism site, lists it at 6337 Arlington Road, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6337 Arlington Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mount-zion-a-m-e-church",
+  "name": "Mount Zion A.M.E. Church",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed Black church whose congregation dates to 1866. Visit Florida, the state's official tourism site, lists it at 201 E. Beaver St., Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "201 E. Beaver St.",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mother-midway-a-m-e-church",
+  "name": "Mother Midway A.M.E. Church",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Called the mother church of the Florida Conference of the African Methodist Episcopal Church. Visit Florida, the state's official tourism site, lists it at 1456 Van Buren Street, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1456 Van Buren Street",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-bethel-baptist-institutional-church",
+  "name": "Bethel Baptist Institutional Church",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed congregation dating to 1838, the oldest organized Baptist church in Jacksonville. Visit Florida, the state's official tourism site, lists it at 1058 Bethel Baptist Way, Jacksonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1058 Bethel Baptist Way",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-hanna-park",
+  "name": "Hanna Park",
+  "place": "Jacksonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City park built on the former Manhattan Beach, a beach refuge for Black beachgoers during segregation. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.coj.net/departments/parks-and-recreation/recreation-and-community-programming/kathryn-abbey-hanna-park.aspx",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-daniel-chappie-james-birthplace",
+  "name": "Daniel \"Chappie\" James Birthplace",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Birthplace of Gen. Daniel 'Chappie' James, the first Black four-star general. Visit Florida, the state's official tourism site, lists it at 1606 Martin Luther King Blvd, Pensacola.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1606 Martin Luther King Blvd",
+   "city": "Pensacola",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-john-the-baptist-church",
+  "name": "John the Baptist Church",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Pensacola's oldest Black church, established in 1846. Visit Florida, the state's official tourism site, lists it at 101 North 10th Avenue, Pensacola.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "101 North 10th Avenue",
+   "city": "Pensacola",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-zion-talbot-chapel",
+  "name": "Zion Talbot Chapel",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Pensacola's second-oldest Black Baptist church, organized in 1880. Visit Florida, the state's official tourism site, lists it at 525 West Jackson Street, Pensacola.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "525 West Jackson Street",
+   "city": "Pensacola",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-rosamond-johnson-monument",
+  "name": "Rosamond Johnson Monument",
+  "place": "Perdido Key, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1996 monument to Black Korean War soldier Rosamond Johnson at a beach once open to Black residents. Visit Florida, the state's official tourism site, lists it at Gulf Islands National Seashore, Johnson Beach Road, Perdido Key.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-st-michaels-cemetery",
+  "name": "St. Michael's Cemetery",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Mid-1700s cemetery where nobility and enslaved people are buried side by side. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.stmichaelscemetery.org/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-chappie-james-memorial-plaza",
+  "name": "Chappie James Memorial Plaza",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Granite memorial plaza honoring Gen. Daniel 'Chappie' James. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-martin-luther-king-plaza",
+  "name": "Martin Luther King Plaza",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Plaza anchored by a bust of Dr. Martin Luther King Jr. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-belmont-devilliers-neighborhood",
+  "name": "Belmont-DeVilliers neighborhood",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black neighborhood with murals honoring its local founders. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-masonic-cemetery",
+  "name": "Masonic Cemetery",
+  "place": "Palm Coast, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Long-abandoned Black cemetery being restored by local groups. Visit Florida, the state's official tourism site, lists it at Old Kings Road, Palm Coast.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(386) 439-5400",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-fort-gadsden-british-fort",
+  "name": "Fort Gadsden (British Fort)",
+  "place": "Sumatra, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Historic Landmark where people who escaped slavery allied with Seminoles. Visit Florida, the state's official tourism site, lists it at In Apalachicola National Forest, near State Road 65, Sumatra.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprd3828073.pdf",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-george-washington-elementary-high-school",
+  "name": "George Washington Elementary / High School",
+  "place": "Port St. Joe, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Black school whose gym is now a community cultural center, with a museum on site. Visit Florida, the state's official tourism site, lists it at Kenny Street, Port St. Joe.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 899-6454",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-hopewell-public-school",
+  "name": "Hopewell Public School",
+  "place": "Avon Park, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "First public school for Black students in Avon Park. Visit Florida, the state's official tourism site, lists it at 100 Ernest E. Sims Street (private), Avon Park.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "100 Ernest E. Sims Street (private)",
+   "city": "Avon Park",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mount-olive-african-methodist-episcopal-church",
+  "name": "Mount Olive African Methodist Episcopal Church",
+  "place": "Avon Park, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church built in 1940 for a congregation organized in 1920. Visit Florida, the state's official tourism site, lists it at 818 South Delaney Avenue, Avon Park.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "818 South Delaney Avenue",
+   "city": "Avon Park",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-e-o-douglas-school",
+  "name": "The E.O. Douglas School",
+  "place": "Sebring, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "All-Black school built in 1957, named for a citizen activist and bank president. Visit Florida, the state's official tourism site, lists it at School Street, Sebring.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-first-missionary-baptist-church",
+  "name": "First Missionary Baptist Church",
+  "place": "Sebring, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "One of Sebring's oldest Black churches, organized in 1913. Visit Florida, the state's official tourism site, lists it at Lemon Street, Sebring.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-home-of-claud-c-marion",
+  "name": "Home of Claud C. Marion",
+  "place": "Sebring, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Home of Sebring's first Black school principal. Visit Florida, the state's official tourism site, lists it at 829 Lemon Street, Sebring.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "829 Lemon Street",
+   "city": "Sebring",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-bing-rooming-house",
+  "name": "Bing Rooming House",
+  "place": "Plant City, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed hotel for Black travelers during segregation, now a museum. Visit Florida, the state's official tourism site, lists it at 205 South Allen Street, Plant City.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.plantcitybinghouse.com/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "205 South Allen Street",
+   "city": "Plant City",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-glover-school",
+  "name": "Glover School",
+  "place": "Bealsville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Wood-frame school built in 1933 in Bealsville, a settlement founded by freed slaves. Visit Florida, the state's official tourism site, lists it at 5104 Horton Road, Bealsville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "913-757-6760",
+  "url": "https://www.bealsville.com/Glover.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5104 Horton Road",
+   "city": "Bealsville",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-helping-hand-day-nursery",
+  "name": "Helping Hand Day Nursery",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Day nursery opened in 1924 and listed on Florida's Black heritage guide; the original building was torn down and it now runs at new sites. Visit Florida, the state's official tourism site, lists it at 6406 N. 43rd St., Tampa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.helpinghanddaycare.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6406 N. 43rd St.",
+   "city": "Tampa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-historic-oaklawn-cemetery",
+  "name": "Historic Oaklawn Cemetery",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Tampa's first public cemetery, from 1850, including a slave burial ground. Visit Florida, the state's official tourism site, lists it at Morgan and Jefferson Streets, Tampa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(813) 274-8615",
+  "url": "https://www.tampa.gov/parks-and-recreation/parks-and-natural-areas/cemeteries/oaklawn-walking-tour",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-robert-w-saunders-sr-public-library",
+  "name": "Robert W. Saunders, Sr. Public Library",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Ybor City library renamed in 2003 for NAACP field secretary Robert W. Saunders Sr. Visit Florida, the state's official tourism site, lists it at 1505 North Nebraska Street, Tampa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(813) 273-3652",
+  "url": "https://www.hcplc.org/locations/robert-w-saunders-sr",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1505 North Nebraska Street",
+   "city": "Tampa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-clarence-fort-freedom-trail",
+  "name": "Clarence Fort Freedom Trail",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park and fitness trail named for Clarence Fort, who organized Tampa's first lunch counter sit-ins in 1960. Visit Florida, the state's official tourism site, lists it at 3803 E. Osborne Ave., Tampa.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/arts-history-florida-african-american-memorials/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-florida-african-american-memorials/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3803 E. Osborne Ave.",
+   "city": "Tampa",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-perry-harvey-sr-park",
+  "name": "Perry Harvey Sr. Park",
+  "place": "Tampa, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Renovated park with sculptures, murals and timeline pavers on the history of Tampa's Black neighborhood known as The Scrub. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.tampagov.net/art-programs/perry-harvey-sr-park",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-elizabeth-school-in-the-dills-community",
+  "name": "Elizabeth School in the Dills Community",
+  "place": "Monticello, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private WPA-built Black school that students moved into in 1938. Visit Florida, the state's official tourism site, lists it at Groover Road (private), Monticello.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-howard-academy-high-school",
+  "name": "Howard Academy High School",
+  "place": "Monticello, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Black high school with a historical marker on site. Visit Florida, the state's official tourism site, lists it at 100 East Chestnut Street, Monticello.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "100 East Chestnut Street",
+   "city": "Monticello",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-centennial-park",
+  "name": "Centennial Park",
+  "place": "Fort Myers, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park with a monument to Black Union soldiers who defended Fort Myers in 1865. Visit Florida, the state's official tourism site, lists it at 2100 Edwards Drive, Fort Myers.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.cityftmyers.com/Facilities/Facility/Details/Centennial-Park-9",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2100 Edwards Drive",
+   "city": "Fort Myers",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mccollum-hall",
+  "name": "McCollum Hall",
+  "place": "Fort Myers, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1938 Black commercial center with a second-floor dance hall that drew big-name performers. Visit Florida, the state's official tourism site, lists it at NE corner of Cranford and Martin Luther King Jr. Boulevard, Fort Myers.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-mount-olive-african-methodist-episcopal-church-fort-myers",
+  "name": "Mount Olive African Methodist Episcopal Church",
+  "place": "Fort Myers, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black congregation dating to 1895, in a 1929 building. Visit Florida, the state's official tourism site, lists it at 2754 Orange Street, Fort Myers.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(239) 332-0305",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2754 Orange Street",
+   "city": "Fort Myers",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-paul-laurence-dunbar-school",
+  "name": "Paul Laurence Dunbar School",
+  "place": "Fort Myers, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1927 high school for Fort Myers's Black Dunbar community, now housing community programs. Visit Florida, the state's official tourism site, lists it at 1857 High Street, Fort Myers.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://dun.leeschools.net/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1857 High Street",
+   "city": "Fort Myers",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-shiloh-baptist-church-amory-memorial-chapel",
+  "name": "Shiloh Baptist Church (Amory Memorial Chapel)",
+  "place": "Boca Grande, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1959 chapel built for the Black community on Gasparilla Island, now in Gasparilla Island State Park. Visit Florida, the state's official tourism site, lists it at 421 4th Street West, Boca Grande.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.barrierislandparkssociety.org/amory-memorial-chapel/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "421 4th Street West",
+   "city": "Boca Grande",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-bethel-missionary-baptist-church",
+  "name": "Bethel Missionary Baptist Church",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church that hosted meetings of the 1956 Tallahassee bus boycott. Visit Florida, the state's official tourism site, lists it at 224 North Martin Luther King Jr. Boulevard, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 222-8440",
+  "url": "https://betheltally.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "224 North Martin Luther King Jr. Boulevard",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-first-presbyterian-church",
+  "name": "First Presbyterian Church",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1838 sanctuary with a gallery once set aside for enslaved members. Visit Florida, the state's official tourism site, lists it at 110 North Adams Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 222-4504",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "110 North Adams Street",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-fred-douglas-lee-statue",
+  "name": "Fred Douglas Lee Statue",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Statue honoring Tallahassee's first Black police officer assigned to a regular beat. Visit Florida, the state's official tourism site, lists it at Corner of Macomb and Georgia Streets, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-frenchtown-historic-community",
+  "name": "Frenchtown Historic Community",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black middle-class neighborhood now undergoing revitalization. Visit Florida, the state's official tourism site, lists it at Tennessee Street to Brevard Street, and MLK Jr. Boulevard to Copeland Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-gibbs-cottage",
+  "name": "Gibbs Cottage",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private home of Thomas Van Renssalaer Gibbs, moved here in 1894; listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at South Adams Street (private), Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-greenwood-cemetery",
+  "name": "Greenwood Cemetery",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black cemetery established in 1937 in protest of burial restrictions. Visit Florida, the state's official tourism site, lists it at Bainbridge Road and Tharpe Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-integration-statue",
+  "name": "Integration Statue",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Statue at Florida State University honoring its early Black students. Visit Florida, the state's official tourism site, lists it at Dead end of Woodward Street, headed south, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-jakes-patterson-monument",
+  "name": "Jakes-Patterson Monument",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Monument to the 1956 arrests of two FAMU students that sparked the Tallahassee bus boycott. Visit Florida, the state's official tourism site, lists it at FAMU Campus, Martin Luther King, Jr. Boulevard, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-knott-house-museum",
+  "name": "Knott House Museum",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "House where the Emancipation Proclamation was read in Florida in 1865; built by a free Black builder. Visit Florida, the state's official tourism site, lists it at 301 East Park Avenue, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 922-2459",
+  "url": "https://museumoffloridahistory.com/visit/knott-house-museum/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 East Park Avenue",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-mckinney-house",
+  "name": "The McKinney House",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1945 home of a Black assistant principal in Leon County schools. Visit Florida, the state's official tourism site, lists it at 438 West Georgia Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 224-1775",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "438 West Georgia Street",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-museum-of-florida-history",
+  "name": "Museum of Florida History",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "State history museum with exhibits on African American history, Black Civil War troops and World War II. Visit Florida, the state's official tourism site, lists it at 500 South Bronough Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 245-6400",
+  "url": "https://museumoffloridahistory.com/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "500 South Bronough Street",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-city-cemetery-tallahassee",
+  "name": "Old City Cemetery",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Segregated burial ground with notable African American burials. Visit Florida, the state's official tourism site, lists it at Martin Luther King, Jr. Boulevard and Park Avenue, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 545-5842",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-florida-historic-capitol-museum",
+  "name": "Florida Historic Capitol Museum",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic capitol museum with exhibits on civil rights in Florida politics. Visit Florida, the state's official tourism site, lists it at 400 South Monroe Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 487-1902",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 South Monroe Street",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-old-lincoln-high-school",
+  "name": "Old Lincoln High School",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Site of Tallahassee's Black Lincoln High School, closed in 1967 and now a community center. Visit Florida, the state's official tourism site, lists it at 438 West Brevard Street, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 891-4180",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "438 West Brevard Street",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-tallahassee-museum",
+  "name": "Tallahassee Museum",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum with historic structures including Bellevue plantation, the Concord Schoolhouse and a church, listed on Florida's Black heritage guide. Visit Florida, the state's official tourism site, lists it at 3945 Museum Drive, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 576-1636",
+  "url": "https://tallahasseemuseum.org/",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3945 Museum Drive",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-the-tookes-hotel",
+  "name": "The Tookes Hotel",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Private home of Dorothy Nash Tookes that housed Black travelers during segregation. Visit Florida, the state's official tourism site, lists it at 412 Virginia Street (private), Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "412 Virginia Street (private)",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-union-bank-building",
+  "name": "Union Bank Building",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1841 bank building now an extension of the Southeastern Regional Black Archives. Visit Florida, the state's official tourism site, lists it at 219 Apalachee Parkway, Tallahassee.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 599-3020",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "219 Apalachee Parkway",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-smokey-hollow",
+  "name": "Smokey Hollow",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black neighborhood east of downtown, home of cookie maker Wallace 'Famous' Amos; most of it was lost to road expansion. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-fessenden-elementary-school",
+  "name": "Fessenden Elementary School",
+  "place": "Ocala, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "School founded in 1868 as Fessenden Academy for Black students. Visit Florida, the state's official tourism site, lists it at 4200 NW 90th Street, Ocala.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 671-4935",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4200 NW 90th Street",
+   "city": "Ocala",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-howard-academy-community-center",
+  "name": "Howard Academy Community Center",
+  "place": "Ocala, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Community center on the site of an 1887 grade school for Black children. Visit Florida, the state's official tourism site, lists it at 306 NW 7th Avenue, Ocala.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 629-7082",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "306 NW 7th Avenue",
+   "city": "Ocala",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mount-zion-african-methodist-episcopal-church",
+  "name": "Mount Zion African Methodist Episcopal Church",
+  "place": "Ocala, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church that is Ocala's only surviving 19th-century brick religious building. Visit Florida, the state's official tourism site, lists it at 623 South Magnolia Avenue, Ocala.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 622-5500",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "623 South Magnolia Avenue",
+   "city": "Ocala",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-west-ocala-historic-district",
+  "name": "West Ocala Historic District",
+  "place": "Ocala, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Over 100 buildings tied to a Black community active from 1886 to 1920. Visit Florida, the state's official tourism site, lists it at Silver Springs Boulevard between Eastbound I-75 and Pine Avenue, Ocala.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-charles-avenue-historic-district-marker",
+  "name": "Charles Avenue Historic District Marker",
+  "place": "Coconut Grove, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the first Black community on the south Florida mainland, settled by Bahamians. Visit Florida, the state's official tourism site, lists it at Charles Avenue and Main Highway, Coconut Grove.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-coconut-grove-cemetery",
+  "name": "Coconut Grove Cemetery",
+  "place": "Coconut Grove, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Cemetery developed in 1913 where Black Bahamian pioneer settlers are buried. Visit Florida, the state's official tourism site, lists it at 3650 Charles Avenue, Coconut Grove.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3650 Charles Avenue",
+   "city": "Coconut Grove",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-macedonia-missionary-baptist-church",
+  "name": "Macedonia Missionary Baptist Church",
+  "place": "Coconut Grove, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "First Baptist church for Black residents in Dade County, organized in 1895. Visit Florida, the state's official tourism site, lists it at 3315 Douglas Road, Coconut Grove.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 445-6459",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3315 Douglas Road",
+   "city": "Coconut Grove",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-stirrup-house",
+  "name": "Stirrup House",
+  "place": "Coconut Grove, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1897 home of Ebenezer Stirrup, who built over 100 homes for Bahamian residents. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-mariah-brown-house",
+  "name": "Mariah Brown House",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Florida pine home built in 1897 by a Bahamian family in Coconut Grove's Black Village West. Visit Florida, the state's official tourism site, lists it at 3298 Charles Ave., Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3298 Charles Ave.",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-charlotte-jane-memorial-park-cemetery",
+  "name": "Charlotte Jane Memorial Park Cemetery",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Coconut Grove cemetery with above-ground tombs where Bahamian settlers have been buried since the early 1900s. Visit Florida, the state's official tourism site, lists it at 3575 S. Douglas Rd., Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3575 S. Douglas Rd.",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-macfarlane-homestead-subdivision-historic-district",
+  "name": "MacFarlane Homestead Subdivision Historic District",
+  "place": "Coral Gables, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Early Black residential neighborhood in Coral Gables. Visit Florida, the state's official tourism site, lists it at Bounded by Oak Avenue, Grand Avenue, Brooke Street and Jefferson Street, Coral Gables.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-bill-baggs-cape-florida-state-park",
+  "name": "Bill Baggs Cape Florida State Park",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Departure point for freedom seekers fleeing slavery, named to the National Underground Railroad Network to Freedom in 2005. Visit Florida, the state's official tourism site, lists it at 1200 South Crandon Boulevard, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 361-5811",
+  "url": "https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1200 South Crandon Boulevard",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-black-archives-history-and-research-foundation-of-south-florida",
+  "name": "Black Archives, History and Research Foundation of South Florida",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Research center on South Florida's Black history founded in 1977. Visit Florida, the state's official tourism site, lists it at 5400 NW 22nd Avenue, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 636-2390",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5400 NW 22nd Avenue",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-booker-t-washington-school",
+  "name": "Booker T. Washington School",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Opened in 1927 as South Florida's first school offering twelve grades to Black students. Visit Florida, the state's official tourism site, lists it at 1200 NW 6th Avenue, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 324-8900",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1200 NW 6th Avenue",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-chapman-house",
+  "name": "Chapman House",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1923 house on the grounds of Booker T. Washington High School, Miami's first twelve-grade Black school, now a multicultural learning center. Visit Florida, the state's official tourism site, lists it at 1200 NW 6th Avenue, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 995-1275",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1200 NW 6th Avenue",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-d-a-dorsey-house",
+  "name": "D.A. Dorsey House",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Home of Dana A. Dorsey, Miami's first Black millionaire and most famous early Black resident. Visit Florida, the state's official tourism site, lists it at 250 NW 9th Street, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 636-2390",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "250 NW 9th Street",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-evergreen-park-cemetery",
+  "name": "Evergreen Park Cemetery",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "One of the oldest Black cemeteries in Dade County. Visit Florida, the state's official tourism site, lists it at 3055 NW 41st Street, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3055 NW 41st Street",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-greater-bethel-african-methodist-episcopal-church",
+  "name": "Greater Bethel African Methodist Episcopal Church",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Miami's oldest Black congregation, organized in 1896. Visit Florida, the state's official tourism site, lists it at 245 NW 8th Street, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "245 NW 8th Street",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-lincoln-memorial-park",
+  "name": "Lincoln Memorial Park",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black cemetery opened in 1924. Visit Florida, the state's official tourism site, lists it at 3001 NW 46th Street, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3001 NW 46th Street",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-mt-zion-baptist-church",
+  "name": "Mt. Zion Baptist Church",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black Overtown church noted for its Mediterranean Revival design. Visit Florida, the state's official tourism site, lists it at 201 NW 9th Street, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 379-4147",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "201 NW 9th Street",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-overtown-neighborhood",
+  "name": "Overtown Neighborhood",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black community of railroad, street and hotel workers dating to the 1890s. Visit Florida, the state's official tourism site, lists it at Bordered by NW 21st Street, NW 6th Street, NW 1st Avenue and I-95, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-st-johns-baptist-church",
+  "name": "St. John's Baptist Church",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black Overtown church completed in 1940, a rare Art Deco example. Visit Florida, the state's official tourism site, lists it at 1328 NW 3rd Avenue, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 372-3877",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1328 NW 3rd Avenue",
+   "city": "Miami",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-historic-ward-rooming-house",
+  "name": "Historic Ward Rooming House",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1925 Overtown building that housed Black travelers, now a gallery for African American fine art. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.hamptonartlovers.com/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-little-haiti-cultural-complex",
+  "name": "Little Haiti Cultural Complex",
+  "place": "Miami, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Cultural center in Little Haiti with an art gallery, Caribbean marketplace and theater. Visit Florida, the state's official tourism site, lists it at 212-260 NE 59th Terrace, Miami.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "305-960-2969",
+  "url": "https://littlehaiticulturalcenter.com/",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "212-260 NE 59th Terrace",
+   "city": "Miami",
+   "state": "FL",
+   "zip": "33137"
+  }
+ },
+ {
+  "id": "fl-heritage-florida-memorial-college",
+  "name": "Florida Memorial College",
+  "place": "Miami Gardens, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historically Black university that moved to Miami in 1968. Visit Florida, the state's official tourism site, lists it at 15800 NW 42nd Avenue, Miami Gardens.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(305) 626-3600",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "15800 NW 42nd Avenue",
+   "city": "Miami Gardens",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-bahama-village",
+  "name": "Bahama Village",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Neighborhood of homes, businesses and churches built in the 1800s by free Black settlers from the Bahamas. Visit Florida, the state's official tourism site, lists it at Bordered by Whitehead, Louisa, Fort and Angela Streets, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/travel-ideas/guide-to-african-american-heritage-landmarks-and-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-bethel-african-methodist-episcopal-church",
+  "name": "Bethel African Methodist Episcopal Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black church established in 1878, burned in 1922 and rebuilt starting in 1923. Visit Florida, the state's official tourism site, lists it at 223 Truman Avenue, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "223 Truman Avenue",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-bill-butler-park",
+  "name": "Bill Butler Park",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former county home for Black indigent seniors, now a park named for musician Bill Butler and site of the Junkanoo Parade. Visit Florida, the state's official tourism site, lists it at Poorhouse Lane, near the City Cemetery, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-heritage-the-church-of-god-of-prophecy",
+  "name": "The Church of God of Prophecy",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Late-1920s church known as the 'Jumper Church', listed among Key West's African American historic sites. Visit Florida, the state's official tourism site, lists it at 815 Elizabeth Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "815 Elizabeth Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-community-pool-at-the-dr-martin-luther-king-jr-memorial-community-cent",
+  "name": "Community Pool at the Dr. Martin Luther King Jr. Memorial Community Center",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Pool built in 1946 for Black residents when Key West beaches were segregated. Visit Florida, the state's official tourism site, lists it at 300 Catherine Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "300 Catherine Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-cornish-memorial-ame-zion-church",
+  "name": "Cornish Memorial AME Zion Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1903 church described as Florida's oldest AME Zion church. Visit Florida, the state's official tourism site, lists it at 702 Whitehead Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "702 Whitehead Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-nelson-english-park",
+  "name": "Nelson English Park",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bahama Village park named for a Black civic leader who was island postmaster from 1882 to 1886. Visit Florida, the state's official tourism site, lists it at Corner of Thomas and Amelia Streets, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-heritage-st-james-first-missionary-baptist-church",
+  "name": "St. James First Missionary Baptist Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church founded in 1876 by freed Black people who came to work on the railroad. Visit Florida, the state's official tourism site, lists it at 312 Olivia Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "312 Olivia Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-st-peters-episcopal-church",
+  "name": "St. Peter's Episcopal Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church founded in 1875, described as the oldest Black Anglican church in the Diocese of South Florida. Visit Florida, the state's official tourism site, lists it at 800 Center Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "800 Center Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-trinity-presbyterian-church",
+  "name": "Trinity Presbyterian Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Trinity English Wesleyan Methodist Church, an integrated congregation with no designated seating. Visit Florida, the state's official tourism site, lists it at 717 Simonton Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "717 Simonton Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-trinity-wesleyan-methodist-church",
+  "name": "Trinity Wesleyan Methodist Church",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church known as 'Reverend Allen's Church', listed among Key West's African American historic sites. Visit Florida, the state's official tourism site, lists it at 619 Petronia Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "619 Petronia Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-v-f-w-american-legion-hall",
+  "name": "V.F.W. American Legion Hall",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Hall known as the Black Town Hall, built in 1951 by members and named for Black veterans of both world wars. Visit Florida, the state's official tourism site, lists it at 803 Emma Street, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "803 Emma Street",
+   "city": "Key West",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-key-west-cemetery",
+  "name": "Key West Cemetery",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Burial place of Frank E. Adams, the first law enforcement officer in the Keys killed in the line of duty, in 1901. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-heritage-african-cemetery-at-higgs-beach",
+  "name": "African Cemetery at Higgs Beach",
+  "place": "Key West, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed burial ground of Africans freed from slave ships in 1860 who died in Key West, believed the only such cemetery in the U.S. Visit Florida, the state's official tourism site, lists it at 1074-1094 Atlantic Blvd, Key West.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.africanburialgroundathiggsbeach.org/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1074-1094 Atlantic Blvd",
+   "city": "Key West",
+   "state": "FL",
+   "zip": "33040"
+  }
+ },
+ {
+  "id": "fl-heritage-adderley-house",
+  "name": "Adderley House",
+  "place": "Marathon, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "1903 house of Black Bahamian immigrant George Adderley at Crane Point, listed on the National Register. Visit Florida, the state's official tourism site, lists it at 5550 Overseas Hwy., Marathon.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.cranepoint.net/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-florida-african-american-memorials/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5550 Overseas Hwy.",
+   "city": "Marathon",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-pigeon-key-historic-district",
+  "name": "Pigeon Key Historic District",
+  "place": "Marathon, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Railroad work camp from 1909-1920 that includes a 1912 'Negro Workers' Cottage'. Visit Florida, the state's official tourism site, lists it at Off U.S. Highway 1 at Mile Marker 45, Marathon.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-historic-sites-in-key-west-florida/",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "fl-heritage-accord-civil-rights-museum",
+  "name": "ACCORD Civil Rights Museum",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Civil rights museum offering a self-guided tour of more than 30 St. Augustine movement sites. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-foot-soldiers-memorial",
+  "name": "Foot Soldiers Memorial",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bronze memorial to the peaceful civil rights protesters of the 1960s. Visit Florida, the state's official tourism site, lists it at Plaza de la Constitucion, St. Augustine.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-andrew-young-crossing",
+  "name": "Andrew Young Crossing",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Brass footsteps marking the 1964 night civil rights march. Visit Florida, the state's official tourism site, lists it at Plaza de la Constitucion, St. Augustine.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-st-augustine-beach-hotel-beachfront",
+  "name": "St. Augustine Beach Hotel & Beachfront",
+  "place": "St. Augustine Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register-listed hotel and seawall with the 'Waves of Change' exhibit and a plaque marking the 1964 wade-ins. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "checked": "2026-11-11"
+ },
+ {
+  "id": "fl-heritage-ray-charles-childhood-home",
+  "name": "Ray Charles Childhood Home",
+  "place": "Greenville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Restored childhood home of Black musician Ray Charles, who was raised in Greenville. Visit Florida, the state's official tourism site, lists it at 443 SW Ray Charles Avenue, Greenville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(850) 948-2251",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "443 SW Ray Charles Avenue",
+   "city": "Greenville",
+   "state": "FL",
+   "zip": "32331"
+  }
+ },
+ {
+  "id": "fl-heritage-the-deuces-22nd-street-south",
+  "name": "The Deuces (22nd Street South)",
+  "place": "St. Petersburg, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Black main street with a self-guided heritage trail of 19 signs. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-manatee-mineral-spring-park",
+  "name": "Manatee Mineral Spring Park",
+  "place": "Bradenton, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park with an exhibit on Angola, a settlement of free Black people and Seminoles attacked in 1821; on the Network to Freedom. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-community-of-royal",
+  "name": "Community of Royal",
+  "place": "Wildwood, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "One of Florida's oldest African American communities, established in 1865 as Picketsville. Visit Florida, the state's official tourism site, lists it at 9060 County Road 231, Wildwood.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(352) 748-0260",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "9060 County Road 231",
+   "city": "Wildwood",
+   "state": "FL",
+   "zip": "34785"
+  }
+ },
+ {
+  "id": "fl-heritage-buffalo-soldiers-camp-marker",
+  "name": "Buffalo Soldiers Camp Marker",
+  "place": "Lakeland, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Sign marking where the Black 10th Cavalry Buffalo Soldiers camped in 1898 before the Spanish-American War. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-history-trail.html",
+  "source": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-history-trail.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-witherspoon-lodge-of-free-and-accepted-masons-111",
+  "name": "Witherspoon Lodge of Free and Accepted Masons, #111",
+  "place": "Mount Dora, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Among Florida's oldest active Prince Hall Masonic lodges. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-history-trail.html",
+  "source": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-history-trail.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-wells-built-museum-of-african-american-history-culture",
+  "name": "Wells' Built Museum of African American History & Culture",
+  "place": "Orlando, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in the 1921 Wells' Built Hotel, which housed Black guests barred from segregated hotels. Visit Florida, the state's official tourism site, lists it at 511 West South St., Orlando.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(407) 245-7535",
+  "url": "https://www.wellsbuilt.org/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "511 West South St.",
+   "city": "Orlando",
+   "state": "FL",
+   "zip": "32805"
+  }
+ },
+ {
+  "id": "fl-heritage-parramore-district",
+  "name": "Parramore District",
+  "place": "Orlando, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black neighborhood west of downtown Orlando where touring Black musicians stayed during segregation. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-zora-neale-hurston-national-museum-of-fine-arts",
+  "name": "Zora Neale Hurston National Museum of Fine Arts",
+  "place": "Eatonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum of work by African American artists in Eatonville, one of the first incorporated Black towns, with walking tours. Visit Florida, the state's official tourism site, lists it at 227 E Kennedy Blvd, Eatonville.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "407-647-3307",
+  "url": "https://hurstonmuseum.org/",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "227 E Kennedy Blvd",
+   "city": "Eatonville",
+   "state": "FL",
+   "zip": "32751"
+  }
+ },
+ {
+  "id": "fl-heritage-eatonville-historic-district",
+  "name": "Eatonville Historic District",
+  "place": "Eatonville, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Register district in Eatonville, incorporated in 1887 as one of the first self-governing all-Black towns. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/arts-history-african-american-culture-arts-florida/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-goldsboro-museum",
+  "name": "Goldsboro Museum",
+  "place": "Sanford, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum preserving the history and culture of Sanford's historic Black Goldsboro community. Visit Florida, the state's official tourism site, lists it at 1211 Historical Goldsboro Boulevard, Sanford.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "407-585-0692",
+  "url": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "source": "https://visitflorida.com/travel-ideas/articles/arts-history-african-american-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1211 Historical Goldsboro Boulevard",
+   "city": "Sanford",
+   "state": "FL",
+   "zip": "32771"
+  }
+ },
+ {
+  "id": "fl-heritage-jackie-robinson-ballpark",
+  "name": "Jackie Robinson Ballpark",
+  "place": "Daytona Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Ballpark where Jackie Robinson played in 1946 despite segregation laws; renamed for him in 1990. Visit Florida, the state's official tourism site, lists it at 105 East Orange Avenue, Daytona Beach.",
+  "who": "Florida families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(386) 257-3172",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/african-american-arts-history-in-florida/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "105 East Orange Avenue",
+   "city": "Daytona Beach",
+   "state": "FL",
+   "zip": "32114"
+  }
+ },
+ {
+  "id": "fl-heritage-howard-thurman-home",
+  "name": "Howard Thurman Home",
+  "place": "Daytona Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Childhood home of Black theologian Howard Thurman. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "source": "https://www.visitflorida.com/en-us/things-to-do/arts-history/african-american-historic-sites-in-florida.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-dodgertown-holman-stadium",
+  "name": "Dodgertown (Holman Stadium)",
+  "place": "Vero Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "First integrated Major League spring training site in the South, opened in 1948; segregated seating removed in 1962. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "checked": "2026-11-11"
+ },
+ {
+  "id": "fl-heritage-newtown-neighborhood",
+  "name": "Newtown neighborhood",
+  "place": "Sarasota, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic Black community where the 1955 Lido Beach wade-ins began. Listed by Visit Florida, the state's official tourism site.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "source": "https://www.visitflorida.com/travel-ideas/articles/black-heritage-travel-us-civil-rights-trail-sites/",
+  "checked": "2026-11-11"
+ },
+ {
+  "id": "fl-heritage-zora-neale-hurston-branch-library",
+  "name": "Zora Neale Hurston Branch Library",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Library holding many of Hurston's works; Dust Tracks Heritage Trail Marker 1. The City of Fort Pierce lists it at 3008 Avenue D, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/389/Trail-Marker-1",
+  "source": "https://www.cityoffortpierce.com/389/Trail-Marker-1",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3008 Avenue D",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-lincoln-park-academy",
+  "name": "Lincoln Park Academy",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Segregated-era school where Zora Neale Hurston taught English in 1958; Dust Tracks Trail Marker 2. The City of Fort Pierce lists it at 1806 Avenue I, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/390/Trail-Marker-2",
+  "source": "https://www.cityoffortpierce.com/390/Trail-Marker-2",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1806 Avenue I",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-zora-neale-hurston-house",
+  "name": "Zora Neale Hurston House",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "House where Zora Neale Hurston lived in 1958-59; Dust Tracks Heritage Trail Marker 3. The City of Fort Pierce lists it at 1734 Avenue L, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/386/Zora-Neale-Hurston-Dust-Tracks-Heritage-",
+  "source": "https://www.cityoffortpierce.com/386/Zora-Neale-Hurston-Dust-Tracks-Heritage-",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "1734 Avenue L",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-garden-of-heavenly-rest-cemetery-zora-neale-hurston-gravesite",
+  "name": "Garden of Heavenly Rest Cemetery (Zora Neale Hurston gravesite)",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Segregated cemetery where Zora Neale Hurston is buried; her grave was marked in 1973. Dust Tracks Trail Marker 4. The City of Fort Pierce lists it at Avenue S & 17th Street, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/400/Trail-Marker-4",
+  "source": "https://www.cityoffortpierce.com/400/Trail-Marker-4",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "fl-heritage-former-chronicle-newspaper-building",
+  "name": "Former Chronicle Newspaper Building",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Where The Chronicle, a weekly by and for African Americans, was printed from 1957; Hurston wrote for it. The City of Fort Pierce lists it at 1529 Avenue D, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/402/Trail-Marker-5",
+  "source": "https://www.cityoffortpierce.com/402/Trail-Marker-5",
+  "checked": "2026-09-29",
+  "given_address": {
+   "street": "1529 Avenue D",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-means-court-school-site",
+  "name": "Means Court School Site",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Site of St. Lucie County's only school for Black students before 1920, later Lincoln Park Academy. The City of Fort Pierce lists it at 13th Street and Means Court, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/403/Trail-Marker-6",
+  "source": "https://www.cityoffortpierce.com/403/Trail-Marker-6",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "13th Street and Means Court",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-sarahs-memorial-chapel",
+  "name": "Sarah's Memorial Chapel",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former Peek Funeral Home where Zora Neale Hurston's funeral was held in 1960. The City of Fort Pierce lists it at 728 Avenue D, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/404/Trail-Marker-7",
+  "source": "https://www.cityoffortpierce.com/404/Trail-Marker-7",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "728 Avenue D",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
+ },
+ {
+  "id": "fl-heritage-backus-house",
+  "name": "Backus House",
+  "place": "Fort Pierce, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Home of painter A.E. Backus, who mentored Highwaymen artist Alfred Hair and hosted Zora Neale Hurston. The City of Fort Pierce lists it at 122 A.E. Backus Avenue, Fort Pierce.",
+  "who": "Florida families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.cityoffortpierce.com/405/Trail-Marker-8",
+  "source": "https://www.cityoffortpierce.com/405/Trail-Marker-8",
+  "checked": "2026-11-24",
+  "given_address": {
+   "street": "122 A.E. Backus Avenue",
+   "city": "Fort Pierce",
+   "state": "FL",
+   "zip": ""
+  }
  }
 ]

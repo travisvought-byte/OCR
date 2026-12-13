@@ -2071,5 +2071,457 @@
   "url": "https://nysba.org/committees/macon-b-allen-black-bar-association/",
   "source": "https://nysba.org/committees/macon-b-allen-black-bar-association/",
   "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-heritage-bayard-rustin-residence",
+  "name": "Bayard Rustin Residence",
+  "place": "Manhattan, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Penn South apartment building where civil rights organizer Bayard Rustin, a gay African American Quaker, lived from 1962 until his death in 1987. The NYC LGBT Historic Sites Project lists it at Building 7, Penn South, Manhattan.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.nyclgbtsites.org/site/bayard-rustin-residence/",
+  "source": "https://www.nyclgbtsites.org/site/bayard-rustin-residence/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-buckhout-jones-building-childrens-museum-of-oswego",
+  "name": "Buckhout-Jones Building (Children's Museum of Oswego)",
+  "place": "Oswego, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Building where formerly enslaved people from Maryland who found refuge in New York ran barbershops; it now houses the Children's Museum of Oswego. Its own website lists it at 7 West Bridge St., Oswego.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(315) 216-6387",
+  "url": "https://cmoo.org/",
+  "source": "https://cmoo.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7 West Bridge St.",
+   "city": "Oswego",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-colored-musicians-club",
+  "name": "Colored Musicians Club",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "One of the oldest continually operating African American musicians' clubs in the country, on Buffalo's Michigan Street African American Heritage Corridor. Its own website lists it at 145 Broadway, Buffalo.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.cmctheclub.com",
+  "source": "https://www.cmctheclub.com/club-history",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "145 Broadway",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-dorrance-brooks-square-historic-district",
+  "name": "Dorrance Brooks Square Historic District",
+  "place": "Harlem, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Harlem historic district anchored by Dorrance Brooks Square, the first New York City park named for a Black serviceman. Its own website lists it at West 136th Street and St. Nicholas Avenue, Harlem.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://dorrancebrookspora.org/",
+  "source": "https://dorrancebrookspora.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-james-baldwin-residence",
+  "name": "James Baldwin Residence",
+  "place": "Manhattan, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Upper West Side building that was home to author and activist James Baldwin from 1965 until his death in 1987. The NYC LGBT Historic Sites Project lists it at 137 West 71st Street, Manhattan.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.nyclgbtsites.org/site/james-baldwin-residence/",
+  "source": "https://www.nyclgbtsites.org/site/james-baldwin-residence/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "137 West 71st Street",
+   "city": "Manhattan",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-john-w-jones-museum",
+  "name": "John W. Jones Museum",
+  "place": "Elmira, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum honoring John W. Jones, who self-emancipated from Virginia, settled in Elmira in 1844 and served as an Underground Railroad station master. Its own website lists it at 1248 Davis Street, Elmira.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.johnwjonesmuseum.org/",
+  "source": "https://www.johnwjonesmuseum.org/",
+  "checked": "2026-12-12",
+  "given_address": {
+   "street": "1248 Davis Street",
+   "city": "Elmira",
+   "state": "NY",
+   "zip": "14901"
+  }
+ },
+ {
+  "id": "ny-heritage-lorraine-hansberry-residence",
+  "name": "Lorraine Hansberry Residence",
+  "place": "Manhattan, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Greenwich Village building where pioneering Black lesbian playwright and activist Lorraine Hansberry lived from 1953 to 1960. The NYC LGBT Historic Sites Project lists it at 337 Bleecker Street, Manhattan.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://www.nyclgbtsites.org/site/lorraine-hansberry-residence-2/",
+  "source": "https://www.nyclgbtsites.org/site/lorraine-hansberry-residence-2/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "337 Bleecker Street",
+   "city": "Manhattan",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-mary-e-bell-house",
+  "name": "Mary E. Bell House",
+  "place": "Center Moriches, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic home celebrating 19th-century African American land ownership and the central role of women in Black communities on Long Island. Its own website lists it at 66 Railroad Ave, Center Moriches.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://ketchaminnfoundation.org/mary-e-bell-house/",
+  "source": "https://ketchaminnfoundation.org/mary-e-bell-house/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "66 Railroad Ave",
+   "city": "Center Moriches",
+   "state": "NY",
+   "zip": "11934"
+  }
+ },
+ {
+  "id": "ny-heritage-national-headquarters-march-on-washington",
+  "name": "National Headquarters, March on Washington",
+  "place": "Manhattan, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Harlem building that served as the planning headquarters for the 1963 March on Washington for Jobs and Freedom. New York State Parks lists it at 170 West 130th Street, Manhattan.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://parks.ny.gov/history/black-history/default.aspx",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "170 West 130th Street",
+   "city": "Manhattan",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-olde-towne-of-flushing-burial-ground",
+  "name": "Olde Towne of Flushing Burial Ground",
+  "place": "Queens, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City park burial ground holding about a thousand people, mostly of Native American and African American descent. Listed by New York State Parks.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://www.nycgovparks.org/parks/the-olde-towne-of-flushing-burial-ground/history",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-pine-street-african-burial-ground",
+  "name": "Pine Street African Burial Ground",
+  "place": "Kingston, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Kingston's first burial ground for enslaved people, their descendants and free persons, used from about 1750 to around 1870. Its own website lists it at 157 Pine Street, Kingston.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "845-853-0524",
+  "url": "https://www.harambeekingstonny.org/",
+  "source": "https://www.harambeekingstonny.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "157 Pine Street",
+   "city": "Kingston",
+   "state": "NY",
+   "zip": "12401"
+  }
+ },
+ {
+  "id": "ny-heritage-sag-harbor-hills-azurest-ninevah-subdivisions-sans",
+  "name": "Sag Harbor Hills, Azurest & Ninevah Subdivisions (SANS)",
+  "place": "Sag Harbor, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Mid-twentieth-century African American beach community on Long Island. Listed by New York State Parks.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://parks.ny.gov/history/black-history/default.aspx",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-woodlawn-cemetery",
+  "name": "Woodlawn Cemetery",
+  "place": "Elmira, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Elmira cemetery where Underground Railroad station master John W. Jones worked as sexton. Listed by New York State Parks.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://parks.ny.gov/history/black-history/default.aspx",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-caribbean-cultural-center-african-diaspora-institute",
+  "name": "Caribbean Cultural Center African Diaspora Institute",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Harlem cultural center with galleries, performances and workshops that works to preserve the cultures of the global African diaspora. Its own website lists it at 120 East 125th Street, New York.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "212-307-7420",
+  "url": "https://cccadi.org",
+  "source": "https://cccadi.org",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "120 East 125th Street",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10035"
+  }
+ },
+ {
+  "id": "ny-heritage-the-malcolm-x-and-dr-betty-shabazz-memorial-educational-center",
+  "name": "The Malcolm X and Dr. Betty Shabazz Memorial & Educational Center",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Center in the former Audubon Ballroom, where Malcolm X was assassinated in 1965, dedicated to his and Dr. Betty Shabazz's legacy. Its own website lists it at 3940 Broadway, New York.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://theshabazzcenter.org",
+  "source": "https://theshabazzcenter.org",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3940 Broadway",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10032"
+  }
+ },
+ {
+  "id": "ny-heritage-sandy-ground-historical-society-museum",
+  "name": "Sandy Ground Historical Society Museum",
+  "place": "Staten Island, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum of Sandy Ground in Rossville, described as the oldest occupied African American settlement in the country; listed as currently closed to visitors. New York City's official tourism site, lists it at 1538 Woodrow Rd., Staten Island.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://sandyground.wordpress.com",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1538 Woodrow Rd.",
+   "city": "Staten Island",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-audre-lorde-and-frances-clayton-residence",
+  "name": "Audre Lorde and Frances Clayton Residence",
+  "place": "Staten Island, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Tompkinsville home of poet and civil rights activist Audre Lorde after she left Harlem in 1972; a private residence not open to visitors. New York City's official tourism site, lists it at 207 St. Paul's Ave., Staten Island.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "207 St. Paul's Ave.",
+   "city": "Staten Island",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-hunts-point-slave-burial-ground",
+  "name": "Hunts Point Slave Burial Ground",
+  "place": "Bronx, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Burial site at Drake Park, identified in 2014, where 10 to 40 enslaved African descendants are said to be buried. New York City's official tourism site, lists it at Oak Point Ave. (between Hunts Point Ave. and Longfellow Ave.), Bronx.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://hpsbg.weebly.com",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-langston-hughes-house",
+  "name": "Langston Hughes House",
+  "place": "Manhattan, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Harlem home where Harlem Renaissance leader Langston Hughes lived for 20 years. New York City's official tourism site, lists it at 20 E. 127th St., Manhattan.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "20 E. 127th St.",
+   "city": "Manhattan",
+   "state": "NY",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ny-heritage-marsha-p-johnson-state-park",
+  "name": "Marsha P. Johnson State Park",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Williamsburg state park dedicated to Black transgender activist Marsha P. Johnson, listed among NYC's Black history and culture sites. New York City's official tourism site, lists it at Kent Ave. between N. 7th and N. 12th Sts., Brooklyn.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://parks.ny.gov/parks/155/details.aspx",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-shirley-chisholm-circle",
+  "name": "Shirley Chisholm Circle",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Commemorative plaque in Brower Park honoring Shirley Chisholm, the first Black woman to run for U.S. president, in 1972. New York City's official tourism site, lists it at Kingston Ave. & Prospect Pl. (Brower Park), Brooklyn.",
+  "who": "New York families, schools and visitors",
+  "start": "Check the source page before you go.",
+  "phone": "",
+  "url": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-shirley-chisholm-state-park",
+  "name": "Shirley Chisholm State Park",
+  "place": "Brooklyn, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "State park named for Shirley Chisholm, the first Black woman to run for U.S. president. Listed by New York City's official tourism site.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "",
+  "url": "https://parks.ny.gov/parks/shirleychisholm/details.aspx",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-heritage-black-spectrum-theatre",
+  "name": "Black Spectrum Theatre",
+  "place": "Jamaica, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "325-seat Queens theater in Roy Wilkins Park hosting stage productions, film screenings and other performing arts, listed among NYC's Black culture sites. Its own website lists it at 177-01 Baisley Boulevard, Jamaica.",
+  "who": "New York families, schools and visitors",
+  "start": "Call ahead or check its website for hours and tours.",
+  "phone": "(718) 723-1800",
+  "url": "https://www.blackspectrum.com/",
+  "source": "https://www.blackspectrum.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "177-01 Baisley Boulevard",
+   "city": "Jamaica",
+   "state": "NY",
+   "zip": "11434"
+  }
  }
 ]
