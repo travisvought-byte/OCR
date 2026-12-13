@@ -32,6 +32,7 @@ leaves out any group that already has a hand-checked listing (same EIN, same web
 """
 import argparse
 import csv
+import html
 import io
 import json
 import re
@@ -93,7 +94,7 @@ AFRICAN_NOT = re.compile(
     r"art (and )?antiques?|methodist|episcopal|orthodox|baptist|christian)\b|\bsouth african\b|\bafro (comb|pick)\b|"
     r"\bafro?tc\b|\bafrotc\w*\b", re.I)
 PEOPLE = (r"haitians?|haitian[- ]american\w*|jamaicans?|jamaican[- ]american\w*|trinidadians?|tobagonians?|trini|"
-          r"guyanese|barbadians?|bajans?|grenadians?|vincentians?|bahamians?|kittitians?|antiguans?|belizeans?|garifuna|"
+          r"guyanese|barbadians?|bajans?|grenadians?|bahamians?|kittitians?|antiguans?|belizeans?|garifuna|"
           r"west indians?|caribbean[- ]americans?|nigerians?|nigerian[- ]american\w*|ghanaians?|ethiopians?|ethiopian[- ]american\w*|"
           r"eritreans?|somalis?|somali[- ]american\w*|sudanese|liberians?|sierra leoneans?|cameroonians?|congolese|kenyans?|"
           r"senegalese|ivorians?|togolese|beninese|gambians?|guineans?|igbos?|yorubas?|ugandans?|rwandans?|burundians?|"
@@ -103,7 +104,7 @@ PEOPLE_RE = re.compile(rf"\b({PEOPLE})\b", re.I)
 LAND = (r"haiti|jamaica|trinidad|tobago|guyana|barbados|grenada|st\.? vincent|bahamas|st\.? kitts|antigua|belize|"
         r"nigeria|ghana|ethiopia|eritrea|somalia|somaliland|sudan|south sudan|liberia|sierra leone|cameroon|congo|kenya|"
         r"senegal|cote d.?ivoire|ivory coast|togo|benin|gambia|guinea|uganda|rwanda|burundi|zimbabwe|zambia|malawi|"
-        r"tanzania|mali|cape verde|burkina faso|africa|west africa|east africa|caribbean")
+        r"tanzania|mali|cape verde|burkina faso|tigray|africa|west africa|east africa|caribbean")
 LAND_RE = re.compile(rf"\b({LAND})\b", re.I)
 NAMED = re.compile(
     r"\bnaacp\b|\bnational association for the advancement of colored people\b|\burban league\b|"
@@ -114,11 +115,11 @@ NAMED = re.compile(
     r"\blinks incorporated\b|\bjack (and|&) jill of america\b|\btop ladies of distinction\b|\bcontinental societies\b|"
     r"\bmontford point\b|\btuskegee airmen\b|\bbuffalo soldiers?\b|\bjuneteenth\b|\bkwanzaa\b|\bhbcus?\b|"
     r"\bhistorically black\b|\bsickle cell\b|\bmocha moms\b|\bsistahs?\b|\bmelanin\b|\bunderground railroad\b|"
-    r"\bemancipation\b|\bame( zion)?\b|\ba\.m\.e\.|\bafrican methodist episcopal\b|\bchristian methodist episcopal\b|"
-    r"\bchurch of god in christ\b|\bnational (bar|medical|dental|pharmaceutical) association\b|"
-    r"\bnational association of black\b|\bnational society of black\b|\bnational coalition of 100\b|"
+    r"\bemancipation (day|park|proclamation|celebration|festival)\b|\bame( zion)?\b|\ba\.m\.e\.|\bafrican methodist episcopal\b|\bchristian methodist episcopal\b|"
+    r"\bchurch of god in christ\b|"
+    r"^(the )?national (bar|medical|dental|pharmaceutical) association\b|\bnational association of black\b|\bnational society of black\b|\bnational coalition of 100\b|"
     r"\bchums,? inc\b|\bmoles,? inc\b|\bthe girl friends,? inc\b|\bdrifters,? inc\b|\bnational smart set\b|"
-    r"\bdelta research and educational foundation\b|\bamerican legion post .*\bmontford\b", re.I)
+    r"\bdelta research and educational foundation\b", re.I)
 # Named groups whose name does not say Black: "National Bar Association" is the Black bar; the others in NAMED do.
 JOIN = re.compile(
     r"\bnaacp\b|advancement of colored people|urban league|\b(100|one hundred) black\b|negro women|prince hall|"
@@ -162,7 +163,26 @@ CARIBBEAN_HERE = re.compile(r"\bcaribbean (american|community|communities|cultur
                             r"association|chamber|carnival|day|immigrants?|families|students?)\b", re.I)
 
 
+# With an African, Caribbean or country word, these say the work is overseas or not a community here.
+OVERSEAS = re.compile(
+    r"\b(orphan\w*|orphange|childrens? (haven|fund)|angels? childrens|reconstruction|wildlife|malaria|smart climate|"
+    r"agriculture|villages?|cemeter\w*|jewry|jewish|philatel\w*|soccer federation|football federation|bobsled|"
+    r"skeleton|basketball federation|sharing association|charit(y|ies)|charties|relief|genocide|"
+    r"north afric\w*|middle east|indo[- ]caribbean|natives? of|nationals of|republic of|hospital\w*|"
+    r"radiology|outreach|mission\w*|wells?|water|solutions to african|dream academy|education initiative|"
+    r"educational foundation|education fund|childrens? education|for african children)\b"
+    rf"|\b(of|in)\s+(\w+\s+){{0,2}}({LAND})(\s+(inc|incorporated|corp|usa))?\s*$", re.I)
+AFRO_WORD = re.compile(rf"\b(afric\w*|afro\w*|afrik\w*|{LAND}|{PEOPLE})\b", re.I)
+
+
 def who_for(name):
+    if AFRO_WORD.search(name) and OVERSEAS.search(name) and not (NAMED.search(name) or BLACK.search(name)
+                                                                 or re.search(r"\bafrican[- ]americans?\b", name, re.I)):
+        return False
+    return _who_for(name)
+
+
+def _who_for(name):
     """True when a group's name says it is a Black, African American, African or Caribbean community group."""
     if RELIGIOUS.search(name) and not CHURCH_ARM.search(name):
         return False
@@ -174,7 +194,7 @@ def who_for(name):
         return not ABROAD.search(name)
     if CARIBBEAN_HERE.search(name) and not ABROAD.search(name):
         return True
-    lands = {m.group(0).lower() for m in LAND_RE.finditer(name)} - {'jamaica', 'caribbean'}
+    lands = {re.sub(r'\W+', ' ', m.group(0).lower()).strip() for m in LAND_RE.finditer(name)} - {'jamaica', 'caribbean', 'st vincent'}
     if lands:
         return bool(LOCAL.search(name)) and not ABROAD.search(name)
     return False
@@ -256,6 +276,8 @@ def smart_title(text):
             return tok
         if re.fullmatch(r'\d+(ST|ND|RD|TH)', tok):
             return tok.lower()
+        if tok in ('ST', 'DR', 'FT', 'MT', 'JR', 'SR'):
+            return tok.capitalize()
         if re.search(r'\d', tok) or len(tok) == 1:
             return tok
         if not re.search(r'[AEIOUY]', tok) and len(tok) <= 4:
@@ -543,7 +565,7 @@ def member_bytes(remote, info):
 
 def tag(xml, name):
     m = re.search(rf'<(?:\w+:)?{name}>([^<]*)</', xml)
-    return m.group(1).strip() if m else ''
+    return html.unescape(m.group(1)).strip() if m else ''
 
 
 def load_efile(src, orgs):
@@ -736,12 +758,29 @@ def display_name(o):
     return name
 
 
+CITY_WORDS = {'BCH': 'Beach', 'PLM': 'Palm', 'FT': 'Fort', 'PT': 'Port', 'PRT': 'Port', 'ST': 'St.', 'SPGS': 'Springs',
+              'SPG': 'Springs', 'HTS': 'Heights', 'HGTS': 'Heights', 'CTR': 'Center', 'LK': 'Lake', 'LKS': 'Lakes',
+              'MT': 'Mount', 'TERR': 'Terrace', 'TER': 'Terrace', 'GDNS': 'Gardens', 'GRDNS': 'Gardens', 'VLG': 'Village',
+              'IS': 'Island', 'ISL': 'Island', 'SHRS': 'Shores', 'JCT': 'Junction', 'LAUD': 'Lauderdale', 'N': 'North',
+              'S': 'South', 'E': 'East', 'W': 'West', 'RCHY': 'Richey', 'GRV': 'Grove', 'SPRGS': 'Springs', 'CY': 'City',
+              'PK': 'Park', 'BLF': 'Bluff', 'BLFS': 'Bluffs', 'HBR': 'Harbor', 'AFB': 'AFB', 'STA': 'Station'}
+
+
+def city_name(raw):
+    """The IRS file shortens city names to fit 22 letters ("WEST PALM BCH", "NEW PRT RCHY"): spell the usual ones out."""
+    if not (raw or '').isupper():
+        return raw or ''
+    words = raw.split()
+    return ' '.join(CITY_WORDS[w] if w in CITY_WORDS and len(words) > 1 and (w not in ('N', 'S', 'E', 'W') or i == 0)
+                    else smart_title(w) for i, w in enumerate(words))
+
+
 def place_of(city, st):
-    return f'{smart_title(city)}, {STATES[st]["name"]}'
+    return f'{city_name(city)}, {STATES[st]["name"]}'
 
 
 def group_listing(o, site, st):
-    city = smart_title(o['city'])
+    city = city_name(o['city'])
     sub = o['sub']
     need = need_for(f"{o['name']} {o['alt']}", o['ntee'], sub)
     mission = sentence(o['mission'], city)
@@ -825,7 +864,8 @@ def build(src, states):
         # The same group under two EINs (a chapter and its foundation filing alike) is listed once.
         seen, kept = {}, []
         for r in sorted(rows, key=lambda r: (-bool(r['site']), -bool(r['phone']), r['id'])):
-            k = (re.sub(r'[^a-z0-9]', '', r['name'].lower()), r['place'])
+            legal = re.sub(r'\b(inc|incorporated|corp|corporation|the)\b', '', r['bmf'].get('NAME', r['name']).lower())
+            k = (re.sub(r'[^a-z0-9]', '', legal), r['place'])
             if k not in seen:
                 seen[k] = 1
                 kept.append(r)
@@ -849,7 +889,7 @@ def build(src, states):
             if not m or m.group(1) != st or m.group(2) != zip5(b.get('ZIP')):
                 continue   # the Census put it somewhere other than the ZIP the IRS has: no point
             r['geocode'] = g
-            street, city, z = street_title(b['STREET']), smart_title(b.get('CITY', '')), zip5(b.get('ZIP'))
+            street, city, z = street_title(b['STREET']), city_name(b.get('CITY', '')), zip5(b.get('ZIP'))
             r['address'] = {'street': street, 'city': city, 'state': st, 'zip': z, 'from': 'IRS record',
                             'line': f'{street}, {city}, {st} {z}'}
             r['point'] = {'lat': g['lat'], 'lon': g['lon'], 'match': g['type']}
