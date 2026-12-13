@@ -343,13 +343,6 @@
 "Mesa"
 ]
 ],
-"AZ|Peoria, Arizona": [
-[
-33.5806,
--112.2374,
-"Peoria"
-]
-],
 "AZ|Phoenix, Arizona": [
 [
 33.4484,
@@ -440,13 +433,6 @@
 34.0736,
 -118.4004,
 "Beverly Hills"
-]
-],
-"CA|Bishop, California": [
-[
-37.3635,
--118.3951,
-"Bishop"
 ]
 ],
 "CA|Bradbury, California": [
@@ -545,13 +531,6 @@
 38.2494,
 -122.04,
 "Fairfield"
-]
-],
-"CA|Folsom, California": [
-[
-38.678,
--121.1761,
-"Folsom"
 ]
 ],
 "CA|Fontana, California": [
@@ -814,13 +793,6 @@
 "Pasadena"
 ]
 ],
-"CA|Penryn, California": [
-[
-38.8521,
--121.1694,
-"Penryn"
-]
-],
 "CA|Pomona, California": [
 [
 34.0553,
@@ -834,13 +806,6 @@
 38.5891,
 -121.3027,
 "Rancho Cordova"
-]
-],
-"CA|Redding, California": [
-[
-40.5865,
--122.3917,
-"Redding"
 ]
 ],
 "CA|Redwood City, California": [
@@ -887,7 +852,6 @@
 "Sacramento"
 ]
 ],
-"CA|Sage, California": [],
 "CA|San Diego, California": [
 [
 32.7157,
@@ -1050,13 +1014,6 @@
 38.1041,
 -122.2566,
 "Vallejo"
-]
-],
-"CA|Van Nuys, California": [
-[
-34.1867,
--118.449,
-"Van Nuys"
 ]
 ],
 "CA|View Park, California": [],
@@ -2645,13 +2602,6 @@
 "Bloomington"
 ]
 ],
-"IL|Bolingbrook, Illinois": [
-[
-41.6986,
--88.0684,
-"Bolingbrook"
-]
-],
 "IL|Cairo, Illinois": [
 [
 37.0053,
@@ -2849,13 +2799,6 @@
 "Lemont"
 ]
 ],
-"IL|Maryville, Illinois": [
-[
-38.7237,
--89.9559,
-"Maryville"
-]
-],
 "IL|Matteson, Illinois": [
 [
 41.5039,
@@ -2976,13 +2919,6 @@
 41.8506,
 -87.882,
 "Westchester"
-]
-],
-"IL|Woodstock, Illinois": [
-[
-42.3147,
--88.4487,
-"Woodstock"
 ]
 ],
 "IN|Bloomington, Indiana": [
@@ -3183,13 +3119,6 @@
 37.7479,
 -84.2947,
 "Richmond"
-]
-],
-"KY|Stanford, Kentucky": [
-[
-37.5312,
--84.6619,
-"Stanford"
 ]
 ],
 "KY|Statewide": [],
@@ -3479,13 +3408,6 @@
 "Fall River"
 ]
 ],
-"MA|Framingham, Massachusetts": [
-[
-42.2793,
--71.4162,
-"Framingham"
-]
-],
 "MA|GT Barrington, Massachusetts": [],
 "MA|Great Barrington, Massachusetts": [
 [
@@ -3593,13 +3515,6 @@
 "Easton"
 ]
 ],
-"MA|Northampton, Massachusetts": [
-[
-42.3251,
--72.6412,
-"Northampton"
-]
-],
 "MA|Pittsfield, Massachusetts": [
 [
 42.4501,
@@ -3650,13 +3565,6 @@
 ]
 ],
 "MA|Roxbury, Massachusetts": [],
-"MA|Shelburne, Massachusetts": [
-[
-42.5898,
--72.6884,
-"Shelburne"
-]
-],
 "MA|Somerville, Massachusetts": [
 [
 42.3876,
@@ -3694,13 +3602,6 @@
 "Waltham"
 ]
 ],
-"MA|Watertown, Massachusetts": [
-[
-42.3709,
--71.1828,
-"Watertown"
-]
-],
 "MA|West Tisbury, Massachusetts": [
 [
 41.3812,
@@ -3718,20 +3619,6 @@
 42.2626,
 -71.8023,
 "Worcester"
-]
-],
-"MA|Winchester, Massachusetts": [
-[
-42.4523,
--71.137,
-"Winchester"
-]
-],
-"MA|Winthrop, Massachusetts": [
-[
-42.3751,
--70.9828,
-"Winthrop"
 ]
 ],
 "MA|Woburn, Massachusetts": [
@@ -3826,13 +3713,6 @@
 "Bowie"
 ]
 ],
-"MD|Brunswick, Maryland": [
-[
-39.3143,
--77.6278,
-"Brunswick"
-]
-],
 "MD|Burtonsville, Maryland": [
 [
 39.1112,
@@ -3845,6 +3725,13 @@
 38.5632,
 -76.0788,
 "Cambridge"
+]
+],
+"MD|Capitol Heights, Maryland": [
+[
+38.8851,
+-76.9158,
+"Capitol Heights"
 ]
 ],
 "MD|Catonsville, Maryland": [
@@ -4502,13 +4389,6 @@
 "Ypsilanti"
 ]
 ],
-"MN|Baudette, Minnesota": [
-[
-48.7125,
--94.5999,
-"Baudette"
-]
-],
 "MN|Blaine, Minnesota": [
 [
 45.1608,
@@ -4535,13 +4415,6 @@
 45.0941,
 -93.3563,
 "Brooklyn Park"
-]
-],
-"MN|Coon Rapids, Minnesota": [
-[
-45.12,
--93.2877,
-"Coon Rapids"
 ]
 ],
 "MN|Duluth, Minnesota": [
@@ -4629,6 +4502,13 @@
 "Oakdale"
 ]
 ],
+"MN|Owatonna, Minnesota": [
+[
+44.0838,
+-93.226,
+"Owatonna"
+]
+],
 "MN|Rochester, Minnesota": [
 [
 44.0216,
@@ -4685,13 +4565,6 @@
 44.98,
 -93.2638,
 "Minneapolis"
-]
-],
-"MN|Wayzata, Minnesota": [
-[
-44.9741,
--93.5066,
-"Wayzata"
 ]
 ],
 "MN|Woodbury, Minnesota": [
@@ -5136,6 +5009,7 @@
 "Henderson"
 ]
 ],
+"NC|Hendersonvlle, North Carolina": [],
 "NC|High Point, North Carolina": [
 [
 35.9557,
@@ -5148,13 +5022,6 @@
 34.9704,
 -78.9453,
 "Hope Mills"
-]
-],
-"NC|Indian Trail, North Carolina": [
-[
-35.0768,
--80.6692,
-"Indian Trail"
 ]
 ],
 "NC|Jacksonville, North Carolina": [
@@ -5942,13 +5809,6 @@
 "Albany"
 ]
 ],
-"NY|Amherst, New York": [
-[
-42.9784,
--78.7998,
-"Amherst"
-]
-],
 "NY|Auburn, New York": [
 [
 42.9317,
@@ -6518,6 +6378,13 @@
 "Tuxedo Park"
 ]
 ],
+"NY|Valley Stream, New York": [
+[
+40.6643,
+-73.7085,
+"Valley Stream"
+]
+],
 "NY|Westbury, New York": [
 [
 40.7557,
@@ -6537,13 +6404,6 @@
 41.034,
 -73.7629,
 "White Plains"
-]
-],
-"NY|Woodstock, New York": [
-[
-42.0409,
--74.1182,
-"Woodstock"
 ]
 ],
 "NY|Yonkers, New York": [
@@ -6631,13 +6491,6 @@
 35.4676,
 -97.5164,
 "Oklahoma City"
-]
-],
-"OK|Owasso, Oklahoma": [
-[
-36.2695,
--95.8547,
-"Owasso"
 ]
 ],
 "OK|Spencer, Oklahoma": [
@@ -7261,13 +7114,6 @@
 33.9204,
 -80.3415,
 "Sumter"
-]
-],
-"SC|Tega Cay, South Carolina": [
-[
-35.0243,
--81.0279,
-"Tega Cay"
 ]
 ],
 "SC|West Columbia, South Carolina": [
@@ -8139,13 +7985,6 @@
 "King George"
 ]
 ],
-"VA|Lake Ridge, Virginia": [
-[
-38.6879,
--77.2978,
-"Lake Ridge"
-]
-],
 "VA|Langley AFB, Virginia": [],
 "VA|Lexington, Virginia": [
 [
@@ -8201,13 +8040,6 @@
 38.8743,
 -77.2269,
 "Merrifield"
-]
-],
-"VA|Midlothian, Virginia": [
-[
-37.506,
--77.6492,
-"Midlothian"
 ]
 ],
 "VA|Moseley, Virginia": [],

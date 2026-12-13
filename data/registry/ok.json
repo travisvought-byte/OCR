@@ -11,12 +11,12 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 23,
+"groups": 22,
 "colleges": 1,
 "at_a_street_address": 8,
 "by_section": {
 "aid": 2,
-"business": 5,
+"business": 4,
 "culture": 4,
 "health": 2,
 "join": 6,
@@ -125,54 +125,6 @@
 },
 "irs_returns": {
 "postcard": "2025"
-}
-},
-{
-"id": "ok-irs-825400278",
-"name": "African Center for Business Education Corporation",
-"place": "Owasso, Oklahoma",
-"need": "business",
-"what": "A nonprofit in Owasso that the IRS files under international affairs.",
-"who": "Based in Owasso (IRS record)",
-"start": "Visit its website for programs, meetings and how to take part.",
-"phone": "",
-"url": "https://www.acebe.org",
-"site": "https://www.acebe.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_ok.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "825400278",
-"bmf": {
-"EIN": "825400278",
-"NAME": "AFRICAN CENTER FOR BUSINESS EDUCATION CORPORATION",
-"CITY": "OWASSO",
-"STATE": "OK",
-"ZIP": "74055-0000",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "2000",
-"RULING": "201808",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202506",
-"ASSET_CD": "0",
-"INCOME_CD": "0",
-"FILING_REQ_CD": "02",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "06",
-"ASSET_AMT": "0",
-"INCOME_AMT": "0",
-"REVENUE_AMT": "0",
-"NTEE_CD": "Q32",
-"SORT_NAME": "",
-"_street_left_out": "small group; its IRS address may be a home"
-},
-"irs_returns": {
-"postcard": "2024"
 }
 },
 {

@@ -11,12 +11,12 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 181,
+"groups": 182,
 "colleges": 8,
-"at_a_street_address": 62,
+"at_a_street_address": 63,
 "by_section": {
 "aid": 9,
-"business": 20,
+"business": 21,
 "culture": 39,
 "fund": 2,
 "gather": 2,
@@ -1115,6 +1115,81 @@
 },
 "irs_returns": {
 "postcard": "2025"
+}
+},
+{
+"id": "fl-irs-202373322",
+"name": "Haitian American Chamber of Commerce Inc",
+"place": "North Miami, Florida",
+"need": "business",
+"what": "A business league in North Miami that the IRS files under community improvement.",
+"who": "Based in North Miami (IRS record)",
+"start": "Visit its website for programs, meetings and how to take part.",
+"phone": "",
+"url": "https://www.haccof.com",
+"site": "https://www.haccof.com",
+"source": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
+"checked": "2026-12-13",
+"reg": "irs",
+"ein": "202373322",
+"bmf": {
+"EIN": "202373322",
+"NAME": "HAITIAN AMERICAN CHAMBER OF COMMERCE INC",
+"STREET": "713 NE 125TH ST",
+"CITY": "NORTH MIAMI",
+"STATE": "FL",
+"ZIP": "33161-5611",
+"GROUP": "0000",
+"SUBSECTION": "06",
+"AFFILIATION": "3",
+"CLASSIFICATION": "1000",
+"RULING": "200704",
+"DEDUCTIBILITY": "2",
+"FOUNDATION": "00",
+"ACTIVITY": "000000000",
+"ORGANIZATION": "1",
+"STATUS": "01",
+"TAX_PERIOD": "202512",
+"ASSET_CD": "4",
+"INCOME_CD": "5",
+"FILING_REQ_CD": "01",
+"PF_FILING_REQ_CD": "0",
+"ACCT_PD": "12",
+"ASSET_AMT": "133371",
+"INCOME_AMT": "752300",
+"REVENUE_AMT": "752300",
+"NTEE_CD": "S41",
+"SORT_NAME": ""
+},
+"irs_returns": {
+"filed": "202412",
+"return": "990",
+"postcard": "2011"
+},
+"geocode": {
+"type": "Exact",
+"matched": "713 NE 125TH ST, NORTH MIAMI, FL, 33161",
+"lat": 25.890439,
+"lon": -80.184187,
+"tiger_line_id": "116034511",
+"side": "L",
+"state_fips": "12",
+"county_fips": "086",
+"tract": "000219",
+"block": "1015"
+},
+"address": {
+"street": "713 NE 125th St",
+"city": "North Miami",
+"state": "FL",
+"zip": "33161",
+"from": "IRS record",
+"line": "713 NE 125th St, North Miami, FL 33161"
+},
+"point": {
+"lat": 25.890439,
+"lon": -80.184187,
+"match": "Exact"
 }
 },
 {
@@ -9934,8 +10009,8 @@
 "who": "Students and families looking at college",
 "start": "See admissions and financial aid on its website, or call 904-470-8000.",
 "phone": "904-470-8000",
-"url": "https://www.ew.edu",
-"site": "https://www.ew.edu",
+"url": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx",
+"site": "",
 "source": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx",
 "checked": "2026-12-13",
 "reg": "college",

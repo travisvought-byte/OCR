@@ -11,12 +11,12 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 28,
+"groups": 27,
 "colleges": 2,
 "at_a_street_address": 10,
 "by_section": {
 "aid": 5,
-"culture": 7,
+"culture": 6,
 "health": 3,
 "housing": 1,
 "join": 7,
@@ -420,58 +420,6 @@
 },
 "irs_returns": {
 "postcard": "2025"
-}
-},
-{
-"id": "ky-irs-822471415",
-"name": "Ethiopian Impact Inc",
-"place": "Stanford, Kentucky",
-"need": "culture",
-"what": "From its IRS filing: Improve socioeconomic conditions of destitute children and youth in Addis Ababa through holistic socioeconomic supports.",
-"who": "Based in Stanford (IRS record)",
-"start": "Visit its website, or call 502-403-7485.",
-"phone": "502-403-7485",
-"url": "https://ethiopianimpact.org",
-"site": "https://ethiopianimpact.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_ky.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "822471415",
-"bmf": {
-"EIN": "822471415",
-"NAME": "ETHIOPIAN IMPACT INC",
-"STREET": "PO BOX 679",
-"CITY": "STANFORD",
-"STATE": "KY",
-"ZIP": "40484-0679",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "201809",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "4",
-"INCOME_CD": "5",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "258007",
-"INCOME_AMT": "532856",
-"REVENUE_AMT": "532856",
-"NTEE_CD": "Q33",
-"SORT_NAME": ""
-},
-"irs_returns": {
-"mission": "Improve socioeconomic conditions of destitute children and youth in Addis Ababa through holistic socioeconomic supports.",
-"filed": "202512",
-"return": "990",
-"postcard": "2017",
-"name990": "Ethiopian Impact Inc"
 }
 },
 {

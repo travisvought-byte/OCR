@@ -11,13 +11,13 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 82,
+"groups": 81,
 "colleges": 1,
 "at_a_street_address": 32,
 "by_section": {
 "aid": 10,
 "business": 5,
-"culture": 18,
+"culture": 17,
 "fund": 1,
 "health": 5,
 "housing": 1,
@@ -1586,57 +1586,6 @@
 },
 "irs_returns": {
 "postcard": "2025"
-}
-},
-{
-"id": "mi-irs-208889095",
-"name": "Haitian Artisans for Peaceinternational",
-"place": "Grand Rapids, Michigan",
-"need": "culture",
-"what": "From its IRS filing: Helping haitians live healthier, longer, more prosperous lives through innovation, collaboration, learning and leadership in healthcare and education.",
-"who": "Based in Grand Rapids (IRS record)",
-"start": "Call 616-446-9558.",
-"phone": "616-446-9558",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
-"source": "https://www.irs.gov/pub/irs-soi/eo_mi.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "208889095",
-"bmf": {
-"EIN": "208889095",
-"NAME": "HAITIAN ARTISANS FOR PEACEINTERNATIONAL",
-"STREET": "PO BOX 68227",
-"CITY": "GRAND RAPIDS",
-"STATE": "MI",
-"ZIP": "49516-8227",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1200",
-"RULING": "201006",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "3",
-"INCOME_CD": "4",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "33573",
-"INCOME_AMT": "300204",
-"REVENUE_AMT": "300204",
-"NTEE_CD": "Q33",
-"SORT_NAME": ""
-},
-"irs_returns": {
-"mission": "HELPING HAITIANS LIVE HEALTHIER, LONGER, MORE PROSPEROUS LIVES THROUGH INNOVATION, COLLABORATION, LEARNING AND LEADERSHIP IN HEALTHCARE AND EDUCATION.",
-"filed": "202412",
-"return": "990",
-"name990": "HAITIAN ARTISANS FOR PEACE INTERNAT"
 }
 },
 {

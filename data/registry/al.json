@@ -11,13 +11,13 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 49,
+"groups": 48,
 "colleges": 19,
 "at_a_street_address": 32,
 "by_section": {
 "aid": 2,
 "business": 3,
-"culture": 5,
+"culture": 4,
 "health": 5,
 "join": 21,
 "legal": 1,
@@ -303,57 +303,6 @@
 },
 "irs_returns": {
 "postcard": "2024"
-}
-},
-{
-"id": "al-irs-460869194",
-"name": "African Girl Equity Inc, Age",
-"place": "Huntsville, Alabama",
-"need": "culture",
-"what": "From its IRS filing: Promote and assist in the development of educational opportunities for the African girl child and adult women.",
-"who": "Based in Huntsville (IRS record)",
-"start": "Call 256-658-5711.",
-"phone": "256-658-5711",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
-"source": "https://www.irs.gov/pub/irs-soi/eo_al.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "460869194",
-"bmf": {
-"EIN": "460869194",
-"NAME": "AFRICAN GIRL EQUITY INC",
-"CITY": "HUNTSVILLE",
-"STATE": "AL",
-"ZIP": "35807-1071",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "201312",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "1",
-"INCOME_CD": "2",
-"FILING_REQ_CD": "02",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "2278",
-"INCOME_AMT": "19839",
-"REVENUE_AMT": "19839",
-"NTEE_CD": "Q12",
-"SORT_NAME": "AGE",
-"_street_left_out": "small group; its IRS address may be a home"
-},
-"irs_returns": {
-"mission": "Promote and assist in the development of educational opportunities for the African girl child and adult women.",
-"filed": "202512",
-"return": "990",
-"name990": "AFRICAN GIRL EQUITY INC"
 }
 },
 {
