@@ -417,5 +417,22 @@
   "url": "https://www.renosparksnaacp.org/",
   "source": "https://www.renosparksnaacp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "nv-las-vegas-clark-county-urban-league",
+  "name": "Las Vegas-Clark County Urban League",
+  "place": "Las Vegas, Nevada",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for Clark County, founded in 2003, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in Las Vegas and Clark County",
+  "start": "Call or visit 2470 Decatur Boulevard in Las Vegas.",
+  "phone": "702-473-9400",
+  "url": "https://www.lvul.org",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]

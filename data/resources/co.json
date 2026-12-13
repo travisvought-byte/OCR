@@ -473,5 +473,22 @@
   "url": "https://www.mwphglco.org/",
   "source": "https://www.mwphglco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "co-urban-league-metro-denver",
+  "name": "Urban League of Metropolitan Denver",
+  "place": "Denver, Colorado",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for metro Denver, founded in 1946, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families across metro Denver",
+  "start": "Visit its website or stop by 2701 Lawrence Street, Suite 10, in Denver.",
+  "phone": "",
+  "url": "https://www.urbanleaguemetrodenver.org",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]

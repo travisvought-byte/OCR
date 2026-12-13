@@ -810,5 +810,22 @@
   "url": "https://www.mwphglmi.org/",
   "source": "https://www.mwphglmi.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "mi-urban-league-flint",
+  "name": "Urban League of Flint",
+  "place": "Flint, Michigan",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for Flint and Genesee County, founded in 1943, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in the Flint area",
+  "start": "Call or visit 5005 Cloverlawn Drive in Flint.",
+  "phone": "810-789-7611",
+  "url": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]

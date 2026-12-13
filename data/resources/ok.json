@@ -392,5 +392,22 @@
   "url": "https://www.mwglofokpha.com/",
   "source": "https://www.mwglofokpha.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ok-metropolitan-tulsa-urban-league",
+  "name": "Metropolitan Tulsa Urban League",
+  "place": "Tulsa, Oklahoma",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for metro Tulsa, founded in 1954, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in the Tulsa area",
+  "start": "Call or visit 240 East Apache Street in Tulsa.",
+  "phone": "918-584-0001",
+  "url": "https://www.mtul.org",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]

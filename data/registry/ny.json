@@ -11,11 +11,11 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 208,
+"groups": 209,
 "colleges": 5,
-"at_a_street_address": 85,
+"at_a_street_address": 86,
 "by_section": {
-"aid": 16,
+"aid": 17,
 "business": 11,
 "culture": 61,
 "fund": 2,
@@ -82,7 +82,7 @@
 },
 {
 "id": "ny-irs-461689772",
-"name": "African Communities Together, Amaha Kassa",
+"name": "African Communities Together",
 "place": "New York, New York",
 "need": "aid",
 "what": "From its IRS filing: The mission of African communities together is to empower African immigrants in the United States to integrate socially, get ahead economically, and engage civically.",
@@ -504,6 +504,81 @@
 "lat": 40.852049,
 "lon": -73.900223,
 "match": "Non_Exact"
+}
+},
+{
+"id": "ny-irs-342034041",
+"name": "Haiti Cultural Exchange",
+"place": "Brooklyn, New York",
+"need": "aid",
+"what": "A nonprofit in Brooklyn that the IRS files under human services.",
+"who": "Based in Brooklyn (IRS record)",
+"start": "Visit its website for programs, meetings and how to take part.",
+"phone": "",
+"url": "https://www.haiticulturalx.org",
+"site": "https://www.haiticulturalx.org",
+"source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
+"checked": "2026-12-13",
+"reg": "irs",
+"ein": "342034041",
+"bmf": {
+"EIN": "342034041",
+"NAME": "HAITI CULTURAL EXCHANGE",
+"STREET": "35 LAFAYETTE AVENUE",
+"CITY": "BROOKLYN",
+"STATE": "NY",
+"ZIP": "11217-1406",
+"GROUP": "0000",
+"SUBSECTION": "03",
+"AFFILIATION": "3",
+"CLASSIFICATION": "2100",
+"RULING": "201106",
+"DEDUCTIBILITY": "1",
+"FOUNDATION": "15",
+"ACTIVITY": "000000000",
+"ORGANIZATION": "1",
+"STATUS": "01",
+"TAX_PERIOD": "202506",
+"ASSET_CD": "4",
+"INCOME_CD": "4",
+"FILING_REQ_CD": "01",
+"PF_FILING_REQ_CD": "0",
+"ACCT_PD": "06",
+"ASSET_AMT": "275709",
+"INCOME_AMT": "301794",
+"REVENUE_AMT": "301794",
+"NTEE_CD": "P84",
+"SORT_NAME": ""
+},
+"irs_returns": {
+"filed": "202506",
+"return": "990",
+"postcard": "2011"
+},
+"geocode": {
+"type": "Exact",
+"matched": "35 LAFAYETTE AVE, BROOKLYN, NY, 11217",
+"lat": 40.686938,
+"lon": -73.977696,
+"tiger_line_id": "59077593",
+"side": "L",
+"state_fips": "36",
+"county_fips": "047",
+"tract": "003300",
+"block": "2011"
+},
+"address": {
+"street": "35 Lafayette Avenue",
+"city": "Brooklyn",
+"state": "NY",
+"zip": "11217",
+"from": "IRS record",
+"line": "35 Lafayette Avenue, Brooklyn, NY 11217"
+},
+"point": {
+"lat": 40.686938,
+"lon": -73.977696,
+"match": "Exact"
 }
 },
 {
@@ -8971,7 +9046,7 @@
 },
 {
 "id": "ny-irs-850514376",
-"name": "Barbadian Ex Police Association, Wesley Hope MBR",
+"name": "Barbadian Ex Police Association",
 "place": "Brooklyn, New York",
 "need": "organize",
 "what": "A nonprofit in Brooklyn, listed in the IRS exempt organizations file.",

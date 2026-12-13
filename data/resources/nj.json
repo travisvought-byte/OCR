@@ -943,5 +943,22 @@
   "source": "https://preservewhitesboro.org/",
   "checked": "2026-12-10",
   "ein": "223626653"
+ },
+ {
+  "id": "nj-urban-league-bergen-county",
+  "name": "Urban League for Bergen County",
+  "place": "Englewood, New Jersey",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for Bergen County, founded in 1918, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in Bergen County",
+  "start": "Call or visit 312 Central Avenue in Englewood.",
+  "phone": "201-568-4988",
+  "url": "https://www.ulbcnj.org",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]
