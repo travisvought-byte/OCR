@@ -1569,5 +1569,1399 @@
    "state": "LA",
    "zip": "70802"
   }
+ },
+ {
+  "id": "la-r7-1953-baton-rouge-bus-boycott-marker",
+  "name": "1953 Baton Rouge Bus Boycott Marker",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A marker at the Old State Capitol for the 1953 Baton Rouge bus boycott, often called the nation's first civil rights bus boycott. Visit Baton Rouge lists it at 100 North Blvd.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Stop by the Old State Capitol grounds to read the marker.",
+  "phone": "",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "100 North Blvd",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70801"
+  }
+ },
+ {
+  "id": "la-r7-a-z-young-park",
+  "name": "A.Z. Young Park",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A downtown park across from the State Capitol honoring civil rights leader A.Z. Young and the 1967 march from Bogalusa to Baton Rouge. Visit Baton Rouge lists it at 800 Third Street; it is also a Louisiana Civil Rights Trail marker site.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Visit the park and read the civil rights trail marker.",
+  "phone": "(225) 389-5520",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "800 Third Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70801"
+  }
+ },
+ {
+  "id": "la-r7-baton-rouge-african-american-museum",
+  "name": "Baton Rouge African American Museum",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum of African and African American history with exhibits and cultural programs. Visit Baton Rouge lists it at 805 Saint Louis Street.",
+  "who": "Baton Rouge-area families, schools and visitors",
+  "start": "Visit or check its website for hours and events.",
+  "phone": "(225) 244-9474",
+  "url": "https://www.braamuseum.org/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "805 Saint Louis Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-city-brooks-park",
+  "name": "City-Brooks Park",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A BREC park that was once home to Brooks Pool, a gathering place for Black residents during segregation, built after Rev. W. K. Brooks's association raised money for it. Visit Baton Rouge lists it at 1515 Dalrymple Drive.",
+  "who": "Baton Rouge families and visitors",
+  "start": "Visit the park; check BREC for facility hours.",
+  "phone": "(225) 273-6400",
+  "url": "https://www.brec.org/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1515 Dalrymple Drive",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70808"
+  }
+ },
+ {
+  "id": "la-r7-kress-building-1960-baton-rouge-sit-ins",
+  "name": "Kress Building (1960 Baton Rouge Sit-Ins)",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of a 1960 lunch-counter sit-in by Southern University students. Visit Baton Rouge lists it at 445 Third Street, and the Louisiana Civil Rights Trail marks the Baton Rouge Sit-Ins nearby at 447 3rd St.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Visit downtown to see the building and civil rights trail marker.",
+  "phone": "",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "445 Third Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70801"
+  }
+ },
+ {
+  "id": "la-r7-lincoln-theater",
+  "name": "Lincoln Theater",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A former movie and performance house that served Black audiences in the 1950s and 1960s, now under restoration. Visit Baton Rouge lists it at 1305 Myrtle Walk Street.",
+  "who": "Baton Rouge residents and visitors",
+  "start": "See the building from outside while restoration continues.",
+  "phone": "",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1305 Myrtle Walk Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-magnolia-mound",
+  "name": "Magnolia Mound",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1791 French Creole house museum run by BREC that interprets plantation life and the people enslaved there. Visit Baton Rouge lists it at 2161 Nicholson Dr.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Visit or check its website for hours and events.",
+  "phone": "(225) 343-4955",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2161 Nicholson Dr",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-mt-zion-first-baptist-church",
+  "name": "Mt. Zion First Baptist Church",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The church where the 1953 Baton Rouge bus boycott was organized and where Dr. Martin Luther King Jr. was welcomed; a Louisiana Civil Rights Trail meeting place. Visit Baton Rouge lists it at 356 T. J. Jemison Blvd.",
+  "who": "Baton Rouge worshippers, families and visitors",
+  "start": "Call the church office before visiting outside service times.",
+  "phone": "(225) 383-5401",
+  "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "source": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "356 T. J. Jemison Blvd.",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-downtown-baton-rouge-civil-rights-trail",
+  "name": "Downtown Baton Rouge Civil Rights Trail",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided downtown walking trail of 10 painted utility boxes covering local civil rights history, created by the Downtown Development District and The Walls Project. Visit Baton Rouge describes it on its Black history page.",
+  "who": "Baton Rouge families, students and visitors",
+  "start": "Use the trail map on the Downtown Development District website and walk it at your own pace.",
+  "phone": "",
+  "url": "https://downtownbatonrouge.org/discover-downtown/places/civil-rights-trail-1",
+  "source": "https://visitbatonrouge.com/plan-your-visit/about-the-area/black-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-henry-turner-jr-s-listening-room-heritage-museum",
+  "name": "Henry Turner Jr.'s Listening Room Heritage Museum",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A listening room and heritage museum that Visit Baton Rouge lists among Black-owned attractions, at 2733 North Street.",
+  "who": "Music lovers and visitors in Baton Rouge",
+  "start": "Check its website or call for show times.",
+  "phone": "(225) 802-9681",
+  "url": "https://ultimatelouisianapar.wixsite.com/henryslisteningroom",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2733 North Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-teddy-s-juke-joint",
+  "name": "Teddy's Juke Joint",
+  "place": "Zachary, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A juke joint music venue that Visit Baton Rouge lists among Black-owned attractions, at 16999 Old Scenic Highway.",
+  "who": "Blues fans and visitors north of Baton Rouge",
+  "start": "Check its website for live music nights.",
+  "phone": "(225) 658-8029",
+  "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "16999 Old Scenic Highway",
+   "city": "Zachary",
+   "state": "LA",
+   "zip": "70791"
+  }
+ },
+ {
+  "id": "la-r7-upstage-theatre-company",
+  "name": "UpStage Theatre Company",
+  "place": "Baton Rouge, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A theatre company that Visit Baton Rouge lists among Black-owned businesses, at 1713 Wooddale Boulevard.",
+  "who": "Theater-goers and performers in Baton Rouge",
+  "start": "Check its website for the current season and auditions.",
+  "phone": "(225) 924-3774",
+  "url": "https://upstagetheatre.biz/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1713 Wooddale Boulevard",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70806"
+  }
+ },
+ {
+  "id": "la-r7-the-main-lobby",
+  "name": "The Main Lobby",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A downtown lounge with a rooftop terrace and live music that Visit Baton Rouge lists among Black-owned businesses, at 668 Main Street.",
+  "who": "Adults looking for nightlife in downtown Baton Rouge",
+  "start": "Check its website for hours and events.",
+  "phone": "(225) 344-0807",
+  "url": "https://www.themainlobbybr.com/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "668 Main Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70801"
+  }
+ },
+ {
+  "id": "la-r7-the-silly-rabbit-comedy-club",
+  "name": "The Silly Rabbit Comedy Club",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A comedy club that Visit Baton Rouge lists among Black-owned attractions, at 9945 Airline Hwy, Suite C.",
+  "who": "Adults in the Baton Rouge area",
+  "start": "Check its website for shows and tickets.",
+  "phone": "(225) 278-7107",
+  "url": "https://www.sillyrabbitcomedyclub.com/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "9945 Airline Hwy, Suite C",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70816"
+  }
+ },
+ {
+  "id": "la-r7-anthony-lawrence-collection",
+  "name": "Anthony Lawrence Collection",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A maker of custom game-day apparel that Visit Baton Rouge lists among Black-owned shops, at 3060 Monterrey Dr.",
+  "who": "Shoppers and school fans in Baton Rouge",
+  "start": "Shop online or visit the store.",
+  "phone": "(225) 256-1202",
+  "url": "https://www.anthonylawrencecollection.com/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3060 Monterrey Dr",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70814"
+  }
+ },
+ {
+  "id": "la-r7-get-signatured",
+  "name": "Get Signatured",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A custom and personalized jewelry shop that Visit Baton Rouge lists among Black-owned businesses, at 11445 Coursey Blvd, Suite O.",
+  "who": "Shoppers in the Baton Rouge area",
+  "start": "Shop online or visit the store.",
+  "phone": "(225) 256-3729",
+  "url": "https://getsignatured.com/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "11445 Coursey Blvd, Suite O",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70816"
+  }
+ },
+ {
+  "id": "la-r7-the-executive-center",
+  "name": "The Executive Center",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A business that Visit Baton Rouge lists among Black-owned businesses, at 250 South Foster Drive, Suite A.",
+  "who": "Professionals and businesses in Baton Rouge",
+  "start": "Check its website for services.",
+  "phone": "(225) 377-4400",
+  "url": "https://www.theexecutivecenterbr.com/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "250 South Foster Drive, Suite A",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70806"
+  }
+ },
+ {
+  "id": "la-r7-firehaus",
+  "name": "Firehaus",
+  "place": "Baton Rouge, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "An entertainment venue that Visit Baton Rouge lists among Black-owned attractions, at 1700 Government Street.",
+  "who": "Adults in Baton Rouge",
+  "start": "Check its website for hours and events.",
+  "phone": "(225) 250-5055",
+  "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "source": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1700 Government Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-louisiana-civil-rights-museum",
+  "name": "Louisiana Civil Rights Museum",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum on Louisiana's role in the modern civil rights movement. New Orleans & Company places it at 900 Convention Center Blvd, inside the Julia Street entrance of the convention center.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Visit or check its website for hours and events.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/louisiana-civil-rights-museum/46826/",
+  "source": "https://www.neworleans.com/listing/louisiana-civil-rights-museum/46826/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "900 Convention Center Blvd",
+   "city": "New Orleans",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-studio-be",
+  "name": "Studio BE",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 35,000-square-foot warehouse art space by a local Black artist, with murals of revolutionaries, heroes and everyday New Orleanians. New Orleans & Company lists it on its Black history itinerary.",
+  "who": "Art lovers, families and visitors in New Orleans",
+  "start": "Check the listing for tour times before you go.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/studiobe/36371/",
+  "source": "https://www.neworleans.com/listing/studiobe/36371/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-house-of-dance-feathers",
+  "name": "House of Dance & Feathers",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum of Black Mardi Gras Indian and second line culture that New Orleans & Company includes on its Black history itinerary.",
+  "who": "New Orleans families and visitors",
+  "start": "Call or check the listing for visiting hours.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/house-of-dance-and-feathers/32831/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-tep-center-mcdonogh-19",
+  "name": "TEP Center (McDonogh 19)",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former McDonogh 19 school, which three six-year-old Black girls desegregated on November 14, 1960, now a civil rights and education center. New Orleans & Company and the Louisiana Civil Rights Trail both list it.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Check the listing for open hours and programs.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/tep-center/42539/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-dew-drop-inn",
+  "name": "Dew Drop Inn",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A historic hotel and music venue described as a birthplace of rock 'n' roll, included on New Orleans & Company's Black history itinerary.",
+  "who": "Music fans and visitors in New Orleans",
+  "start": "Check the listing for shows and stays.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/dew-drop-inn-hotel-%26-lounge/46575/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-dooky-chase-s-restaurant",
+  "name": "Dooky Chase's Restaurant",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A family-owned Creole restaurant in Tremé where civil rights activists met and planned; New Orleans & Company and the Louisiana Civil Rights Trail both feature it.",
+  "who": "New Orleans families and visitors",
+  "start": "Check the listing for hours and reservations.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/dooky-chases-restaurant/32151/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-new-orleans-slave-trade-tour-and-audio-guide",
+  "name": "New Orleans Slave Trade Tour and Audio Guide",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided tour and audio guide on the history of the slave trade in New Orleans, linked from New Orleans & Company's Black history itinerary.",
+  "who": "Visitors and residents learning New Orleans history",
+  "start": "Use the audio guide on your phone as you walk the sites.",
+  "phone": "",
+  "url": "https://www.neworleansslavetrade.org/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-new-orleans-regional-black-chamber-of-commerce",
+  "name": "New Orleans Regional Black Chamber of Commerce",
+  "place": "New Orleans, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A member organization covering 10 parishes that advocates for minority-owned businesses through seminars, networking and partner events, as New Orleans & Company describes it.",
+  "who": "Black and minority business owners in the New Orleans region",
+  "start": "Check the listing for membership and events.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/new-orleans-regional-black-chamber-of-commerce/41280/",
+  "source": "https://www.neworleans.com/listing/new-orleans-regional-black-chamber-of-commerce/41280/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-the-new-orleans-tribune",
+  "name": "The New Orleans Tribune",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A local news outlet that New Orleans & Company lists as a resource on its Black history itinerary.",
+  "who": "Readers in New Orleans",
+  "start": "Read it online for local news and events.",
+  "phone": "",
+  "url": "https://www.theneworleanstribune.com/",
+  "source": "https://www.neworleans.com/plan/itineraries/new-orleans-black-history-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-william-frantz-elementary-school",
+  "name": "William Frantz Elementary School",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The school Ruby Bridges desegregated in 1960. The Louisiana Civil Rights Trail places its marker at 3811 North Galvez Street.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Visit the marker outside the school.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "source": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3811 North Galvez Street",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70117"
+  }
+ },
+ {
+  "id": "la-r7-robert-bob-hicks-house",
+  "name": "Robert \"Bob\" Hicks House",
+  "place": "Bogalusa, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home that served as a meeting place and headquarters for the Bogalusa chapter of the Deacons for Defense and Justice. The Louisiana Civil Rights Trail places its marker at 920 Robert \"Bob\" Hicks St.",
+  "who": "Louisiana families, students and visitors",
+  "start": "Visit the marker; the house is a private site.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "source": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "920 Robert \"Bob\" Hicks St",
+   "city": "Bogalusa",
+   "state": "LA",
+   "zip": "70427"
+  }
+ },
+ {
+  "id": "la-r7-friendship-cme-church",
+  "name": "Friendship CME Church",
+  "place": "Lisbon, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church in Lisbon, Claiborne Parish, that is a Louisiana Civil Rights Trail marker site.",
+  "who": "North Louisiana families and visitors",
+  "start": "Visit the marker at the church.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "source": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-texas-and-pacific-railroad-depot",
+  "name": "Texas and Pacific Railroad Depot",
+  "place": "Natchitoches, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas and Pacific Railroad Depot in Natchitoches, a Louisiana Civil Rights Trail marker site.",
+  "who": "Natchitoches families and visitors",
+  "start": "Visit the marker at the depot.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "source": "https://www.louisianacivilrightstrail.com/themes/meet-markers",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-little-union-baptist-church",
+  "name": "Little Union Baptist Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1892 that became a meeting site for the NAACP and CORE in the 1960s and is a Louisiana Civil Rights Trail marker site; it also holds a civil rights memorial to Anne Brewster. The NSU Regional Folklife Program tour lists it at 1846 Milam Street.",
+  "who": "Shreveport worshippers, families and visitors",
+  "start": "Visit the marker and memorial; call ahead before visiting inside.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/25.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/25.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1846 Milam Street",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-old-galilee-baptist-church",
+  "name": "Old Galilee Baptist Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1877 church that hosted Dr. Martin Luther King Jr. in 1958 and 1962 and was a center of Caddo Parish school integration; regular services have ended and the tour notes plans for a civil rights museum. The NSU Regional Folklife Program tour lists it at 854 Williamson Street.",
+  "who": "Shreveport families and visitors",
+  "start": "See the building from outside; it is also a Louisiana Civil Rights Trail meeting place.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/08.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/08.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "854 Williamson Street",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-plymouth-rock-baptist-church",
+  "name": "Plymouth Rock Baptist Church",
+  "place": "Plaquemine, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Plaquemine church tied to James Farmer's 1963 voter registration marches and rallies, listed by the Louisiana Civil Rights Trail.",
+  "who": "Iberville Parish families and visitors",
+  "start": "Visit the church grounds.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/protests-confrontations",
+  "source": "https://www.louisianacivilrightstrail.com/themes/protests-confrontations",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-texas-avenue-historic-district",
+  "name": "Texas Avenue Historic District",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Shreveport corridor that held many Black-owned businesses, a newspaper and a theater in the 1950s and 1960s, featured by the Louisiana Civil Rights Trail.",
+  "who": "Shreveport families and visitors",
+  "start": "Walk the 800-1100 blocks of Texas Avenue to see the district and its murals.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com/themes/culture-commerce",
+  "source": "https://www.louisianacivilrightstrail.com/themes/culture-commerce",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-a-z-young-house",
+  "name": "A.Z. Young House",
+  "place": "Bogalusa, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of civil rights leader A.Z. Young, who led the 1967 march from Bogalusa to Baton Rouge. The U.S. Civil Rights Trail's Louisiana itinerary lists it at 1112 Young Brothers Road among its Bogalusa stops.",
+  "who": "Bogalusa families and visitors",
+  "start": "View from the street; it is a private home.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1112 Young Brothers Road",
+   "city": "Bogalusa",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-mccrory-s-lunch-counter-site",
+  "name": "McCrory's Lunch Counter Site",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of a September 17, 1960 lunch-counter sit-in on Canal Street. The U.S. Civil Rights Trail's Louisiana itinerary lists it at 1005 Canal Street.",
+  "who": "New Orleans families and visitors",
+  "start": "Walk Canal Street to see the site.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1005 Canal Street",
+   "city": "New Orleans",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-new-zion-baptist-church",
+  "name": "New Zion Baptist Church",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A New Orleans church that hosted many civil rights meetings, including the founding of the Southern Christian Leadership Conference, per the U.S. Civil Rights Trail's Louisiana itinerary.",
+  "who": "New Orleans families and visitors",
+  "start": "Visit the church; call ahead before visiting inside.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-pillars-of-progress-memorial",
+  "name": "Pillars of Progress Memorial",
+  "place": "Lafayette, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial at the University of Louisiana at Lafayette honoring the first four Black students admitted to Southwestern Louisiana Institute, per the U.S. Civil Rights Trail's Louisiana itinerary.",
+  "who": "Lafayette families, students and visitors",
+  "start": "Visit the memorial on the UL Lafayette campus.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-holy-family-catholic-school",
+  "name": "Holy Family Catholic School",
+  "place": "Lafayette, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Catholic school founded for Black children in the early 1900s that grew through segregation and desegregation. Lafayette Travel lists it at 200 St John St.",
+  "who": "Lafayette families and students",
+  "start": "Check its website for enrollment and history.",
+  "phone": "",
+  "url": "https://hfcs.online/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "200 St John St",
+   "city": "Lafayette",
+   "state": "LA",
+   "zip": "70501"
+  }
+ },
+ {
+  "id": "la-r7-st-paul-the-apostle-catholic-church",
+  "name": "St. Paul the Apostle Catholic Church",
+  "place": "Lafayette, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A parish founded in 1911 for African American Catholics, with a church bell and 1914 rectory tied to that history. Lafayette Travel lists it at 326 South Washington St.",
+  "who": "Lafayette worshippers, families and visitors",
+  "start": "Check its website for Mass times.",
+  "phone": "",
+  "url": "https://www.stpaulgoodhopechurch-lafayette.org/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "326 South Washington St.",
+   "city": "Lafayette",
+   "state": "LA",
+   "zip": "70501"
+  }
+ },
+ {
+  "id": "la-r7-trinity-christian-methodist-episcopal-church",
+  "name": "Trinity Christian Methodist Episcopal Church",
+  "place": "Lafayette, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Lafayette's oldest African American church, founded in 1872, in a 1954 Midcentury Modern building. Lafayette Travel lists it at 604 Lee Avenue.",
+  "who": "Lafayette worshippers, families and visitors",
+  "start": "Visit the church; call ahead before visiting inside.",
+  "phone": "",
+  "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "604 Lee Avenue",
+   "city": "Lafayette",
+   "state": "LA",
+   "zip": "70501"
+  }
+ },
+ {
+  "id": "la-r7-our-lady-of-good-hope-chapel",
+  "name": "Our Lady of Good Hope Chapel",
+  "place": "Lafayette, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1949 Gothic Revival chapel built for African American parishioners in Freetown and Port Rico. Lafayette Travel lists it at 301 East Convent Street.",
+  "who": "Lafayette worshippers, families and visitors",
+  "start": "Check the parish website for services.",
+  "phone": "",
+  "url": "https://www.stpaulgoodhopechurch-lafayette.org/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 East Convent Street",
+   "city": "Lafayette",
+   "state": "LA",
+   "zip": "70501"
+  }
+ },
+ {
+  "id": "la-r7-maison-freetown",
+  "name": "Maison Freetown",
+  "place": "Lafayette, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Lafayette's African American history museum and cultural center in the Freetown neighborhood. Lafayette Travel lists it at 800 E Vermilion St.",
+  "who": "Lafayette families, schools and visitors",
+  "start": "Visit or check its website for hours and events.",
+  "phone": "",
+  "url": "https://maisonfreetown.org/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "800 E Vermilion St",
+   "city": "Lafayette",
+   "state": "LA",
+   "zip": "70501"
+  }
+ },
+ {
+  "id": "la-r7-rural-african-american-museum",
+  "name": "Rural African American Museum",
+  "place": "Opelousas, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on the lives of Black families in rural St. Landry Parish from slavery to today. Lafayette Travel lists it at 1414 N Main St.",
+  "who": "St. Landry Parish families and visitors",
+  "start": "Visit or check its website for hours and events.",
+  "phone": "",
+  "url": "https://www.cityofopelousas.com/attractions/rural-african-american-museum/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1414 N Main St",
+   "city": "Opelousas",
+   "state": "LA",
+   "zip": "70570"
+  }
+ },
+ {
+  "id": "la-r7-laura-s-ii",
+  "name": "Laura's II",
+  "place": "Lafayette, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A third-generation soul food restaurant that traces back to a 1968 family kitchen, listed on Lafayette Travel's African American heritage trail at 1904 W University Ave.",
+  "who": "Diners and visitors in Lafayette",
+  "start": "Check the listing for hours.",
+  "phone": "",
+  "url": "https://www.lafayettetravel.com/listing/lauras-ii/4870/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1904 W University Ave",
+   "city": "Lafayette",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-holy-ghost-catholic-church",
+  "name": "Holy Ghost Catholic Church",
+  "place": "Opelousas, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historically African American Catholic parish founded in 1920, known for its gospel choir and cultural programs, per Lafayette Travel.",
+  "who": "Opelousas worshippers, families and visitors",
+  "start": "Contact the parish for Mass times.",
+  "phone": "",
+  "url": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-st-martinville-african-american-museum",
+  "name": "St. Martinville African American Museum",
+  "place": "St. Martinville, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on the arrival of Africans in southwest Louisiana and the region's free people of color. Lafayette Travel lists it at 125 N New Market Street.",
+  "who": "St. Martin Parish families and visitors",
+  "start": "Check its Facebook page for hours.",
+  "phone": "",
+  "url": "https://www.facebook.com/StMartinvilleAfricanAmericanMuseum",
+  "source": "https://www.lafayettetravel.com/blog/stories/post/lafayettes-african-american-heritage-trail/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "125 N New Market Street",
+   "city": "St. Martinville",
+   "state": "LA",
+   "zip": "70582"
+  }
+ },
+ {
+  "id": "la-r7-antioch-baptist-church",
+  "name": "Antioch Baptist Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded by formerly enslaved people in 1866, it is Shreveport's oldest African American Baptist congregation; its 1903 Romanesque Revival building is on the National Register. The NSU Regional Folklife Program tour lists it at 1057 Texas Avenue.",
+  "who": "Shreveport worshippers, families and visitors",
+  "start": "Visit the church; call ahead before visiting inside.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/05.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/05.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1057 Texas Avenue",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-new-orleans-alumnae-chapter-of-delta-sigma-theta",
+  "name": "New Orleans Alumnae Chapter of Delta Sigma Theta",
+  "place": "New Orleans, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter of Delta Sigma Theta Sorority, chartered in 1936, serving the New Orleans area. Its website gives a P.O. box mailing address only.",
+  "who": "College-educated women in the New Orleans area",
+  "start": "Check its website for service programs and membership.",
+  "phone": "",
+  "url": "https://www.dstnoa.org/",
+  "source": "https://www.dstnoa.org/about",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-baton-rouge-sigma-alumnae-chapter-of-delta-sigma-theta",
+  "name": "Baton Rouge Sigma Alumnae Chapter of Delta Sigma Theta",
+  "place": "Baton Rouge, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta alumnae chapter chartered in 1956 serving Baton Rouge and nearby communities. Its website gives a P.O. box mailing address only.",
+  "who": "College-educated women in the Baton Rouge area",
+  "start": "Check its website for programs and membership.",
+  "phone": "",
+  "url": "https://www.brsigma.org/",
+  "source": "https://www.brsigma.org/chapter-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-baker-zachary-alumnae-chapter-of-delta-sigma-theta",
+  "name": "Baker-Zachary Alumnae Chapter of Delta Sigma Theta",
+  "place": "Zachary, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta alumnae chapter chartered in 1995 serving Baker, Zachary, and East and West Feliciana parishes.",
+  "who": "College-educated women north of Baton Rouge",
+  "start": "Check its website for programs and membership.",
+  "phone": "",
+  "url": "https://baker-zacharyalumnae.org/",
+  "source": "https://baker-zacharyalumnae.org/about-us/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-bayou-lafourche-area-alumnae-chapter-of-delta-sigma-theta",
+  "name": "Bayou Lafourche Area Alumnae Chapter of Delta Sigma Theta",
+  "place": "Lafourche Parish, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta alumnae chapter chartered in 2000 serving Assumption, Lafourche and Terrebonne parishes.",
+  "who": "College-educated women in the Bayou Lafourche area",
+  "start": "Check its website for programs and membership.",
+  "phone": "",
+  "url": "https://bayoulafourchedst.org/",
+  "source": "https://bayoulafourchedst.org/about-us",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-nu-gamma-omega-chapter-of-alpha-kappa-alpha",
+  "name": "Nu Gamma Omega Chapter of Alpha Kappa Alpha",
+  "place": "Baton Rouge, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Kappa Alpha Sorority chartered in 1980, serving the Baton Rouge metro area. Its website lists a physical address at 1747 Main Street.",
+  "who": "College-educated women in the Baton Rouge area",
+  "start": "Check its website for service programs and membership.",
+  "phone": "",
+  "url": "https://akanugammaomega.com/",
+  "source": "https://akanugammaomega.com/Chapter-History",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1747 Main Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-r7-eta-chi-omega-chapter-of-alpha-kappa-alpha",
+  "name": "Eta Chi Omega Chapter of Alpha Kappa Alpha",
+  "place": "Lafayette, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Kappa Alpha Sorority chartered in 1963, with a Lafayette mailing address.",
+  "who": "College-educated women in the Lafayette area",
+  "start": "Use the contact form on its website for programs and membership.",
+  "phone": "",
+  "url": "https://www.akaetachiomega.com/",
+  "source": "https://www.akaetachiomega.com/contact",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-new-orleans-la-alumni-chapter-of-kappa-alpha-psi",
+  "name": "New Orleans (LA) Alumni Chapter of Kappa Alpha Psi",
+  "place": "New Orleans, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "The alumni chapter of Kappa Alpha Psi Fraternity serving Greater New Orleans. Its website gives a P.O. box mailing address only.",
+  "who": "College-educated men in the New Orleans area",
+  "start": "Check its website for events and membership.",
+  "phone": "",
+  "url": "https://nolakapsi.org/",
+  "source": "https://nolakapsi.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-la-capitale-la-chapter-of-the-links",
+  "name": "La Capitale (LA) Chapter of The Links",
+  "place": "Baton Rouge, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated chartered in 1986, serving East and West Baton Rouge and nearby parishes.",
+  "who": "Women of color in the Baton Rouge area",
+  "start": "Check its website for service programs.",
+  "phone": "",
+  "url": "https://lacapitalelinksinc.org/",
+  "source": "https://lacapitalelinksinc.org/about-us",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-crescent-city-la-chapter-of-the-links",
+  "name": "Crescent City (LA) Chapter of The Links",
+  "place": "New Orleans, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated serving the Greater New Orleans community for more than 40 years.",
+  "who": "Women of color in the New Orleans area",
+  "start": "Check its website for service programs.",
+  "phone": "",
+  "url": "https://www.ccclinks.org/",
+  "source": "https://www.ccclinks.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-grambling-university-national-alumni-association",
+  "name": "Grambling University National Alumni Association",
+  "place": "Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "The national alumni association of Grambling State University, which lists its chapters across the country on its website.",
+  "who": "Grambling alumni and supporters",
+  "start": "Check its website to find or join a chapter.",
+  "phone": "318-247-6770",
+  "url": "https://www.gunaa.org/",
+  "source": "https://www.gunaa.org/gunaa-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-gunaa-charles-p-adams-chapter",
+  "name": "GUNAA Charles P. Adams Chapter",
+  "place": "Baton Rouge, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "The Baton Rouge chapter of the Grambling University National Alumni Association, listed with a P.O. box mailing address.",
+  "who": "Grambling alumni in the Baton Rouge area",
+  "start": "Check the chapter's Facebook group for meetings.",
+  "phone": "",
+  "url": "https://www.facebook.com/groups/178334310748",
+  "source": "https://www.gunaa.org/gunaa-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-gunaa-lafayette-st-martin-chapter",
+  "name": "GUNAA Lafayette-St Martin Chapter",
+  "place": "Lafayette, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "The Lafayette-St. Martin chapter of the Grambling University National Alumni Association.",
+  "who": "Grambling alumni in the Lafayette area",
+  "start": "Contact the national association to reach the chapter.",
+  "phone": "",
+  "url": "https://www.gunaa.org/gunaa-chapters",
+  "source": "https://www.gunaa.org/gunaa-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-gunaa-st-landry-parish-chapter",
+  "name": "GUNAA St. Landry Parish Chapter",
+  "place": "Opelousas, Louisiana",
+  "need": "join",
+  "also": [],
+  "what": "The St. Landry Parish chapter of the Grambling University National Alumni Association.",
+  "who": "Grambling alumni in St. Landry Parish",
+  "start": "Check the chapter's Facebook group for meetings.",
+  "phone": "",
+  "url": "https://www.facebook.com/groups/515316973799642",
+  "source": "https://www.gunaa.org/gunaa-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-calanthean-temple",
+  "name": "Calanthean Temple",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1923 building that was headquarters of the Court of Calanthe, an early African American women's association, and held offices for Black professionals and rooftop dances. The NSU tour places it in the 1000 block of Texas Avenue.",
+  "who": "Shreveport families and visitors",
+  "start": "See it from outside on Texas Avenue.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/06.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/06.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-star-cemetery",
+  "name": "Star Cemetery",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Shreveport's first cemetery for the African American community, with about 1,300 markers; it was listed on the National Register in 2002. The NSU tour places it off the 2100 block of Texas Avenue.",
+  "who": "Shreveport families and visitors",
+  "start": "Visit during daylight and respect the graves.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/07.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/07.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-star-of-hope-grand-chapter-masonic-lodge-building",
+  "name": "Star of Hope Grand Chapter Masonic Lodge Building",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A building at Williamson and Peabody streets in the Allendale neighborhood that houses a Black Masonic grand lodge founded in 1922 and Boone and Sons Grocery, one of the area's oldest Black-owned businesses. The NSU tour lists it at 805 Williamson Street.",
+  "who": "Shreveport families and visitors",
+  "start": "See it from outside in Allendale.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/09.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/09.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "805 Williamson Street",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-freeman-and-harris-cafe",
+  "name": "Freeman and Harris Cafe",
+  "place": "Shreveport, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "Opened in 1921 and at its Pete Harris Drive site since 1930, it is described as the oldest continuously operating African American-owned restaurant in the country; the Louisiana Civil Rights Trail also features it. The NSU tour lists it at 317 Pete Harris Drive.",
+  "who": "Diners and visitors in Shreveport",
+  "start": "Call ahead for current hours.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/12.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/12.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "317 Pete Harris Drive",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-ledbetter-heights-st-paul-bottoms-and-sprague-street",
+  "name": "Ledbetter Heights (St. Paul Bottoms and Sprague Street)",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1940s-1950s Black entertainment district near the Municipal Auditorium, home to the Black-owned Castle Hotel and a stop for Black performers, as the NSU tour describes it.",
+  "who": "Shreveport families and visitors",
+  "start": "Walk Sprague Street near the Municipal Auditorium.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/10.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/10.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r7-st-paul-united-methodist-church",
+  "name": "St. Paul United Methodist Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A congregation founded in 1865 whose first one-room building was also Shreveport's first school for African American children; its Gothic Revival church dates to 1926. The NSU tour lists it at 1001 Pierre Avenue.",
+  "who": "Shreveport families and visitors",
+  "start": "Call ahead before visiting outside service times.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/17.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/17.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1001 Pierre Avenue",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-st-matthew-a-m-e-church",
+  "name": "St. Matthew A.M.E. Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An A.M.E. congregation that moved from Weinstock Street to Murphy Street and runs outreach and foreign mission work, per the NSU tour, which lists it at 1610 Murphy St.",
+  "who": "Shreveport families and visitors",
+  "start": "Call ahead before visiting outside service times.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/18.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/18.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1610 Murphy St.",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-j-s-williams-funeral-home",
+  "name": "J.S. Williams Funeral Home",
+  "place": "Shreveport, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "Described by the NSU tour as Shreveport's oldest African American business, marking 100 years in 1998; its founders were active in the NAACP. The tour lists it at 1104 Pierre Avenue.",
+  "who": "Shreveport families",
+  "start": "Contact the funeral home directly for services.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/19.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/19.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1104 Pierre Avenue",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-our-lady-of-the-blessed-sacrament-church",
+  "name": "Our Lady of the Blessed Sacrament Church",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1925 as Shreveport's first Catholic church serving African Americans; it also started the school that became Our Lady of the Blessed Sacrament Academy. The NSU tour lists it at 1558 Buena Vista.",
+  "who": "Shreveport families and visitors",
+  "start": "Contact the parish for Mass times.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/20.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/20.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1558 Buena Vista",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-old-central-colored-high-school",
+  "name": "Old Central Colored High School",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in 1917 as the first public school for African American children in Shreveport, later a junior high and now an elementary school; listed on the National Register in 1991. The NSU tour lists it at 1627 Weinstock Street.",
+  "who": "Shreveport families and visitors",
+  "start": "See it from outside; it is an active school.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/21.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/21.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1627 Weinstock Street",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-booker-t-washington-high-school",
+  "name": "Booker T. Washington High School",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1950 as Shreveport's first comprehensive high school for Black students, known for basketball and state football titles, per the NSU tour, which lists it at 2104 Milam St.",
+  "who": "Shreveport families and visitors",
+  "start": "Contact the school for alumni events.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/23.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/23.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2104 Milam St.",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-lakeside-park-golf-course",
+  "name": "Lakeside Park Golf Course",
+  "place": "Shreveport, Louisiana",
+  "need": "gather",
+  "also": [],
+  "what": "A course that opened in 1938 and reopened in the early 1950s to serve the African American community, later growing into a recreation complex. The NSU tour lists it at 2200 Milam Street.",
+  "who": "Shreveport families and visitors",
+  "start": "Contact the city for tee times.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/29.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/29.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2200 Milam Street",
+   "city": "Shreveport",
+   "state": "LA"
+  }
+ },
+ {
+  "id": "la-r7-c-c-antoine-memorial-park",
+  "name": "C.C. Antoine Memorial Park",
+  "place": "Shreveport, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park on Milam Street named for C.C. Antoine, Caddo Parish's first African American state senator and later lieutenant governor, as listed on the NSU tour.",
+  "who": "Shreveport families and visitors",
+  "start": "Visit the park on Milam Street.",
+  "phone": "",
+  "url": "https://nsula.edu/regionalfolklife/aamct/pages/30.html",
+  "source": "https://nsula.edu/regionalfolklife/aamct/pages/30.html",
+  "checked": "2026-12-13"
  }
 ]

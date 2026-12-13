@@ -2590,6 +2590,13 @@
 "Atlanta"
 ]
 ],
+"GA|Atlanta area, Georgia": [
+[
+33.749,
+-84.388,
+"Atlanta"
+]
+],
 "GA|Atlanta, Georgia": [
 [
 33.749,
@@ -2660,6 +2667,13 @@
 "Calhoun"
 ]
 ],
+"GA|Camilla, Georgia": [
+[
+31.2313,
+-84.2105,
+"Camilla"
+]
+],
 "GA|Carrollton, Georgia": [
 [
 33.5801,
@@ -2696,6 +2710,14 @@
 "College Park"
 ]
 ],
+"GA|Columbia County, Georgia": [],
+"GA|Columbus area, Georgia": [
+[
+32.461,
+-84.9877,
+"Columbus"
+]
+],
 "GA|Columbus, Georgia": [
 [
 32.461,
@@ -2729,6 +2751,13 @@
 34.5115,
 -83.5271,
 "Cornelia"
+]
+],
+"GA|Covington area, Georgia": [
+[
+33.5968,
+-83.8602,
+"Covington"
 ]
 ],
 "GA|Covington, Georgia": [
@@ -2773,6 +2802,13 @@
 "Decatur"
 ]
 ],
+"GA|Douglas, Carroll and Paulding counties, Georgia": [
+[
+31.5088,
+-82.8499,
+"Douglas"
+]
+],
 "GA|Douglasville, Georgia": [
 [
 33.7515,
@@ -2806,6 +2842,13 @@
 "Albany"
 ]
 ],
+"GA|East Point / College Park, Georgia": [
+[
+33.6795,
+-84.4394,
+"East Point"
+]
+],
 "GA|East Point, Georgia": [
 [
 33.6795,
@@ -2827,6 +2870,7 @@
 "Evans"
 ]
 ],
+"GA|Fayette County, Georgia": [],
 "GA|Fayetteville, Georgia": [
 [
 33.4487,
@@ -2884,6 +2928,27 @@
 "Greensboro"
 ]
 ],
+"GA|Greenville / Manchester area, Georgia": [
+[
+33.0287,
+-84.713,
+"Greenville"
+]
+],
+"GA|Greenville, Georgia": [
+[
+33.0287,
+-84.713,
+"Greenville"
+]
+],
+"GA|Griffin area, Georgia": [
+[
+33.2468,
+-84.2641,
+"Griffin"
+]
+],
 "GA|Griffin, Georgia": [
 [
 33.2468,
@@ -2905,6 +2970,14 @@
 "Lawrenceville"
 ]
 ],
+"GA|Hahira, Georgia": [
+[
+30.9913,
+-83.3727,
+"Hahira"
+]
+],
+"GA|Hall County, Georgia": [],
 "GA|Hampton, Georgia": [
 [
 33.3871,
@@ -2919,6 +2992,7 @@
 "Hapeville"
 ]
 ],
+"GA|Henry County, Georgia": [],
 "GA|Hinesville, Georgia": [
 [
 31.8469,
@@ -2976,6 +3050,7 @@
 "Lake City"
 ]
 ],
+"GA|Lake Oconee area, Georgia": [],
 "GA|Lawrenceville, Georgia": [
 [
 33.9562,
@@ -3025,6 +3100,13 @@
 "Madison"
 ]
 ],
+"GA|Marietta / Roswell, Georgia": [
+[
+33.9526,
+-84.5499,
+"Marietta"
+]
+],
 "GA|Marietta, Georgia": [
 [
 33.9526,
@@ -3051,6 +3133,13 @@
 33.0801,
 -83.2321,
 "Milledgeville"
+]
+],
+"GA|Monroe area (Walton County), Georgia": [
+[
+33.7948,
+-83.7132,
+"Monroe"
 ]
 ],
 "GA|Montezuma, Georgia": [
@@ -3088,6 +3177,7 @@
 "Norcross"
 ]
 ],
+"GA|North Fulton County, Georgia": [],
 "GA|Ochlocknee, Georgia": [
 [
 30.9742,
@@ -3212,6 +3302,13 @@
 "Saint Simons Island"
 ]
 ],
+"GA|St. Simons Island, Georgia": [
+[
+31.1505,
+-81.3695,
+"Saint Simons Island"
+]
+],
 "GA|Statesboro, Georgia": [
 [
 32.4488,
@@ -3228,6 +3325,13 @@
 ]
 ],
 "GA|Stone MTN, Georgia": [],
+"GA|Stone Mountain / Lithonia, Georgia": [
+[
+33.8082,
+-84.1702,
+"Stone Mountain"
+]
+],
 "GA|Stonecrest, Georgia": [
 [
 33.7085,
@@ -3263,6 +3367,13 @@
 "Thomson"
 ]
 ],
+"GA|Tifton, Georgia": [
+[
+31.4505,
+-83.5085,
+"Tifton"
+]
+],
 "GA|Toccoa, Georgia": [
 [
 34.5773,
@@ -3270,6 +3381,7 @@
 "Toccoa"
 ]
 ],
+"GA|Troup and Coweta counties, Georgia": [],
 "GA|Tucker, Georgia": [
 [
 33.8546,
@@ -3277,11 +3389,25 @@
 "Tucker"
 ]
 ],
+"GA|Tybee Island, Georgia": [
+[
+32.0002,
+-80.8457,
+"Tybee Island"
+]
+],
 "GA|Valdosta, Georgia": [
 [
 30.8333,
 -83.2803,
 "Valdosta"
+]
+],
+"GA|Vienna, Georgia": [
+[
+32.0916,
+-83.7955,
+"Vienna"
 ]
 ],
 "GA|Warner Robins, Georgia": [
@@ -3298,6 +3424,7 @@
 "Waycross"
 ]
 ],
+"GA|Winston, Georgia": [],
 "GA|Woodstock, Georgia": [
 [
 34.1015,
@@ -3391,6 +3518,13 @@
 42.4928,
 -92.343,
 "Waterloo"
+]
+],
+"IA|West Des Moines, Iowa": [
+[
+41.5772,
+-93.7113,
+"West Des Moines"
 ]
 ],
 "ID|Boise area (Treasure Valley), Idaho": [
@@ -4431,6 +4565,7 @@
 "Lafayette"
 ]
 ],
+"LA|Lafourche Parish, Louisiana": [],
 "LA|Lake Charles, Louisiana": [
 [
 30.2131,
@@ -4452,6 +4587,7 @@
 "Leesville"
 ]
 ],
+"LA|Lisbon, Louisiana": [],
 "LA|Loreauville, Louisiana": [
 [
 30.0566,
@@ -4459,6 +4595,7 @@
 "Loreauville"
 ]
 ],
+"LA|Louisiana": [],
 "LA|Mandeville, Louisiana": [
 [
 30.3583,
@@ -4621,6 +4758,13 @@
 30.0433,
 -90.6673,
 "Wallace"
+]
+],
+"LA|Zachary, Louisiana": [
+[
+30.6485,
+-91.1565,
+"Zachary"
 ]
 ],
 "MA|Acton, Massachusetts": [
@@ -6003,6 +6147,35 @@
 "Woodbury"
 ]
 ],
+"MO|Arrow Rock, Missouri": [],
+"MO|Butler, Missouri": [
+[
+38.2586,
+-94.3305,
+"Butler"
+]
+],
+"MO|Cape Girardeau, Missouri": [
+[
+37.3059,
+-89.5182,
+"Cape Girardeau"
+]
+],
+"MO|Charleston, Missouri": [
+[
+36.9209,
+-89.3506,
+"Charleston"
+]
+],
+"MO|Chillicothe, Missouri": [
+[
+39.7953,
+-93.5524,
+"Chillicothe"
+]
+],
 "MO|Columbia, Missouri": [
 [
 38.9517,
@@ -6011,11 +6184,25 @@
 ]
 ],
 "MO|Cpe Girardeau, Missouri": [],
+"MO|Diamond, Missouri": [
+[
+36.9953,
+-94.3161,
+"Diamond"
+]
+],
 "MO|Ferguson, Missouri": [
 [
 38.7442,
 -90.3054,
 "Ferguson"
+]
+],
+"MO|Festus, Missouri": [
+[
+38.2206,
+-90.3959,
+"Festus"
 ]
 ],
 "MO|Florissant, Missouri": [
@@ -6025,11 +6212,25 @@
 "Florissant"
 ]
 ],
+"MO|Fulton, Missouri": [
+[
+38.8467,
+-91.948,
+"Fulton"
+]
+],
 "MO|Grandview, Missouri": [
 [
 38.8858,
 -94.533,
 "Grandview"
+]
+],
+"MO|Hannibal, Missouri": [
+[
+39.7084,
+-91.3585,
+"Hannibal"
 ]
 ],
 "MO|Jefferson City, Missouri": [
@@ -6069,6 +6270,21 @@
 "Manchester"
 ]
 ],
+"MO|Marshall, Missouri": [
+[
+39.1231,
+-93.1969,
+"Marshall"
+]
+],
+"MO|Marston, Missouri": [],
+"MO|Normandy, Missouri": [
+[
+38.7209,
+-90.2973,
+"Normandy"
+]
+],
 "MO|North Kansas City, Missouri": [
 [
 39.13,
@@ -6077,6 +6293,13 @@
 ]
 ],
 "MO|O Fallon, Missouri": [],
+"MO|Poplar Bluff, Missouri": [
+[
+36.757,
+-90.3929,
+"Poplar Bluff"
+]
+],
 "MO|Raymore, Missouri": [
 [
 38.8019,
@@ -6098,11 +6321,39 @@
 "St. Louis"
 ]
 ],
+"MO|Sedalia, Missouri": [
+[
+38.7045,
+-93.2283,
+"Sedalia"
+]
+],
+"MO|Sikeston, Missouri": [
+[
+36.8767,
+-89.5879,
+"Sikeston"
+]
+],
 "MO|Springfield, Missouri": [
 [
 37.2153,
 -93.2982,
 "Springfield"
+]
+],
+"MO|St. Charles, Missouri": [
+[
+38.7839,
+-90.4812,
+"Saint Charles"
+]
+],
+"MO|St. Joseph, Missouri": [
+[
+39.7686,
+-94.8466,
+"Saint Joseph"
 ]
 ],
 "MO|St. Louis, Missouri": [
@@ -6118,6 +6369,13 @@
 38.7628,
 -93.7361,
 "Warrensburg"
+]
+],
+"MO|Waynesville, Missouri": [
+[
+37.8287,
+-92.2007,
+"Waynesville"
 ]
 ],
 "MS|Alcorn State, Mississippi": [],
@@ -6642,6 +6900,13 @@
 "Boone"
 ]
 ],
+"NC|Brevard, North Carolina": [
+[
+35.2334,
+-82.7343,
+"Brevard"
+]
+],
 "NC|Burlington, North Carolina": [
 [
 36.0957,
@@ -6718,6 +6983,20 @@
 "Durham"
 ]
 ],
+"NC|Eden, North Carolina": [
+[
+36.4885,
+-79.7667,
+"Eden"
+]
+],
+"NC|Edenton, North Carolina": [
+[
+36.0579,
+-76.6077,
+"Edenton"
+]
+],
 "NC|Elizabeth City, North Carolina": [
 [
 36.2946,
@@ -6726,11 +7005,32 @@
 ]
 ],
 "NC|Elizabeth Cty, North Carolina": [],
+"NC|Elizabethtown, North Carolina": [
+[
+34.6293,
+-78.6053,
+"Elizabethtown"
+]
+],
+"NC|Enfield, North Carolina": [
+[
+36.181,
+-77.6666,
+"Enfield"
+]
+],
 "NC|Fayetteville, North Carolina": [
 [
 35.0527,
 -78.8784,
 "Fayetteville"
+]
+],
+"NC|Forest City, North Carolina": [
+[
+35.334,
+-81.8651,
+"Forest City"
 ]
 ],
 "NC|Fort Bragg, North Carolina": [
@@ -6787,6 +7087,13 @@
 35.6127,
 -77.3663,
 "Greenville"
+]
+],
+"NC|Halifax, North Carolina": [
+[
+36.3285,
+-77.5894,
+"Halifax"
 ]
 ],
 "NC|Harrisburg, North Carolina": [
@@ -6910,6 +7217,13 @@
 ]
 ],
 "NC|MC Leansville, North Carolina": [],
+"NC|Manteo, North Carolina": [
+[
+35.9082,
+-75.6757,
+"Manteo"
+]
+],
 "NC|Manteo, Roanoke Island, North Carolina": [
 [
 35.9082,
@@ -6924,11 +7238,26 @@
 "Matthews"
 ]
 ],
+"NC|Milton, North Carolina": [],
 "NC|Monroe, North Carolina": [
 [
 34.9854,
 -80.5495,
 "Monroe"
+]
+],
+"NC|Montreat, North Carolina": [
+[
+35.6443,
+-82.3029,
+"Montreat"
+]
+],
+"NC|Morganton, North Carolina": [
+[
+35.7454,
+-81.6848,
+"Morganton"
 ]
 ],
 "NC|Morrisville, North Carolina": [
@@ -6957,6 +7286,14 @@
 35.1085,
 -77.0441,
 "New Bern"
+]
+],
+"NC|North Carolina": [],
+"NC|North Topsail Beach, North Carolina": [
+[
+34.4902,
+-77.4316,
+"North Topsail Beach"
 ]
 ],
 "NC|Oxford, North Carolina": [
@@ -6988,6 +7325,13 @@
 ]
 ],
 "NC|Princeville, Edgecombe County, North Carolina": [
+[
+35.8896,
+-77.5322,
+"Princeville"
+]
+],
+"NC|Princeville, North Carolina": [
 [
 35.8896,
 -77.5322,
@@ -7049,6 +7393,7 @@
 "Sanford"
 ]
 ],
+"NC|Scotts Hill, North Carolina": [],
 "NC|Shallotte, North Carolina": [
 [
 33.9732,
@@ -7063,7 +7408,21 @@
 "Shelby"
 ]
 ],
+"NC|Spring Lake, North Carolina": [
+[
+35.1679,
+-78.9728,
+"Spring Lake"
+]
+],
 "NC|Statewide": [],
+"NC|Swansboro, North Carolina": [
+[
+34.6877,
+-77.1191,
+"Swansboro"
+]
+],
 "NC|Tarboro, North Carolina": [
 [
 35.8968,
@@ -7078,11 +7437,25 @@
 "Thomasville"
 ]
 ],
+"NC|Tryon, North Carolina": [
+[
+35.3399,
+-81.322,
+"Tryon"
+]
+],
 "NC|Wake Forest, North Carolina": [
 [
 35.9799,
 -78.5097,
 "Wake Forest"
+]
+],
+"NC|Warrenton, North Carolina": [
+[
+36.3985,
+-78.1553,
+"Warrenton"
 ]
 ],
 "NC|Warsaw, North Carolina": [
@@ -7167,6 +7540,13 @@
 35.529,
 -77.4011,
 "Winterville"
+]
+],
+"NC|Winton, North Carolina": [
+[
+36.3957,
+-76.9319,
+"Winton"
 ]
 ],
 "NC|Yanceyville, North Carolina": [
