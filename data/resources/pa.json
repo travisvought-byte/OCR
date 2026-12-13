@@ -1053,5 +1053,1308 @@
   "checked": "2026-12-10",
   "email": "hello@afrosinnature.org",
   "ein": "853210235"
+ },
+ {
+  "id": "pa-r6-historic-eden-cemetery",
+  "name": "Historic Eden Cemetery",
+  "place": "Darby, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Philadelphia describes it as the oldest Black-owned cemetery in the nation still in use, with more than 90,000 burials. It lists the cemetery at 1434 Springfield Rd., Darby, Delaware County.",
+  "who": "Families researching ancestors and visitors to Delaware County",
+  "start": "Check the cemetery's website for visiting hours and burial records.",
+  "phone": "",
+  "url": "https://www.edencemetery.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1434 Springfield Rd.",
+   "city": "Darby",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-the-president-s-house",
+  "name": "The President's House",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An open-air memorial on the site of the first executive mansion, where nine people enslaved by George Washington lived and worked. Visit Philadelphia lists it at 530 Market St.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Visit the memorial beside the Liberty Bell Center; it is outdoors.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/the-presidents-house/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "530 Market St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-founder-s-hall-museum-at-girard-college",
+  "name": "Founder's Hall Museum at Girard College",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum at Girard College that covers the school's history, including its desegregation; it admitted its first Black students in 1968. Visit Philadelphia lists it at 2101 S. College Ave.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Check the museum's website for its weekday hours.",
+  "phone": "",
+  "url": "https://www.girardcollege.edu/museum/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2101 S. College Ave.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-washington-square-congo-square",
+  "name": "Washington Square (Congo Square)",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park that was once a burial ground and gathering place for free and enslaved Africans, known then as Congo Square. Visit Philadelphia lists it at 210 W. Washington Square.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "The square is a public park; visit any day.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/washington-square/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "210 W. Washington Square",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-historic-fair-hill",
+  "name": "Historic Fair Hill",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Quaker burial ground where many abolitionists and Underground Railroad leaders are buried, with murals of anti-slavery figures. Visit Philadelphia lists it at 5501 Germantown Ave.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Check its website; the grounds are open April through November.",
+  "phone": "",
+  "url": "https://historicfairhill.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5501 Germantown Ave.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-patriots-of-african-descent-monument-valley-forge-national-h",
+  "name": "Patriots of African Descent Monument (Valley Forge National Historical Park)",
+  "place": "King of Prussia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A monument honoring Black soldiers who served in the Valley Forge encampment of 1777-1778. Visit Philadelphia lists the park at 1400 N. Outer Line Dr., King of Prussia.",
+  "who": "Families, students and visitors in Montgomery County",
+  "start": "Check the National Park Service page for park hours and directions to the monument.",
+  "phone": "",
+  "url": "https://www.nps.gov/vafo/index.htm",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1400 N. Outer Line Dr.",
+   "city": "King of Prussia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-aces-veterans-museum",
+  "name": "Aces Veterans Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "veterans",
+  "also": [],
+  "what": "A museum in historic Parker Hall honoring Black and minority veterans, with a World War II-era exhibit. Visit Philadelphia lists it at 5801 Germantown Ave.",
+  "who": "Veterans, their families and visitors",
+  "start": "Check the museum's website for hours before visiting.",
+  "phone": "",
+  "url": "https://acesveteransmuseum.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5801 Germantown Ave.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-the-colored-girls-museum",
+  "name": "The Colored Girls Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A memoir museum in Germantown about the lived experiences of Black girls and women. Visit Philadelphia lists it at 4613 Newhall St.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Check the museum's website for visiting times.",
+  "phone": "",
+  "url": "https://www.thecoloredgirlsmuseum.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4613 Newhall St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-lest-we-forget-museum-of-slavery",
+  "name": "Lest We Forget Museum of Slavery",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A collection of artifacts and documents on slavery, with tours by appointment and traveling exhibits. Visit Philadelphia lists it at 5501 Germantown Ave.",
+  "who": "Students, schools and visitors",
+  "start": "Contact the museum through its website to book a tour.",
+  "phone": "",
+  "url": "https://lwfsm.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5501 Germantown Ave.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-national-marian-anderson-museum",
+  "name": "National Marian Anderson Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The family home of contralto Marian Anderson, with her records, gowns and violin. Visit Philadelphia lists it at 762 Martin St.; tours require advance registration.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Register in advance for a tour.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/marian-anderson-historical-residence-museum/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "762 Martin St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-paul-robeson-house-museum",
+  "name": "Paul Robeson House & Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The National Historic Landmark home of singer, actor and activist Paul Robeson, with exhibits on his civil rights legacy. Visit Philadelphia lists it at 4951 Walnut St.; tours are by appointment.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Book a tour through the museum's website.",
+  "phone": "",
+  "url": "https://www.paulrobesonhouse.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4951 Walnut St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-underground-railroad-museum-at-belmont-mansion",
+  "name": "Underground Railroad Museum at Belmont Mansion",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum in Belmont Mansion in Fairmount Park on Underground Railroad history. Visit Philadelphia lists it at 2000 Belmont Mansion Dr.; tickets are required.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Check its website for days open and tickets.",
+  "phone": "",
+  "url": "https://www.belmontmansion.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2000 Belmont Mansion Dr.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-african-episcopal-church-of-st-thomas",
+  "name": "African Episcopal Church of St. Thomas",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1792 by Absalom Jones as the nation's first Black Episcopal church. Visit Philadelphia lists it at 6361 Lancaster Ave. and says tours are available by advance request.",
+  "who": "Worshippers, families and visitors",
+  "start": "Contact the church through its website to request a tour.",
+  "phone": "",
+  "url": "https://www.aecst.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6361 Lancaster Ave.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-church-of-the-advocate-george-w-south-memorial",
+  "name": "Church of the Advocate (George W. South Memorial)",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Historic Landmark church in North Philadelphia with 14 murals on Black history. Visit Philadelphia lists it at 1801 W. Diamond St.; visits are by appointment.",
+  "who": "Worshippers, families and visitors",
+  "start": "Contact the church to arrange a visit.",
+  "phone": "",
+  "url": "https://www.facebook.com/churchoftheadvocate/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1801 W. Diamond St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-tindley-temple-united-methodist-church",
+  "name": "Tindley Temple United Methodist Church",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A South Broad Street church described as a birthplace of gospel music, where Charles Albert Tindley ministered. Visit Philadelphia lists it at 750 S. Broad St.",
+  "who": "Worshippers, families and visitors",
+  "start": "Contact the church for service times and exhibits.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/media-center/press-releases/a-guide-to-greater-philadelphias-black-history-month-events-and-african-american-cultural-and-historic-sites/",
+  "source": "https://www.visitphilly.com/media-center/press-releases/a-guide-to-greater-philadelphias-black-history-month-events-and-african-american-cultural-and-historic-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "750 S. Broad St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-all-wars-memorial-to-colored-soldiers-and-sailors",
+  "name": "All Wars Memorial to Colored Soldiers and Sailors",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "veterans",
+  "also": [],
+  "what": "A granite memorial honoring Pennsylvania's African American servicemen from the Revolution through World War I. Visit Philadelphia lists it at 1958 Benjamin Franklin Pkwy. near Logan Circle.",
+  "who": "Veterans, families and visitors",
+  "start": "Visit it on the Parkway; it is outdoors.",
+  "phone": "",
+  "url": "https://www.associationforpublicart.org/artwork/all-wars-memorial-to-colored-soldiers-and-sailors/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1958 Benjamin Franklin Pkwy.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-engine-company-11-historical-marker-and-mapping-courage-mura",
+  "name": "Engine Company #11 Historical Marker and Mapping Courage Mural",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the city's original all-Black firehouse; Visit Philadelphia places the marker at 10th and South Sts. and the mural on the current firehouse at 6th and South Sts.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Walk South Street to see the marker and the mural.",
+  "phone": "",
+  "url": "https://amberartanddesign.com/project/mapping-courage-honoring-w-e-b-du-bois-and-engine-11/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-negro-leagues-memorial",
+  "name": "Negro Leagues Memorial",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statue, marker and mural at the site of the former 44th and Parkside Ballpark, home of the Philadelphia Stars. Visit Philadelphia places it at Belmont Ave. and Parkside Ave.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Visit the memorial near Fairmount Park; it is outdoors.",
+  "phone": "",
+  "url": "https://www.associationforpublicart.org/artwork/negro-leagues-memorial/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-octavius-v-catto-memorial",
+  "name": "Octavius V. Catto Memorial",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 12-foot bronze of civil rights leader Octavius V. Catto at City Hall, described as Philadelphia's first memorial to a specific African American. Visit Philadelphia lists it at 2 E. Penn Square.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Visit it on the south side of City Hall; it is outdoors.",
+  "phone": "",
+  "url": "https://www.associationforpublicart.org/artwork/catto-memorial/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2 E. Penn Square",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-whispering-bells-a-tribute-to-crispus-attucks",
+  "name": "Whispering Bells: A Tribute to Crispus Attucks",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A sculpture honoring Crispus Attucks. Visit Philadelphia places it at the northwest corner of 7th and Arch Sts.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "See it outside, near the African American Museum in Philadelphia.",
+  "phone": "",
+  "url": "https://www.associationforpublicart.org/artwork/whispering-bells-a-tribute-to-crispus-attucks/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-tides-of-freedom-african-presence-on-the-delaware-river",
+  "name": "Tides of Freedom: African Presence on the Delaware River",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An exhibit at the Independence Seaport Museum on the African experience in Philadelphia from the city's founding to today. Visit Philadelphia lists the museum at 211 S. Christopher Columbus Blvd.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Check the museum's hours and tickets before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/independence-seaport-museum/",
+  "source": "https://www.visitphilly.com/media-center/press-releases/a-guide-to-greater-philadelphias-black-history-month-events-and-african-american-cultural-and-historic-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "211 S. Christopher Columbus Blvd.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-underground-railroad-sites-in-bucks-county",
+  "name": "Underground Railroad Sites in Bucks County",
+  "place": "Newtown, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Churches, farms and taverns in Bucks County that were Underground Railroad stops, with two self-guided driving tours, per Visit Philadelphia.",
+  "who": "Bucks County families and visitors",
+  "start": "Use the self-guided driving map on the Visit Bucks County page.",
+  "phone": "",
+  "url": "https://www.visitbuckscounty.com/blog/stories/post/tour-the-underground-railroad-in-bucks-county/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-7th-ward-legacy-reclaimed-self-guided-tours",
+  "name": "7th Ward Legacy Reclaimed Self-Guided Tours",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided tour of about two dozen sites in the historic 7th Ward, once one of the nation's largest free Black communities, per Visit Philadelphia.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Download the tour map from the website and walk it at your own pace.",
+  "phone": "",
+  "url": "https://www.7thwardtribute.com",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-black-history-on-south-street-a-self-guided-tour",
+  "name": "Black History on South Street: A Self-Guided Tour",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided walk past South Street sites, murals and landmarks tied to Black history, starting points include Mother Bethel and Engine 11, per Visit Philadelphia.",
+  "who": "Philadelphia families, students and visitors",
+  "start": "Use the tour on the South Street website.",
+  "phone": "",
+  "url": "https://southstreet.com/black-history-on-south-street-a-self-guided-tour/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-the-black-journey-tours",
+  "name": "The Black Journey Tours",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Guided walking tours of early African American history in Old City and the Seventh Ward; Visit Philadelphia says Old City tours start at the Independence Visitor Center, 599 Market St.",
+  "who": "Visitors and school groups",
+  "start": "Reserve a tour in advance.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/features/black-journey-tour/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-hakim-s-bookstore-gift-shop",
+  "name": "Hakim's Bookstore & Gift Shop",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Founded in 1959 and billed as the oldest Black-owned bookstore on the East Coast. Visit Philadelphia lists it at 210 S. 52nd St.",
+  "who": "Readers and families in West Philadelphia",
+  "start": "Visit the store or shop on its website.",
+  "phone": "",
+  "url": "https://hakimsbookstore.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "210 S. 52nd St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-philadelphia-clef-club-of-jazz-performing-arts",
+  "name": "Philadelphia Clef Club of Jazz & Performing Arts",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A jazz institution founded in 1966 by a musicians' union, hosting performances and jazz programs. Visit Philadelphia lists it at 738 S. Broad St.",
+  "who": "Music lovers and young musicians",
+  "start": "Check its website for shows and classes.",
+  "phone": "",
+  "url": "https://clefclubofjazz.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "738 S. Broad St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-the-philadelphia-tribune",
+  "name": "The Philadelphia Tribune",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Described by Visit Philadelphia as the oldest continuously published African American newspaper in the nation, founded in 1884, at 520 S. 16th St.",
+  "who": "Philadelphia readers",
+  "start": "Read it online or subscribe through its website.",
+  "phone": "",
+  "url": "https://www.phillytrib.com/site/about.html",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "520 S. 16th St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-brandywine-workshop-and-archives",
+  "name": "Brandywine Workshop and Archives",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A printmaking workshop and collection showing work by Black artists. Visit Philadelphia lists it at 730 S. Broad St.",
+  "who": "Artists, students and visitors",
+  "start": "Check its website for exhibits and programs.",
+  "phone": "",
+  "url": "https://brandywineworkshopandarchives.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "730 S. Broad St.",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-lincoln-cemetery-penbrook",
+  "name": "Lincoln Cemetery (Penbrook)",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An African American burial ground founded in 1817 by Wesley Union A.M.E. Zion Church, where many Civil War veterans are buried. Visit Hershey & Harrisburg places its historical marker at 30th Street and Booser Avenue in Penbrook.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Visit the marker at 30th St. and Booser Ave.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-william-howard-day-cemetery",
+  "name": "William Howard Day Cemetery",
+  "place": "Steelton, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Established after abolitionist William Howard Day's death in 1900 as a burial place open to all, including people of color denied burial elsewhere, per Visit Hershey & Harrisburg.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Contact the cemetery or Visit Hershey & Harrisburg for directions.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-wesley-union-a-m-e-zion-church",
+  "name": "Wesley Union A.M.E. Zion Church",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Harrisburg's oldest African American congregation, active in the Underground Railroad. Visit Hershey & Harrisburg places the current church at Fifth and Camp Streets, with a historical marker in Capitol Park.",
+  "who": "Worshippers and Harrisburg visitors",
+  "start": "Visit the church in Uptown Harrisburg or its marker in Capitol Park.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-rev-dr-martin-luther-king-jr-memorial-garden",
+  "name": "Rev. Dr. Martin Luther King Jr. Memorial Garden",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial garden with an 11-foot black granite obelisk and a copy of the 'I Have a Dream' speech, along the Capital Area Greenbelt between 19th and 28th Streets, per Visit Hershey & Harrisburg.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Walk or bike the Greenbelt to reach it.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-soldier-s-grove-u-s-colored-troops-grand-review-marker",
+  "name": "Soldier's Grove (U.S. Colored Troops Grand Review marker)",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "veterans",
+  "also": [],
+  "what": "Where the 1865 Grand Review parade honoring U.S. Colored Troops regiments formed; Visit Hershey & Harrisburg places the marker behind the Capitol Complex at Walnut and 7th Streets.",
+  "who": "Veterans, families and visitors",
+  "start": "Visit the marker behind the Capitol Complex.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-c-delores-tucker-historical-marker",
+  "name": "C. Delores Tucker Historical Marker",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Honors civil rights leader C. Delores Tucker, the nation's first African American secretary of state. Visit Hershey & Harrisburg places it on North Street between 3rd and Commonwealth.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Visit the marker near the Capitol.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-harrisburg-giants-historical-marker",
+  "name": "Harrisburg Giants Historical Marker",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the Negro league baseball team that joined the Eastern Colored League in 1924. Visit Hershey & Harrisburg places it on City Island between the Walnut Street Bridge and the ballpark.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Visit the marker on City Island.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-thomas-morris-chester-historical-marker",
+  "name": "Thomas Morris Chester Historical Marker",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Honors T. Morris Chester, the nation's first Black war correspondent. Visit Hershey & Harrisburg places it on Market Street near 3rd Street, and part of Walnut Street is named T. Morris Chester Way.",
+  "who": "Harrisburg-area families, students and visitors",
+  "start": "Visit the marker downtown.",
+  "phone": "",
+  "url": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "source": "https://www.visithersheyharrisburg.org/articles/post/story-ideas-african-american-history-in-pas-hershey-harrisburg-region/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-lincoln-cemetery-gettysburg",
+  "name": "Lincoln Cemetery (Gettysburg)",
+  "place": "Gettysburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A stop on the Gettysburg Black History Trail, cared for by the Lincoln Cemetery Project Association, per Destination Gettysburg.",
+  "who": "Adams County families and visitors",
+  "start": "Pick up a Black History Trail journal from Destination Gettysburg and follow the trail.",
+  "phone": "",
+  "url": "https://destinationgettysburg.com/gettysburg-black-history-trail/",
+  "source": "https://destinationgettysburg.com/gettysburg-black-history-trail/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-lemoyne-house",
+  "name": "LeMoyne House",
+  "place": "Washington, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of abolitionist Dr. F. Julius LeMoyne, an Underground Railroad stop that the Washington County Historical Society runs as a museum on East Maiden Street. The society says the National Park Service recognizes it as the only such site west of the Allegheny Mountains in Pennsylvania.",
+  "who": "Southwestern Pennsylvania families, schools and visitors",
+  "start": "Schedule a tour through the historical society's website.",
+  "phone": "724-225-6740",
+  "url": "https://wchspa.org/?p=454",
+  "source": "https://wchspa.org/?p=454",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-mifflin-farm",
+  "name": "Mifflin Farm",
+  "place": "Wrightsville, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Quaker farm where Jonathan and Susanna Mifflin sheltered freedom seekers between 1810 and 1840, now on the National Underground Railroad Network to Freedom and stewarded by the Susquehanna National Heritage Area.",
+  "who": "York County families and visitors",
+  "start": "Check the heritage area's website for Saturday tour hours.",
+  "phone": "",
+  "url": "https://susqnha.org/historic-mifflin-farm-joins-national-underground-railroad-network-to-freedom/",
+  "source": "https://susqnha.org/historic-mifflin-farm-joins-national-underground-railroad-network-to-freedom/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-little-bethel-a-m-e-church-stroudsburg-little-bethel-histori",
+  "name": "Little Bethel A.M.E. Church (Stroudsburg Little Bethel Historical Association)",
+  "place": "Stroudsburg, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An A.M.E. church on North 3rd Street built in 1868 by U.S. Colored Troops veterans, restored by a local association and reopened as a museum and lending library, per the Pocono Mountains Visitors Bureau.",
+  "who": "Monroe County families and visitors",
+  "start": "Visit on Tuesday afternoons or ask for a special visit.",
+  "phone": "",
+  "url": "https://www.poconomountains.com/ptn-detail/pocono-history-at-little-bethel-ame-church/67c5b6407984cf82658f3c69/",
+  "source": "https://www.poconomountains.com/ptn-detail/pocono-history-at-little-bethel-ame-church/67c5b6407984cf82658f3c69/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-new-granada-theater",
+  "name": "New Granada Theater",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Hill District building designed in 1927 by Louis A.S. Bellinger, first a Knights of Pythias temple and later a theater and community center; the Pittsburgh History & Landmarks Foundation lists it at 2009-11 Centre Avenue.",
+  "who": "Hill District residents and visitors",
+  "start": "See it from Centre Avenue; read the foundation's page for its history.",
+  "phone": "",
+  "url": "https://phlf.org/?p=8574",
+  "source": "https://phlf.org/?p=8574",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2009-11 Centre Ave.",
+   "city": "Pittsburgh",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r6-august-wilson-house",
+  "name": "August Wilson House",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit in the Hill District that preserves playwright August Wilson's childhood home and runs tours, artist fellowships and community events, per VisitPittsburgh.",
+  "who": "Theater lovers, students and visitors",
+  "start": "Book a tour through the House's website or visit during open exhibition hours.",
+  "phone": "",
+  "url": "https://augustwilsonhouse.org",
+  "source": "https://www.visitpittsburgh.com/august-wilson/august-wilson-house/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-pittsburgh-playwrights-theatre-company",
+  "name": "Pittsburgh Playwrights Theatre Company",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Hill District theater company rooted in the African American community that stages August Wilson's work and plays by local playwrights; its site lists the Madison Arts Center, 3401 Milwaukee St.",
+  "who": "Pittsburgh theatergoers and young artists",
+  "start": "Check its website for the season and education programs.",
+  "phone": "",
+  "url": "https://www.pghplaywrights.org/",
+  "source": "https://www.pghplaywrights.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3401 Milwaukee St., Unit 2",
+   "city": "Pittsburgh",
+   "state": "PA",
+   "zip": "15219"
+  }
+ },
+ {
+  "id": "pa-r6-charles-teenie-harris-archive-carnegie-museum-of-art",
+  "name": "Charles \"Teenie\" Harris Archive (Carnegie Museum of Art)",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "More than 75,000 negatives and film by photographer Teenie Harris documenting Black life in Pittsburgh, open to all for personal, scholarly or artistic use. The museum is at 4400 Forbes Avenue.",
+  "who": "Families, researchers and artists",
+  "start": "Search the archive online or ask the museum about research visits.",
+  "phone": "412-622-3131",
+  "url": "https://carnegieart.org/resource/charles-teenie-harris-archive/",
+  "source": "https://carnegieart.org/resource/charles-teenie-harris-archive/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4400 Forbes Ave.",
+   "city": "Pittsburgh",
+   "state": "PA",
+   "zip": "15213"
+  }
+ },
+ {
+  "id": "pa-r6-african-americans-in-erie-county-a-trail-of-shared-heritage",
+  "name": "African Americans in Erie County: A Trail of Shared Heritage",
+  "place": "Erie, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A driving and walking tour of people, places and events in Erie County's African American history. The Hagen History Center, 356 W. 6th St., carries the brochure.",
+  "who": "Erie County families, schools and visitors",
+  "start": "Use the Shared Heritage website or pick up the brochure at the Hagen History Center.",
+  "phone": "814-454-1813",
+  "url": "https://www.sharedheritage.org/",
+  "source": "https://www.hagenhistory.org/education/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-crispus-attucks-york",
+  "name": "Crispus Attucks York",
+  "place": "York, Pennsylvania",
+  "need": "aid",
+  "also": [],
+  "what": "A nonprofit founded in 1931 to serve African Americans in York; it now runs early learning, a charter school, job training, housing and senior programs, and is building the York County History & Culture Center. Its site lists 605 South Duke St.",
+  "who": "York-area families and residents",
+  "start": "Call or visit its website to find the right program.",
+  "phone": "717-848-3610",
+  "url": "https://crispusattucks.org/who-we-are/our-history/",
+  "source": "https://crispusattucks.org/who-we-are/our-history/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "605 S. Duke St.",
+   "city": "York",
+   "state": "PA",
+   "zip": "17401"
+  }
+ },
+ {
+  "id": "pa-r6-nile-swim-club-historical-marker",
+  "name": "Nile Swim Club Historical Marker",
+  "place": "Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Delaware County for Nile Swim Club, one of the earliest African American-owned and operated swim clubs in the U.S., approved by the PHMC in 2020.",
+  "who": "Delaware County families and visitors",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-ford-station-underground-railroad-historical-marker",
+  "name": "Ford Station Underground Railroad Historical Marker",
+  "place": "Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Erie County for an Underground Railroad station run from 1811 to 1836 by Emma Howell and James Ford, approved by the PHMC in 2022.",
+  "who": "Erie County families and visitors",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-rosedale-banishment-historical-marker",
+  "name": "Rosedale Banishment Historical Marker",
+  "place": "Johnstown, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Cambria County recalling the 1923 order by Johnstown's mayor that banished about 2,000 African Americans and Mexicans, approved by the PHMC in 2022.",
+  "who": "Cambria County families and visitors",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-charles-chuck-cooper-historical-marker",
+  "name": "Charles \"Chuck\" Cooper Historical Marker",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Allegheny County for Chuck Cooper, the first African American drafted by the NBA, approved by the PHMC in 2020.",
+  "who": "Pittsburgh sports fans and families",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-local-8-industrial-workers-of-the-world-historical-marker",
+  "name": "Local 8, Industrial Workers of the World Historical Marker",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker for the Black-led, multiracial dockworkers' union that fought for equality on Philadelphia's docks from 1913 to 1923, approved by the PHMC in 2022.",
+  "who": "Philadelphia workers, families and visitors",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/37-new-state-historical-markers-approved.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-berwyn-school-fight-historical-marker",
+  "name": "Berwyn School Fight Historical Marker",
+  "place": "Berwyn, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Chester County for Black families' fight against school segregation in Berwyn, approved by the PHMC in 2020.",
+  "who": "Chester County families and students",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-black-student-walkouts-historical-marker",
+  "name": "Black Student Walkouts Historical Marker",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker for the citywide student walkout in Philadelphia demanding a culturally responsive education, approved by the PHMC in 2020.",
+  "who": "Philadelphia students and families",
+  "start": "Check the PHMC marker program for the marker's exact location.",
+  "phone": "",
+  "url": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "source": "https://www.pa.gov/agencies/phmc/newsroom/24-new-state-historical-markers-approved",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-west-chester-naacp",
+  "name": "West Chester NAACP",
+  "place": "West Chester, Pennsylvania",
+  "need": "organize",
+  "also": [],
+  "what": "The West Chester branch of the NAACP, part of the NAACP Pennsylvania State Conference, with youth and college programs. Its site gives a PO Box mailing address in West Chester.",
+  "who": "Chester County residents",
+  "start": "Check its website for meetings and membership.",
+  "phone": "",
+  "url": "https://wcpanaacp.org/state-and-national",
+  "source": "https://wcpanaacp.org/state-and-national",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-kappa-alpha-sorority-alpha-alpha-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Alpha Alpha Omega Chapter",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in Pittsburgh in 1927 that mentors six undergraduate chapters in southwestern Pennsylvania, per its own site.",
+  "who": "College-educated women in the Pittsburgh area",
+  "start": "Check the chapter's website for programs and membership.",
+  "phone": "",
+  "url": "https://akapghaao.com/Chapter-History",
+  "source": "https://akapghaao.com/Chapter-History",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-kappa-alpha-psi-fraternity-harrisburg-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Harrisburg Alumni Chapter",
+  "place": "Harrisburg, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter chartered in Harrisburg in 1960 that oversees collegiate chapters at central Pennsylvania schools, per the fraternity's Northeastern Province.",
+  "who": "Black college-educated men in central Pennsylvania",
+  "start": "Contact the Northeastern Province for chapter meeting details.",
+  "phone": "",
+  "url": "https://kapsinep.org/download/68/alumni-chapters/1745/harrisburg-alumni-history.pdf",
+  "source": "https://kapsinep.org/download/68/alumni-chapters/1745/harrisburg-alumni-history.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-kappa-alpha-psi-fraternity-abington-ambler-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Abington-Ambler Alumni Chapter",
+  "place": "Jenkintown, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter chartered in 2005 serving eastern Montgomery County, with youth mentoring, workshops and scholarships, per its own site.",
+  "who": "Black college-educated men in eastern Montgomery County",
+  "start": "Check the chapter's website for events and its youth programs.",
+  "phone": "",
+  "url": "https://aaanupes.com/",
+  "source": "https://aaanupes.com/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-national-pan-hellenic-council-of-southeastern-pennsylvania",
+  "name": "National Pan-Hellenic Council of Southeastern Pennsylvania",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "An alumni council of the nine historically Black Greek-letter organizations serving Bucks, Chester, Delaware, Montgomery and Philadelphia counties, with service projects and events.",
+  "who": "Members of the Divine Nine in the Philadelphia region",
+  "start": "Follow its website and Instagram for events.",
+  "phone": "",
+  "url": "https://nphcsepa.org/",
+  "source": "https://nphcsepa.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-kappa-alpha-sorority-omega-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Omega Omega Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1926 that runs a Day of Sharing grant program, an HBCU college tour and youth, health and voter programs in the Philadelphia area, per its own site.",
+  "who": "College-educated women and Philadelphia students",
+  "start": "Check the chapter's website for programs and the HBCU tour.",
+  "phone": "",
+  "url": "https://akaomegaomegachapter.com/",
+  "source": "https://akaomegaomegachapter.com/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-kappa-alpha-sorority-phi-beta-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Phi Beta Omega Chapter",
+  "place": "Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1998 serving Montgomery and Bucks counties with education, health and family programs, per its own site.",
+  "who": "College-educated women in Montgomery and Bucks counties",
+  "start": "Use the contact page on the chapter's website.",
+  "phone": "",
+  "url": "https://akapbo.org/",
+  "source": "https://akapbo.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-kappa-alpha-sorority-alpha-delta-mu-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Alpha Delta Mu Omega Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "College-educated women in the Philadelphia area",
+  "start": "Visit the chapter's web page for contact details.",
+  "phone": "",
+  "url": "https://alphadeltamuomega.my.canva.site/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-delta-sigma-theta-sorority-philadelphia-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Philadelphia Alumnae Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter serving the City of Philadelphia since about 1927 with economic, education, health and political awareness programs and scholarships, per its own site.",
+  "who": "College-educated women and Philadelphia students",
+  "start": "Check the chapter's website for scholarships and events.",
+  "phone": "",
+  "url": "https://phillyalumnae-dst.org/",
+  "source": "https://phillyalumnae-dst.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-delta-sigma-theta-sorority-quaker-city-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Quaker City Alumnae Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter chartered in Philadelphia in 1976 with scholarship, health, education and social action programs, per its own site.",
+  "who": "College-educated women and Philadelphia students",
+  "start": "Check the chapter's website for scholarships and events.",
+  "phone": "",
+  "url": "https://dstquakercity.org/",
+  "source": "https://dstquakercity.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-zeta-phi-beta-sorority-epsilon-omega-zeta-chapter",
+  "name": "Zeta Phi Beta Sorority, Epsilon Omega Zeta Chapter",
+  "place": "West Chester, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter founded in 1958 serving West Chester, Coatesville, Downingtown and Exton, with scholarships and programs, per its own site.",
+  "who": "College-educated women in Chester County",
+  "start": "Check the chapter's website for scholarships and programs.",
+  "phone": "",
+  "url": "https://www.zphibeoz.org/",
+  "source": "https://www.zphibeoz.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-the-links-incorporated-montgomery-county-pa-chapter",
+  "name": "The Links, Incorporated, Montgomery County (PA) Chapter",
+  "place": "Flourtown, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "The Montgomery County chapter of The Links, a service organization of Black women founded in Philadelphia in 1946. Its site gives a PO Box in Flourtown.",
+  "who": "Women in Montgomery County",
+  "start": "Check the chapter's website for programs.",
+  "phone": "",
+  "url": "https://www.montgomerycountylinksincorporated.net/",
+  "source": "https://www.montgomerycountylinksincorporated.net/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-jack-and-jill-of-america-philadelphia-chapter",
+  "name": "Jack and Jill of America, Philadelphia Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "The founding chapter of Jack and Jill of America, a membership group of mothers that runs leadership, cultural and service programs for children; listed as a City of Philadelphia partner.",
+  "who": "Black families with children ages 2 to 19",
+  "start": "Use the contact form on the chapter's page.",
+  "phone": "",
+  "url": "https://www.jackandjillinc.org/chapter/philadelphia/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-philadelphia-hbcu-alumni-alliance",
+  "name": "Philadelphia HBCU Alumni Alliance",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "school",
+  "also": [],
+  "what": "A nonprofit that brings HBCU alumni chapters in the Philadelphia region together and supports students who want to attend HBCUs, with scholarships and events such as an HBCU 5K.",
+  "who": "HBCU alumni and college-bound students",
+  "start": "Check its website for scholarships, student resources and membership.",
+  "phone": "",
+  "url": "https://phillyhbcualumni.org/",
+  "source": "https://phillyhbcualumni.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-nccu-philadelphia-alumni-association",
+  "name": "NCCU Philadelphia Alumni Association",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Philadelphia chapter of North Carolina Central University alumni, which supports NCCU students and athletes and meets virtually each month.",
+  "who": "NCCU alumni and students in the Philadelphia area",
+  "start": "Join a monthly virtual meeting; details are on its website.",
+  "phone": "",
+  "url": "https://www.nccuphiladelphia.org/",
+  "source": "https://www.nccuphiladelphia.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-howard-university-alumni-club-of-greater-philadelphia",
+  "name": "Howard University Alumni Club of Greater Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Howard University alumni chapter named as a member of the Philadelphia HBCU Alumni Alliance.",
+  "who": "Howard alumni in the Philadelphia area",
+  "start": "Reach it through the Philadelphia HBCU Alumni Alliance.",
+  "phone": "",
+  "url": "https://phillyhbcualumni.org/",
+  "source": "https://phillyhbcualumni.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-national-hampton-alumni-association-philadelphia-chapter",
+  "name": "National Hampton Alumni Association, Philadelphia Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Hampton University alumni chapter named as a member of the Philadelphia HBCU Alumni Alliance.",
+  "who": "Hampton alumni in the Philadelphia area",
+  "start": "Reach it through the Philadelphia HBCU Alumni Alliance.",
+  "phone": "",
+  "url": "https://phillyhbcualumni.org/",
+  "source": "https://phillyhbcualumni.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-phi-alpha-fraternity-omicron-delta-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Omicron Delta Lambda Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Phi Alpha listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "Black college-educated men in Philadelphia",
+  "start": "Contact the city office for chapter contacts.",
+  "phone": "",
+  "url": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-phi-alpha-fraternity-zeta-omicron-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Zeta Omicron Lambda Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Phi Alpha listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "Black college-educated men in the Philadelphia area",
+  "start": "Contact the city office for chapter contacts.",
+  "phone": "",
+  "url": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-alpha-kappa-alpha-sorority-omega-zeta-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Omega Zeta Omega Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "College-educated women in the Philadelphia area",
+  "start": "Follow the chapter's Facebook page for events.",
+  "phone": "",
+  "url": "https://www.facebook.com/akaozo/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-tuskegee-alumni-philadelphia-chapter",
+  "name": "Tuskegee Alumni, Philadelphia Chapter",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Tuskegee University alumni chapter listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "Tuskegee alumni in Philadelphia",
+  "start": "Contact the city office or the Philadelphia HBCU Alumni Alliance.",
+  "phone": "",
+  "url": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r6-philadelphia-moles",
+  "name": "Philadelphia Moles",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "join",
+  "also": [],
+  "what": "A women's leadership organization listed as a partner of the City of Philadelphia's Pan-Hellenic, HBCU and fraternal engagement office.",
+  "who": "Women in the Philadelphia area",
+  "start": "Contact the city office for chapter contacts.",
+  "phone": "",
+  "url": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
+  "checked": "2026-12-13"
  }
 ]

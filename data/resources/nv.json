@@ -434,5 +434,430 @@
   "url": "https://www.lvul.org",
   "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-historic-westside-school",
+  "name": "Historic Westside School",
+  "place": "Las Vegas, Nevada",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Las Vegas Grammar School No. 1, opened in 1923 and the oldest school building in Las Vegas, restored as a Westside design center and community space. The City of Las Vegas lists it at 330 W. Washington Ave. with technology training and small business support programs.",
+  "who": "Westside residents, families and visitors",
+  "start": "Check the city page for events and the training and small business programs held there.",
+  "phone": "",
+  "url": "https://www.lasvegasnevada.gov/Residents/Parks-Facilities/Historic-Westside-School",
+  "source": "https://www.lasvegasnevada.gov/Residents/Parks-Facilities/Historic-Westside-School",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "330 W. Washington Ave.",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-harrison-s-guest-house",
+  "name": "Harrison's Guest House",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1942 boarding house that lodged Black entertainers and travelers when segregation shut them out of Las Vegas hotels; listed on the National Register in 2016. The National Park Service gives its address as 1001 F St.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "View it from the street; it is a historic property, so check before planning a visit inside.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/harrison-s-guest-house.htm",
+  "source": "https://www.nps.gov/places/harrison-s-guest-house.htm",
+  "checked": "2026-10-28",
+  "given_address": {
+   "street": "1001 F St.",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-berkley-square-neighborhood-historic-district",
+  "name": "Berkley Square Neighborhood Historic District",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Nevada's first subdivision built by and for Black residents, designed by architect Paul R. Williams and built in 1954-55. The city's brochure places it between D and G Streets and Byrnes and Leonard Avenues; listed on the National Register in 2009.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "Read the city brochure, then drive or walk the neighborhood respectfully; the homes are private.",
+  "phone": "",
+  "url": "https://files.lasvegasnevada.gov/planning/Berkley-Sq-Brochure.pdf",
+  "source": "https://files.lasvegasnevada.gov/planning/Berkley-Sq-Brochure.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-moulin-rouge-hotel-and-casino-site",
+  "name": "Moulin Rouge Hotel and Casino site",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the 1955 hotel-casino the city calls the first racially integrated hotel-casino in the U.S., and of the 1960 meeting that desegregated Las Vegas public accommodations. The city places it at 900 W. Bonanza Road; only the frame of the marquee remains beside a vacant lot.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "Read the city's history page before visiting the site on Bonanza Road.",
+  "phone": "",
+  "url": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-lasting-impact-of-the-moulin-rouge-hotel-casino",
+  "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-lasting-impact-of-the-moulin-rouge-hotel-casino",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "900 W. Bonanza Road",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-moulin-rouge-sign-at-the-neon-museum",
+  "name": "Moulin Rouge sign at the Neon Museum",
+  "place": "Las Vegas, Nevada",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The original neon sign from the Moulin Rouge, the city's first integrated hotel-casino, was moved to the Neon Museum and relit in 2020. The City of Las Vegas says it is on display in the Neon Boneyard.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "See the sign on a Neon Museum Boneyard visit; check the museum for tickets and hours.",
+  "phone": "",
+  "url": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-lasting-impact-of-the-moulin-rouge-hotel-casino",
+  "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-lasting-impact-of-the-moulin-rouge-hotel-casino",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-former-st-james-the-apostle-catholic-church-now-saint-luke-s",
+  "name": "Former St. James the Apostle Catholic Church (now Saint Luke's)",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built around 1940 for St. James the Apostle, a well-known predominantly Black Catholic parish; St. Luke's Episcopal Church now uses the building. The National Trust lists it at 820 H St., and a city Pioneer Trail marker stands at H Street and Morgan Avenue.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "View the building and marker from the street; check with the current congregation before going inside.",
+  "phone": "",
+  "url": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "source": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "820 H St.",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-new-bethel-baptist-church",
+  "name": "New Bethel Baptist Church",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Westside church featured in the National Trust's photo essay on Black history in West Las Vegas, at 400 West Adams Ave.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "Contact the church for service times before visiting.",
+  "phone": "",
+  "url": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "source": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 West Adams Ave.",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-pilgrim-church-of-christ",
+  "name": "Pilgrim Church of Christ",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in the 1930s or 1940s and described by the National Trust as one of the Westside's earliest Black congregations. Listed at 1515 D Street.",
+  "who": "Las Vegas families, students and visitors",
+  "start": "View it from the street or contact the congregation before visiting.",
+  "phone": "",
+  "url": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "source": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1515 D Street",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-bethel-ame-church-historic-building",
+  "name": "Bethel AME Church (historic building)",
+  "place": "Reno, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A religious, social and political center for Reno's Black community from the 1910s and the official meeting place of the Reno NAACP. The National Park Service lists it at 220 Bell St. and notes it is not open to the public.",
+  "who": "Reno families, students and visitors",
+  "start": "View it from the street; the building is privately owned.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/nevada-bethel-ame-church.htm",
+  "source": "https://www.nps.gov/places/nevada-bethel-ame-church.htm",
+  "checked": "2026-10-16",
+  "given_address": {
+   "street": "220 Bell St.",
+   "city": "Reno",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-black-springs-grand-view-terrace",
+  "name": "Black Springs (Grand View Terrace)",
+  "place": "Reno, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A neighborhood about six miles north of downtown Reno settled by Black families in the late 1940s and 1950s, who built their own civic association, fire station and churches. Reno Historical's tour, curated with Our Story, Inc., covers 18 stops including Mt. Hope Baptist Church and the volunteer fire house.",
+  "who": "Northern Nevada families, students and visitors",
+  "start": "Use the online tour to plan a respectful drive through the neighborhood.",
+  "phone": "",
+  "url": "https://renohistorical.org/tours/show/15",
+  "source": "https://renohistorical.org/tours/show/15",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-northern-nevada-african-american-firefighter-museum",
+  "name": "Northern Nevada African American Firefighter Museum",
+  "place": "Reno, Nevada",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum run by Our Story, Inc. in the historic Black Springs Volunteer Fire Department building at 301 Kennedy Drive, with exhibits on local Black firefighters and the community that built the station. Open Saturdays 11 a.m. to 3 p.m., or by appointment.",
+  "who": "Northern Nevada families, schools and visitors",
+  "start": "Visit on a Saturday or call to arrange a group visit.",
+  "phone": "775-395-9188",
+  "url": "https://www.ourstoryinc.com/northern-neveda-african-american-firefighter-museum",
+  "source": "https://www.ourstoryinc.com/northern-neveda-african-american-firefighter-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 Kennedy Drive",
+   "city": "Reno",
+   "state": "NV"
+  }
+ },
+ {
+  "id": "nv-r6-goldfield-heritage-park-project",
+  "name": "Goldfield Heritage Park Project",
+  "place": "Goldfield, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A planned heritage park on seven acres at Fourth Street and Miner's Avenue, the site of the 1906 fight won by Joe Gans, the first African American world boxing champion, in an area that had a sizable Black community. Our Story, Inc. says Nevada Land Trust bought the land and more funding is needed.",
+  "who": "Nevada families, history buffs and visitors",
+  "start": "Check the project page for progress and ways to support it.",
+  "phone": "",
+  "url": "https://www.ourstoryinc.com/goldfield-heritage-park",
+  "source": "https://www.ourstoryinc.com/goldfield-heritage-park",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-mottsville-cemetery-ben-palmer-family-graves",
+  "name": "Mottsville Cemetery (Ben Palmer family graves)",
+  "place": "Genoa, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Burial place of Ben Palmer, a Black rancher who claimed 320 acres in Carson Valley in 1853, and his family. Nevada Magazine, published by the state tourism office, places the cemetery south of Genoa.",
+  "who": "Nevada families, history buffs and visitors",
+  "start": "Read the Nevada Magazine article, then visit the cemetery respectfully.",
+  "phone": "",
+  "url": "https://travelnevada.com/nevada-magazine/black-history-in-nevada/",
+  "source": "https://travelnevada.com/nevada-magazine/black-history-in-nevada/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-african-americans-and-the-boston-saloon-state-historical-mar",
+  "name": "African Americans and the Boston Saloon (State Historical Marker 266)",
+  "place": "Virginia City, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Nevada State Historical Marker No. 266 in Storey County recalls the Boston Saloon, a Black-owned business on the Comstock. The State Historic Preservation Office lists the marker in its official marker register.",
+  "who": "Nevada families, history buffs and visitors",
+  "start": "Look for marker 266 when visiting Virginia City.",
+  "phone": "",
+  "url": "https://shpo.nv.gov/uploads/documents/Markers_Sorted_by_Number_current.pdf",
+  "source": "https://shpo.nv.gov/uploads/documents/Markers_Sorted_by_Number_current.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-power-88-kcep-fm",
+  "name": "Power 88 KCEP-FM",
+  "place": "Las Vegas, Nevada",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A member-supported, non-commercial community radio station on 88.1 FM, an affiliate of NPR and the African American Public Radio Consortium, run as a community service of the Economic Opportunity Board. Its site lists offices at 350 W Washington Ave, Suite 125.",
+  "who": "Las Vegas Valley listeners",
+  "start": "Tune to 88.1 FM or stream online; call the station about programs and community announcements.",
+  "phone": "702-648-0104",
+  "url": "https://power88lv.com/",
+  "source": "https://power88lv.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "350 W Washington Ave, Suite 125",
+   "city": "Las Vegas",
+   "state": "NV",
+   "zip": "89106"
+  }
+ },
+ {
+  "id": "nv-r6-theta-theta-omega-chapter-alpha-kappa-alpha-sorority",
+  "name": "Theta Theta Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Las Vegas, Nevada",
+  "need": "join",
+  "also": [],
+  "what": "The Las Vegas graduate chapter of Alpha Kappa Alpha, running youth leadership, college prep, financial literacy, health and holiday service programs in Southern Nevada.",
+  "who": "Black college-educated women and Southern Nevada youth",
+  "start": "Check the chapter website for programs and community events.",
+  "phone": "",
+  "url": "https://akatto.com/",
+  "source": "https://akatto.com/local-programs/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-unlv-national-pan-hellenic-council-chapters",
+  "name": "UNLV National Pan-Hellenic Council chapters",
+  "place": "Las Vegas, Nevada",
+  "need": "school",
+  "also": [],
+  "what": "UNLV lists nine historically Black Greek-letter chapters on campus: Alpha Phi Alpha (Sigma Psi), Alpha Kappa Alpha (Kappa Xi), Kappa Alpha Psi (Theta Sigma), Omega Psi Phi (Kappa Xi), Delta Sigma Theta (Eta Chi), Phi Beta Sigma (Pi Zeta), Zeta Phi Beta (Rho Pi), Sigma Gamma Rho (Nu Eta) and Iota Phi Theta (Theta Beta).",
+  "who": "UNLV students",
+  "start": "Use the UNLV page to reach each chapter and the campus NPHC.",
+  "phone": "",
+  "url": "https://www.unlv.edu/sia/fraternity-sorority/nphc",
+  "source": "https://www.unlv.edu/sia/fraternity-sorority/nphc",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-black-student-services-unr-multicultural-center",
+  "name": "Black Student Services, UNR Multicultural Center",
+  "place": "Reno, Nevada",
+  "need": "school",
+  "also": [],
+  "what": "University of Nevada, Reno support for Black students: advising and referrals, help with admissions and financial aid, the Black Scholars Living Learning Community, and events. Based in the Joe Crowley Student Union, 1664 N. Virginia Street.",
+  "who": "Black students and prospective students at UNR",
+  "start": "Visit or call the Multicultural Center to connect with programs.",
+  "phone": "775-784-4936",
+  "url": "https://www.unr.edu/the-center/initiatives/bcc",
+  "source": "https://www.unr.edu/the-center/initiatives/bcc",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1664 N. Virginia Street",
+   "city": "Reno",
+   "state": "NV",
+   "zip": "89557"
+  }
+ },
+ {
+  "id": "nv-r6-alpha-phi-alpha-and-kappa-alpha-psi-chapters-at-unr",
+  "name": "Alpha Phi Alpha and Kappa Alpha Psi chapters at UNR",
+  "place": "Reno, Nevada",
+  "need": "join",
+  "also": [],
+  "what": "UNR recognizes chapters of two historically Black fraternities: Kappa Alpha Psi, chartered on campus in 1996, and Alpha Phi Alpha, chartered in 2018.",
+  "who": "UNR students",
+  "start": "Contact the UNR Fraternity and Sorority Life office to reach the chapters.",
+  "phone": "775-682-6848",
+  "url": "https://www.unr.edu/fraternity-and-sorority-life/fraternities/kappa-alpha-psi",
+  "source": "https://www.unr.edu/fraternity-and-sorority-life/fraternities/kappa-alpha-psi",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-delta-sigma-theta-chapter-at-unr",
+  "name": "Delta Sigma Theta chapter at UNR",
+  "place": "Reno, Nevada",
+  "need": "join",
+  "also": [],
+  "what": "UNR lists a Delta Sigma Theta chapter chartered on campus on April 30, 2004, focused on public service, primarily in the Black community.",
+  "who": "UNR students",
+  "start": "Contact UNR Fraternity and Sorority Life to reach the chapter.",
+  "phone": "",
+  "url": "https://www.unr.edu/fraternity-and-sorority-life/sororities/delta-sigma-theta",
+  "source": "https://www.unr.edu/fraternity-and-sorority-life/sororities/delta-sigma-theta",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-epsilon-psi-chapter-phi-beta-sigma-fraternity",
+  "name": "Epsilon Psi Chapter, Phi Beta Sigma Fraternity",
+  "place": "Las Vegas, Nevada",
+  "need": "join",
+  "also": [],
+  "what": "A Las Vegas chapter of Phi Beta Sigma named in the fraternity's Western Region news in May 2023.",
+  "who": "Black men in the Las Vegas area",
+  "start": "Use the Western Region site's chapter locator to reach the chapter.",
+  "phone": "",
+  "url": "https://pbswest.org/news/2023/2ndquarter/sigmasummerseries.html",
+  "source": "https://pbswest.org/news/2023/2ndquarter/sigmasummerseries.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-national-action-network-las-vegas-chapter",
+  "name": "National Action Network, Las Vegas Chapter",
+  "place": "North Las Vegas, Nevada",
+  "need": "organize",
+  "also": [],
+  "what": "The Las Vegas chapter of the civil rights group National Action Network holds monthly meetings; its November 2025 notice placed the meeting at Nevada Partners, 690 W. Lake Mead Blvd., North Las Vegas.",
+  "who": "Las Vegas residents working on civil rights",
+  "start": "Check the national site for the next chapter meeting.",
+  "phone": "",
+  "url": "https://nationalactionnetwork.net/newnews/save-the-date-nan-las-vegas-monthly-meeting/",
+  "source": "https://nationalactionnetwork.net/newnews/save-the-date-nan-las-vegas-monthly-meeting/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-nevada-black-deaf-advocates",
+  "name": "Nevada Black Deaf Advocates",
+  "place": "Las Vegas, Nevada",
+  "need": "organize",
+  "also": [],
+  "what": "Chapter 39 of National Black Deaf Advocates, established in 2022, with dual national and local membership.",
+  "who": "Black Deaf and hard of hearing Nevadans",
+  "start": "Join through the national NBDA site or follow the chapter on Facebook.",
+  "phone": "",
+  "url": "https://www.nbda.org/?p=2167",
+  "source": "https://www.nbda.org/?p=2167",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r6-unlv-oral-history-research-center",
+  "name": "UNLV Oral History Research Center",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The UNLV center that records interviews on Black life in Las Vegas, including the Westside, Carver Park and desegregation. UNLV places it on campus at 4505 S. Maryland Pkwy.",
+  "who": "Families, students and researchers",
+  "start": "Search the center's interviews and UNLV Special Collections for family and community history.",
+  "phone": "",
+  "url": "https://www.unlv.edu/news/article/black-history-month-nevada-retrospective",
+  "source": "https://www.unlv.edu/news/article/black-history-month-nevada-retrospective",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4505 S. Maryland Pkwy.",
+   "city": "Las Vegas",
+   "state": "NV"
+  }
  }
 ]

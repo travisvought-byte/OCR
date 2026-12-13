@@ -2523,5 +2523,1076 @@
    "state": "NY",
    "zip": "11434"
   }
+ },
+ {
+  "id": "ny-r6-michigan-street-baptist-church",
+  "name": "Michigan Street Baptist Church",
+  "place": "Buffalo, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1836 by Black Buffalonians that served as an Underground Railroad stop near the Canadian border; the Michigan Street African American Heritage Corridor lists it as a founding anchor at 511 Michigan Ave. Docent tours run by appointment.",
+  "who": "Western New York families, students and visitors",
+  "start": "Book a docent tour through the church's visit page; tours are by appointment.",
+  "phone": "",
+  "url": "https://www.michiganstreetbaptistchurch.org/",
+  "source": "https://www.michiganstreetbuffalo.org/visit",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "511 Michigan Ave",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14203"
+  }
+ },
+ {
+  "id": "ny-r6-nash-house-museum",
+  "name": "Nash House Museum",
+  "place": "Buffalo, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The preserved home of Rev. J. Edward Nash, longtime pastor of Michigan Street Baptist Church, kept largely as it was in the 1940s; the heritage corridor commission lists it at 36 Nash Street.",
+  "who": "Western New York families, students and visitors",
+  "start": "Visit on a Saturday afternoon or call ahead to book a group tour.",
+  "phone": "",
+  "url": "https://www.nashhousemuseum.com/",
+  "source": "https://www.michiganstreetbuffalo.org/visit",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "36 Nash Street",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14203"
+  }
+ },
+ {
+  "id": "ny-r6-wufo-black-radio-history-collective",
+  "name": "WUFO Black Radio History Collective",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and archive of Black radio in Western New York, built around WUFO, Buffalo's first station programming for the Black community; the heritage corridor commission lists it at 143 Broadway Ave.",
+  "who": "Music lovers, students and visitors in Western New York",
+  "start": "Book a tour through its website and check its events page.",
+  "phone": "",
+  "url": "https://www.wufoblackradiohistorycollective.org/",
+  "source": "https://www.michiganstreetbuffalo.org/visit",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "143 Broadway Ave",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14203"
+  }
+ },
+ {
+  "id": "ny-r6-stephen-and-harriet-myers-residence",
+  "name": "Stephen and Harriet Myers Residence",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1847 house that served as a Capital Region headquarters for Underground Railroad work in the 1850s; the Underground Railroad Education Center owns it at 194 Livingston Ave. and is restoring it as a learning site.",
+  "who": "Capital Region families, schools and visitors",
+  "start": "Call ahead to schedule a guided tour of the house.",
+  "phone": "(518) 621-7793",
+  "url": "https://undergroundrailroadhistory.org/residence/",
+  "source": "https://undergroundrailroadhistory.org/tours/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "194 Livingston Avenue",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12210"
+  }
+ },
+ {
+  "id": "ny-r6-north-star-underground-railroad-museum",
+  "name": "North Star Underground Railroad Museum",
+  "place": "Ausable Chasm, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum on freedom seekers who passed through northeastern New York toward Canada, with local artifacts and seasonal tours of Champlain Line sites; New York State's tourism office lists it as a Path Through History site at 1131 Mace Chasm Rd.",
+  "who": "North Country families, schools and visitors",
+  "start": "Call before visiting to confirm seasonal hours and tour dates.",
+  "phone": "(518) 834-5180",
+  "url": "https://www.iloveny.com/listing/north-star-underground-railroad-museum/28085/",
+  "source": "https://www.iloveny.com/listing/north-star-underground-railroad-museum/28085/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1131 Mace Chasm Rd",
+   "city": "Ausable Chasm",
+   "state": "NY",
+   "zip": "12911"
+  }
+ },
+ {
+  "id": "ny-r6-clarissa-street-legacy",
+  "name": "Clarissa Street Legacy",
+  "place": "Rochester, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A group, formerly the Clarissa Street Reunion Committee, that has held an annual reunion since 1996 honoring Rochester's Clarissa Street neighborhood and its jazz history; Visit Rochester lists its reunion among the city's African American heritage events.",
+  "who": "Rochester families and former Clarissa Street residents",
+  "start": "Call or check the website for the reunion date and current exhibits.",
+  "phone": "(585) 444-8361",
+  "url": "https://www.clarissastreetlegacy.com/home",
+  "source": "https://www.clarissastreetlegacy.com/home",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-garth-fagan-dance",
+  "name": "Garth Fagan Dance",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Rochester dance company and school whose work draws on African, Caribbean and Black dance traditions; it offers classes, a student ensemble and a home season. Its website gives its studio at 50 Chestnut Street, 3rd Floor.",
+  "who": "Dancers, students and audiences in the Rochester area",
+  "start": "Check the website for class terms and performance dates.",
+  "phone": "",
+  "url": "https://www.garthfagan-dance.org/",
+  "source": "https://www.garthfagan-dance.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "50 Chestnut Street, 3rd Floor",
+   "city": "Rochester",
+   "state": "NY",
+   "zip": "14604"
+  }
+ },
+ {
+  "id": "ny-r6-rochester-black-culture-festival",
+  "name": "Rochester Black Culture Festival",
+  "place": "Rochester, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A free summer festival of music, food, art and education celebrating Black culture; Visit Rochester lists it among the city's African American heritage events, with Black-owned vendors.",
+  "who": "Rochester-area families and visitors",
+  "start": "Check the festival website for this year's dates and location.",
+  "phone": "",
+  "url": "https://www.theblackculturefest.com/",
+  "source": "https://visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-harriet-tubman-home",
+  "name": "Harriet Tubman Home",
+  "place": "Auburn, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An independent nonprofit set up by the AME Zion Church to run Harriet Tubman's homestead, offering guided tours from its visitor center at 180 South Street; tours pause in winter.",
+  "who": "Families, schools and visitors in Central New York",
+  "start": "Call to book a tour at least a day ahead; tours resume in early March after the winter break.",
+  "phone": "(315) 252-2081",
+  "url": "https://www.harriettubmanhome.com/",
+  "source": "https://www.harriettubmanhome.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "180 South Street",
+   "city": "Auburn",
+   "state": "NY",
+   "zip": "13021"
+  }
+ },
+ {
+  "id": "ny-r6-jerry-rescue-monument",
+  "name": "Jerry Rescue Monument",
+  "place": "Syracuse, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A bronze sculpture on Clinton Square marking the 1851 rescue of freedom seeker William \"Jerry\" Henry by Syracuse residents defying the Fugitive Slave Act; Visit Syracuse lists it at W. Genesee and Clinton St. as a Freedom Trail stop.",
+  "who": "Central New York families, schools and visitors",
+  "start": "Visit Clinton Square downtown; it is outdoors and open to all.",
+  "phone": "",
+  "url": "https://www.visitsyracuse.com/directory/jerry-rescue-monument/",
+  "source": "https://www.visitsyracuse.com/directory/jerry-rescue-monument/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-delta-sigma-theta-sorority-buffalo-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Buffalo Alumnae Chapter",
+  "place": "Buffalo, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Buffalo graduate chapter of Delta Sigma Theta, formed in 1979; its programs include a college prep and HBCU tour program, scholarships, Delta GEMS and Delta Academy for girls, arts events and voter registration.",
+  "who": "College-educated Black women and families in Western New York",
+  "start": "Check the chapter's events page for public programs; membership follows the sorority's national process.",
+  "phone": "",
+  "url": "https://www.dstbuffalo.org/",
+  "source": "https://dstbuffalo.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-alpha-kappa-alpha-sorority-delta-nu-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Delta Nu Omega Chapter",
+  "place": "Rochester, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Rochester graduate chapter of Alpha Kappa Alpha, running community programs under the sorority's national initiatives, including SOAR Second Chances for incarcerated women, women experiencing homelessness and children who lost a loved one to homicide.",
+  "who": "College-educated Black women and families in the Rochester area",
+  "start": "See the chapter website for community programs and events.",
+  "phone": "",
+  "url": "https://akadno.org/",
+  "source": "https://akadno.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-alpha-kappa-alpha-sorority-gamma-phi-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Gamma Phi Omega Chapter",
+  "place": "Buffalo, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Buffalo graduate chapter of Alpha Kappa Alpha, part of the sorority's Great Lakes Region; its website gives its chapter house, the House of 20 Pearls, at 802 Kenmore Avenue.",
+  "who": "College-educated Black women and families in Western New York",
+  "start": "Use the chapter website's contact page for programs and events.",
+  "phone": "",
+  "url": "https://www.akagpo1944.org/",
+  "source": "https://akagpo1944.org/partner-links",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "802 Kenmore Avenue",
+   "city": "Buffalo",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-the-links-incorporated-long-island-chapter",
+  "name": "The Links, Incorporated, Long Island Chapter",
+  "place": "Long Island, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Long Island chapter of The Links serves Nassau and Suffolk counties with STEM and mentoring for high school girls, arts contests with school districts, a United Nations learning program, family support and heart-health fairs.",
+  "who": "Black women and families on Long Island",
+  "start": "See the chapter's programs page and use its contact page for events.",
+  "phone": "",
+  "url": "https://lilinksinc.org/",
+  "source": "https://lilinksinc.org/programs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-the-links-incorporated-westchester-county-chapter",
+  "name": "The Links, Incorporated, Westchester County Chapter",
+  "place": "Westchester County, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Westchester County chapter of The Links runs youth programs on global careers and mentoring for young men, a seniors program in Mount Vernon, food bank packing, a children's book fair and a free school dental van.",
+  "who": "Black women, youth and families in Westchester County",
+  "start": "See the chapter website's program page and contact page.",
+  "phone": "",
+  "url": "https://westchestercountylinksinc.com/home1.aspx",
+  "source": "https://westchestercountylinksinc.com/program.aspx",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-the-links-incorporated-greater-new-york-chapter",
+  "name": "The Links, Incorporated, Greater New York Chapter",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "The founding New York chapter of The Links, chartered in 1949, serving women and girls of color in New York City through youth, arts, health, scholarship and Black maternal health programs.",
+  "who": "Black women, girls and families in New York City",
+  "start": "Check the chapter website for programs and scholarship information.",
+  "phone": "",
+  "url": "https://www.greaternewyorklinksinc.org/",
+  "source": "https://www.greaternewyorklinksinc.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-kappa-alpha-psi-fraternity-syracuse-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Syracuse Alumni Chapter",
+  "place": "Syracuse, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Syracuse graduate chapter of Kappa Alpha Psi, chartered in 1973; it runs the Guide Right Kappa League mentoring program for young men, a scholarship foundation and ball, Pump4ABeat and a charity golf outing.",
+  "who": "Black men, students and families in Central New York",
+  "start": "Check the chapter website for Kappa League and scholarship details.",
+  "phone": "",
+  "url": "https://www.syrkappas.org/",
+  "source": "https://www.syrkappas.org/our-chapter",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-upstate-new-york-black-chamber-of-commerce",
+  "name": "UpState New York Black Chamber of Commerce",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A chamber affiliated with the U.S. Black Chambers that advocates for Black and minority-owned businesses across upstate New York, from the Capital Region to Buffalo, Rochester, Syracuse and the Hudson Valley; Albany's tourism office lists it at 600 Broadway, 3rd Floor East.",
+  "who": "Black business owners and entrepreneurs in upstate New York",
+  "start": "See the website for membership, Black-owned business certification and events.",
+  "phone": "(518) 801-8881",
+  "url": "https://www.usnybcc.org/",
+  "source": "https://www.albany.org/listing/upstate-new-york-black-chamber-of-commerce-(usnybcc)/3267/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "600 Broadway, 3rd Floor East",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12207"
+  }
+ },
+ {
+  "id": "ny-r6-the-avenue-blackbox-theatre",
+  "name": "The Avenue Blackbox Theatre",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Black-founded, Black-led community theatre and healing space at 780 Joseph Avenue that stages plays and art events and runs youth programs, wellness and yoga classes, and monthly community events.",
+  "who": "Rochester audiences, artists and young people",
+  "start": "Check the website's box office for shows and community events.",
+  "phone": "(585) 491-6730",
+  "url": "https://www.avenuetheatre.org/",
+  "source": "https://www.avenuetheatre.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "780 Joseph Avenue",
+   "city": "Rochester",
+   "state": "NY",
+   "zip": "14621"
+  }
+ },
+ {
+  "id": "ny-r6-frederick-douglass-memorial-central-park",
+  "name": "Frederick Douglass Memorial (Central Park)",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statue and plaza honoring Frederick Douglass at the northwest corner of Central Park, opened in 2011; NYC Tourism lists it at W. 110th St. and Central Park West in Harlem.",
+  "who": "New York City families, students and visitors",
+  "start": "Visit the plaza at Frederick Douglass Circle; it is outdoors and open to all.",
+  "phone": "",
+  "url": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "source": "https://nyctourism.com/articles/nyc-sites-black-history-and-culture",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-jackie-robinson-museum",
+  "name": "Jackie Robinson Museum",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and education center run by the Jackie Robinson Foundation at 75 Varick St. in Manhattan, covering Robinson's life and civil rights work with more than 4,000 artifacts; entry is by timed ticket.",
+  "who": "Families, students and sports fans",
+  "start": "Buy a timed ticket before you go.",
+  "phone": "(866) 454-3772",
+  "url": "https://www.iloveny.com/listing/jackie-robinson-museum/135126/",
+  "source": "https://www.iloveny.com/listing/jackie-robinson-museum/135126/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "75 Varick St",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10013"
+  }
+ },
+ {
+  "id": "ny-r6-memorial-ame-zion-church",
+  "name": "Memorial AME Zion Church",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A congregation founded by Rev. Thomas James, who escaped slavery; its original building sheltered freedom seekers and is tied to Frederick Douglass's newspaper The North Star. Visit Rochester lists the church at 549 Clarissa St.",
+  "who": "Rochester families, students and visitors",
+  "start": "Contact the church before visiting to ask about its Douglass exhibits.",
+  "phone": "",
+  "url": "https://www.memorialamezion.org/",
+  "source": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "549 Clarissa St",
+   "city": "Rochester",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-the-talman-building-frederick-douglass-north-star-site",
+  "name": "The Talman Building (Frederick Douglass North Star site)",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The downtown building where Frederick Douglass published The North Star; a plaque honors him and the office was an Underground Railroad stop. Visit Rochester lists it at 25 E. Main St.",
+  "who": "Rochester families, students and visitors",
+  "start": "Stop by the plaque on East Main Street during a downtown walk.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "source": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "25 E. Main St",
+   "city": "Rochester",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-frederick-douglass-monument-highland-park",
+  "name": "Frederick Douglass Monument (Highland Park)",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An eight-foot statue of Frederick Douglass in Highland Park, described by Visit Rochester as the first statue in the country honoring an African American.",
+  "who": "Rochester families, students and visitors",
+  "start": "Visit Highland Park; the monument is outdoors and open to all.",
+  "phone": "",
+  "url": "https://www.highlandparkconservancy.org/points-of-interest",
+  "source": "https://visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-frederick-douglass-gravesite-mount-hope-cemetery",
+  "name": "Frederick Douglass Gravesite, Mount Hope Cemetery",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Mount Hope Cemetery, a city-run Victorian cemetery, holds the graves of Frederick Douglass and his family; Visit Rochester lists it among the city's African American heritage sites.",
+  "who": "Rochester families, students and visitors",
+  "start": "Check the city's Mount Hope Cemetery page for hours and maps.",
+  "phone": "",
+  "url": "https://www.cityofrochester.gov/mounthope/",
+  "source": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-akwaaba-tours",
+  "name": "AKWAABA Tours",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Living-history Underground Railroad tours of downtown Rochester and the Genesee River, with presenters portraying Frederick Douglass, Austin Steward and Harriet Jacobs; some tours visit the Douglass family plot and monument. New York State's tourism office lists it.",
+  "who": "Rochester families, schools and visitors",
+  "start": "Call to book a tour date.",
+  "phone": "(585) 482-5192",
+  "url": "https://akwaabatours.org/",
+  "source": "https://www.iloveny.com/listing/akwaaba-tours/134668/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-kelsey-s-landing",
+  "name": "Kelsey's Landing",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A landing built in 1844 in the Genesee River Gorge, just north of the Lower Falls, that served as Rochester's main departure point for freedom seekers heading to Canada; Visit Rochester lists it on its civil rights itinerary.",
+  "who": "Rochester families, hikers and visitors",
+  "start": "Reach it by the gorge trails north of the Lower Falls.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "source": "https://www.visitrochester.com/plan-your-trip/trip-ideas-and-itineraries/civil-rights/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-african-american-veterans-monument",
+  "name": "African American Veterans Monument",
+  "place": "Buffalo, New York",
+  "need": "veterans",
+  "also": [],
+  "what": "A monument at the Buffalo and Erie County Naval & Military Park, 1 Marine Drive, honoring African Americans who served in all branches of the U.S. military; its design maps the 12 conflicts in which they fought.",
+  "who": "Veterans, military families and visitors in Western New York",
+  "start": "Check the monument's visit page before you go.",
+  "phone": "(716) 800-1137",
+  "url": "https://aavmwny.org",
+  "source": "https://aavmwny.org",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1 Marine Drive",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14202"
+  }
+ },
+ {
+  "id": "ny-r6-freedom-wall",
+  "name": "Freedom Wall",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 2017 mural of 28 local and national civil rights leaders, painted by four Buffalo artists on the wall around the NFTA's Cold Spring bus depot; the Buffalo AKG Art Museum places it at Michigan Avenue and East Ferry Street.",
+  "who": "Buffalo families, students and visitors",
+  "start": "View it from the sidewalk at Michigan Avenue and East Ferry Street.",
+  "phone": "",
+  "url": "https://buffaloakg.org/community/ak-public-art/freedom-wall",
+  "source": "https://buffaloakg.org/community/ak-public-art/freedom-wall",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-freedom-park",
+  "name": "Freedom Park",
+  "place": "Buffalo, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Niagara River park at the foot of West Ferry Street, formerly Broderick Park, recognized by the National Park Service's Network to Freedom as an Underground Railroad crossing point to Canada; it has a Freedom Walk and a Harriet Tubman mural.",
+  "who": "Buffalo families, anglers and visitors",
+  "start": "Visit the riverfront park; it is outdoors and open to the public.",
+  "phone": "",
+  "url": "https://bnwaterkeeper.org/freedom-park/",
+  "source": "https://bnwaterkeeper.org/freedom-park/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-one-hundred-black-men-of-long-island",
+  "name": "One Hundred Black Men of Long Island",
+  "place": "Long Island, New York",
+  "need": "lead",
+  "also": [],
+  "what": "An independent Long Island men's service and mentoring organization that states it is not affiliated with 100 Black Men of America; its website lists its programs and contact email.",
+  "who": "Black men and young people on Long Island",
+  "start": "Use the website to learn about programs and membership.",
+  "phone": "",
+  "url": "https://100blackmenli.org/",
+  "source": "https://100blackmenli.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-arbor-hill-stories",
+  "name": "Arbor Hill Stories",
+  "place": "Albany, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An oral-history project run by the Underground Railroad Education Center that shares residents' interviews about Albany's Arbor Hill neighborhood, linking its Underground Railroad history to redlining, activism and community life today.",
+  "who": "Albany residents, students and researchers",
+  "start": "Browse the stories online or share your own through the site.",
+  "phone": "",
+  "url": "https://www.arborhillstories.org/",
+  "source": "https://www.arborhillstories.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-national-abolition-hall-of-fame-and-museum",
+  "name": "National Abolition Hall of Fame and Museum",
+  "place": "Peterboro, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum in Peterboro honoring abolitionists, including Frederick Douglass, and the 1835 founding of the New York State Anti-Slavery Society; New York State's tourism office lists it as a Path Through History site at 5255 Pleasant Valley Rd.",
+  "who": "Central New York families, schools and visitors",
+  "start": "Call ahead to confirm seasonal hours.",
+  "phone": "(315) 280-8828",
+  "url": "https://www.iloveny.com/listing/national-abolition-hall-of-fame-and-museum/9989/",
+  "source": "https://www.iloveny.com/listing/national-abolition-hall-of-fame-and-museum/9989/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "5255 Pleasant Valley Rd",
+   "city": "Peterboro",
+   "state": "NY",
+   "zip": "13134"
+  }
+ },
+ {
+  "id": "ny-r6-black-theatre-troupe-of-upstate-ny",
+  "name": "Black Theatre Troupe of Upstate NY",
+  "place": "Albany, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit theatre company that produces plays by and for people of color in upstate New York, with seasons, workshops and events; its website gives an address at 251 North Pearl Street.",
+  "who": "Theatre audiences and artists of color in the Capital Region",
+  "start": "Check the website for the current season and workshops.",
+  "phone": "(518) 833-2621",
+  "url": "https://www.blacktheatretroupeupstateny.org/",
+  "source": "https://www.blacktheatretroupeupstateny.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "251 North Pearl Street",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12207"
+  }
+ },
+ {
+  "id": "ny-r6-buffalo-african-american-museum",
+  "name": "Buffalo African American Museum",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A community museum that celebrates African American contributions in Buffalo and runs free Black History Month bus tours of local sites each February.",
+  "who": "Buffalo families, schools and visitors",
+  "start": "Check the website each winter for Black History Month tour dates.",
+  "phone": "",
+  "url": "https://www.bfloafricanamericanmuseum.org/",
+  "source": "https://www.bfloafricanamericanmuseum.org/together-as-one-2025",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-buffalo-black-achievers-museum",
+  "name": "Buffalo Black Achievers Museum",
+  "place": "Buffalo, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum honoring Black achievers in Buffalo; the Buffalo African American Museum lists it as a stop on its Black History Month tours at 1490 Jefferson Ave.",
+  "who": "Buffalo families, schools and visitors",
+  "start": "Contact the museum before visiting to confirm hours.",
+  "phone": "",
+  "url": "https://www.bfloafricanamericanmuseum.org/together-as-one-2025",
+  "source": "https://www.bfloafricanamericanmuseum.org/together-as-one-2025",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1490 Jefferson Ave",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14208"
+  }
+ },
+ {
+  "id": "ny-r6-black-gotham-experience",
+  "name": "Black Gotham Experience",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A storytelling project on the African Diaspora in New York since 1625, offering guided walks, talks, a gallery and teaching resources; New York State's tourism office recommends its walking tours.",
+  "who": "New Yorkers, students and visitors",
+  "start": "Book a walk or check upcoming talks on the website.",
+  "phone": "",
+  "url": "https://blackgotham.com/",
+  "source": "https://blackgotham.com/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-a-j-williams-myers-african-roots-center",
+  "name": "A.J. Williams-Myers African Roots Center",
+  "place": "Kingston, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A library and cultural center at 43 Gill St. that passes on African and local Black history through books, oral history, spoken word, art and special programs; New York State's tourism office lists it.",
+  "who": "Kingston and Hudson Valley families and students",
+  "start": "Call or email ahead to ask about hours and programs.",
+  "phone": "(914) 388-3092",
+  "url": "https://www.iloveny.com/listing/a-j-williams-myers-african-roots-center/124178/",
+  "source": "https://www.iloveny.com/listing/a-j-williams-myers-african-roots-center/124178/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "43 Gill St",
+   "city": "Kingston",
+   "state": "NY",
+   "zip": "12401"
+  }
+ },
+ {
+  "id": "ny-r6-harlem-heritage-tours",
+  "name": "Harlem Heritage Tours",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Guided tours of Harlem's jazz, hip-hop, gospel and art history led by guides born and raised in the community; New York State's tourism office lists it at 104 Malcolm X Blvd.",
+  "who": "New Yorkers and visitors to Harlem",
+  "start": "Call or book online to reserve a tour.",
+  "phone": "(212) 280-7888",
+  "url": "https://www.iloveny.com/listing/harlem-heritage-tours/25087/",
+  "source": "https://www.iloveny.com/listing/harlem-heritage-tours/25087/",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "104 Malcolm X Blvd",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10026"
+  }
+ },
+ {
+  "id": "ny-r6-hush-hip-hop-tours",
+  "name": "Hush Hip Hop Tours",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Hip hop history tours through Harlem, the Bronx, Brooklyn and Queens, guided by figures from the hip hop scene; New York State's tourism office lists it among places run by Black leaders.",
+  "who": "Music fans, students and visitors",
+  "start": "Call to book a walking or bus tour.",
+  "phone": "(212) 714-3527",
+  "url": "https://www.iloveny.com/listing/hush-hip-hop-tours/276/",
+  "source": "https://www.iloveny.com/listing/hush-hip-hop-tours/276/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "ny-r6-sojourner-truth-state-park",
+  "name": "Sojourner Truth State Park",
+  "place": "Kingston, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state park on the Hudson River honoring abolitionist and suffragist Sojourner Truth, with trails, a swimming beach at Lake Sophia and brickyard ruins; New York State Parks lists it at 100 Sojourner Truth Way.",
+  "who": "Hudson Valley families, hikers and visitors",
+  "start": "Check the park page for open areas and fees before you go.",
+  "phone": "(845) 338-0598",
+  "url": "https://parks.ny.gov/parks/SojournerTruth/",
+  "source": "https://parks.ny.gov/parks/SojournerTruth/",
+  "checked": "2026-11-30",
+  "given_address": {
+   "street": "100 Sojourner Truth Way",
+   "city": "Kingston",
+   "state": "NY",
+   "zip": "12401"
+  }
+ },
+ {
+  "id": "ny-r6-black-history-kingston",
+  "name": "Black History Kingston",
+  "place": "Kingston, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A year-round online hub for African American heritage in Kingston and the Hudson Valley, listing Black History Month events such as a Sojourner Truth Life Walk, with pages on the Pine Street African Burial Ground and local history.",
+  "who": "Kingston and Hudson Valley families",
+  "start": "Check the site's events page for this year's schedule.",
+  "phone": "",
+  "url": "https://app.blackhistorykingston.org/Home",
+  "source": "https://app.blackhistorykingston.org/Home",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-national-jazz-museum-in-harlem",
+  "name": "National Jazz Museum in Harlem",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum at 58 W. 129th St. that preserves and presents jazz, with a visitors' center, lecture series and free or donation-based concerts; New York State's tourism office lists it as a Path Through History site.",
+  "who": "Music lovers, students and visitors",
+  "start": "Check the museum's calendar for talks and concerts.",
+  "phone": "(212) 348-8300",
+  "url": "https://www.iloveny.com/listing/the-national-jazz-museum-in-harlem/123856/",
+  "source": "https://www.iloveny.com/listing/the-national-jazz-museum-in-harlem/123856/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "58 W. 129th St",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10027"
+  }
+ },
+ {
+  "id": "ny-r6-abyssinian-baptist-church",
+  "name": "Abyssinian Baptist Church",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1808 by African Americans and Ethiopian merchants who left a segregated congregation, described as the first African American Baptist church in New York State; New York State's tourism office lists it at 132 Odell Clark Place in Harlem.",
+  "who": "Harlem worshippers, families and visitors",
+  "start": "Contact the church about visiting before you go.",
+  "phone": "(212) 862-7474",
+  "url": "https://www.iloveny.com/listing/abyssinian-baptist-church/31540/",
+  "source": "https://www.iloveny.com/listing/abyssinian-baptist-church/31540/",
+  "checked": "2026-11-03",
+  "given_address": {
+   "street": "132 Odell Clark Place",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10030"
+  }
+ },
+ {
+  "id": "ny-r6-starr-clark-tin-shop-underground-railroad-museum",
+  "name": "Starr Clark Tin Shop & Underground Railroad Museum",
+  "place": "Mexico, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A restored tin shop where abolitionist Starr Clark sheltered freedom seekers from the 1830s to the Civil War, now a museum on the Underground Railroad in Oswego County; New York State's tourism office lists it at 3250 Main St.",
+  "who": "Central New York families, schools and visitors",
+  "start": "Call ahead to confirm hours.",
+  "phone": "(315) 963-7898",
+  "url": "https://www.iloveny.com/listing/starr-clark-tin-shop-%26-underground-railroad-museum/32081/",
+  "source": "https://www.iloveny.com/listing/starr-clark-tin-shop-%26-underground-railroad-museum/32081/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3250 Main St",
+   "city": "Mexico",
+   "state": "NY",
+   "zip": "13114"
+  }
+ },
+ {
+  "id": "ny-r6-fort-hill-cemetery-harriet-tubman-gravesite",
+  "name": "Fort Hill Cemetery (Harriet Tubman gravesite)",
+  "place": "Auburn, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic rural cemetery at 19 Fort Street where Harriet Tubman is buried; New York State's tourism office lists it and recommends it to complete a visit to Tubman sites in Auburn.",
+  "who": "Families and visitors to Auburn",
+  "start": "Call the cemetery office for hours and directions to the grave.",
+  "phone": "(315) 253-8132",
+  "url": "https://www.iloveny.com/listing/fort-hill-cemetery/125552/",
+  "source": "https://www.iloveny.com/listing/fort-hill-cemetery/125552/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "19 Fort Street",
+   "city": "Auburn",
+   "state": "NY",
+   "zip": "13021"
+  }
+ },
+ {
+  "id": "ny-r6-david-ruggles-boarding-house-site",
+  "name": "David Ruggles Boarding House site",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of a rooming house owned by abolitionist David Ruggles that served as an Underground Railroad station aiding hundreds of freedom seekers; the National Park Service's African American Freedom Trail marks it at 36 Lispenard Street.",
+  "who": "New York City families, students and visitors",
+  "start": "Visit it on a self-guided walk of the Freedom Trail in Lower Manhattan.",
+  "phone": "",
+  "url": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "source": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "checked": "2026-10-13",
+  "given_address": {
+   "street": "36 Lispenard Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-african-free-school-site",
+  "name": "African Free School site",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of the African Free School, founded in 1787 in a single room for forty Black boys and girls; the National Park Service's African American Freedom Trail marks it at 245 William Street.",
+  "who": "New York City families, students and visitors",
+  "start": "Visit it on a self-guided walk of the Freedom Trail in Lower Manhattan.",
+  "phone": "",
+  "url": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "source": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "checked": "2026-10-13",
+  "given_address": {
+   "street": "245 William Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-dr-james-mccune-smith-practice-site",
+  "name": "Dr. James McCune Smith practice site",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site where Dr. James McCune Smith, an African Free School graduate, opened his medical practice and pharmacy in 1837; the National Park Service's African American Freedom Trail marks it at 55 West Broadway.",
+  "who": "New York City families, students and visitors",
+  "start": "Visit it on a self-guided walk of the Freedom Trail in Lower Manhattan.",
+  "phone": "",
+  "url": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "source": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "checked": "2026-10-13",
+  "given_address": {
+   "street": "55 West Broadway",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-mother-ame-zion-church-original-site",
+  "name": "Mother AME Zion Church original site",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The original site of Mother AME Zion Church, founded in 1796 as the first African American church in New York City; the National Park Service's African American Freedom Trail marks it at 156 Church Street.",
+  "who": "New York City families, students and visitors",
+  "start": "Visit it on a self-guided walk of the Freedom Trail in Lower Manhattan.",
+  "phone": "",
+  "url": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "source": "https://www.nps.gov/afbg/planyourvisit/african-american-freedom-trail.htm",
+  "checked": "2026-10-13",
+  "given_address": {
+   "street": "156 Church Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r6-west-indian-american-day-carnival-association-wiadca",
+  "name": "West Indian American Day Carnival Association (WIADCA)",
+  "place": "Brooklyn, New York",
+  "need": "gather",
+  "also": [],
+  "what": "The nonprofit behind Brooklyn's Labor Day West Indian American Day Carnival and J'Ouvert, which also runs Panorama, a Junior Carnival, costume workshops, food distribution and youth programs; its website gives an office at 1561 Bedford Avenue.",
+  "who": "Caribbean and Black families across New York City",
+  "start": "Check the website's events page for Carnival Week dates and youth registration.",
+  "phone": "(718) 467-1797",
+  "url": "https://www.wiadcacarnival.org/index.html",
+  "source": "https://www.wiadcacarnival.org/index.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1561 Bedford Avenue",
+   "city": "Brooklyn",
+   "state": "NY",
+   "zip": "11225"
+  }
+ },
+ {
+  "id": "ny-r6-harlem-hops",
+  "name": "Harlem Hops",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Harlem craft beer bar at 2268 Adam Clayton Powell Jr Blvd that describes itself as Manhattan's first 100% African American-owned craft beer bar, with food and events.",
+  "who": "Adults in Harlem and visitors",
+  "start": "Check the website for hours and events.",
+  "phone": "(646) 998-3444",
+  "url": "https://harlemhops.com/",
+  "source": "https://harlemhops.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2268 Adam Clayton Powell Jr Blvd",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10030"
+  }
+ },
+ {
+  "id": "ny-r6-akwaaba-mansion",
+  "name": "Akwaaba Mansion",
+  "place": "Brooklyn, New York",
+  "need": "business",
+  "also": [],
+  "what": "A bed and breakfast in a restored 1860s villa in Stuyvesant Heights; New York State's tourism office lists it among Black-owned places to stay, and the inn's website gives its address at 347 MacDonough St.",
+  "who": "Travelers visiting Brooklyn",
+  "start": "Book a room through the inn's website.",
+  "phone": "",
+  "url": "https://www.akwaaba.com/akwaaba-mansion",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "347 MacDonough St",
+   "city": "Brooklyn",
+   "state": "NY",
+   "zip": "11233"
+  }
+ },
+ {
+  "id": "ny-r6-zawadi-books",
+  "name": "Zawadi Books",
+  "place": "Buffalo, New York",
+  "need": "business",
+  "also": [],
+  "what": "A long-running Buffalo bookstore focused on books by and about people of African descent, with readings and events; New York State's tourism office lists it as Black-owned, and its website gives its shop at 1382 Jefferson Ave.",
+  "who": "Readers and families in Buffalo",
+  "start": "Call the shop to order books or ask about events.",
+  "phone": "(716) 903-6740",
+  "url": "https://www.zawadibooks.com/",
+  "source": "https://www.iloveny.com/blog/post/explore-black-history-culture-family-friendly-getaway-to-buffalo/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1382 Jefferson Ave",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14208"
+  }
+ },
+ {
+  "id": "ny-r6-the-lit-bar",
+  "name": "The Lit. Bar",
+  "place": "Bronx, New York",
+  "need": "business",
+  "also": [],
+  "what": "An independent bookstore and wine bar in the Bronx that hosts author events, book clubs, children's programs and community gatherings; New York State's tourism office lists it as a Black-owned business.",
+  "who": "Readers and families in the Bronx",
+  "start": "Check the website for events and book clubs.",
+  "phone": "",
+  "url": "https://www.thelitbar.com/",
+  "source": "https://www.thelitbar.com/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-curlfest",
+  "name": "CURLFEST",
+  "place": "New York, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A natural beauty festival created in 2014 by Curly Girl Collective, which says it is 100% owned by Black women; it is held each summer on Randall's Island with performers, speakers and Black-owned vendors.",
+  "who": "Black women and families in the New York City area",
+  "start": "Check the website for this year's date and tickets.",
+  "phone": "",
+  "url": "https://www.curlfest.com/",
+  "source": "https://www.curlfest.com/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r6-black-surfing-association-rockaway",
+  "name": "Black Surfing Association, Rockaway",
+  "place": "Queens, New York",
+  "need": "join",
+  "also": [],
+  "what": "A group offering surf and skateboarding lessons for kids and adults in the Rockaways; New York State's tourism office lists it among Black-owned attractions and experiences.",
+  "who": "Kids and adults in Queens and the Rockaways",
+  "start": "Follow the group's social media page for lesson times.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/black-owned-businesses-in-new-york-state/",
+  "source": "https://www.iloveny.com/blog/post/black-owned-businesses-in-new-york-state/",
+  "checked": "2026-11-10"
+ },
+ {
+  "id": "ny-r6-kappa-alpha-psi-fraternity-new-york-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, New York Alumni Chapter",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "The Harlem-based graduate chapter of Kappa Alpha Psi, chartered in 1937; the fraternity's Eastern Province history lists its Guide Right mentoring, a student tutoring program, an HBCU college tour and a scholarship foundation for college-bound young men.",
+  "who": "Black men, students and families in New York City",
+  "start": "Contact the chapter through the fraternity's Eastern Province for scholarship and Guide Right information.",
+  "phone": "",
+  "url": "https://kapsinep.org/download/68/alumni-chapters/1749/new-york-alumni-history.pdf",
+  "source": "https://kapsinep.org/download/68/alumni-chapters/1749/new-york-alumni-history.pdf",
+  "checked": "2026-12-13"
  }
 ]
