@@ -802,7 +802,7 @@ def group_listing(o, site, st):
            'reg': 'irs', 'ein': o['ein'], 'bmf': o['bmf']}
     for k in ('mission', 'filed', 'return', 'postcard', 'name990'):
         if o.get(k):
-            row.setdefault('irs_returns', {})[k] = o[k]
+            row.setdefault('irs_returns', {})[k] = html.unescape(o[k]) if isinstance(o[k], str) else o[k]
     return row
 
 
@@ -867,7 +867,7 @@ def build(src, states):
             legal = re.sub(r'\b(inc|incorporated|corp|corporation|the)\b', '', r['bmf'].get('NAME', r['name']).lower())
             k = (re.sub(r'[^a-z0-9]', '', legal), r['place'])
             # Projects of one group filed under its name (housing funds, chapters' foundations) share its phone.
-            k2 = (r['phone'], re.sub(r'[^a-z0-9]', '', legal)[:24]) if r['phone'] else None
+            k2 = (r['phone'], re.sub(r'[^a-z0-9]', '', legal)[:24], r['place']) if r['phone'] else None
             if k not in seen and k2 not in seen:
                 seen[k] = seen[k2] = 1
                 kept.append(r)
