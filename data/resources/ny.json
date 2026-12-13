@@ -4534,5 +4534,43 @@
   "url": "https://home4.nyc.gov/site/lpc/about/pr2021/lpc-celebrates-black-history-month-with-interactive-story-map.page",
   "source": "https://home4.nyc.gov/site/lpc/about/pr2021/lpc-celebrates-black-history-month-with-interactive-story-map.page",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r10-niagara-falls-underground-railroad-heritage-center",
+  "name": "Niagara Falls Underground Railroad Heritage Center",
+  "place": "Niagara Falls, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum in the former 1863 U.S. Custom House next to the Niagara Falls Amtrak station, with a permanent exhibit on local Underground Railroad history and the city's African American residents. I LOVE NY lists it at 825 Depot Avenue West.",
+  "who": "Western New York families, schools and visitors",
+  "start": "Check the I LOVE NY listing for hours before you visit.",
+  "phone": "(716) 300-8477",
+  "url": "https://www.iloveny.com/listing/niagara-falls-underground-railroad-heritage-center/126265/",
+  "source": "https://www.iloveny.com/listing/niagara-falls-underground-railroad-heritage-center/126265/",
+  "checked": "2026-11-03",
+  "given_address": {
+   "street": "825 Depot Avenue West",
+   "city": "Niagara Falls",
+   "state": "NY",
+   "zip": "14305"
+  }
+ },
+ {
+  "id": "ny-r10-philipse-manor-hall-state-historic-site",
+  "name": "Philipse Manor Hall State Historic Site",
+  "place": "Yonkers, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site that New York State Parks features on its Black history page, which covers the history of enslaved people in colonial New York.",
+  "who": "Hudson Valley families, schools and visitors",
+  "start": "Check the New York State Parks site for tours and Black history programs.",
+  "phone": "",
+  "url": "https://parks.ny.gov/history/black-history/default.aspx",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-13"
  }
 ]

@@ -409,5 +409,829 @@
   "url": "https://www.mtul.org",
   "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-100-block-north-greenwood-avenue",
+  "name": "100 Block North Greenwood Avenue",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed on the National Register in 2021, this block is the only remaining row of contiguous commercial buildings that African Americans built after the 1921 Tulsa Race Massacre, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1400",
+  "source": "https://okshpo-share.org/NR_Record/1400",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-greenwood-historic-district",
+  "name": "Greenwood Historic District",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state preservation office records this district, listed in 2022, for Black community planning, social history and architecture, and for the community's rebuilding after the 1921 massacre.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1360",
+  "source": "https://okshpo-share.org/NR_Record/1360",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-mount-zion-baptist-church",
+  "name": "Mount Zion Baptist Church",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1948 church the state preservation office ties to Tulsa's Black community and to Greenwood's rebuilding after the 1921 massacre.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1188",
+  "source": "https://okshpo-share.org/NR_Record/1188",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "419 North Elgin East Avenue",
+   "city": "Tulsa",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-vernon-a-m-e-church",
+  "name": "Vernon A.M.E. Church",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed on the National Register in 2018 for its role in Greenwood's growth and its reconstruction after the 1921 massacre, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1403",
+  "source": "https://okshpo-share.org/NR_Record/1403",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "311 North Greenwood Avenue",
+   "city": "Tulsa",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-daniel-webster-high-school-historic-district",
+  "name": "Daniel Webster High School Historic District",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2021 for education and Black heritage; the state record notes it may have been the first public school in northeastern Oklahoma to integrate after Brown v. Board of Education.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1448",
+  "source": "https://okshpo-share.org/NR_Record/1448",
+  "checked": "2026-10-08",
+  "given_address": {
+   "street": "1919 West 40th Street",
+   "city": "Tulsa",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-old-douglass-high-school",
+  "name": "Old Douglass High School",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Oklahoma City's only all-Black high school during segregation, listed on the National Register in 2007, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/107",
+  "source": "https://okshpo-share.org/NR_Record/107",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "600 N High Avenue",
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-jewel-theater",
+  "name": "Jewel Theater",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The state preservation office describes it as the only surviving historically Black theater in Oklahoma City, once a venue for films, live shows and concerts.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/74",
+  "source": "https://okshpo-share.org/NR_Record/74",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "904 Northeast 4th Street",
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-brockway-community-center",
+  "name": "Brockway Community Center",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2021, it is the only remaining Oklahoma City building tied to the Oklahoma City Federation of Colored Women's Clubs, which served young Black women and children there until 2011.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1351",
+  "source": "https://okshpo-share.org/NR_Record/1351",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1440 North Everest Avenue",
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-dr-william-l-and-susie-price-haywood-estate",
+  "name": "Dr. William L. and Susie Price Haywood Estate",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state preservation office records this estate for the Haywoods' contributions to Oklahoma City's Black community during segregation.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1366",
+  "source": "https://okshpo-share.org/NR_Record/1366",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7100 North Sooner Road",
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-abe-lincoln-trading-company",
+  "name": "Abe Lincoln Trading Company",
+  "place": "Clearview, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2023 as a rare surviving early 20th-century commercial building in the planned all-Black town of Clearview, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1364",
+  "source": "https://okshpo-share.org/NR_Record/1364",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-attucks-community-center",
+  "name": "Attucks Community Center",
+  "place": "Ponca City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state preservation office records it as the only surviving part of a neighborhood school from Ponca City's era of segregated schooling.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/14",
+  "source": "https://okshpo-share.org/NR_Record/14",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1001 South 12th Street",
+   "city": "Ponca City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-excelsior-library",
+  "name": "Excelsior Library",
+  "place": "Guthrie, Oklahoma",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 1955 library that served Guthrie's Black community under segregation until 1967, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1321",
+  "source": "https://okshpo-share.org/NR_Record/1321",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "323 South Second Street",
+   "city": "Guthrie",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-langston-jail",
+  "name": "Langston Jail",
+  "place": "Langston, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A one-room native-stone jail built in 1935 under a New Deal relief program; the state record calls it the only known surviving jail of its kind in an all-Black town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1370",
+  "source": "https://okshpo-share.org/NR_Record/1370",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "205 Drexel Street",
+   "city": "Langston",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-moton-school-campus-historic-district",
+  "name": "Moton School Campus Historic District",
+  "place": "Taft, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state preservation office records this campus for the all-Black town of Taft's work to provide public schooling during segregation.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1485",
+  "source": "https://okshpo-share.org/NR_Record/1485",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "208 W. Seminole Street",
+   "city": "Taft",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-st-philip-s-episcopal-church-now-lane-chapel-cme-church",
+  "name": "St. Philip's Episcopal Church (now Lane Chapel CME Church)",
+  "place": "Muskogee, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state record ties this Tudor Revival church to Muskogee's African American community life from 1931 to 1963.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1207",
+  "source": "https://okshpo-share.org/NR_Record/1207",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "502 North 9th Street",
+   "city": "Muskogee",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-douglass-school",
+  "name": "Douglass School",
+  "place": "Lawton, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Lawton's separate primary and secondary school for Black students, recorded by the state preservation office for education and Black heritage.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/37",
+  "source": "https://okshpo-share.org/NR_Record/37",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "102 E. Gore Blvd",
+   "city": "Lawton",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-booker-t-washington-school-now-booker-t-washington-community",
+  "name": "Booker T. Washington School (now Booker T. Washington Community Center)",
+  "place": "Enid, Oklahoma",
+  "need": "gather",
+  "also": [],
+  "what": "Built in 1922 to serve Enid's Black students during segregation and now a community center, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1395",
+  "source": "https://okshpo-share.org/NR_Record/1395",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "801 Pastor Alfred Baldwin Jr. Way",
+   "city": "Enid",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-attucks-school-now-attucks-alternative-academy",
+  "name": "Attucks School (now Attucks Alternative Academy)",
+  "place": "Vinita, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state record says this was the only secondary school open to Vinita's Black students until desegregation in the mid-1950s.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1229",
+  "source": "https://okshpo-share.org/NR_Record/1229",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "346 South Fourth",
+   "city": "Vinita",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-grayson-jail",
+  "name": "Grayson Jail",
+  "place": "Grayson, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A surviving government building from the founding of the all-Black town of Grayson, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1365",
+  "source": "https://okshpo-share.org/NR_Record/1365",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-first-baptist-church-colored",
+  "name": "First Baptist Church (Colored)",
+  "place": "Anadarko, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state record calls it the oldest surviving building in Anadarko tied to Black history.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1255",
+  "source": "https://okshpo-share.org/NR_Record/1255",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-kimbrough-temple-c-m-e-church",
+  "name": "Kimbrough Temple C.M.E. Church",
+  "place": "Ponca City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built by its members in 1943-1946 and listed in 2020 as a religious and social center of Ponca City's segregated Black community, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1443",
+  "source": "https://okshpo-share.org/NR_Record/1443",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1029 South 12th Street",
+   "city": "Ponca City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-langston-university-cottage-row-historic-district",
+  "name": "Langston University Cottage Row Historic District",
+  "place": "Langston, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Five brick teacher cottages, garages and entry gates at the southwest corner of Langston University, listed in 1999 for Black higher education in segregated Oklahoma.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/469",
+  "source": "https://okshpo-share.org/NR_Record/469",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-new-hope-baptist-church",
+  "name": "New Hope Baptist Church",
+  "place": "Chickasha, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2003, the state preservation office calls this church a leading local symbol of Black community life in Chickasha during segregation.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/896",
+  "source": "https://okshpo-share.org/NR_Record/896",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1202 South Shepherd Street",
+   "city": "Chickasha",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-st-thomas-primitive-baptist-church-the-church-upon-the-hill",
+  "name": "St. Thomas Primitive Baptist Church (The Church Upon the Hill)",
+  "place": "Summit, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2004 as the oldest intact public building in the all-Black town of Summit, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1050",
+  "source": "https://okshpo-share.org/NR_Record/1050",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-trinity-united-presbyterian-church",
+  "name": "Trinity United Presbyterian Church",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed in 2019 for the 1960 merger of an all-white and an all-Black Presbyterian congregation into one integrated church, per the state preservation office.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read its National Register record for its history, and check locally before visiting, since the record does not give visiting hours.",
+  "phone": "",
+  "url": "https://okshpo-share.org/NR_Record/1392",
+  "source": "https://okshpo-share.org/NR_Record/1392",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2301 Northeast 23rd Street",
+   "city": "Oklahoma City",
+   "state": "OK"
+  }
+ },
+ {
+  "id": "ok-r10-baccus-house",
+  "name": "Baccus House",
+  "place": "Vernon, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Vernon.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-dozier-mercantile-building",
+  "name": "Dozier Mercantile Building",
+  "place": "Vernon, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Vernon.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-dunbar-elementary-school",
+  "name": "Dunbar Elementary School",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Oklahoma City.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-edwards-heights-historic-district",
+  "name": "Edwards Heights Historic District",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Oklahoma City.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-charles-and-bertha-blevins-house",
+  "name": "Charles and Bertha Blevins House",
+  "place": "Tulsa, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Tulsa.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-dr-w-h-slaughter-house",
+  "name": "Dr. W. H. Slaughter House",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Oklahoma City.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-sidney-and-mary-lyons-residence-and-commercial-historic-dist",
+  "name": "Sidney and Mary Lyons Residence and Commercial Historic District",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Oklahoma City.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-reverend-l-w-thomas-homestead",
+  "name": "Reverend L. W. Thomas Homestead",
+  "place": "Summit, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page lists it among National Register properties tied to Black history in Summit.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-brooksville-historic-all-black-town",
+  "name": "Brooksville (historic All-Black town)",
+  "place": "Brooksville, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Brooksville among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-clearview-historic-all-black-town",
+  "name": "Clearview (historic All-Black town)",
+  "place": "Clearview, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Clearview among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-langston-historic-all-black-town",
+  "name": "Langston (historic All-Black town)",
+  "place": "Langston, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Langston among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-lima-historic-all-black-town",
+  "name": "Lima (historic All-Black town)",
+  "place": "Lima, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Lima among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-red-bird-historic-all-black-town",
+  "name": "Red Bird (historic All-Black town)",
+  "place": "Red Bird, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Red Bird among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-rentiesville-historic-all-black-town",
+  "name": "Rentiesville (historic All-Black town)",
+  "place": "Rentiesville, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Rentiesville among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-summit-historic-all-black-town",
+  "name": "Summit (historic All-Black town)",
+  "place": "Summit, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Summit among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-taft-historic-all-black-town",
+  "name": "Taft (historic All-Black town)",
+  "place": "Taft, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Taft among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-tatums-historic-all-black-town",
+  "name": "Tatums (historic All-Black town)",
+  "place": "Tatums, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Tatums among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-tullahassee-historic-all-black-town",
+  "name": "Tullahassee (historic All-Black town)",
+  "place": "Tullahassee, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Tullahassee among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-vernon-historic-all-black-town",
+  "name": "Vernon (historic All-Black town)",
+  "place": "Vernon, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society lists Vernon among Oklahoma's historic All-Black towns and links its encyclopedia entry on the town.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Read the Oklahoma Historical Society encyclopedia entry linked from its Black history page before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-honey-springs-battlefield",
+  "name": "Honey Springs Battlefield",
+  "place": "Rentiesville, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An Oklahoma Historical Society site east of US Highway 69 between Oktaha and Rentiesville, included on its Black history page among places to visit.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "Check the Oklahoma Historical Society site page for hours before visiting.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-r10-threatt-filling-station",
+  "name": "Threatt Filling Station",
+  "place": "Luther, Oklahoma",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Oklahoma Historical Society's Black history page features this filling station near Luther along Route 66.",
+  "who": "Oklahoma families, schools and visitors",
+  "start": "See the Oklahoma Historical Society page for its history and related resources.",
+  "phone": "",
+  "url": "https://okhistory.org/blackhistory",
+  "source": "https://okhistory.org/blackhistory",
+  "checked": "2026-12-13"
  }
 ]
