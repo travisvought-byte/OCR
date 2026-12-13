@@ -81,7 +81,7 @@ def candidates():
             out[r['id']] = dict(r=r, st='OH', cities={norm_city(city), norm_city(pts[0][1])}, point=(pts[0][2], pts[0][3]))
     for code in B.STATE_CODES:
         for r in B.RES[code]:
-            if 'id' not in r or r.get('from'):
+            if 'id' not in r or r.get('from') or r.get('reg'):  # registry rows bring their own (scripts/registry.py)
                 continue
             pts = B.PLACES.get(f'{code}|{r["place"]}', [])
             if len(pts) == 1:

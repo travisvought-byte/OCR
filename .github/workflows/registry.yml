@@ -1,0 +1,65 @@
+# Black community groups and colleges from federal files (scripts/registry.py): the IRS exempt organizations file,
+# 990-N and 990 returns, the federal college directory and the Census geocoder, for the states where hand-checked
+# listings are thinnest. Writes data/registry/<st>.json, places the cities, rebuilds the pages and checks them.
+# Monthly on the 10th and by hand on main (commits only when the checks pass); on a claude/ branch when the script
+# changes, so the first run can be reviewed before it is merged.
+name: Federal files (IRS and colleges)
+
+on:
+  schedule:
+    - cron: '17 10 10 * *'
+  workflow_dispatch:
+    inputs:
+      states:
+        description: 'State codes, space separated'
+        default: 'FL TX NY'
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/registry.yml', 'scripts/registry.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: registry-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cache the downloads
+        uses: actions/cache@v4
+        with:
+          path: /tmp/registry-src
+          key: registry-src-${{ github.run_id }}
+          restore-keys: registry-src-
+      - name: Read the federal files
+        run: |
+          # The bulk files change monthly: start each month fresh, keep the 990 returns already read.
+          find /tmp/registry-src -maxdepth 2 -name '*.csv' -mtime +20 -delete 2>/dev/null || true
+          find /tmp/registry-src -maxdepth 1 -name 'epostcard.txt' -mtime +20 -delete 2>/dev/null || true
+          python3 scripts/registry.py /tmp/registry-src ${{ github.event.inputs.states || 'FL TX NY' }}
+      - name: Place the cities, rebuild and check the pages
+        run: |
+          pip install -q geonamescache
+          python3 scripts/geocode_places.py
+          python3 scripts/build.py
+          python3 tests/test_site.py
+          python3 tests/test_app_feed.py
+      - name: Commit if anything changed
+        run: |
+          git add -A data/registry data/map/places.json
+          git add -A
+          if git diff --cached -I '"built_on":' -I '"checked":' --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Black community groups and colleges from the IRS file and federal college data'
+          branch="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$branch" && git push -q origin "HEAD:$branch" && exit 0; sleep 5; done
+          exit 1
