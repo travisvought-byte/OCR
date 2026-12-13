@@ -616,7 +616,7 @@
 "_street_left_out": "small group; its IRS address may be a home"
 },
 "irs_returns": {
-"mission": "CHARITABLE &amp; EDUCATIONAL SUPPORT FOR BLACK MALES",
+"mission": "CHARITABLE & EDUCATIONAL SUPPORT FOR BLACK MALES",
 "filed": "202312",
 "return": "990EZ",
 "name990": "THE BLACK ENTERPRISE BRIDGE FOUND- ATION FOR THE ADVANCEMENT OF BLACK MALES"
@@ -667,7 +667,7 @@
 "SORT_NAME": ""
 },
 "irs_returns": {
-"mission": "THE MISSION OF BLACK FARMER FUND IS TO NURTURE BLACK COMMUNITY WEALTH &amp; HEALTH BY INVESTING IN BLACK AGRICULTURAL SYSTEMS IN THE NORTHEAST.",
+"mission": "THE MISSION OF BLACK FARMER FUND IS TO NURTURE BLACK COMMUNITY WEALTH & HEALTH BY INVESTING IN BLACK AGRICULTURAL SYSTEMS IN THE NORTHEAST.",
 "filed": "202512",
 "return": "990",
 "name990": "BLACK FARMER FUND INC"
@@ -1639,10 +1639,10 @@
 "SORT_NAME": ""
 },
 "irs_returns": {
-"mission": "The Antigua &amp; Barbuda Progressive Society's mission is to foster friendships among members, and to promote and cultivate social, intellectual, and cultural forums, while providing assistance to Antiguans and Barbudans in New York and in the twin island nation.",
+"mission": "The Antigua & Barbuda Progressive Society's mission is to foster friendships among members, and to promote and cultivate social, intellectual, and cultural forums, while providing assistance to Antiguans and Barbudans in New York and in the twin island nation.",
 "filed": "202412",
 "return": "990EZ",
-"name990": "ANTIGUA &amp; BARBUDA PROGRESSIVE SOCIETY INC"
+"name990": "ANTIGUA & BARBUDA PROGRESSIVE SOCIETY INC"
 },
 "geocode": {
 "type": "Exact",
@@ -2101,7 +2101,7 @@
 "filed": "202606",
 "return": "990EZ",
 "postcard": "2021",
-"name990": "CARIBBEAN AMERICAN SPORTS &amp; CULTURAL YOUTH MOVEMENT INC"
+"name990": "CARIBBEAN AMERICAN SPORTS & CULTURAL YOUTH MOVEMENT INC"
 },
 "geocode": {
 "type": "Exact",
@@ -2250,10 +2250,10 @@
 "SORT_NAME": ""
 },
 "irs_returns": {
-"mission": "African Dance &amp; Culture Education",
+"mission": "African Dance & Culture Education",
 "filed": "202512",
 "return": "990EZ",
-"name990": "Chiku Awali African Dance Arts &amp; Culture Inc"
+"name990": "Chiku Awali African Dance Arts & Culture Inc"
 }
 },
 {
@@ -4026,10 +4026,10 @@
 "need": "health",
 "what": "From its IRS filing: Supporting and empowering the sickle cell community.",
 "who": "Based in White Plains (IRS record)",
-"start": "Call 914-980-6845.",
+"start": "Visit its website, or call 914-980-6845.",
 "phone": "914-980-6845",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
+"url": "https://www.wsco7.org",
+"site": "https://www.wsco7.org",
 "source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
 "checked": "2026-12-13",
 "reg": "irs",
@@ -4562,10 +4562,10 @@
 "need": "join",
 "what": "From its IRS filing: The mission of the organization is to lead, empower and advocate for women of African descent, their families and communities.",
 "who": "Based in Jamaica (IRS record)",
-"start": "Call 718-527-9165.",
+"start": "Visit its website, or call 718-527-9165.",
 "phone": "718-527-9165",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
+"url": "https://www.ncnwqueenscounty.org",
+"site": "https://www.ncnwqueenscounty.org",
 "source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
 "checked": "2026-12-13",
 "reg": "irs",
@@ -4614,10 +4614,10 @@
 "need": "join",
 "what": "From its IRS filing: Engineering Society. New York Professional Members of National Society of Black Engineers.",
 "who": "Based in New York (IRS record)",
-"start": "Call 718-753-0961.",
+"start": "Visit its website, or call 718-753-0961.",
 "phone": "718-753-0961",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
+"url": "https://nsbenyc.org",
+"site": "https://nsbenyc.org",
 "source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
 "checked": "2026-12-13",
 "reg": "irs",
@@ -5042,22 +5042,22 @@
 }
 },
 {
-"id": "ny-irs-161452557",
-"name": "Urban League of Rochester Economic Development Corporation, Blossom Housing Development Fund Co",
+"id": "ny-irs-161587130",
+"name": "Urban League of Rochester Economic Development Corporation, Thurston Housing Development Fund C",
 "place": "Rochester, New York",
 "need": "join",
-"what": "From its IRS filing: To develop and operate a housing project for persons with developmental disabilities under section 811 of national affordable housing act.",
+"what": "From its IRS filing: To develop and operate a housing project for developmentally disabled individuals under section 811 of the national affordable housing act.",
 "who": "Based in Rochester (IRS record)",
-"start": "Call 585-325-6530.",
+"start": "Visit its website, or call 585-325-6530.",
 "phone": "585-325-6530",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
+"url": "https://www.ulr.com",
+"site": "https://www.ulr.com",
 "source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
 "checked": "2026-12-13",
 "reg": "irs",
-"ein": "161452557",
+"ein": "161587130",
 "bmf": {
-"EIN": "161452557",
+"EIN": "161587130",
 "NAME": "URBAN LEAGUE OF ROCHESTER ECONOMIC DEVELOPMENT CORPORATION",
 "STREET": "312 STATE STREET",
 "CITY": "ROCHESTER",
@@ -5070,26 +5070,26 @@
 "RULING": "199908",
 "DEDUCTIBILITY": "1",
 "FOUNDATION": "15",
-"ACTIVITY": "380000000",
-"ORGANIZATION": "5",
+"ACTIVITY": "380381399",
+"ORGANIZATION": "1",
 "STATUS": "01",
 "TAX_PERIOD": "202503",
-"ASSET_CD": "6",
+"ASSET_CD": "4",
 "INCOME_CD": "0",
 "FILING_REQ_CD": "02",
 "PF_FILING_REQ_CD": "0",
 "ACCT_PD": "03",
-"ASSET_AMT": "1945673",
+"ASSET_AMT": "459938",
 "INCOME_AMT": "0",
 "REVENUE_AMT": "0",
-"NTEE_CD": "L22",
-"SORT_NAME": "BLOSSOM HOUSING DEVELOPMENT FUND CO"
+"NTEE_CD": "L21",
+"SORT_NAME": "THURSTON HOUSING DEVELOPMENT FUND C"
 },
 "irs_returns": {
-"mission": "TO DEVELOP AND OPERATE A HOUSING PROJECT FOR PERSONS WITH DEVELOPMENTAL DISABILITIES UNDER SECTION 811 OF NATIONAL AFFORDABLE HOUSING ACT.",
+"mission": "TO DEVELOP AND OPERATE A HOUSING PROJECT FOR DEVELOPMENTALLY DISABLED INDIVIDUALS UNDER SECTION 811 OF THE NATIONAL AFFORDABLE HOUSING ACT.",
 "filed": "202503",
 "return": "990",
-"name990": "BLOSSOM VILLAGE HOUSING DEVELOPMENT FUND CORPORATION"
+"name990": "THURSTON HOUSING DEVELOPMENT FUND COMPANY INC"
 },
 "geocode": {
 "type": "Exact",
@@ -5495,7 +5495,7 @@
 "SORT_NAME": ""
 },
 "irs_returns": {
-"mission": "PROVIDE SOCIAL,ECONOMIC &amp; EDUCATIONAL ASSISTANCE TO GUYANESE &amp; CARIBBEAN YOUTH.",
+"mission": "PROVIDE SOCIAL,ECONOMIC & EDUCATIONAL ASSISTANCE TO GUYANESE & CARIBBEAN YOUTH.",
 "filed": "202512",
 "return": "990EZ",
 "name990": "GUYANA UNITED YOUTH DEVELOPMENT ASSOC"
