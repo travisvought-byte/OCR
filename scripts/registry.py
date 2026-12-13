@@ -56,8 +56,9 @@ STATES = json.loads((DATA / 'states.json').read_text(encoding='utf-8'))
 TODAY = date.today().isoformat()
 UA = 'Mozilla/5.0 (compatible; AfromapsBot/1.0; +https://afromaps.org/about.html)'
 DEFAULT_STATES = ('FL', 'TX', 'NY', 'GA', 'MI', 'MS', 'NC', 'LA', 'NJ', 'CA', 'SC', 'PA', 'MD', 'IN', 'VA', 'IL', 'AR',
-                  'TN', 'AL', 'AZ', 'MA', 'MO', 'NV', 'OK', 'KY', 'CT', 'MN')
-# The states below the median depth on Afromaps' gap table in December 2026. The monthly run refreshes all of them.
+                  'TN', 'AL', 'AZ', 'MA', 'MO', 'NV', 'OK', 'KY', 'CT', 'MN', 'WA', 'WI', 'CO', 'DE', 'KS')
+# The states below the median depth on Afromaps' gap table in December 2026 (WA, WI, CO, DE and KS fell below it
+# once the first 27 filled in). The monthly run refreshes all of them.
 csv.field_size_limit(10 ** 8)
 
 BMF = 'https://www.irs.gov/pub/irs-soi/eo_{st}.csv'
