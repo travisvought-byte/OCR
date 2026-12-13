@@ -375,5 +375,83 @@
   "url": "https://www.naacpdesmoines.org/",
   "source": "https://www.naacpdesmoines.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ia-r7-fort-des-moines-provisional-army-officer-training-school",
+  "name": "Fort Des Moines Provisional Army Officer Training School",
+  "place": "Des Moines, Iowa",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service describes it as the first and only training site for African American officers in World War I; 639 officers were commissioned there in 1917. It became a National Historic Landmark in 1974, and the NPS notes a Fort Des Moines Museum now operates on part of the old fort.",
+  "who": "Iowa families, veterans, schools and visitors",
+  "start": "Read the NPS history, then plan a visit to the Fort Des Moines Museum on the old fort grounds.",
+  "phone": "",
+  "url": "https://www.nps.gov/articles/000/fort-des-moines-a-series-of-firsts-in-wartime-service.htm",
+  "source": "https://www.nps.gov/articles/000/fort-des-moines-a-series-of-firsts-in-wartime-service.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ia-r7-shattering-silence-sculpture",
+  "name": "Shattering Silence sculpture",
+  "place": "Des Moines, Iowa",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2009 sculpture outside the Iowa Supreme Court marking the 1839 Ralph Montgomery case, in which the court ruled that an enslaved man was a person, not property. Catch Des Moines lists it in its history-of-progress guide.",
+  "who": "Iowa families, schools and visitors",
+  "start": "See it outside the Iowa Supreme Court building; the Des Moines Public Art Foundation page has background.",
+  "phone": "",
+  "url": "https://dsmpublicartfoundation.org/public-artwork/shattering-silence/",
+  "source": "https://www.catchdesmoines.com/blog/stories/post/history-of-progress-in-greater-des-moines/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ia-r7-a-monumental-journey-sculpture",
+  "name": "A Monumental Journey sculpture",
+  "place": "Des Moines, Iowa",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2018 sculpture by Kerry James Marshall honoring the 12 Black attorneys who founded the National Bar Association in Des Moines in 1925. Catch Des Moines places it at the corner of Grand and 2nd Avenues.",
+  "who": "Iowa families, lawyers, schools and visitors",
+  "start": "Visit the corner of Grand and 2nd Avenues downtown.",
+  "phone": "",
+  "url": "https://www.catchdesmoines.com/blog/stories/post/history-of-progress-in-greater-des-moines/",
+  "source": "https://www.catchdesmoines.com/blog/stories/post/history-of-progress-in-greater-des-moines/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ia-r7-historic-jordan-house",
+  "name": "Historic Jordan House",
+  "place": "West Des Moines, Iowa",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1850s house of abolitionist James C. Jordan, listed as an official site on the National Underground Railroad Network to Freedom. It is now a museum run with the West Des Moines Historical Society.",
+  "who": "Iowa families, schools and visitors",
+  "start": "Check the Catch Des Moines listing for visiting hours and tours.",
+  "phone": "",
+  "url": "https://www.catchdesmoines.com/listing/historic-jordan-house/220/",
+  "source": "https://www.catchdesmoines.com/listing/historic-jordan-house/220/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ia-r7-nsbe-des-moines-professional-chapter",
+  "name": "NSBE Des Moines Professional Chapter",
+  "place": "Des Moines, Iowa",
+  "need": "work",
+  "also": [],
+  "what": "A professional chapter of the National Society of Black Engineers, started by engineers from local employers to connect Black engineering professionals and run STEM events for K-12 students. The Greater Des Moines Partnership profiles it.",
+  "who": "Black engineers and STEM students in the Des Moines area",
+  "start": "Read the profile and contact the chapter about membership and student events.",
+  "phone": "",
+  "url": "https://www.dsmpartnership.com/stories/des-moines-chapter-of-nsbe-connects-black-engineers-in-the-region",
+  "source": "https://www.dsmpartnership.com/stories/des-moines-chapter-of-nsbe-connects-black-engineers-in-the-region",
+  "checked": "2026-12-13"
  }
 ]
