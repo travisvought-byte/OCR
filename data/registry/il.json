@@ -11,7 +11,7 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 119,
+"groups": 120,
 "colleges": 6,
 "at_a_street_address": 53,
 "by_section": {
@@ -20,7 +20,7 @@
 "culture": 24,
 "fund": 2,
 "gather": 1,
-"health": 6,
+"health": 7,
 "join": 29,
 "lead": 2,
 "organize": 14,
@@ -3359,6 +3359,54 @@
 "lat": 41.746313,
 "lon": -87.682835,
 "match": "Exact"
+}
+},
+{
+"id": "il-irs-204927248",
+"name": "Sisters in Sobriety Transformedanointed & Healed, Sistah",
+"place": "Chicago, Illinois",
+"need": "health",
+"what": "A nonprofit in Chicago that the IRS files under mental health.",
+"who": "Based in Chicago (IRS record)",
+"start": "Visit its website for programs, meetings and how to take part.",
+"phone": "",
+"url": "https://mysistah.org",
+"site": "https://mysistah.org",
+"source": "https://www.irs.gov/pub/irs-soi/eo_il.csv",
+"checked": "2026-12-13",
+"reg": "irs",
+"ein": "204927248",
+"bmf": {
+"EIN": "204927248",
+"NAME": "SISTERS IN SOBRIETY TRANSFORMEDANOINTED & HEALED",
+"CITY": "CHICAGO",
+"STATE": "IL",
+"ZIP": "60623-2833",
+"GROUP": "0000",
+"SUBSECTION": "03",
+"AFFILIATION": "3",
+"CLASSIFICATION": "1000",
+"RULING": "200703",
+"DEDUCTIBILITY": "1",
+"FOUNDATION": "15",
+"ACTIVITY": "000000000",
+"ORGANIZATION": "1",
+"STATUS": "01",
+"TAX_PERIOD": "202412",
+"ASSET_CD": "0",
+"INCOME_CD": "0",
+"FILING_REQ_CD": "02",
+"PF_FILING_REQ_CD": "0",
+"ACCT_PD": "12",
+"ASSET_AMT": "0",
+"INCOME_AMT": "0",
+"REVENUE_AMT": "0",
+"NTEE_CD": "F20",
+"SORT_NAME": "SISTAH",
+"_street_left_out": "small group; its IRS address may be a home"
+},
+"irs_returns": {
+"postcard": "2023"
 }
 },
 {

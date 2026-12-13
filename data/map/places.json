@@ -1045,6 +1045,27 @@
 "Aurora"
 ]
 ],
+"CO|Boulder, Colorado": [
+[
+40.015,
+-105.2706,
+"Boulder"
+]
+],
+"CO|Broomfield, Colorado": [
+[
+39.9205,
+-105.0867,
+"Broomfield"
+]
+],
+"CO|Centennial, Colorado": [
+[
+39.5792,
+-104.8769,
+"Centennial"
+]
+],
 "CO|Colorado Springs, Colorado": [
 [
 38.8339,
@@ -1059,6 +1080,34 @@
 "Denver"
 ]
 ],
+"CO|Englewood, Colorado": [
+[
+39.6478,
+-104.9878,
+"Englewood"
+]
+],
+"CO|Glenwood Springs, Colorado": [
+[
+39.5505,
+-107.3248,
+"Glenwood Springs"
+]
+],
+"CO|Loveland, Colorado": [
+[
+40.3978,
+-105.075,
+"Loveland"
+]
+],
+"CO|Monument, Colorado": [
+[
+39.0917,
+-104.8728,
+"Monument"
+]
+],
 "CO|Pueblo, Colorado": [
 [
 38.2544,
@@ -1067,6 +1116,13 @@
 ]
 ],
 "CO|Statewide": [],
+"CO|Trinidad, Colorado": [
+[
+37.1695,
+-104.5005,
+"Trinidad"
+]
+],
 "CT|Bethany, Connecticut": [],
 "CT|Bloomfield, Connecticut": [
 [
@@ -1254,6 +1310,20 @@
 "Washington"
 ]
 ],
+"DE|Bear, Delaware": [
+[
+39.6293,
+-75.6583,
+"Bear"
+]
+],
+"DE|Clayton, Delaware": [
+[
+39.2907,
+-75.6344,
+"Clayton"
+]
+],
 "DE|Dover, Delaware": [
 [
 39.1582,
@@ -1268,11 +1338,39 @@
 "Lewes"
 ]
 ],
+"DE|Lewes, Delaware": [
+[
+38.7746,
+-75.1393,
+"Lewes"
+]
+],
+"DE|Middletown, Delaware": [
+[
+39.4496,
+-75.7163,
+"Middletown"
+]
+],
+"DE|New Castle, Delaware": [
+[
+39.6595,
+-75.5636,
+"New Castle"
+]
+],
 "DE|Newark, Delaware": [
 [
 39.6837,
 -75.7497,
 "Newark"
+]
+],
+"DE|Smyrna, Delaware": [
+[
+39.2998,
+-75.6047,
+"Smyrna"
 ]
 ],
 "DE|Statewide": [],
@@ -3007,11 +3105,26 @@
 ]
 ],
 "IN|Statewide": [],
+"KS|Fort Leavnwrth, Kansas": [],
 "KS|Kansas City metro": [
 [
 39.1142,
 -94.6275,
 "Kansas City"
+]
+],
+"KS|Kansas City, Kansas": [
+[
+39.1142,
+-94.6275,
+"Kansas City"
+]
+],
+"KS|Lawrence, Kansas": [
+[
+38.9717,
+-95.2352,
+"Lawrence"
 ]
 ],
 "KS|Leavenworth, Kansas": [
@@ -3021,6 +3134,20 @@
 "Leavenworth"
 ]
 ],
+"KS|Lenexa, Kansas": [
+[
+38.9536,
+-94.7336,
+"Lenexa"
+]
+],
+"KS|Manhattan, Kansas": [
+[
+39.1836,
+-96.5717,
+"Manhattan"
+]
+],
 "KS|Nicodemus, Kansas": [
 [
 39.3647,
@@ -3028,11 +3155,25 @@
 "Hill City"
 ]
 ],
+"KS|Olathe, Kansas": [
+[
+38.8814,
+-94.8191,
+"Olathe"
+]
+],
 "KS|Overland Park, Kansas": [
 [
 38.9822,
 -94.6708,
 "Overland Park"
+]
+],
+"KS|Shawnee, Kansas": [
+[
+39.0417,
+-94.7202,
+"Shawnee"
 ]
 ],
 "KS|Statewide": [],
@@ -3853,13 +3994,6 @@
 39.1732,
 -77.2716,
 "Germantown"
-]
-],
-"MD|Glenn Dale, Maryland": [
-[
-38.9876,
--76.8205,
-"Glenn Dale"
 ]
 ],
 "MD|Greenbelt, Maryland": [
@@ -8250,6 +8384,84 @@
 "Winooski"
 ]
 ],
+"WA|Airway Heights, Washington": [
+[
+47.6446,
+-117.5933,
+"Airway Heights"
+]
+],
+"WA|Auburn, Washington": [
+[
+47.3073,
+-122.2284,
+"Auburn"
+]
+],
+"WA|Brush Prairie, Washington": [
+[
+45.7329,
+-122.5465,
+"Brush Prairie"
+]
+],
+"WA|Des Moines, Washington": [
+[
+47.4018,
+-122.3243,
+"Des Moines"
+]
+],
+"WA|Everett, Washington": [
+[
+47.979,
+-122.2021,
+"Everett"
+]
+],
+"WA|Federal Way, Washington": [
+[
+47.3223,
+-122.3126,
+"Federal Way"
+]
+],
+"WA|Kent, Washington": [
+[
+47.3809,
+-122.2348,
+"Kent"
+]
+],
+"WA|Kirkland, Washington": [
+[
+47.6815,
+-122.2087,
+"Kirkland"
+]
+],
+"WA|Lakewood, Washington": [
+[
+47.1718,
+-122.5185,
+"Lakewood"
+]
+],
+"WA|Lopez Island, Washington": [],
+"WA|Maple Valley, Washington": [
+[
+47.3927,
+-122.0464,
+"Maple Valley"
+]
+],
+"WA|Mill Creek, Washington": [
+[
+47.8601,
+-122.2043,
+"Mill Creek"
+]
+],
 "WA|Mukilteo, Washington": [
 [
 47.9445,
@@ -8257,11 +8469,46 @@
 "Mukilteo"
 ]
 ],
+"WA|Olympia, Washington": [
+[
+47.0449,
+-122.9017,
+"Olympia"
+]
+],
+"WA|Pasco, Washington": [
+[
+46.2396,
+-119.1006,
+"Pasco"
+]
+],
+"WA|Port Orchard, Washington": [
+[
+47.5404,
+-122.6363,
+"Port Orchard"
+]
+],
+"WA|Renton, Washington": [
+[
+47.4829,
+-122.2171,
+"Renton"
+]
+],
 "WA|Richland, Washington": [
 [
 46.2857,
 -119.2845,
 "Richland"
+]
+],
+"WA|Seatac, Washington": [
+[
+47.4485,
+-122.2922,
+"SeaTac"
 ]
 ],
 "WA|Seattle and Federal Way, Washington": [
@@ -8305,12 +8552,61 @@
 "Tacoma"
 ]
 ],
+"WA|Tenino, Washington": [
+[
+46.8568,
+-122.8529,
+"Tenino"
+]
+],
+"WA|Tukwila, Washington": [
+[
+47.474,
+-122.261,
+"Tukwila"
+]
+],
+"WA|Vancouver, Washington": [
+[
+45.6387,
+-122.6615,
+"Vancouver"
+]
+],
 "WA|Washington": [],
+"WA|Wenatchee, Washington": [
+[
+47.4235,
+-120.3103,
+"Wenatchee"
+]
+],
+"WI|Altoona, Wisconsin": [
+[
+44.8047,
+-91.4432,
+"Altoona"
+]
+],
 "WI|Appleton, Wisconsin": [
 [
 44.2619,
 -88.4154,
 "Appleton"
+]
+],
+"WI|Deforest, Wisconsin": [
+[
+43.2478,
+-89.3437,
+"DeForest"
+]
+],
+"WI|Green Bay, Wisconsin": [
+[
+44.5192,
+-88.0198,
+"Green Bay"
 ]
 ],
 "WI|Kenosha, Wisconsin": [
@@ -8334,11 +8630,25 @@
 "Milwaukee"
 ]
 ],
+"WI|Oconomowoc, Wisconsin": [
+[
+43.1117,
+-88.4993,
+"Oconomowoc"
+]
+],
 "WI|Racine, Wisconsin": [
 [
 42.7261,
 -87.7828,
 "Racine"
+]
+],
+"WI|Sheboygan, Wisconsin": [
+[
+43.7508,
+-87.7145,
+"Sheboygan"
 ]
 ],
 "WI|Statewide": [],
