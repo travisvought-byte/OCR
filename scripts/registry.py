@@ -55,7 +55,9 @@ OUT = DATA / 'registry'
 STATES = json.loads((DATA / 'states.json').read_text(encoding='utf-8'))
 TODAY = date.today().isoformat()
 UA = 'Mozilla/5.0 (compatible; AfromapsBot/1.0; +https://afromaps.org/about.html)'
-DEFAULT_STATES = ('FL', 'TX', 'NY')
+DEFAULT_STATES = ('FL', 'TX', 'NY', 'GA', 'MI', 'MS', 'NC', 'LA', 'NJ', 'CA', 'SC', 'PA', 'MD', 'IN', 'VA', 'IL', 'AR',
+                  'TN', 'AL', 'AZ', 'MA', 'MO', 'NV', 'OK', 'KY', 'CT', 'MN')
+# The states below the median depth on Afromaps' gap table in December 2026. The monthly run refreshes all of them.
 csv.field_size_limit(10 ** 8)
 
 BMF = 'https://www.irs.gov/pub/irs-soi/eo_{st}.csv'
@@ -250,7 +252,7 @@ def need_for(name, ntee, sub):
 # ------------------------------------------------------------------ small cleaners
 ACRONYMS = {'NAACP', 'CDFI', 'CDFIS', 'NABJ', 'NBNA', 'BLM', 'NSBE', 'USA', 'US', 'LLC', 'II', 'III', 'IV', 'NE', 'NW', 'SE', 'SW', 'PO', 'HBCU', 'HBCUS', 'YMCA', 'YWCA',
             'CDC', 'NYC', 'DC', 'HIV', 'AIDS', 'STEM', 'IBPOEW', 'PHA', 'NCNW', 'NABSE', 'NSBE', 'NABA', 'NABJ', 'NBMBAA',
-            'NOBLE', 'BMWK', 'AKA', 'CEO', 'MLK', 'VA', 'VFW', 'TX', 'FL', 'NY', 'UNCF', 'AME', 'CME', 'NPHC', 'LGBT',
+            'NOBLE', 'BMWK', 'AKA', 'CEO', 'MLK', 'VA', 'VFW', 'TX', 'FL', 'NY', 'GA', 'MI', 'CA', 'PA', 'IL', 'AR', 'AZ', 'MA', 'MO', 'OK', 'KY', 'WA', 'WI', 'IA', 'UNCF', 'AME', 'CME', 'NPHC', 'LGBT',
             'LGBTQ', 'GED', 'ESL', 'MBA', 'CPA', 'RN', 'PHD'}
 SMALL = {'of', 'the', 'and', 'for', 'de', 'del', 'la', 'las', 'los', 'el', 'y', 'at', 'in', 'on', 'to', 'a', 'an', 'or', 'by'}
 STATE_ABBRS = set(STATES) | {'OH'}

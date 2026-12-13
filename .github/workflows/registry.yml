@@ -11,8 +11,8 @@ on:
   workflow_dispatch:
     inputs:
       states:
-        description: 'State codes, space separated'
-        default: 'FL TX NY'
+        description: 'State codes, space separated (empty: every state the script lists)'
+        default: ''
   push:
     branches: ['claude/**']
     paths: ['.github/workflows/registry.yml', 'scripts/registry.py']
@@ -44,7 +44,7 @@ jobs:
           # The bulk files change monthly: start each month fresh, keep the 990 returns already read.
           find /tmp/registry-src -maxdepth 2 -name '*.csv' -mtime +20 -delete 2>/dev/null || true
           find /tmp/registry-src -maxdepth 1 -name 'epostcard.txt' -mtime +20 -delete 2>/dev/null || true
-          python3 scripts/registry.py /tmp/registry-src ${{ github.event.inputs.states || 'FL TX NY' }}
+          python3 scripts/registry.py /tmp/registry-src ${{ github.event.inputs.states }}
       - name: Place the cities, rebuild and check the pages
         run: |
           pip install -q geonamescache
