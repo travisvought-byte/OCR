@@ -815,7 +815,7 @@ ORG_WORD = re.compile(
 
 
 def person_name(alt):
-    a = alt.strip()
+    a = smart_title(alt.strip())   # the IRS file is in capitals
     if re.search(r"\b(mbr|jr|sr)\.?$", a, re.I):
         return True
     toks = a.split()
@@ -949,7 +949,8 @@ def build(src, states):
         rows = []
         for o in sorted((o for o in living.values() if o['state'] == st), key=lambda o: o['ein']):
             site = o['url'] if answers.get(o['url']) else ''
-            if site or o['phone']:
+            # Some false matches only show once the name is title-cased ("AME Rican Legion").
+            if (site or o['phone']) and not NOT_HERE.search(display_name(o)):
                 rows.append(group_listing(o, site, st))
         # The same group under two EINs (a chapter and its foundation filing alike) is listed once.
         seen, kept = {}, []
