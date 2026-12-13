@@ -181,8 +181,13 @@ AFRO_WORD = re.compile(rf"\b(afric\w*|afro\w*|afrik\w*|{LAND}|{PEOPLE})\b", re.I
 # Checked by hand against the December 2026 run of 27 states: names that matched a Black-community word by
 # accident (snowmobile clubs called Drifters, a pony society split as "North AME Rica", Grenada and Indian
 # Trail as town names), and groups whose own filing says the work is abroad.
-NOT_HERE = re.compile(r"\b(sno-?drifters|lake of the woods drifters|shipowners?|chamber music festival|ame rica|rock arts?|"
-                      r"indian trail|rotary international|lions clubs)\b", re.I)
+# Added after the WA, WI, CO, DE and KS run of December 13: a snowsports body and an American Legion post split as
+# "AME Rica", a snowmobile club, a Native Head Start group, and groups whose work is abroad.
+NOT_HERE = re.compile(r"\b(sno-?drifters|lake of the woods drifters|golden triangle drifters|shipowners?|"
+                      r"chamber music festival|ame ric\w*|rock arts?|indian trail|rotary international|lions clubs|"
+                      r"snowsports|indian head start|tooth fairy|kenyan school project|conservation cent(er|re)|"
+                      r"journey house|serving african children|mingrid|childrens aid group|happy haitian education|"
+                      r"olympic ice hockey)\b", re.I)
 ABROAD_LANDS = (r"africa|haiti|kenya|uganda|ghana|nigeria|liberia|mali|sahel|tanzania|ethiopia|eritrea|somalia|sudan|"
                 r"rwanda|cameroon|senegal|zimbabwe|zambia|malawi|congo|sierra leone|guinea|togo|benin|belize|burundi|"
                 r"burkina faso|niger|gambia|botswana|mozambique|angola")
@@ -205,8 +210,9 @@ def abroad(name, mission, ntee, city):
     ntee = (ntee or '').upper()
     if NOT_HERE.search(name) or re.search(r'snowmobil', mission, re.I):
         return True
-    if re.search(r'\bgrenada\b', name, re.I) and city.upper() == 'GRENADA':
-        return True
+    land = re.search(r'\b(grenada|trinidad|jamaica|lagos|cairo|havana|lebanon|liberia|nigeria)\b', name, re.I)
+    if land and city and land.group(1).upper() in city.upper() and not NAMED.search(name):
+        return True   # a town of that name (Grenada MS, Trinidad CO, Cairo IL), not the country
     if NAMED.search(name) or (city and re.search(rf"\b{re.escape(city)}\b", name, re.I)):
         return False
     if HERE_WORD.search(f'{name} {mission}'):
@@ -791,6 +797,41 @@ def geocode(rows):
 
 
 # ------------------------------------------------------------------ the build
+# The IRS second name line is sometimes a person (an officer, or the sole member of an LLC). Afromaps leaves out
+# personal names, so a second line that reads like one is dropped.
+ORG_WORD = re.compile(
+    r"\b(chap\w*|lodge|assoc\w*|club|inc|foundation|fund|societ\w*|league|cent(er|re)|council|network|alliance|"
+    r"coalition|collective|committee|team|festival|ministr\w*|museum|project|program\w*|school|academy|institute|"
+    r"services?|group|union|org\w*|chamber|frat\w*|soror\w*|post|auxiliary|temple|court|assembly|consistory|alumn\w*|"
+    r"graduate|connection|communit\w*|famil\w*|church|conference|federation|partnership|initiative|movement|circle|"
+    r"caucus|board|guild|co-?op\w*|house|home|market|farm|ensemble|choir|orchestra|thea\w+|players|dance|arts?|"
+    r"cultur\w*|heritage|histor\w*|black|african?|afro\w*|caribbean|haitian|jamaican|natl|national|international|"
+    r"intl|america\w*|usa|state|county|city|metro\w*|greater|area|region\w*|district|division|province|branch|local|"
+    r"section|links|corp\w*|llc|trust|grand|royal|prince|hall|masons?|shrine|daughters|sons|sisters|brothers|women|"
+    r"men|youth|kids|children|girls|boys|scholarship|education\w*|health|medical|nurses|lawyers|engineers|veterans?|"
+    r"soldiers|motorcycle|riders|business|economic|development|housing|empower\w*|outreach|support|care|unity|united|"
+    r"professionals|affiliate|jurisdiction|juneteenth|celebration|alpha|beta|gamma|delta|epsilon|zeta|eta|theta|iota|"
+    r"kappa|lambda|omicron|sigma|upsilon|omega)\b", re.I)
+
+
+def person_name(alt):
+    a = alt.strip()
+    if re.search(r"\b(mbr|jr|sr)\.?$", a, re.I):
+        return True
+    toks = a.split()
+    if not 2 <= len(toks) <= 3 or sum(len(t) > 2 for t in toks) < 2:
+        return False
+    if not all(re.fullmatch(r"[A-Z][a-z'\u2019]{2,}(-[A-Z][a-z'\u2019]{2,})?|[A-Z]\.?", t) for t in toks):
+        return False
+    low = a.lower()
+    if ORG_WORD.search(a) or any(s['name'].lower() in low for s in STATES.values()) or low.split()[-1] in KNOWN_CITIES:
+        return False
+    return True
+
+
+KNOWN_CITIES = set()
+
+
 def display_name(o):
     name = html.unescape(o['name'])
     full = html.unescape(o.get('name990', ''))
@@ -799,7 +840,7 @@ def display_name(o):
     elif len(name) >= 70:
         name = re.sub(r'(\s+(and|of|for|the|in|on|to|at|&|-|,))+$', '', name.rsplit(' ', 1)[0], flags=re.I)
     name = smart_title(name)
-    if o['alt'] and len(o['alt']) < 60 and not re.fullmatch(r'[%#\d\s-]*', o['alt']):
+    if o['alt'] and len(o['alt']) < 60 and not re.fullmatch(r'[%#\d\s-]*', o['alt']) and not person_name(o['alt']):
         name += ', ' + smart_title(o['alt'])
     return name
 
@@ -888,6 +929,7 @@ def build(src, states):
     living = {e: o for e, o in orgs.items() if alive(o)
               and not abroad(o.get('name990') or o['bmf'].get('NAME', ''), o['mission'] or '',
                              o['bmf'].get('NTEE_CD', ''), o['bmf'].get('CITY', ''))}
+    KNOWN_CITIES.update(str(o['bmf'].get('CITY', '')).lower() for o in orgs.values())
     print('filed since 2022:', len(living), 'of', len(orgs), flush=True)
     try:
         colleges, college_year = load_colleges(src, states)
