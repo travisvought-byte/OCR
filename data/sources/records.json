@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-13",
- "listings_with_a_city_point": 4391,
- "placed_at_an_address": 1757,
+ "listings_with_a_city_point": 4626,
+ "placed_at_an_address": 1821,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -19968,42 +19968,6 @@
    }
   },
   "fl-famu": {
-   "site": {
-    "street": "1601 S. Martin Luther King Jr Blvd",
-    "city": "Tallahassee",
-    "state": "FL",
-    "zip": "32307",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "https://schema.org",
-     "@type": "CollegeOrUniversity",
-     "@id": "https://www.famu.edu/#org",
-     "name": "Florida Agricultural and Mechanical University",
-     "alternateName": "FAMU",
-     "url": "https://www.famu.edu/",
-     "logo": "LOGO_URL_PLACEHOLDER",
-     "image": "LOGO_URL_PLACEHOLDER",
-     "description": "Florida A&M University (FAMU) is a public historically Black university in Tallahassee, Florida, part of the State University System of Florida, offering undergraduate, graduate, and professional programs across 14 colleges and schools.",
-     "foundingDate": "1887",
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1601 S. Martin Luther King Jr Blvd",
-      "addressLocality": "Tallahassee",
-      "addressRegion": "FL",
-      "postalCode": "32307",
-      "addressCountry": "US"
-     },
-     "telephone": "+1-850-599-3000",
-     "sameAs": [
-      "https://www.facebook.com/FAMU1887",
-      "https://www.instagram.com/famu_1887",
-      "https://x.com/FAMU_1887",
-      "https://www.youtube.com/user/FAMUTube1887"
-     ]
-    },
-    "url": "https://www.famu.edu/",
-    "read": "2026-12-13"
-   },
    "irs_bmf": {
     "EIN": "237031514",
     "NAME": "PSI CHI THE NATIONAL HONOR SOCIETY IN PSYCHOLOGY",
@@ -20033,15 +19997,6 @@
     "SORT_NAME": "FLORIDA A AND M UNIVERSITY",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "1601 S. Martin Luther King Jr Blvd, Tallahassee, FL, 32307",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
    }
   },
   "fl-famu-fcu": {
@@ -26414,6 +26369,621 @@
     "match": "Non_Exact"
    }
   },
+  "fl-r11-1963-civil-rights-protest-jail-overflow-site": {
+   "site": {
+    "street": "441 East Paul Russell Road",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "",
+    "url": "https://visittallahassee.com/things-to-do/history/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "441 East Paul Russell Road, Tallahassee, FL, ",
+     "type": "Non_Exact",
+     "matched": "441 PAUL RUSSELL RD, TALLAHASSEE, FL, 32301",
+     "lat": 30.405225,
+     "lon": -84.276579,
+     "tiger_line_id": "82852294",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "073",
+     "tract": "001804",
+     "block": "3011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "441 East Paul Russell Road",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "441 East Paul Russell Road, Tallahassee, FL"
+   },
+   "point": {
+    "lat": 30.405225,
+    "lon": -84.276579,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r11-charlotte-county-branch-naacp-5093": {
+   "site": {
+    "street": "429 E. Virginia Avenue",
+    "city": "Punta Gorda",
+    "state": "FL",
+    "zip": "33950",
+    "url": "https://flnaacp.org/branch-roster/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "429 E. Virginia Avenue, Punta Gorda, FL, 33950",
+     "type": "Exact",
+     "matched": "429 E VIRGINIA AVE, PUNTA GORDA, FL, 33950",
+     "lat": 26.936365,
+     "lon": -82.043843,
+     "tiger_line_id": "4306657",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "015",
+     "tract": "010302",
+     "block": "2086",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "429 E. Virginia Avenue",
+    "city": "Punta Gorda",
+    "state": "FL",
+    "zip": "33950",
+    "from": "listing source",
+    "line": "429 E. Virginia Avenue, Punta Gorda, FL 33950"
+   },
+   "point": {
+    "lat": 26.936365,
+    "lon": -82.043843,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-cosmo-community": {
+   "site": {
+    "street": "100 North Laura Street, Suite 120",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32202",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjacksonville.com/#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jacksonville",
+      "addressRegion": "FL",
+      "postalCode": "32202",
+      "streetAddress": "100 North Laura Street, Suite 120"
+     },
+     "alternateName": "Visit Jacksonville & the Beaches",
+     "description": "Sink your toes into Jacksonville’s sandy beaches. Explore our abundant waterways. Shop and dine in eclectic neighborhoods. Play golf or relax poolside.",
+     "email": "info@visitjacksonville.com",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "30.3276225",
+      "longitude": "-81.6595831"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "height": "500",
+      "url": "https://visitjax-2022.s3.amazonaws.com/images/vj-logo-square.jpeg?v=1661884398",
+      "width": "500"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "600",
+      "url": "https://visitjax-2022.s3.amazonaws.com/images/logos/_600x600_fit_center-center_82_none/755272/vj-logo-square.png?v=1796315282",
+      "width": "600"
+     },
+     "name": "Viist Jacksonville",
+     "priceRange": "$",
+     "telephone": "(800) 733-2668",
+     "url": "https://www.visitjacksonville.com/"
+    },
+    "url": "https://www.visitjacksonville.com/blog/gullah-geechee-jacksonville/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 North Laura Street, Suite 120, Jacksonville, FL, 32202",
+     "type": "Exact",
+     "matched": "100 N LAURA ST, JACKSONVILLE, FL, 32202",
+     "lat": 30.327398,
+     "lon": -81.659278,
+     "tiger_line_id": "83899711",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "031",
+     "tract": "017200",
+     "block": "1048",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "100 North Laura Street, Suite 120",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32202",
+    "from": "own website",
+    "line": "100 North Laura Street, Suite 120, Jacksonville, FL 32202"
+   },
+   "point": {
+    "lat": 30.327398,
+    "lon": -81.659278,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-florida-pharmacy-willie-smith": {
+   "site": {
+    "street": "1230-1232 Florida Avenue",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.visitjacksonville.com/blog/black-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1230-1232 Florida Avenue, Jacksonville, FL, ",
+     "type": "Non_Exact",
+     "matched": "1232 FLORIDA AVE, JACKSONVILLE, FL, 32206",
+     "lat": 30.337716,
+     "lon": -81.642231,
+     "tiger_line_id": "83899542",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "031",
+     "tract": "017400",
+     "block": "2148",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1230-1232 Florida Avenue",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "1230-1232 Florida Avenue, Jacksonville, FL"
+   },
+   "point": {
+    "lat": 30.337716,
+    "lon": -81.642231,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r11-fort-mose-historic-state-park": {
+   "site": {
+    "street": "15 Fort Mose Trail",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "32084",
+    "url": "https://www.floridastateparks.org/parks-and-trails/fort-mose-historic-state-park",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "15 Fort Mose Trail, St. Augustine, FL, 32084",
+     "type": "Exact",
+     "matched": "15 FORT MOSE TRL, ST AUGUSTINE, FL, 32084",
+     "lat": 29.927508,
+     "lon": -81.325444,
+     "tiger_line_id": "92581336",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020200",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "15 Fort Mose Trail",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "32084",
+    "from": "listing source",
+    "line": "15 Fort Mose Trail, St. Augustine, FL 32084"
+   },
+   "point": {
+    "lat": 29.927508,
+    "lon": -81.325444,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-freedom-park-jacksonville": {
+   "site": {
+    "street": "10946 Ft Caroline Road",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32225",
+    "url": "https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/freedom-park",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "10946 Ft Caroline Road, Jacksonville, FL, 32225",
+     "type": "Exact",
+     "matched": "10946 FORT CAROLINE RD, JACKSONVILLE, FL, 32225",
+     "lat": 30.35879,
+     "lon": -81.516876,
+     "tiger_line_id": "83940504",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "031",
+     "tract": "014333",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "10946 Ft Caroline Road",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32225",
+    "from": "listing source",
+    "line": "10946 Ft Caroline Road, Jacksonville, FL 32225"
+   },
+   "point": {
+    "lat": 30.35879,
+    "lon": -81.516876,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-geter-baker-funeral-homes": {
+   "site": {
+    "street": "767 W. Beaver Street",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.visitjacksonville.com/blog/black-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "767 W. Beaver Street, Jacksonville, FL, ",
+     "type": "Exact",
+     "matched": "767 W BEAVER ST, JACKSONVILLE, FL, 32202",
+     "lat": 30.333684,
+     "lon": -81.666326,
+     "tiger_line_id": "83897101",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "031",
+     "tract": "017200",
+     "block": "2041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "767 W. Beaver Street",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "767 W. Beaver Street, Jacksonville, FL"
+   },
+   "point": {
+    "lat": 30.333684,
+    "lon": -81.666326,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-jacksonville-branch-naacp-5105": {
+   "site": {
+    "street": "1225 Beaver Street, Suite 112",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32204",
+    "url": "https://flnaacp.org/branch-roster/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1225 Beaver Street, Suite 112, Jacksonville, FL, 32204",
+     "type": "Non_Exact",
+     "matched": "1225 W BEAVER ST, JACKSONVILLE, FL, 32204",
+     "lat": 30.336041,
+     "lon": -81.674815,
+     "tiger_line_id": "83896146",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "031",
+     "tract": "017200",
+     "block": "2023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1225 Beaver Street, Suite 112",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "32204",
+    "from": "listing source",
+    "line": "1225 Beaver Street, Suite 112, Jacksonville, FL 32204"
+   },
+   "point": {
+    "lat": 30.336041,
+    "lon": -81.674815,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r11-johnson-beach-gulf-islands-national-seashore": {
+   "site": {
+    "street": "1401 East Gregory Street",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32502",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitpensacola.com/#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Pensacola",
+      "addressRegion": "FL",
+      "postalCode": "32502",
+      "streetAddress": "1401 East Gregory Street"
+     },
+     "description": "Whether you are planning a weekend getaway to the Pensacola Bay Area or a long vacation stay, let Visit Pensacola help make your vacation the best possible!",
+     "email": "enews@visitpensacola.com",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "30.417300",
+      "longitude": "-87.192720"
+     },
+     "image": {
+      "@type": "ImageObject",
+      "height": "1160",
+      "url": "https://visit-pensacola.s3.amazonaws.com/images/logos/pensacola_logo-blue.png?v=1639510827",
+      "width": "3300"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "211",
+      "url": "https://visit-pensacola.s3.amazonaws.com/images/logos/_600x600_fit_center-center_82_none/pensacola_logo-blue.png?v=1796317457",
+      "width": "600"
+     },
+     "name": "Visit Pensacola",
+     "priceRange": "$",
+     "telephone": "800-874-1234",
+     "url": "https://www.visitpensacola.com/"
+    },
+    "url": "https://www.visitpensacola.com/things-to-do/history-heritage/african-american-history/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1401 East Gregory Street, Pensacola, FL, 32502",
+     "type": "Exact",
+     "matched": "1401 E GREGORY ST, PENSACOLA, FL, 32502",
+     "lat": 30.418687,
+     "lon": -87.194097,
+     "tiger_line_id": "93284082",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "033",
+     "tract": "000801",
+     "block": "1036",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1401 East Gregory Street",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32502",
+    "from": "own website",
+    "line": "1401 East Gregory Street, Pensacola, FL 32502"
+   },
+   "point": {
+    "lat": 30.418687,
+    "lon": -87.194097,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-lee-county-branch-naacp-5110": {
+   "site": {
+    "street": "3210 Dr. MLK Blvd.",
+    "city": "Fort Myers",
+    "state": "FL",
+    "zip": "33916",
+    "url": "https://flnaacp.org/branch-roster/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3210 Dr. MLK Blvd., Fort Myers, FL, 33916",
+     "type": "Exact",
+     "matched": "3210 DR MARTIN LUTHER KING BLVD, FORT MYERS, FL, 33916",
+     "lat": 26.640894,
+     "lon": -81.847727,
+     "tiger_line_id": "118021906",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "071",
+     "tract": "000502",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3210 Dr. MLK Blvd.",
+    "city": "Fort Myers",
+    "state": "FL",
+    "zip": "33916",
+    "from": "listing source",
+    "line": "3210 Dr. MLK Blvd., Fort Myers, FL 33916"
+   },
+   "point": {
+    "lat": 26.640894,
+    "lon": -81.847727,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-mississippi-blues-trail-marker-belmont-devilliers": {
+   "site": {
+    "street": "421 W Belmont Street",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32501",
+    "url": "https://www.visitpensacola.com/things-to-do/history-heritage/multicultural/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "421 W Belmont Street, Pensacola, FL, 32501",
+     "type": "Exact",
+     "matched": "421 W BELMONT ST, PENSACOLA, FL, 32501",
+     "lat": 30.41657,
+     "lon": -87.221853,
+     "tiger_line_id": "93220335",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "033",
+     "tract": "000100",
+     "block": "2032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "421 W Belmont Street",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32501",
+    "from": "listing source",
+    "line": "421 W Belmont Street, Pensacola, FL 32501"
+   },
+   "point": {
+    "lat": 30.41657,
+    "lon": -87.221853,
+    "match": "Exact"
+   }
+  },
+  "fl-r11-naacp-fort-lauderdale-broward-branch-5099": {
+   "site": {
+    "street": "1100 Sistrunk Boulevard",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33311",
+    "url": "https://www.naacpftlbroward.com/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1100 Sistrunk Boulevard, Fort Lauderdale, FL, 33311",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "fl-r11-rev-c-k-steele-statue-and-rosa-parks-marker": {
+   "site": {
+    "street": "111 W. Tennessee St.",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "",
+    "url": "https://visittallahassee.com/blog/tallahassee-civil-rights-history-museums-landmarks-and-stories/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "111 W. Tennessee St., Tallahassee, FL, ",
+     "type": "Non_Exact",
+     "matched": "111 E TENNESSEE ST, TALLAHASSEE, FL, 32301",
+     "lat": 30.444643,
+     "lon": -84.281826,
+     "tiger_line_id": "82850760",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "073",
+     "tract": "000200",
+     "block": "3028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "111 W. Tennessee St.",
+    "city": "Tallahassee",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "111 W. Tennessee St., Tallahassee, FL"
+   },
+   "point": {
+    "lat": 30.444643,
+    "lon": -84.281826,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r11-strand-theatre-lavilla": {
+   "site": {
+    "street": "703 West Ashley Street",
+    "city": "Jacksonville",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.visitjacksonville.com/blog/black-heritage-trail/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "703 West Ashley Street, Jacksonville, FL, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
   "fl-riley-center-museum": {
    "site": {
     "street": "419 East Jefferson Street",
@@ -31972,6 +32542,578 @@
    "point": {
     "lat": 33.467659,
     "lon": -81.981182,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-amanda-america-dickson-toomer-historical-marker": {
+   "site": {
+    "street": "448 Telfair Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/amanda-america-dickson-toomer/",
+    "read": "2026-12-11"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "448 Telfair Street, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "448 TELFAIR ST, AUGUSTA, GA, 30901",
+     "lat": 33.469452,
+     "lon": -81.959521,
+     "tiger_line_id": "636431134",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "000600",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "448 Telfair Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "448 Telfair Street, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.469452,
+    "lon": -81.959521,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-carswell-grove-baptist-church-historical-marker": {
+   "site": {
+    "street": "1365 Big Buckhead Church Road",
+    "city": "Millen",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/carswell-grove-baptist-church/",
+    "read": "2026-11-05"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1365 Big Buckhead Church Road, Millen, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ga-r11-dr-john-henry-jordan-historical-marker": {
+   "site": {
+    "street": "59 Pinson Street",
+    "city": "Newnan",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/dr-john-henry-jordan-1870-1912/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "59 Pinson Street, Newnan, GA, ",
+     "type": "Exact",
+     "matched": "59 PINSON ST, NEWNAN, GA, 30263",
+     "lat": 33.369241,
+     "lon": -84.791153,
+     "tiger_line_id": "9323075",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "077",
+     "tract": "170604",
+     "block": "1024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "59 Pinson Street",
+    "city": "Newnan",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "59 Pinson Street, Newnan, GA"
+   },
+   "point": {
+    "lat": 33.369241,
+    "lon": -84.791153,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-morehouse-college-national-alumni-association": {
+   "site": {
+    "street": "830 Westview Drive SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30314",
+    "url": "https://www.morehousealumni.org/connect/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "581400604",
+    "NAME": "MOREHOUSE COLLEGE NATIONAL ALUMNI ASSOCIATION",
+    "STREET": "830 WEST VIEW DR SW BOX 93",
+    "CITY": "ATLANTA",
+    "STATE": "GA",
+    "ZIP": "30314-3773",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "197901",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "034000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "5",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "738325",
+    "INCOME_AMT": "222916",
+    "REVENUE_AMT": "222916",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "830 Westview Drive SW, Atlanta, GA, 30314",
+     "type": "Non_Exact",
+     "matched": "830 WESTVIEW DR SW, ATLANTA, GA, 30310",
+     "lat": 33.746602,
+     "lon": -84.416959,
+     "tiger_line_id": "17343010",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "004300",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "830 Westview Drive SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30314",
+    "from": "listing source",
+    "line": "830 Westview Drive SW, Atlanta, GA 30314"
+   },
+   "point": {
+    "lat": 33.746602,
+    "lon": -84.416959,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r11-national-medical-association-medicine-in-the-civil-rights-mo": {
+   "site": {
+    "street": "105 Courtland Street",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/national-medical-association-medicine-in-the-civil-rights-movement/",
+    "read": "2026-11-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "105 Courtland Street, Atlanta, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "ga-r11-representative-abram-colby-historical-marker": {
+   "site": {
+    "street": "113 N. Main Street",
+    "city": "Greensboro",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/representative-abram-colby-c-1820-1872/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "113 N. Main Street, Greensboro, GA, ",
+     "type": "Exact",
+     "matched": "113 N MAIN ST, GREENSBORO, GA, 30642",
+     "lat": 33.576466,
+     "lon": -83.182516,
+     "tiger_line_id": "16627675",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "133",
+     "tract": "950305",
+     "block": "3024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "113 N. Main Street",
+    "city": "Greensboro",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "113 N. Main Street, Greensboro, GA"
+   },
+   "point": {
+    "lat": 33.576466,
+    "lon": -83.182516,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-rev-dr-ralph-mark-gilbert-historical-marker": {
+   "site": {
+    "street": "460 Martin Luther King Jr. Blvd.",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/rev-dr-ralph-mark-gilbert-1899-1956-father-of-the-civil-rights-movement-in-savannah/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "460 Martin Luther King Jr. Blvd., Savannah, GA, ",
+     "type": "Exact",
+     "matched": "460 MARTIN LUTHER KING JR BLVD, SAVANNAH, GA, 31401",
+     "lat": 32.072074,
+     "lon": -81.10034,
+     "tiger_line_id": "642062225",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "051",
+     "tract": "011200",
+     "block": "2034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "460 Martin Luther King Jr. Blvd.",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "460 Martin Luther King Jr. Blvd., Savannah, GA"
+   },
+   "point": {
+    "lat": 32.072074,
+    "lon": -81.10034,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-rev-dr-william-jefferson-white-sr-historical-marker": {
+   "site": {
+    "street": "930 Hopkins Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/rev-dr-william-jefferson-white-sr-1831-1913-the-georgia-baptist-man/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "930 Hopkins Street, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "930 HOPKINS ST, AUGUSTA, GA, 30901",
+     "lat": 33.465546,
+     "lon": -81.97455,
+     "tiger_line_id": "636430975",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "000700",
+     "block": "2026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "930 Hopkins Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "930 Hopkins Street, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.465546,
+    "lon": -81.97455,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-rev-silas-xavier-floyd-d-d-historical-marker": {
+   "site": {
+    "street": "1025 12th Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/rev-silas-xavier-floyd-d-d-1869-1923/",
+    "read": "2026-11-21"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1025 12th Street, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "1025 12TH ST, AUGUSTA, GA, 30901",
+     "lat": 33.46745,
+     "lon": -81.977967,
+     "tiger_line_id": "55639996",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "000700",
+     "block": "1040",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1025 12th Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1025 12th Street, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.46745,
+    "lon": -81.977967,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-springfield-central-high-school-historical-marker": {
+   "site": {
+    "street": "434 Wallace Drive",
+    "city": "Springfield",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/springfield-central-high-school/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "434 Wallace Drive, Springfield, GA, ",
+     "type": "Exact",
+     "matched": "434 WALLACE DR, SPRINGFIELD, GA, 31329",
+     "lat": 32.374182,
+     "lon": -81.325637,
+     "tiger_line_id": "6280739",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "103",
+     "tract": "030204",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "434 Wallace Drive",
+    "city": "Springfield",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "434 Wallace Drive, Springfield, GA"
+   },
+   "point": {
+    "lat": 32.374182,
+    "lon": -81.325637,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-sumter-county-in-the-civil-rights-movement-historical-marker": {
+   "site": {
+    "street": "500 West Lamar Street",
+    "city": "Americus",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/sumter-county-in-the-civil-rights-movement/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 West Lamar Street, Americus, GA, ",
+     "type": "Non_Exact",
+     "matched": "500 LAMAR RD, AMERICUS, GA, 31709",
+     "lat": 32.036815,
+     "lon": -84.140368,
+     "tiger_line_id": "30761077",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "261",
+     "tract": "950700",
+     "block": "2032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "500 West Lamar Street",
+    "city": "Americus",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "500 West Lamar Street, Americus, GA"
+   },
+   "point": {
+    "lat": 32.036815,
+    "lon": -84.140368,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r11-the-leesburg-stockade-historical-marker": {
+   "site": {
+    "street": "323 Leslie Highway",
+    "city": "Leesburg",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/the-leesburg-stockade-georgia-civil-rights-trail/",
+    "read": "2026-10-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "323 Leslie Highway, Leesburg, GA, ",
+     "type": "Exact",
+     "matched": "323 LESLIE HWY, LEESBURG, GA, 31763",
+     "lat": 31.738749,
+     "lon": -84.166906,
+     "tiger_line_id": "124572460",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "177",
+     "tract": "020301",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "323 Leslie Highway",
+    "city": "Leesburg",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "323 Leslie Highway, Leesburg, GA"
+   },
+   "point": {
+    "lat": 31.738749,
+    "lon": -84.166906,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-the-mckelvey-powell-building-historical-marker": {
+   "site": {
+    "street": "714 Martin Luther King Jr. Boulevard",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/the-mckelvey-powell-building/",
+    "read": "2026-11-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "714 Martin Luther King Jr. Boulevard, Savannah, GA, ",
+     "type": "Exact",
+     "matched": "714 MARTIN LUTHER KING JR BLVD, SAVANNAH, GA, 31401",
+     "lat": 32.068915,
+     "lon": -81.101484,
+     "tiger_line_id": "6171091",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "051",
+     "tract": "011200",
+     "block": "1019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "714 Martin Luther King Jr. Boulevard",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "714 Martin Luther King Jr. Boulevard, Savannah, GA"
+   },
+   "point": {
+    "lat": 32.068915,
+    "lon": -81.101484,
+    "match": "Exact"
+   }
+  },
+  "ga-r11-willow-hill-elementary-school-for-negroes-historical-marker": {
+   "site": {
+    "street": "4235 Willow Hill Road",
+    "city": "Portal",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/willow-hill-elementary-school-for-negroes/",
+    "read": "2026-12-09"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4235 Willow Hill Road, Portal, GA, ",
+     "type": "Exact",
+     "matched": "4235 WILLOW HILL RD, PORTAL, GA, 30450",
+     "lat": 32.514802,
+     "lon": -81.895371,
+     "tiger_line_id": "642618675",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "031",
+     "tract": "110100",
+     "block": "2095",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "4235 Willow Hill Road",
+    "city": "Portal",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "4235 Willow Hill Road, Portal, GA"
+   },
+   "point": {
+    "lat": 32.514802,
+    "lon": -81.895371,
     "match": "Exact"
    }
   },
@@ -57827,49 +58969,6 @@
     "match": "Exact"
    }
   },
-  "ms-margaret-walker-center": {
-   "site": {
-    "street": "1400 John R. Lynch St.",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39217",
-    "how": "street address printed on the page",
-    "url": "https://www.jsums.edu/margaretwalkercenter/",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1400 John R. Lynch St., Jackson, MS, 39217",
-     "type": "Exact",
-     "matched": "1400 JOHN R LYNCH ST, JACKSON, MS, 39217",
-     "lat": 32.297575,
-     "lon": -90.205869,
-     "tiger_line_id": "647875433",
-     "side": "R",
-     "state_fips": "28",
-     "county_fips": "049",
-     "tract": "011500",
-     "block": "2021",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "1400 John R. Lynch St.",
-    "city": "Jackson",
-    "state": "MS",
-    "zip": "39217",
-    "from": "own website",
-    "line": "1400 John R. Lynch St., Jackson, MS 39217"
-   },
-   "point": {
-    "lat": 32.297575,
-    "lon": -90.205869,
-    "match": "Exact"
-   }
-  },
   "ms-mississippi-sickle-cell-foundation": {
    "site": {
     "street": "350 West Woodrow Wilson Avenue",
@@ -65276,6 +66375,550 @@
     "match": "Exact"
    }
   },
+  "nj-r11-borough-of-lawnside": {
+   "site": {
+    "street": "4 Dr. Martin Luther King Jr. Road",
+    "city": "Lawnside",
+    "state": "NJ",
+    "zip": "08045",
+    "url": "https://www.lawnside.net/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4 Dr. Martin Luther King Jr. Road, Lawnside, NJ, 08045",
+     "type": "Exact",
+     "matched": "4 DR MARTIN LUTHER KING JR RD, LAWNSIDE, NJ, 08045",
+     "lat": 39.867903,
+     "lon": -75.03426,
+     "tiger_line_id": "134420049",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "007",
+     "tract": "606500",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "4 Dr. Martin Luther King Jr. Road",
+    "city": "Lawnside",
+    "state": "NJ",
+    "zip": "08045",
+    "from": "listing source",
+    "line": "4 Dr. Martin Luther King Jr. Road, Lawnside, NJ 08045"
+   },
+   "point": {
+    "lat": 39.867903,
+    "lon": -75.03426,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-brainerd-cemetery-historic-black-section": {
+   "site": {
+    "street": "22 South Main Street",
+    "city": "Cranbury",
+    "state": "NJ",
+    "zip": "08512",
+    "url": "https://blackcemeterynetwork.org/bcnsites/brainerd-cemetery",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "22 South Main Street, Cranbury, NJ, 08512",
+     "type": "Exact",
+     "matched": "22 S MAIN ST, CRANBURY, NJ, 08512",
+     "lat": 40.30795,
+     "lon": -74.517925,
+     "tiger_line_id": "60255290",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "023",
+     "tract": "008700",
+     "block": "1032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "22 South Main Street",
+    "city": "Cranbury",
+    "state": "NJ",
+    "zip": "08512",
+    "from": "listing source",
+    "line": "22 South Main Street, Cranbury, NJ 08512"
+   },
+   "point": {
+    "lat": 40.30795,
+    "lon": -74.517925,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-burlington-pharmacy": {
+   "site": {
+    "street": "301 High Street",
+    "city": "Burlington",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "301 High Street, Burlington, NJ, ",
+     "type": "Exact",
+     "matched": "301 HIGH ST, BURLINGTON, NJ, 08016",
+     "lat": 40.079427,
+     "lon": -74.858843,
+     "tiger_line_id": "134029487",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "005",
+     "tract": "701204",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "301 High Street",
+    "city": "Burlington",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "301 High Street, Burlington, NJ"
+   },
+   "point": {
+    "lat": 40.079427,
+    "lon": -74.858843,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-harriet-tubman-museum-of-new-jersey": {
+   "site": {
+    "street": "632 Lafayette Street",
+    "city": "Cape May",
+    "state": "NJ",
+    "zip": "08204",
+    "url": "https://www.harriettubmanmuseum.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "632 Lafayette Street, Cape May, NJ, 08204",
+     "type": "Exact",
+     "matched": "632 LAFAYETTE ST, CAPE MAY, NJ, 08204",
+     "lat": 38.935033,
+     "lon": -74.921702,
+     "tiger_line_id": "174331763",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "009",
+     "tract": "022000",
+     "block": "1013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "632 Lafayette Street",
+    "city": "Cape May",
+    "state": "NJ",
+    "zip": "08204",
+    "from": "listing source",
+    "line": "632 Lafayette Street, Cape May, NJ 08204"
+   },
+   "point": {
+    "lat": 38.935033,
+    "lon": -74.921702,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-jacob-s-chapel-ame-church": {
+   "site": {
+    "street": "318 Elbo Lane",
+    "city": "Mount Laurel",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "318 Elbo Lane, Mount Laurel, NJ, ",
+     "type": "Exact",
+     "matched": "318 ELBO LN, MOUNT LAUREL, NJ, 08054",
+     "lat": 39.929893,
+     "lon": -74.886014,
+     "tiger_line_id": "134037106",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "005",
+     "tract": "702910",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "318 Elbo Lane",
+    "city": "Mount Laurel",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "318 Elbo Lane, Mount Laurel, NJ"
+   },
+   "point": {
+    "lat": 39.929893,
+    "lon": -74.886014,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-naacp-newark-branch": {
+   "site": {
+    "street": "697-703 South 12th St.",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07103",
+    "url": "https://naacpnewark.org/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "697-703 South 12th St., Newark, NJ, 07103",
+     "type": "Non_Exact",
+     "matched": "703 S 12TH ST, NEWARK, NJ, 07103",
+     "lat": 40.729017,
+     "lon": -74.207043,
+     "tiger_line_id": "63485502",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "013",
+     "tract": "003700",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "697-703 South 12th St.",
+    "city": "Newark",
+    "state": "NJ",
+    "zip": "07103",
+    "from": "listing source",
+    "line": "697-703 South 12th St., Newark, NJ 07103"
+   },
+   "point": {
+    "lat": 40.729017,
+    "lon": -74.207043,
+    "match": "Non_Exact"
+   }
+  },
+  "nj-r11-paul-robeson-house-princeton": {
+   "irs_bmf": {
+    "EIN": "460587094",
+    "NAME": "PAUL ROBESON HOUSE",
+    "STREET": "112 WITHERSPOON ST",
+    "CITY": "PRINCETON",
+    "STATE": "NJ",
+    "ZIP": "08542-3224",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201303",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "194113",
+    "INCOME_AMT": "214641",
+    "REVENUE_AMT": "214641",
+    "NTEE_CD": "P28",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "112 WITHERSPOON ST, Princeton, NJ, 08542",
+     "type": "Exact",
+     "matched": "112 WITHERSPOON ST, PRINCETON, NJ, 08542",
+     "lat": 40.352786,
+     "lon": -74.661176,
+     "tiger_line_id": "60170765",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "021",
+     "tract": "004000",
+     "block": "4007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "112 WITHERSPOON ST",
+    "city": "Princeton",
+    "state": "NJ",
+    "zip": "08542",
+    "from": "IRS record",
+    "line": "112 WITHERSPOON ST, Princeton, NJ 08542"
+   },
+   "point": {
+    "lat": 40.352786,
+    "lon": -74.661176,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-trinity-ame-church-and-cemetery": {
+   "site": {
+    "street": "307 North Fork Landing Road",
+    "city": "Cinnaminson",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "307 North Fork Landing Road, Cinnaminson, NJ, ",
+     "type": "Exact",
+     "matched": "307 N FORK LANDING RD, CINNAMINSON, NJ, 08077",
+     "lat": 39.98433,
+     "lon": -75.000001,
+     "tiger_line_id": "134026762",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "005",
+     "tract": "700305",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "307 North Fork Landing Road",
+    "city": "Cinnaminson",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "307 North Fork Landing Road, Cinnaminson, NJ"
+   },
+   "point": {
+    "lat": 39.98433,
+    "lon": -75.000001,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-union-ame-church-cemetery-allentown": {
+   "site": {
+    "street": "25 Hamilton Street",
+    "city": "Allentown",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://blackcemeterynetwork.org/bcnsites/union-african-methodist-episcopal-church-cemetery",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "25 Hamilton Street, Allentown, NJ, ",
+     "type": "Exact",
+     "matched": "25 HAMILTON ST, ALLENTOWN, NJ, 08501",
+     "lat": 40.179993,
+     "lon": -74.584964,
+     "tiger_line_id": "90477636",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "025",
+     "tract": "812000",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "25 Hamilton Street",
+    "city": "Allentown",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "25 Hamilton Street, Allentown, NJ"
+   },
+   "point": {
+    "lat": 40.179993,
+    "lon": -74.584964,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-wesley-ame-zion-church": {
+   "site": {
+    "street": "204 Sunset Road",
+    "city": "Burlington Township",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "223253401",
+    "NAME": "WESLEY AME ZION CHURCH",
+    "CITY": "BURLINGTON",
+    "STATE": "NJ",
+    "ZIP": "08016-4156",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "202306",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "204 Sunset Road, Burlington Township, NJ, ",
+     "type": "Exact",
+     "matched": "204 SUNSET RD, BURLINGTON TOWNSHIP, NJ, 08016",
+     "lat": 40.050423,
+     "lon": -74.849936,
+     "tiger_line_id": "617126026",
+     "side": "R",
+     "state_fips": "34",
+     "county_fips": "005",
+     "tract": "701105",
+     "block": "3029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "204 Sunset Road",
+    "city": "Burlington Township",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "204 Sunset Road, Burlington Township, NJ"
+   },
+   "point": {
+    "lat": 40.050423,
+    "lon": -74.849936,
+    "match": "Exact"
+   }
+  },
+  "nj-r11-witherspoon-jackson-historical-and-cultural-society": {
+   "site": {
+    "street": "190 Witherspoon St",
+    "city": "Princeton",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://princetonwjhcs.org/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "821572683",
+    "NAME": "WITHERSPOON-JACKSON HISTORICAL AND CULTURAL SOCIETY",
+    "CITY": "PRINCETON",
+    "STATE": "NJ",
+    "ZIP": "08542-3242",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "201806",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A80",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nj.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "190 Witherspoon St, Princeton, NJ, ",
+     "type": "Exact",
+     "matched": "190 WITHERSPOON ST, PRINCETON, NJ, 08542",
+     "lat": 40.354779,
+     "lon": -74.662037,
+     "tiger_line_id": "60170758",
+     "side": "L",
+     "state_fips": "34",
+     "county_fips": "021",
+     "tract": "004000",
+     "block": "4005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "190 Witherspoon St",
+    "city": "Princeton",
+    "state": "NJ",
+    "zip": "",
+    "from": "listing source",
+    "line": "190 Witherspoon St, Princeton, NJ"
+   },
+   "point": {
+    "lat": 40.354779,
+    "lon": -74.662037,
+    "match": "Exact"
+   }
+  },
   "nj-source-of-knowledge": {
    "site": {
     "street": "867 Broad Street / Kenneth a Gibson Blvd",
@@ -70724,6 +72367,78 @@
     "lat": 43.110402,
     "lon": -79.053967,
     "match": "Non_Exact"
+   }
+  },
+  "ny-r11-eastville-community-historical-society": {
+   "site": {
+    "street": "139 Hampton St",
+    "city": "Sag Harbor",
+    "state": "NY",
+    "zip": "11963",
+    "url": "https://www.eastvillehistorical.org/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "112596518",
+    "NAME": "EASTVILLE COMMUNITY HISTORICAL SOCIETY",
+    "STREET": "PO BOX 2036",
+    "CITY": "SAG HARBOR",
+    "STATE": "NY",
+    "ZIP": "11963-0999",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "198206",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "119000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "155409",
+    "INCOME_AMT": "198960",
+    "REVENUE_AMT": "198718",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ny.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "139 Hampton St, Sag Harbor, NY, 11963",
+     "type": "Exact",
+     "matched": "139 HAMPTON ST, SAG HARBOR, NY, 11963",
+     "lat": 40.996021,
+     "lon": -72.283952,
+     "tiger_line_id": "113960076",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "103",
+     "tract": "200903",
+     "block": "1038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "139 Hampton St",
+    "city": "Sag Harbor",
+    "state": "NY",
+    "zip": "11963",
+    "from": "listing source",
+    "line": "139 Hampton St, Sag Harbor, NY 11963"
+   },
+   "point": {
+    "lat": 40.996021,
+    "lon": -72.283952,
+    "match": "Exact"
    }
   },
   "ny-r6-a-j-williams-myers-african-roots-center": {
@@ -80188,6 +81903,49 @@
     "match": "Non_Exact"
    }
   },
+  "oh-greene-county-health": {
+   "site": {
+    "street": "360 Wilson Drive",
+    "city": "Xenia",
+    "state": "OH",
+    "zip": "45385",
+    "how": "street address printed on the page",
+    "url": "https://www.gcph.info",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "360 Wilson Drive, Xenia, OH, 45385",
+     "type": "Exact",
+     "matched": "360 WILSON DR, XENIA, OH, 45385",
+     "lat": 39.699433,
+     "lon": -83.926144,
+     "tiger_line_id": "637167612",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "057",
+     "tract": "240500",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "360 Wilson Drive",
+    "city": "Xenia",
+    "state": "OH",
+    "zip": "45385",
+    "from": "own website",
+    "line": "360 Wilson Drive, Xenia, OH 45385"
+   },
+   "point": {
+    "lat": 39.699433,
+    "lon": -83.926144,
+    "match": "Exact"
+   }
+  },
   "oh-hamilton-booker-t-washington-center": {
    "site": {
     "street": "1140 S Front Street",
@@ -81398,6 +83156,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-13"
     }
+   }
+  },
+  "oh-perry-county-ogs-collection": {
+   "site": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "how": "street address printed on the page",
+    "url": "https://www.pcdl.org/content/genealogy-local-history-collection-pcdl",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
+     "type": "Exact",
+     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
+     "lat": 39.713817,
+     "lon": -82.205983,
+     "tiger_line_id": "37366371",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "127",
+     "tract": "966200",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "from": "own website",
+    "line": "117 S. Jackson Street, New Lexington, OH 43764"
+   },
+   "point": {
+    "lat": 39.713817,
+    "lon": -82.205983,
+    "match": "Exact"
    }
   },
   "oh-plymc-genealogy": {
@@ -90255,49 +92056,6 @@
     "lat": 39.99106,
     "lon": -75.148419,
     "match": "Non_Exact"
-   }
-  },
-  "rendville-historic-preservation-society": {
-   "site": {
-    "street": "117 South Jackson St",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "how": "street address printed on the page",
-    "url": "https://u.osu.edu/rendvillecemetery/researching-rendville-resources",
-    "read": "2026-12-13"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "117 South Jackson St, New Lexington, OH, 43764",
-     "type": "Exact",
-     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
-     "lat": 39.713817,
-     "lon": -82.205983,
-     "tiger_line_id": "37366371",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "127",
-     "tract": "966200",
-     "block": "4017",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-13"
-    }
-   },
-   "address": {
-    "street": "117 South Jackson St",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "from": "own website",
-    "line": "117 South Jackson St, New Lexington, OH 43764"
-   },
-   "point": {
-    "lat": 39.713817,
-    "lon": -82.205983,
-    "match": "Exact"
    }
   },
   "ri-african-american-museum-of-rhode-island": {
@@ -100763,6 +102521,1337 @@
     "match": "Exact"
    }
   },
+  "tx-r11-bishop-college-site-marshall-campus": {
+   "site": {
+    "street": "301 N Bishop St",
+    "city": "Marshall",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "301 N Bishop St, Marshall, TX, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "tx-r11-carter-undertaking-company-green-book-site": {
+   "site": {
+    "street": "601 N Center St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "601 N Center St, San Antonio, TX, ",
+     "type": "Non_Exact",
+     "matched": "601 N CENTER, SAN ANTONIO, TX, 78202",
+     "lat": 29.42251,
+     "lon": -98.473186,
+     "tiger_line_id": "101528028",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "191900",
+     "block": "3028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "601 N Center St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "601 N Center St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.42251,
+    "lon": -98.473186,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-catholic-interracial-council-green-book-site": {
+   "site": {
+    "street": "1739 Clower St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1739 Clower St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "1739 CLOWER ST, SAN ANTONIO, TX, 78201",
+     "lat": 29.477724,
+     "lon": -98.523372,
+     "tiger_line_id": "101513331",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "190601",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1739 Clower St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1739 Clower St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.477724,
+    "lon": -98.523372,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-conroe-normal-and-industrial-college-site": {
+   "site": {
+    "street": "610 N 10th St",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 N 10th St, Conroe, TX, ",
+     "type": "Exact",
+     "matched": "610 N 10TH ST, CONROE, TX, 77301",
+     "lat": 30.318195,
+     "lon": -95.446388,
+     "tiger_line_id": "79276087",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "339",
+     "tract": "693903",
+     "block": "1028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "610 N 10th St",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "610 N 10th St, Conroe, TX"
+   },
+   "point": {
+    "lat": 30.318195,
+    "lon": -95.446388,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-davis-scott-family-ymca": {
+   "site": {
+    "street": "1213 Iowa St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1213 Iowa St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "1213 IOWA ST, SAN ANTONIO, TX, 78203",
+     "lat": 29.412071,
+     "lon": -98.463024,
+     "tiger_line_id": "101529349",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130200",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1213 Iowa St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1213 Iowa St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.412071,
+    "lon": -98.463024,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-deluxe-hotel-green-book-site": {
+   "site": {
+    "street": "628 E Commerce St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "628 E Commerce St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "628 E COMMERCE ST, SAN ANTONIO, TX, 78205",
+     "lat": 29.4235,
+     "lon": -98.487028,
+     "tiger_line_id": "101526555",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "110100",
+     "block": "1108",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "628 E Commerce St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "628 E Commerce St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.4235,
+    "lon": -98.487028,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-dr-beadie-eugene-connor-office-green-book-site": {
+   "site": {
+    "street": "607 San Jacinto St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "607 San Jacinto St, Austin, TX, ",
+     "type": "Non_Exact",
+     "matched": "607 SAN JACINTO BLVD, AUSTIN, TX, 78701",
+     "lat": 30.26748,
+     "lon": -97.740273,
+     "tiger_line_id": "63946491",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "001101",
+     "block": "1035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "607 San Jacinto St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "607 San Jacinto St, Austin, TX"
+   },
+   "point": {
+    "lat": 30.26748,
+    "lon": -97.740273,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-dr-charles-austin-whittier-office-green-book-site": {
+   "site": {
+    "street": "928 E Crockett St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "928 E Crockett St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "928 E CROCKETT ST, SAN ANTONIO, TX, 78202",
+     "lat": 29.423693,
+     "lon": -98.474284,
+     "tiger_line_id": "101528010",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "191900",
+     "block": "1056",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "928 E Crockett St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "928 E Crockett St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.423693,
+    "lon": -98.474284,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-fred-brock-american-legion-post-no-428-green-book-site": {
+   "site": {
+    "street": "2000 E Commerce St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2000 E Commerce St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "2000 E COMMERCE ST, SAN ANTONIO, TX, 78203",
+     "lat": 29.419357,
+     "lon": -98.465314,
+     "tiger_line_id": "101528632",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130200",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2000 E Commerce St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2000 E Commerce St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.419357,
+    "lon": -98.465314,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-galveston-african-american-lifeguards-historical-marker": {
+   "site": {
+    "street": "2700-2798 Seawall Blvd",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "77550",
+    "url": "https://www.visitgalveston.com/things-to-do/history-heritage/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2700-2798 Seawall Blvd, Galveston, TX, 77550",
+     "type": "Non_Exact",
+     "matched": "2798 SEAWALL BLVD, GALVESTON, TX, 77550",
+     "lat": 29.286288,
+     "lon": -94.793601,
+     "tiger_line_id": "96680284",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724101",
+     "block": "1043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2700-2798 Seawall Blvd",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "77550",
+    "from": "listing source",
+    "line": "2700-2798 Seawall Blvd, Galveston, TX 77550"
+   },
+   "point": {
+    "lat": 29.286288,
+    "lon": -94.793601,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-guadalupe-college-site": {
+   "site": {
+    "street": "550 Brackenridge Lane",
+    "city": "Seguin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "550 Brackenridge Lane, Seguin, TX, ",
+     "type": "Exact",
+     "matched": "550 BRACKENRIDGE LN, SEGUIN, TX, 78155",
+     "lat": 29.560984,
+     "lon": -98.002838,
+     "tiger_line_id": "653857881",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "187",
+     "tract": "210805",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "550 Brackenridge Lane",
+    "city": "Seguin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "550 Brackenridge Lane, Seguin, TX"
+   },
+   "point": {
+    "lat": 29.560984,
+    "lon": -98.002838,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-harry-v-burns-naacp-office-green-book-site": {
+   "site": {
+    "street": "423 Belmont St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "423 Belmont St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "423 BELMONT ST, SAN ANTONIO, TX, 78202",
+     "lat": 29.420403,
+     "lon": -98.453976,
+     "tiger_line_id": "101530931",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130500",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "423 Belmont St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "423 Belmont St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.420403,
+    "lon": -98.453976,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-historic-deluxe-theater": {
+   "site": {
+    "street": "701 Avenida de las Americas",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77010",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visithoustontexas.com/#organization",
+     "name": "Houston First Corporation",
+     "url": "https://www.visithoustontexas.com/",
+     "telephone": "713-853-8100",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "701 Avenida de las Americas",
+      "addressLocality": "Houston",
+      "addressRegion": "Texas",
+      "postalCode": "77010"
+     }
+    },
+    "url": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "701 Avenida de las Americas, Houston, TX, 77010",
+     "type": "Exact",
+     "matched": "701 AVE DE LAS AMERICAS, HOUSTON, TX, 77010",
+     "lat": 29.755161,
+     "lon": -95.356556,
+     "tiger_line_id": "625665612",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "100001",
+     "block": "2081",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "701 Avenida de las Americas",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77010",
+    "from": "own website",
+    "line": "701 Avenida de las Americas, Houston, TX 77010"
+   },
+   "point": {
+    "lat": 29.755161,
+    "lon": -95.356556,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-kathlyn-joy-gilliam-museum": {
+   "irs_bmf": {
+    "EIN": "460856461",
+    "NAME": "KATHLYN JOY GILLIAM MUSEUM",
+    "CITY": "DALLAS",
+    "STATE": "TX",
+    "ZIP": "75215-3664",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1270",
+    "RULING": "201411",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A52",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "tx-r11-king-funeral-home-green-book-site": {
+   "site": {
+    "street": "1107 E 6th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1107 E 6th St, Austin, TX, ",
+     "type": "Exact",
+     "matched": "1107 E 6TH ST, AUSTIN, TX, 78702",
+     "lat": 30.264653,
+     "lon": -97.731456,
+     "tiger_line_id": "63946728",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "000902",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1107 E 6th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1107 E 6th St, Austin, TX"
+   },
+   "point": {
+    "lat": 30.264653,
+    "lon": -97.731456,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-kirk-courts-motel-green-book-site": {
+   "site": {
+    "street": "2121 Kirk",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2121 Kirk, Houston, TX, ",
+     "type": "Non_Exact",
+     "matched": "2121 KIRK ST, HOUSTON, TX, 77026",
+     "lat": 29.783317,
+     "lon": -95.326375,
+     "tiger_line_id": "96418706",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "211102",
+     "block": "3035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2121 Kirk",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2121 Kirk, Houston, TX"
+   },
+   "point": {
+    "lat": 29.783317,
+    "lon": -95.326375,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-mamie-s-restaurant-green-book-site": {
+   "site": {
+    "street": "1833 E Houston St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1833 E Houston St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "1833 E HOUSTON ST, SAN ANTONIO, TX, 78202",
+     "lat": 29.425107,
+     "lon": -98.468761,
+     "tiger_line_id": "101528449",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "191900",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1833 E Houston St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1833 E Houston St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.425107,
+    "lon": -98.468761,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-mary-allen-junior-college-site": {
+   "site": {
+    "street": "1042 N 4th St",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1042 N 4th St, Crockett, TX, ",
+     "type": "Exact",
+     "matched": "1042 N 4TH ST, CROCKETT, TX, 75835",
+     "lat": 31.32779,
+     "lon": -95.459804,
+     "tiger_line_id": "21990894",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "225",
+     "tract": "950300",
+     "block": "3027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1042 N 4th St",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1042 N 4th St, Crockett, TX"
+   },
+   "point": {
+    "lat": 31.32779,
+    "lon": -95.459804,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-mary-allen-museum": {
+   "site": {
+    "street": "1503 S Fourth St",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1503 S Fourth St, Crockett, TX, ",
+     "type": "Exact",
+     "matched": "1503 S 4TH ST, CROCKETT, TX, 75835",
+     "lat": 31.298519,
+     "lon": -95.461072,
+     "tiger_line_id": "21990320",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "225",
+     "tract": "950400",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1503 S Fourth St",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1503 S Fourth St, Crockett, TX"
+   },
+   "point": {
+    "lat": 31.298519,
+    "lon": -95.461072,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-mingo-motel-green-book-site": {
+   "site": {
+    "street": "4749 Reed",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4749 Reed, Houston, TX, ",
+     "type": "Non_Exact",
+     "matched": "4749 REED RD, HOUSTON, TX, 77033",
+     "lat": 29.658439,
+     "lon": -95.354039,
+     "tiger_line_id": "96599573",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "331900",
+     "block": "1024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "4749 Reed",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "4749 Reed, Houston, TX"
+   },
+   "point": {
+    "lat": 29.658439,
+    "lon": -95.354039,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-moorland-ymca-building": {
+   "site": {
+    "street": "2700 Flora St",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2700 Flora St, Dallas, TX, ",
+     "type": "Exact",
+     "matched": "2700 FLORA ST, DALLAS, TX, 75201",
+     "lat": 32.792325,
+     "lon": -96.794566,
+     "tiger_line_id": "103182099",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "001705",
+     "block": "1039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "2700 Flora St",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2700 Flora St, Dallas, TX"
+   },
+   "point": {
+    "lat": 32.792325,
+    "lon": -96.794566,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-norris-wright-cuney-park": {
+   "site": {
+    "street": "718 41st St",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "718 41st St, Galveston, TX, ",
+     "type": "Exact",
+     "matched": "718 41ST ST, GALVESTON, TX, 77550",
+     "lat": 29.297213,
+     "lon": -94.813444,
+     "tiger_line_id": "96679267",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724600",
+     "block": "1039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "718 41st St",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "718 41st St, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.297213,
+    "lon": -94.813444,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-pan-african-cultural-festival-and-kwanzaa-market": {
+   "site": {
+    "street": "110 Losoya St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitsanantonio.com/#organization",
+     "name": "Visit San Antonio",
+     "url": "https://www.visitsanantonio.com/",
+     "telephone": "210-207-6700",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "110 Losoya St",
+      "addressLocality": "San Antonio",
+      "addressRegion": "Texas",
+      "postalCode": "78205"
+     }
+    },
+    "url": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "110 Losoya St, San Antonio, TX, 78205",
+     "type": "Exact",
+     "matched": "110 LOSOYA ST, SAN ANTONIO, TX, 78205",
+     "lat": 29.426164,
+     "lon": -98.487884,
+     "tiger_line_id": "101526516",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "110100",
+     "block": "1077",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "110 Losoya St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "from": "own website",
+    "line": "110 Losoya St, San Antonio, TX 78205"
+   },
+   "point": {
+    "lat": 29.426164,
+    "lon": -98.487884,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-paul-quinn-college-original-waco-campus-site": {
+   "site": {
+    "street": "1010 Elm Ave",
+    "city": "Waco",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1010 Elm Ave, Waco, TX, ",
+     "type": "Exact",
+     "matched": "1010 ELM AVE, WACO, TX, 76704",
+     "lat": 31.56951,
+     "lon": -97.12078,
+     "tiger_line_id": "146737862",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "309",
+     "tract": "001500",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1010 Elm Ave",
+    "city": "Waco",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1010 Elm Ave, Waco, TX"
+   },
+   "point": {
+    "lat": 31.56951,
+    "lon": -97.12078,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-pine-street-ywca-building-myra-davis-hemmings-resource-cente": {
+   "site": {
+    "street": "328 N Pine St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ywcas-african-american",
+    "read": "2026-11-21"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "328 N Pine St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "328 N PINE ST, SAN ANTONIO, TX, 78202",
+     "lat": 29.423327,
+     "lon": -98.470185,
+     "tiger_line_id": "101528456",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "191900",
+     "block": "3013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "328 N Pine St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "328 N Pine St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.423327,
+    "lon": -98.470185,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-ralston-drugs-green-book-site": {
+   "site": {
+    "street": "3318 Lyons",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3318 Lyons, Houston, TX, ",
+     "type": "Non_Exact",
+     "matched": "3318 LYONS AVE, HOUSTON, TX, 77020",
+     "lat": 29.775909,
+     "lon": -95.33735,
+     "tiger_line_id": "96069186",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "211301",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "3318 Lyons",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "3318 Lyons, Houston, TX"
+   },
+   "point": {
+    "lat": 29.775909,
+    "lon": -95.33735,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r11-samuel-huston-college-site": {
+   "site": {
+    "street": "800 E 12th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "800 E 12th St, Austin, TX, ",
+     "type": "Exact",
+     "matched": "800 E 12TH ST, AUSTIN, TX, 78702",
+     "lat": 30.271934,
+     "lon": -97.731831,
+     "tiger_line_id": "63946672",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "000803",
+     "block": "3035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "800 E 12th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "800 E 12th St, Austin, TX"
+   },
+   "point": {
+    "lat": 30.271934,
+    "lon": -97.731831,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-sankofa-kitchen": {
+   "site": {
+    "street": "4141 West Wheatland Road",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75237-3312",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "Restaurant",
+     "name": "Sankofa Kitchen",
+     "image": "https://static.wixstatic.com/media/b6e1b3_89c2632d9858439ca6f5c7ed10dc8ebf~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75237-3312",
+      "streetAddress": "4141 West Wheatland Road"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "32.6478676",
+      "longitude": "-96.8872325"
+     },
+     "url": "https://www.sankofakitchen.com",
+     "telephone": "9722960940",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Tuesday",
+       "opens": "11:00",
+       "closes": "20:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Wednesday",
+       "opens": "11:00",
+       "closes": "20:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Thursday",
+       "opens": "11:00",
+       "closes": "20:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Friday",
+       "opens": "11:00",
+       "closes": "20:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Saturday",
+       "opens": "11:00",
+       "closes": "20:00"
+      }
+     ],
+     "acceptsReservations": "True"
+    },
+    "url": "https://www.sankofakitchen.com/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "4141 West Wheatland Road, Dallas, TX, 75237-3312",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   }
+  },
+  "tx-r11-southern-dinette-green-book-site": {
+   "site": {
+    "street": "1010 E 11th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1010 E 11th St, Austin, TX, ",
+     "type": "Exact",
+     "matched": "1010 E 11TH ST, AUSTIN, TX, 78702",
+     "lat": 30.269434,
+     "lon": -97.729744,
+     "tiger_line_id": "63946686",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "000804",
+     "block": "2031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1010 E 11th St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1010 E 11th St, Austin, TX"
+   },
+   "point": {
+    "lat": 30.269434,
+    "lon": -97.729744,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-the-keyhole-green-book-site": {
+   "site": {
+    "street": "1619 W Poplar St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1619 W Poplar St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "1619 W POPLAR ST, SAN ANTONIO, TX, 78207",
+     "lat": 29.439753,
+     "lon": -98.51428,
+     "tiger_line_id": "101517244",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "170101",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "1619 W Poplar St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1619 W Poplar St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.439753,
+    "lon": -98.51428,
+    "match": "Exact"
+   }
+  },
+  "tx-r11-trinity-street-branch-ymca-building-sol-white-building": {
+   "site": {
+    "street": "695 Forsythe St",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "695 Forsythe St, Beaumont, TX, ",
+     "type": "Exact",
+     "matched": "695 FORSYTHE ST, BEAUMONT, TX, 77701",
+     "lat": 30.079268,
+     "lon": -94.100169,
+     "tiger_line_id": "73856593",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "011700",
+     "block": "2099",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    }
+   },
+   "address": {
+    "street": "695 Forsythe St",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "695 Forsythe St, Beaumont, TX"
+   },
+   "point": {
+    "lat": 30.079268,
+    "lon": -94.100169,
+    "match": "Exact"
+   }
+  },
   "tx-r6-avenue-l-missionary-baptist-church": {
    "site": {
     "street": "2612 Avenue L",
@@ -110783,6 +113872,15 @@
    }
   },
   "wi-urban-league-greater-madison": {
+   "site": {
+    "street": "2352 S Park St",
+    "city": "Madison",
+    "state": "WI",
+    "zip": "53713",
+    "how": "street address printed on the page",
+    "url": "https://www.ulgm.org/",
+    "read": "2026-12-13"
+   },
    "irs_bmf": {
     "EIN": "391098146",
     "NAME": "URBAN LEAGUE OF GREATER MADISON INC",
@@ -110814,6 +113912,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2352 S Park St, Madison, WI, 53713",
+     "type": "Exact",
+     "matched": "2352 S PARK ST, MADISON, WI, 53713",
+     "lat": 43.040323,
+     "lon": -89.394092,
+     "tiger_line_id": "647209191",
+     "side": "R",
+     "state_fips": "55",
+     "county_fips": "025",
+     "tract": "001401",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-13"
+    },
     "bmf": {
      "status": "Match",
      "input": "2222 S PARK ST STE 200, Madison, WI, 53713",
@@ -110833,16 +113948,16 @@
     }
    },
    "address": {
-    "street": "2222 S PARK ST STE 200",
+    "street": "2352 S Park St",
     "city": "Madison",
     "state": "WI",
     "zip": "53713",
-    "from": "IRS record",
-    "line": "2222 S PARK ST STE 200, Madison, WI 53713"
+    "from": "own website",
+    "line": "2352 S Park St, Madison, WI 53713"
    },
    "point": {
-    "lat": 43.041542,
-    "lon": -89.394108,
+    "lat": 43.040323,
+    "lon": -89.394092,
     "match": "Exact"
    }
   },
