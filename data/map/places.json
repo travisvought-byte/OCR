@@ -3853,11 +3853,46 @@
 "Westchester"
 ]
 ],
+"IN|Angola, Indiana": [
+[
+41.6348,
+-84.9994,
+"Angola"
+]
+],
+"IN|Atlanta, Indiana": [
+[
+40.2153,
+-86.0264,
+"Atlanta"
+]
+],
 "IN|Bloomington, Indiana": [
 [
 39.1653,
 -86.5264,
 "Bloomington"
+]
+],
+"IN|Columbus, Indiana": [
+[
+39.2014,
+-85.9214,
+"Columbus"
+]
+],
+"IN|Corydon, Indiana": [
+[
+38.212,
+-86.1219,
+"Corydon"
+]
+],
+"IN|Crawfordsville, Indiana": [
+[
+40.0412,
+-86.8744,
+"Crawfordsville"
 ]
 ],
 "IN|East Chicago, Indiana": [
@@ -3881,11 +3916,19 @@
 "Fishers"
 ]
 ],
+"IN|Flat Rock, Indiana": [],
 "IN|Fort Wayne, Indiana": [
 [
 41.1306,
 -85.1289,
 "Fort Wayne"
+]
+],
+"IN|Fountain City, Indiana": [
+[
+39.9556,
+-84.9175,
+"Fountain City"
 ]
 ],
 "IN|Gary, Indiana": [
@@ -3902,11 +3945,25 @@
 "Greencastle"
 ]
 ],
+"IN|Hammond, Indiana": [
+[
+41.5834,
+-87.5,
+"Hammond"
+]
+],
 "IN|Indianapolis, Indiana": [
 [
 39.7684,
 -86.158,
 "Indianapolis"
+]
+],
+"IN|Jeffersonville, Indiana": [
+[
+38.2776,
+-85.7372,
+"Jeffersonville"
 ]
 ],
 "IN|Jeffersonvlle, Indiana": [],
@@ -3924,11 +3981,34 @@
 "Lafayette"
 ]
 ],
+"IN|Lancaster, Indiana": [],
+"IN|Lyles Station, Indiana": [],
+"IN|Madison, Indiana": [
+[
+38.7359,
+-85.38,
+"Madison"
+]
+],
+"IN|Marion, Indiana": [
+[
+40.5584,
+-85.6591,
+"Marion"
+]
+],
 "IN|Merrillville, Indiana": [
 [
 41.4828,
 -87.3328,
 "Merrillville"
+]
+],
+"IN|Michigan City, Indiana": [
+[
+41.7075,
+-86.895,
+"Michigan City"
 ]
 ],
 "IN|Mishawaka, Indiana": [
@@ -3943,6 +4023,27 @@
 40.1934,
 -85.3864,
 "Muncie"
+]
+],
+"IN|New Albany, Indiana": [
+[
+38.2856,
+-85.8241,
+"New Albany"
+]
+],
+"IN|North Liberty, Indiana": [
+[
+41.5342,
+-86.4272,
+"North Liberty"
+]
+],
+"IN|Seymour, Indiana": [
+[
+38.9592,
+-85.8902,
+"Seymour"
 ]
 ],
 "IN|South Bend, Indiana": [
@@ -3965,6 +4066,20 @@
 39.4667,
 -87.4139,
 "Terre Haute"
+]
+],
+"IN|Thorntown, Indiana": [
+[
+40.1295,
+-86.6067,
+"Thorntown"
+]
+],
+"IN|Union City, Indiana": [
+[
+40.202,
+-84.8091,
+"Union City"
 ]
 ],
 "KS|Fort Leavnwrth, Kansas": [],
@@ -5428,6 +5543,13 @@
 "Westbrook"
 ]
 ],
+"MI|Addison, Michigan": [
+[
+41.9864,
+-84.3472,
+"Addison"
+]
+],
 "MI|Ann Arbor, Michigan": [
 [
 42.2776,
@@ -5457,6 +5579,7 @@
 "Caledonia"
 ]
 ],
+"MI|Calvin Township, Michigan": [],
 "MI|Clawson, Michigan": [
 [
 42.5334,
@@ -7780,6 +7903,20 @@
 "Carson City"
 ]
 ],
+"NV|Genoa, Nevada": [
+[
+39.0044,
+-119.8471,
+"Genoa"
+]
+],
+"NV|Goldfield, Nevada": [
+[
+37.7085,
+-117.2356,
+"Goldfield"
+]
+],
 "NV|Henderson, Nevada": [
 [
 36.0397,
@@ -7849,6 +7986,13 @@
 ]
 ],
 "NV|Statewide": [],
+"NV|Virginia City, Nevada": [
+[
+39.3096,
+-119.6496,
+"Virginia City"
+]
+],
 "NY|Albany, New York": [
 [
 42.6526,
@@ -7875,6 +8019,13 @@
 42.9317,
 -76.5661,
 "Auburn"
+]
+],
+"NY|Ausable Chasm, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Bay Shore, New York": [
@@ -8213,6 +8364,13 @@
 "Lawrence"
 ]
 ],
+"NY|Long Island, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Manhattan, New York": [
 [
 40.7834,
@@ -8225,6 +8383,13 @@
 42.692,
 -73.7246,
 "Menands"
+]
+],
+"NY|Mexico, New York": [
+[
+43.4595,
+-76.2288,
+"Mexico"
 ]
 ],
 "NY|Mid-Hudson Valley, New York": [
@@ -8366,6 +8531,13 @@
 41.2901,
 -73.9204,
 "Peekskill"
+]
+],
+"NY|Peterboro, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Petersburg, New York": [
@@ -8794,6 +8966,13 @@
 "Bala Cynwyd"
 ]
 ],
+"PA|Berwyn, Pennsylvania": [
+[
+40.0448,
+-75.4388,
+"Berwyn"
+]
+],
 "PA|Bethlehem, Pennsylvania": [
 [
 40.6259,
@@ -8955,6 +9134,13 @@
 "Fort Washington"
 ]
 ],
+"PA|Gettysburg, Pennsylvania": [
+[
+39.8309,
+-77.2311,
+"Gettysburg"
+]
+],
 "PA|Glenmoore, Pennsylvania": [],
 "PA|Glenolden, Pennsylvania": [
 [
@@ -8984,7 +9170,28 @@
 "Homestead"
 ]
 ],
+"PA|Jenkintown, Pennsylvania": [
+[
+40.0959,
+-75.1252,
+"Jenkintown"
+]
+],
+"PA|Johnstown, Pennsylvania": [
+[
+40.3267,
+-78.922,
+"Johnstown"
+]
+],
 "PA|Kennett SQ, Pennsylvania": [],
+"PA|King of Prussia, Pennsylvania": [
+[
+40.0893,
+-75.396,
+"King of Prussia"
+]
+],
 "PA|Lancaster, Pennsylvania": [
 [
 40.0379,
@@ -9028,6 +9235,13 @@
 ]
 ],
 "PA|New Kingstown, Pennsylvania": [],
+"PA|Newtown, Pennsylvania": [
+[
+40.2293,
+-74.9368,
+"Newtown"
+]
+],
 "PA|Norristown, Pennsylvania": [
 [
 40.1215,
@@ -9043,6 +9257,7 @@
 "Penn Hills"
 ]
 ],
+"PA|Pennsylvania": [],
 "PA|Phila, Pennsylvania": [],
 "PA|Philadelphia region, Pennsylvania (also southern New Jersey and northern Delaware)": [
 [
@@ -9122,11 +9337,32 @@
 ]
 ],
 "PA|Statewide": [],
+"PA|Steelton, Pennsylvania": [
+[
+40.2354,
+-76.8414,
+"Steelton"
+]
+],
+"PA|Stroudsburg, Pennsylvania": [
+[
+40.9868,
+-75.1946,
+"Stroudsburg"
+]
+],
 "PA|Susquehanna County, Pennsylvania": [
 [
 41.9434,
 -75.5996,
 "Susquehanna"
+]
+],
+"PA|Washington, Pennsylvania": [
+[
+40.174,
+-80.2462,
+"Washington"
 ]
 ],
 "PA|Wayne, Pennsylvania": [
@@ -9144,6 +9380,13 @@
 ]
 ],
 "PA|Westtown, Pennsylvania": [],
+"PA|Wrightsville, Pennsylvania": [
+[
+40.0256,
+-76.53,
+"Wrightsville"
+]
+],
 "PA|York, Pennsylvania": [
 [
 39.9626,
@@ -9836,6 +10079,13 @@
 "Albany"
 ]
 ],
+"TX|Allen, Texas": [
+[
+33.1032,
+-96.6706,
+"Allen"
+]
+],
 "TX|Amarillo, Texas": [
 [
 35.222,
@@ -9998,6 +10248,13 @@
 "Crosby"
 ]
 ],
+"TX|Cypress, Texas": [
+[
+29.9691,
+-95.6972,
+"Cypress"
+]
+],
 "TX|DFW Airport, Texas": [],
 "TX|Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas": [
 [
@@ -10067,6 +10324,13 @@
 32.7254,
 -97.3208,
 "Fort Worth"
+]
+],
+"TX|Friendswood, Texas": [
+[
+29.5294,
+-95.201,
+"Friendswood"
 ]
 ],
 "TX|Frisco, Texas": [
@@ -10160,6 +10424,13 @@
 "Jacksboro"
 ]
 ],
+"TX|Jefferson County, Texas": [
+[
+32.7574,
+-94.3452,
+"Jefferson"
+]
+],
 "TX|Katy, Texas": [
 [
 29.7858,
@@ -10202,6 +10473,13 @@
 33.0462,
 -96.9942,
 "Lewisville"
+]
+],
+"TX|Linden, Texas": [
+[
+33.0123,
+-94.3655,
+"Linden"
 ]
 ],
 "TX|Lockhart, Texas": [
@@ -10286,6 +10564,13 @@
 31.6035,
 -94.6555,
 "Nacogdoches"
+]
+],
+"TX|Navasota, Texas": [
+[
+30.388,
+-96.0877,
+"Navasota"
 ]
 ],
 "TX|New Boston, Texas": [
@@ -10393,6 +10678,13 @@
 "San Antonio"
 ]
 ],
+"TX|San Benito, Texas": [
+[
+26.1326,
+-97.6311,
+"San Benito"
+]
+],
 "TX|San Marcos, Texas": [
 [
 29.8833,
@@ -10431,6 +10723,13 @@
 ]
 ],
 "TX|Statewide": [],
+"TX|Sugar Land, Texas": [
+[
+29.6197,
+-95.635,
+"Sugar Land"
+]
+],
 "TX|Terrell, Texas": [
 [
 32.736,

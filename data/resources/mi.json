@@ -827,5 +827,1131 @@
   "url": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-second-baptist-church-of-detroit",
+  "name": "Second Baptist Church of Detroit",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1836, it is described by Visit Detroit as the oldest Black-established church in the Midwest and a former Underground Railroad station. The church lists its address as 441 Monroe Street.",
+  "who": "Detroit families, students and visitors",
+  "start": "Call the church to ask about Underground Railroad tours.",
+  "phone": "(313) 961-0920",
+  "url": "https://www.secondbaptistdetroit.org/about-us",
+  "source": "https://www.secondbaptistdetroit.org/about-us",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "441 Monroe St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48226"
+  }
+ },
+ {
+  "id": "mi-r6-elmwood-cemetery",
+  "name": "Elmwood Cemetery",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic cemetery recognized in the National Park Service Network to Freedom, where Underground Railroad figures and notable Black Detroiters are buried. It offers a self-guided map of Underground Railroad participants.",
+  "who": "Detroit families, students and visitors",
+  "start": "Pick up or download the self-guided Underground Railroad map before visiting.",
+  "phone": "(313) 567-3453",
+  "url": "https://www.elmwoodhistoriccemetery.org/",
+  "source": "https://www.elmwoodhistoriccemetery.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1200 Elmwood Ave.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48207"
+  }
+ },
+ {
+  "id": "mi-r6-shrine-of-the-black-madonna-detroit",
+  "name": "Shrine of the Black Madonna (Detroit)",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A church founded in 1967 with a cultural center and bookstore focused on Black history and culture. Visit Detroit lists it at 7625 Linwood St.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the bookstore or check the church's website for hours.",
+  "phone": "",
+  "url": "https://www.shrineoftheblackmadonna1.org/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7625 Linwood St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48206"
+  }
+ },
+ {
+  "id": "mi-r6-historic-masjid-wali-muhammad",
+  "name": "Historic Masjid Wali Muhammad",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A mosque founded in 1930 that began as the first temple of the Nation of Islam and later became a Sunni Muslim congregation. It is a designated historic site.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check its website for visiting hours and events.",
+  "phone": "(313) 868-2131",
+  "url": "https://www.historicmwm.com/",
+  "source": "https://www.historicmwm.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "11529 Linwood St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48206"
+  }
+ },
+ {
+  "id": "mi-r6-king-solomon-baptist-church",
+  "name": "King Solomon Baptist Church",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Baptist church founded in 1926 whose auditorium hosted Malcolm X's 1963 'Message to the Grass Roots' speech; it was listed in the National Register in 2015. Visit Detroit lists it at 6100 14th St.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the site or check the source page for access before you go.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6100 14th St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48208"
+  }
+ },
+ {
+  "id": "mi-r6-dr-ossian-sweet-house",
+  "name": "Dr. Ossian Sweet House",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home at the center of a 1925 mob attack on a Black family that led to a landmark self-defense trial. Visit Detroit lists it at 2905 Garland St.",
+  "who": "Detroit families, students and visitors",
+  "start": "View it from the street; it is not listed as open for tours.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2905 Garland St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48214"
+  }
+ },
+ {
+  "id": "mi-r6-detroit-plaindealer-offices-site",
+  "name": "Detroit Plaindealer Offices (site)",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former office of an independent 19th-century African American newspaper, according to Visit Detroit, which lists it at 1114 Washington Blvd.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the site or check the source page for access before you go.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1114 Washington Blvd.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48226"
+  }
+ },
+ {
+  "id": "mi-r6-algiers-motel-site",
+  "name": "Algiers Motel Site",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The location of the 1967 incident during the Detroit rebellion in which three people were killed. Visit Detroit lists it at 8301 Woodward Ave.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the site or check the source page for access before you go.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8301 Woodward Ave.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48202"
+  }
+ },
+ {
+  "id": "mi-r6-elizabeth-denison-forth-house",
+  "name": "Elizabeth Denison Forth House",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of a formerly enslaved woman who became a property owner and donated to build a church; Visit Detroit says it is a Michigan Historic Site at 328 Macomb.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the site or check the source page for access before you go.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "328 Macomb St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48226"
+  }
+ },
+ {
+  "id": "mi-r6-plowshares-theatre-company",
+  "name": "Plowshares Theatre Company",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A professional theatre company founded in 1989 that describes itself as Michigan's only professional African American theatre.",
+  "who": "Theatre-goers and artists in the Detroit area",
+  "start": "Check its website for the current season and tickets.",
+  "phone": "(313) 744-3181",
+  "url": "https://www.plowsharestheatre.org/",
+  "source": "https://www.plowsharestheatre.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "440 Burroughs St., Suite 525",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48202"
+  }
+ },
+ {
+  "id": "mi-r6-submerge-records-underground-resistance",
+  "name": "Submerge Records (Underground Resistance)",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Headquarters of Underground Resistance and home to a Detroit techno museum that is open by appointment, per Visit Detroit.",
+  "who": "Music fans and visitors in Detroit",
+  "start": "Contact Submerge to book an appointment before visiting.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3000 E. Grand Blvd.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48202"
+  }
+ },
+ {
+  "id": "mi-r6-motown-museum-hitsville-u-s-a",
+  "name": "Motown Museum (Hitsville U.S.A.)",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The museum at the birthplace of Motown, including Studio A where many Motown hits were recorded.",
+  "who": "Detroit families, students and visitors",
+  "start": "Buy timed tickets on its website before visiting.",
+  "phone": "(313) 875-2264",
+  "url": "https://www.motownmuseum.org/",
+  "source": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2648 W. Grand Blvd.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48208"
+  }
+ },
+ {
+  "id": "mi-r6-dabls-mbad-african-bead-museum",
+  "name": "Dabls MBAD African Bead Museum",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and bead gallery with African beads, sculpture and outdoor art installations on Detroit's west side.",
+  "who": "Detroit families, students and visitors",
+  "start": "Call ahead for hours and guided tours.",
+  "phone": "(313) 898-3007",
+  "url": "https://mbad.org",
+  "source": "https://mbad.org",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6856 Vinewood St.",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48208"
+  }
+ },
+ {
+  "id": "mi-r6-st-cyprian-s-episcopal-church",
+  "name": "St. Cyprian's Episcopal Church",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic church that Visit Detroit includes on its Black history itinerary, listed at 6114 28th St.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit the site or check the source page for access before you go.",
+  "phone": "",
+  "url": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "source": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6114 28th St.",
+   "city": "Detroit",
+   "state": "MI"
+  }
+ },
+ {
+  "id": "mi-r6-finney-barn-historical-site",
+  "name": "Finney Barn Historical Site",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A site in Capitol Park, at State and Griswold, tied to the Underground Railroad, listed on Visit Detroit's Black history itinerary.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit Capitol Park downtown to see the marker.",
+  "phone": "",
+  "url": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "source": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-first-congregational-church-of-detroit-underground-railroad-",
+  "name": "First Congregational Church of Detroit (Underground Railroad Living Museum)",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church involved in the flight to freedom that hosts an Underground Railroad living museum and storytelling tours, per Pure Michigan and Visit Detroit.",
+  "who": "Detroit families, students and visitors",
+  "start": "Book a group tour through the church before visiting.",
+  "phone": "",
+  "url": "https://www.michigan.org/news/exploring-african-american-history",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-gateway-to-freedom-international-memorial-to-the-underground",
+  "name": "Gateway to Freedom International Memorial to the Underground Railroad",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial dedicated in October 2001 in Hart Plaza along the Detroit Riverwalk, honoring the Underground Railroad.",
+  "who": "Detroit families, students and visitors",
+  "start": "Visit Hart Plaza on the riverfront; it is outdoors and free.",
+  "phone": "",
+  "url": "https://www.michigan.org/news/exploring-african-american-history",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-rosa-parks-bus-at-the-henry-ford",
+  "name": "Rosa Parks Bus at The Henry Ford",
+  "place": "Dearborn, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Henry Ford Museum of American Innovation displays the Montgomery bus on which Rosa Parks refused to give up her seat in 1955.",
+  "who": "Michigan families, students and visitors",
+  "start": "Buy museum admission on its website.",
+  "phone": "(313) 982-6001",
+  "url": "https://www.thf.org/",
+  "source": "https://visitdetroit.com/itinerary/discover-detroits-black-history/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "20900 Oakwood Blvd.",
+   "city": "Dearborn",
+   "state": "MI",
+   "zip": "48124"
+  }
+ },
+ {
+  "id": "mi-r6-detroit-sound-conservancy-graystone-jazz-museum-collection",
+  "name": "Detroit Sound Conservancy (Graystone Jazz Museum collection)",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit that rescued and preserves the collection of the Graystone International Jazz Museum, a community-based Black music archive founded in 1974 that later closed.",
+  "who": "Music researchers, fans and Detroit families",
+  "start": "Check its website for archive access and events.",
+  "phone": "(313) 757-5082",
+  "url": "https://detroitsound.org/collections/graystone/",
+  "source": "https://detroitsound.org/collections/graystone/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "440 Burroughs St., Suite 195",
+   "city": "Detroit",
+   "state": "MI",
+   "zip": "48202"
+  }
+ },
+ {
+  "id": "mi-r6-william-v-banks-broadcast-museum-wgpr-tv-studio",
+  "name": "William V. Banks Broadcast Museum (WGPR-TV Studio)",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum in the original WGPR-TV62 studios documenting WGPR's history; Pure Michigan notes WGPR-FM was Detroit's first Black radio station. The studio is also a National Register nomination in the state's Detroit civil rights project.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check its page for visiting hours.",
+  "phone": "",
+  "url": "https://www.facebook.com/wgprmuseum/",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-dunbar-memorial-hospital-site",
+  "name": "Dunbar Memorial Hospital (site)",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service notes Black physicians founded Dunbar Memorial Hospital in 1917 to serve patients turned away elsewhere and to train Black nurses.",
+  "who": "Detroit families, students and visitors",
+  "start": "Read the NPS article for history before visiting the site.",
+  "phone": "",
+  "url": "https://www.nps.gov/articles/000/african-american-civil-rights-detroit.htm",
+  "source": "https://www.nps.gov/articles/000/african-american-civil-rights-detroit.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-detroit-association-of-women-s-clubs",
+  "name": "Detroit Association of Women's Clubs",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The headquarters house at Ferry and Brush streets in the East Ferry Avenue Historic District, tied to a club movement that supported social reform; it is a National Register nomination in the state's Detroit civil rights project.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the source for history before visiting.",
+  "phone": "",
+  "url": "https://www.nps.gov/articles/000/african-american-civil-rights-detroit.htm",
+  "source": "https://www.nps.gov/articles/000/african-american-civil-rights-detroit.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-birwood-wall",
+  "name": "Birwood Wall",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Detroit site that received a Michigan Historical Marker in 2023, listed in the State Historic Preservation Office's Detroit 20th Century African American Civil Rights project.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-sojourner-truth-homes",
+  "name": "Sojourner Truth Homes",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Detroit housing site listed by the State Historic Preservation Office as a National Register nomination that received a Michigan Historical Marker in 2023.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-1963-walk-to-freedom-marker",
+  "name": "1963 Walk to Freedom Marker",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Michigan Historical Marker installed in 2023 for the June 1963 march where Martin Luther King Jr. gave an early version of his 'I Have a Dream' speech, per the State Historic Preservation Office.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-new-bethel-baptist-church",
+  "name": "New Bethel Baptist Church",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Detroit church included in the State Historic Preservation Office's Detroit 20th Century African American Civil Rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-rosa-l-and-raymond-parks-flat",
+  "name": "Rosa L. and Raymond Parks Flat",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Detroit flat of Rosa and Raymond Parks, included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-nacirema-club",
+  "name": "Nacirema Club",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A club building included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-orsel-and-minnie-mcghee-house",
+  "name": "Orsel and Minnie McGhee House",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Detroit house included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-vaughn-s-bookstore-site",
+  "name": "Vaughn's Bookstore (site)",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Detroit bookstore building included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-frances-harper-inn",
+  "name": "Frances Harper Inn",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A building included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-william-e-higginbotham-elementary-school",
+  "name": "William E. Higginbotham Elementary School",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school included in the State Historic Preservation Office's Detroit civil rights project as a National Register nomination.",
+  "who": "Detroit families, students and visitors",
+  "start": "Check the State Historic Preservation Office page for details; some sites are private.",
+  "phone": "",
+  "url": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "source": "https://www.miplace.org/historic-preservation/programs-and-services/mi-civil-rights-project/detroit-civil-rights-project/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-henry-bibb-in-detroit",
+  "name": "Henry Bibb in Detroit",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Network to Freedom listing for Henry Bibb, a self-emancipated abolitionist known for his 1849 autobiography who advocated Black migration to Canada.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some sites are private or marked only by location.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "mi-r6-william-lambert-homesite",
+  "name": "William Lambert Homesite",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Network to Freedom listing for the homesite of William Lambert, a free-born tailor who coordinated an Underground Railroad network and led the Colored Vigilant Committee.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some sites are private or marked only by location.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "mi-r6-homesite-of-asher-and-catherine-aray",
+  "name": "Homesite of Asher and Catherine Aray",
+  "place": "Ypsilanti, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Network to Freedom listing for the farm of a free Black abolitionist family who helped dozens of freedom seekers reach Canada.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some sites are private or marked only by location.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "mi-r6-woodstock-manual-labor-institute",
+  "name": "Woodstock Manual Labor Institute",
+  "place": "Addison, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Network to Freedom listing for a Black-operated school founded in 1844 where freedom seekers could pay tuition through labor.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some sites are private or marked only by location.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "mi-r6-burial-site-of-perry-sanford-at-oak-hill-cemetery",
+  "name": "Burial Site of Perry Sanford at Oak Hill Cemetery",
+  "place": "Battle Creek, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2024 Network to Freedom listing for the grave of Perry Sanford, who escaped enslavement and settled in Battle Creek after resisting attempts to re-enslave him.",
+  "who": "Battle Creek families and visitors",
+  "start": "Visit Oak Hill Cemetery and ask the office for directions to the grave.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "source": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "checked": "2026-09-30"
+ },
+ {
+  "id": "mi-r6-erastus-and-sarah-hussey-store-and-house-site",
+  "name": "Erastus and Sarah Hussey Store and House (site)",
+  "place": "Battle Creek, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2024 Network to Freedom listing for a house and store that served as an Underground Railroad station providing food and shelter to freedom seekers.",
+  "who": "Battle Creek families and visitors",
+  "start": "Read the NPS listing; the site is marked downtown.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "source": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "checked": "2026-09-30"
+ },
+ {
+  "id": "mi-r6-henry-and-elizabeth-hamer-burial-site-royal-oak-cemetery",
+  "name": "Henry and Elizabeth Hamer Burial Site, Royal Oak Cemetery",
+  "place": "Royal Oak, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Added to the National Park Service's Underground Railroad Network to Freedom in 2023 for its verified connection to the Underground Railroad.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some listed sites are private.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "source": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-michigan-central-railroad-depot-site",
+  "name": "Michigan Central Railroad Depot Site",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Added to the National Park Service's Underground Railroad Network to Freedom in 2023 for its verified connection to the Underground Railroad.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some listed sites are private.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "source": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-southfield-reformed-presbyterian-church",
+  "name": "Southfield Reformed Presbyterian Church",
+  "place": "Southfield, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Added to the National Park Service's Underground Railroad Network to Freedom in 2023 for its verified connection to the Underground Railroad.",
+  "who": "Michigan families, students and researchers",
+  "start": "Read the NPS listing; some listed sites are private.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "source": "https://www.nps.gov/orgs/1207/09-27-2023-ugrr-ntf-listings.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-bonine-house-underground-railroad-research-library",
+  "name": "Bonine House Underground Railroad Research Library",
+  "place": "Vandalia, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A research library run by the Underground Railroad Society of Cass County with collections on the area's Underground Railroad history; listed in the Network to Freedom in 2021.",
+  "who": "Researchers, students and families in Cass County",
+  "start": "Contact the society to arrange a research visit.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/04-23-2021-ugrr-ntf.htm",
+  "source": "https://www.nps.gov/orgs/1207/04-23-2021-ugrr-ntf.htm",
+  "checked": "2026-12-05"
+ },
+ {
+  "id": "mi-r6-underground-railroad-sculpture",
+  "name": "Underground Railroad Sculpture",
+  "place": "Battle Creek, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 28-foot sculpture honoring people who helped freedom seekers, showing the Husseys and Harriet Tubman; Pure Michigan lists it at 256 W. Van Buren St.",
+  "who": "Battle Creek families and visitors",
+  "start": "Visit downtown; the sculpture is outdoors.",
+  "phone": "",
+  "url": "https://www.battlecreekvisitors.org/member-detail/underground-railroad-sculpture/",
+  "source": "https://www.michigan.org/property/underground-railroad-sculpture",
+  "checked": "2026-10-23",
+  "given_address": {
+   "street": "256 W. Van Buren St.",
+   "city": "Battle Creek",
+   "state": "MI",
+   "zip": "49017"
+  }
+ },
+ {
+  "id": "mi-r6-sojourner-truth-monument",
+  "name": "Sojourner Truth Monument",
+  "place": "Battle Creek, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 12-foot sculpture of Sojourner Truth dedicated in Monument Park in 1999; Truth lived in Battle Creek from 1857 and is buried at Oak Hill Cemetery.",
+  "who": "Battle Creek families and visitors",
+  "start": "Visit Monument Park; the Battle Creek Welcome Center has more on local sites.",
+  "phone": "",
+  "url": "https://www.battlecreekvisitors.org/member-detail/sojourner-truth-monument/",
+  "source": "https://www.battlecreekvisitors.org/member-detail/sojourner-truth-monument/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-african-american-cultural-and-historical-museum-of-washtenaw",
+  "name": "African American Cultural and Historical Museum of Washtenaw County",
+  "place": "Ann Arbor, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum that documents and displays African American history in Washtenaw County and offers Underground Railroad and local Black history tours.",
+  "who": "Washtenaw County families, schools and visitors",
+  "start": "Check its website for tours and hours.",
+  "phone": "(734) 761-1717",
+  "url": "https://www.aachm.org",
+  "source": "https://www.michigan.org/property/african-american-cultural-and-historical-museum",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3261 Lohr Rd.",
+   "city": "Ann Arbor",
+   "state": "MI",
+   "zip": "48108"
+  }
+ },
+ {
+  "id": "mi-r6-chain-lake-missionary-baptist-church",
+  "name": "Chain Lake Missionary Baptist Church",
+  "place": "Calvin Township, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "One of Michigan's oldest African American churches; the Michigan Anti-Slavery Baptist Association formed there in 1853. The local society places it on Chain Lake St. east of Carver Rd.",
+  "who": "Cass County families, students and visitors",
+  "start": "Use the society's driving tour map to find it.",
+  "phone": "",
+  "url": "https://www.urscc.org/chain-lake-church.html",
+  "source": "https://urscc.org/ugrr-site-driving-tour.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-mt-zion-church-and-cemetery",
+  "name": "Mt. Zion Church and Cemetery",
+  "place": "Calvin Township, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church built in 1854, which burned in 2012, and a cemetery where many 102nd U.S. Colored Troops veterans are buried; listed at Mt. Zion Rd. and Kessington St.",
+  "who": "Cass County families, students and visitors",
+  "start": "Use the society's driving tour map to find it.",
+  "phone": "",
+  "url": "https://urscc.org/ugrr-site-driving-tour.html",
+  "source": "https://urscc.org/ugrr-site-driving-tour.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-bethel-ame-church-and-cemetery",
+  "name": "Bethel AME Church and Cemetery",
+  "place": "Calvin Township, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church organized in 1856 for early Black pioneers, with graves of 102nd U.S. Colored Troops soldiers; listed on Mt. Zion Rd. just west of Calvin Center Rd.",
+  "who": "Cass County families, students and visitors",
+  "start": "Use the society's driving tour map to find it.",
+  "phone": "",
+  "url": "https://urscc.org/ugrr-site-driving-tour.html",
+  "source": "https://urscc.org/ugrr-site-driving-tour.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-brownsville-school-1",
+  "name": "Brownsville School #1",
+  "place": "Calvin Township, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A one-room school that was integrated from its opening until it closed in 1957, now being restored by the Underground Railroad Society of Cass County.",
+  "who": "Cass County families, students and visitors",
+  "start": "Contact the society about restoration progress and visits.",
+  "phone": "",
+  "url": "https://urscc.org/ugrr-site-driving-tour.html",
+  "source": "https://urscc.org/ugrr-site-driving-tour.html",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "20447 Osborn St.",
+   "city": "Calvin Township",
+   "state": "MI"
+  }
+ },
+ {
+  "id": "mi-r6-site-of-ramptown",
+  "name": "Site of Ramptown",
+  "place": "Calvin Township, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of a settlement of freedom seekers and free Black residents, many of whom later bought farms; listed west of Calvin Center Rd. about half a mile south of M-60.",
+  "who": "Cass County families, students and visitors",
+  "start": "Use the society's driving tour map to find the site.",
+  "phone": "",
+  "url": "https://urscc.org/ugrr-site-driving-tour.html",
+  "source": "https://urscc.org/ugrr-site-driving-tour.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-face-off-theatre-company",
+  "name": "Face Off Theatre Company",
+  "place": "Kalamazoo, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The resident theatre company of Kalamazoo's Black Arts and Cultural Center, producing plays that explore the Black experience.",
+  "who": "Theatre-goers and artists in the Kalamazoo area",
+  "start": "Check the Black Arts and Cultural Center website for the season.",
+  "phone": "",
+  "url": "https://blackartskalamazoo.org/fotc/",
+  "source": "https://www.discoverkalamazoo.com/celebrate-and-discover-black-history-and-culture-in-kalamazoo/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-black-scroll-network-history-tours",
+  "name": "Black Scroll Network History & Tours",
+  "place": "Detroit, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Detroit history tour company founded in 2013 that runs tours on African and African American history in Detroit and elsewhere in Michigan.",
+  "who": "Groups, schools and visitors in metro Detroit",
+  "start": "Book a scheduled tour or request a custom one through its website.",
+  "phone": "",
+  "url": "https://blackscrollnetwork.weebly.com/",
+  "source": "https://blackscrollnetwork.weebly.com/",
+  "checked": "2026-10-12"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-detroit-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Detroit Alumnae Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1939 that serves Detroit, Hamtramck, Harper Woods, Highland Park and the Grosse Pointes.",
+  "who": "Black college-educated women in Detroit",
+  "start": "Use the chapter's contact page to ask about membership and programs.",
+  "phone": "",
+  "url": "https://detroitdeltas.org/",
+  "source": "https://detroitdeltas.org/who-we-are/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-pontiac-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Pontiac Alumnae Chapter",
+  "place": "Pontiac, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1976 serving Pontiac and much of Oakland County.",
+  "who": "Black college-educated women in Oakland County",
+  "start": "Email the chapter through its website about programs.",
+  "phone": "",
+  "url": "https://www.pontiacdeltas.com/history",
+  "source": "https://www.pontiacdeltas.com/history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-grand-rapids-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Grand Rapids Alumnae Chapter",
+  "place": "Grand Rapids, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1968 serving the Grand Rapids area.",
+  "who": "Black college-educated women in West Michigan",
+  "start": "Call or email the chapter about service programs.",
+  "phone": "",
+  "url": "https://gracdeltas.org",
+  "source": "https://gracdeltas.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-lansing-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Lansing Alumnae Chapter",
+  "place": "Lansing, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1960 serving the greater Lansing area.",
+  "who": "Black college-educated women in the Lansing area",
+  "start": "Check the chapter website for public programs.",
+  "phone": "",
+  "url": "https://www.lacdeltas.org/",
+  "source": "https://www.lacdeltas.org/our-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-southfield-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Southfield Alumnae Chapter",
+  "place": "Southfield, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1984 serving Southfield and nearby communities such as Farmington Hills and Royal Oak.",
+  "who": "Black college-educated women in south Oakland County",
+  "start": "Email the chapter through its website about programs.",
+  "phone": "",
+  "url": "https://deltasac.org/",
+  "source": "https://deltasac.org/history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-delta-sigma-theta-sorority-ann-arbor-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Ann Arbor Alumnae Chapter",
+  "place": "Ann Arbor, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter chartered in 1962 in Ann Arbor.",
+  "who": "Black college-educated women in the Ann Arbor area",
+  "start": "Email the chapter through its website about programs.",
+  "phone": "",
+  "url": "https://www.annarbordeltas.org/",
+  "source": "https://www.annarbordeltas.org/local-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-alpha-kappa-alpha-sorority-alpha-rho-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Alpha Rho Omega Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A Detroit graduate chapter of Alpha Kappa Alpha, designated a graduate chapter in 1930.",
+  "who": "Black college-educated women in Detroit",
+  "start": "Call or check the chapter website about programs and events.",
+  "phone": "(313) 964-1572",
+  "url": "https://www.alpharhoomega.org/",
+  "source": "https://www.alpharhoomega.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-alpha-kappa-alpha-sorority-lambda-pi-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Lambda Pi Omega Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A Detroit graduate chapter of Alpha Kappa Alpha active for more than four decades.",
+  "who": "Black college-educated women in Detroit",
+  "start": "Use the chapter's contact page about programs.",
+  "phone": "",
+  "url": "https://akalpo1908.org/page-18230",
+  "source": "https://akalpo1908.org/page-18230",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-the-links-incorporated-great-lakes-chapter",
+  "name": "The Links, Incorporated, Great Lakes Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links chartered in 1993 that runs service programs across metro Detroit.",
+  "who": "Black women and families in metro Detroit",
+  "start": "Follow the chapter's website or social pages for programs.",
+  "phone": "",
+  "url": "https://greatlakeslinks.org/",
+  "source": "https://greatlakeslinks.org/about-us-chapter-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-the-links-incorporated-greater-wayne-county-chapter",
+  "name": "The Links, Incorporated, Greater Wayne County Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links chartered in 1981 serving Greater Wayne County and metro Detroit.",
+  "who": "Black women and families in Wayne County",
+  "start": "Use the chapter's contact page about programs.",
+  "phone": "",
+  "url": "https://www.greaterwaynelinks.org/",
+  "source": "https://www.greaterwaynelinks.org/chapter-history",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-the-links-incorporated-renaissance-mi-chapter",
+  "name": "The Links, Incorporated, Renaissance (MI) Chapter",
+  "place": "Detroit, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A metro Detroit chapter of The Links, inducted in 1987 after starting as a local interest group in 1985.",
+  "who": "Black women and families in metro Detroit",
+  "start": "Email the chapter through its website about programs.",
+  "phone": "",
+  "url": "https://www.renaissancelinks.org/",
+  "source": "https://www.renaissancelinks.org/general-2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-the-links-incorporated-lansing-east-lansing-chapter",
+  "name": "The Links, Incorporated, Lansing/East Lansing Chapter",
+  "place": "Lansing, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links chartered in 1972 serving Lansing and East Lansing.",
+  "who": "Black women and families in the Lansing area",
+  "start": "Check the chapter website for programs.",
+  "phone": "",
+  "url": "https://www.lansingeastlansinglinksinc.org/",
+  "source": "https://www.lansingeastlansinglinksinc.org/herstory",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r6-naacp-saginaw-branch",
+  "name": "NAACP Saginaw Branch",
+  "place": "Saginaw, Michigan",
+  "need": "organize",
+  "also": [],
+  "what": "A local NAACP branch chartered in August 1919, organized at Bethel AME Church, per the Historical Society of Saginaw County's Castle Museum.",
+  "who": "Saginaw County residents",
+  "start": "Contact the branch about membership and meetings.",
+  "phone": "",
+  "url": "https://www.castlemuseum.org/post/the-naacp-saginaw-branch-leading-since-1919",
+  "source": "https://www.castlemuseum.org/post/the-naacp-saginaw-branch-leading-since-1919",
+  "checked": "2026-12-13"
  }
 ]
