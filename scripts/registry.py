@@ -177,6 +177,47 @@ OVERSEAS = re.compile(
 AFRO_WORD = re.compile(rf"\b(afric\w*|afro\w*|afrik\w*|{LAND}|{PEOPLE})\b", re.I)
 
 
+# Checked by hand against the December 2026 run of 27 states: names that matched a Black-community word by
+# accident (snowmobile clubs called Drifters, a pony society split as "North AME Rica", Grenada and Indian
+# Trail as town names), and groups whose own filing says the work is abroad.
+NOT_HERE = re.compile(r"\b(sno-?drifters|lake of the woods drifters|shipowners?|chamber music festival|ame rica|rock arts?|"
+                      r"indian trail|rotary international|lions clubs)\b", re.I)
+ABROAD_LANDS = (r"africa|haiti|kenya|uganda|ghana|nigeria|liberia|mali|sahel|tanzania|ethiopia|eritrea|somalia|sudan|"
+                r"rwanda|cameroon|senegal|zimbabwe|zambia|malawi|congo|sierra leone|guinea|togo|benin|belize|burundi|"
+                r"burkina faso|niger|gambia|botswana|mozambique|angola")
+ABROAD_PLACE = re.compile(
+    rf"\b(in|throughout|across|located in)\s+(([A-Z][\w'-]*,?|the|rural|northern|southern|eastern|western|west|east|"
+    rf"north|south|central|sub-saharan)\s+){{0,2}}({ABROAD_LANDS})\b")
+ABROAD_TOKEN = re.compile(
+    r"\b(orphans?|orphanages?|parentless|africa's|african continent|rural africans?|villages?)\b"
+    r"|\b(ugandan|kenyan|ghanaian|nigerian|liberian|malian|haitian|tanzanian|ethiopian|eritrean|sudanese|rwandan|"
+    r"cameroonian|congolese|tz)\s+(children|orphans|villages?|schools?|communities)\b", re.I)
+COMMUNITY_WORK = re.compile(r"\b(communit\w*|members?|families|individuals|scholarships?|students?|neighbors?)\b", re.I)
+HERE_WORD = re.compile(r"\b(americans?|america|united states|u\.s\.|usa|here|local|our community|county|city|refugees?|"
+                       r"immigrants?|living in|resettle\w*|state of|neighborhoods?|" + "|".join(
+                           re.escape(s['name'].lower()) for s in STATES.values()) + r")\b", re.I)
+LAST_LAND = re.compile(rf"\b({ABROAD_LANDS})(\s+(inc|incorporated|corp|nfp))?\s*$", re.I)
+
+
+def abroad(name, mission, ntee, city):
+    """True when a group the name filter let in is not a Black community group here after all."""
+    ntee = (ntee or '').upper()
+    if NOT_HERE.search(name) or re.search(r'snowmobil', mission, re.I):
+        return True
+    if re.search(r'\bgrenada\b', name, re.I) and city.upper() == 'GRENADA':
+        return True
+    if NAMED.search(name) or (city and re.search(rf"\b{re.escape(city)}\b", name, re.I)):
+        return False
+    if HERE_WORD.search(f'{name} {mission}'):
+        return False
+    if ABROAD_PLACE.search(mission) or LAST_LAND.search(name):
+        return True
+    if not ntee.startswith('A') and ABROAD_TOKEN.search(mission):
+        return True
+    # International development and relief groups with no community here in their own words.
+    return ntee.startswith('Q') and bool(AFRO_WORD.search(name)) and not COMMUNITY_WORK.search(mission)
+
+
 def who_for(name):
     if AFRO_WORD.search(name) and OVERSEAS.search(name) and not (NAMED.search(name) or BLACK.search(name)
                                                                  or re.search(r"\bafrican[- ]americans?\b", name, re.I)):
@@ -843,7 +884,9 @@ def build(src, states):
             step(src, orgs)
         except Exception as exc:   # one source failing still leaves the others
             print('!!', step.__name__, 'failed:', repr(exc)[:300], flush=True)
-    living = {e: o for e, o in orgs.items() if alive(o)}
+    living = {e: o for e, o in orgs.items() if alive(o)
+              and not abroad(o.get('name990') or o['bmf'].get('NAME', ''), o['mission'] or '',
+                             o['bmf'].get('NTEE_CD', ''), o['bmf'].get('CITY', ''))}
     print('filed since 2022:', len(living), 'of', len(orgs), flush=True)
     try:
         colleges, college_year = load_colleges(src, states)
