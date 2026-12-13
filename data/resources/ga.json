@@ -4285,5 +4285,39 @@
   "url": "https://azaleacitygalinks.org",
   "source": "https://azaleacitygalinks.org/?p=2904",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r10-kappa-omega-chapter-of-alpha-kappa-alpha-sorority-inc",
+  "name": "Kappa Omega Chapter of Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Atlanta, Georgia",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Kappa Alpha Sorority serving Atlanta and the metro area, per the chapter's own website.",
+  "who": "College-educated women and community members in metro Atlanta",
+  "start": "Check its website for service programs and membership interest.",
+  "phone": "",
+  "url": "https://www.ko1923.org",
+  "source": "https://www.ko1923.org",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r10-zeta-xi-omega-chapter-of-alpha-kappa-alpha-sorority-inc",
+  "name": "Zeta Xi Omega Chapter of Alpha Kappa Alpha Sorority, Inc.",
+  "place": "Augusta, Georgia",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Alpha Kappa Alpha Sorority in Augusta. The chapter's site lists its sorority house at 1108 Phillips St as its meeting place.",
+  "who": "College-educated women and community members in the Augusta area",
+  "start": "Check its website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.akazetaxiomega.org",
+  "source": "https://www.akazetaxiomega.org/?p=494",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1108 Phillips St",
+   "city": "Augusta",
+   "state": "GA",
+   "zip": "30901"
+  }
  }
 ]

@@ -9579,6 +9579,13 @@
 "Yonkers"
 ]
 ],
+"OK|Anadarko, Oklahoma": [
+[
+35.0726,
+-98.2437,
+"Anadarko"
+]
+],
 "OK|Boley, Oklahoma": [
 [
 35.4934,
@@ -9600,11 +9607,35 @@
 "Broken Arrow"
 ]
 ],
+"OK|Brooksville, Oklahoma": [],
+"OK|Chickasha, Oklahoma": [
+[
+35.0526,
+-97.9364,
+"Chickasha"
+]
+],
+"OK|Clearview, Oklahoma": [],
 "OK|Edmond, Oklahoma": [
 [
 35.6528,
 -97.4781,
 "Edmond"
+]
+],
+"OK|Enid, Oklahoma": [
+[
+36.3956,
+-97.8784,
+"Enid"
+]
+],
+"OK|Grayson, Oklahoma": [],
+"OK|Guthrie, Oklahoma": [
+[
+35.8789,
+-97.4253,
+"Guthrie"
 ]
 ],
 "OK|Langston, Oklahoma": [
@@ -9636,6 +9667,14 @@
 34.6087,
 -98.3903,
 "Lawton"
+]
+],
+"OK|Lima, Oklahoma": [],
+"OK|Luther, Oklahoma": [
+[
+35.6617,
+-97.1956,
+"Luther"
 ]
 ],
 "OK|Midwest City, Oklahoma": [
@@ -9673,6 +9712,15 @@
 "Owasso"
 ]
 ],
+"OK|Ponca City, Oklahoma": [
+[
+36.707,
+-97.0856,
+"Ponca City"
+]
+],
+"OK|Red Bird, Oklahoma": [],
+"OK|Rentiesville, Oklahoma": [],
 "OK|Spencer, Oklahoma": [
 [
 35.5228,
@@ -9688,11 +9736,23 @@
 "Stillwater"
 ]
 ],
+"OK|Summit, Oklahoma": [],
+"OK|Taft, Oklahoma": [],
+"OK|Tatums, Oklahoma": [],
+"OK|Tullahassee, Oklahoma": [],
 "OK|Tulsa, Oklahoma": [
 [
 36.154,
 -95.9928,
 "Tulsa"
+]
+],
+"OK|Vernon, Oklahoma": [],
+"OK|Vinita, Oklahoma": [
+[
+36.6387,
+-95.1541,
+"Vinita"
 ]
 ],
 "OR|Corbett, Oregon": [
@@ -11220,6 +11280,7 @@
 "Cibolo"
 ]
 ],
+"TX|Clear Lake, Texas": [],
 "TX|College Station, Texas": [
 [
 30.628,
