@@ -912,5 +912,626 @@
   "url": "https://www.naacpnashville.org/",
   "source": "https://www.naacpnashville.org/contact",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "tn-r8-green-mcadoo-cultural-center",
+  "name": "Green McAdoo Cultural Center",
+  "place": "Clinton, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Museum on the Clinton 12, the students who desegregated Clinton High School in 1956, with a recreated 1950s classroom and bronze statues of the students outside. Tennessee tourism lists it as a U.S. Civil Rights Trail site.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://greenmcadooculturalcenter.org/",
+  "source": "https://www.tn.gov/tourism/news/2026/2/3/tennessee-tourism-celebrates-designation-of-two-new-sites-along-the-u-s--civil-rights-trail.html",
+  "checked": "2026-11-06"
+ },
+ {
+  "id": "tn-r8-nearest-green-distillery",
+  "name": "Nearest Green Distillery",
+  "place": "Shelbyville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Distillery offering tours and tastings, named for Nearest Green, the first known African American master distiller. Tennessee tourism lists it among places to mark Black history year-round.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/local/shelbyville-nearest-green-distillery",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-ruby-s-happy-farm",
+  "name": "Ruby's Happy Farm",
+  "place": "Cross Plains, Tennessee",
+  "need": "gather",
+  "also": [],
+  "what": "Family farm on land passed down through generations that hosts community events, including a Juneteenth-related festival. Tennessee tourism lists it among Black history places to visit.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website for upcoming events.",
+  "phone": "",
+  "url": "https://rubyshappyfarm.com/",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-mclemore-house-museum",
+  "name": "McLemore House Museum",
+  "place": "Franklin, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "House bought in 1880 by Harvey McLemore, who had been enslaved, now a museum on the heritage of Franklin's Black community. Listed by Tennessee tourism among Black history places to visit.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/local/franklin-harvey-mclemore-house",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-tina-turner-museum-at-flagg-grove-school",
+  "name": "Tina Turner Museum at Flagg Grove School",
+  "place": "Brownsville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic one-room schoolhouse on the grounds of the West Tennessee Delta Heritage Center, holding the largest known collection of Tina Turner memorabilia. Listed by Tennessee tourism.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/local/brownsville-tina-turner-museum-and-flagg-grove-school",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-helen-s-bar-bq",
+  "name": "Helen's Bar BQ",
+  "place": "Brownsville, Tennessee",
+  "need": "business",
+  "also": [],
+  "what": "Black-owned barbecue restaurant run by one of the few female pitmasters in the country. Tennessee tourism lists it among Black history places to visit.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check the listing for hours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/local/brownsville-helens-bar-b-q",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-alex-haley-museum-interpretive-center",
+  "name": "Alex Haley Museum & Interpretive Center",
+  "place": "Henning, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Museum in author Alex Haley's childhood home, with his work, memorabilia and the people who inspired characters in Roots. Listed by Tennessee tourism.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/local/henning-alex-haley-museum-and-interpretive-center",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-jonesborough-virtual-black-history-tour",
+  "name": "Jonesborough Virtual Black History Tour",
+  "place": "Jonesborough, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "App-based walking tour that stops at places important to the history of Jonesborough's Black community. Tennessee tourism lists it among Black history experiences.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Open the tour link on your phone and walk the stops at your own pace.",
+  "phone": "",
+  "url": "https://en.actionbound.com/bound/BlackHistoryTour",
+  "source": "https://www.tn.gov/tourism/news/2024/1/25/10-places-to-celebrate-black-history-year-round-in-tennessee.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-clayborn-temple-and-i-am-a-man-plaza",
+  "name": "Clayborn Temple and I AM A MAN Plaza",
+  "place": "Memphis, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "AME church that served as headquarters of the 1968 Memphis sanitation workers' strike, beside a plaza with a sculpture and a wall naming strike participants. The U.S. Civil Rights Trail lists it at 294 Hernando Street; the temple was damaged by fire in April 2025.",
+  "who": "Tennessee families, students and visitors",
+  "start": "The plaza is outdoors; check the temple's contact page about visits.",
+  "phone": "",
+  "url": "https://www.clayborn.org/connect/",
+  "source": "https://civilrightstrail.com/attraction/clayborn-temple/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "294 Hernando Street",
+   "city": "Memphis",
+   "state": "TN"
+  }
+ },
+ {
+  "id": "tn-r8-mason-temple-church-of-god-in-christ",
+  "name": "Mason Temple Church of God in Christ",
+  "place": "Memphis, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Headquarters church of the Church of God in Christ where Martin Luther King Jr. gave his final speech on April 3, 1968. The National Park Service lists it at 938 Mason Street and notes it is not open to the public.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/tennessee-mason-temple-memphis.htm",
+  "source": "https://www.nps.gov/places/tennessee-mason-temple-memphis.htm",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "938 Mason Street",
+   "city": "Memphis",
+   "state": "TN"
+  }
+ },
+ {
+  "id": "tn-r8-civil-rights-room-at-the-nashville-public-library",
+  "name": "Civil Rights Room at the Nashville Public Library",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Library room with photographs, a symbolic lunch counter and oral histories overlooking the site of the downtown sit-ins. A Tennessee stop on the U.S. Civil Rights Trail.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Visit during library hours; check the library page for guided visits.",
+  "phone": "",
+  "url": "https://library.nashville.gov/research/civil-rights-room",
+  "source": "https://www.tn.gov/tourism/news/2026/2/3/tennessee-tourism-celebrates-designation-of-two-new-sites-along-the-u-s--civil-rights-trail.html",
+  "checked": "2026-11-06"
+ },
+ {
+  "id": "tn-r8-clark-memorial-united-methodist-church",
+  "name": "Clark Memorial United Methodist Church",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church that hosted James Lawson's 1958 nonviolence workshops and the 1961 Southern Christian Leadership Conference meeting led by Dr. King. The U.S. Civil Rights Trail lists it at 1014 14th Avenue North.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/?p=383",
+  "source": "https://civilrightstrail.com/?p=383",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1014 14th Avenue North",
+   "city": "Nashville",
+   "state": "TN"
+  }
+ },
+ {
+  "id": "tn-r8-davidson-county-courthouse-and-the-witness-walls",
+  "name": "Davidson County Courthouse and the Witness Walls",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Outdoor artwork beside the courthouse depicting Nashville's school desegregation, sit-ins and Freedom Rides, where protesters met the mayor in 1960. A Tennessee stop on the U.S. Civil Rights Trail.",
+  "who": "Tennessee families, students and visitors",
+  "start": "The walls are outdoors and free to view.",
+  "phone": "",
+  "url": "https://www.tn.gov/tourism/news/2018/2/20/gov--haslam--tennessee-department-of-tourist-development-officially-dedicate-10-tennessee-sites-on-u-s--civil-rights-trail.html",
+  "source": "https://www.tn.gov/tourism/news/2018/2/20/gov--haslam--tennessee-department-of-tourist-development-officially-dedicate-10-tennessee-sites-on-u-s--civil-rights-trail.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-woolworth-theatre-woolworth-on-5th",
+  "name": "Woolworth Theatre (Woolworth on 5th)",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former five-and-dime store where some of the first Nashville lunch counter sit-ins took place, now a theatre that keeps the original storefront. The U.S. Civil Rights Trail lists it at 221 5th Ave N.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.woolworththeatre.com/",
+  "source": "https://civilrightstrail.com/attraction/fifth-avenue-historic-district/",
+  "checked": "2026-11-22",
+  "given_address": {
+   "street": "221 5th Ave N",
+   "city": "Nashville",
+   "state": "TN",
+   "zip": "37219"
+  }
+ },
+ {
+  "id": "tn-r8-griggs-hall-at-american-baptist-college",
+  "name": "Griggs Hall at American Baptist College",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "First building on the American Baptist College campus, which became a center for nonviolent training and the Nashville sit-in program. A Tennessee stop on the U.S. Civil Rights Trail.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Contact the college about tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/tourism/news/2018/2/20/gov--haslam--tennessee-department-of-tourist-development-officially-dedicate-10-tennessee-sites-on-u-s--civil-rights-trail.html",
+  "source": "https://www.tn.gov/tourism/news/2018/2/20/gov--haslam--tennessee-department-of-tourist-development-officially-dedicate-10-tennessee-sites-on-u-s--civil-rights-trail.html",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-arcade-restaurant",
+  "name": "Arcade Restaurant",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Tennessee tourism lists this Memphis restaurant as a stop on the state's Civil Rights Trail.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check the tourism listing for hours before you go.",
+  "phone": "",
+  "url": "https://www.tnvacation.com/things-to-do/history/tennessee-civil-rights-trail",
+  "source": "https://www.tnvacation.com/things-to-do/history/tennessee-civil-rights-trail",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-wdia-radio",
+  "name": "WDIA Radio",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 1947 as the nation's first radio station programmed entirely for African American listeners, and a source of civil rights news. Memphis Tourism notes its original home at 112 Union Ave.; the station has since moved.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Listen live through the station's website or app.",
+  "phone": "",
+  "url": "https://www.memphistravel.com/trip-ideas/civil-rights-trail",
+  "source": "https://www.memphistravel.com/trip-ideas/civil-rights-trail",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-beale-street-historic-district",
+  "name": "Beale Street Historic District",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Historic street central to Black commerce, music and civil rights history, once home to Ida B. Wells's newspaper at First Baptist Church. Listed by Memphis Tourism and the Tennessee Civil Rights Trail.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Walk the street; check Memphis Tourism for events.",
+  "phone": "",
+  "url": "https://www.memphistravel.com/trip-ideas/beale-street",
+  "source": "https://www.memphistravel.com/trip-ideas/civil-rights-trail",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-w-c-handy-home-museum",
+  "name": "W.C. Handy Home & Museum",
+  "place": "Memphis, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Former home of blues musician W.C. Handy, now a museum about his life and influence on Memphis music. Listed by Memphis Tourism on its civil rights trail page.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.memphistravel.com/trip-ideas/civil-rights-trail",
+  "source": "https://www.memphistravel.com/trip-ideas/civil-rights-trail",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-jefferson-street-sound-museum",
+  "name": "Jefferson Street Sound Museum",
+  "place": "Nashville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum on historic Jefferson Street about the R&B scene and its ties to activism, with a working music studio. Named a U.S. Civil Rights Trail site in 2026.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.jeffersonstreetsound.com/",
+  "source": "https://www.tn.gov/tourism/news/2026/2/3/tennessee-tourism-celebrates-designation-of-two-new-sites-along-the-u-s--civil-rights-trail.html",
+  "checked": "2026-11-06"
+ },
+ {
+  "id": "tn-r8-museum-of-christian-gospel-music",
+  "name": "Museum of Christian & Gospel Music",
+  "place": "Nashville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum on how gospel music gave hope and unity during the Civil Rights Movement, with interactive displays and artifacts. Named a U.S. Civil Rights Trail site in 2026.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Check its website or the source page for hours and tours before you go.",
+  "phone": "",
+  "url": "https://cgmmuseum.org/",
+  "source": "https://www.tn.gov/tourism/news/2026/2/3/tennessee-tourism-celebrates-designation-of-two-new-sites-along-the-u-s--civil-rights-trail.html",
+  "checked": "2026-11-06"
+ },
+ {
+  "id": "tn-r8-club-baron",
+  "name": "Club Baron",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former skating rink and nightclub on Jefferson Street that hosted many African American performers; the last nightclub building left on the street. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-chester-county-training-school-vincent-high-school",
+  "name": "Chester County Training School / Vincent High School",
+  "place": "Chester County, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county's only high school for African American students when it was built in 1950. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-pleasant-garden-cemetery",
+  "name": "Pleasant Garden Cemetery",
+  "place": "Chattanooga, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "African American cemetery founded in 1890 on the east side of the city near Missionary Ridge; by the late 1960s it was Chattanooga's largest. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-central-high-school-alamo",
+  "name": "Central High School (Alamo)",
+  "place": "Alamo, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Crockett County's only public high school for African American children from 1950 to 1970, on Conley Road. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-first-community-church",
+  "name": "First Community Church",
+  "place": "Nashville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Civil Rights strategy center whose pastor, C.T. Vivian, was a major leader of the Nashville movement. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-rosenwald-recreation-and-community-center",
+  "name": "Rosenwald Recreation and Community Center",
+  "place": "Shelbyville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Community center built by local African American citizens after the county training school opened to the community. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-webb-public-school",
+  "name": "Webb Public School",
+  "place": "McKenzie, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in 1958 as the only public high school for African American children in Carroll and Weakley counties. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-ell-persons-lynching-site",
+  "name": "Ell Persons Lynching Site",
+  "place": "Memphis, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site on the outskirts of Memphis of the 1917 lynching of Ell Persons, which drew national outrage and contributed to the founding of the Memphis NAACP branch. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-townsend-school",
+  "name": "Townsend School",
+  "place": "Winchester, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "School on South Shepard Street that was the center of Winchester's African American community until it closed in the 1960s. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-scattersville-public-school",
+  "name": "Scattersville Public School",
+  "place": "Scattersville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1928 as the only school for African American children in the Scattersville, Mitchelville and Corntown communities of Sumner County. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-bruce-high-school",
+  "name": "Bruce High School",
+  "place": "Dyersburg, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "School on Vernon Street that was the only place Black residents of Dyer County could get a secondary education under segregation. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-quinn-chapel-a-m-e-church-paris",
+  "name": "Quinn Chapel A.M.E. Church (Paris)",
+  "place": "Paris, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church in a historically African American neighborhood whose basement saw the 1932 founding of the Paris-Henry County Civic League. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-griggs-business-and-practical-arts-college",
+  "name": "Griggs Business and Practical Arts College",
+  "place": "Memphis, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Business school on Vance Avenue founded by educator and civil rights activist Emma Griggs that taught over 1,000 students before closing in 1983. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-cemetery-school",
+  "name": "Cemetery School",
+  "place": "Murfreesboro, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "School built in 1941 on Mount Olive Road in the historically African American Cemetery community; it also hosted community gatherings and closed to students in 1962. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-highlander-folk-school-library-building",
+  "name": "Highlander Folk School Library Building",
+  "place": "Monteagle, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Library of the school near Monteagle that hosted Civil Rights Movement leaders in the 1940s and 1950s, including Martin Luther King Jr. and Rosa Parks. Listed on the National Register of Historic Places, per the Tennessee Historical Commission.",
+  "who": "Tennessee families, students and visitors",
+  "start": "Most of these places are private or active sites; view from outside unless the source offers tours.",
+  "phone": "",
+  "url": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "source": "https://www.tn.gov/historicalcommission/federal-programs/national-register/recent-listings.html",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tn-r8-the-links-incorporated-knoxville-tn-chapter",
+  "name": "The Links, Incorporated, Knoxville (TN) Chapter",
+  "place": "Knoxville, Tennessee",
+  "need": "join",
+  "also": [],
+  "what": "Local chapter, established in 1970, of the national women's volunteer service organization, running youth, health, arts and Beauford Delaney heritage projects. Its own website gives a Knoxville P.O. box for mail.",
+  "who": "Black women and families in the Knoxville area",
+  "start": "Check its website for community programs and events.",
+  "phone": "",
+  "url": "https://knoxvillelinksinc.org/",
+  "source": "https://knoxvillelinksinc.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tn-r8-the-links-incorporated-hendersonville-area-tn-chapter",
+  "name": "The Links, Incorporated, Hendersonville Area (TN) Chapter",
+  "place": "Nashville, Tennessee",
+  "need": "join",
+  "also": [],
+  "what": "Chapter chartered in 1976 that runs youth and health literacy work, supports Nashville-area HBCUs and holds the Links to Legends arts fundraiser. Its own website gives a Nashville P.O. box for mail.",
+  "who": "Black women and families in the Nashville and Hendersonville area",
+  "start": "Check its website for community programs and events.",
+  "phone": "",
+  "url": "https://www.hendersonvillearealinks.org/",
+  "source": "https://www.hendersonvillearealinks.org/",
+  "checked": "2026-12-13"
  }
 ]

@@ -1194,5 +1194,1283 @@
   "url": "https://losim.msa.maryland.gov/",
   "source": "https://losim.msa.maryland.gov/",
   "checked": "2026-12-10"
+ },
+ {
+  "id": "md-r8-harriet-tubman-museum-educational-center",
+  "name": "Harriet Tubman Museum & Educational Center",
+  "place": "Cambridge, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum in Cambridge devoted to keeping Harriet Tubman's legacy alive. The Harriet Tubman Underground Railroad Byway lists it at 424 Race Street.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "424 Race Street",
+   "city": "Cambridge",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-harriet-tubman-memorial-garden",
+  "name": "Harriet Tubman Memorial Garden",
+  "place": "Cambridge, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A garden in Cambridge honoring Harriet Tubman. The byway lists it on U.S. 50 at Washington Street.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-stanley-institute",
+  "name": "Stanley Institute",
+  "place": "Cambridge, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic Black schoolhouse near Cambridge, now a museum. The byway places it on MD Route 16.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-long-wharf-cambridge",
+  "name": "Long Wharf (Cambridge)",
+  "place": "Cambridge, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Cambridge waterfront the byway describes as both a portal to slavery and a gateway to freedom. It is on Water Street.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-dorchester-county-courthouse-and-beacon-of-hope-sculpture",
+  "name": "Dorchester County Courthouse and Beacon of Hope sculpture",
+  "place": "Cambridge, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The county courthouse, a byway stop on challenging slavery and home to the Beacon of Hope sculpture. The byway lists it at 206 High Street.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "206 High Street",
+   "city": "Cambridge",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-malone-s-church",
+  "name": "Malone's Church",
+  "place": "Madison, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An early church site on the Tubman byway. The byway places it on White Marsh Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-new-revived-united-methodist-church",
+  "name": "New Revived United Methodist Church",
+  "place": "Taylors Island, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic church on the Tubman byway. The byway lists it at 4350 Smithville Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4350 Smithville Road",
+   "city": "Taylors Island",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-brodess-farm",
+  "name": "Brodess Farm",
+  "place": "Bucktown, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The farm where Harriet Tubman was enslaved as a child. The byway places it on Greenbrier Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-bucktown-general-store",
+  "name": "Bucktown General Store",
+  "place": "Bucktown, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The store where Harriet Tubman made her first act of defiance. The byway lists it at 4303 Bucktown Road and says it is open by appointment.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4303 Bucktown Road",
+   "city": "Bucktown",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-scott-s-chapel",
+  "name": "Scott's Chapel",
+  "place": "Bucktown, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic chapel and cemetery on Bucktown Road. The byway says it is drive-by access only.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-faith-community-united-methodist-church",
+  "name": "Faith Community United Methodist Church",
+  "place": "East New Market, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church the byway connects to Rev. Sam Green, a free Black minister. The byway lists it at 509 Railroad Avenue.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "509 Railroad Avenue",
+   "city": "East New Market",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-jacob-and-hannah-leverton-home",
+  "name": "Jacob and Hannah Leverton Home",
+  "place": "Preston, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A house used as an Underground Railroad station by Quaker agents. The byway lists it at 3531 Seaman Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3531 Seaman Road",
+   "city": "Preston",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-linchester-mill",
+  "name": "Linchester Mill",
+  "place": "Preston, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A mill where the byway says enslaved and free Black workers labored side by side. It stands at Route 331 and Linchester Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-choptank-landing",
+  "name": "Choptank Landing",
+  "place": "Preston, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A river landing the byway ties to some of Tubman's most daring rescues, at Choptank Road on the Choptank River.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-mount-pleasant-methodist-episcopal-cemetery",
+  "name": "Mount Pleasant Methodist Episcopal Cemetery",
+  "place": "Preston, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cemetery the byway describes as a secret meeting place. The byway lists it at 2246 Marsh Creek Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2246 Marsh Creek Road",
+   "city": "Preston",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-webb-cabin",
+  "name": "Webb Cabin",
+  "place": "Preston, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cabin showing a typical 19th-century African American home. The byway places it on Grove Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-william-still-interpretive-center",
+  "name": "William Still Interpretive Center",
+  "place": "Denton, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center on the road to freedom, named for Underground Railroad leader William Still. The byway places it at 4-H Park on Detour Road.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-moses-viney-daniel-crouse-memorial-park",
+  "name": "Moses Viney/Daniel Crouse Memorial Park",
+  "place": "Denton, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial park on the theme of challenging slavery. The byway lists it at 5 Crouse Park.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5 Crouse Park",
+   "city": "Denton",
+   "state": "MD"
+  }
+ },
+ {
+  "id": "md-r8-caroline-county-courthouse-former-slave-auction-site",
+  "name": "Caroline County Courthouse (former slave auction site)",
+  "place": "Denton, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The courthouse square the byway identifies as a former site of a slave auction and jail.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check the byway site list for access and directions before you go.",
+  "phone": "",
+  "url": "https://harriettubmanbyway.org/byway-sites/",
+  "source": "https://harriettubmanbyway.org/byway-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-commemorative-for-enslaved-peoples-of-southern-maryland",
+  "name": "Commemorative for Enslaved Peoples of Southern Maryland",
+  "place": "Lexington Park, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial to enslaved people of Southern Maryland. Visit Maryland lists it among the state's African American heritage sites, in Lexington Park.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-sit-in-at-terminal-restaurant-the-graduate-hotel",
+  "name": "Sit-in at Terminal Restaurant (The Graduate Hotel)",
+  "place": "Annapolis, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A civil rights sit-in site in Annapolis, now the Graduate Hotel. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-martin-luther-king-jr-statue-arnold",
+  "name": "Martin Luther King, Jr. Statue (Arnold)",
+  "place": "Arnold, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statue of Dr. Martin Luther King Jr. in Arnold. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-handsell-historic-site",
+  "name": "Handsell Historic Site",
+  "place": "Vienna, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic site near Vienna on the Eastern Shore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-hampton-national-historic-site",
+  "name": "Hampton National Historic Site",
+  "place": "Towson, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A former plantation estate in Towson run by the National Park Service. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-benjamin-banneker-historical-park-museum",
+  "name": "Benjamin Banneker Historical Park & Museum",
+  "place": "Catonsville, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A park and museum honoring Benjamin Banneker in Catonsville. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-dugan-s-wharf",
+  "name": "Dugan's Wharf",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Baltimore waterfront site. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-jacob-jackson-home-site",
+  "name": "Jacob Jackson Home Site",
+  "place": "Madison, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A home site in Madison, Dorchester County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-columbia-air-center",
+  "name": "Columbia Air Center",
+  "place": "Upper Marlboro, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the Columbia Air Center in Prince George's County. Visit Maryland lists it among the state's African American heritage sites, in Upper Marlboro.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-boyds-negro-school",
+  "name": "Boyds Negro School",
+  "place": "Boyds, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic school for Black children in Boyds, Montgomery County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-ellicott-city-colored-school-restored",
+  "name": "Ellicott City Colored School, Restored",
+  "place": "Ellicott City, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A restored school for Black children in Ellicott City. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-frederick-douglass-museum-and-cultural-center-twin-oaks",
+  "name": "Frederick Douglass Museum and Cultural Center (Twin Oaks)",
+  "place": "Annapolis, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and cultural center named for Frederick Douglass in Annapolis. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-matthew-henson-plaque",
+  "name": "Matthew Henson Plaque",
+  "place": "Annapolis, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A plaque honoring polar explorer Matthew Henson in Annapolis. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-billie-holiday-statue",
+  "name": "Billie Holiday Statue",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A statue of singer Billie Holiday in Baltimore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=1",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-african-american-heritage-house",
+  "name": "African-American Heritage House",
+  "place": "La Plata, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A heritage house in La Plata, Charles County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-sumner-hall-g-a-r-post-25",
+  "name": "Sumner Hall (G.A.R. Post #25)",
+  "place": "Chestertown, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Grand Army of the Republic post hall in Chestertown. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-african-american-schoolhouse-museum",
+  "name": "African-American Schoolhouse Museum",
+  "place": "Worton, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A schoolhouse museum in Worton, Kent County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-dorsey-chapel",
+  "name": "Dorsey Chapel",
+  "place": "Glenn Dale, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic chapel in Glenn Dale, Prince George's County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-button-farm-living-history-center",
+  "name": "Button Farm Living History Center",
+  "place": "Germantown, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A living history farm in Germantown. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-james-e-lewis-museum-of-art",
+  "name": "James E. Lewis Museum of Art",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An art museum in Baltimore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-lutherville-historical-colored-school-24-museum",
+  "name": "Lutherville Historical Colored School #24 Museum",
+  "place": "Lutherville, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum in a historic school for Black children in Lutherville. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=2",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-elktonia-carr-s-beach-heritage-park",
+  "name": "Elktonia-Carr's Beach Heritage Park",
+  "place": "Annapolis, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A heritage park in Annapolis. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-frederick-douglass-park-on-the-tuckahoe",
+  "name": "Frederick Douglass Park on the Tuckahoe",
+  "place": "Queen Anne, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park near Frederick Douglass's Talbot County birthplace area, in Queen Anne. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-frederick-douglass-statue-at-morgan-state-university",
+  "name": "Frederick Douglass Statue at Morgan State University",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A statue of Frederick Douglass on the Morgan State University campus. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-frederick-douglass-park-st-michaels",
+  "name": "Frederick Douglass Park (St. Michaels)",
+  "place": "St. Michaels, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park named for Frederick Douglass in St. Michaels. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-bethel-a-m-e-church-easton",
+  "name": "Bethel A.M.E. Church (Easton)",
+  "place": "Easton, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An African Methodist Episcopal church in Easton. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-lizzie-amby-escape-site-bayly-house",
+  "name": "Lizzie Amby Escape Site/Bayly House",
+  "place": "Cambridge, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An escape site tied to freedom seeker Lizzie Amby, at the Bayly House in Cambridge. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=3",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-dr-aris-t-allen-memorial",
+  "name": "Dr. Aris T. Allen Memorial",
+  "place": "Annapolis, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial to Dr. Aris T. Allen in Annapolis. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-fourth-ward-circa-1940s-mural",
+  "name": "Fourth Ward, Circa 1940s Mural",
+  "place": "Annapolis, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A mural of Annapolis's Fourth Ward in the 1940s. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-congressman-john-lewis-mural",
+  "name": "Congressman John Lewis Mural",
+  "place": "Annapolis, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A mural honoring Congressman John Lewis in Annapolis. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-courting-justice-marker",
+  "name": "Courting Justice Marker",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historical marker in Baltimore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-marble-hill-civil-rights-tour",
+  "name": "Marble Hill Civil Rights Tour",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A civil rights tour of Baltimore's Marble Hill neighborhood. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-h-h-garnet-school",
+  "name": "H.H. Garnet School",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic school in Baltimore named for Henry Highland Garnet. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-henry-parks-jr-memorial",
+  "name": "Henry Parks Jr. Memorial",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial to businessman Henry Parks Jr. in Baltimore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-lillie-carroll-jackson-and-juanita-jackson-mitchell-marker",
+  "name": "Lillie Carroll Jackson and Juanita Jackson Mitchell Marker",
+  "place": "Baltimore, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A marker honoring civil rights leaders Lillie Carroll Jackson and Juanita Jackson Mitchell in Baltimore. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-elizabeth-keckly-burial-site",
+  "name": "Elizabeth Keckly Burial Site",
+  "place": "Upper Marlboro, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The burial site of dressmaker and author Elizabeth Keckly. Visit Maryland lists it among the state's African American heritage sites, in Upper Marlboro.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-buttons-creek-jane-kane-escape-site",
+  "name": "Buttons Creek: Jane Kane Escape Site",
+  "place": "Church Creek, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An escape site tied to freedom seeker Jane Kane, at Buttons Creek. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=6",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-josiah-henson-museum-and-park",
+  "name": "Josiah Henson Museum and Park",
+  "place": "Rockville, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and park about Josiah Henson in Rockville. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-frederick-douglass-isaac-myers-maritime-park",
+  "name": "Frederick Douglass-Isaac Myers Maritime Park",
+  "place": "Baltimore, Maryland",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A maritime park in Baltimore named for Frederick Douglass and Isaac Myers. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-historic-sotterley",
+  "name": "Historic Sotterley",
+  "place": "Hollywood, Maryland",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic plantation site in Hollywood, St. Mary's County. Visit Maryland lists it among the state's African American heritage sites.",
+  "who": "Maryland families, schools and visitors",
+  "start": "Check Visit Maryland for hours, directions and the site's own details.",
+  "phone": "",
+  "url": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "source": "https://www.visitmaryland.org/history/african-american-heritage?page=10",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-delta-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Delta Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Baltimore, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Baltimore, MD location.",
+  "who": "College-educated men in the Baltimore area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=104",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-beta-alpha-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Beta Alpha Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Baltimore County, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Baltimore County, MD location.",
+  "who": "College-educated men in the Baltimore County area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=145",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-delta-omicron-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Delta Omicron Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Princess Anne, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Princess Anne, MD location.",
+  "who": "College-educated men in the Princess Anne area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=203",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-eta-eta-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Eta Eta Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Annapolis, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Annapolis, MD location.",
+  "who": "College-educated men in the Annapolis area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=262",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-iota-upsilon-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Iota Upsilon Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Silver Spring, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Silver Spring, MD location.",
+  "who": "College-educated men in the Silver Spring area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=520",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-kappa-epsilon-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Kappa Epsilon Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Landover, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Landover, MD location.",
+  "who": "College-educated men in the Landover area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=528",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-kappa-phi-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Kappa Phi Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Columbia, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Columbia, MD location.",
+  "who": "College-educated men in the Columbia area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=543",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-xi-xi-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Xi Xi Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Frederick, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Frederick, MD location.",
+  "who": "College-educated men in the Frederick area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=602",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-pi-upsilon-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Pi Upsilon Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Largo, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Largo, MD location.",
+  "who": "College-educated men in the Largo area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=652",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-rho-tau-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Rho Tau Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Baltimore, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Baltimore, MD location.",
+  "who": "College-educated men in the Baltimore area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=672",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-sigma-alpha-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Sigma Alpha Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Charles County, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha, the first intercollegiate Black Greek-letter fraternity. The fraternity's Eastern Region lists it in District VI with a Charles County, MD location.",
+  "who": "College-educated men in the Charles County area",
+  "start": "Use the chapter's detail page to learn about membership and service projects.",
+  "phone": "",
+  "url": "https://my.apa1906.net/Chapter-Detail?key=677",
+  "source": "https://alphaeast.com/district-information/district-vi-maac",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-annapolis-md-chapter-of-the-links-incorporated",
+  "name": "Annapolis (MD) Chapter of The Links, Incorporated",
+  "place": "Annapolis, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Annapolis chapter among its Maryland chapters.",
+  "who": "Black women and families in the Annapolis area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-baltimore-md-chapter-of-the-links-incorporated",
+  "name": "Baltimore (MD) Chapter of The Links, Incorporated",
+  "place": "Baltimore, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Baltimore chapter among its Maryland chapters.",
+  "who": "Black women and families in the Baltimore area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-princess-anne-md-chapter-of-the-links-incorporated",
+  "name": "Princess Anne (MD) Chapter of The Links, Incorporated",
+  "place": "Princess Anne, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Princess Anne chapter among its Maryland chapters.",
+  "who": "Black women and families in the Princess Anne area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-prince-george-s-county-md-chapter-of-the-links-incorporated",
+  "name": "Prince George's County (MD) Chapter of The Links, Incorporated",
+  "place": "Prince George's County, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Prince George's County chapter among its Maryland chapters.",
+  "who": "Black women and families in the Prince George's County area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-silver-spring-md-chapter-of-the-links-incorporated",
+  "name": "Silver Spring (MD) Chapter of The Links, Incorporated",
+  "place": "Silver Spring, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Silver Spring chapter among its Maryland chapters.",
+  "who": "Black women and families in the Silver Spring area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-zeta-psi-chapter-iota-phi-lambda-sorority",
+  "name": "Zeta Psi Chapter, Iota Phi Lambda Sorority",
+  "place": "Reisterstown, Maryland",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Reisterstown, MD.",
+  "who": "Black women in business and professions in the Reisterstown area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://sites.google.com/view/iota1929-zetapsi/home",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-kappa-chapter-iota-phi-lambda-sorority",
+  "name": "Kappa Chapter, Iota Phi Lambda Sorority",
+  "place": "Baltimore, Maryland",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Baltimore, MD.",
+  "who": "Black women in business and professions in the Baltimore area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-zeta-mu-chapter-iota-phi-lambda-sorority",
+  "name": "Zeta Mu Chapter, Iota Phi Lambda Sorority",
+  "place": "Upper Marlboro, Maryland",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Upper Marlboro, MD.",
+  "who": "Black women in business and professions in the Upper Marlboro area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iplzetamu.org",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-eta-theta-chapter-iota-phi-lambda-sorority",
+  "name": "Eta Theta Chapter, Iota Phi Lambda Sorority",
+  "place": "Laurel, Maryland",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Laurel, MD.",
+  "who": "Black women in business and professions in the Laurel area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "md-r8-baltimore-metropolitan-alumnae-chapter-delta-sigma-theta-sor",
+  "name": "Baltimore Metropolitan Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Baltimore, Maryland",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter of Delta Sigma Theta serving the Baltimore metropolitan area. Its own site says it supports children's school success, job-skills training and healthier living.",
+  "who": "Black women and families in the Baltimore area",
+  "start": "Check the chapter's website for programs and community events.",
+  "phone": "",
+  "url": "https://www.bmacdst.org/about/",
+  "source": "https://www.bmacdst.org/about/",
+  "checked": "2026-12-13"
  }
 ]

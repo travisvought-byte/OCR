@@ -1203,5 +1203,1002 @@
   "url": "https://gcoesvapha.org/",
   "source": "https://gcoesvapha.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "va-r8-the-richmond-slave-trail",
+  "name": "The Richmond Slave Trail",
+  "place": "Richmond, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided walking trail on the forced transport and sale of Africans in Virginia, with stops including Lumpkin's Jail and First African Baptist Church. Virginia Tourism lists it in Richmond.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.virginia.org/Listings/HistoricSites/RichmondSlaveTrail/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-virginia-civil-rights-memorial",
+  "name": "Virginia Civil Rights Memorial",
+  "place": "Richmond, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A sculpture on the State Capitol grounds honoring Barbara Johns and the students whose school protest fed into Brown v. Board of Education. Virginia Tourism lists it in Richmond.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/attraction/virginia-civil-rights-memorial/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-legacy-museum-of-african-american-history",
+  "name": "Legacy Museum of African American History",
+  "place": "Lynchburg, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum of Central Virginia's Black history from 1619 to the present. Virginia Tourism lists it in Lynchburg.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.virginia.org/listing/legacy-museum-of-african-american-history/5785/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-jefferson-school-african-american-heritage-center",
+  "name": "Jefferson School African American Heritage Center",
+  "place": "Charlottesville, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A former freedmen's school, opened in 1865, now a community center with exhibits and arts programs. Virginia Tourism lists it in Charlottesville.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://jeffschoolheritagecenter.org/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-fahi-african-american-history-museum",
+  "name": "FAHI African American History Museum",
+  "place": "Martinsville, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on more than 100 years of Black history in Martinsville and Henry County. Virginia Tourism lists it in Martinsville.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://fahimuseum.org/home/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-black-soldiers-memorial-west-point-cemetery",
+  "name": "Black Soldiers Memorial (West Point Cemetery)",
+  "place": "Norfolk, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial to Black Union soldiers of the Civil War at West Point Cemetery. Virginia Tourism lists it in Norfolk.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.visitnorfolk.com/attraction/west-point-monument-at-west-point-cemetery/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-freedom-park",
+  "name": "Freedom Park",
+  "place": "Williamsburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A large James City County park on the site of one of the nation's earliest free Black settlements, with recreated cabins and an interpretive center. Virginia Tourism lists it near Williamsburg.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.jamescitycountyva.gov/Facilities/Facility/Details/Freedom-Park-7",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-first-baptist-church-of-williamsburg",
+  "name": "First Baptist Church of Williamsburg",
+  "place": "Williamsburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1776 by enslaved and free Black worshippers that offers guided tours. Virginia Tourism lists it in Williamsburg.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://firstbaptistchurch1776.org/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-t-c-walker-mural",
+  "name": "T.C. Walker Mural",
+  "place": "Gloucester, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A mural honoring Thomas Calhoun Walker, Gloucester County's first African American lawyer. Virginia Tourism lists it in Gloucester.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://thecookfoundation.org/tc-walker-mural",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-freedom-house-museum",
+  "name": "Freedom House Museum",
+  "place": "Alexandria, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former headquarters of a major domestic slave-trading firm, now telling the stories of people held there. Virginia Tourism lists it in Alexandria.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.alexandriava.gov/FreedomHouse",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-tinner-hill-historic-park-and-monument",
+  "name": "Tinner Hill Historic Park and Monument",
+  "place": "Falls Church, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A granite archway honoring the founders of the Falls Church NAACP, described as the first rural NAACP branch. Virginia Tourism lists it in Falls Church.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.novaparks.com/parks/tinner-hill-historic-park",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-queen-city-public-art-queen-city-by-nekisha-durrett",
+  "name": "Queen City Public Art (Queen City by Nekisha Durrett)",
+  "place": "Arlington, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A memorial to the Queen City neighborhood razed for the Pentagon, with ceramic vessels for 903 displaced residents. Virginia Tourism lists it in Arlington.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.stayarlington.com/directory/queen-city-by-nekisha-durrett/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-right-the-record-walking-tour",
+  "name": "Right the Record Walking Tour",
+  "place": "Culpeper, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided tour of six spots on East Davis Street covering Culpeper's Black history. Virginia Tourism lists it in Culpeper.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://visitculpeperva.com/right-the-record/program/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-fredericksburg-civil-rights-trail",
+  "name": "Fredericksburg Civil Rights Trail",
+  "place": "Fredericksburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "More than 20 stops on walking and driving tours about Fredericksburg's civil rights history. Virginia Tourism lists it in Fredericksburg.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/attraction/the-city-of-fredericksburgs-civil-rights-trail/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-josephine-school-community-museum-josephine-city-historic-di",
+  "name": "Josephine School Community Museum (Josephine City Historic District)",
+  "place": "Berryville, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum in the Josephine City Historic District on Clarke County's Black communities. Virginia Tourism says it is open Sunday afternoons or by appointment.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://rootsrundeep.org/josephine-school-community-museum.html",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-booker-t-washington-national-monument",
+  "name": "Booker T. Washington National Monument",
+  "place": "Hardy, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The birthplace of educator Booker T. Washington, with a visitor center and living history farm. Virginia Tourism lists it in Hardy.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.virginia.org/listing/booker-t-washington-national-monument/259/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-harrison-museum-of-african-american-culture",
+  "name": "Harrison Museum of African American Culture",
+  "place": "Roanoke, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum preserving the history of the Roanoke Valley's Black community. Virginia Tourism lists it in Roanoke.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://harrisonmuseum.com/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-st-luke-and-odd-fellows-hall",
+  "name": "St. Luke and Odd Fellows Hall",
+  "place": "Blacksburg, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 1905 hall, the last building of Blacksburg's historic New Town community, now a museum. Virginia Tourism lists it in Blacksburg.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.blacksburg.gov/community/arts-and-culture/blacksburg-museum-and-cultural-foundation/st-luke-and-odd-fellows-hall",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-appalachian-african-american-cultural-center",
+  "name": "Appalachian African American Cultural Center",
+  "place": "Pennington Gap, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center with exhibits on Black life and rural education in Southwest Virginia from the 1700s to the early 1900s. Virginia Tourism lists it in Pennington Gap.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.aaaculturalcenter.org/",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-danville-museum-of-fine-arts-history-civil-rights-exhibit",
+  "name": "Danville Museum of Fine Arts & History (civil rights exhibit)",
+  "place": "Danville, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum with a permanent exhibit on Danville's civil rights demonstrations, including a 1960 library sit-in on the museum's site. Virginia Tourism lists it in Danville.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.danvillemuseum.org/feature/all/id/47",
+  "source": "https://virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-alexandria-library-1939-sit-in-site-barrett-branch",
+  "name": "Alexandria Library 1939 Sit-in Site (Barrett Branch)",
+  "place": "Alexandria, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of a 1939 library sit-in organized by attorney Samuel Tucker. Virginia Tourism lists it among Virginia civil rights sites in Alexandria.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://alexlibraryva.org/1939-sit-in",
+  "source": "https://www.virginia.org/blog/post/virginia-civil-rights-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-carver-price-legacy-museum",
+  "name": "Carver-Price Legacy Museum",
+  "place": "Appomattox, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on Carver-Price High School, a school for Black students during segregation. Virginia Tourism lists it in Appomattox.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the site's website for hours and tours before you go.",
+  "phone": "",
+  "url": "https://www.carver-price-legacy.com/",
+  "source": "https://www.virginia.org/blog/post/virginia-civil-rights-sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-caroline-county-historic-courthouse-campus",
+  "name": "Caroline County Historic Courthouse Campus",
+  "place": "Bowling Green, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A courthouse campus in Bowling Green featured as a Virginia stop on the U.S. Civil Rights Trail.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Check the U.S. Civil Rights Trail page for visiting details.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/state/virginia",
+  "source": "https://civilrightstrail.com/state/virginia",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-central-high-school-goochland-historical-marker",
+  "name": "Central High School (Goochland) historical marker",
+  "place": "Goochland County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for Goochland County's only high school for Black students, opened in 1938. The Department of Historic Resources approved it in March 2021 for 2748 Dogtown Road.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2748 Dogtown Road",
+   "city": "Goochland County",
+   "state": "VA"
+  }
+ },
+ {
+  "id": "va-r8-dr-charles-spurgeon-johnson-historical-marker",
+  "name": "Dr. Charles Spurgeon Johnson historical marker",
+  "place": "Bristol, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for the sociologist and civil rights leader who became Fisk University's first Black president. Approved by the Department of Historic Resources in March 2021 for Bristol.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-dry-bridge-school-historical-marker",
+  "name": "Dry Bridge School historical marker",
+  "place": "Martinsville, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a 1928 school built after Black residents campaigned for it, with Rosenwald Fund support. Approved in March 2021 for East Church Street in Martinsville.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-ex-parte-virginia-historical-marker",
+  "name": "Ex Parte Virginia historical marker",
+  "place": "Chatham, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker on the 1879 arrest of a judge who refused to seat Black jurors and the 1880 Supreme Court ruling that followed. Approved in March 2021 for Chatham, Pittsylvania County.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-sale-of-enslaved-people-at-oakland-historical-marker",
+  "name": "Sale of Enslaved People at Oakland historical marker",
+  "place": "Chesterfield County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker on an 1845 auction of 46 enslaved people at Oakland plantation that split families. Approved in March 2021 for River Road near Cedar Creek Road.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-willisville-historical-marker",
+  "name": "Willisville historical marker",
+  "place": "Loudoun County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a community founded in the late 1860s by free and formerly enslaved African Americans. Approved in March 2021 for the south side of Route 50.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-lucy-f-simms-historical-marker",
+  "name": "Lucy F. Simms historical marker",
+  "place": "Harrisonburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a teacher born enslaved who taught an estimated 1,800 students over 56 years. Approved in March 2021 for 620 Simms Ave.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "620 Simms Ave.",
+   "city": "Harrisonburg",
+   "state": "VA"
+  }
+ },
+ {
+  "id": "va-r8-maple-hill-cemetery-african-american-section-historical-mark",
+  "name": "Maple Hill Cemetery, African American Section historical marker",
+  "place": "Bluefield, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for the segregated section of the cemetery where about 300 African Americans were buried. Approved in March 2021 for Bluefield, Tazewell County.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-first-stop-on-1961-freedom-rides-historical-marker",
+  "name": "First Stop on 1961 Freedom Rides historical marker",
+  "place": "Fredericksburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker where Freedom Riders integrated a Greyhound terminal's restrooms and lunch counter in 1961. Approved in March 2021 for 601 Princess Anne St.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "601 Princess Anne St.",
+   "city": "Fredericksburg",
+   "state": "VA"
+  }
+ },
+ {
+  "id": "va-r8-green-pastures-recreation-area-historical-marker",
+  "name": "Green Pastures Recreation Area historical marker",
+  "place": "Alleghany County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a Forest Service park opened after NAACP advocacy when a nearby state park excluded Black visitors. Approved in March 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-roger-arliner-young-historical-marker",
+  "name": "Roger Arliner Young historical marker",
+  "place": "Clifton Forge, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for the zoologist who became the first African American woman to earn a doctorate in zoology. Approved in March 2021 for Alleghany County near Clifton Forge.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "source": "https://www.dhr.virginia.gov/news/16-new-state-historical-highway-markers-approved/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-samuel-f-kelso-historical-marker",
+  "name": "Samuel F. Kelso historical marker",
+  "place": "Lynchburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a formerly enslaved man who became one of Lynchburg's first Black teachers and a delegate to the 1867-68 Constitutional Convention. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-union-run-baptist-church-historical-marker",
+  "name": "Union Run Baptist Church historical marker",
+  "place": "Albemarle County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a congregation founded by freedmen after the Civil War that also served as a school and burial ground. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-chief-cornerstone-baptist-church-historical-marker",
+  "name": "Chief Cornerstone Baptist Church historical marker",
+  "place": "Buckingham County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a church established by 1876 on land sold by a formerly enslaved couple. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-william-h-trusty-house-historical-marker",
+  "name": "William H. Trusty House historical marker",
+  "place": "Hampton, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for the home of a Black entrepreneur elected to the Phoebus town council. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-martinsville-seven-historical-marker",
+  "name": "Martinsville Seven historical marker",
+  "place": "Martinsville, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker on the 1949 convictions and 1951 executions of seven Black men, pardoned posthumously in 2021. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-norvel-lafallette-ray-lee-historical-marker",
+  "name": "Norvel LaFallette Ray Lee historical marker",
+  "place": "Botetourt County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a man arrested in 1948 for refusing to leave a whites-only train car, who later won 1952 Olympic boxing gold. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-east-end-high-school-historical-marker",
+  "name": "East End High School historical marker",
+  "place": "Mecklenburg County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a school that served Black students from 1953 to 1969. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-united-order-of-tents-historical-marker",
+  "name": "United Order of Tents historical marker",
+  "place": "Norfolk, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker for a mutual aid society founded by and for Black women, whose Norfolk district headquarters is on the site. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-sullivan-v-little-hunting-park-historical-marker",
+  "name": "Sullivan v. Little Hunting Park historical marker",
+  "place": "Fairfax County, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marker on the 1969 Supreme Court ruling that barred a community recreation association from excluding a Black family. Approved in December 2021.",
+  "who": "Virginia families, schools and visitors",
+  "start": "Use the Department of Historic Resources notice to find the marker's location.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "source": "https://www.dhr.virginia.gov/blog-posts/14-new-state-historical-highway-markers-approved-dec-2021/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-loudoun-county-va-chapter-of-the-links-incorporated",
+  "name": "Loudoun County (VA) Chapter of The Links, Incorporated",
+  "place": "Loudoun County, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Loudoun County chapter among its Virginia chapters.",
+  "who": "Black women and families in the Loudoun County area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-arlington-va-chapter-of-the-links-incorporated",
+  "name": "Arlington (VA) Chapter of The Links, Incorporated",
+  "place": "Arlington, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Arlington chapter among its Virginia chapters.",
+  "who": "Black women and families in the Arlington area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-norfolk-va-chapter-of-the-links-incorporated",
+  "name": "Norfolk (VA) Chapter of The Links, Incorporated",
+  "place": "Norfolk, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Norfolk chapter among its Virginia chapters.",
+  "who": "Black women and families in the Norfolk area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-hampton-va-chapter-of-the-links-incorporated",
+  "name": "Hampton (VA) Chapter of The Links, Incorporated",
+  "place": "Hampton, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Hampton chapter among its Virginia chapters.",
+  "who": "Black women and families in the Hampton area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-roanoke-va-chapter-of-the-links-incorporated",
+  "name": "Roanoke (VA) Chapter of The Links, Incorporated",
+  "place": "Roanoke, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Roanoke chapter among its Virginia chapters.",
+  "who": "Black women and families in the Roanoke area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-suffolk-va-chapter-of-the-links-incorporated",
+  "name": "Suffolk (VA) Chapter of The Links, Incorporated",
+  "place": "Suffolk, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Suffolk chapter among its Virginia chapters.",
+  "who": "Black women and families in the Suffolk area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-lynchburg-va-chapter-of-the-links-incorporated",
+  "name": "Lynchburg (VA) Chapter of The Links, Incorporated",
+  "place": "Lynchburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Lynchburg chapter among its Virginia chapters.",
+  "who": "Black women and families in the Lynchburg area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-danville-va-chapter-of-the-links-incorporated",
+  "name": "Danville (VA) Chapter of The Links, Incorporated",
+  "place": "Danville, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Danville chapter among its Virginia chapters.",
+  "who": "Black women and families in the Danville area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-reston-va-chapter-of-the-links-incorporated",
+  "name": "Reston (VA) Chapter of The Links, Incorporated",
+  "place": "Reston, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Reston chapter among its Virginia chapters.",
+  "who": "Black women and families in the Reston area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-charlottesville-va-chapter-of-the-links-incorporated",
+  "name": "Charlottesville (VA) Chapter of The Links, Incorporated",
+  "place": "Charlottesville, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Charlottesville chapter among its Virginia chapters.",
+  "who": "Black women and families in the Charlottesville area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-richmond-va-chapter-of-the-links-incorporated",
+  "name": "Richmond (VA) Chapter of The Links, Incorporated",
+  "place": "Richmond, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Richmond chapter among its Virginia chapters.",
+  "who": "Black women and families in the Richmond area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-portsmouth-va-chapter-of-the-links-incorporated",
+  "name": "Portsmouth (VA) Chapter of The Links, Incorporated",
+  "place": "Portsmouth, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Portsmouth chapter among its Virginia chapters.",
+  "who": "Black women and families in the Portsmouth area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-newport-news-va-chapter-of-the-links-incorporated",
+  "name": "Newport News (VA) Chapter of The Links, Incorporated",
+  "place": "Newport News, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Newport News chapter among its Virginia chapters.",
+  "who": "Black women and families in the Newport News area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-chesapeake-virginia-beach-va-chapter-of-the-links-incorporat",
+  "name": "Chesapeake-Virginia Beach (VA) Chapter of The Links, Incorporated",
+  "place": "Chesapeake, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of The Links, Incorporated, a service organization of Black women. The Eastern Area lists the Chesapeake-Virginia Beach chapter among its Virginia chapters.",
+  "who": "Black women and families in the Chesapeake-Virginia Beach area",
+  "start": "Check the Eastern Area chapter list for contact routes and service programs.",
+  "phone": "",
+  "url": "https://www.ealinks.org/chapters",
+  "source": "https://www.ealinks.org/chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-alpha-chi-chapter-iota-phi-lambda-sorority",
+  "name": "Alpha Chi Chapter, Iota Phi Lambda Sorority",
+  "place": "Norfolk, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Norfolk, VA.",
+  "who": "Black women in business and professions in the Norfolk area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://iotaalphachi.org",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-zeta-chi-chapter-iota-phi-lambda-sorority",
+  "name": "Zeta Chi Chapter, Iota Phi Lambda Sorority",
+  "place": "Quinton, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Quinton, VA.",
+  "who": "Black women in business and professions in the Quinton area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-epsilon-eta-chapter-iota-phi-lambda-sorority",
+  "name": "Epsilon Eta Chapter, Iota Phi Lambda Sorority",
+  "place": "Gloucester, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Gloucester, VA.",
+  "who": "Black women in business and professions in the Gloucester area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-gamma-delta-chapter-iota-phi-lambda-sorority",
+  "name": "Gamma Delta Chapter, Iota Phi Lambda Sorority",
+  "place": "Richmond, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Richmond, VA.",
+  "who": "Black women in business and professions in the Richmond area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-eta-zeta-chapter-iota-phi-lambda-sorority",
+  "name": "Eta Zeta Chapter, Iota Phi Lambda Sorority",
+  "place": "Chantilly, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Chantilly, VA.",
+  "who": "Black women in business and professions in the Chantilly area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-gamma-zeta-chapter-iota-phi-lambda-sorority",
+  "name": "Gamma Zeta Chapter, Iota Phi Lambda Sorority",
+  "place": "Newport News, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Newport News, VA.",
+  "who": "Black women in business and professions in the Newport News area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotaeasternregion.org/our-chapters",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r8-zeta-rho-chapter-iota-phi-lambda-sorority",
+  "name": "Zeta Rho Chapter, Iota Phi Lambda Sorority",
+  "place": "Petersburg, Virginia",
+  "need": "business",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, a business sorority founded by Black women in 1929. The sorority's Eastern Region lists it in Petersburg, VA.",
+  "who": "Black women in business and professions in the Petersburg area",
+  "start": "Follow the chapter's page for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.iotazetarho.org/",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-13"
  }
 ]
