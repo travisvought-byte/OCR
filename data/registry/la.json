@@ -11,7 +11,7 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 78,
+"groups": 77,
 "colleges": 13,
 "at_a_street_address": 26,
 "by_section": {
@@ -22,7 +22,7 @@
 "join": 57,
 "lead": 1,
 "organize": 1,
-"school": 18,
+"school": 17,
 "veterans": 1
 }
 },
@@ -4184,54 +4184,6 @@
 "REVENUE_AMT": "0",
 "NTEE_CD": "B92",
 "SORT_NAME": "",
-"_street_left_out": "small group; its IRS address may be a home"
-},
-"irs_returns": {
-"postcard": "2025"
-}
-},
-{
-"id": "la-irs-262103930",
-"name": "Black Data Processing Associates Baton Rouge Chapter, Bdpa Baton Rouge Chapter",
-"place": "Baton Rouge, Louisiana",
-"need": "school",
-"what": "A nonprofit in Baton Rouge that the IRS files under education.",
-"who": "Based in Baton Rouge (IRS record)",
-"start": "Visit its website for programs, meetings and how to take part.",
-"phone": "",
-"url": "https://www.bdpabr.org",
-"site": "https://www.bdpabr.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "262103930",
-"bmf": {
-"EIN": "262103930",
-"NAME": "BLACK DATA PROCESSING ASSOCIATES BATON ROUGE CHAPTER",
-"CITY": "BATON ROUGE",
-"STATE": "LA",
-"ZIP": "70811-1367",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "2000",
-"RULING": "201609",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "16",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "0",
-"INCOME_CD": "0",
-"FILING_REQ_CD": "02",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "0",
-"INCOME_AMT": "0",
-"REVENUE_AMT": "0",
-"NTEE_CD": "B03",
-"SORT_NAME": "BDPA BATON ROUGE CHAPTER",
 "_street_left_out": "small group; its IRS address may be a home"
 },
 "irs_returns": {
