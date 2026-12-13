@@ -746,8 +746,8 @@ def geocode(rows):
 
 # ------------------------------------------------------------------ the build
 def display_name(o):
-    name = o['name']
-    full = o.get('name990', '')
+    name = html.unescape(o['name'])
+    full = html.unescape(o.get('name990', ''))
     if len(name) >= 64 and len(full) > len(name) and full.upper().startswith(name.upper()[:20]):
         name = full
     elif len(name) >= 70:
@@ -783,7 +783,7 @@ def group_listing(o, site, st):
     city = city_name(o['city'])
     sub = o['sub']
     need = need_for(f"{o['name']} {o['alt']}", o['ntee'], sub)
-    mission = sentence(o['mission'], city)
+    mission = sentence(html.unescape(o['mission'] or ''), city)
     if mission and len(mission) >= 25 and not re.search(r'schedule o|see attached|see statement|^n/?a\b|none\.?$', mission, re.I):
         what = f'From its IRS filing: {mission}'
     else:
@@ -866,8 +866,10 @@ def build(src, states):
         for r in sorted(rows, key=lambda r: (-bool(r['site']), -bool(r['phone']), r['id'])):
             legal = re.sub(r'\b(inc|incorporated|corp|corporation|the)\b', '', r['bmf'].get('NAME', r['name']).lower())
             k = (re.sub(r'[^a-z0-9]', '', legal), r['place'])
-            if k not in seen:
-                seen[k] = 1
+            # Projects of one group filed under its name (housing funds, chapters' foundations) share its phone.
+            k2 = (r['phone'], re.sub(r'[^a-z0-9]', '', legal)[:24]) if r['phone'] else None
+            if k not in seen and k2 not in seen:
+                seen[k] = seen[k2] = 1
                 kept.append(r)
         rows = kept
         for c in colleges.get(st, []):
