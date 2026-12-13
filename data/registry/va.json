@@ -11,9 +11,9 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 102,
+"groups": 101,
 "colleges": 6,
-"at_a_street_address": 25,
+"at_a_street_address": 24,
 "by_section": {
 "aid": 7,
 "business": 3,
@@ -21,7 +21,7 @@
 "fund": 2,
 "gather": 2,
 "health": 4,
-"join": 36,
+"join": 35,
 "lead": 5,
 "organize": 8,
 "school": 12,
@@ -3848,81 +3848,6 @@
 "filed": "202412",
 "return": "990EZ",
 "name990": "THE VIRGINIA PENINSULA CHAPTER OF 100 BLACK MEN OF AMERICA INC"
-}
-},
-{
-"id": "va-irs-540505944",
-"name": "Urban League of Greater Richmond",
-"place": "Richmond, Virginia",
-"need": "join",
-"what": "A nonprofit in Richmond that the IRS files under human services.",
-"who": "Based in Richmond (IRS record)",
-"start": "Visit its website for programs, meetings and how to take part.",
-"phone": "",
-"url": "https://www.urbanleaguerichmond.org",
-"site": "https://www.urbanleaguerichmond.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_va.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "540505944",
-"bmf": {
-"EIN": "540505944",
-"NAME": "URBAN LEAGUE OF GREATER RICHMOND",
-"STREET": "300 E BROAD ST",
-"CITY": "RICHMOND",
-"STATE": "VA",
-"ZIP": "23219-1738",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "193205",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "059000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "4",
-"INCOME_CD": "3",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "255493",
-"INCOME_AMT": "86588",
-"REVENUE_AMT": "86588",
-"NTEE_CD": "P22Z",
-"SORT_NAME": ""
-},
-"irs_returns": {
-"filed": "202512",
-"return": "990",
-"postcard": "2020"
-},
-"geocode": {
-"type": "Exact",
-"matched": "300 E BROAD ST, RICHMOND, VA, 23219",
-"lat": 37.544087,
-"lon": -77.43909,
-"tiger_line_id": "617994870",
-"side": "L",
-"state_fips": "51",
-"county_fips": "760",
-"tract": "030200",
-"block": "2028"
-},
-"address": {
-"street": "300 E Broad St",
-"city": "Richmond",
-"state": "VA",
-"zip": "23219",
-"from": "IRS record",
-"line": "300 E Broad St, Richmond, VA 23219"
-},
-"point": {
-"lat": 37.544087,
-"lon": -77.43909,
-"match": "Exact"
 }
 },
 {

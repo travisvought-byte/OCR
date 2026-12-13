@@ -1045,13 +1045,6 @@
 "Aurora"
 ]
 ],
-"CO|Boulder, Colorado": [
-[
-40.015,
--105.2706,
-"Boulder"
-]
-],
 "CO|Broomfield, Colorado": [
 [
 39.9205,
@@ -1080,27 +1073,6 @@
 "Denver"
 ]
 ],
-"CO|Englewood, Colorado": [
-[
-39.6478,
--104.9878,
-"Englewood"
-]
-],
-"CO|Glenwood Springs, Colorado": [
-[
-39.5505,
--107.3248,
-"Glenwood Springs"
-]
-],
-"CO|Loveland, Colorado": [
-[
-40.3978,
--105.075,
-"Loveland"
-]
-],
 "CO|Monument, Colorado": [
 [
 39.0917,
@@ -1116,13 +1088,6 @@
 ]
 ],
 "CO|Statewide": [],
-"CO|Trinidad, Colorado": [
-[
-37.1695,
--104.5005,
-"Trinidad"
-]
-],
 "CT|Bethany, Connecticut": [],
 "CT|Bloomfield, Connecticut": [
 [
@@ -3996,6 +3961,13 @@
 "Germantown"
 ]
 ],
+"MD|Glenn Dale, Maryland": [
+[
+38.9876,
+-76.8205,
+"Glenn Dale"
+]
+],
 "MD|Greenbelt, Maryland": [
 [
 39.0046,
@@ -4335,13 +4307,6 @@
 42.7892,
 -85.5167,
 "Caledonia"
-]
-],
-"MI|Davison, Michigan": [
-[
-43.0348,
--83.518,
-"Davison"
 ]
 ],
 "MI|Dearborn, Michigan": [
@@ -8447,7 +8412,6 @@
 "Lakewood"
 ]
 ],
-"WA|Lopez Island, Washington": [],
 "WA|Maple Valley, Washington": [
 [
 47.3927,
@@ -8552,13 +8516,6 @@
 "Tacoma"
 ]
 ],
-"WA|Tenino, Washington": [
-[
-46.8568,
--122.8529,
-"Tenino"
-]
-],
 "WA|Tukwila, Washington": [
 [
 47.474,
@@ -8574,13 +8531,6 @@
 ]
 ],
 "WA|Washington": [],
-"WA|Wenatchee, Washington": [
-[
-47.4235,
--120.3103,
-"Wenatchee"
-]
-],
 "WI|Altoona, Wisconsin": [
 [
 44.8047,
@@ -8593,13 +8543,6 @@
 44.2619,
 -88.4154,
 "Appleton"
-]
-],
-"WI|Deforest, Wisconsin": [
-[
-43.2478,
--89.3437,
-"DeForest"
 ]
 ],
 "WI|Green Bay, Wisconsin": [
