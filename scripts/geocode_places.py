@@ -107,11 +107,15 @@ def km(a, b):
 
 def main():
     out, missed = {}, 0
-    for p in sorted((DATA / 'resources').glob('*.json')) + sorted((DATA / 'shared').glob('*.json')):
+    for p in (sorted((DATA / 'resources').glob('*.json')) + sorted((DATA / 'shared').glob('*.json'))
+              + sorted((DATA / 'registry').glob('*.json'))):
         code = p.stem.upper()
         if code in ('OH', 'US', 'WORLD') or code not in STATES:
             continue
-        for r in json.loads(p.read_text(encoding='utf-8')):
+        rows = json.loads(p.read_text(encoding='utf-8'))
+        if isinstance(rows, dict):   # data/registry/<st>.json (scripts/registry.py)
+            rows = rows.get('listings', [])
+        for r in rows:
             if not isinstance(r, dict) or 'place' not in r:
                 continue
             key = f'{code}|{r["place"]}'

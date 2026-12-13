@@ -246,9 +246,31 @@ def is_business(r):
     return r['need'] == 'shop' and 'Listed as Black-owned' in r['what']
 
 
+def reg_card(r, up, h, irs):
+    """A listing from the federal files (scripts/registry.py): compact, so a state's long list stays easy to scan.
+    The name links to the group's own website when it has one that loads."""
+    ein_text = [irs['EIN'], f'{irs["EIN"][:2]}-{irs["EIN"][2:]}'] if irs else []
+    where = address_of(r) or irs_mailing(r, irs) or r['place']
+    text = ' '.join([r['name'], r['place'], where, r['what']] + ein_text).lower()
+    title = (f'<a href="{E(r["site"])}" rel="noopener">{E(r["name"])}</a>' if r.get('site') else E(r['name']))
+    acts = []
+    if r.get('phone'):
+        acts.append(f'<a href="tel:{tel(r["phone"])}">{icon("phone", up, "ico tico")}{E(r["phone"])}</a>')
+    if r.get('site'):
+        acts.append(f'<a href="{E(r["site"])}" rel="noopener">{icon("arrow", up, "ico tico")}Website<span class="sr"> for {E(r["name"])}</span></a>')
+    src_name = 'federal college directory' if r.get('reg') == 'college' else 'IRS exempt organizations file'
+    return (f'<article class="card mini reg" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+            f'<{h}>{title}</{h}><p>{icon("pin", up, "ico tico")}{E(where)}</p><p>{E(r["what"])}</p>'
+            + (f'<p class="actions">{" · ".join(acts)}</p>' if acts else '')
+            + (irs_line(r, irs) if irs else f'<p class="checked">Checked {E(r["checked"])} · <a href="{E(r["source"])}" rel="noopener">{src_name}</a></p>')
+            + '</article>')
+
+
 def card(r, up='', level=3):
     h = f'h{level}'
     irs = irs_of(r)
+    if r.get('reg'):
+        return reg_card(r, up, h, irs)
     # The EIN is searchable with or without its dash.
     ein_text = [irs['EIN'], f'{irs["EIN"][:2]}-{irs["EIN"][2:]}'] if irs else []
     if is_business(r):
@@ -841,7 +863,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261210b">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261213a">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261209a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -1580,12 +1602,17 @@ def build_state(code):
         needs = [n for n in NEEDS if n['group'] == g['key']]
         inner = ''
         for n in needs:
-            part = sorted([r for r in rows if r['need'] == n['key']], key=lambda r: (bool(r.get('from')), r['name'].lower()))
+            part = sorted([r for r in rows if r['need'] == n['key']], key=lambda r: (bool(r.get('reg')), bool(r.get('from')), r['name'].lower()))
             if not part:
                 continue
             jump += f'<li><a href="#{n["key"]}">{icon(n["icon"], up)}{E(n["label"])} <span class="count">({len(part)})</span></a></li>'
+            mine = [r for r in part if not r.get('reg')]
+            fed = [r for r in part if r.get('reg')]
             inner += (f'<section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h3 class="sub" id="h-{n["key"]}">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3>'
-                      '<div class="cards">' + ''.join(card(r, up, 4) for r in part) + '</div></section>')
+                      + ('<div class="cards">' + ''.join(card(r, up, 4) for r in mine) + '</div>' if mine else '')
+                      + (f'<p class="fedhead">More from the IRS and federal college files ({len(fed):,})</p>'
+                         '<div class="cards">' + ''.join(card(r, up, 4) for r in fed) + '</div>' if fed else '')
+                      + '</section>')
         if inner:
             gl = {'build': 'Build community', 'help': 'Find help', 'roots': 'Roots: history and genealogy'}[g['key']]
             gi = {'build': 'organize', 'help': 'heart', 'roots': 'tree'}[g['key']]
@@ -1596,7 +1623,12 @@ def build_state(code):
             'Every listing is checked against its own website or a government page.</p>'
             f'<p class="meta">{len(own)} Afromaps listings' + (f' and {len(shared)} from our other free guides' if shared else '')
             + f'. Afromaps started in Ohio and {"now covers every state" if all_states() else "is adding states one at a time"}. See <a href="{up}states.html">all states</a> or <a href="{up}ohio.html">Ohio by city</a>.</p>'
-            f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
+            + (f'<p class="meta">{REGISTRY[code]["n"]:,} of these are Black community groups and colleges from the '
+               f'<a href="{E(REGISTRY[code]["sources"].get("irs_bmf", ""))}" rel="noopener">IRS exempt organizations file</a> and the '
+               f'<a href="{E(REGISTRY[code]["sources"].get("ipeds", ""))}" rel="noopener">federal college directory</a>, read {E(REGISTRY[code]["built_on"])}: '
+               'each has filed with the IRS since 2022 and has a website that loads or a phone number. They come after the hand-checked listings in each section and are rebuilt every month.</p>'
+               if REGISTRY.get(code, {}).get('n') else '')
+            + f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
             + '<div data-list>' + sections + '</div>'
             + learn_panel(up, name)
@@ -1641,6 +1673,51 @@ PLACES = load('map/places.json')['places']
 # .github/workflows/addresses.yml). A listing with no record stays at its city's center.
 RECORDS_FILE = load('sources/records.json') if (DATA / 'sources' / 'records.json').exists() else {}
 RECORDS = RECORDS_FILE.get('records', {})
+
+# Black community groups and colleges from the federal files every state shares (scripts/registry.py, run monthly by
+# .github/workflows/registry.yml): the IRS exempt organizations file, 990-N and 990 returns, and the federal college
+# directory. They fill the states where hand-checked listings are thinnest. A group that already has a hand-checked
+# listing (same EIN, same website or same name) is left out, so nothing shows twice. Each one's street address, map
+# point and IRS record go into RECORDS, so address_of, irs_of, placed and the app feed treat them like any other.
+REGISTRY = {}
+
+
+def _norm_name(s):
+    return re.sub(r'[^a-z0-9]', '', re.sub(r'\b(inc|incorporated|the|of|and|corp|corporation)\b', '', (s or '').lower()))
+
+
+def _host(u):
+    m = re.match(r'https?://(?:www\.)?([^/?#]+)', (u or '').lower())
+    return m.group(1) if m else ''
+
+
+def load_registry():
+    for p in sorted((DATA / 'registry').glob('*.json')) if (DATA / 'registry').exists() else []:
+        code = p.stem.upper()
+        if code not in STATES or code == 'OH':
+            continue
+        reg = load(f'registry/{p.name}')
+        curated = RES.setdefault(code, [])
+        eins = {RECORDS.get(r.get('id'), {}).get('irs_bmf', {}).get('EIN') for r in curated} | {r.get('ein') for r in curated}
+        names = {_norm_name(r['name']) for r in curated}
+        hosts = {_host(r['url']) for r in curated if r.get('url')} - {'', 'apps.irs.gov', 'nces.ed.gov'}
+        kept = []
+        for r in reg['listings']:
+            if (r.get('ein') and r['ein'] in eins) or _norm_name(r['name']) in names or (r.get('site') and _host(r['site']) in hosts):
+                continue
+            r = dict(r)
+            rec = {k: r.pop(k) for k in ('address', 'point', 'geocode') if k in r}
+            if 'bmf' in r:
+                rec['irs_bmf'] = r.pop('bmf')
+            if rec:
+                RECORDS[r['id']] = rec
+            kept.append(r)
+        curated.extend(kept)
+        REGISTRY[code] = {'n': len(kept), 'built_on': reg.get('built_on', ''), 'sources': reg.get('sources', {}),
+                          'college_year': reg.get('college_year', '')}
+
+
+load_registry()
 
 
 def address_of(r):
@@ -1706,6 +1783,8 @@ def irs_line(r, b):
         bits.append(f'NTEE code {b["NTEE_CD"]}')
     src = RECORDS_FILE.get('sources', {}).get('irs_bmf', '')
     read = RECORDS_FILE.get('read', '')
+    if r.get('reg'):
+        src, read = r['source'], r['checked']
     return (f'<p class="checked irs">IRS record: {E(" · ".join(bits))} · '
             f'<a href="{E(src)}" rel="noopener">IRS exempt organizations file</a>{", read " + E(read) if read else ""}</p>')
 
@@ -1713,8 +1792,8 @@ def irs_line(r, b):
 def placed(r, pts):
     """The listing's map points: its street address when it sits in one city and its address is known, else city centers."""
     rec = RECORDS.get(r.get('id'), {})
-    if 'point' in rec and len(pts) == 1:
-        return [(rec['point']['lat'], rec['point']['lon'], pts[0][2], rec['address']['line'])]
+    if 'point' in rec and (len(pts) == 1 or (not pts and r.get('reg'))):
+        return [(rec['point']['lat'], rec['point']['lon'], pts[0][2] if pts else r['place'], rec['address']['line'])]
     return [(lat, lon, extra, '') for lat, lon, extra in pts]
 
 

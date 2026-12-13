@@ -488,3 +488,5 @@ table.gaps{width:100%;border-collapse:collapse;font-size:16px}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 #map:focus-visible,.leaflet-container:focus-visible,.leaflet-marker-icon:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
 .near-skip{position:absolute;left:-9999px}.near-skip:focus{position:static;display:inline-block;margin:8px 0}
+.card.mini.reg p+p{margin-top:.2rem}.card.mini.reg .actions{display:block;padding-top:.25rem;margin:0}.card.mini.reg .checked{font-size:.78rem;margin-top:.25rem}
+.fedhead{font-weight:600;margin:1rem 0 .4rem;color:#333}
