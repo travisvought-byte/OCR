@@ -988,6 +988,10 @@ def build(src, states):
                 parent = None
             if (site or o['phone'] or parent) and not NOT_HERE.search(display_name(o)):
                 rows.append(group_listing(o, site, st, parent))
+        # Chapters filed at their national office (all of a sorority's chapters at its Chicago headquarters ZIP, say) do
+        # not say where the chapter meets, so they are left out.
+        central = Counter((r['parent']['name'], r['bmf'].get('ZIP', '')) for r in rows if 'parent' in r)
+        rows = [r for r in rows if 'parent' not in r or central[(r['parent']['name'], r['bmf'].get('ZIP', ''))] <= 3]
         # The same group under two EINs (a chapter and its foundation filing alike) is listed once.
         seen, kept = {}, []
         for r in sorted(rows, key=lambda r: (-bool(r['site']), -bool(r['phone']), r['id'])):

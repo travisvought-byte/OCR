@@ -8,6 +8,7 @@ It runs in GitHub Actions (.github/workflows/addresses.yml), because it reads ir
 listings' own websites:  python3 scripts/addresses.py
 
 Where an address comes from, best first:
+0. The address the listing's own official source prints, kept on the listing as given_address.
 1. The listing's own website (its `url`): a schema.org PostalAddress in the page's JSON-LD, or else the one street
    address the page prints in the listing's state. Pages shared by several listings, PDFs and social media are skipped.
 2. The IRS Exempt Organizations Business Master File (https://www.irs.gov/pub/irs-soi/eo_<st>.csv), matched only
@@ -252,7 +253,15 @@ def main():
         c['shared_host'] = host_count[urllib.parse.urlsplit(u).netloc.lower()] > 1
     print(f'{len(cands)} listings sit at a single city point.', flush=True)
 
-    todo = [(i, c) for i, c in cands.items() if url_count[c['r']['url'].split('#')[0]] == 1]
+    # A listing whose official source prints its street address (a state heritage trail page, for example) carries it as
+    # given_address: that address is used, and the listing's website is not searched for another.
+    for c in cands.values():
+        g = c['r'].get('given_address')
+        if g and g.get('street'):
+            c['site'] = dict(street=g['street'], city=g['city'], state=g['state'], zip=g.get('zip', ''), url=c['r']['source'],
+                             read=c['r']['checked'])
+            c['site_label'] = 'listing source'
+    todo = [(i, c) for i, c in cands.items() if url_count[c['r']['url'].split('#')[0]] == 1 and not c.get('site')]
     with ThreadPoolExecutor(24) as pool:
         for (i, c), (addr, why) in zip(todo, pool.map(lambda ic: site_address(ic[1]), todo)):
             c['site'], c['site_note'] = addr, why
@@ -291,7 +300,7 @@ def main():
             rec['irs_bmf'] = c['bmf']
         if not rec:
             continue
-        for tag, src, label in (('site', c.get('site'), 'own website'), ('bmf', c.get('bmf_address'), 'IRS record')):
+        for tag, src, label in (('site', c.get('site'), c.get('site_label', 'own website')), ('bmf', c.get('bmf_address'), 'IRS record')):
             g = geo.get(f'{i}|{tag}')
             if src and g:
                 rec.setdefault('geocode', {})[tag] = g

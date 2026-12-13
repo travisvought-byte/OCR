@@ -3973,11 +3973,25 @@
 "Baton Rouge"
 ]
 ],
+"LA|Bogalusa, Louisiana": [
+[
+30.791,
+-89.8487,
+"Bogalusa"
+]
+],
 "LA|Bossier City, Louisiana": [
 [
 32.516,
 -93.7321,
 "Bossier City"
+]
+],
+"LA|Destrehan, Louisiana": [
+[
+29.9432,
+-90.3534,
+"Destrehan"
 ]
 ],
 "LA|Donaldsonville, Louisiana": [
@@ -3987,6 +4001,14 @@
 "Donaldsonville"
 ]
 ],
+"LA|Ferriday, Louisiana": [
+[
+31.6302,
+-91.5546,
+"Ferriday"
+]
+],
+"LA|Frogmore, Louisiana": [],
 "LA|Geismar, Louisiana": [],
 "LA|Gonzales, Louisiana": [
 [
@@ -4030,6 +4052,13 @@
 "Iowa"
 ]
 ],
+"LA|Jackson, Louisiana": [
+[
+30.8374,
+-91.2176,
+"Jackson"
+]
+],
 "LA|Lafayette, Louisiana": [
 [
 30.2241,
@@ -4065,6 +4094,21 @@
 "Loreauville"
 ]
 ],
+"LA|Mandeville, Louisiana": [
+[
+30.3583,
+-90.0656,
+"Mandeville"
+]
+],
+"LA|Melrose, Louisiana": [],
+"LA|Metairie, Louisiana": [
+[
+29.9841,
+-90.1529,
+"Metairie"
+]
+],
 "LA|Minden, Louisiana": [
 [
 32.6154,
@@ -4077,6 +4121,20 @@
 32.5093,
 -92.1193,
 "Monroe"
+]
+],
+"LA|Natchez, Louisiana": [
+[
+31.6754,
+-93.0446,
+"Natchez"
+]
+],
+"LA|Natchitoches, Louisiana": [
+[
+31.7607,
+-93.0863,
+"Natchitoches"
 ]
 ],
 "LA|New Iberia, Louisiana": [
@@ -4121,6 +4179,20 @@
 "Plaquemine"
 ]
 ],
+"LA|Port Allen, Louisiana": [
+[
+30.4521,
+-91.2101,
+"Port Allen"
+]
+],
+"LA|Reserve, Louisiana": [
+[
+30.0538,
+-90.5517,
+"Reserve"
+]
+],
 "LA|Ringgold, Louisiana": [
 [
 32.3285,
@@ -4156,6 +4228,20 @@
 "Slidell"
 ]
 ],
+"LA|St. Francisville, Louisiana": [
+[
+30.7799,
+-91.3765,
+"Saint Francisville"
+]
+],
+"LA|St. Martinville, Louisiana": [
+[
+30.1252,
+-91.8334,
+"Saint Martinville"
+]
+],
 "LA|Statewide": [],
 "LA|Thibodaux, Louisiana": [
 [
@@ -4164,6 +4250,7 @@
 "Thibodaux"
 ]
 ],
+"LA|Vacherie, Louisiana": [],
 "LA|Wallace, Louisiana": [
 [
 30.0433,
@@ -5661,6 +5748,13 @@
 ]
 ],
 "MS|Alcorn State, Mississippi": [],
+"MS|Ashland, Mississippi": [
+[
+34.8329,
+-89.1759,
+"Ashland"
+]
+],
 "MS|Batesville, Mississippi": [
 [
 34.3115,
@@ -5668,11 +5762,25 @@
 "Batesville"
 ]
 ],
+"MS|Belzoni, Mississippi": [
+[
+33.1843,
+-90.4893,
+"Belzoni"
+]
+],
 "MS|Biloxi, Mississippi": [
 [
 30.396,
 -88.8853,
 "Biloxi"
+]
+],
+"MS|Blue Mountain, Mississippi": [
+[
+34.6709,
+-89.0264,
+"Blue Mountain"
 ]
 ],
 "MS|Brandon, Mississippi": [
@@ -5697,6 +5805,13 @@
 ]
 ],
 "MS|Cascilla, Mississippi": [],
+"MS|Centreville, Mississippi": [
+[
+31.0896,
+-91.0684,
+"Centreville"
+]
+],
 "MS|Clarksdale, Mississippi": [
 [
 34.2001,
@@ -5709,6 +5824,20 @@
 34.2001,
 -90.5709,
 "Clarksdale"
+]
+],
+"MS|Cleveland, Mississippi": [
+[
+33.744,
+-90.7248,
+"Cleveland"
+]
+],
+"MS|Clinton, Mississippi": [
+[
+32.3415,
+-90.3218,
+"Clinton"
 ]
 ],
 "MS|Columbus, Mississippi": [
@@ -5754,6 +5883,13 @@
 "Greenville"
 ]
 ],
+"MS|Greenwood, Mississippi": [
+[
+33.5162,
+-90.1795,
+"Greenwood"
+]
+],
 "MS|Grenada, Mississippi": [
 [
 33.769,
@@ -5773,6 +5909,13 @@
 31.3271,
 -89.2903,
 "Hattiesburg"
+]
+],
+"MS|Hernando, Mississippi": [
+[
+34.824,
+-89.9937,
+"Hernando"
 ]
 ],
 "MS|Holly Springs, Mississippi": [
@@ -5824,6 +5967,13 @@
 "Kosciusko"
 ]
 ],
+"MS|Laurel, Mississippi": [
+[
+31.6941,
+-89.1306,
+"Laurel"
+]
+],
 "MS|Lexington, Mississippi": [
 [
 33.1132,
@@ -5844,6 +5994,20 @@
 32.4618,
 -90.1154,
 "Madison"
+]
+],
+"MS|Marks, Mississippi": [
+[
+34.2568,
+-90.273,
+"Marks"
+]
+],
+"MS|Mayersville, Mississippi": [
+[
+32.9021,
+-91.0512,
+"Mayersville"
 ]
 ],
 "MS|McComb, Mississippi": [
@@ -5868,6 +6032,7 @@
 ]
 ],
 "MS|Mississippi (also Arkansas and Louisiana)": [],
+"MS|Money, Mississippi": [],
 "MS|Moorhead, Mississippi": [
 [
 33.4501,
@@ -5910,11 +6075,25 @@
 "Oxford"
 ]
 ],
+"MS|Pass Christian, Mississippi": [
+[
+30.3158,
+-89.2475,
+"Pass Christian"
+]
+],
 "MS|Pearl, Mississippi": [
 [
 32.2746,
 -90.132,
 "Pearl"
+]
+],
+"MS|Philadelphia, Mississippi": [
+[
+32.7715,
+-89.1167,
+"Philadelphia"
 ]
 ],
 "MS|Plantersville, Mississippi": [
@@ -5959,6 +6138,7 @@
 "Shaw"
 ]
 ],
+"MS|Shubuta, Mississippi": [],
 "MS|Southaven, Mississippi": [
 [
 34.989,
@@ -5996,6 +6176,13 @@
 "Tupelo"
 ]
 ],
+"MS|University, Mississippi": [
+[
+34.3659,
+-89.5254,
+"University"
+]
+],
 "MS|Vicksburg, Mississippi": [
 [
 32.3526,
@@ -6022,6 +6209,13 @@
 33.6076,
 -88.6503,
 "West Point"
+]
+],
+"MS|Winona, Mississippi": [
+[
+33.4821,
+-89.7281,
+"Winona"
 ]
 ],
 "MT|Bozeman, Montana": [

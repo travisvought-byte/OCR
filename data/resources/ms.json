@@ -557,5 +557,1272 @@
   "url": "https://www.jacksoncitynaacp.org/",
   "source": "https://www.jacksoncitynaacp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ms-freedom-trail-carpenters-for-christmas",
+  "name": "Freedom Trail marker: Carpenters for Christmas",
+  "place": "Blue Mountain, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In October 1964, after a Mississippi Freedom Democratic Party rally led by Fannie Lou Hamer, fire destroyed Antioch Missionary Baptist Church near Blue Mountain. Church members and volunteers began rebuilding on December 22, 1964, and held a Christmas Day service once the four walls were up. Location: Hickory Street, Blue Mountain, MS 38610.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-carpenters-for-christmas/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-carpenters-for-christmas/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-neshoba-county-murders",
+  "name": "Freedom Trail marker: Neshoba County Murders",
+  "place": "Philadelphia, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Freedom Summer workers James Chaney, Andrew Goodman and Michael Schwerner were held at the Neshoba County Jail on a speeding charge in 1964. After their release, Ku Klux Klan members murdered them and buried them in a nearby earthen dam. Location: 401-413 E Myrtle St, Philadelphia, MS 39350.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-neshoba-county-murders/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-neshoba-county-murders/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "401-413 E Myrtle St",
+   "city": "Philadelphia",
+   "state": "MS",
+   "zip": "39350"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-henry-reaves-and-the-benton-county-movement",
+  "name": "Freedom Trail marker: Henry Reaves and the Benton County Movement",
+  "place": "Ashland, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Henry Reaves, a local Black farmer, organized Benton County residents and founded the county's NAACP chapter. He inspired the Benton County Movement and pressed for voting rights and school desegregation. Location: Reaves Road and Highway 4, Benton County, MS 38635.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-henry-reaves-and-the-benton-county-movement/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-henry-reaves-and-the-benton-county-movement/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-grenada-school-integration",
+  "name": "Freedom Trail marker: Grenada School Integration",
+  "place": "Grenada, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In 1966 about 150 Black children integrated Grenada's schools and faced violence. Activists and parents escorted them to John Rundle High School and Lizzie Horn Elementary School, where a white mob armed with pipes and chains was waiting. Location: 320 S Line St, Grenada, MS 38901.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-grenada-school-integration/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-grenada-school-integration/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "320 S Line St",
+   "city": "Grenada",
+   "state": "MS",
+   "zip": "38901"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-march-against-fear",
+  "name": "Freedom Trail marker: March Against Fear",
+  "place": "Hernando, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. James Meredith set out on June 4, 1966 on a walk from Memphis to Jackson to challenge the fear that kept Black Mississippians from registering to vote. The marker in Hernando commemorates that March Against Fear. Location: 4243 US-51, Hernando, MS 38632.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-march-against-fear/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-march-against-fear/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4243 US-51",
+   "city": "Hernando",
+   "state": "MS",
+   "zip": "38632"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-aylene-quin",
+  "name": "Freedom Trail marker: Aylene Quin",
+  "place": "McComb, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Aylene \"Mama\" Quin was a McComb businesswoman and civil rights activist who gave food, shelter and meeting space to voting rights organizers. Her home was bombed on September 20, 1964, narrowly missing her two children. Location: 304 M.L.K. Jr Dr, McComb.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aylene-quin/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aylene-quin/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "304 M.L.K. Jr Dr",
+   "city": "McComb",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-rust-college",
+  "name": "Freedom Trail marker: Rust College",
+  "place": "Holly Springs, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. During the 1960s, Rust College president E. A. Smith set an example of activism. Students boycotted the segregated Holly Theater and helped form the Mississippi Freedom Democratic Party. Location: 135 Rust Avenue, Holly Springs MS 38635.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-rust-college/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-rust-college/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "135 Rust Avenue",
+   "city": "Holly Springs",
+   "state": "MS",
+   "zip": "38635"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-university-of-mississippi",
+  "name": "Freedom Trail marker: University of Mississippi",
+  "place": "Oxford, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. James Meredith became the first African American student at the University of Mississippi. The listing credits him with ending strict segregation of higher education in the state. Location: 1 Library Loop, University, MS 38677.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-university-of-mississippi/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-university-of-mississippi/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1 Library Loop",
+   "city": "University",
+   "state": "MS",
+   "zip": "38677"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-brutality-in-winona",
+  "name": "Freedom Trail marker: Brutality in Winona",
+  "place": "Winona, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On June 9, 1963, activists including Fannie Lou Hamer, returning from a voter education workshop, stopped at a café on this site and tried to be served and use a whites-only restroom. They were arrested and taken to the Montgomery County Jail, where five of them were severely beaten. Location: 514 Campbell Street, Winona, MS 38967.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-brutality-in-winona/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-brutality-in-winona/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "514 Campbell Street",
+   "city": "Winona",
+   "state": "MS",
+   "zip": "38967"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-marks-mule-train-and-poor-people-s-march",
+  "name": "Freedom Trail marker: Marks Mule Train and Poor People's March",
+  "place": "Marks, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In March 1968 Martin Luther King Jr. came to Marks to build support for the Poor People's Campaign, envisioning mule and wagon trains from Mississippi to Washington, D.C. The mule train left Marks on May 13, 1968, though bad weather forced participants to find other ways to travel. Location: 1218 MLK Jr. Dr., Marks, MS 38646.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-marks-mule-train-and-poor-peoples/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-marks-mule-train-and-poor-peoples/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1218 MLK Jr. Dr.",
+   "city": "Marks",
+   "state": "MS",
+   "zip": "38646"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-unita-blackwell",
+  "name": "Freedom Trail marker: Unita Blackwell",
+  "place": "Mayersville, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Unita Blackwell was born March 18, 1933, in Lula, Mississippi, to a sharecropping family. In 1964 she became an activist with SNCC and represented the Mississippi Freedom Democratic Party at that year's Democratic National Convention. Location: 132 Court St., Mayersville, MS 39113.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-unita-blackwell/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-unita-blackwell/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "132 Court St.",
+   "city": "Mayersville",
+   "state": "MS",
+   "zip": "39113"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-aaron-henry",
+  "name": "Freedom Trail marker: Aaron Henry",
+  "place": "Clarksdale, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Aaron Henry, a Clarksdale pharmacist, was an early grassroots civil rights leader and president of the local NAACP. He led a business boycott, was arrested, and saw his home and pharmacy firebombed. Location: 213 Martin Luther King Boulevard, Clarksdale, MS 38614.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aaron-henry/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-aaron-henry/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "213 Martin Luther King Boulevard",
+   "city": "Clarksdale",
+   "state": "MS",
+   "zip": "38614"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-william-chapel",
+  "name": "Freedom Trail marker: William Chapel",
+  "place": "Ruleville, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. William Chapel Missionary Baptist Church in Ruleville was established in 1922. It served as a longtime meeting place for civil rights activists. Location: 915 Elisha and Everetter Langdon St, Ruleville, MS 38771.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-william-chapel/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-william-chapel/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "915 Elisha and Everetter Langdon St",
+   "city": "Ruleville",
+   "state": "MS",
+   "zip": "38771"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-the-reverend-george-lee",
+  "name": "Freedom Trail marker: The Reverend George Lee",
+  "place": "Belzoni, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Rev. George Lee was vice president of the Regional Council of Negro Leadership and helped found the Belzoni NAACP branch. In spring 1955 he addressed about 10,000 people at a voter registration rally in Mound Bayou. Location: 603 Church Street, Belzoni, MS 39038.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-reverend-george-lee/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-reverend-george-lee/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "603 Church Street",
+   "city": "Belzoni",
+   "state": "MS",
+   "zip": "39038"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-alexander-vs-holmes-county",
+  "name": "Freedom Trail marker: Alexander VS. Holmes County",
+  "place": "Lexington, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In July 1965 ninth-grader Beatrice Alexander led a school desegregation petition by 388 Holmes County students and parents in federal court in Jackson. Slow compliance carried the case to the U.S. Supreme Court in 1969, where the ruling, covering 33 school districts, ordered immediate integration. Location: 12572 MS-12, Lexington, MS 39095.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-alexander-vs-holmes-county/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-alexander-vs-holmes-county/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "12572 MS-12",
+   "city": "Lexington",
+   "state": "MS",
+   "zip": "39095"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-delta-state-college-1969-sit-in",
+  "name": "Freedom Trail marker: Delta State College 1969 Sit-In",
+  "place": "Cleveland, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Delta State College was segregated from 1925 through 1965, and its first Black students enrolled in 1966. In 1969 they formed the Black Student Organization and presented ten demands; when refused, more than fifty students staged a sit-in outside the president's office in Kethley Hall on March 10, 1969. Location: 1003 West Sunflower Road, Cleveland.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-delta-state-college-1969-sit-in/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-delta-state-college-1969-sit-in/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1003 West Sunflower Road",
+   "city": "Cleveland",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-the-meridian-movement",
+  "name": "Freedom Trail marker: The Meridian Movement",
+  "place": "Meridian, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Charles Darden, president of the Mississippi NAACP from 1955 to 1960, helped found the Meridian Freedom Movement, whose first headquarters stood on this site. The movement staged sit-ins at and boycotts of whites-only businesses, and the page links it to passage of the Civil Rights Act of 1964 after the murders of James Chaney, Andrew Goodman and Michael Schwerner. Location: 5th Street & 25th Avenue, Meridian.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-meridian-movement/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-meridian-movement/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5th Street & 25th Avenue",
+   "city": "Meridian",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-canton-freedom-house",
+  "name": "Freedom Trail marker: Canton Freedom House",
+  "place": "Canton, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The house belonged to World War II veteran George Washington Sr. and his wife Rembert, who opened it to civil rights activists beginning in 1962. In 1963 Dave Dennis, Mateo Suarez and George Raymond set up a CORE office there to run voter registration drives with local activists C.O. Chinn and Annie Devine. Location: 838 George Washington Avenue, Canton.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-canton-freedom-house/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-canton-freedom-house/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "838 George Washington Avenue",
+   "city": "Canton",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-jackson-civil-rights-lawyers-hall-brown-young",
+  "name": "Freedom Trail marker: Jackson Civil Rights Lawyers (Hall, Brown & Young)",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In the 1950s and 1960s, Black attorneys R. Jess Brown, Carsie Hall Sr. and Jack Young Sr. defended Mississippians jailed for pressing for civil rights. Working from offices on Farish Street despite threats, they often teamed with out-of-state lawyers. Location: 509 N Farish St, Jackson, MS 39202.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-civil-rights-lawyers-hall-brown-young/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-civil-rights-lawyers-hall-brown-young/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "509 N Farish St",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39202"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-the-howze-sisters",
+  "name": "Freedom Trail marker: The Howze Sisters",
+  "place": "Shubuta, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In December 1918 a white mob took sisters Maggie and Alma Howze and brothers Major and Andrew Clark from the Shubuta jail and hanged them from a river bridge about a mile north of town. Twenty-four years later teenagers Ernest Green and Charlie Lang were lynched at the same bridge, and the killings fed a national NAACP anti-lynching campaign. Location: West Eucutta Street & Station Street, Shubuta.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-howze-sisters/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-howze-sisters/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-anne-moody",
+  "name": "Freedom Trail marker: Anne Moody",
+  "place": "Centreville, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. As a Tougaloo College student, Anne Moody joined the 1963 Woolworth's lunch counter sit-in in Jackson, and she later worked for CORE in Canton during Freedom Summer. In 1967 she published her memoir, Coming of Age in Mississippi. Location: 8786 MS-24, Centreville, MS 39631.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-anne-moody/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-anne-moody/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8786 MS-24",
+   "city": "Centreville",
+   "state": "MS",
+   "zip": "39631"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-dr-clinton-battle",
+  "name": "Freedom Trail marker: Dr. Clinton Battle",
+  "place": "Indianola, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Dr. Clinton C. Battle (1927–1994), an Indianola-born physician trained at Meharry Medical College, revived the Indianola NAACP chapter and ran voter registration drives in the early 1950s. He also helped in the prosecution of Emmett Till's murderers before white opposition forced him to leave the state. Location: 310 Church Avenue, Indianola.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-clinton-battle/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-clinton-battle/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "310 Church Avenue",
+   "city": "Indianola",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-fulton-chapel-protest",
+  "name": "Freedom Trail marker: Fulton Chapel Protest",
+  "place": "University, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On February 25, 1970, more than fifty Black students demonstrated nonviolently at Fulton Chapel at the University of Mississippi to press the Black Student Union's 27 demands, including Black faculty and a Black studies program. The FBI and the Mississippi State Sovereignty Commission had been monitoring the BSU since its founding in 1968. Location: Fulton Chapel, University.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-fulton-chapel-protest/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-fulton-chapel-protest/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-dovie-and-winson-hudson",
+  "name": "Freedom Trail marker: Dovie and Winson Hudson",
+  "place": "Carthage, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Sisters Dovie Hudson (1914–1994) and Winson Hudson (1916–2004) led voter registration and school desegregation work in Leake County. In 1961 they helped organize the county NAACP chapter and filed the first school desegregation suit in rural Mississippi. Location: 1867 Galilee Road, Carthage.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dovie-and-winson-hudson/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dovie-and-winson-hudson/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1867 Galilee Road",
+   "city": "Carthage",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-t-r-m-howard",
+  "name": "Freedom Trail marker: T. R. M. Howard",
+  "place": "Mound Bayou, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Mound Bayou physician and businessman Theodore Roosevelt Mason Howard founded and led the Regional Council of Negro Leadership in the 1950s. The listing calls it Mississippi's pre-eminent civil rights organization of that time. Location: Edwards Avenue, Mound Bayou, MS 38762.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-t-r-m-howard/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-t-r-m-howard/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-dr-emmett-stringer",
+  "name": "Freedom Trail marker: Dr. Emmett Stringer",
+  "place": "Columbus, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Dentist Emmett James Stringer helped organize the Columbus NAACP chapter and register Black voters there. Elected NAACP state president in 1953, he organized school desegregation petitions and recruited Medgar Evers as the first state field secretary, and he faced Klan threats and economic retaliation. Location: 4th Street South, Columbus.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-emmett-stringer/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dr-emmett-stringer/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4th Street South",
+   "city": "Columbus",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-charles-evers",
+  "name": "Freedom Trail marker: Charles Evers",
+  "place": "Fayette, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. After his brother Medgar Evers was assassinated in 1963, Charles Evers returned to Mississippi and took over as NAACP field secretary. He was elected mayor of Fayette, the first Black mayor of a multiracial Mississippi town since Reconstruction, and the NAACP named him Man of the Year in 1969. Location: 309 Main Street, Fayette.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-charles-evers/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-charles-evers/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "309 Main Street",
+   "city": "Fayette",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-annie-devine",
+  "name": "Freedom Trail marker: Annie Devine",
+  "place": "Canton, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Annie Bell Robinson Devine (1911–2000) made Canton her home, attended Tougaloo College, and worked as a teacher and insurance agent while raising four children. In 1964 she was a Mississippi Freedom Democratic Party delegate to the Democratic National Convention, where the party challenged the all-white state delegation. Location: North Union Street & State Route 22, Canton.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-annie-devine/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-annie-devine/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-victoria-jackson-gray-adams",
+  "name": "Freedom Trail marker: Victoria Jackson Gray Adams",
+  "place": "Hattiesburg, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Victoria Jackson Gray Adams supervised the SCLC Citizenship Education Program in Mississippi, helped found the Mississippi Freedom Democratic Party, and was the first African American woman from the state to run for U.S. Senate. In 1965 she, Fannie Lou Hamer and Annie Devine led the MFDP challenge to the seating of Mississippi's congressional delegation. Location: Stepts Avenue & J M Tatum Industrial Drive, Hattiesburg.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-victoria-jackson-gray-adams/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-victoria-jackson-gray-adams/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-deacons-for-defense-and-justice",
+  "name": "Freedom Trail marker: Deacons for Defense and Justice",
+  "place": "Natchez, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The Natchez Deacons for Defense and Justice, an armed self-defense group led by James \"Big Jack\" Jackson, held their first meeting on September 10, 1965, at Leon Donnan's Barbershop, which became their command post. They protected the Black community and civil rights workers during protests that followed the August 27, 1965 bombing of NAACP president George Metcalfe's car, after which the city agreed to twelve NAACP demands. Location: 300 N Doctor M.L.K. Jr St, Natchez.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-deacons-for-defense-and-justice/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-deacons-for-defense-and-justice/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "300 N Doctor M.L.K. Jr St",
+   "city": "Natchez",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-flonzie-brown-wright",
+  "name": "Freedom Trail marker: Flonzie Brown Wright",
+  "place": "Canton, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Flonzie Brown Wright joined the movement after returning to Madison County in 1962, focusing on voting rights and leading the local NAACP chapter. In 1968 she won a county election commissioner seat, the first Black woman elected to that post in Mississippi, and greatly increased local Black voter registration. Location: West Peace Street & North Liberty Street, Canton, Mississippi.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-flonzie-brown-wright/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-flonzie-brown-wright/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-mccomb-masonic-temple",
+  "name": "Freedom Trail marker: McComb Masonic Temple",
+  "place": "McComb, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The Masonic Temple, above Burgland Supermarket, was a center of civil rights activity in McComb, where SNCC leader Bob Moses held voter education classes in 1961. The building was bombed on August 14, 1964, during a campaign of violence against the McComb movement. Location: 630 Dyson Drive, McComb.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-masonic-temple/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-masonic-temple/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "630 Dyson Drive",
+   "city": "McComb",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-mccomb-bombings",
+  "name": "Freedom Trail marker: McComb Bombings",
+  "place": "McComb, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In summer 1964 McComb was called \"the bombing capital of America.\" From June through September 1964, Klan groups carried out more than a dozen bombings of Black homes and businesses, along with many other violent acts. Location: 702 Wall Street, McComb.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-bombings/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-mccomb-bombings/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "702 Wall Street",
+   "city": "McComb",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-burglund-student-protests",
+  "name": "Freedom Trail marker: Burglund Student Protests",
+  "place": "McComb, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On August 30, 1961, Burglund High School students Brenda Travis, Robert Talbert and Ike Lewis sat in at McComb's segregated Greyhound station, and Travis and Lewis were later expelled. After activist Herbert Lee was killed in nearby Liberty on September 25, 115 Burglund students walked out on October 4, 1961. Location: 1000 Elmwood Street, McComb.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-burglund-student-protests/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-burglund-student-protests/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1000 Elmwood Street",
+   "city": "McComb",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-tougaloo-college",
+  "name": "Freedom Trail marker: Tougaloo College",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Students, faculty and staff of Tougaloo College helped drive the Jackson civil rights movement. They organized demonstrations, sit-ins and other protests. Location: 6550 Tougaloo Boulevard, Tougaloo MS 39174.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-tougaloo-college/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-tougaloo-college/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6550 Tougaloo Boulevard",
+   "city": "Tougaloo",
+   "state": "MS",
+   "zip": "39174"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-jackson-state-tragedy",
+  "name": "Freedom Trail marker: Jackson State Tragedy",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On May 15, 1970, Jackson police and Mississippi Highway Patrol officers fired heavily on students at Jackson State. Phillip Lafayette Gibbs and James Earl Green were killed and many others wounded as bullets struck Alexander Hall and nearby areas. Location: 1400 John R. Lynch St, Jackson, MS 39217.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-state-tragedy/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-state-tragedy/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1400 John R. Lynch St",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39217"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-greyhound-bus-station",
+  "name": "Freedom Trail marker: Greyhound Bus Station",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The former Greyhound bus station was the site of many arrests in 1961. Freedom Riders were arrested there while protesting segregation at Jackson's bus and train terminals and airport. Location: 219 North Lamar Street, Jackson, MS 39201.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-greyhound-bus-station/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-greyhound-bus-station/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "219 North Lamar Street",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39201"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-biloxi-beach",
+  "name": "Freedom Trail marker: Biloxi Beach",
+  "place": "Biloxi, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The marker at the base of the Biloxi Lighthouse commemorates the 1960 Biloxi wade-in, when Dr. Gilbert R. Mason led more than 100 South Mississippians in a nonviolent wade-in at the segregated beach. Wade-ins took place from 1959 to 1963, and the beach did not open to all until 1972. Location: 1050 Beach Blvd, Biloxi.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-biloxi-beach/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-biloxi-beach/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1050 Beach Blvd",
+   "city": "Biloxi",
+   "state": "MS",
+   "zip": ""
+  }
+ },
+ {
+  "id": "ms-freedom-trail-woolworth-s-sit-in",
+  "name": "Freedom Trail marker: Woolworth's Sit-In",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On May 28, 1963, three Black Tougaloo College students sat at the whites-only lunch counter of the Woolworth's store in Jackson. An angry mob attacked the nonviolent protesters. Location: East Capitol Street, Jackson, MS 39201.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-woolworths-sit-in/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-woolworths-sit-in/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-hopewell-missionary-baptist-church",
+  "name": "Freedom Trail marker: Hopewell Missionary Baptist Church",
+  "place": "Itta Bena, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Hopewell Missionary Baptist Church, led by Rev. G.W. Hollins, served as a meeting site for civil rights activity. The meetings were organized by William H. \"Bud\" McGee, a local SNCC voting rights activist. Location: 403 Douglas St., Itta Bena, MS 38941.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-hopewell-missionary-baptist-church/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-hopewell-missionary-baptist-church/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "403 Douglas St.",
+   "city": "Itta Bena",
+   "state": "MS",
+   "zip": "38941"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-amzie-moore-home",
+  "name": "Freedom Trail marker: Amzie Moore Home",
+  "place": "Cleveland, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Amzie Moore co-founded the Regional Council of Negro Leadership and gave his life to the civil rights movement. His home was a meeting place for Bob Moses, Sam Block, Aaron Henry, Medgar Evers, Martin Luther King Jr., Andrew Young, John Lewis and Thurgood Marshall, among others. Location: 614 South Chrisman Avenue, Cleveland, MS 38732.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-amzie-moore-home/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-amzie-moore-home/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "614 South Chrisman Avenue",
+   "city": "Cleveland",
+   "state": "MS",
+   "zip": "38732"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-fannie-lou-hamer",
+  "name": "Freedom Trail marker: Fannie Lou Hamer",
+  "place": "Ruleville, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Fannie Lou Hamer was a civil rights activist known as a powerful speaker. She drew wide attention as a Mississippi Freedom Democratic Party delegate at the 1964 Democratic National Convention. Location: 929 Byron St., Ruleville, MS 38771.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-fannie-lou-hamer/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-fannie-lou-hamer/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "929 Byron St.",
+   "city": "Ruleville",
+   "state": "MS",
+   "zip": "38771"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-bryant-s-grocery",
+  "name": "Freedom Trail marker: Bryant's Grocery",
+  "place": "Money, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. In August 1955, 14-year-old Emmett Till came to this store to buy candy; after shopkeeper Carolyn Bryant claimed he flirted with her, her husband and his half-brother abducted him, and his body was later found in the Tallahatchie River. The two men were acquitted and later sold their confession to Look magazine, and the case drew international attention to the civil rights struggle. Location: Money Road, Greenwood, MS 38930.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-bryants-grocery/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-bryants-grocery/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-dorie-and-joyce-ladner",
+  "name": "Freedom Trail marker: Dorie and Joyce Ladner",
+  "place": "Hattiesburg, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Sisters Dorie and Joyce Ladner took leadership roles in Mississippi's civil rights movement. As teenagers they joined the NAACP Youth Council and SNCC, mentored by Vernon Dahmer, Clyde Kennard and Medgar Evers. Location: 507 Mobile St., Hattiesburg, MS 39401.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dorie-and-joyce-ladner/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-dorie-and-joyce-ladner/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "507 Mobile St.",
+   "city": "Hattiesburg",
+   "state": "MS",
+   "zip": "39401"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-benjamin-murph",
+  "name": "Freedom Trail marker: Benjamin Murph",
+  "place": "Laurel, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Dentist Benjamin Ellery Murph helped found the Laurel-Jones County NAACP chapter in 1947 as an early vice president and became its president in 1951. Through the 1950s and 1960s he built youth councils across Jones County and ran voter registration drives. Location: 118 Oak Park Blvd., Laurel, MS 39440.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-benjamin-murph/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-benjamin-murph/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "118 Oak Park Blvd.",
+   "city": "Laurel",
+   "state": "MS",
+   "zip": "39440"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-lawrence-guyot",
+  "name": "Freedom Trail marker: Lawrence Guyot",
+  "place": "Pass Christian, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Pass Christian native Lawrence Guyot Jr. was a SNCC field secretary in Mississippi while a student at Tougaloo College. Elected chairman of the Mississippi Freedom Democratic Party in 1964, he was jailed for helping Black residents register to vote and missed the party's convention. Location: 257 Davis Ave, Pass Christian, MS 39571.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-lawrence-guyot/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-lawrence-guyot/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "257 Davis Ave",
+   "city": "Pass Christian",
+   "state": "MS",
+   "zip": "39571"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-clyde-kennard",
+  "name": "Freedom Trail marker: Clyde Kennard",
+  "place": "Hattiesburg, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Forrest County native Clyde Kennard was a pioneer in efforts to desegregate higher education in Mississippi. His attempts to enroll at Mississippi Southern College (now the University of Southern Mississippi) from 1955 to 1959 were blocked by college president William D. McCain and state officials. Location: Kennard-Washington Hall, Hattiesburg, MS 39406.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-clyde-kennard/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-clyde-kennard/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-m-w-stringer-grand-lodge",
+  "name": "Freedom Trail marker: M.W. Stringer Grand Lodge",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The M.W. Stringer Grand Lodge was a key gathering place for civil rights organizing, hosting nonviolent training workshops and the 1964 Mississippi Freedom Democratic Party convention. On June 15, 1963, more mourners than the building could hold came to Medgar Evers's funeral there. Location: 1072 John R. Lynch Street, Jackson, MS 39203.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-m-w-stringer-grand-lodge/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-m-w-stringer-grand-lodge/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1072 John R. Lynch Street",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39203"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-natchez-naacp-headquarters",
+  "name": "Freedom Trail marker: Natchez NAACP Headquarters",
+  "place": "Natchez, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. This house was the local NAACP headquarters and the home of president George Metcalfe in the 1960s, and SNCC members stayed there during Freedom Summer 1964. The Klan bombed Metcalfe's car on August 27, 1965, and killed NAACP treasurer Wharlest Jackson Sr. with a bomb on February 27, 1967; Charles Evers then used the house as a hub for the local movement. Location: 9 St. Catherine St., Natchez, MS 39120.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-natchez-naacp-headquarters/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-natchez-naacp-headquarters/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "9 St. Catherine St.",
+   "city": "Natchez",
+   "state": "MS",
+   "zip": "39120"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-black-power-speech",
+  "name": "Freedom Trail marker: \"Black Power\" Speech",
+  "place": "Greenwood, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On June 16, 1966, SNCC chairman Stokely Carmichael gave his \"Black Power\" speech at this site to a crowd of about 600. He shouted \"We want black power!\" five times, and the crowd grew more fired up each time. Location: 800 Broad Street, Greenwood, MS 38930.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-black-power-speech/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-black-power-speech/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "800 Broad Street",
+   "city": "Greenwood",
+   "state": "MS",
+   "zip": "38930"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-the-clinton-massacre",
+  "name": "Freedom Trail marker: The Clinton Massacre",
+  "place": "Clinton, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On September 4, 1875, a political rally and debate near downtown Clinton turned violent, killing seven people and injuring dozens. White militias and outlaws then attacked Black residents, possibly killing as many as fifty, and the suppression of Republican votes in November 1875 returned Democrats to power and effectively ended Reconstruction in Mississippi. Location: W. Northside Dr., Clinton, MS 39056.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-clinton-massacre/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-the-clinton-massacre/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-bombings-in-jewish-community",
+  "name": "Freedom Trail marker: Bombings in Jewish Community",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Rabbi Perry Nussbaum came to Beth Israel in 1954, spoke out for racial justice, and helped found the Committee of Concern to raise money to rebuild Black churches burned by the Klan. In 1967 Klan members bombed Beth Israel's new synagogue and, two months later, the Nussbaum home; no one was hurt. Location: 5315 Old Canton Road, Jackson MS 39211.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-bombings-in-jewish-community/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-bombings-in-jewish-community/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5315 Old Canton Road",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39211"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-wlbt-tv",
+  "name": "Freedom Trail marker: WLBT-TV",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Jackson station WLBT supported segregation through its news coverage and programming in the 1950s and 1960s. In 1979 TV-3, a group led by Mississippi NAACP president Aaron Henry, bought the station. Location: 715 S. Jefferson St., Jackson, MS 39201.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-wlbt-tv/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-wlbt-tv/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "715 S. Jefferson St.",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39201"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-jackson-municipal-library-sit-in",
+  "name": "Freedom Trail marker: Jackson Municipal Library Sit-In",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On March 27, 1961, nine Black Tougaloo College students sat in at the whites-only Jackson Municipal Library and were arrested after refusing to move to the segregated Carver Library. Large protests followed at Jackson State and the city jail, and violence broke out on the day of their trial. Location: 301 North State Street, Jackson, MS 39201.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-municipal-library-sit-in/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-jackson-municipal-library-sit-in/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "301 North State Street",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39201"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-madison-county-movement",
+  "name": "Freedom Trail marker: Madison County Movement",
+  "place": "Canton, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. The listing describes the Greek Revival Madison County Courthouse in Canton, built 1854–58 and still the county seat of government. It notes Madison County was created in 1828 and Canton, incorporated in 1836, is its fourth county seat. Location: North Liberty Street, Canton, MS 39046.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-madison-county-movement/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-madison-county-movement/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-cofo-central-offices",
+  "name": "Freedom Trail marker: COFO Central Offices",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. From early 1963 to early 1965 this building was the base from which the Council of Federated Organizations coordinated SNCC, the NAACP, CORE, SCLC and other groups. Aaron Henry was COFO's president, while Bob Moses and David Dennis ran the office and built a grassroots base. Location: 1013 John R. Lynch Street, Jackson, MS 39203.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-cofo-central-offices/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-cofo-central-offices/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1013 John R. Lynch Street",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39203"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-capitol-rally",
+  "name": "Freedom Trail marker: Capitol Rally",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. On June 26, 1966, the largest civil rights rally in Mississippi history took place here at the end of James Meredith's March Against Fear. Martin Luther King Jr., Stokely Carmichael, James Meredith and others spoke to about 15,000 people. Location: 400 High Street, Jackson, MS 39201.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-capitol-rally/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-capitol-rally/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 High Street",
+   "city": "Jackson",
+   "state": "MS",
+   "zip": "39201"
+  }
+ },
+ {
+  "id": "ms-freedom-trail-c-c-bryant",
+  "name": "Freedom Trail marker: C.C. Bryant",
+  "place": "McComb, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Curtis Conway Bryant was a central figure in early civil rights work in southwest Mississippi, building NAACP membership and leading large voter registration drives. He was jailed and survived bombings of his family home and his barber shop. Location: C.C Bryant Drive, McComb, MS 39648.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-c-c-bryant/",
+  "source": "https://visitmississippi.org/things-to-do/civil-rights/mississippi-freedom-trail-c-c-bryant/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ms-freedom-trail-benjamin-brown",
+  "name": "Freedom Trail marker: Benjamin Brown",
+  "place": "Jackson, Mississippi",
+  "need": "culture",
+  "also": [
+   "roots",
+   "lead"
+  ],
+  "what": "A Mississippi Freedom Trail marker. Benjamin Brown, a 22-year-old activist, was shot and killed by police during protests on Lynch Street in May 1967. The marker honoring him was unveiled at Jackson State University during the 56th Annual Gibbs–Green Commemoration. Location: outside the Council of Federated Organizations (COFO) on Lynch Street at Jackson State University.",
+  "who": "Mississippi families, schools and visitors",
+  "start": "Visit the marker; Visit Mississippi's page has its full text and directions.",
+  "phone": "",
+  "url": "https://visitmississippi.org/news/mft-marker-honoring-benjamin-brown-unveiled-at-jackson-state-university/",
+  "source": "https://visitmississippi.org/news/mft-marker-honoring-benjamin-brown-unveiled-at-jackson-state-university/",
+  "checked": "2026-12-13"
  }
 ]
