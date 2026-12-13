@@ -248,7 +248,7 @@ def need_for(name, ntee, sub):
 
 
 # ------------------------------------------------------------------ small cleaners
-ACRONYMS = {'NAACP', 'USA', 'US', 'LLC', 'II', 'III', 'IV', 'NE', 'NW', 'SE', 'SW', 'PO', 'HBCU', 'HBCUS', 'YMCA', 'YWCA',
+ACRONYMS = {'NAACP', 'CDFI', 'CDFIS', 'NABJ', 'NBNA', 'BLM', 'NSBE', 'USA', 'US', 'LLC', 'II', 'III', 'IV', 'NE', 'NW', 'SE', 'SW', 'PO', 'HBCU', 'HBCUS', 'YMCA', 'YWCA',
             'CDC', 'NYC', 'DC', 'HIV', 'AIDS', 'STEM', 'IBPOEW', 'PHA', 'NCNW', 'NABSE', 'NSBE', 'NABA', 'NABJ', 'NBMBAA',
             'NOBLE', 'BMWK', 'AKA', 'CEO', 'MLK', 'VA', 'VFW', 'TX', 'FL', 'NY', 'UNCF', 'AME', 'CME', 'NPHC', 'LGBT',
             'LGBTQ', 'GED', 'ESL', 'MBA', 'CPA', 'RN', 'PHD'}
@@ -344,7 +344,9 @@ def sentence(text, city=''):
         for w in ('african', 'american', 'americans', 'black', 'caribbean', 'haitian', 'jamaican', 'nigerian', 'ghanaian',
                   'ethiopian', 'somali', 'liberian', 'christian', 'florida', 'texas', 'new york', 'houston', 'dallas', 'austin',
                   'miami', 'orlando', 'tampa', 'jacksonville', 'brooklyn', 'harlem', 'bronx', 'queens', 'san antonio',
-                  'juneteenth', 'kwanzaa', 'martin luther king', 'english', 'spanish', 'creole', 'africa', 'god'):
+                  'juneteenth', 'kwanzaa', 'martin luther king', 'english', 'spanish', 'creole', 'africa', 'god',
+                  'dominican republic', 'united states', 'america', 'americans', 'latino', 'hispanic') + tuple(
+                      re.sub(r'\\.\?', '.', w) for w in LAND.split('|')):
             t = re.sub(rf'\b{w}\b', w.title(), t)
         if city:
             t = re.sub(rf'\b{re.escape(city.lower())}\b', city, t)
