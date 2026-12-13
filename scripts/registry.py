@@ -868,8 +868,10 @@ def build(src, states):
             k = (re.sub(r'[^a-z0-9]', '', legal), r['place'])
             # Projects of one group filed under its name (housing funds, chapters' foundations) share its phone.
             k2 = (r['phone'], re.sub(r'[^a-z0-9]', '', legal)[:24], r['place']) if r['phone'] else None
-            if k not in seen and k2 not in seen:
-                seen[k] = seen[k2] = 1
+            if k not in seen and (k2 is None or k2 not in seen):
+                seen[k] = 1
+                if k2:
+                    seen[k2] = 1
                 kept.append(r)
         rows = kept
         for c in colleges.get(st, []):
