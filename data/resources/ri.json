@@ -331,5 +331,22 @@
   "url": "https://rishm.org/",
   "source": "https://rishm.org/02840-last-week-newport-naacp-honors-those-working-for-equality-and-justice-for-all/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ri-urban-league-rhode-island",
+  "name": "Urban League of Rhode Island",
+  "place": "Providence, Rhode Island",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for Rhode Island, founded in 1939, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in Rhode Island",
+  "start": "Call or visit 246 Prairie Avenue in Providence.",
+  "phone": "401-351-5000",
+  "url": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]

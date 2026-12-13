@@ -14248,5 +14248,22 @@
   "source": "https://www.cityofsandusky.com/government/department/community_development/neighborhoods___housing/housing_development___beautification.php",
   "checked": "2026-12-10",
   "address": "240 Columbus Avenue, Sandusky, OH 44870"
+ },
+ {
+  "id": "oh-greater-warren-youngstown-urban-league",
+  "name": "Greater Warren-Youngstown Urban League",
+  "place": "Warren, Ohio",
+  "need": "join",
+  "also": [
+   "work",
+   "school"
+  ],
+  "what": "The National Urban League affiliate for Warren, Youngstown and the Mahoning Valley, founded in 1930, working on jobs, education, housing and economic opportunity.",
+  "who": "Black residents and families in the Mahoning Valley",
+  "start": "Call or visit 290 West Market Street in Warren.",
+  "phone": "330-394-4316",
+  "url": "https://www.wyul.org",
+  "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
+  "checked": "2026-12-13"
  }
 ]
