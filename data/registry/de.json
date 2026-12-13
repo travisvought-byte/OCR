@@ -11,9 +11,9 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 22,
+"groups": 21,
 "colleges": 1,
-"at_a_street_address": 7,
+"at_a_street_address": 6,
 "by_section": {
 "aid": 1,
 "business": 3,
@@ -21,7 +21,7 @@
 "fund": 1,
 "health": 4,
 "join": 3,
-"lead": 2,
+"lead": 1,
 "organize": 1,
 "roots": 1,
 "school": 1,
@@ -919,82 +919,6 @@
 "return": "990",
 "postcard": "2018",
 "name990": "ZETA PHI BETA SORORITY INC EPSILON RHO ZETA CHAPTER"
-}
-},
-{
-"id": "de-irs-832355725",
-"name": "Africa Mingrid Developers Association Inc",
-"place": "Lewes, Delaware",
-"need": "lead",
-"what": "From its IRS filing: To build an optimal energy network based on innovation and adoptive clean technology that will meet the needs of African economies and citizens.",
-"who": "Based in Lewes (IRS record)",
-"start": "Visit its website, or call 303-979-9312.",
-"phone": "303-979-9312",
-"url": "https://www.africamda.org",
-"site": "https://www.africamda.org",
-"source": "https://www.irs.gov/pub/irs-soi/eo_de.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "832355725",
-"bmf": {
-"EIN": "832355725",
-"NAME": "AFRICA MINGRID DEVELOPERS ASSOCIATION INC",
-"STREET": "16192 COASTAL HWY",
-"CITY": "LEWES",
-"STATE": "DE",
-"ZIP": "19958-3608",
-"GROUP": "0000",
-"SUBSECTION": "03",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "201907",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "15",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "5",
-"INCOME_CD": "6",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "506394",
-"INCOME_AMT": "1434159",
-"REVENUE_AMT": "1434159",
-"NTEE_CD": "W80",
-"SORT_NAME": ""
-},
-"irs_returns": {
-"mission": "TO BUILD AN OPTIMAL ENERGY NETWORK BASED ON INNOVATION AND ADOPTIVE CLEAN TECHNOLOGY THAT WILL MEET THE NEEDS OF AFRICAN ECONOMIES AND CITIZENS.",
-"filed": "202512",
-"return": "990",
-"name990": "AFRICA MINIGRID DEVELOPERS ASSOCIATION INC"
-},
-"geocode": {
-"type": "Exact",
-"matched": "16192 COASTAL HWY, LEWES, DE, 19958",
-"lat": 38.766614,
-"lon": -75.21323,
-"tiger_line_id": "657670898",
-"side": "L",
-"state_fips": "10",
-"county_fips": "005",
-"tract": "050807",
-"block": "2000"
-},
-"address": {
-"street": "16192 Coastal Hwy",
-"city": "Lewes",
-"state": "DE",
-"zip": "19958",
-"from": "IRS record",
-"line": "16192 Coastal Hwy, Lewes, DE 19958"
-},
-"point": {
-"lat": 38.766614,
-"lon": -75.21323,
-"match": "Exact"
 }
 },
 {

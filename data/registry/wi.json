@@ -11,9 +11,9 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 30,
+"groups": 29,
 "colleges": 0,
-"at_a_street_address": 15,
+"at_a_street_address": 14,
 "by_section": {
 "aid": 3,
 "business": 2,
@@ -25,7 +25,6 @@
 "organize": 1,
 "roots": 1,
 "school": 4,
-"veterans": 1,
 "work": 1
 }
 },
@@ -1761,82 +1760,6 @@
 "point": {
 "lat": 43.058931,
 "lon": -87.967656,
-"match": "Exact"
-}
-},
-{
-"id": "wi-irs-900594497",
-"name": "Edwin L Jones Post No 91 of the AME Rican Legion Department of Wis, 91 Post",
-"place": "Oconomowoc, Wisconsin",
-"need": "veterans",
-"what": "From its IRS filing: In addition to providing veterans' services, the American legion contributes to the locatl community with emphasis on educating youth of the responsibilities of citizinship and community.",
-"who": "Based in Oconomowoc (IRS record)",
-"start": "Call 352-205-1459.",
-"phone": "352-205-1459",
-"url": "https://apps.irs.gov/app/eos/",
-"site": "",
-"source": "https://www.irs.gov/pub/irs-soi/eo_wi.csv",
-"checked": "2026-12-13",
-"reg": "irs",
-"ein": "900594497",
-"bmf": {
-"EIN": "900594497",
-"NAME": "EDWIN L JONES POST NO 91 OF THE AME RICAN LEGION DEPARTMENT OF WIS",
-"STREET": "130 W WISCONSIN AVE",
-"CITY": "OCONOMOWOC",
-"STATE": "WI",
-"ZIP": "53066-5205",
-"GROUP": "0000",
-"SUBSECTION": "19",
-"AFFILIATION": "3",
-"CLASSIFICATION": "1000",
-"RULING": "202607",
-"DEDUCTIBILITY": "1",
-"FOUNDATION": "00",
-"ACTIVITY": "000000000",
-"ORGANIZATION": "1",
-"STATUS": "01",
-"TAX_PERIOD": "202512",
-"ASSET_CD": "6",
-"INCOME_CD": "4",
-"FILING_REQ_CD": "01",
-"PF_FILING_REQ_CD": "0",
-"ACCT_PD": "12",
-"ASSET_AMT": "1555893",
-"INCOME_AMT": "327113",
-"REVENUE_AMT": "119905",
-"NTEE_CD": "W30",
-"SORT_NAME": "91 POST"
-},
-"irs_returns": {
-"mission": "IN ADDITION TO PROVIDING VETERANS' SERVICES, THE AMERICAN LEGION CONTRIBUTES TO THE LOCATL COMMUNITY WITH EMPHASIS ON EDUCATING YOUTH OF THE RESPONSIBILITIES OF CITIZINSHIP AND COMMUNITY.",
-"filed": "202512",
-"return": "990",
-"name990": "EDWIN L JONES POST 91 OF THE AMERICAN LEGION DEPT OF WIS"
-},
-"geocode": {
-"type": "Exact",
-"matched": "130 W WISCONSIN AVE, OCONOMOWOC, WI, 53066",
-"lat": 43.111569,
-"lon": -88.499907,
-"tiger_line_id": "53805061",
-"side": "L",
-"state_fips": "55",
-"county_fips": "133",
-"tract": "204400",
-"block": "1012"
-},
-"address": {
-"street": "130 W Wisconsin Ave",
-"city": "Oconomowoc",
-"state": "WI",
-"zip": "53066",
-"from": "IRS record",
-"line": "130 W Wisconsin Ave, Oconomowoc, WI 53066"
-},
-"point": {
-"lat": 43.111569,
-"lon": -88.499907,
 "match": "Exact"
 }
 },

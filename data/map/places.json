@@ -1303,13 +1303,6 @@
 "Lewes"
 ]
 ],
-"DE|Lewes, Delaware": [
-[
-38.7746,
--75.1393,
-"Lewes"
-]
-],
 "DE|Middletown, Delaware": [
 [
 39.4496,
@@ -5504,6 +5497,13 @@
 "Elizabeth"
 ]
 ],
+"NJ|Englewood, New Jersey": [
+[
+40.8929,
+-73.9726,
+"Englewood"
+]
+],
 "NJ|Essex County, New Jersey": [
 [
 40.7357,
@@ -8571,13 +8571,6 @@
 43.0389,
 -87.9065,
 "Milwaukee"
-]
-],
-"WI|Oconomowoc, Wisconsin": [
-[
-43.1117,
--88.4993,
-"Oconomowoc"
 ]
 ],
 "WI|Racine, Wisconsin": [

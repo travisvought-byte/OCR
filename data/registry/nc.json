@@ -11,7 +11,7 @@
 },
 "college_year": "2023",
 "counts": {
-"groups": 109,
+"groups": 110,
 "colleges": 17,
 "at_a_street_address": 42,
 "by_section": {
@@ -25,7 +25,7 @@
 "organize": 9,
 "own": 1,
 "roots": 1,
-"school": 27,
+"school": 28,
 "veterans": 5
 }
 },
@@ -2154,7 +2154,7 @@
 },
 {
 "id": "nc-irs-813071750",
-"name": "Association of Cameroon Physicians in the Americas, Bertrand Fote",
+"name": "Association of Cameroon Physicians in the Americas",
 "place": "Waxhaw, North Carolina",
 "need": "health",
 "what": "From its IRS filing: The Association of Cameroonian Physicians in America ACPA promotes professional collaboration education and community service among physicians of Cameroonian origin.",
@@ -6819,6 +6819,56 @@
 },
 "irs_returns": {
 "postcard": "2025"
+}
+},
+{
+"id": "nc-irs-990947559",
+"name": "National Black Child Development Institute-Carolinas, Bcdi -Carolinas",
+"place": "Charlotte, North Carolina",
+"need": "school",
+"what": "A nonprofit in Charlotte that the IRS files under education.",
+"who": "Based in Charlotte (IRS record)",
+"start": "Visit its website for programs, meetings and how to take part.",
+"phone": "",
+"url": "https://www.bcdicharlotte.org",
+"site": "https://www.bcdicharlotte.org",
+"source": "https://www.irs.gov/pub/irs-soi/eo_nc.csv",
+"checked": "2026-12-13",
+"reg": "irs",
+"ein": "990947559",
+"bmf": {
+"EIN": "990947559",
+"NAME": "NATIONAL BLACK CHILD DEVELOPMENT INSTITUTE-CAROLINAS",
+"STREET": "7209 EWT HARRIS BLVD SUITE J276",
+"CITY": "CHARLOTTE",
+"STATE": "NC",
+"ZIP": "28227-0000",
+"GROUP": "0000",
+"SUBSECTION": "03",
+"AFFILIATION": "3",
+"CLASSIFICATION": "1230",
+"RULING": "202402",
+"DEDUCTIBILITY": "1",
+"FOUNDATION": "16",
+"ACTIVITY": "000000000",
+"ORGANIZATION": "5",
+"STATUS": "01",
+"TAX_PERIOD": "202412",
+"ASSET_CD": "3",
+"INCOME_CD": "4",
+"FILING_REQ_CD": "01",
+"PF_FILING_REQ_CD": "0",
+"ACCT_PD": "12",
+"ASSET_AMT": "29000",
+"INCOME_AMT": "199745",
+"REVENUE_AMT": "199745",
+"NTEE_CD": "B01",
+"SORT_NAME": "BCDI -CAROLINAS"
+},
+"irs_returns": {
+"filed": "202412",
+"return": "990EZ",
+"postcard": "2023"
 }
 },
 {
