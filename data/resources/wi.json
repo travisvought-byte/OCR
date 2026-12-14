@@ -588,5 +588,186 @@
   "url": "https://www.naacpofdaneco.org/",
   "source": "https://www.naacpofdaneco.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wi-r12-city-of-milwaukee-office-of-african-american-affairs",
+  "name": "City of Milwaukee Office of African American Affairs",
+  "place": "Milwaukee, Wisconsin",
+  "need": "aid",
+  "also": [],
+  "what": "A city office created by ordinance to widen opportunity for African American residents in jobs, education, housing, health care, voting and business ownership, bringing agencies and nonprofits to one location. The city lists it at 4830 W. Fond du Lac Avenue.",
+  "who": "Milwaukee residents, with a focus on African American families",
+  "start": "Call or visit on weekdays, 8:00 AM to 4:30 PM, or check its events page.",
+  "phone": "414-286-0222",
+  "url": "https://city.milwaukee.gov/Office-of-African-American-Affairs",
+  "source": "https://city.milwaukee.gov/Office-of-African-American-Affairs",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4830 W. Fond du Lac Avenue",
+   "city": "Milwaukee",
+   "state": "WI"
+  }
+ },
+ {
+  "id": "wi-r12-bloc-black-leaders-organizing-for-communities",
+  "name": "BLOC (Black Leaders Organizing for Communities)",
+  "place": "Milwaukee, Wisconsin",
+  "need": "organize",
+  "also": [],
+  "what": "A Milwaukee organizing group working to improve quality of life and access to opportunity for Black communities in Milwaukee and across Wisconsin. Its website describes it as a project of Tides Advocacy.",
+  "who": "Black residents in Milwaukee and across Wisconsin",
+  "start": "Check its website to get involved or volunteer.",
+  "phone": "",
+  "url": "https://www.blocbybloc.org/",
+  "source": "https://www.blocbybloc.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-r12-freedom-inc",
+  "name": "Freedom, Inc.",
+  "place": "Madison, Wisconsin",
+  "need": "aid",
+  "also": [],
+  "what": "A Madison organization offering domestic and sexual violence support, legal aid, crisis help, housing help and community organizing for low-income communities of color, including Black, Hmong and Cambodian communities. Its website lists it at 2110 Luann Lane.",
+  "who": "Black, Hmong and Cambodian communities in Dane County",
+  "start": "Call the office or check its website for services and safety planning.",
+  "phone": "(608) 716-7324",
+  "url": "https://freedom-inc.org/",
+  "source": "https://freedom-inc.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2110 Luann Lane",
+   "city": "Madison",
+   "state": "WI",
+   "zip": "53713"
+  }
+ },
+ {
+  "id": "wi-r12-the-milwaukee-times-weekly-newspaper",
+  "name": "The Milwaukee Times Weekly Newspaper",
+  "place": "Milwaukee, Wisconsin",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Milwaukee weekly newspaper covering Black community, faith and history news and working with Milwaukee Black Media. Its website lists its office at 2238 N. Dr. Martin Luther King Jr. Dr.",
+  "who": "Milwaukee readers and community groups",
+  "start": "Read it online or call the office about news tips and community notices.",
+  "phone": "(414) 263-5088",
+  "url": "https://mketimes.com/",
+  "source": "https://mketimes.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2238 N. Dr. Martin Luther King Jr. Dr.",
+   "city": "Milwaukee",
+   "state": "WI",
+   "zip": "53212"
+  }
+ },
+ {
+  "id": "wi-r12-first-african-american-church-built-in-wisconsin-state-histo",
+  "name": "First African-American Church Built in Wisconsin (State Historical Marker 293)",
+  "place": "Milwaukee, Wisconsin",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An official state historical marker about the first church built by African Americans in Wisconsin. The Wisconsin Historical Society lists it at the junction of 4th Street and Kilbourn Avenue.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Visit the marker at 4th St and Kilbourn Ave in downtown Milwaukee.",
+  "phone": "",
+  "url": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "source": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-r12-african-american-settlers-of-the-cheyenne-valley-state-histo",
+  "name": "African American Settlers of the Cheyenne Valley (State Historical Marker 383)",
+  "place": "Hillsboro, Wisconsin",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An official state historical marker about the African American farming settlement in the Cheyenne Valley of Vernon County. The Wisconsin Historical Society lists it in Hillsboro Lake Park, 300 Water Ave, where WIS 80, 82 and 33 meet.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Visit the marker in Hillsboro Lake Park.",
+  "phone": "",
+  "url": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "source": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "300 Water Ave",
+   "city": "Hillsboro",
+   "state": "WI"
+  }
+ },
+ {
+  "id": "wi-r12-pleasant-ridge-african-american-community-state-historical-m",
+  "name": "Pleasant Ridge African American Community (State Historical Marker 394)",
+  "place": "Lancaster, Wisconsin",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An official state historical marker about the Pleasant Ridge African American community in Grant County. The Wisconsin Historical Society lists it at the junction of WIS 35 and Slabtown Road, about 5 miles west of Lancaster.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Visit the marker at WIS 35 and Slabtown Rd west of Lancaster.",
+  "phone": "",
+  "url": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "source": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-r12-rescue-of-joshua-glover-state-historical-marker-463",
+  "name": "Rescue of Joshua Glover (State Historical Marker 463)",
+  "place": "Milwaukee, Wisconsin",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An official state historical marker about the rescue of Joshua Glover, a freedom seeker, in Milwaukee. The Wisconsin Historical Society lists it in Cathedral Square Park at E Kilbourn St and N Jackson St.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Visit the marker in Cathedral Square Park.",
+  "phone": "",
+  "url": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "source": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-r12-frederick-douglass-state-historical-marker-458",
+  "name": "Frederick Douglass (State Historical Marker 458)",
+  "place": "Beaver Dam, Wisconsin",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An official state historical marker honoring Frederick Douglass in Beaver Dam, Dodge County. The Wisconsin Historical Society lists it at 214 Front St.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Visit the marker at 214 Front St in Beaver Dam.",
+  "phone": "",
+  "url": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "source": "https://www.wisconsinhistory.org/MediaFileLocation/jr4oljlj/markerslist-public-june26.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "214 Front St",
+   "city": "Beaver Dam",
+   "state": "WI"
+  }
+ },
+ {
+  "id": "wi-r12-milton-house-museum",
+  "name": "Milton House Museum",
+  "place": "Milton, Wisconsin",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum that describes itself as Wisconsin's only certified Underground Railroad site open for tours, and a National Historic Landmark.",
+  "who": "Wisconsin families, schools and visitors",
+  "start": "Check its website for tour times, then call ahead.",
+  "phone": "(608) 868-7772",
+  "url": "https://www.miltonhouse.org/",
+  "source": "https://www.miltonhouse.org/",
+  "checked": "2026-12-13"
  }
 ]

@@ -698,5 +698,883 @@
   "url": "https://www.worcesternaacp.org/",
   "source": "https://www.worcesternaacp.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ma-r12-robert-gould-shaw-and-massachusetts-54th-regiment-memorial",
+  "name": "Robert Gould Shaw and Massachusetts 54th Regiment Memorial",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A bronze monument honoring the Massachusetts 54th, one of the first Black regiments of the Civil War, and its colonel. The National Park Service places it on Boston Common on Beacon Street, across from the State House, at the start of the Black Heritage Trail.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Start the Black Heritage Trail here; it is outdoors and open to view.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/shaw.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/shaw.htm",
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "ma-r12-george-middleton-house",
+  "name": "George Middleton House",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in 1786-1787 by George Middleton and Louis Glapion, it is the oldest surviving home on Beacon Hill. The National Park Service lists it at 5 Pinckney Street; it is a private residence.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/george-middleton-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/george-middleton-house.htm",
+  "checked": "2026-10-16",
+  "given_address": {
+   "street": "5 Pinckney Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-john-j-smith-house",
+  "name": "John J. Smith House",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home from 1878 to 1893 of John J. Smith, a barber, abolitionist and state legislator. The National Park Service lists it at 86 Pinckney Street on the Black Heritage Trail.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/john-j-smith-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/places.htm",
+  "checked": "2026-11-05",
+  "given_address": {
+   "street": "86 Pinckney Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-john-coburn-house",
+  "name": "John Coburn House",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of clothes dealer and community activist John P. Coburn from 1844 until 1873. The National Park Service lists it at 2 Phillips Street on the Black Heritage Trail.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/john-coburn-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/places.htm",
+  "checked": "2026-11-05",
+  "given_address": {
+   "street": "2 Phillips Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-lewis-and-harriet-hayden-house",
+  "name": "Lewis and Harriet Hayden House",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "In the 1850s the Haydens sheltered people escaping slavery here, one of Boston's best-known Underground Railroad safe houses. The National Park Service lists it at 66 Phillips Street; it is a private residence.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/lewis-and-harriet-hayden-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/lewis-and-harriet-hayden-house.htm",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "66 Phillips Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-smith-court-residences",
+  "name": "Smith Court Residences",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A row of homes at 2 (also called 10), 3, 5, 7 and 7A Smith Court that were a center of 19th-century Black life in Boston. The National Park Service calls them the best-preserved sites of that period.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/smith-court-residences.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/smith-court-residences.htm",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "ma-r12-the-phillips-school",
+  "name": "The Phillips School",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "One of the first Boston public schools with Black and white students after Massachusetts outlawed segregated schools in 1855. The National Park Service places its later building on Phillips Street; it is now a private residence.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/the-phillips-school.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/the-phillips-school.htm",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ma-r12-charles-street-meeting-house",
+  "name": "Charles Street Meeting House",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in 1807 at today's Charles and Mt. Vernon Streets, it was a worship and gathering place for Black Boston and where the National Federation of Afro-American Women was formed in 1895, per the National Park Service.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Walk the Black Heritage Trail with the National Park Service app or a ranger tour; the building is viewed from outside.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/charles-street-meeting-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/charles-street-meeting-house.htm",
+  "checked": "2026-10-19"
+ },
+ {
+  "id": "ma-r12-samuel-snowden-house-site",
+  "name": "Samuel Snowden House site",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the home of Underground Railroad operative Rev. Samuel Snowden; the house no longer stands. The National Park Service lists it at 73 Phillips Street.",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Visit it as a stop while walking the Black Heritage Trail.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/samuel-snowden-house.htm",
+  "source": "https://www.nps.gov/places/samuel-snowden-house.htm",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "73 Phillips Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-abiel-smith-school",
+  "name": "Abiel Smith School",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1835 building believed to be the oldest U.S. public school built to educate African American children; it now holds exhibit galleries and education programs. The Museum of African American History lists its Boston campus at 46 Joy Street.",
+  "who": "Families, students and visitors to Boston's Beacon Hill and school groups",
+  "start": "Check the museum's website for hours and tickets.",
+  "phone": "",
+  "url": "https://maah.org/",
+  "source": "https://maah.org/locations/boston-location/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "46 Joy Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-african-meeting-house-boston",
+  "name": "African Meeting House (Boston)",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1806 church built by free African American artisans, considered the oldest surviving Black church building in the country, restored to its 1855 look. It is part of the Museum of African American History's Boston campus (46 Joy Street).",
+  "who": "Families, students and visitors to Boston's Beacon Hill",
+  "start": "Check the museum's website for hours, tours and events.",
+  "phone": "",
+  "url": "https://maah.org/",
+  "source": "https://maah.org/locations/boston-location/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-charles-street-ame-church",
+  "name": "Charles Street AME Church",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Organized in 1833, the congregation was the last Black institution to leave Beacon Hill, in 1939. The National Park Service says it is now at 551 Warren Street in Roxbury.",
+  "who": "Worshippers and visitors in Roxbury",
+  "start": "Visit or contact the church for service times.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/charles-street-meeting-house.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/charles-street-meeting-house.htm",
+  "checked": "2026-10-19",
+  "given_address": {
+   "street": "551 Warren Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-twelfth-baptist-church",
+  "name": "Twelfth Baptist Church",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Formed in 1840 and known as the 'Fugitive Slave Church' for aiding freedom seekers; the National Park Service says the congregation moved to Warren Street in Roxbury in 1906.",
+  "who": "Worshippers and visitors in Roxbury",
+  "start": "Visit or contact the church for service times.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-union-united-methodist-church",
+  "name": "Union United Methodist Church",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Descended from the Revere Street Methodist Episcopal Church founded in 1818, which took part in antislavery work. The National Park Service places it on Columbus Avenue in the South End.",
+  "who": "Worshippers and visitors in the South End",
+  "start": "Visit or contact the church for service times.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-columbus-avenue-ame-zion-church",
+  "name": "Columbus Avenue AME Zion Church",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Began in 1838 and moved to Columbus Avenue in the South End in 1902, according to the National Park Service's history of Beacon Hill's Black churches.",
+  "who": "Worshippers and visitors in the South End",
+  "start": "Visit or contact the church for service times.",
+  "phone": "",
+  "url": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "source": "https://www.nps.gov/boaf/learn/historyculture/churches.htm",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-african-meeting-house-nantucket",
+  "name": "African Meeting House (Nantucket)",
+  "place": "Nantucket, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Historic Landmark and the only 19th-century public building built and used by African Americans still standing on Nantucket. The Museum of African American History lists it at 29 York Street.",
+  "who": "Nantucket residents and visitors",
+  "start": "Check the museum's website for hours, exhibits and events.",
+  "phone": "",
+  "url": "https://maah.org/",
+  "source": "https://maah.org/locations/nantucket-location/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "29 York Street",
+   "city": "Nantucket",
+   "state": "MA",
+   "zip": "02554"
+  }
+ },
+ {
+  "id": "ma-r12-seneca-boston-florence-higginbotham-house",
+  "name": "Seneca Boston-Florence Higginbotham House",
+  "place": "Nantucket, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A house on land bought in 1774 by Seneca Boston and Thankful Micah and lived in by African American families for over 200 years. The Museum of African American History lists it at 27 York Street; tours are by appointment.",
+  "who": "Nantucket residents and visitors",
+  "start": "Contact the museum to book a tour.",
+  "phone": "",
+  "url": "https://maah.org/",
+  "source": "https://maah.org/locations/nantucket-location/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "27 York Street",
+   "city": "Nantucket",
+   "state": "MA",
+   "zip": "02554"
+  }
+ },
+ {
+  "id": "ma-r12-new-bedford-historical-society",
+  "name": "New Bedford Historical Society",
+  "place": "New Bedford, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A society that preserves and shares the history of people of color in New Bedford, with a Black History Trail and the Nathan and Polly Johnson House. Its contact page lists 21 Seventh Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Check its website for tours, programs and the trail guide.",
+  "phone": "508-979-8828",
+  "url": "https://nbhistoricalsociety.org/",
+  "source": "https://nbhistoricalsociety.org/contact/",
+  "checked": "2026-12-06",
+  "given_address": {
+   "street": "21 Seventh Street",
+   "city": "New Bedford",
+   "state": "MA",
+   "zip": "02740"
+  }
+ },
+ {
+  "id": "ma-r12-nathan-and-polly-johnson-house",
+  "name": "Nathan and Polly Johnson House",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An Underground Railroad station where Frederick and Anna Douglass found their first home as free people in 1838. The New Bedford Historical Society lists it at 21 Seventh Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Check the society's website for tours and a virtual tour.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/nathan-polly-johnson-house/",
+  "source": "https://nbhistoricalsociety.org/nathan-polly-johnson-house/",
+  "checked": "2026-12-05",
+  "given_address": {
+   "street": "21 Seventh Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-abolition-row-park",
+  "name": "Abolition Row Park",
+  "place": "New Bedford, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A park honoring the city's abolitionists and Underground Railroad history, with a Frederick Douglass statue. The historical society places it on the former lots at 18 and 20 Seventh Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Visit it with the Johnson House across the street.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/abolition-row-park/",
+  "source": "https://nbhistoricalsociety.org/abolition-row-park/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "18-20 Seventh Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-54th-regiment-massachusetts-volunteer-infantry-plaza",
+  "name": "54th Regiment Massachusetts Volunteer Infantry Plaza",
+  "place": "New Bedford, Massachusetts",
+  "need": "veterans",
+  "also": [],
+  "what": "Marks the local recruiting station for the 54th Regiment, the first regiment of color raised in the North. The Black History Trail places it at William Street and Acushnet Avenue.",
+  "who": "Veterans, families and visitors in New Bedford",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-lewis-temple-memorial",
+  "name": "Lewis Temple Memorial",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A sculpture honoring Lewis Temple, a formerly enslaved blacksmith who invented the toggle iron used in whaling. The Black History Trail places it in front of the public library at 613 Pleasant Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "613 Pleasant Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-frederick-douglass-monument",
+  "name": "Frederick Douglass Monument",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Commemorates the Douglass family's years in New Bedford. The Black History Trail places it at the William Street entrance to the City Hall lawn.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-former-frederick-douglass-memorial-ame-zion-church-gallery-x",
+  "name": "Former Frederick Douglass Memorial AME Zion Church (Gallery X)",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former church where Frederick Douglass first told his escape story in public; it is now an art gallery. The Black History Trail lists it at 169 William Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "169 William Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-lewis-and-mary-temple-house",
+  "name": "Lewis and Mary Temple House",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Family home of Lewis and Mary Temple from the 1830s to 1849. The Black History Trail lists it at 54 Bedford Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "54 Bedford Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-second-baptist-church-site",
+  "name": "Second Baptist Church Site",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of an 1844 church, the oldest African American church building in the city. The Black History Trail places it at 205 Middle Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "205 Middle Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-bethel-african-methodist-episcopal-church-new-bedford",
+  "name": "Bethel African Methodist Episcopal Church (New Bedford)",
+  "place": "New Bedford, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "A congregation organized in 1843. The Black History Trail lists it at 532 County Street at Kempton Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "532 County Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-sergeant-william-h-carney-homestead",
+  "name": "Sergeant William H. Carney Homestead",
+  "place": "New Bedford, Massachusetts",
+  "need": "veterans",
+  "also": [],
+  "what": "Home of the Carney family, including Sergeant William H. Carney, the first Black American awarded the Medal of Honor. The Black History Trail lists it at 128 Mill Street.",
+  "who": "Veterans, families and visitors in New Bedford",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "128 Mill Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-william-h-carney-lodge-200",
+  "name": "William H. Carney Lodge #200",
+  "place": "New Bedford, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "An Elks lodge founded in 1915 and named for Sergeant Carney. The Black History Trail lists it at 159 Mill Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "159 Mill Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-union-lodge-no-4-f-a-m",
+  "name": "Union Lodge No. 4, F. & A. M.",
+  "place": "New Bedford, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Founded in 1857, the oldest African American fraternal organization in New Bedford. The Black History Trail lists it at 308 Cottage Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "308 Cottage Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-new-bedford-branch-naacp",
+  "name": "New Bedford Branch NAACP",
+  "place": "New Bedford, Massachusetts",
+  "need": "organize",
+  "also": [],
+  "what": "The local civil rights branch, founded in 1917. The Black History Trail lists it at 95 Cedar Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "95 Cedar Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-new-bedford-home-for-the-aged",
+  "name": "New Bedford Home for the Aged",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1897 by Elizabeth Carter Brooks as the city's first organized home for older residents. The Black History Trail lists it at 396 Middle Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "396 Middle Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-elizabeth-carter-brooks-elementary-school",
+  "name": "Elizabeth Carter Brooks Elementary School",
+  "place": "New Bedford, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The city's first school named for an African American. The Black History Trail lists it at 212 Nemasket Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "212 Nemasket Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-monument-to-black-service-men-and-women",
+  "name": "Monument to Black Service Men and Women",
+  "place": "New Bedford, Massachusetts",
+  "need": "veterans",
+  "also": [],
+  "what": "Dedicated in 1976 to men and women of color who served in the U.S. armed forces. The Black History Trail places it at Rockdale Avenue and Court Street, at the entrance to Buttonwood Park.",
+  "who": "Veterans, families and visitors in New Bedford",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-cape-verdean-cultural-center",
+  "name": "Cape Verdean Cultural Center",
+  "place": "New Bedford, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center founded in 1973 to preserve Cape Verdean history and culture. The Black History Trail lists it at 120 Acushnet Avenue.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "120 Acushnet Avenue",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-our-lady-of-the-assumption-church",
+  "name": "Our Lady of the Assumption Church",
+  "place": "New Bedford, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Organized in 1905 as the first mainly Cape Verdean parish in the United States. The Black History Trail lists it at 47 S. Sixth Street.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "47 S. Sixth Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-verdean-vets-hall-cape-verdean-veterans-foundation",
+  "name": "Verdean Vets Hall (Cape Verdean Veterans Foundation)",
+  "place": "New Bedford, Massachusetts",
+  "need": "veterans",
+  "also": [],
+  "what": "Hall of the Cape Verdean Veterans Foundation, founded in 1946, with a monument to Cape Verdean Americans who served. The Black History Trail lists it at 561 Purchase Street at Walnut Street.",
+  "who": "Veterans, families and visitors in New Bedford",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "561 Purchase Street",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-sociedade-building-cape-verdean-beneficent-association",
+  "name": "Sociedade Building (Cape Verdean Beneficent Association)",
+  "place": "New Bedford, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Headquarters of the Cape Verdean Beneficent Association, founded in 1916. The Black History Trail lists it at 1993 Acushnet Avenue.",
+  "who": "New Bedford residents, schools and visitors",
+  "start": "Use the New Bedford Historical Society's Black History Trail page to plan a walk.",
+  "phone": "",
+  "url": "https://nbhistoricalsociety.org/historic-trails/",
+  "source": "https://nbhistoricalsociety.org/historic-trails/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1993 Acushnet Avenue",
+   "city": "New Bedford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r12-shearer-cottage",
+  "name": "Shearer Cottage",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The island's oldest African American-owned inn, a stop on the African American Heritage Trail of Martha's Vineyard on Morgan Avenue in the Highlands.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-home-of-dorothy-west",
+  "name": "Home of Dorothy West",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former home of writer Dorothy West, listed by the heritage trail on Myrtle Avenue in the Highlands.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-senator-edward-brooke-marker",
+  "name": "Senator Edward Brooke marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A heritage trail site honoring Senator Edward Brooke, placed by the trail at Nashawena Park.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-robert-hayden-marker",
+  "name": "Robert Hayden marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A heritage trail site honoring poet Robert Hayden at the Oak Bluffs Library on School Street.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-escape-of-esther-plaque",
+  "name": "Escape of Esther plaque",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the escape of Esther, who refused to be enslaved; the trail says the site is part of the National Park Service's Network to Freedom. It is at Memorial Wharf.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-nancy-michael-plaque-and-sculpture",
+  "name": "Nancy Michael plaque and sculpture",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A plaque and sculpture honoring Nancy Michael, placed by the heritage trail at Memorial Wharf.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-frederick-douglass-plaque-at-the-federated-church",
+  "name": "Frederick Douglass plaque at the Federated Church",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A plaque honoring Frederick Douglass at the Federated Church on South Summer Street, per the heritage trail.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-st-elizabeth-s-episcopal-church-mvnaacp-founding-site",
+  "name": "St. Elizabeth's Episcopal Church (MVNAACP founding site)",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church on Church Street that the heritage trail marks for the formation of the Martha's Vineyard NAACP.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-rebecca-the-woman-of-africa",
+  "name": "Rebecca, the Woman of Africa",
+  "place": "Chilmark, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site honoring Rebecca, an African woman in the island's history, at Great Bight Reserve on North Road.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r12-rescue-of-randall-burton-by-the-wampanoag-tribe",
+  "name": "Rescue of Randall Burton by the Wampanoag Tribe",
+  "place": "Aquinnah, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the Wampanoag Tribe's rescue of Randall Burton, a freedom seeker, from enslavement. The trail places it at West Basin.",
+  "who": "Martha's Vineyard residents and visitors",
+  "start": "Use the trail's website or interactive map to find the marker and its story.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-12-13"
  }
 ]
