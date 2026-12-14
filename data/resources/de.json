@@ -364,5 +364,326 @@
   "url": "https://www.newarkdenaacp.com/",
   "source": "https://www.newarkdenaacp.com/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "de-r21-mitchell-center-for-african-american-heritage",
+  "name": "Mitchell Center for African American Heritage",
+  "place": "Wilmington, Delaware",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Exhibits inside the Delaware History Museum on Black life in Delaware from 1639 to today. The Wilmington visitors bureau lists it at 505 N. Market St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Check hours before visiting, as the museum's schedule can vary.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/mitchell-center-for-african-american-heritage/3795/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "505 N. Market St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-hockessin-colored-school-107",
+  "name": "Hockessin Colored School #107",
+  "place": "Hockessin, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A restored 1920 school whose case became part of Brown v. Board of Education; it now serves as a center for diversity, inclusion and social equity. The visitors bureau lists it at 4266 Millcreek Rd.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Check its listing for visiting times and programs.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/hockessin-colored-school-%23107/8395/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4266 Millcreek Rd.",
+   "city": "Hockessin",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-claymont-community-center-former-claymont-high-school",
+  "name": "Claymont Community Center (former Claymont High School)",
+  "place": "Claymont, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The 1924 former Claymont High School, where the \"Claymont Twelve\" integrated the school in 1952; it houses the Brown Gallery. The visitors bureau lists it at 3301 Green St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Visit the gallery and check the center's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/claymont-community-center/8396/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3301 Green St.",
+   "city": "Claymont",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-new-castle-court-house-museum",
+  "name": "New Castle Court House Museum",
+  "place": "New Castle, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Part of First State National Historical Park, where Thomas Garrett and John Hunn were tried in 1848 for helping the Hawkins family escape slavery; it is in the National Park Service's Network to Freedom. The visitors bureau lists it at 211 Delaware St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Tour the exhibit on the Garrett trial and Emeline Hawkins.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/new-castle-court-house-museum/695/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "211 Delaware St.",
+   "city": "New Castle",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-quaker-hill-meeting-house",
+  "name": "Quaker Hill Meeting House",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Quaker meeting house in use since 1738 whose cemetery holds abolitionist Thomas Garrett, a stop on Wilmington's Underground Railroad route. The visitors bureau lists it at 401 N. West St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Visit as part of the Underground Railroad walking route; it is an active place of worship.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/quaker-hill-meeting-house/8401/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "401 N. West St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-louis-redding-building-and-statue",
+  "name": "Louis Redding Building and Statue",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Outdoor sculpture honoring civil rights lawyer Louis L. Redding's school integration work, at the Louis L. Redding City/County Building, 800 N. French St., according to the visitors bureau.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Stop by downtown to see the statue.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/louis-redding-building-and-statue/8394/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "800 N. French St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-tubman-garrett-riverfront-park",
+  "name": "Tubman-Garrett Riverfront Park",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Riverfront park on Rosa Parks Drive with a statue of Harriet Tubman and Thomas Garrett with freedom seekers; the visitors bureau names it the starting point of its Underground Railroad route.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Start the self-guided Underground Railroad route here.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/tubman-garrett-riverfront-park/8228/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-clifford-brown-listening-garden",
+  "name": "Clifford Brown Listening Garden",
+  "place": "Wilmington, Delaware",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Riverside park honoring Wilmington jazz trumpeter Clifford Brown, with a trumpet outline on the walkway and musical-note obelisks. The visitors bureau lists it at 1500 Clifford Brown Walk.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Visit along the riverfront.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/clifford-brown-listening-garden/8397/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1500 Clifford Brown Walk",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-peter-spencer-plaza",
+  "name": "Peter Spencer Plaza",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaza honoring Peter Spencer, founder of the Union Church of Africans in 1813, with the sculpture \"Father and Son\" and a marker for abolitionist Abraham Shadd and his family. The visitors bureau gives 800 N. French St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Stop by downtown; it is on the Underground Railroad route.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/peter-spencer-plaza/8400/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "800 N. French St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-tatnall-playground-one-love-park",
+  "name": "Tatnall Playground / One Love Park",
+  "place": "Wilmington, Delaware",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Park dedicated to Bob Marley in 2014, with a historical marker and Marley murals across 24th Street. The visitors bureau lists it at 2316 N. Tatnall St.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Visit the park and nearby murals.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/tatnall-playground-one-love-park/8376/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2316 N. Tatnall St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-mt-zion-cemetery",
+  "name": "Mt. Zion Cemetery",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Historic African American cemetery off Lancaster Pike where Clifford Brown is buried, according to the visitors bureau.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Check the listing for directions before visiting.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/mt-zion-cemetery/8398/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-ezion-mount-carmel-united-methodist-church",
+  "name": "Ezion-Mount Carmel United Methodist Church",
+  "place": "Wilmington, Delaware",
+  "need": "gather",
+  "also": [],
+  "what": "Church founded in 1805 that the visitors bureau calls the oldest continuously operating Black church in Delaware, at 800 N. Walnut St.",
+  "who": "Wilmington worshippers and visitors",
+  "start": "Check the church for service times.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/ezion-mt-carmel-united-methodist-church/8399/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "800 N. Walnut St.",
+   "city": "Wilmington",
+   "state": "DE"
+  }
+ },
+ {
+  "id": "de-r21-clifford-brown-jazz-festival",
+  "name": "Clifford Brown Jazz Festival",
+  "place": "Wilmington, Delaware",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Free multi-day jazz festival held each June in Rodney Square, named for Wilmington's Clifford Brown.",
+  "who": "Music fans in the Wilmington area",
+  "start": "Check the listing for this year's dates and lineup.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/clifford-brown-jazz-festival/2621/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-august-quarterly",
+  "name": "August Quarterly",
+  "place": "Wilmington, Delaware",
+  "need": "gather",
+  "also": [],
+  "what": "Annual celebration the Wilmington visitors bureau describes as the nation's oldest African American religious celebration, tied to Peter Spencer's Union Church of Africans.",
+  "who": "Wilmington families and visitors",
+  "start": "Watch the visitors bureau's events listings for the date each August.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "source": "https://www.visitwilmingtonde.com/things-to-do/arts-culture-and-history/african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-wilmington-old-town-hall",
+  "name": "Wilmington Old Town Hall",
+  "place": "Wilmington, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Part of the Delaware Historical Society complex; abolitionist meetings were held in its courtroom and captured freedom seekers were held in its jail cells, according to the visitors bureau's Underground Railroad itinerary.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Visit as part of the downtown Underground Railroad route.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/plan/itineraries/underground-railroad/",
+  "source": "https://www.visitwilmingtonde.com/plan/itineraries/underground-railroad/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-corbit-sharp-house-historic-houses-of-odessa",
+  "name": "Corbit-Sharp House (Historic Houses of Odessa)",
+  "place": "Odessa, Delaware",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "House at Second and Main Streets where Mary Corbit hid a freedom seeker named Sam in 1845; the visitors bureau says it is part of the Network to Freedom.",
+  "who": "Delaware families, schools and visitors",
+  "start": "Check tour schedules before visiting.",
+  "phone": "",
+  "url": "https://www.visitwilmingtonde.com/listing/historic-houses-of-odessa/307/",
+  "source": "https://www.visitwilmingtonde.com/plan/itineraries/underground-railroad/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "de-r21-mount-joy-united-methodist-church",
+  "name": "Mount Joy United Methodist Church",
+  "place": "Wilmington, Delaware",
+  "need": "gather",
+  "also": [],
+  "what": "Congregation rooted in Wilmington's early Black Methodist community, known as \"The Singing Church\"; its earlier chapel also served as a public school. State marker NCC-179 stands at 455 Townsend Street.",
+  "who": "Wilmington worshippers and visitors",
+  "start": "Check with the church for service times.",
+  "phone": "",
+  "url": "https://archives.delaware.gov/delaware-historical-markers/mount-joy-united-methodist-church/",
+  "source": "https://archives.delaware.gov/delaware-historical-markers/mount-joy-united-methodist-church/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "455 Townsend Street",
+   "city": "Wilmington",
+   "state": "DE"
+  }
  }
 ]

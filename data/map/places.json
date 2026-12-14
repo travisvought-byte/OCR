@@ -160,6 +160,13 @@
 "Gadsden"
 ]
 ],
+"AL|Greensboro, Alabama": [
+[
+32.7041,
+-87.5955,
+"Greensboro"
+]
+],
 "AL|Greenville, Alabama": [
 [
 31.8296,
@@ -252,6 +259,13 @@
 "Muscle Shoals"
 ]
 ],
+"AL|New Market, Alabama": [
+[
+34.91,
+-86.4278,
+"New Market"
+]
+],
 "AL|Normal, Alabama": [
 [
 34.7304,
@@ -299,6 +313,13 @@
 30.7388,
 -88.0789,
 "Prichard"
+]
+],
+"AL|Scottsboro, Alabama": [
+[
+34.6723,
+-86.0341,
+"Scottsboro"
 ]
 ],
 "AL|Selma, Alabama": [
@@ -1618,6 +1639,13 @@
 "Aurora"
 ]
 ],
+"CO|Breckenridge, Colorado": [
+[
+39.4817,
+-106.0383,
+"Breckenridge"
+]
+],
 "CO|Broomfield, Colorado": [
 [
 39.9205,
@@ -1632,6 +1660,7 @@
 "Centennial"
 ]
 ],
+"CO|Colorado": [],
 "CO|Colorado Springs, Colorado": [
 [
 38.8339,
@@ -1998,6 +2027,13 @@
 "Bear"
 ]
 ],
+"DE|Claymont, Delaware": [
+[
+39.8007,
+-75.4596,
+"Claymont"
+]
+],
 "DE|Clayton, Delaware": [
 [
 39.2907,
@@ -2017,6 +2053,13 @@
 39.0085,
 -75.578,
 "Felton"
+]
+],
+"DE|Hockessin, Delaware": [
+[
+39.7876,
+-75.6966,
+"Hockessin"
 ]
 ],
 "DE|Lewes and Sussex County, Delaware": [
@@ -2054,6 +2097,7 @@
 "Newark"
 ]
 ],
+"DE|Odessa, Delaware": [],
 "DE|Smyrna, Delaware": [
 [
 39.2998,
@@ -4935,7 +4979,36 @@
 "Union City"
 ]
 ],
+"KS|Atchison, Kansas": [
+[
+39.563,
+-95.1216,
+"Atchison"
+]
+],
+"KS|Bonner Springs, Kansas": [
+[
+39.0597,
+-94.8836,
+"Bonner Springs"
+]
+],
+"KS|Elk Falls, Kansas": [],
 "KS|Fort Leavnwrth, Kansas": [],
+"KS|Holton, Kansas": [
+[
+39.4653,
+-95.7364,
+"Holton"
+]
+],
+"KS|Hutchinson, Kansas": [
+[
+38.0608,
+-97.9298,
+"Hutchinson"
+]
+],
 "KS|Junction City, Kansas": [
 [
 39.0286,
@@ -5004,6 +5077,13 @@
 38.9822,
 -94.6708,
 "Overland Park"
+]
+],
+"KS|Salina, Kansas": [
+[
+38.8403,
+-97.6114,
+"Salina"
 ]
 ],
 "KS|Shawnee, Kansas": [
@@ -10975,11 +11055,32 @@
 "Vinita"
 ]
 ],
+"OR|Astoria, Oregon": [
+[
+46.1879,
+-123.8312,
+"Astoria"
+]
+],
+"OR|Coos Bay, Oregon": [
+[
+43.3665,
+-124.2179,
+"Coos Bay"
+]
+],
 "OR|Corbett, Oregon": [
 [
 45.4982,
 -122.4315,
 "Gresham"
+]
+],
+"OR|Corvallis, Oregon": [
+[
+44.5646,
+-123.262,
+"Corvallis"
 ]
 ],
 "OR|Eugene, Oregon": [
@@ -10989,11 +11090,46 @@
 "Eugene"
 ]
 ],
+"OR|Jacksonville, Oregon": [
+[
+42.3135,
+-122.967,
+"Jacksonville"
+]
+],
+"OR|Joseph, Oregon": [
+[
+45.3543,
+-117.2296,
+"Joseph"
+]
+],
+"OR|Medford, Oregon": [
+[
+42.3265,
+-122.8756,
+"Medford"
+]
+],
+"OR|North Plains, Oregon": [
+[
+45.5971,
+-122.9934,
+"North Plains"
+]
+],
 "OR|North and Northeast Portland, Oregon": [
 [
 45.5234,
 -122.6762,
 "Portland"
+]
+],
+"OR|Pendleton, Oregon": [
+[
+45.6721,
+-118.7886,
+"Pendleton"
 ]
 ],
 "OR|Portland, Oregon": [
@@ -11003,7 +11139,21 @@
 "Portland"
 ]
 ],
+"OR|Salem, Oregon": [
+[
+44.9429,
+-123.0351,
+"Salem"
+]
+],
 "OR|Statewide": [],
+"OR|Waldport, Oregon": [
+[
+44.4268,
+-124.0687,
+"Waldport"
+]
+],
 "PA|Abington, Pennsylvania": [
 [
 40.1207,

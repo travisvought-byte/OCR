@@ -1704,5 +1704,181 @@
   "url": "https://www.visitkc.com/explore/neighborhoods/18th-and-vine/",
   "source": "https://www.visitkc.com/explore/neighborhoods/18th-and-vine/",
   "checked": "2026-11-02"
+ },
+ {
+  "id": "mo-r21-pharaoh-s-donuts",
+  "name": "Pharaoh's Donuts",
+  "place": "St. Louis, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A family donut shop making old-school handcrafted donuts such as glazed twists, blueberry cake donuts and Long Johns. Explore St. Louis features it in its Black culture guide as one of the best Black-owned businesses in St. Louis.",
+  "who": "St. Louis residents and visitors",
+  "start": "Check its website for locations and hours.",
+  "phone": "",
+  "url": "https://www.pharaohsdonuts.com/",
+  "source": "https://explorestlouis.com/guide/black-culture/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "mo-r21-steve-s-hot-dogs",
+  "name": "Steve's Hot Dogs",
+  "place": "St. Louis, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A hot dog restaurant on South Grand Boulevard with creative toppings and vegan options, including the St. Louis Dog. Explore St. Louis calls it a Black-owned restaurant in its Black culture guide.",
+  "who": "St. Louis residents and visitors",
+  "start": "Check its website for the menu and hours.",
+  "phone": "",
+  "url": "https://www.steveshotdogsstl.com/",
+  "source": "https://explorestlouis.com/guide/black-culture/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "mo-r21-sweetart-bakeshop-caf",
+  "name": "SweetArt Bakeshop + Café",
+  "place": "St. Louis, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A plant-based restaurant and bakery serving burgers, plates and desserts, with a 39th Street location and a stall at City Foundry. Explore St. Louis describes it as a Black-owned business in its Black culture guide.",
+  "who": "St. Louis residents and visitors",
+  "start": "Check its website for hours at each location.",
+  "phone": "",
+  "url": "https://sweetartstl.com/",
+  "source": "https://explorestlouis.com/guide/black-culture/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "mo-r21-butter-love-skin",
+  "name": "Butter Love Skin",
+  "place": "St. Louis, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A skincare store selling clean products, including shea butter-based body care. Explore St. Louis describes it as a Black- and woman-owned skincare store in its Black culture guide.",
+  "who": "St. Louis residents and visitors",
+  "start": "Shop online or check its website for store details.",
+  "phone": "",
+  "url": "https://butterloveskin.com/",
+  "source": "https://explorestlouis.com/guide/black-culture/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "mo-r21-six-twentyfour-candle-co",
+  "name": "Six.TwentyFour Candle Co.",
+  "place": "St. Louis, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A candle company making hand-poured coconut-wax candles. Explore St. Louis describes it as a Black-owned business based in St. Louis in its Black culture guide.",
+  "who": "St. Louis residents and visitors",
+  "start": "Shop online through its website.",
+  "phone": "",
+  "url": "https://sixtwentyfourco.com/",
+  "source": "https://explorestlouis.com/guide/black-culture/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "mo-r21-orange-by-devoured",
+  "name": "Orange by Devoured",
+  "place": "Kansas City, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A pizzeria in Kansas City's Martini Corner serving Neo-Neapolitan pizza and Spanish-inspired small plates. Visit KC calls it a Black-owned pizzeria in its Black History Month guide.",
+  "who": "Kansas City residents and visitors",
+  "start": "Check its Instagram page for hours and menu updates.",
+  "phone": "",
+  "url": "https://www.visitkc.com/blog/celebrating-black-history-month-2026/",
+  "source": "https://www.visitkc.com/blog/celebrating-black-history-month-2026/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "mo-r21-urban-restaurant",
+  "name": "Urban Restaurant",
+  "place": "Kansas City, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant on Troost Avenue serving breakfast, lunch and dinner comfort food. Visit KC calls it a Black-owned neighborhood favorite in its Black History Month guide.",
+  "who": "Kansas City residents and visitors",
+  "start": "Check its website for hours and menu.",
+  "phone": "",
+  "url": "https://urbanontroost.com/",
+  "source": "https://www.visitkc.com/blog/celebrating-black-history-month-2026/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "mo-r21-black-garlic",
+  "name": "Black Garlic",
+  "place": "Kansas City, Missouri",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant (formerly Mesob) serving Ethiopian and Caribbean fusion dishes, including injera with stews and vegetable plates. Visit KC calls it a Black-owned Kansas City restaurant in its Black History Month guide.",
+  "who": "Kansas City residents and visitors",
+  "start": "Check its website for hours and menu.",
+  "phone": "",
+  "url": "https://blackgarlicrestaurant.com/",
+  "source": "https://www.visitkc.com/blog/celebrating-black-history-month-2026/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "mo-r21-dred-and-harriet-scott-statue",
+  "name": "Dred and Harriet Scott Statue",
+  "place": "St. Louis, Missouri",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statue honoring Dred and Harriet Scott, the enslaved couple whose freedom suit reached the U.S. Supreme Court. Missouri's tourism office places it in front of the Old Courthouse in downtown St. Louis.",
+  "who": "Missouri families, students and visitors",
+  "start": "Visit it on a walk past the Old Courthouse downtown.",
+  "phone": "",
+  "url": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "source": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mo-r21-inman-page-library-lincoln-university-archives-and-ethnic-st",
+  "name": "Inman Page Library (Lincoln University Archives and Ethnic Studies Center)",
+  "place": "Jefferson City, Missouri",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Lincoln University's library, which holds the university archives and an exhibit on the life of Lloyd Gaines, whose 1938 case challenged segregated law schools. Missouri's tourism office lists it in its civil rights article.",
+  "who": "Missouri students, researchers and visitors",
+  "start": "Contact Lincoln University for archive and exhibit hours.",
+  "phone": "",
+  "url": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "source": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mo-r21-gaines-oldham-black-culture-center",
+  "name": "Gaines/Oldham Black Culture Center",
+  "place": "Columbia, Missouri",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black culture center on the University of Missouri campus, renamed in 2000 for Lloyd Gaines and Marian Oldham. Missouri's tourism office lists it in its civil rights article.",
+  "who": "University of Missouri students and Columbia visitors",
+  "start": "Check the University of Missouri website for center hours and events.",
+  "phone": "",
+  "url": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "source": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mo-r21-paseo-ymca",
+  "name": "Paseo YMCA",
+  "place": "Kansas City, Missouri",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The historic YMCA building where Andrew 'Rube' Foster held the 1920 meeting that formed the Negro National League. Missouri's tourism office describes it in its civil rights article.",
+  "who": "Missouri families, baseball fans and visitors",
+  "start": "See it on a visit to the 18th and Vine area.",
+  "phone": "",
+  "url": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "source": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
+  "checked": "2026-12-14"
  }
 ]

@@ -2371,5 +2371,168 @@
   "url": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
   "source": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r21-birmingham-jail-historic-marker",
+  "name": "Birmingham Jail Historic Marker",
+  "place": "Birmingham, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic marker where Dr. Martin Luther King Jr. was jailed in 1963 and wrote his Letter from Birmingham Jail. The state civil rights trail guide lists it at 417 Sixth Avenue S.",
+  "who": "Alabama families, students and visitors",
+  "start": "Stop by the marker as part of a downtown Birmingham civil rights walk.",
+  "phone": "",
+  "url": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "source": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "417 Sixth Avenue S.",
+   "city": "Birmingham",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r21-greensboro-safe-house-black-history-museum",
+  "name": "Greensboro Safe House Black History Museum",
+  "place": "Greensboro, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A house museum where Dr. Martin Luther King Jr. was hidden from the Klan during the civil rights era. The state civil rights trail guide lists it at 518 Martin Luther King Drive.",
+  "who": "Alabama families, schools and visitors",
+  "start": "Call ahead to arrange a visit.",
+  "phone": "334-624-2030",
+  "url": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "source": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "518 Martin Luther King Drive",
+   "city": "Greensboro",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r21-the-oaks-booker-t-washington-home",
+  "name": "The Oaks (Booker T. Washington Home)",
+  "place": "Tuskegee, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The 1899 home of Booker T. Washington, built largely by Tuskegee students and run by the National Park Service. The state civil rights trail guide places it on the Tuskegee University campus.",
+  "who": "Alabama families, students and visitors",
+  "start": "Check the National Park Service site for tour times.",
+  "phone": "334-727-3200",
+  "url": "https://www.nps.gov/tuin",
+  "source": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r21-scottsboro-boys-museum",
+  "name": "Scottsboro Boys Museum",
+  "place": "Scottsboro, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum on the 1930s Scottsboro Boys cases, which led to landmark U.S. Supreme Court rulings on fair trials and juries. The state civil rights trail guide lists it at 428 W. Willow Street.",
+  "who": "Alabama families, schools and visitors",
+  "start": "Check its website for open hours before visiting.",
+  "phone": "256-609-4202",
+  "url": "https://www.scottsboroboysmuseum.org",
+  "source": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "428 W. Willow Street",
+   "city": "Scottsboro",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r21-anniston-civil-rights-heritage-trail",
+  "name": "Anniston Civil Rights & Heritage Trail",
+  "place": "Anniston, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Murals and a historic marker about the 1961 attack on a Freedom Riders bus in Anniston. The state civil rights trail guide lists murals at 1031 Gurnee Avenue and 901 Noble Street and a marker on Old Birmingham Highway.",
+  "who": "Alabama families, schools and visitors",
+  "start": "Walk the downtown murals, then drive to the marker on Old Birmingham Highway.",
+  "phone": "256-236-3422",
+  "url": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "source": "https://cdn.buttercms.com/z8re6C7sTfewXpaIXgXR",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1031 Gurnee Avenue",
+   "city": "Anniston",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r21-dora-franklin-finley-african-american-heritage-trail",
+  "name": "Dora Franklin Finley African-American Heritage Trail",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A heritage trail and guided tour of African American history sites in Mobile, about 40 points of interest. Visit Mobile lists it and gives its own office at One South Water Street as the contact.",
+  "who": "Mobile families, schools and visitors",
+  "start": "Contact Visit Mobile to book a trail tour.",
+  "phone": "251-208-2000",
+  "url": "https://www.mobile.org/listing/dora-franklin-finley-african-american-heritage-trail/612/",
+  "source": "https://www.mobile.org/listing/dora-franklin-finley-african-american-heritage-trail/612/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r21-mobile-area-mardi-gras-association-mamga",
+  "name": "Mobile Area Mardi Gras Association (MAMGA)",
+  "place": "Mobile, Alabama",
+  "need": "gather",
+  "also": [],
+  "what": "A Mardi Gras association that Visit Mobile describes as one of Mobile's predominantly Black Mardi Gras groups, with its own parades and balls.",
+  "who": "Mobile families and Mardi Gras visitors",
+  "start": "Check Visit Mobile's Mardi Gras pages for MAMGA parade dates.",
+  "phone": "",
+  "url": "https://www.mobile.org/blog/post/exploring-black-culture-and-heritage-in-mobile/",
+  "source": "https://www.mobile.org/blog/post/exploring-black-culture-and-heritage-in-mobile/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r21-hampton-farms",
+  "name": "Hampton Farms",
+  "place": "New Market, Alabama",
+  "need": "business",
+  "also": [],
+  "what": "A family farm on over 12 acres with animal feeding, horseback riding, hayrides, bonfires and party space. Huntsville's tourism office lists it among Black-owned farms in Madison County at 206 Ollie Road.",
+  "who": "Families in the Huntsville and Madison County area",
+  "start": "Check its website for open days and party bookings.",
+  "phone": "",
+  "url": "https://www.hamptonfarmsnewmarket.com/",
+  "source": "https://www.huntsville.org/blog/list/post/black-owned-farms-in-huntsville-and-madison-county/",
+  "checked": "2026-11-08",
+  "given_address": {
+   "street": "206 Ollie Road",
+   "city": "New Market",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r21-oakwood-farms-market",
+  "name": "Oakwood Farms Market",
+  "place": "Alabama",
+  "need": "business",
+  "also": [],
+  "what": "A farm market selling organically grown fruits, vegetables and herbs, with farm tours and educational programs. Huntsville's tourism office lists it among Black-owned farms in Huntsville and Madison County.",
+  "who": "Families in the Huntsville and Madison County area",
+  "start": "Check its website for market hours and tours.",
+  "phone": "",
+  "url": "https://youroakwoodfarms.com/",
+  "source": "https://www.huntsville.org/blog/list/post/black-owned-farms-in-huntsville-and-madison-county/",
+  "checked": "2026-11-08"
  }
 ]
