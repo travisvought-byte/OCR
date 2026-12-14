@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-14",
- "listings_with_a_city_point": 4751,
- "placed_at_an_address": 1887,
+ "listings_with_a_city_point": 4926,
+ "placed_at_an_address": 1945,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -33119,6 +33119,399 @@
     "match": "Exact"
    }
   },
+  "ga-r13-athens-high-and-industrial-school": {
+   "site": {
+    "street": "496 Reese St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+    "read": "2026-11-28"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "496 Reese St., Athens, GA, ",
+     "type": "Exact",
+     "matched": "496 REESE ST, ATHENS, GA, 30601",
+     "lat": 33.956756,
+     "lon": -83.385949,
+     "tiger_line_id": "4802289",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000600",
+     "block": "2016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "496 Reese St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "496 Reese St., Athens, GA"
+   },
+   "point": {
+    "lat": 33.956756,
+    "lon": -83.385949,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-big-mama-s-soulfood": {
+   "site": {
+    "street": "2803 Wrightsboro Rd.",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2803 Wrightsboro Rd., Augusta, GA, ",
+     "type": "Exact",
+     "matched": "2803 WRIGHTSBORO RD, AUGUSTA, GA, 30909",
+     "lat": 33.469106,
+     "lon": -82.031856,
+     "tiger_line_id": "55636080",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "001100",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2803 Wrightsboro Rd.",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2803 Wrightsboro Rd., Augusta, GA"
+   },
+   "point": {
+    "lat": 33.469106,
+    "lon": -82.031856,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-coleman-s-lunch-box": {
+   "site": {
+    "street": "1022 Walton Way",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1022 Walton Way, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "1022 WALTON WAY, AUGUSTA, GA, 30901",
+     "lat": 33.469762,
+     "lon": -81.973398,
+     "tiger_line_id": "604925592",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "000700",
+     "block": "1017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1022 Walton Way",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1022 Walton Way, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.469762,
+    "lon": -81.973398,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-first-african-methodist-episcopal-church-athens": {
+   "site": {
+    "street": "521 N. Hull St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+    "read": "2026-11-28"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "521 N. Hull St., Athens, GA, ",
+     "type": "Exact",
+     "matched": "521 N HULL ST, ATHENS, GA, 30601",
+     "lat": 33.960694,
+     "lon": -83.37953,
+     "tiger_line_id": "4810909",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "001900",
+     "block": "2033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "521 N. Hull St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "521 N. Hull St., Athens, GA"
+   },
+   "point": {
+    "lat": 33.960694,
+    "lon": -83.37953,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-frank-t-nixon-and-solomon-nixon-sr-historical-marker": {
+   "site": {
+    "street": "2700 S Park Avenue",
+    "city": "Tifton",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/frank-t-nixon-1895-1996-and-solomon-nixon-sr-1928-1993/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2700 S Park Avenue, Tifton, GA, ",
+     "type": "Exact",
+     "matched": "2700 S PARK AVE, TIFTON, GA, 31794",
+     "lat": 31.438751,
+     "lon": -83.518319,
+     "tiger_line_id": "87774858",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "277",
+     "tract": "960700",
+     "block": "3023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2700 S Park Avenue",
+    "city": "Tifton",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2700 S Park Avenue, Tifton, GA"
+   },
+   "point": {
+    "lat": 31.438751,
+    "lon": -83.518319,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-jamaica-way": {
+   "site": {
+    "street": "2650 Tobacco Rd.",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "2650 Tobacco Rd., Augusta, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r13-kitchen-kings": {
+   "site": {
+    "street": "1370 Gordon Hwy",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1370 Gordon Hwy, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "1370 GORDON HWY, AUGUSTA, GA, 30901",
+     "lat": 33.441375,
+     "lon": -81.984329,
+     "tiger_line_id": "619901491",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "010602",
+     "block": "2031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1370 Gordon Hwy",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1370 Gordon Hwy, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.441375,
+    "lon": -81.984329,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-savannah-high-school-historical-marker": {
+   "site": {
+    "street": "500 Washington Avenue",
+    "city": "Savannah",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-high-school/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "500 Washington Avenue, Savannah, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r13-springfield-village-park": {
+   "site": {
+    "street": "1200 Reynolds Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/augusta-black-history-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1200 Reynolds Street, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "1200 REYNOLDS ST, AUGUSTA, GA, 30901",
+     "lat": 33.479187,
+     "lon": -81.972022,
+     "tiger_line_id": "55639871",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "011000",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1200 Reynolds Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1200 Reynolds Street, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.479187,
+    "lon": -81.972022,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-the-country-shack": {
+   "site": {
+    "street": "2052 Gordon Hwy",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2052 Gordon Hwy, Augusta, GA, ",
+     "type": "Exact",
+     "matched": "2052 GORDON HWY, AUGUSTA, GA, 30909",
+     "lat": 33.451591,
+     "lon": -82.060858,
+     "tiger_line_id": "619836401",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "010515",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2052 Gordon Hwy",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2052 Gordon Hwy, Augusta, GA"
+   },
+   "point": {
+    "lat": 33.451591,
+    "lon": -82.060858,
+    "match": "Exact"
+   }
+  },
+  "ga-r13-wallace-family-farm": {
+   "site": {
+    "street": "1898 Brown Road",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1898 Brown Road, Augusta, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
   "ga-r7-alonzo-herndon-historical-marker": {
    "site": {
     "street": "100 Auburn Ave NE",
@@ -44703,6 +45096,49 @@
     "match": "Exact"
    }
   },
+  "la-iberville-fcu": {
+   "site": {
+    "street": "57920 Fort Street",
+    "city": "Plaquemine",
+    "state": "LA",
+    "zip": "70764",
+    "how": "street address printed on the page",
+    "url": "https://ibervillefcu.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "57920 Fort Street, Plaquemine, LA, 70764",
+     "type": "Exact",
+     "matched": "57920 FORT ST, PLAQUEMINE, LA, 70764",
+     "lat": 30.284748,
+     "lon": -91.232134,
+     "tiger_line_id": "85548940",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "047",
+     "tract": "953102",
+     "block": "1051",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "57920 Fort Street",
+    "city": "Plaquemine",
+    "state": "LA",
+    "zip": "70764",
+    "from": "own website",
+    "line": "57920 Fort Street, Plaquemine, LA 70764"
+   },
+   "point": {
+    "lat": 30.284748,
+    "lon": -91.232134,
+    "match": "Exact"
+   }
+  },
   "la-jane-place-clt": {
    "site": {
     "street": "200 S Broad Street, Ste 204",
@@ -55626,6 +56062,459 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "mi-r13-bethesda-missionary-baptist-church": {
+   "site": {
+    "street": "575 South Getty Street",
+    "city": "Muskegon",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "575 South Getty Street, Muskegon, MI, ",
+     "type": "Exact",
+     "matched": "575 S GETTY ST, MUSKEGON, MI, 49442",
+     "lat": 43.241828,
+     "lon": -86.224082,
+     "tiger_line_id": "77651260",
+     "side": "R",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "004200",
+     "block": "1071",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "575 South Getty Street",
+    "city": "Muskegon",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "575 South Getty Street, Muskegon, MI"
+   },
+   "point": {
+    "lat": 43.241828,
+    "lon": -86.224082,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-beulah-baptist-church": {
+   "site": {
+    "street": "2601 Manz Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2601 Manz Street, Muskegon Heights, MI, ",
+     "type": "Exact",
+     "matched": "2601 MANZ ST, MUSKEGON HEIGHTS, MI, 49444",
+     "lat": 43.204867,
+     "lon": -86.233483,
+     "tiger_line_id": "77653963",
+     "side": "R",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "004300",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2601 Manz Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "2601 Manz Street, Muskegon Heights, MI"
+   },
+   "point": {
+    "lat": 43.204867,
+    "lon": -86.233483,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-black-bottom-neighborhood": {
+   "site": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "how": "street address printed on the page",
+    "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/black-bottom-neighborhood",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5401 Woodward Ave, Detroit, MI, 48202",
+     "type": "Exact",
+     "matched": "5401 WOODWARD AVE, DETROIT, MI, 48202",
+     "lat": 42.360019,
+     "lon": -83.066521,
+     "tiger_line_id": "95477371",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "163",
+     "tract": "520200",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "from": "own website",
+    "line": "5401 Woodward Ave, Detroit, MI 48202"
+   },
+   "point": {
+    "lat": 42.360019,
+    "lon": -83.066521,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-friendship-missionary-baptist-church": {
+   "site": {
+    "street": "2428 Ray Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2428 Ray Street, Muskegon Heights, MI, ",
+     "type": "Exact",
+     "matched": "2428 RAY ST, MUSKEGON HEIGHTS, MI, 49444",
+     "lat": 43.207987,
+     "lon": -86.225785,
+     "tiger_line_id": "654538180",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "001300",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2428 Ray Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "2428 Ray Street, Muskegon Heights, MI"
+   },
+   "point": {
+    "lat": 43.207987,
+    "lon": -86.225785,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-greater-harvest-missionary-baptist-church": {
+   "site": {
+    "street": "2435 Riordan Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2435 Riordan Street, Muskegon Heights, MI, ",
+     "type": "Exact",
+     "matched": "2435 RIORDAN ST, MUSKEGON HEIGHTS, MI, 49444",
+     "lat": 43.207979,
+     "lon": -86.235896,
+     "tiger_line_id": "77653717",
+     "side": "R",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "001300",
+     "block": "3018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2435 Riordan Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "2435 Riordan Street, Muskegon Heights, MI"
+   },
+   "point": {
+    "lat": 43.207979,
+    "lon": -86.235896,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-hartford-memorial-baptist-church": {
+   "site": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "how": "street address printed on the page",
+    "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/hartford-memorial-baptist-church",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "381753601",
+    "NAME": "HARTFORD MEMORIAL BAPTIST CHURCH",
+    "CITY": "DETROIT",
+    "STATE": "MI",
+    "ZIP": "48235-2590",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "194701",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_mi.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5401 Woodward Ave, Detroit, MI, 48202",
+     "type": "Exact",
+     "matched": "5401 WOODWARD AVE, DETROIT, MI, 48202",
+     "lat": 42.360019,
+     "lon": -83.066521,
+     "tiger_line_id": "95477371",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "163",
+     "tract": "520200",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "from": "own website",
+    "line": "5401 Woodward Ave, Detroit, MI 48202"
+   },
+   "point": {
+    "lat": 42.360019,
+    "lon": -83.066521,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-james-jackson-museum-of-african-american-history": {
+   "site": {
+    "street": "7 East Center Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7 East Center Street, Muskegon Heights, MI, ",
+     "type": "Exact",
+     "matched": "7 E CENTER ST, MUSKEGON HEIGHTS, MI, 49444",
+     "lat": 43.20187,
+     "lon": -86.244468,
+     "tiger_line_id": "77653676",
+     "side": "R",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "004300",
+     "block": "2052",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "7 East Center Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "7 East Center Street, Muskegon Heights, MI"
+   },
+   "point": {
+    "lat": 43.20187,
+    "lon": -86.244468,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-john-wesley-ame-zion-church": {
+   "site": {
+    "street": "886 Wood Street",
+    "city": "Muskegon",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "886 Wood Street, Muskegon, MI, ",
+     "type": "Exact",
+     "matched": "886 WOOD ST, MUSKEGON, MI, 49442",
+     "lat": 43.236201,
+     "lon": -86.233931,
+     "tiger_line_id": "77651446",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "000300",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "886 Wood Street",
+    "city": "Muskegon",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "886 Wood Street, Muskegon, MI"
+   },
+   "point": {
+    "lat": 43.236201,
+    "lon": -86.233931,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-paradise-valley": {
+   "site": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "how": "street address printed on the page",
+    "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/paradise-valley",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5401 Woodward Ave, Detroit, MI, 48202",
+     "type": "Exact",
+     "matched": "5401 WOODWARD AVE, DETROIT, MI, 48202",
+     "lat": 42.360019,
+     "lon": -83.066521,
+     "tiger_line_id": "95477371",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "163",
+     "tract": "520200",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5401 Woodward Ave",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48202",
+    "from": "own website",
+    "line": "5401 Woodward Ave, Detroit, MI 48202"
+   },
+   "point": {
+    "lat": 42.360019,
+    "lon": -83.066521,
+    "match": "Exact"
+   }
+  },
+  "mi-r13-phillip-chapel-ame-church": {
+   "site": {
+    "street": "2145 Dyson Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "url": "https://www.miplace.org/4985d0/globalassets/documents/shpo/programs-and-services/civil-rights-project/muskegon-civilrights-report-web-size.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2145 Dyson Street, Muskegon Heights, MI, ",
+     "type": "Exact",
+     "matched": "2145 DYSON ST, MUSKEGON HEIGHTS, MI, 49444",
+     "lat": 43.213247,
+     "lon": -86.229566,
+     "tiger_line_id": "77651960",
+     "side": "R",
+     "state_fips": "26",
+     "county_fips": "121",
+     "tract": "001300",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2145 Dyson Street",
+    "city": "Muskegon Heights",
+    "state": "MI",
+    "zip": "",
+    "from": "listing source",
+    "line": "2145 Dyson Street, Muskegon Heights, MI"
+   },
+   "point": {
+    "lat": 43.213247,
+    "lon": -86.229566,
+    "match": "Exact"
+   }
+  },
   "mi-r6-african-american-cultural-and-historical-museum-of-washtenaw": {
    "site": {
     "street": "3261 Lohr Rd.",
@@ -61427,6 +62316,49 @@
     "match": "Exact"
    }
   },
+  "ms-margaret-walker-center": {
+   "site": {
+    "street": "1400 John R. Lynch St.",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39217",
+    "how": "street address printed on the page",
+    "url": "https://www.jsums.edu/margaretwalkercenter/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1400 John R. Lynch St., Jackson, MS, 39217",
+     "type": "Exact",
+     "matched": "1400 JOHN R LYNCH ST, JACKSON, MS, 39217",
+     "lat": 32.297575,
+     "lon": -90.205869,
+     "tiger_line_id": "647875433",
+     "side": "R",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "011500",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1400 John R. Lynch St.",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39217",
+    "from": "own website",
+    "line": "1400 John R. Lynch St., Jackson, MS 39217"
+   },
+   "point": {
+    "lat": 32.297575,
+    "lon": -90.205869,
+    "match": "Exact"
+   }
+  },
   "ms-mississippi-sickle-cell-foundation": {
    "site": {
     "street": "350 West Woodrow Wilson Avenue",
@@ -63793,6 +64725,349 @@
     "match": "Exact"
    }
   },
+  "nc-r13-historic-edenton-state-historic-site": {
+   "site": {
+    "street": "108 N. Broad St.",
+    "city": "Edenton",
+    "state": "NC",
+    "zip": "27932",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "108 N. Broad St., Edenton, NC, 27932",
+     "type": "Exact",
+     "matched": "108 N BROAD ST, EDENTON, NC, 27932",
+     "lat": 36.061033,
+     "lon": -76.608134,
+     "tiger_line_id": "18468766",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "041",
+     "tract": "930101",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "108 N. Broad St.",
+    "city": "Edenton",
+    "state": "NC",
+    "zip": "27932",
+    "from": "listing source",
+    "line": "108 N. Broad St., Edenton, NC 27932"
+   },
+   "point": {
+    "lat": 36.061033,
+    "lon": -76.608134,
+    "match": "Exact"
+   }
+  },
+  "nc-r13-historic-halifax-state-historic-site": {
+   "site": {
+    "street": "25 St. David Street",
+    "city": "Halifax",
+    "state": "NC",
+    "zip": "27839",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "25 St. David Street, Halifax, NC, 27839",
+     "type": "Exact",
+     "matched": "25 SAINT DAVID ST, HALIFAX, NC, 27839",
+     "lat": 36.329577,
+     "lon": -77.589033,
+     "tiger_line_id": "56716296",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "083",
+     "tract": "931000",
+     "block": "2022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "25 St. David Street",
+    "city": "Halifax",
+    "state": "NC",
+    "zip": "27839",
+    "from": "listing source",
+    "line": "25 St. David Street, Halifax, NC 27839"
+   },
+   "point": {
+    "lat": 36.329577,
+    "lon": -77.589033,
+    "match": "Exact"
+   }
+  },
+  "nc-r13-north-carolina-baseball-museum": {
+   "site": {
+    "street": "300 Stadium St. SW",
+    "city": "Wilson",
+    "state": "NC",
+    "zip": "27893",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "300407098",
+    "NAME": "NORTH CAROLINA BASEBALL MUSEUM INC",
+    "CITY": "WILSON",
+    "STATE": "NC",
+    "ZIP": "27893-1142",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202411",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "300 Stadium St. SW, Wilson, NC, 27893",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "nc-r13-north-carolina-museum-of-history": {
+   "site": {
+    "street": "5 E. Edenton St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5 E. Edenton St., Raleigh, NC, 27601",
+     "type": "Exact",
+     "matched": "5 E EDENTON ST, RALEIGH, NC, 27601",
+     "lat": 35.781263,
+     "lon": -78.638942,
+     "tiger_line_id": "72508490",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050100",
+     "block": "3024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5 E. Edenton St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "listing source",
+    "line": "5 E. Edenton St., Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.781263,
+    "lon": -78.638942,
+    "match": "Exact"
+   }
+  },
+  "nc-r13-raleigh-black-history-walking-tours": {
+   "site": {
+    "street": "511 South Wilmington Street",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "url": "https://raleighnc.gov/parks-and-recreation/news/raleigh-black-history-walking-tours",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "511 South Wilmington Street, Raleigh, NC, 27601",
+     "type": "Exact",
+     "matched": "511 S WILMINGTON ST, RALEIGH, NC, 27601",
+     "lat": 35.774029,
+     "lon": -78.638367,
+     "tiger_line_id": "639841423",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050100",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "511 South Wilmington Street",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "listing source",
+    "line": "511 South Wilmington Street, Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.774029,
+    "lon": -78.638367,
+    "match": "Exact"
+   }
+  },
+  "nc-r13-red-springs-historical-commission-museum": {
+   "site": {
+    "street": "506 E 4th Ave.",
+    "city": "Red Springs",
+    "state": "NC",
+    "zip": "28377",
+    "url": "https://aahc.nc.gov/places/historic-sites",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "506 E 4th Ave., Red Springs, NC, 28377",
+     "type": "Non_Exact",
+     "matched": "506 W 4TH AVE, RED SPRINGS, NC, 28377",
+     "lat": 34.81292,
+     "lon": -79.189368,
+     "tiger_line_id": "655926600",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "155",
+     "tract": "960301",
+     "block": "1028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "506 E 4th Ave.",
+    "city": "Red Springs",
+    "state": "NC",
+    "zip": "28377",
+    "from": "listing source",
+    "line": "506 E 4th Ave., Red Springs, NC 28377"
+   },
+   "point": {
+    "lat": 34.81292,
+    "lon": -79.189368,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r13-spring-hope-historical-association-and-museum": {
+   "site": {
+    "street": "400 W. Main Street",
+    "city": "Spring Hope",
+    "state": "NC",
+    "zip": "27804",
+    "url": "https://aahc.nc.gov/places/history-museums",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 W. Main Street, Spring Hope, NC, 27804",
+     "type": "Non_Exact",
+     "matched": "400 W MAIN ST, SPRING HOPE, NC, 27882",
+     "lat": 35.940791,
+     "lon": -78.11563,
+     "tiger_line_id": "90377579",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "127",
+     "tract": "011000",
+     "block": "2023",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "400 W. Main Street",
+    "city": "Spring Hope",
+    "state": "NC",
+    "zip": "27804",
+    "from": "listing source",
+    "line": "400 W. Main Street, Spring Hope, NC 27804"
+   },
+   "point": {
+    "lat": 35.940791,
+    "lon": -78.11563,
+    "match": "Non_Exact"
+   }
+  },
+  "nc-r13-william-b-umstead-state-park": {
+   "site": {
+    "street": "8801 Glenwood Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27617",
+    "url": "https://aahc.nc.gov/places/parks",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "8801 Glenwood Ave., Raleigh, NC, 27617",
+     "type": "Exact",
+     "matched": "8801 GLENWOOD AVE, RALEIGH, NC, 27617",
+     "lat": 35.889563,
+     "lon": -78.748739,
+     "tiger_line_id": "635207254",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "053727",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "8801 Glenwood Ave.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27617",
+    "from": "listing source",
+    "line": "8801 Glenwood Ave., Raleigh, NC 27617"
+   },
+   "point": {
+    "lat": 35.889563,
+    "lon": -78.748739,
+    "match": "Exact"
+   }
+  },
   "nc-r7-1898-monument-and-memorial-park": {
    "site": {
     "street": "1074 N. 3rd St.",
@@ -64645,15 +65920,6 @@
    }
   },
   "nc-r7-north-carolina-freedom-park": {
-   "site": {
-    "street": "218 N. Wilmington St.",
-    "city": "Raleigh",
-    "state": "NC",
-    "zip": "27601",
-    "how": "street address printed on the page",
-    "url": "https://ncfreedompark.com/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "020733001",
     "NAME": "NORTH CAROLINA FREEDOM PARK",
@@ -64683,38 +65949,6 @@
     "NTEE_CD": "A84",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "218 N. Wilmington St., Raleigh, NC, 27601",
-     "type": "Exact",
-     "matched": "218 N WILMINGTON ST, RALEIGH, NC, 27601",
-     "lat": 35.782789,
-     "lon": -78.637904,
-     "tiger_line_id": "72508463",
-     "side": "R",
-     "state_fips": "37",
-     "county_fips": "183",
-     "tract": "050100",
-     "block": "3020",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "218 N. Wilmington St.",
-    "city": "Raleigh",
-    "state": "NC",
-    "zip": "27601",
-    "from": "own website",
-    "line": "218 N. Wilmington St., Raleigh, NC 27601"
-   },
-   "point": {
-    "lat": 35.782789,
-    "lon": -78.637904,
-    "match": "Exact"
    }
   },
   "nc-r7-north-carolina-state-university-african-american-cultural-ce": {
@@ -74897,6 +76131,507 @@
     "lat": 40.996021,
     "lon": -72.283952,
     "match": "Exact"
+   }
+  },
+  "ny-r13-apogee-wine-bar": {
+   "site": {
+    "street": "151 Park Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14607",
+    "how": "street address printed on the page",
+    "url": "https://www.apogeewinebar.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "151 Park Ave, Rochester, NY, 14607",
+     "type": "Exact",
+     "matched": "151 PARK AVE, ROCHESTER, NY, 14607",
+     "lat": 43.150964,
+     "lon": -77.591876,
+     "tiger_line_id": "14540810",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "055",
+     "tract": "002900",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "151 Park Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14607",
+    "from": "own website",
+    "line": "151 Park Ave, Rochester, NY 14607"
+   },
+   "point": {
+    "lat": 43.150964,
+    "lon": -77.591876,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-black-cinema-series-at-the-little-theatre": {
+   "site": {
+    "street": "240 East Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14604",
+    "how": "street address printed on the page",
+    "url": "https://thelittle.org/category/series/black-cinema-series/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "240 East Ave, Rochester, NY, 14604",
+     "type": "Exact",
+     "matched": "240 EAST AVE, ROCHESTER, NY, 14604",
+     "lat": 43.156043,
+     "lon": -77.598107,
+     "tiger_line_id": "14540289",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "055",
+     "tract": "009402",
+     "block": "1041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "240 East Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14604",
+    "from": "own website",
+    "line": "240 East Ave, Rochester, NY 14604"
+   },
+   "point": {
+    "lat": 43.156043,
+    "lon": -77.598107,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-bristol-hill-congregational-church": {
+   "site": {
+    "street": "46 E. Bridge St.",
+    "city": "Oswego",
+    "state": "NY",
+    "zip": "13126",
+    "how": "street address printed on the page",
+    "url": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "46 E. Bridge St., Oswego, NY, 13126",
+     "type": "Exact",
+     "matched": "46 E BRIDGE ST, OSWEGO, NY, 13126",
+     "lat": 43.457889,
+     "lon": -76.506514,
+     "tiger_line_id": "57845058",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "075",
+     "tract": "021605",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "46 E. Bridge St.",
+    "city": "Oswego",
+    "state": "NY",
+    "zip": "13126",
+    "from": "own website",
+    "line": "46 E. Bridge St., Oswego, NY 13126"
+   },
+   "point": {
+    "lat": 43.457889,
+    "lon": -76.506514,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-forest-lawn-cemetery-mary-talbert-gravesite": {
+   "site": {
+    "street": "1990 Main Street",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14208",
+    "url": "https://visitbuffalo.com/african-american-heritage/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1990 Main Street, Buffalo, NY, 14208",
+     "type": "Exact",
+     "matched": "1990 MAIN ST, BUFFALO, NY, 14208",
+     "lat": 42.925948,
+     "lon": -78.853431,
+     "tiger_line_id": "639368151",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "029",
+     "tract": "005300",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1990 Main Street",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14208",
+    "from": "listing source",
+    "line": "1990 Main Street, Buffalo, NY 14208"
+   },
+   "point": {
+    "lat": 42.925948,
+    "lon": -78.853431,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-freedom-crossing-the-underground-railroad-in-greater-niagara": {
+   "site": {
+    "street": "1201 Pine Avenue",
+    "city": "Niagara Falls",
+    "state": "NY",
+    "zip": "14301",
+    "url": "https://visitbuffalo.com/african-american-heritage/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1201 Pine Avenue, Niagara Falls, NY, 14301",
+     "type": "Exact",
+     "matched": "1201 PINE AVE, NIAGARA FALLS, NY, 14301",
+     "lat": 43.094726,
+     "lon": -79.048497,
+     "tiger_line_id": "48686167",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "063",
+     "tract": "021200",
+     "block": "4006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1201 Pine Avenue",
+    "city": "Niagara Falls",
+    "state": "NY",
+    "zip": "14301",
+    "from": "listing source",
+    "line": "1201 Pine Avenue, Niagara Falls, NY 14301"
+   },
+   "point": {
+    "lat": 43.094726,
+    "lon": -79.048497,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-i-am-speaking-john-lewis-mural": {
+   "site": {
+    "street": "55 State Street",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "55 State Street, Rochester, NY, ",
+     "type": "Exact",
+     "matched": "55 STATE ST, ROCHESTER, NY, 14614",
+     "lat": 43.156764,
+     "lon": -77.613566,
+     "tiger_line_id": "14539716",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "055",
+     "tract": "009404",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "55 State Street",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "",
+    "from": "listing source",
+    "line": "55 State Street, Rochester, NY"
+   },
+   "point": {
+    "lat": 43.156764,
+    "lon": -77.613566,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-john-brown-farm-state-historic-site": {
+   "site": {
+    "street": "115 John Brown Road",
+    "city": "Lake Placid",
+    "state": "NY",
+    "zip": "12946",
+    "url": "https://parks.ny.gov/historic-sites/johnbrownfarm/details.aspx",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "115 John Brown Road, Lake Placid, NY, 12946",
+     "type": "Exact",
+     "matched": "115 JOHN BROWN RD, LAKE PLACID, NY, 12946",
+     "lat": 44.254994,
+     "lon": -73.972549,
+     "tiger_line_id": "136264952",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "031",
+     "tract": "960502",
+     "block": "1043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "115 John Brown Road",
+    "city": "Lake Placid",
+    "state": "NY",
+    "zip": "12946",
+    "from": "listing source",
+    "line": "115 John Brown Road, Lake Placid, NY 12946"
+   },
+   "point": {
+    "lat": 44.254994,
+    "lon": -73.972549,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-seward-house-museum": {
+   "site": {
+    "street": "33 South Street",
+    "city": "Auburn",
+    "state": "NY",
+    "zip": "13021",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "LandmarksOrHistoricalBuildings",
+     "@id": "https://www.iloveny.com/listing/seward-house-museum/3393/#localbusiness",
+     "name": "Seward House Museum",
+     "description": "An official Path Through History Site! For more than 50 years, the Seward House was the home of William Henry Seward (1801-1872), one of the foremost politicians of the 19th-century in the US, serving as a New York State Senator, Governor of New York, a United States Senator, and Secretary of State under Presidents Lincoln and Johnson. Open to the public for guided tours. This beautifully preserved home houses one of the largest original collections in the US. Enjoy masterpieces of American art and special exhibitions in both the historic house and the museum's gardens. Tours on the hour, including a tour discussing Frances Seward's role in using the house as a stop on the Underground Railroad as well as her fight to make a more equitable society. Gardens open to the public 24/7.",
+     "telephone": "(315) 252-1283",
+     "url": "https://www.iloveny.com/listing/seward-house-museum/3393/",
+     "email": "director@sewardhouse.org",
+     "image": {
+      "@type": "ImageObject",
+      "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/newyorkstate/Cover_JAC8230-sm0_c26cc948-fce0-21d4-2d9676d83bec9421.jpg"
+     },
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "33 South Street",
+      "addressLocality": "Auburn",
+      "addressRegion": "NY",
+      "postalCode": "13021",
+      "addressCountry": "UNITED STATES"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 42.9295005798,
+      "longitude": -76.5664978027
+     }
+    },
+    "url": "https://www.iloveny.com/listing/seward-house-museum/3393/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "262321872",
+    "NAME": "SEWARD HOUSE MUSEUM",
+    "STREET": "33 SOUTH ST",
+    "CITY": "AUBURN",
+    "STATE": "NY",
+    "ZIP": "13021-3929",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200809",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "8",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "15855231",
+    "INCOME_AMT": "1696362",
+    "REVENUE_AMT": "1686781",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ny.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "33 South Street, Auburn, NY, 13021",
+     "type": "Exact",
+     "matched": "33 SOUTH ST, AUBURN, NY, 13021",
+     "lat": 42.92796,
+     "lon": -76.565925,
+     "tiger_line_id": "33496943",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "011",
+     "tract": "041800",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "33 SOUTH ST, Auburn, NY, 13021",
+     "type": "Exact",
+     "matched": "33 SOUTH ST, AUBURN, NY, 13021",
+     "lat": 42.92796,
+     "lon": -76.565925,
+     "tiger_line_id": "33496943",
+     "side": "L",
+     "state_fips": "36",
+     "county_fips": "011",
+     "tract": "041800",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "33 South Street",
+    "city": "Auburn",
+    "state": "NY",
+    "zip": "13021",
+    "from": "own website",
+    "line": "33 South Street, Auburn, NY 13021"
+   },
+   "point": {
+    "lat": 42.92796,
+    "lon": -76.565925,
+    "match": "Exact"
+   }
+  },
+  "ny-r13-sylvia-s-restaurant": {
+   "site": {
+    "street": "328 Malcolm X Blvd",
+    "city": "Harlem",
+    "state": "NY",
+    "zip": "10027",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "Restaurant",
+     "image": "https://static.spotapps.co/website_images/ab_websites/10649_website_v1/social_share.jpg",
+     "name": "Sylvia’s Restaurant",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "328 Malcolm X Blvd",
+      "addressLocality": "Harlem",
+      "addressRegion": "NY",
+      "postalCode": "10027",
+      "addressCountry": "US"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.808672,
+      "longitude": -73.944556
+     },
+     "url": "sylviasrestaurant.com",
+     "telephone": "2129960660",
+     "servesCuisine": "Southern",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Sunday",
+        "Monday",
+        "Tuesday"
+       ],
+       "opens": "11:00",
+       "closes": "20:00"
+      },
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+       ],
+       "opens": "11:00",
+       "closes": "22:00"
+      }
+     ]
+    },
+    "url": "https://sylviasrestaurant.com",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "328 Malcolm X Blvd, Harlem, NY, 10027",
+     "type": "Non_Exact",
+     "matched": "328 MALCOLM X BLVD, NEW YORK, NY, 10027",
+     "lat": 40.808731,
+     "lon": -73.9447,
+     "tiger_line_id": "59656436",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "020800",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "328 Malcolm X Blvd",
+    "city": "Harlem",
+    "state": "NY",
+    "zip": "10027",
+    "from": "own website",
+    "line": "328 Malcolm X Blvd, Harlem, NY 10027"
+   },
+   "point": {
+    "lat": 40.808731,
+    "lon": -73.9447,
+    "match": "Non_Exact"
    }
   },
   "ny-r6-a-j-williams-myers-african-roots-center": {
@@ -92491,6 +94226,613 @@
     "match": "Exact"
    }
   },
+  "pa-r13-bethel-a-m-e-church-reading": {
+   "site": {
+    "street": "119 North 10th Street",
+    "city": "Reading",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/attraction.php%3Fid=1-B-AA8.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "119 North 10th Street, Reading, PA, ",
+     "type": "Exact",
+     "matched": "119 N 10TH ST, READING, PA, 19601",
+     "lat": 40.337274,
+     "lon": -75.918009,
+     "tiger_line_id": "80383132",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "011",
+     "tract": "001900",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "119 North 10th Street",
+    "city": "Reading",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "119 North 10th Street, Reading, PA"
+   },
+   "point": {
+    "lat": 40.337274,
+    "lon": -75.918009,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-billy-eckstine-historical-marker": {
+   "site": {
+    "street": "5913 Bryant Street",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-69.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5913 Bryant Street, Pittsburgh, PA, ",
+     "type": "Exact",
+     "matched": "5913 BRYANT ST, PITTSBURGH, PA, 15206",
+     "lat": 40.475596,
+     "lon": -79.919287,
+     "tiger_line_id": "51646025",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "003",
+     "tract": "110200",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5913 Bryant Street",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "5913 Bryant Street, Pittsburgh, PA"
+   },
+   "point": {
+    "lat": 40.475596,
+    "lon": -79.919287,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-crawford-grill-historical-marker": {
+   "site": {
+    "street": "2141 Wylie Avenue",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-68.html",
+    "read": "2026-11-11"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2141 Wylie Avenue, Pittsburgh, PA, ",
+     "type": "Exact",
+     "matched": "2141 WYLIE AVE, PITTSBURGH, PA, 15219",
+     "lat": 40.445508,
+     "lon": -79.977947,
+     "tiger_line_id": "51635800",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "003",
+     "tract": "050100",
+     "block": "1015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2141 Wylie Avenue",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2141 Wylie Avenue, Pittsburgh, PA"
+   },
+   "point": {
+    "lat": 40.445508,
+    "lon": -79.977947,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-francis-johnson-historical-marker": {
+   "site": {
+    "street": "65 South 4th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-268.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "65 South 4th Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "65 S 4TH ST, PHILADELPHIA, PA, 19106",
+     "lat": 39.949158,
+     "lon": -75.147436,
+     "tiger_line_id": "131424531",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "000101",
+     "block": "4006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "65 South 4th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "65 South 4th Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.949158,
+    "lon": -75.147436,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-jacob-c-white-jr-historical-marker": {
+   "site": {
+    "street": "1032 Lombard Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-F.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1032 Lombard Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "1032 LOMBARD ST, PHILADELPHIA, PA, 19147",
+     "lat": 39.943824,
+     "lon": -75.158965,
+     "tiger_line_id": "131459749",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "001102",
+     "block": "3003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1032 Lombard Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1032 Lombard Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.943824,
+    "lon": -75.158965,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-john-w-coltrane-historical-marker": {
+   "site": {
+    "street": "1511 North 33rd Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-67.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1511 North 33rd Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "1511 N 33RD ST, PHILADELPHIA, PA, 19121",
+     "lat": 39.980062,
+     "lon": -75.188846,
+     "tiger_line_id": "642022515",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "013701",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1511 North 33rd Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1511 North 33rd Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.980062,
+    "lon": -75.188846,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-josh-gibson-historical-marker": {
+   "site": {
+    "street": "2217 Bedford Avenue",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-13.html",
+    "read": "2026-11-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2217 Bedford Avenue, Pittsburgh, PA, ",
+     "type": "Exact",
+     "matched": "2217 BEDFORD AVE, PITTSBURGH, PA, 15219",
+     "lat": 40.448958,
+     "lon": -79.976765,
+     "tiger_line_id": "629097144",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "003",
+     "tract": "050900",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2217 Bedford Avenue",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2217 Bedford Avenue, Pittsburgh, PA"
+   },
+   "point": {
+    "lat": 40.448958,
+    "lon": -79.976765,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-martin-r-delany-historical-marker": {
+   "site": {
+    "street": "5 PPG Place",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-3EA.html",
+    "read": "2026-11-29"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "5 PPG Place, Pittsburgh, PA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "pa-r13-national-negro-opera-company-historical-marker": {
+   "site": {
+    "street": "7101 Apple Street",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-64.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7101 Apple Street, Pittsburgh, PA, ",
+     "type": "Non_Exact",
+     "matched": "7101 APPLE AVE, PITTSBURGH, PA, 15206",
+     "lat": 40.463831,
+     "lon": -79.895863,
+     "tiger_line_id": "639084167",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "003",
+     "tract": "561900",
+     "block": "2028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "7101 Apple Street",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "7101 Apple Street, Pittsburgh, PA"
+   },
+   "point": {
+    "lat": 40.463831,
+    "lon": -79.895863,
+    "match": "Non_Exact"
+   }
+  },
+  "pa-r13-robert-purvis-historical-marker": {
+   "site": {
+    "street": "1601 Mt. Vernon Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-107.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1601 Mt. Vernon Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "1601 MOUNT VERNON ST, PHILADELPHIA, PA, 19130",
+     "lat": 39.964947,
+     "lon": -75.164288,
+     "tiger_line_id": "131406344",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "013300",
+     "block": "3008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1601 Mt. Vernon Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1601 Mt. Vernon Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.964947,
+    "lon": -75.164288,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-stephen-smith-historical-marker": {
+   "site": {
+    "street": "1050 Belmont Avenue",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-108.html",
+    "read": "2026-11-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1050 Belmont Avenue, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "1050 BELMONT AVE, PHILADELPHIA, PA, 19104",
+     "lat": 39.97308,
+     "lon": -75.212243,
+     "tiger_line_id": "131450729",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "010500",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1050 Belmont Avenue",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1050 Belmont Avenue, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.97308,
+    "lon": -75.212243,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-union-local-274-american-federation-of-musicians-historical-": {
+   "site": {
+    "street": "912 South Broad Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-153.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "912 South Broad Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "912 S BROAD ST, PHILADELPHIA, PA, 19146",
+     "lat": 39.939878,
+     "lon": -75.166468,
+     "tiger_line_id": "647559687",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "001900",
+     "block": "3004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "912 South Broad Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "912 South Broad Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.939878,
+    "lon": -75.166468,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-william-c-goodridge-historical-marker": {
+   "site": {
+    "street": "123 E. Philadelphia Street",
+    "city": "York",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-10E.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "123 E. Philadelphia Street, York, PA, ",
+     "type": "Non_Exact",
+     "matched": "123 W PHILADELPHIA ST, YORK, PA, 17401",
+     "lat": 39.963254,
+     "lon": -76.730705,
+     "tiger_line_id": "88730635",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "133",
+     "tract": "000100",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "123 E. Philadelphia Street",
+    "city": "York",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "123 E. Philadelphia Street, York, PA"
+   },
+   "point": {
+    "lat": 39.963254,
+    "lon": -76.730705,
+    "match": "Non_Exact"
+   }
+  },
+  "pa-r13-william-still-historical-marker": {
+   "site": {
+    "street": "244 South 12th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-3EB.html",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "244 South 12th Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "244 S 12TH ST, PHILADELPHIA, PA, 19107",
+     "lat": 39.947151,
+     "lon": -75.160994,
+     "tiger_line_id": "131423719",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "000901",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "244 South 12th Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "244 South 12th Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.947151,
+    "lon": -75.160994,
+    "match": "Exact"
+   }
+  },
+  "pa-r13-william-whipper-historical-marker": {
+   "site": {
+    "street": "919 Lombard Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-110.html",
+    "read": "2026-11-09"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "919 Lombard Street, Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "919 LOMBARD ST, PHILADELPHIA, PA, 19147",
+     "lat": 39.943756,
+     "lon": -75.157469,
+     "tiger_line_id": "131423862",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "001102",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "919 Lombard Street",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "919 Lombard Street, Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.943756,
+    "lon": -75.157469,
+    "match": "Exact"
+   }
+  },
   "pa-r6-aces-veterans-museum": {
    "site": {
     "street": "5801 Germantown Ave.",
@@ -106713,6 +109055,452 @@
     "lat": 30.196917,
     "lon": -97.713946,
     "match": "Exact"
+   }
+  },
+  "tx-r13-black-chamber-of-commerce-of-the-permian-basin": {
+   "site": {
+    "street": "700 North Grant Avenue",
+    "city": "Odessa",
+    "state": "TX",
+    "zip": "79761-4561",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Black Chamber of Commerce of the Permian Basin",
+     "url": "https://www.odessablackchamber.com",
+     "image": "https://static.wixstatic.com/media/c49c8b_ca6eca102c794390991f07fa989efea7~mv2.jpg",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Odessa",
+      "addressRegion": "TX",
+      "postalCode": "79761-4561",
+      "streetAddress": "700 North Grant Avenue"
+     },
+     "telephone": "432-332-5812"
+    },
+    "url": "https://www.odessablackchamber.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "700 North Grant Avenue, Odessa, TX, 79761-4561",
+     "type": "Non_Exact",
+     "matched": "700 N GRANT AVE, ODESSA, TX, 79761",
+     "lat": 31.850234,
+     "lon": -102.370814,
+     "tiger_line_id": "139430406",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "135",
+     "tract": "003100",
+     "block": "1037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "700 North Grant Avenue",
+    "city": "Odessa",
+    "state": "TX",
+    "zip": "79761",
+    "from": "own website",
+    "line": "700 North Grant Avenue, Odessa, TX 79761"
+   },
+   "point": {
+    "lat": 31.850234,
+    "lon": -102.370814,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r13-buffalo-soldier-memorial-at-concordia-cemetery": {
+   "site": {
+    "street": "3700 E Yandell Drive",
+    "city": "El Paso",
+    "state": "TX",
+    "zip": "79903",
+    "url": "https://texastimetravel.com/directory/buffalo-soldier-memorial-concordia-cemetery/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3700 E Yandell Drive, El Paso, TX, 79903",
+     "type": "Exact",
+     "matched": "3700 E YANDELL DR, EL PASO, TX, 79903",
+     "lat": 31.781586,
+     "lon": -106.449515,
+     "tiger_line_id": "189343354",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "141",
+     "tract": "002600",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3700 E Yandell Drive",
+    "city": "El Paso",
+    "state": "TX",
+    "zip": "79903",
+    "from": "listing source",
+    "line": "3700 E Yandell Drive, El Paso, TX 79903"
+   },
+   "point": {
+    "lat": 31.781586,
+    "lon": -106.449515,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-camp-logan-site-at-memorial-park": {
+   "site": {
+    "street": "7575 North Picnic Lane",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77077",
+    "url": "https://texastimetravel.com/directory/memorial-park/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "7575 North Picnic Lane, Houston, TX, 77077",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "tx-r13-gunter-hotel-robert-johnson-recording-site": {
+   "site": {
+    "street": "205 East Houston Street",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "url": "https://texastimetravel.com/directory/gunter-hotel-tour/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "205 East Houston Street, San Antonio, TX, 78205",
+     "type": "Exact",
+     "matched": "205 E HOUSTON ST, SAN ANTONIO, TX, 78205",
+     "lat": 29.426521,
+     "lon": -98.491208,
+     "tiger_line_id": "101526404",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "110100",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "205 East Houston Street",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "from": "listing source",
+    "line": "205 East Houston Street, San Antonio, TX 78205"
+   },
+   "point": {
+    "lat": 29.426521,
+    "lon": -98.491208,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-l-l-melton-family-ymca": {
+   "site": {
+    "street": "3455 Sarah Street",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3455 Sarah Street, Beaumont, TX, ",
+     "type": "Exact",
+     "matched": "3455 SARAH ST, BEAUMONT, TX, 77705",
+     "lat": 30.045269,
+     "lon": -94.121078,
+     "tiger_line_id": "73855401",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "002200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3455 Sarah Street",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "3455 Sarah Street, Beaumont, TX"
+   },
+   "point": {
+    "lat": 30.045269,
+    "lon": -94.121078,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-majestic-theatre-green-book-site": {
+   "site": {
+    "street": "230 College St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "230 College St, San Antonio, TX, ",
+     "type": "Exact",
+     "matched": "230 COLLEGE ST, SAN ANTONIO, TX, 78205",
+     "lat": 29.425838,
+     "lon": -98.489379,
+     "tiger_line_id": "101526497",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "110100",
+     "block": "1075",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "230 College St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "230 College St, San Antonio, TX"
+   },
+   "point": {
+    "lat": 29.425838,
+    "lon": -98.489379,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-pizzitola-s-heritage-bbq-former-shepherd-drive-barbecue": {
+   "site": {
+    "street": "1703 Shepherd Drive",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77007",
+    "url": "https://texastimetravel.com/directory/pizzitolas-heritage-bbq/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1703 Shepherd Drive, Houston, TX, 77007",
+     "type": "Exact",
+     "matched": "1703 SHEPHERD DR, HOUSTON, TX, 77007",
+     "lat": 29.775633,
+     "lon": -95.409611,
+     "tiger_line_id": "96061123",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "510602",
+     "block": "2019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1703 Shepherd Drive",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77007",
+    "from": "listing source",
+    "line": "1703 Shepherd Drive, Houston, TX 77007"
+   },
+   "point": {
+    "lat": 29.775633,
+    "lon": -95.409611,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-sam-lightnin-hopkins-statue": {
+   "site": {
+    "street": "215 S. Third Street",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "75835",
+    "url": "https://texastimetravel.com/directory/sam-lightnin-hopkins-statue/",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "215 S. Third Street, Crockett, TX, 75835",
+     "type": "Exact",
+     "matched": "215 S 3RD ST, CROCKETT, TX, 75835",
+     "lat": 31.317452,
+     "lon": -95.458788,
+     "tiger_line_id": "21990078",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "225",
+     "tract": "950400",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "215 S. Third Street",
+    "city": "Crockett",
+    "state": "TX",
+    "zip": "75835",
+    "from": "listing source",
+    "line": "215 S. Third Street, Crockett, TX 75835"
+   },
+   "point": {
+    "lat": 31.317452,
+    "lon": -95.458788,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-texas-state-cemetery-black-legislators-monument": {
+   "site": {
+    "street": "909 Navasota St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+    "read": "2026-12-13"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "909 Navasota St, Austin, TX, ",
+     "type": "Exact",
+     "matched": "909 NAVASOTA ST, AUSTIN, TX, 78702",
+     "lat": 30.267353,
+     "lon": -97.726637,
+     "tiger_line_id": "63947071",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "000901",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "909 Navasota St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "909 Navasota St, Austin, TX"
+   },
+   "point": {
+    "lat": 30.267353,
+    "lon": -97.726637,
+    "match": "Exact"
+   }
+  },
+  "tx-r13-tillotson-college-historic-site": {
+   "site": {
+    "street": "1820 East 8th Street",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+    "read": "2026-11-12"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1820 East 8th Street, Austin, TX, ",
+     "type": "Non_Exact",
+     "matched": "1820 W 8TH ST, AUSTIN, TX, 78703",
+     "lat": 30.279558,
+     "lon": -97.765294,
+     "tiger_line_id": "63942750",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "453",
+     "tract": "001200",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1820 East 8th Street",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1820 East 8th Street, Austin, TX"
+   },
+   "point": {
+    "lat": 30.279558,
+    "lon": -97.765294,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r13-tyler-metropolitan-chamber-of-commerce": {
+   "irs_bmf": {
+    "EIN": "752314280",
+    "NAME": "TYLER METROPOLITAN CHAMBER OF COMMERCE",
+    "CITY": "TYLER",
+    "STATE": "TX",
+    "ZIP": "75712-4362",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201409",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "300000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202408",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "08",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "Z99",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
    }
   },
   "tx-r6-avenue-l-missionary-baptist-church": {
