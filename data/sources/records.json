@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-14",
- "listings_with_a_city_point": 7427,
- "placed_at_an_address": 3064,
+ "listings_with_a_city_point": 7714,
+ "placed_at_an_address": 3147,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -958,49 +958,6 @@
     "match": "Non_Exact"
    }
   },
-  "al-alabama-state-university": {
-   "site": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "how": "street address printed on the page",
-    "url": "https://www.alasu.edu/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "915 S. Jackson Street, Montgomery, AL, 36104",
-     "type": "Exact",
-     "matched": "915 S JACKSON ST, MONTGOMERY, AL, 36104",
-     "lat": 32.366348,
-     "lon": -86.296153,
-     "tiger_line_id": "1470252",
-     "side": "L",
-     "state_fips": "01",
-     "county_fips": "101",
-     "tract": "001500",
-     "block": "3020",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "from": "own website",
-    "line": "915 S. Jackson Street, Montgomery, AL 36104"
-   },
-   "point": {
-    "lat": 32.366348,
-    "lon": -86.296153,
-    "match": "Exact"
-   }
-  },
   "al-asu-national-center-civil-rights": {
    "site": {
     "street": "915 South Jackson Street",
@@ -1260,73 +1217,6 @@
    "point": {
     "lat": 34.770501,
     "lon": -86.572527,
-    "match": "Exact"
-   }
-  },
-  "al-gulf-coast-fcu": {
-   "site": {
-    "street": "1001 Springhill Ave.",
-    "city": "Mobile",
-    "state": "AL",
-    "zip": "36604",
-    "how": "schema.org address on the page",
-    "node": {
-     "@context": "http://www.schema.org",
-     "@type": "BankOrCreditUnion",
-     "name": "Gulf Coast Federal Credit Union",
-     "logo": "https://www.gulfcoastfcu.org/site_content/site_theme/images/gcfcu_logo_1x1.png",
-     "url": "https://www.gulfcoastfcu.org",
-     "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://www.gulfcoastfcu.org"
-     },
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1001 Springhill Ave.",
-      "addressLocality": "Mobile",
-      "addressRegion": "AL",
-      "postalCode": "36604"
-     },
-     "telephone": "251-438-7464",
-     "hasMap": "https://goo.gl/maps/Y82vKwPrGRPb1s6SA",
-     "sameAs": [
-      "https://www.facebook.com/people/Gulf-Coast-Federal-Credit-Union/100078164484119/",
-      "https://www.instagram.com/gulfcoastcu/"
-     ]
-    },
-    "url": "https://gulfcoastfcu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1001 Springhill Ave., Mobile, AL, 36604",
-     "type": "Exact",
-     "matched": "1001 SPRING HILL AVE, MOBILE, AL, 36604",
-     "lat": 30.690918,
-     "lon": -88.058953,
-     "tiger_line_id": "639044675",
-     "side": "L",
-     "state_fips": "01",
-     "county_fips": "097",
-     "tract": "001001",
-     "block": "1001",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1001 Springhill Ave.",
-    "city": "Mobile",
-    "state": "AL",
-    "zip": "36604",
-    "from": "own website",
-    "line": "1001 Springhill Ave., Mobile, AL 36604"
-   },
-   "point": {
-    "lat": 30.690918,
-    "lon": -88.058953,
     "match": "Exact"
    }
   },
@@ -3186,61 +3076,6 @@
    }
   },
   "al-talladega-college": {
-   "site": {
-    "street": "627 West Battle Street",
-    "city": "Talladega",
-    "state": "AL",
-    "zip": "35160",
-    "how": "schema.org address on the page",
-    "node": {
-     "@type": [
-      "CollegeOrUniversity",
-      "Organization"
-     ],
-     "@id": "https://www.talladega.edu/#organization",
-     "name": "Talladega College",
-     "url": "https://www.talladega.edu",
-     "sameAs": [
-      "https://www.facebook.com/TheTalladegaCollege/",
-      "https://twitter.com/Talladega_1867",
-      "https://www.youtube.com/channel/UC_czisu0TanMznXBINP7N9w",
-      "https://www.instagram.com/thetalladegacollege/",
-      "https://www.tiktok.com/@talladegacollege",
-      "https://www.linkedin.com/school/talladega-college/",
-      "https://www.threads.com/@thetalladegacollege"
-     ],
-     "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "627 West Battle Street",
-      "addressLocality": "Talladega",
-      "addressRegion": "AL",
-      "postalCode": "35160",
-      "addressCountry": "US"
-     },
-     "logo": {
-      "@type": "ImageObject",
-      "@id": "https://www.talladega.edu/#logo",
-      "url": "https://www.talladega.edu/wp-content/uploads/2026/07/logo-main.webp",
-      "contentUrl": "https://www.talladega.edu/wp-content/uploads/2026/07/logo-main.webp",
-      "caption": "Talladega College",
-      "inLanguage": "en-US",
-      "width": "289",
-      "height": "89"
-     },
-     "contactPoint": [
-      {
-       "@type": "ContactPoint",
-       "telephone": "(256) 761-6100",
-       "contactType": "telephone"
-      }
-     ],
-     "location": {
-      "@id": "https://www.talladega.edu/#place"
-     }
-    },
-    "url": "https://www.talladega.edu/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "630288870",
     "NAME": "TALLADEGA COLLEGE",
@@ -3272,23 +3107,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_al.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "627 West Battle Street, Talladega, AL, 35160",
-     "type": "Exact",
-     "matched": "627 W BATTLE ST, TALLADEGA, AL, 35160",
-     "lat": 33.432541,
-     "lon": -86.115141,
-     "tiger_line_id": "638250339",
-     "side": "L",
-     "state_fips": "01",
-     "county_fips": "121",
-     "tract": "010700",
-     "block": "1026",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "Match",
      "input": "627 BATTLE ST W, Talladega, AL, 35160",
@@ -3308,17 +3126,17 @@
     }
    },
    "address": {
-    "street": "627 West Battle Street",
+    "street": "627 BATTLE ST W",
     "city": "Talladega",
     "state": "AL",
     "zip": "35160",
-    "from": "own website",
-    "line": "627 West Battle Street, Talladega, AL 35160"
+    "from": "IRS record",
+    "line": "627 BATTLE ST W, Talladega, AL 35160"
    },
    "point": {
     "lat": 33.432541,
     "lon": -86.115141,
-    "match": "Exact"
+    "match": "Non_Exact"
    }
   },
   "al-tuskegee-university": {
@@ -3646,49 +3464,6 @@
     "lat": 34.713055,
     "lon": -92.288524,
     "match": "Non_Exact"
-   }
-  },
-  "ar-arkansas-education-association-fcu": {
-   "site": {
-    "street": "1500 West 4th Street, Ste. 300",
-    "city": "Little Rock",
-    "state": "AR",
-    "zip": "72201",
-    "how": "street address printed on the page",
-    "url": "https://aeacu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1500 West 4th Street, Ste. 300, Little Rock, AR, 72201",
-     "type": "Exact",
-     "matched": "1500 W 4TH ST, LITTLE ROCK, AR, 72201",
-     "lat": 34.747556,
-     "lon": -92.28784,
-     "tiger_line_id": "83563947",
-     "side": "R",
-     "state_fips": "05",
-     "county_fips": "119",
-     "tract": "004400",
-     "block": "2027",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1500 West 4th Street, Ste. 300",
-    "city": "Little Rock",
-    "state": "AR",
-    "zip": "72201",
-    "from": "own website",
-    "line": "1500 West 4th Street, Ste. 300, Little Rock, AR 72201"
-   },
-   "point": {
-    "lat": 34.747556,
-    "lon": -92.28784,
-    "match": "Exact"
    }
   },
   "ar-philander-smith": {
@@ -7308,6 +7083,342 @@
    "point": {
     "lat": 33.4171,
     "lon": -111.995493,
+    "match": "Exact"
+   }
+  },
+  "az-r22-a-t-oasis-coffee-tea-shop": {
+   "site": {
+    "street": "4613 E. Thomas Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4613 E. Thomas Road, Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "4613 E THOMAS RD, PHOENIX, AZ, 85018",
+     "lat": 33.480108,
+     "lon": -111.982205,
+     "tiger_line_id": "128223813",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "111300",
+     "block": "4013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4613 E. Thomas Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "4613 E. Thomas Road, Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.480108,
+    "lon": -111.982205,
+    "match": "Exact"
+   }
+  },
+  "az-r22-berry-berry-best-acai-bowls": {
+   "site": {
+    "street": "1237 E. Northern Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1237 E. Northern Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1237 E NORTHERN AVE, PHOENIX, AZ, 85020",
+     "lat": 33.55303,
+     "lon": -112.055241,
+     "tiger_line_id": "128304433",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "106300",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1237 E. Northern Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1237 E. Northern Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.55303,
+    "lon": -112.055241,
+    "match": "Exact"
+   }
+  },
+  "az-r22-caribbean-marketplace-grill": {
+   "site": {
+    "street": "4117 N. 19th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4117 N. 19th Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "4117 N 19TH AVE, PHOENIX, AZ, 85015",
+     "lat": 33.495408,
+     "lon": -112.099829,
+     "tiger_line_id": "128205847",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "108901",
+     "block": "3009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4117 N. 19th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "4117 N. 19th Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.495408,
+    "lon": -112.099829,
+    "match": "Exact"
+   }
+  },
+  "az-r22-honey-bear-s-bbq": {
+   "site": {
+    "street": "2824 N. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2824 N. Central Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "2824 N CENTRAL AVE, PHOENIX, AZ, 85004",
+     "lat": 33.479528,
+     "lon": -112.073844,
+     "tiger_line_id": "128212916",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "111800",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2824 N. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "2824 N. Central Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.479528,
+    "lon": -112.073844,
+    "match": "Exact"
+   }
+  },
+  "az-r22-monroe-s-hot-chicken": {
+   "site": {
+    "street": "45 W. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "45 W. Jefferson St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "45 W JEFFERSON ST, PHOENIX, AZ, 85003",
+     "lat": 33.447089,
+     "lon": -112.074389,
+     "tiger_line_id": "128213458",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114100",
+     "block": "1043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "45 W. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "45 W. Jefferson St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.447089,
+    "lon": -112.074389,
+    "match": "Exact"
+   }
+  },
+  "az-r22-sammie-dannie": {
+   "site": {
+    "street": "4540 N. Seventh St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+    "read": "2026-12-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4540 N. Seventh St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "4540 N 7TH ST, PHOENIX, AZ, 85014",
+     "lat": 33.503024,
+     "lon": -112.065097,
+     "tiger_line_id": "128208740",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "108802",
+     "block": "2011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4540 N. Seventh St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "4540 N. Seventh St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.503024,
+    "lon": -112.065097,
+    "match": "Exact"
+   }
+  },
+  "az-r22-stardust-sage": {
+   "site": {
+    "street": "610 E. Roosevelt St., #136",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 E. Roosevelt St., #136, Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "610 E ROOSEVELT ST, PHOENIX, AZ, 85004",
+     "lat": 33.458736,
+     "lon": -112.06607,
+     "tiger_line_id": "128213526",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "113000",
+     "block": "1021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "610 E. Roosevelt St., #136",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "610 E. Roosevelt St., #136, Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.458736,
+    "lon": -112.06607,
+    "match": "Exact"
+   }
+  },
+  "az-r22-straw-and-wool": {
+   "site": {
+    "street": "610 E. Roosevelt St., Unit 109",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 E. Roosevelt St., Unit 109, Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "610 E ROOSEVELT ST, PHOENIX, AZ, 85004",
+     "lat": 33.458736,
+     "lon": -112.06607,
+     "tiger_line_id": "128213526",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "113000",
+     "block": "1021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "610 E. Roosevelt St., Unit 109",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "610 E. Roosevelt St., Unit 109, Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.458736,
+    "lon": -112.06607,
     "match": "Exact"
    }
   },
@@ -38778,6 +38889,48 @@
     "match": "Exact"
    }
   },
+  "fl-r22-voices-of-pensacola-multicultural-center": {
+   "site": {
+    "street": "117 E Government St",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32502",
+    "url": "https://www.visitpensacola.com/things-to-do/history-heritage/african-american-history/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 E Government St, Pensacola, FL, 32502",
+     "type": "Exact",
+     "matched": "117 E GOVERNMENT ST, PENSACOLA, FL, 32502",
+     "lat": 30.409521,
+     "lon": -87.212729,
+     "tiger_line_id": "93238462",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "033",
+     "tract": "000100",
+     "block": "1088",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "117 E Government St",
+    "city": "Pensacola",
+    "state": "FL",
+    "zip": "32502",
+    "from": "listing source",
+    "line": "117 E Government St, Pensacola, FL 32502"
+   },
+   "point": {
+    "lat": 30.409521,
+    "lon": -87.212729,
+    "match": "Exact"
+   }
+  },
   "fl-riley-center-museum": {
    "site": {
     "street": "419 East Jefferson Street",
@@ -49502,6 +49655,1483 @@
     "match": "Exact"
    }
   },
+  "ga-r22-45-south-caf-coffeehouse": {
+   "site": {
+    "street": "45 S Peachtree St",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "45 S Peachtree St, Norcross, GA, ",
+     "type": "Exact",
+     "matched": "45 S PEACHTREE ST, NORCROSS, GA, 30071",
+     "lat": 33.941686,
+     "lon": -84.21329,
+     "tiger_line_id": "88884204",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050311",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "45 S Peachtree St",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "45 S Peachtree St, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.941686,
+    "lon": -84.21329,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-atlanta-comedy-theatre": {
+   "site": {
+    "street": "75 Martin Luther King Jr Dr SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30303",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "https://img1.wsimg.com/isteam/videos/NBpQnp4"
+     ],
+     "@id": "http://e30c16fb.d0b7.42f2.866b.bd388faf47de.com",
+     "url": "https://atlcomedytheater.com",
+     "name": "Atlanta Comedy Theater",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "75 Martin Luther King Jr Dr SW",
+      "addressLocality": "Atlanta",
+      "addressRegion": "GA",
+      "postalCode": "30303",
+      "addressCountry": "United States"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "33.75136",
+      "longitude": "-84.39024"
+     },
+     "telephone": "+1 770 724 6400"
+    },
+    "url": "https://atlcomedytheater.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "75 Martin Luther King Jr Dr SW, Atlanta, GA, 30303",
+     "type": "Exact",
+     "matched": "75 MARTIN LUTHER KING JR DR SW, ATLANTA, GA, 30303",
+     "lat": 33.752265,
+     "lon": -84.392371,
+     "tiger_line_id": "653670930",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "003500",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "75 Martin Luther King Jr Dr SW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30303",
+    "from": "own website",
+    "line": "75 Martin Luther King Jr Dr SW, Atlanta, GA 30303"
+   },
+   "point": {
+    "lat": 33.752265,
+    "lon": -84.392371,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-atlanta-history-center-kenan-research-center-african-america": {
+   "site": {
+    "street": "130 West Paces Ferry Rd. NW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://discoveratlanta.com/stories/things-to-do/tour-black-history-landmarks-in-and-around-atlanta/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "130 West Paces Ferry Rd. NW, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "130 W PACES FERRY RD NW, ATLANTA, GA, 30305",
+     "lat": 33.843592,
+     "lon": -84.387547,
+     "tiger_line_id": "17334739",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "009504",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "130 West Paces Ferry Rd. NW",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "130 West Paces Ferry Rd. NW, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.843592,
+    "lon": -84.387547,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-aunt-evelyn-s-peach-cobbler": {
+   "site": {
+    "street": "1642 McLendon Ave NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1642 McLendon Ave NE, Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "1642 MCLENDON AVE NE, ATLANTA, GA, 30307",
+     "lat": 33.764904,
+     "lon": -84.33386,
+     "tiger_line_id": "23365401",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "089",
+     "tract": "020300",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1642 McLendon Ave NE",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1642 McLendon Ave NE, Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.764904,
+    "lon": -84.33386,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-baby-al-s-chicago-dogs": {
+   "site": {
+    "street": "529 Indian Trail Rd NW",
+    "city": "Lilburn",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "529 Indian Trail Rd NW, Lilburn, GA, ",
+     "type": "Non_Exact",
+     "matched": "529 INDIAN TRAIL LILBURN RD NW, LILBURN, GA, 30047",
+     "lat": 33.900035,
+     "lon": -84.142115,
+     "tiger_line_id": "88915344",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050459",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "529 Indian Trail Rd NW",
+    "city": "Lilburn",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "529 Indian Trail Rd NW, Lilburn, GA"
+   },
+   "point": {
+    "lat": 33.900035,
+    "lon": -84.142115,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r22-beans-butter-coffeehouse": {
+   "site": {
+    "street": "851 Oak Rd, Suite 1",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "851 Oak Rd, Suite 1, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "851 OAK RD, LAWRENCEVILLE, GA, 30044",
+     "lat": 33.889175,
+     "lon": -84.061959,
+     "tiger_line_id": "88917256",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050760",
+     "block": "3006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "851 Oak Rd, Suite 1",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "851 Oak Rd, Suite 1, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.889175,
+    "lon": -84.061959,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-bleu-house": {
+   "site": {
+    "street": "62 College St NW",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "62 College St NW, Norcross, GA, ",
+     "type": "Exact",
+     "matched": "62 COLLEGE ST NW, NORCROSS, GA, 30071",
+     "lat": 33.941933,
+     "lon": -84.211677,
+     "tiger_line_id": "88884212",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050311",
+     "block": "2022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "62 College St NW",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "62 College St NW, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.941933,
+    "lon": -84.211677,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-breezy-cakes": {
+   "site": {
+    "street": "1989 Marshes Glenn Dr",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1989 Marshes Glenn Dr, Norcross, GA, ",
+     "type": "Exact",
+     "matched": "1989 MARSHES GLENN DR, NORCROSS, GA, 30071",
+     "lat": 33.932,
+     "lon": -84.208097,
+     "tiger_line_id": "656798489",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050330",
+     "block": "1015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1989 Marshes Glenn Dr",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1989 Marshes Glenn Dr, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.932,
+    "lon": -84.208097,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-building-one-events": {
+   "site": {
+    "street": "2115 Loganville Hwy",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2115 Loganville Hwy, Grayson, GA, ",
+     "type": "Exact",
+     "matched": "2115 LOGANVILLE HWY, GRAYSON, GA, 30017",
+     "lat": 33.894174,
+     "lon": -83.955648,
+     "tiger_line_id": "88949943",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050746",
+     "block": "4000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2115 Loganville Hwy",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2115 Loganville Hwy, Grayson, GA"
+   },
+   "point": {
+    "lat": 33.894174,
+    "lon": -83.955648,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-cakes-by-the-pound": {
+   "site": {
+    "street": "449 Killian Rd",
+    "city": "Lilburn",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "449 Killian Rd, Lilburn, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-caribbean-fiesta": {
+   "site": {
+    "street": "3520 Breckinridge Blvd",
+    "city": "Duluth",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3520 Breckinridge Blvd, Duluth, GA, ",
+     "type": "Exact",
+     "matched": "3520 BRECKINRIDGE BLVD, DULUTH, GA, 30096",
+     "lat": 33.950925,
+     "lon": -84.125514,
+     "tiger_line_id": "637929126",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050542",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3520 Breckinridge Blvd",
+    "city": "Duluth",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "3520 Breckinridge Blvd, Duluth, GA"
+   },
+   "point": {
+    "lat": 33.950925,
+    "lon": -84.125514,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-civil-rights-exhibits-at-hartsfield-jackson-atlanta-internat": {
+   "site": {
+    "street": "6000 N. Terminal Pkwy.",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "url": "https://discoveratlanta.com/stories/things-to-do/tour-black-history-landmarks-in-and-around-atlanta/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "6000 N. Terminal Pkwy., Atlanta, GA, ",
+     "type": "Exact",
+     "matched": "6000 N TERMINAL PKWY, ATLANTA, GA, 30320",
+     "lat": 33.642321,
+     "lon": -84.44254,
+     "tiger_line_id": "654921605",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "063",
+     "tract": "980000",
+     "block": "1020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "6000 N. Terminal Pkwy.",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "6000 N. Terminal Pkwy., Atlanta, GA"
+   },
+   "point": {
+    "lat": 33.642321,
+    "lon": -84.44254,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-fingerz": {
+   "site": {
+    "street": "2115 Main Street East",
+    "city": "Snellville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2115 Main Street East, Snellville, GA, ",
+     "type": "Non_Exact",
+     "matched": "2115 E MAIN ST, SNELLVILLE, GA, 30078",
+     "lat": 33.856382,
+     "lon": -84.00021,
+     "tiger_line_id": "638652729",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050758",
+     "block": "2024",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2115 Main Street East",
+    "city": "Snellville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2115 Main Street East, Snellville, GA"
+   },
+   "point": {
+    "lat": 33.856382,
+    "lon": -84.00021,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r22-flavor-rich-restaurant": {
+   "site": {
+    "street": "549 Peachtree Street Northeast",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30308",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "Restaurant",
+     "image": "https://static.spotapps.co/website_images/landing-page-images/578193_landing/social_share.jpg",
+     "name": "Flavor Rich - Landing Page",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "549 Peachtree Street Northeast",
+      "addressLocality": "Atlanta",
+      "addressRegion": "GA",
+      "postalCode": "30308",
+      "addressCountry": "US"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.769495,
+      "longitude": -84.38473
+     },
+     "url": "flavorrichrestaurant.com",
+     "servesCuisine": "Breakfast / Brunch",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+       ],
+       "opens": "00:00",
+       "closes": "00:00"
+      }
+     ]
+    },
+    "url": "https://flavorrichrestaurant.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "549 Peachtree Street Northeast, Atlanta, GA, 30308",
+     "type": "Non_Exact",
+     "matched": "549 PEACHTREE ST, ATLANTA, GA, 30308",
+     "lat": 33.769513,
+     "lon": -84.385101,
+     "tiger_line_id": "647325286",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "121",
+     "tract": "001902",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-forever-family-soul-food": {
+   "site": {
+    "street": "1820 N Brown Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1820 N Brown Rd, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "1820 N BROWN RD, LAWRENCEVILLE, GA, 30043",
+     "lat": 33.986331,
+     "lon": -84.0796,
+     "tiger_line_id": "88933596",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050560",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1820 N Brown Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1820 N Brown Rd, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.986331,
+    "lon": -84.0796,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-full-circle-candles-apothecary": {
+   "site": {
+    "street": "3131 Lawrenceville Suwanee Rd, Suite B1A",
+    "city": "Suwanee",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3131 Lawrenceville Suwanee Rd, Suite B1A, Suwanee, GA, ",
+     "type": "Non_Exact",
+     "matched": "3131 LAWRENCEVILLE SUWANEE RD NW, SUWANEE, GA, 30024",
+     "lat": 34.03263,
+     "lon": -84.050169,
+     "tiger_line_id": "640547673",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050241",
+     "block": "3008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3131 Lawrenceville Suwanee Rd, Suite B1A",
+    "city": "Suwanee",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "3131 Lawrenceville Suwanee Rd, Suite B1A, Suwanee, GA"
+   },
+   "point": {
+    "lat": 34.03263,
+    "lon": -84.050169,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r22-hand-and-hand-massage": {
+   "site": {
+    "street": "1400 Buford Highway Northeast",
+    "city": "Sugar Hill",
+    "state": "GA",
+    "zip": "30518",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Hand & Hand Massage",
+     "url": "https://www.handandhandmassage.com",
+     "image": "https://static.wixstatic.com/media/af8472_863a60d5c9aa46ea8e8d1b292cda4c7a~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Sugar Hill",
+      "addressRegion": "GA",
+      "postalCode": "30518",
+      "streetAddress": "1400 Buford Highway Northeast"
+     },
+     "telephone": "+ 7708859207"
+    },
+    "url": "https://www.handandhandmassage.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1400 Buford Highway Northeast, Sugar Hill, GA, 30518",
+     "type": "Exact",
+     "matched": "1400 BUFORD HWY NE, SUGAR HILL, GA, 30518",
+     "lat": 34.094368,
+     "lon": -84.014937,
+     "tiger_line_id": "656779240",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050114",
+     "block": "2028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1400 Buford Highway Northeast",
+    "city": "Sugar Hill",
+    "state": "GA",
+    "zip": "30518",
+    "from": "own website",
+    "line": "1400 Buford Highway Northeast, Sugar Hill, GA 30518"
+   },
+   "point": {
+    "lat": 34.094368,
+    "lon": -84.014937,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-hollywood-skin-atlanta": {
+   "site": {
+    "street": "193 East Pike Street",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "30046",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Hollywood Skin Atlanta, LLC",
+     "url": "https://www.hollywoodskinatlanta.com",
+     "image": "https://static.wixstatic.com/media/ece5ea_128927b6978542e49d3fdf45d509f453~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Lawrenceville",
+      "addressRegion": "GA",
+      "postalCode": "30046",
+      "streetAddress": "193 East Pike Street"
+     },
+     "telephone": "6789159395"
+    },
+    "url": "https://www.hollywoodskinatlanta.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "193 East Pike Street, Lawrenceville, GA, 30046",
+     "type": "Exact",
+     "matched": "193 E PIKE ST, LAWRENCEVILLE, GA, 30046",
+     "lat": 33.957389,
+     "lon": -83.988306,
+     "tiger_line_id": "88889166",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050520",
+     "block": "3015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "193 East Pike Street",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "30046",
+    "from": "own website",
+    "line": "193 East Pike Street, Lawrenceville, GA 30046"
+   },
+   "point": {
+    "lat": 33.957389,
+    "lon": -83.988306,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-honest-star-tropical-restaurant": {
+   "site": {
+    "street": "150 Hurricane Shoals Rd NW",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "150 Hurricane Shoals Rd NW, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "150 HURRICANE SHOALS RD NW, LAWRENCEVILLE, GA, 30046",
+     "lat": 33.968958,
+     "lon": -83.995668,
+     "tiger_line_id": "628074300",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050520",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "150 Hurricane Shoals Rd NW",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "150 Hurricane Shoals Rd NW, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.968958,
+    "lon": -83.995668,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-ike-s-cafe-and-grill": {
+   "site": {
+    "street": "1250 Tech Dr",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1250 Tech Dr, Norcross, GA, ",
+     "type": "Exact",
+     "matched": "1250 TECH DR, NORCROSS, GA, 30093",
+     "lat": 33.914671,
+     "lon": -84.163478,
+     "tiger_line_id": "88885610",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050438",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1250 Tech Dr",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1250 Tech Dr, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.914671,
+    "lon": -84.163478,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-ionie-s-island-kitchen": {
+   "site": {
+    "street": "1142 Atlanta Hwy",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1142 Atlanta Hwy, Grayson, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-jay-s-caribbean-cuisine": {
+   "site": {
+    "street": "150 Hurricane Shoals Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "150 Hurricane Shoals Rd, Lawrenceville, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-just-brunch-breakfast-bar": {
+   "site": {
+    "street": "1950 Satellite Blvd",
+    "city": "Duluth",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1950 Satellite Blvd, Duluth, GA, ",
+     "type": "Exact",
+     "matched": "1950 SATELLITE BLVD, DULUTH, GA, 30097",
+     "lat": 33.99059,
+     "lon": -84.086954,
+     "tiger_line_id": "642536472",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050231",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1950 Satellite Blvd",
+    "city": "Duluth",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1950 Satellite Blvd, Duluth, GA"
+   },
+   "point": {
+    "lat": 33.99059,
+    "lon": -84.086954,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-k-s-jerk-shop": {
+   "site": {
+    "street": "23000 Liam Ave NE, Suite 206",
+    "city": "Dacula",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "23000 Liam Ave NE, Suite 206, Dacula, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-kingston-30": {
+   "site": {
+    "street": "1820 N Brown Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1820 N Brown Rd, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "1820 N BROWN RD, LAWRENCEVILLE, GA, 30043",
+     "lat": 33.986331,
+     "lon": -84.0796,
+     "tiger_line_id": "88933596",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050560",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1820 N Brown Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1820 N Brown Rd, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.986331,
+    "lon": -84.0796,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-nawlins-praline-candy-more": {
+   "site": {
+    "street": "1142 Atlanta Hwy",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1142 Atlanta Hwy, Grayson, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-off-the-hook-fish-and-shrimp": {
+   "site": {
+    "street": "1002 Duluth Hwy",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1002 Duluth Hwy, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "1002 DULUTH HWY, LAWRENCEVILLE, GA, 30043",
+     "lat": 33.968159,
+     "lon": -84.035514,
+     "tiger_line_id": "637978236",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050574",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1002 Duluth Hwy",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1002 Duluth Hwy, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.968159,
+    "lon": -84.035514,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-ovations-caribbean-grill": {
+   "site": {
+    "street": "2208 Riverside Pkwy",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "2208 Riverside Pkwy, Lawrenceville, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-painting-with-a-twist-lawrenceville": {
+   "site": {
+    "street": "178 E Crogan St",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "178 E Crogan St, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "178 E CROGAN ST, LAWRENCEVILLE, GA, 30046",
+     "lat": 33.957766,
+     "lon": -83.975534,
+     "tiger_line_id": "638412622",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050569",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "178 E Crogan St",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "178 E Crogan St, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.957766,
+    "lon": -83.975534,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-scrum-did-dly-ump-tious": {
+   "site": {
+    "street": "169 S Perry St",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "169 S Perry St, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "169 S PERRY ST, LAWRENCEVILLE, GA, 30046",
+     "lat": 33.951276,
+     "lon": -83.989004,
+     "tiger_line_id": "656762562",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050521",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "169 S Perry St",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "169 S Perry St, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.951276,
+    "lon": -83.989004,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-the-cozy-cork": {
+   "site": {
+    "street": "2132 Britt St, Suite 213",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2132 Britt St, Suite 213, Grayson, GA, ",
+     "type": "Exact",
+     "matched": "2132 BRITT ST, GRAYSON, GA, 30017",
+     "lat": 33.892633,
+     "lon": -83.955947,
+     "tiger_line_id": "88949940",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050746",
+     "block": "4000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2132 Britt St, Suite 213",
+    "city": "Grayson",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2132 Britt St, Suite 213, Grayson, GA"
+   },
+   "point": {
+    "lat": 33.892633,
+    "lon": -83.955947,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-the-village-bar-and-restaurant": {
+   "site": {
+    "street": "455 Grayson Hwy #114a",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "455 Grayson Hwy #114a, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "455 GRAYSON HWY, LAWRENCEVILLE, GA, 30046",
+     "lat": 33.940251,
+     "lon": -83.982116,
+     "tiger_line_id": "635556034",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050522",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "455 Grayson Hwy #114a",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "455 Grayson Hwy #114a, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.940251,
+    "lon": -83.982116,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-too-mini-donuts": {
+   "site": {
+    "street": "3370 Sugarloaf Pkwy, Suite B1",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3370 Sugarloaf Pkwy, Suite B1, Lawrenceville, GA, ",
+     "type": "Exact",
+     "matched": "3370 SUGARLOAF PKWY, LAWRENCEVILLE, GA, 30044",
+     "lat": 33.922233,
+     "lon": -84.017142,
+     "tiger_line_id": "647927596",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050590",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3370 Sugarloaf Pkwy, Suite B1",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "3370 Sugarloaf Pkwy, Suite B1, Lawrenceville, GA"
+   },
+   "point": {
+    "lat": 33.922233,
+    "lon": -84.017142,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-trend-urban-cafe": {
+   "site": {
+    "street": "5370 Stone Mountain Hwy",
+    "city": "Stone Mountain",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5370 Stone Mountain Hwy, Stone Mountain, GA, ",
+     "type": "Exact",
+     "matched": "5370 STONE MOUNTAIN HWY, STONE MOUNTAIN, GA, 30087",
+     "lat": 33.82293,
+     "lon": -84.11335,
+     "tiger_line_id": "637990916",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050415",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5370 Stone Mountain Hwy",
+    "city": "Stone Mountain",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "5370 Stone Mountain Hwy, Stone Mountain, GA"
+   },
+   "point": {
+    "lat": 33.82293,
+    "lon": -84.11335,
+    "match": "Exact"
+   }
+  },
+  "ga-r22-tucker-s-catering": {
+   "site": {
+    "street": "350 W Peachtree St",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "350 W Peachtree St, Norcross, GA, ",
+     "type": "Non_Exact",
+     "matched": "350 W PEACHTREE ST NW, NORCROSS, GA, 30071",
+     "lat": 33.9405,
+     "lon": -84.216994,
+     "tiger_line_id": "88884181",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050311",
+     "block": "2052",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "350 W Peachtree St",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "350 W Peachtree St, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.9405,
+    "lon": -84.216994,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r22-who-s-got-soul-southern-caf": {
+   "site": {
+    "street": "1098 Herrington Rd",
+    "city": "Lawrenceville",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1098 Herrington Rd, Lawrenceville, GA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ga-r22-zona-caribbean-bar-and-grill": {
+   "site": {
+    "street": "4181 Steve Reynolds Blvd",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.exploregwinnett.org/blog/black-owned-businesses-to-check-out-in-gwinnett/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4181 Steve Reynolds Blvd, Norcross, GA, ",
+     "type": "Exact",
+     "matched": "4181 STEVE REYNOLDS BLVD, NORCROSS, GA, 30093",
+     "lat": 33.928765,
+     "lon": -84.147419,
+     "tiger_line_id": "88885573",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "135",
+     "tract": "050453",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4181 Steve Reynolds Blvd",
+    "city": "Norcross",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "4181 Steve Reynolds Blvd, Norcross, GA"
+   },
+   "point": {
+    "lat": 33.928765,
+    "lon": -84.147419,
+    "match": "Exact"
+   }
+  },
   "ga-r7-alonzo-herndon-historical-marker": {
    "site": {
     "street": "100 Auburn Ave NE",
@@ -51583,6 +53213,1805 @@
     "lat": 41.611196,
     "lon": -93.686244,
     "match": "Non_Exact"
+   }
+  },
+  "ia-r22-aon-studios-llc": {
+   "site": {
+    "street": "1725 E. University Ave.",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50316",
+    "how": "street address printed on the page",
+    "url": "https://aonstudiosllc.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1725 E. University Ave., Des Moines, IA, 50316",
+     "type": "Exact",
+     "matched": "1725 E UNIVERSITY AVE, DES MOINES, IA, 50316",
+     "lat": 41.600784,
+     "lon": -93.591722,
+     "tiger_line_id": "65788479",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "001700",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1725 E. University Ave.",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50316",
+    "from": "own website",
+    "line": "1725 E. University Ave., Des Moines, IA 50316"
+   },
+   "point": {
+    "lat": 41.600784,
+    "lon": -93.591722,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-big-daddy-s-bar-b-q": {
+   "site": {
+    "street": "430 5th Street",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50265-8705",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Big Daddy's Original BBQ",
+     "url": "https://www.bigdaddysoriginalbbq.com",
+     "image": "https://static.wixstatic.com/media/565d6f_1432aee6803040109617f2090aca51af~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "West Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50265-8705",
+      "streetAddress": "430 5th Street"
+     },
+     "telephone": "5152170839"
+    },
+    "url": "https://www.bigdaddysoriginalbbq.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "430 5th Street, West Des Moines, IA, 50265-8705",
+     "type": "Non_Exact",
+     "matched": "430 5TH ST, WEST DES MOINES, IA, 50265",
+     "lat": 41.574414,
+     "lon": -93.708966,
+     "tiger_line_id": "65777658",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "011001",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "430 5th Street",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50265",
+    "from": "own website",
+    "line": "430 5th Street, West Des Moines, IA 50265"
+   },
+   "point": {
+    "lat": 41.574414,
+    "lon": -93.708966,
+    "match": "Non_Exact"
+   }
+  },
+  "ia-r22-big-j-s-barbershop": {
+   "site": {
+    "street": "329 East College St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "329 East College St, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "329 E COLLEGE ST, IOWA CITY, IA, 52240",
+     "lat": 41.658894,
+     "lon": -91.531204,
+     "tiger_line_id": "84495494",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "002100",
+     "block": "1038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "329 East College St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "329 East College St, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.658894,
+    "lon": -91.531204,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-big-rich-s-concrete": {
+   "site": {
+    "street": "824 12th Avenue",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "824 12th Avenue, Coralville, IA, ",
+     "type": "Exact",
+     "matched": "824 12TH AVE, CORALVILLE, IA, 52241",
+     "lat": 41.682303,
+     "lon": -91.580819,
+     "tiger_line_id": "84494015",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "000307",
+     "block": "4005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "824 12th Avenue",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "824 12th Avenue, Coralville, IA"
+   },
+   "point": {
+    "lat": 41.682303,
+    "lon": -91.580819,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-black-women-4-healthy-living": {
+   "irs_bmf": {
+    "EIN": "853493307",
+    "NAME": "BLACK WOMEN 4 HEALTHY LIVING INC",
+    "CITY": "DES MOINES",
+    "STATE": "IA",
+    "ZIP": "50305-5144",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202101",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ia.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "ia-r22-caring-hands-more": {
+   "site": {
+    "street": "409 Kirkwood Ave",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "409 Kirkwood Ave, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "409 KIRKWOOD AVE, IOWA CITY, IA, 52240",
+     "lat": 41.649382,
+     "lon": -91.529857,
+     "tiger_line_id": "84498277",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "409 Kirkwood Ave",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "409 Kirkwood Ave, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.649382,
+    "lon": -91.529857,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-chef-artis": {
+   "site": {
+    "street": "101 2nd Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309-4782",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Artis T's Catering & Events",
+     "url": "https://www.chefartis.com",
+     "image": "https://static.wixstatic.com/media/9e8ebd_eeabba3f7d774e89ae8124105e57ccab~mv2.jpeg",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50309-4782",
+      "streetAddress": "101 2nd Avenue"
+     },
+     "telephone": "5156355780"
+    },
+    "url": "https://www.chefartis.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "101 2nd Avenue, Des Moines, IA, 50309-4782",
+     "type": "Non_Exact",
+     "matched": "101 2ND AVE, DES MOINES, IA, 50309",
+     "lat": 41.584319,
+     "lon": -93.618667,
+     "tiger_line_id": "638774114",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005101",
+     "block": "4043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "101 2nd Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "from": "own website",
+    "line": "101 2nd Avenue, Des Moines, IA 50309"
+   },
+   "point": {
+    "lat": 41.584319,
+    "lon": -93.618667,
+    "match": "Non_Exact"
+   }
+  },
+  "ia-r22-chester-cole-hall-drake-university": {
+   "site": {
+    "street": "2509 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2509 University Avenue, Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "2509 UNIVERSITY AVE, DES MOINES, IA, 50311",
+     "lat": 41.600445,
+     "lon": -93.652262,
+     "tiger_line_id": "65780551",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "001100",
+     "block": "4007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2509 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "listing source",
+    "line": "2509 University Avenue, Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.600445,
+    "lon": -93.652262,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-clark-sesquicentennial-sculpture-and-national-bar-associatio": {
+   "site": {
+    "street": "2604 Forest Ave.",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2604 Forest Ave., Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "2604 FOREST AVE, DES MOINES, IA, 50311",
+     "lat": 41.603983,
+     "lon": -93.652286,
+     "tiger_line_id": "647803151",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "001100",
+     "block": "4009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2604 Forest Ave.",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "listing source",
+    "line": "2604 Forest Ave., Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.603983,
+    "lon": -93.652286,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-cr-pes-de-luxe-cafe": {
+   "site": {
+    "street": "309 E College St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "309 E College St, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "309 E COLLEGE ST, IOWA CITY, IA, 52240",
+     "lat": 41.658896,
+     "lon": -91.531474,
+     "tiger_line_id": "84495494",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "002100",
+     "block": "1038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "309 E College St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "309 E College St, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.658896,
+    "lon": -91.531474,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-da-flava-unit": {
+   "site": {
+    "street": "1608 Sycamore St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1608 Sycamore St, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "1608 SYCAMORE ST, IOWA CITY, IA, 52240",
+     "lat": 41.642485,
+     "lon": -91.511549,
+     "tiger_line_id": "84496393",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1608 Sycamore St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1608 Sycamore St, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.642485,
+    "lon": -91.511549,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-des-moines-fire-department-station-house-917-university-aven": {
+   "site": {
+    "street": "917 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50314",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "917 University Avenue, Des Moines, IA, 50314",
+     "type": "Exact",
+     "matched": "917 UNIVERSITY AVE, DES MOINES, IA, 50314",
+     "lat": 41.600776,
+     "lon": -93.629649,
+     "tiger_line_id": "65782247",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005000",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "917 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50314",
+    "from": "listing source",
+    "line": "917 University Avenue, Des Moines, IA 50314"
+   },
+   "point": {
+    "lat": 41.600776,
+    "lon": -93.629649,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-divine-treasures": {
+   "site": {
+    "street": "5701 Hickman Road",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50310",
+    "how": "street address printed on the page",
+    "url": "https://divinetreasuresinc.net/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5701 Hickman Road, Des Moines, IA, 50310",
+     "type": "Exact",
+     "matched": "5701 HICKMAN RD, DES MOINES, IA, 50310",
+     "lat": 41.614931,
+     "lon": -93.696107,
+     "tiger_line_id": "65777155",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "000803",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5701 Hickman Road",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50310",
+    "from": "own website",
+    "line": "5701 Hickman Road, Des Moines, IA 50310"
+   },
+   "point": {
+    "lat": 41.614931,
+    "lon": -93.696107,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-edna-griffin-building": {
+   "site": {
+    "street": "319 7th Street",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "319 7th Street, Des Moines, IA, 50309",
+     "type": "Exact",
+     "matched": "319 7TH ST, DES MOINES, IA, 50309",
+     "lat": 41.585869,
+     "lon": -93.625846,
+     "tiger_line_id": "65782941",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005101",
+     "block": "4030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "319 7th Street",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "from": "listing source",
+    "line": "319 7th Street, Des Moines, IA 50309"
+   },
+   "point": {
+    "lat": 41.585869,
+    "lon": -93.625846,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-g-g-s-chicken-and-waffles": {
+   "site": {
+    "street": "1139 24th Street",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "Restaurant",
+     "name": "G.G.'s Chicken & Waffles",
+     "image": "https://static.wixstatic.com/media/16687f_efdcbfe4fa0c42f4a3fbb7e7edd86d1d~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50311",
+      "streetAddress": "1139 24th Street"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "41.5992199",
+      "longitude": "-93.6492805"
+     },
+     "url": "https://www.ggschickenandwaffles.com",
+     "telephone": "5153296267",
+     "openingHoursSpecification": [
+      {
+       "@type": "OpeningHoursSpecification",
+       "dayOfWeek": "Friday",
+       "opens": "18:30",
+       "closes": "20:30"
+      }
+     ],
+     "acceptsReservations": "True"
+    },
+    "url": "https://www.ggschickenandwaffles.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1139 24th Street, Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "1139 24TH ST, DES MOINES, IA, 50311",
+     "lat": 41.598989,
+     "lon": -93.649625,
+     "tiger_line_id": "638630047",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "002600",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1139 24th Street",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "own website",
+    "line": "1139 24th Street, Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.598989,
+    "lon": -93.649625,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-gursha-ethiopian-grill": {
+   "site": {
+    "street": "2316 University Ave",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "how": "street address printed on the page",
+    "url": "https://gurshaiowa.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2316 University Ave, Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "2316 UNIVERSITY AVE, DES MOINES, IA, 50311",
+     "lat": 41.600347,
+     "lon": -93.648513,
+     "tiger_line_id": "65780611",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "002600",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2316 University Ave",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "own website",
+    "line": "2316 University Ave, Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.600347,
+    "lon": -93.648513,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-gyro-hicks-food-truck": {
+   "site": {
+    "street": "910 S Gilbert St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "910 S Gilbert St, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "910 S GILBERT ST, IOWA CITY, IA, 52240",
+     "lat": 41.650873,
+     "lon": -91.531665,
+     "tiger_line_id": "84495743",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "910 S Gilbert St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "910 S Gilbert St, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.650873,
+    "lon": -91.531665,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-haus-of-esthetics": {
+   "site": {
+    "street": "412 Highland Ave Unit A",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "412 Highland Ave Unit A, Iowa City, IA, ",
+     "type": "Non_Exact",
+     "matched": "412 HIGHLAND AVE, IOWA CITY, IA, 52240",
+     "lat": 41.64585,
+     "lon": -91.529609,
+     "tiger_line_id": "84495786",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "412 Highland Ave Unit A",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "412 Highland Ave Unit A, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.64585,
+    "lon": -91.529609,
+    "match": "Non_Exact"
+   }
+  },
+  "ia-r22-hope-elim-church-martin-luther-king-jr-speech-site": {
+   "site": {
+    "street": "2500 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2500 University Avenue, Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "2500 UNIVERSITY AVE, DES MOINES, IA, 50311",
+     "lat": 41.600336,
+     "lon": -93.651021,
+     "tiger_line_id": "65780552",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "002600",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2500 University Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "listing source",
+    "line": "2500 University Avenue, Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.600336,
+    "lon": -93.651021,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-i-love-fufu": {
+   "site": {
+    "street": "230 E Benton Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "230 E Benton Street, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "230 E BENTON ST, IOWA CITY, IA, 52240",
+     "lat": 41.65116,
+     "lon": -91.532038,
+     "tiger_line_id": "84495742",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "230 E Benton Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "230 E Benton Street, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.65116,
+    "lon": -91.532038,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-icor-boxing": {
+   "site": {
+    "street": "391 Highland Ave",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "821562615",
+    "NAME": "IOWA CITY CORALVILLE BOXING CLUB",
+    "CITY": "IOWA CITY",
+    "STATE": "IA",
+    "ZIP": "52240-5912",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "201706",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "N60",
+    "SORT_NAME": "ICOR BOXING",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ia.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "391 Highland Ave, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "391 HIGHLAND AVE, IOWA CITY, IA, 52240",
+     "lat": 41.645733,
+     "lon": -91.529995,
+     "tiger_line_id": "84495785",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3036",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "391 Highland Ave",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "391 Highland Ave, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.645733,
+    "lon": -91.529995,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-innovative-athletics-sports-performance": {
+   "site": {
+    "street": "1407 NW Laurel St. Suite 103",
+    "city": "Elkhart",
+    "state": "IA",
+    "zip": "50073",
+    "how": "street address printed on the page",
+    "url": "https://www.iapsports.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1407 NW Laurel St. Suite 103, Elkhart, IA, 50073",
+     "type": "Exact",
+     "matched": "1407 NW LAUREL ST, ELKHART, IA, 50073",
+     "lat": 41.797086,
+     "lon": -93.537896,
+     "tiger_line_id": "649068232",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "010101",
+     "block": "2068",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1407 NW Laurel St. Suite 103",
+    "city": "Elkhart",
+    "state": "IA",
+    "zip": "50073",
+    "from": "own website",
+    "line": "1407 NW Laurel St. Suite 103, Elkhart, IA 50073"
+   },
+   "point": {
+    "lat": 41.797086,
+    "lon": -93.537896,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-jd-beauty-supply": {
+   "site": {
+    "street": "1067 Highway 6 E",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "1067 Highway 6 E, Iowa City, IA, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ia-r22-jermaine-s-hauling-services": {
+   "site": {
+    "street": "1420 Pennsylvania Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50316",
+    "how": "street address printed on the page",
+    "url": "https://www.jermaineshaulinginc.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1420 Pennsylvania Avenue, Des Moines, IA, 50316",
+     "type": "Exact",
+     "matched": "1420 PENNSYLVANIA AVE, DES MOINES, IA, 50316",
+     "lat": 41.605245,
+     "lon": -93.608495,
+     "tiger_line_id": "65783412",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "004800",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1420 Pennsylvania Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50316",
+    "from": "own website",
+    "line": "1420 Pennsylvania Avenue, Des Moines, IA 50316"
+   },
+   "point": {
+    "lat": 41.605245,
+    "lon": -93.608495,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-johnny-bright-plaque-drake-stadium": {
+   "site": {
+    "street": "2719 Forest Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "url": "https://www.catchdesmoines.com/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2719 Forest Avenue, Des Moines, IA, 50311",
+     "type": "Exact",
+     "matched": "2719 FOREST AVE, DES MOINES, IA, 50311",
+     "lat": 41.604091,
+     "lon": -93.654039,
+     "tiger_line_id": "65826101",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "001100",
+     "block": "4003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2719 Forest Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50311",
+    "from": "listing source",
+    "line": "2719 Forest Avenue, Des Moines, IA 50311"
+   },
+   "point": {
+    "lat": 41.604091,
+    "lon": -93.654039,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-joppa-experience": {
+   "site": {
+    "street": "1829 6th Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50314",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": [
+      "Restaurant",
+      "CateringService"
+     ],
+     "name": "The Joppa Experience",
+     "image": "https://storage.googleapis.com/msgsndr/kXVeiqgDd7m1ArWdt0iz/media/dcf3f0af-99aa-4b01-8030-196f1306fb71.jpeg",
+     "telephone": "(515) 561-3835",
+     "email": "joppaexperience@gmail.com",
+     "url": "https://joppa.vibepreview.app/",
+     "priceRange": "$$",
+     "servesCuisine": [
+      "Chicago-style",
+      "Soul food"
+     ],
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1829 6th Avenue",
+      "addressLocality": "Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50314",
+      "addressCountry": "US"
+     },
+     "sameAs": [
+      "https://www.facebook.com/JoppaExperience",
+      "https://www.instagram.com/joppaexperience/"
+     ]
+    },
+    "url": "https://www.joppaexperience.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1829 6th Avenue, Des Moines, IA, 50314",
+     "type": "Exact",
+     "matched": "1829 6TH AVE, DES MOINES, IA, 50314",
+     "lat": 41.610529,
+     "lon": -93.625738,
+     "tiger_line_id": "65782205",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "004900",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1829 6th Avenue",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50314",
+    "from": "own website",
+    "line": "1829 6th Avenue, Des Moines, IA 50314"
+   },
+   "point": {
+    "lat": 41.610529,
+    "lon": -93.625738,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-knallhart-kennels-training-academy": {
+   "site": {
+    "street": "4434 Taft Ave SE",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4434 Taft Ave SE, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "4434 TAFT AVE SE, IOWA CITY, IA, 52240",
+     "lat": 41.611693,
+     "lon": -91.463226,
+     "tiger_line_id": "84501544",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "010502",
+     "block": "1033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4434 Taft Ave SE",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "4434 Taft Ave SE, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.611693,
+    "lon": -91.463226,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-restaurant-gai": {
+   "site": {
+    "street": "104 1st Ave",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "104 1st Ave, Coralville, IA, ",
+     "type": "Exact",
+     "matched": "104 1ST AVE, CORALVILLE, IA, 52241",
+     "lat": 41.667849,
+     "lon": -91.567823,
+     "tiger_line_id": "84494419",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "000200",
+     "block": "3008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "104 1st Ave",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "104 1st Ave, Coralville, IA"
+   },
+   "point": {
+    "lat": 41.667849,
+    "lon": -91.567823,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-rodney-s-jamaican-jerk-bbq": {
+   "site": {
+    "street": "1104 S Gilbert St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1104 S Gilbert St, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "1104 S GILBERT ST, IOWA CITY, IA, 52240",
+     "lat": 41.648344,
+     "lon": -91.531923,
+     "tiger_line_id": "84495746",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1104 S Gilbert St",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1104 S Gilbert St, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.648344,
+    "lon": -91.531923,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-royceann-s-soul-food": {
+   "site": {
+    "street": "974 U.S. Highway 6",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "974 U.S. Highway 6, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "974 US HWY 6, IOWA CITY, IA, 52241",
+     "lat": 41.672844,
+     "lon": -91.578348,
+     "tiger_line_id": "657505612",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "000200",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "974 U.S. Highway 6",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "974 U.S. Highway 6, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.672844,
+    "lon": -91.578348,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-selina-s-creations": {
+   "site": {
+    "street": "611 Southgate Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "611 Southgate Street, Iowa City, IA, ",
+     "type": "Non_Exact",
+     "matched": "611 SOUTHGATE AVE, IOWA CITY, IA, 52240",
+     "lat": 41.6406,
+     "lon": -91.526447,
+     "tiger_line_id": "84495865",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001802",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "611 Southgate Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "611 Southgate Street, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.6406,
+    "lon": -91.526447,
+    "match": "Non_Exact"
+   }
+  },
+  "ia-r22-sugapeach-chicken-fish-fry": {
+   "site": {
+    "street": "650 Pacha Pkwy #1",
+    "city": "North Liberty",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "650 Pacha Pkwy #1, North Liberty, IA, ",
+     "type": "Exact",
+     "matched": "650 PACHA PKWY, NORTH LIBERTY, IA, 52317",
+     "lat": 41.752847,
+     "lon": -91.606201,
+     "tiger_line_id": "617542682",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "010307",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "650 Pacha Pkwy #1",
+    "city": "North Liberty",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "650 Pacha Pkwy #1, North Liberty, IA"
+   },
+   "point": {
+    "lat": 41.752847,
+    "lon": -91.606201,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-taste-of-africa": {
+   "site": {
+    "street": "400 Locust Street, Suite 265",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.catchdesmoines.com/#organization",
+     "name": "Catch Des Moines",
+     "url": "https://www.catchdesmoines.com/",
+     "telephone": "800-451-2625",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 Locust Street, Suite 265",
+      "addressLocality": "Des Moines",
+      "addressRegion": "Iowa",
+      "postalCode": "50309"
+     }
+    },
+    "url": "https://www.catchdesmoines.com/blog/stories/post/black-owned-restaurants-in-greater-des-moines/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 Locust Street, Suite 265, Des Moines, IA, 50309",
+     "type": "Exact",
+     "matched": "400 LOCUST ST, DES MOINES, IA, 50309",
+     "lat": 41.587213,
+     "lon": -93.622911,
+     "tiger_line_id": "656998052",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "005101",
+     "block": "4018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "400 Locust Street, Suite 265",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50309",
+    "from": "own website",
+    "line": "400 Locust Street, Suite 265, Des Moines, IA 50309"
+   },
+   "point": {
+    "lat": 41.587213,
+    "lon": -93.622911,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-the-great-frame-up-west-des-moines": {
+   "site": {
+    "street": "5515 Mills Civic Parkway, Suite 150",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50266",
+    "how": "street address printed on the page",
+    "url": "https://westdesmoines.thegreatframeup.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5515 Mills Civic Parkway, Suite 150, West Des Moines, IA, 50266",
+     "type": "Exact",
+     "matched": "5515 MILLS CIVIC PKWY, WEST DES MOINES, IA, 50266",
+     "lat": 41.559153,
+     "lon": -93.782473,
+     "tiger_line_id": "656987015",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "011026",
+     "block": "4000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5515 Mills Civic Parkway, Suite 150",
+    "city": "West Des Moines",
+    "state": "IA",
+    "zip": "50266",
+    "from": "own website",
+    "line": "5515 Mills Civic Parkway, Suite 150, West Des Moines, IA 50266"
+   },
+   "point": {
+    "lat": 41.559153,
+    "lon": -93.782473,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-tynique-s-rose-garden": {
+   "site": {
+    "street": "4685 Merle Hay Rd #203",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50322",
+    "how": "street address printed on the page",
+    "url": "https://www.tyniquesrosegarden.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4685 Merle Hay Rd #203, Des Moines, IA, 50322",
+     "type": "Non_Exact",
+     "matched": "4685 MERLE HAY LN, DES MOINES, IA, 50322",
+     "lat": 41.646083,
+     "lon": -93.697351,
+     "tiger_line_id": "651716579",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "153",
+     "tract": "000801",
+     "block": "4004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4685 Merle Hay Rd #203",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50322",
+    "from": "own website",
+    "line": "4685 Merle Hay Rd #203, Des Moines, IA 50322"
+   },
+   "point": {
+    "lat": 41.646083,
+    "lon": -93.697351,
+    "match": "Non_Exact"
+   }
+  },
+  "ia-r22-versa-fitness": {
+   "site": {
+    "street": "2201 E Grantview Dr. STE 102",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2201 E Grantview Dr. STE 102, Coralville, IA, ",
+     "type": "Exact",
+     "matched": "2201 E GRANTVIEW DR, CORALVILLE, IA, 52241",
+     "lat": 41.703272,
+     "lon": -91.559574,
+     "tiger_line_id": "84515913",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "010308",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2201 E Grantview Dr. STE 102",
+    "city": "Coralville",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2201 E Grantview Dr. STE 102, Coralville, IA"
+   },
+   "point": {
+    "lat": 41.703272,
+    "lon": -91.559574,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-vibe-boxing-fitness": {
+   "site": {
+    "street": "1131 S Gilbert St, Ste 5",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1131 S Gilbert St, Ste 5, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "1131 S GILBERT ST, IOWA CITY, IA, 52240",
+     "lat": 41.648111,
+     "lon": -91.532078,
+     "tiger_line_id": "84495746",
+     "side": "R",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1131 S Gilbert St, Ste 5",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1131 S Gilbert St, Ste 5, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.648111,
+    "lon": -91.532078,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-vice-iowa-city": {
+   "site": {
+    "street": "312 E Prentiss Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "312 E Prentiss Street, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "312 E PRENTISS ST, IOWA CITY, IA, 52240",
+     "lat": 41.654455,
+     "lon": -91.531264,
+     "tiger_line_id": "648848048",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001601",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "312 E Prentiss Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "312 E Prentiss Street, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.654455,
+    "lon": -91.531264,
+    "match": "Exact"
+   }
+  },
+  "ia-r22-wright-house-of-fashion": {
+   "site": {
+    "street": "910 S Gilbert Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "url": "https://www.thinkiowacity.com/black-owned-businesses/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "873686197",
+    "NAME": "WRIGHT HOUSE OF FASHION",
+    "STREET": "910 S GILBERT ST",
+    "CITY": "IOWA CITY",
+    "STATE": "IA",
+    "ZIP": "52240-4715",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202202",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "3",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "38683",
+    "INCOME_AMT": "185094",
+    "REVENUE_AMT": "185094",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ia.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "910 S Gilbert Street, Iowa City, IA, ",
+     "type": "Exact",
+     "matched": "910 S GILBERT ST, IOWA CITY, IA, 52240",
+     "lat": 41.650873,
+     "lon": -91.531665,
+     "tiger_line_id": "84495743",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "910 S GILBERT ST, Iowa City, IA, 52240",
+     "type": "Exact",
+     "matched": "910 S GILBERT ST, IOWA CITY, IA, 52240",
+     "lat": 41.650873,
+     "lon": -91.531665,
+     "tiger_line_id": "84495743",
+     "side": "L",
+     "state_fips": "19",
+     "county_fips": "103",
+     "tract": "001700",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "910 S Gilbert Street",
+    "city": "Iowa City",
+    "state": "IA",
+    "zip": "",
+    "from": "listing source",
+    "line": "910 S Gilbert Street, Iowa City, IA"
+   },
+   "point": {
+    "lat": 41.650873,
+    "lon": -91.531665,
+    "match": "Exact"
    }
   },
   "ia-r7-a-monumental-journey-sculpture": {
@@ -55738,49 +59167,6 @@
     "match": "Exact"
    }
   },
-  "il-r16-quincy-underground-railroad-museum-at-the-dr-richard-eells-h": {
-   "site": {
-    "street": "415 Jersey Street",
-    "city": "Quincy",
-    "state": "IL",
-    "zip": "62301",
-    "how": "street address printed on the page",
-    "url": "https://www.enjoyillinois.com/explore/listing/dr-richard-eells-house-1/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "415 Jersey Street, Quincy, IL, 62301",
-     "type": "Exact",
-     "matched": "415 JERSEY ST, QUINCY, IL, 62301",
-     "lat": 39.930689,
-     "lon": -91.409796,
-     "tiger_line_id": "35064363",
-     "side": "R",
-     "state_fips": "17",
-     "county_fips": "001",
-     "tract": "000700",
-     "block": "2044",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "415 Jersey Street",
-    "city": "Quincy",
-    "state": "IL",
-    "zip": "62301",
-    "from": "own website",
-    "line": "415 Jersey Street, Quincy, IL 62301"
-   },
-   "point": {
-    "lat": 39.930689,
-    "lon": -91.409796,
-    "match": "Exact"
-   }
-  },
   "il-r16-willie-dixon-s-blues-heaven-foundation": {
    "site": {
     "street": "2120 S. Michigan Ave.",
@@ -56578,6 +59964,294 @@
     "lat": 41.882275,
     "lon": -87.766501,
     "match": "Non_Exact"
+   }
+  },
+  "il-r22-andysunflower-caf": {
+   "site": {
+    "street": "9920 South Western Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60643",
+    "how": "street address printed on the page",
+    "url": "https://www.andysunflowercafe.com",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9920 South Western Avenue, Chicago, IL, 60643",
+     "type": "Exact",
+     "matched": "9920 S WESTERN AVE, CHICAGO, IL, 60643",
+     "lat": 41.713039,
+     "lon": -87.6819,
+     "tiger_line_id": "604993121",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "720400",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "9920 South Western Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60643",
+    "from": "own website",
+    "line": "9920 South Western Avenue, Chicago, IL 60643"
+   },
+   "point": {
+    "lat": 41.713039,
+    "lon": -87.6819,
+    "match": "Exact"
+   }
+  },
+  "il-r22-chicago-mahogany-tours": {
+   "site": {
+    "street": "740 East 56th Place",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60637-1408",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Chicago Mahogany",
+     "url": "https://www.chicagomahogany.com",
+     "image": "https://static.wixstatic.com/media/b8afa2_4166b16c6b2c4602b294720084368107~mv2.jpg",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60637-1408",
+      "streetAddress": "740 East 56th Place"
+     }
+    },
+    "url": "https://www.chicagomahogany.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "740 East 56th Place, Chicago, IL, 60637-1408",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "il-r22-former-residence-of-oscar-stanton-depriest": {
+   "site": {
+    "street": "4536 S. King Dr.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60653",
+    "url": "https://www.choosechicago.com/listing/former-residence-of-politician-oscar-stanton-depriest/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4536 S. King Dr., Chicago, IL, 60653",
+     "type": "Exact",
+     "matched": "4536 S DR MARTIN LUTHER KING JR DR, CHICAGO, IL, 60653",
+     "lat": 41.812324,
+     "lon": -87.61701,
+     "tiger_line_id": "111770630",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "835800",
+     "block": "1013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4536 S. King Dr.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60653",
+    "from": "listing source",
+    "line": "4536 S. King Dr., Chicago, IL 60653"
+   },
+   "point": {
+    "lat": 41.812324,
+    "lon": -87.61701,
+    "match": "Exact"
+   }
+  },
+  "il-r22-lem-s-bar-b-q": {
+   "site": {
+    "street": "301 E. Cermak Rd.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "how": "street address printed on the page",
+    "url": "https://www.choosechicago.com/neighborhoods/chatham/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "301 E. Cermak Rd., Chicago, IL, 60616",
+     "type": "Exact",
+     "matched": "301 E CERMAK RD, CHICAGO, IL, 60616",
+     "lat": 41.852946,
+     "lon": -87.618963,
+     "tiger_line_id": "111770032",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "841000",
+     "block": "1041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "301 E. Cermak Rd.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "from": "own website",
+    "line": "301 E. Cermak Rd., Chicago, IL 60616"
+   },
+   "point": {
+    "lat": 41.852946,
+    "lon": -87.618963,
+    "match": "Exact"
+   }
+  },
+  "il-r22-momentum-coffee": {
+   "site": {
+    "street": "1900 S State Street",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": [
+      "CafeOrCoffeeShop",
+      "Organization"
+     ],
+     "@id": "https://momentumcoffee.org/#organization",
+     "name": "Momentum Coffee",
+     "url": "https://momentumcoffee.org",
+     "email": "support@momentumcoffee.org",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1900 S State Street",
+      "addressLocality": "Chicago",
+      "addressRegion": "IL",
+      "postalCode": "60616"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://momentumcoffee.org/#logo",
+      "url": "http://momentumcoffee.org/wp-content/uploads/2026/10/White-_-Momentum-Coffee-Logo_Registered.png",
+      "contentUrl": "http://momentumcoffee.org/wp-content/uploads/2026/10/White-_-Momentum-Coffee-Logo_Registered.png",
+      "caption": "Momentum Coffee",
+      "inLanguage": "en-US",
+      "width": "1912",
+      "height": "1054"
+     },
+     "openingHours": [
+      "Mo,Tu,We,Th,Fr 7:00am - 2:00pm",
+      "Sa 8:00am-2:00pm",
+      "Su 9:00am-2:00pm"
+     ],
+     "description": "Momentum Coffee is a Black-owned and woman-owned Chicago coffee company, specialty coffee roaster and café operator. We serve freshly roasted coffee, handcrafted espresso beverages, breakfast sandwiches and pastries. We specialize in corporate catering, office coffee catering, breakfast catering and conference catering throughout Chicago, including the South Loop and McCormick Place area. Momentum Coffee also offers packaged specialty coffee beans, online ordering and mobile order-ahead for convenient pickup.",
+     "location": {
+      "@id": "https://momentumcoffee.org/#place"
+     },
+     "image": {
+      "@id": "https://momentumcoffee.org/#logo"
+     }
+    },
+    "url": "https://momentumcoffee.org/locations",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1900 S State Street, Chicago, IL, 60616",
+     "type": "Exact",
+     "matched": "1900 S STATE ST, CHICAGO, IL, 60616",
+     "lat": 41.856493,
+     "lon": -87.627247,
+     "tiger_line_id": "111828953",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "330200",
+     "block": "2031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1900 S State Street",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "from": "own website",
+    "line": "1900 S State Street, Chicago, IL 60616"
+   },
+   "point": {
+    "lat": 41.856493,
+    "lon": -87.627247,
+    "match": "Exact"
+   }
+  },
+  "il-r22-peach-s-on-47th": {
+   "site": {
+    "street": "4652 S. King Drive",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60653",
+    "how": "street address printed on the page",
+    "url": "https://peachson47th.com",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4652 S. King Drive, Chicago, IL, 60653",
+     "type": "Exact",
+     "matched": "4652 S DR MARTIN LUTHER KING JR DR, CHICAGO, IL, 60653",
+     "lat": 41.810233,
+     "lon": -87.616952,
+     "tiger_line_id": "639803992",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "835800",
+     "block": "1018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4652 S. King Drive",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60653",
+    "from": "own website",
+    "line": "4652 S. King Drive, Chicago, IL 60653"
+   },
+   "point": {
+    "lat": 41.810233,
+    "lon": -87.616952,
+    "match": "Exact"
    }
   },
   "il-r8-chess-records-office-and-studio": {
@@ -63382,49 +67056,6 @@
     "match": "Exact"
    }
   },
-  "la-ashe-cultural-arts-center": {
-   "site": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "how": "street address printed on the page",
-    "url": "https://www.ashenola.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1712 Oretha Castle Haley Blvd., New Orleans, LA, 70113",
-     "type": "Exact",
-     "matched": "1712 ORETHA CASTLE HALEY BLVD, NEW ORLEANS, LA, 70113",
-     "lat": 29.939549,
-     "lon": -90.080201,
-     "tiger_line_id": "191713676",
-     "side": "L",
-     "state_fips": "22",
-     "county_fips": "071",
-     "tract": "013900",
-     "block": "2008",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "from": "own website",
-    "line": "1712 Oretha Castle Haley Blvd., New Orleans, LA 70113"
-   },
-   "point": {
-    "lat": 29.939549,
-    "lon": -90.080201,
-    "match": "Exact"
-   }
-  },
   "la-backstreet-cultural-museum": {
    "site": {
     "street": "1531 St. Philip Street",
@@ -64751,6 +68382,306 @@
    "point": {
     "lat": 29.970909,
     "lon": -90.082513,
+    "match": "Exact"
+   }
+  },
+  "la-r22-13-social": {
+   "site": {
+    "street": "350 3rd Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "350 3rd Street, Baton Rouge, LA, 70801",
+     "type": "Exact",
+     "matched": "350 3RD ST, BATON ROUGE, LA, 70801",
+     "lat": 30.449851,
+     "lon": -91.188198,
+     "tiger_line_id": "92179551",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3052",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "350 3rd Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70801",
+    "from": "listing source",
+    "line": "350 3rd Street, Baton Rouge, LA 70801"
+   },
+   "point": {
+    "lat": 30.449851,
+    "lon": -91.188198,
+    "match": "Exact"
+   }
+  },
+  "la-r22-capitol-park-museum": {
+   "site": {
+    "street": "660 N. Fourth Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "",
+    "url": "https://www.visitbatonrouge.com/blog/discover-baton-rouges-black-history-trail/",
+    "read": "2026-12-08"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "660 N. Fourth Street, Baton Rouge, LA, ",
+     "type": "Exact",
+     "matched": "660 N 4TH ST, BATON ROUGE, LA, 70802",
+     "lat": 30.453803,
+     "lon": -91.187166,
+     "tiger_line_id": "640184570",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005100",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "660 N. Fourth Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "",
+    "from": "listing source",
+    "line": "660 N. Fourth Street, Baton Rouge, LA"
+   },
+   "point": {
+    "lat": 30.453803,
+    "lon": -91.187166,
+    "match": "Exact"
+   }
+  },
+  "la-r22-h-kyle-boutique": {
+   "site": {
+    "street": "14601 Airline Hwy Unit 106",
+    "city": "Gonzales",
+    "state": "LA",
+    "zip": "70737",
+    "how": "street address printed on the page",
+    "url": "https://shophkyle.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "14601 Airline Hwy Unit 106, Gonzales, LA, 70737",
+     "type": "Exact",
+     "matched": "14601 AIRLINE HWY, GONZALES, LA, 70737",
+     "lat": 30.282187,
+     "lon": -90.953532,
+     "tiger_line_id": "638998130",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "005",
+     "tract": "030212",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "14601 Airline Hwy Unit 106",
+    "city": "Gonzales",
+    "state": "LA",
+    "zip": "70737",
+    "from": "own website",
+    "line": "14601 Airline Hwy Unit 106, Gonzales, LA 70737"
+   },
+   "point": {
+    "lat": 30.282187,
+    "lon": -90.953532,
+    "match": "Exact"
+   }
+  },
+  "la-r22-kermit-s-trem-mother-in-law-lounge": {
+   "site": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.neworleans.com/#organization",
+     "name": "New Orleans & Company",
+     "url": "https://www.neworleans.com/",
+     "telephone": "504-566-5011",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2020 St. Charles Avenue",
+      "addressLocality": "New Orleans",
+      "addressRegion": "Louisiana",
+      "postalCode": "70130"
+     }
+    },
+    "url": "https://www.neworleans.com/blog/post/nola-on-50-black-owned-business-edition/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2020 St. Charles Avenue, New Orleans, LA, 70130",
+     "type": "Exact",
+     "matched": "2020 SAINT CHARLES AVE, NEW ORLEANS, LA, 70130",
+     "lat": 29.935064,
+     "lon": -90.078852,
+     "tiger_line_id": "191714095",
+     "side": "L",
+     "state_fips": "22",
+     "county_fips": "071",
+     "tract": "008200",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2020 St. Charles Avenue",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "70130",
+    "from": "own website",
+    "line": "2020 St. Charles Avenue, New Orleans, LA 70130"
+   },
+   "point": {
+    "lat": 29.935064,
+    "lon": -90.078852,
+    "match": "Exact"
+   }
+  },
+  "la-r22-pedal-pub-baton-rouge": {
+   "site": {
+    "street": "436 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "436 Government Street, Baton Rouge, LA, 70802",
+     "type": "Exact",
+     "matched": "436 GOVERNMENT ST, BATON ROUGE, LA, 70802",
+     "lat": 30.44332,
+     "lon": -91.186054,
+     "tiger_line_id": "92182058",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "005200",
+     "block": "2050",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "436 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70802",
+    "from": "listing source",
+    "line": "436 Government Street, Baton Rouge, LA 70802"
+   },
+   "point": {
+    "lat": 30.44332,
+    "lon": -91.186054,
+    "match": "Exact"
+   }
+  },
+  "la-r22-scotland-saturdays": {
+   "irs_bmf": {
+    "EIN": "850697368",
+    "NAME": "SCOTLAND SATURDAYS",
+    "CITY": "BATON ROUGE",
+    "STATE": "LA",
+    "ZIP": "70807-5509",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202006",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202505",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "05",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_la.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "la-r22-the-exchange": {
+   "site": {
+    "street": "5104 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "url": "https://www.visitbatonrouge.com/blog/black-owned-businesses-in-baton-rouge/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5104 Government Street, Baton Rouge, LA, 70806",
+     "type": "Exact",
+     "matched": "5104 GOVERNMENT ST, BATON ROUGE, LA, 70806",
+     "lat": 30.444473,
+     "lon": -91.137443,
+     "tiger_line_id": "92184400",
+     "side": "R",
+     "state_fips": "22",
+     "county_fips": "033",
+     "tract": "001900",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5104 Government Street",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "zip": "70806",
+    "from": "listing source",
+    "line": "5104 Government Street, Baton Rouge, LA 70806"
+   },
+   "point": {
+    "lat": 30.444473,
+    "lon": -91.137443,
     "match": "Exact"
    }
   },
@@ -75096,15 +79027,6 @@
    }
   },
   "md-howard-county-center-african-american-culture": {
-   "site": {
-    "street": "5434 Vantage Point Road",
-    "city": "Columbia",
-    "state": "MD",
-    "zip": "21044",
-    "how": "street address printed on the page",
-    "url": "https://hccaac.org/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "521547536",
     "NAME": "HOWARD COUNTY CENTER OF AFRICAN AMERICAN CULTURE",
@@ -75136,23 +79058,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5434 Vantage Point Road, Columbia, MD, 21044",
-     "type": "Exact",
-     "matched": "5434 VANTAGE POINT RD, COLUMBIA, MD, 21044",
-     "lat": 39.222597,
-     "lon": -76.854505,
-     "tiger_line_id": "158968494",
-     "side": "R",
-     "state_fips": "24",
-     "county_fips": "027",
-     "tract": "605404",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "Match",
      "input": "5434 VANTAGE POINT RD, Columbia, MD, 21044",
@@ -75172,12 +79077,12 @@
     }
    },
    "address": {
-    "street": "5434 Vantage Point Road",
+    "street": "5434 VANTAGE POINT RD",
     "city": "Columbia",
     "state": "MD",
     "zip": "21044",
-    "from": "own website",
-    "line": "5434 Vantage Point Road, Columbia, MD 21044"
+    "from": "IRS record",
+    "line": "5434 VANTAGE POINT RD, Columbia, MD 21044"
    },
    "point": {
     "lat": 39.222597,
@@ -75375,49 +79280,6 @@
    "point": {
     "lat": 38.783805,
     "lon": -77.01453,
-    "match": "Exact"
-   }
-  },
-  "md-maryland-black-chamber": {
-   "site": {
-    "street": "8070 Georgia Avenue, Suite 402",
-    "city": "Silver Spring",
-    "state": "MD",
-    "zip": "20910",
-    "how": "street address printed on the page",
-    "url": "https://www.marylandbcc.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "8070 Georgia Avenue, Suite 402, Silver Spring, MD, 20910",
-     "type": "Exact",
-     "matched": "8070 GEORGIA AVE, SILVER SPRING, MD, 20910",
-     "lat": 38.989071,
-     "lon": -77.026847,
-     "tiger_line_id": "657339926",
-     "side": "R",
-     "state_fips": "24",
-     "county_fips": "031",
-     "tract": "702501",
-     "block": "1006",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "8070 Georgia Avenue, Suite 402",
-    "city": "Silver Spring",
-    "state": "MD",
-    "zip": "20910",
-    "from": "own website",
-    "line": "8070 Georgia Avenue, Suite 402, Silver Spring, MD 20910"
-   },
-   "point": {
-    "lat": 38.989071,
-    "lon": -77.026847,
     "match": "Exact"
    }
   },
@@ -79582,49 +83444,6 @@
     "match": "Exact"
    }
   },
-  "mi-gamma-lambda-alpha-phi-alpha": {
-   "site": {
-    "street": "293 Eliot St",
-    "city": "Detroit",
-    "state": "MI",
-    "zip": "48201",
-    "how": "street address printed on the page",
-    "url": "https://detroitalphas.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "293 Eliot St, Detroit, MI, 48201",
-     "type": "Exact",
-     "matched": "293 ELIOT ST, DETROIT, MI, 48201",
-     "lat": 42.348074,
-     "lon": -83.053798,
-     "tiger_line_id": "638745431",
-     "side": "L",
-     "state_fips": "26",
-     "county_fips": "163",
-     "tract": "517300",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "293 Eliot St",
-    "city": "Detroit",
-    "state": "MI",
-    "zip": "48201",
-    "from": "own website",
-    "line": "293 Eliot St, Detroit, MI 48201"
-   },
-   "point": {
-    "lat": 42.348074,
-    "lon": -83.053798,
-    "match": "Exact"
-   }
-  },
   "mi-ingham-county-land-bank": {
    "site": {
     "street": "3024 Turner Street",
@@ -82980,15 +86799,6 @@
    }
   },
   "mn-hallie-q-brown-community-center": {
-   "site": {
-    "street": "270 N Kent St",
-    "city": "St Paul",
-    "state": "MN",
-    "zip": "55102",
-    "how": "street address printed on the page",
-    "url": "https://www.hallieqbrown.org/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "410693846",
     "NAME": "HALLIE Q BROWN COMMUNITY CENTER INCORPORATED",
@@ -83020,13 +86830,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_mn.csv"
    },
    "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "270 N Kent St, St Paul, MN, 55102",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "No_Match",
      "input": "270 KENT ST, Saint Paul, MN, 55102",
@@ -85716,49 +89519,6 @@
     "match": "Exact"
    }
   },
-  "mo-archcity-defenders": {
-   "site": {
-    "street": "5939 Goodfellow Blvd",
-    "city": "St. Louis",
-    "state": "MO",
-    "zip": "63147",
-    "how": "street address printed on the page",
-    "url": "https://www.archcitydefenders.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5939 Goodfellow Blvd, St. Louis, MO, 63147",
-     "type": "Exact",
-     "matched": "5939 GOODFELLOW BLVD, SAINT LOUIS, MO, 63147",
-     "lat": 38.714326,
-     "lon": -90.254186,
-     "tiger_line_id": "107591818",
-     "side": "L",
-     "state_fips": "29",
-     "county_fips": "510",
-     "tract": "107300",
-     "block": "1003",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "5939 Goodfellow Blvd",
-    "city": "St. Louis",
-    "state": "MO",
-    "zip": "63147",
-    "from": "own website",
-    "line": "5939 Goodfellow Blvd, St. Louis, MO 63147"
-   },
-   "point": {
-    "lat": 38.714326,
-    "lon": -90.254186,
-    "match": "Exact"
-   }
-  },
   "mo-black-archives-of-mid-america": {
    "site": {
     "street": "1722 E. 17th Terrace",
@@ -85893,15 +89653,6 @@
    }
   },
   "mo-greater-kansas-city-black-nurses-association": {
-   "site": {
-    "street": "9409 Grandview Road",
-    "city": "Kansas City",
-    "state": "MO",
-    "zip": "64132",
-    "how": "street address printed on the page",
-    "url": "https://gkcbna.org/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "202156455",
     "NAME": "GREATER KANSAS CITY BLACK NURSES ASSOCIATION",
@@ -85931,38 +89682,6 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_mo.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "9409 Grandview Road, Kansas City, MO, 64132",
-     "type": "Exact",
-     "matched": "9409 GRANDVIEW RD, KANSAS CITY, MO, 64132",
-     "lat": 38.955999,
-     "lon": -94.551263,
-     "tiger_line_id": "91457650",
-     "side": "L",
-     "state_fips": "29",
-     "county_fips": "095",
-     "tract": "010201",
-     "block": "2020",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "9409 Grandview Road",
-    "city": "Kansas City",
-    "state": "MO",
-    "zip": "64132",
-    "from": "own website",
-    "line": "9409 Grandview Road, Kansas City, MO 64132"
-   },
-   "point": {
-    "lat": 38.955999,
-    "lon": -94.551263,
-    "match": "Exact"
    }
   },
   "mo-griot-museum-of-black-history": {
@@ -102386,49 +106105,6 @@
     "match": "Exact"
    }
   },
-  "nv-r19-eat": {
-   "site": {
-    "street": "1301 S Main St #160",
-    "city": "Las Vegas",
-    "state": "NV",
-    "zip": "89104",
-    "how": "street address printed on the page",
-    "url": "https://chefnatalieyoung.com/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1301 S Main St #160, Las Vegas, NV, 89104",
-     "type": "Exact",
-     "matched": "1301 S MAIN ST, LAS VEGAS, NV, 89104",
-     "lat": 36.156046,
-     "lon": -115.153684,
-     "tiger_line_id": "201865823",
-     "side": "L",
-     "state_fips": "32",
-     "county_fips": "003",
-     "tract": "001100",
-     "block": "1019",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1301 S Main St #160",
-    "city": "Las Vegas",
-    "state": "NV",
-    "zip": "89104",
-    "from": "own website",
-    "line": "1301 S Main St #160, Las Vegas, NV 89104"
-   },
-   "point": {
-    "lat": 36.156046,
-    "lon": -115.153684,
-    "match": "Exact"
-   }
-  },
   "nv-r19-echo": {
    "site": {
     "street": "1301 S Main St #160",
@@ -104371,26 +108047,6 @@
     "lat": 42.655724,
     "lon": -73.761418,
     "match": "Exact"
-   }
-  },
-  "ny-baden-street-settlement": {
-   "site": {
-    "street": "152 Baden Street",
-    "city": "Rochester",
-    "state": "NY",
-    "zip": "14605",
-    "how": "street address printed on the page",
-    "url": "https://badenstreet.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "152 Baden Street, Rochester, NY, 14605",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
    }
   },
   "ny-bedstuy-restoration": {
@@ -117273,6 +120929,15 @@
    }
   },
   "ny-sober-black-girls-club": {
+   "site": {
+    "street": "152 E 118th Street , Ste S1",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10035",
+    "how": "street address printed on the page",
+    "url": "https://www.soberblackgirlsclub.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "853753151",
     "NAME": "SOBER BLACK GIRLS CLUB INC",
@@ -117302,6 +120967,38 @@
     "SORT_NAME": "SOBER BLACK GIRLS CLUB",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ny.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "152 E 118th Street , Ste S1, New York, NY, 10035",
+     "type": "Exact",
+     "matched": "152 E 118TH ST, NEW YORK, NY, 10035",
+     "lat": 40.799852,
+     "lon": -73.940637,
+     "tiger_line_id": "59658065",
+     "side": "R",
+     "state_fips": "36",
+     "county_fips": "061",
+     "tract": "018200",
+     "block": "3001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "152 E 118th Street , Ste S1",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10035",
+    "from": "own website",
+    "line": "152 E 118th Street , Ste S1, New York, NY 10035"
+   },
+   "point": {
+    "lat": 40.799852,
+    "lon": -73.940637,
+    "match": "Exact"
    }
   },
   "ny-studio-museum-harlem": {
@@ -126048,6 +129745,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
+   }
+  },
+  "oh-perry-county-ogs-collection": {
+   "site": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "how": "street address printed on the page",
+    "url": "https://www.pcdl.org/content/genealogy-local-history-collection-pcdl",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
+     "type": "Exact",
+     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
+     "lat": 39.713817,
+     "lon": -82.205983,
+     "tiger_line_id": "37366371",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "127",
+     "tract": "966200",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "from": "own website",
+    "line": "117 S. Jackson Street, New Lexington, OH 43764"
+   },
+   "point": {
+    "lat": 39.713817,
+    "lon": -82.205983,
+    "match": "Exact"
    }
   },
   "oh-plymc-genealogy": {
@@ -142382,49 +146122,6 @@
     "match": "Exact"
    }
   },
-  "pa-r20-mock-co": {
-   "site": {
-    "street": "4099 William Penn Highway , Suite 800",
-    "city": "Monroeville",
-    "state": "PA",
-    "zip": "15146",
-    "how": "street address printed on the page",
-    "url": "https://www.mockandcojewelry.com/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "4099 William Penn Highway , Suite 800, Monroeville, PA, 15146",
-     "type": "Exact",
-     "matched": "4099 WILLIAM PENN HWY, MONROEVILLE, PA, 15146",
-     "lat": 40.438753,
-     "lon": -79.769074,
-     "tiger_line_id": "606381347",
-     "side": "L",
-     "state_fips": "42",
-     "county_fips": "003",
-     "tract": "521200",
-     "block": "1004",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "4099 William Penn Highway , Suite 800",
-    "city": "Monroeville",
-    "state": "PA",
-    "zip": "15146",
-    "from": "own website",
-    "line": "4099 William Penn Highway , Suite 800, Monroeville, PA 15146"
-   },
-   "point": {
-    "lat": 40.438753,
-    "lon": -79.769074,
-    "match": "Exact"
-   }
-  },
   "pa-r20-national-opera-house": {
    "site": {
     "street": "7101 Apple St",
@@ -146974,49 +150671,6 @@
     "match": "Exact"
    }
   },
-  "sc-denmark-technical-college": {
-   "site": {
-    "street": "1126 Solomon Blatt Blvd.",
-    "city": "Denmark",
-    "state": "SC",
-    "zip": "29042",
-    "how": "street address printed on the page",
-    "url": "https://www.denmarktech.edu/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1126 Solomon Blatt Blvd., Denmark, SC, 29042",
-     "type": "Non_Exact",
-     "matched": "1126 SOLOMAN BLATT BLVD, DENMARK, SC, 29042",
-     "lat": 33.31127,
-     "lon": -81.127147,
-     "tiger_line_id": "18963364",
-     "side": "L",
-     "state_fips": "45",
-     "county_fips": "009",
-     "tract": "960102",
-     "block": "2057",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1126 Solomon Blatt Blvd.",
-    "city": "Denmark",
-    "state": "SC",
-    "zip": "29042",
-    "from": "own website",
-    "line": "1126 Solomon Blatt Blvd., Denmark, SC 29042"
-   },
-   "point": {
-    "lat": 33.31127,
-    "lon": -81.127147,
-    "match": "Non_Exact"
-   }
-  },
   "sc-gamma-gamma-lambda-alpha-phi-alpha": {
    "site": {
     "street": "29 Ridgeway Dr",
@@ -151396,49 +155050,6 @@
     "match": "Non_Exact"
    }
   },
-  "tn-black-business-association-memphis": {
-   "site": {
-    "street": "480 Dr. M.L.K. Jr Avenue",
-    "city": "Memphis",
-    "state": "TN",
-    "zip": "38126",
-    "how": "street address printed on the page",
-    "url": "https://www.bbamemphis.com/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "480 Dr. M.L.K. Jr Avenue, Memphis, TN, 38126",
-     "type": "Non_Exact",
-     "matched": "480 KING RD, MEMPHIS, TN, 38109",
-     "lat": 35.060667,
-     "lon": -90.08007,
-     "tiger_line_id": "72906774",
-     "side": "R",
-     "state_fips": "47",
-     "county_fips": "157",
-     "tract": "022220",
-     "block": "4006",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "480 Dr. M.L.K. Jr Avenue",
-    "city": "Memphis",
-    "state": "TN",
-    "zip": "38126",
-    "from": "own website",
-    "line": "480 Dr. M.L.K. Jr Avenue, Memphis, TN 38126"
-   },
-   "point": {
-    "lat": 35.060667,
-    "lon": -90.08007,
-    "match": "Non_Exact"
-   }
-  },
   "tn-blues-hall-of-fame-museum": {
    "site": {
     "street": "421 South Main Street",
@@ -153002,6 +156613,410 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tn.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "tn-r22-alex-haley-heritage-square": {
+   "site": {
+    "street": "301 S. Gay Street",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37902",
+    "how": "street address printed on the page",
+    "url": "https://www.visitknoxville.com/listing/alex-haley-heritage-square/509/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "301 S. Gay Street, Knoxville, TN, 37902",
+     "type": "Exact",
+     "matched": "301 S GAY ST, KNOXVILLE, TN, 37902",
+     "lat": 35.967206,
+     "lon": -83.919541,
+     "tiger_line_id": "42620604",
+     "side": "R",
+     "state_fips": "47",
+     "county_fips": "093",
+     "tract": "000100",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "301 S. Gay Street",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37902",
+    "from": "own website",
+    "line": "301 S. Gay Street, Knoxville, TN 37902"
+   },
+   "point": {
+    "lat": 35.967206,
+    "lon": -83.919541,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-blue-goose-hollow-murals": {
+   "site": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitchattanooga.com/#organization",
+     "name": "Chattanooga Tourism Co.",
+     "url": "https://www.visitchattanooga.com/",
+     "telephone": "423-756-8687",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "736 Market Street, 18th Floor",
+      "addressLocality": "Chattanooga",
+      "addressRegion": "Tennessee",
+      "postalCode": "37402"
+     }
+    },
+    "url": "https://www.visitchattanooga.com/things-to-do/history/black-history/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "736 Market Street, 18th Floor, Chattanooga, TN, 37402",
+     "type": "Exact",
+     "matched": "736 MARKET ST, CHATTANOOGA, TN, 37402",
+     "lat": 35.047901,
+     "lon": -85.309417,
+     "tiger_line_id": "59303977",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "065",
+     "tract": "003100",
+     "block": "2067",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "from": "own website",
+    "line": "736 Market Street, 18th Floor, Chattanooga, TN 37402"
+   },
+   "point": {
+    "lat": 35.047901,
+    "lon": -85.309417,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-eastport-cemetery": {
+   "site": {
+    "street": "830 Addison Street",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37915",
+    "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+    "read": "2026-10-27"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "830 Addison Street, Knoxville, TN, 37915",
+     "type": "Exact",
+     "matched": "830 ADDISON ST, KNOXVILLE, TN, 37915",
+     "lat": 35.97579,
+     "lon": -83.891563,
+     "tiger_line_id": "42622738",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "093",
+     "tract": "002000",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "830 Addison Street",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37915",
+    "from": "listing source",
+    "line": "830 Addison Street, Knoxville, TN 37915"
+   },
+   "point": {
+    "lat": 35.97579,
+    "lon": -83.891563,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-howard-high-school": {
+   "site": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitchattanooga.com/#organization",
+     "name": "Chattanooga Tourism Co.",
+     "url": "https://www.visitchattanooga.com/",
+     "telephone": "423-756-8687",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "736 Market Street, 18th Floor",
+      "addressLocality": "Chattanooga",
+      "addressRegion": "Tennessee",
+      "postalCode": "37402"
+     }
+    },
+    "url": "https://www.visitchattanooga.com/blog/post/cha-spotlight-explore-chattanoogas-african-american-history/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "736 Market Street, 18th Floor, Chattanooga, TN, 37402",
+     "type": "Exact",
+     "matched": "736 MARKET ST, CHATTANOOGA, TN, 37402",
+     "lat": 35.047901,
+     "lon": -85.309417,
+     "tiger_line_id": "59303977",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "065",
+     "tract": "003100",
+     "block": "2067",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "from": "own website",
+    "line": "736 Market Street, 18th Floor, Chattanooga, TN 37402"
+   },
+   "point": {
+    "lat": 35.047901,
+    "lon": -85.309417,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-knoxville-college": {
+   "irs_bmf": {
+    "EIN": "620475689",
+    "NAME": "KNOXVILLE COLLEGE",
+    "STREET": "901 KNOXVILLE COLLEGE DR",
+    "CITY": "KNOXVILLE",
+    "STATE": "TN",
+    "ZIP": "37921-4868",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "194403",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "11",
+    "ACTIVITY": "046030000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202406",
+    "ASSET_CD": "6",
+    "INCOME_CD": "6",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "3115955",
+    "INCOME_AMT": "1050657",
+    "REVENUE_AMT": "1050657",
+    "NTEE_CD": "B420",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tn.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "901 KNOXVILLE COLLEGE DR, Knoxville, TN, 37921",
+     "type": "Exact",
+     "matched": "901 KNOXVILLE COLLEGE DR, KNOXVILLE, TN, 37921",
+     "lat": 35.969243,
+     "lon": -83.941913,
+     "tiger_line_id": "636701009",
+     "side": "R",
+     "state_fips": "47",
+     "county_fips": "093",
+     "tract": "007000",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "901 KNOXVILLE COLLEGE DR",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37921",
+    "from": "IRS record",
+    "line": "901 KNOXVILLE COLLEGE DR, Knoxville, TN 37921"
+   },
+   "point": {
+    "lat": 35.969243,
+    "lon": -83.941913,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-martin-hotel-historical-marker": {
+   "site": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitchattanooga.com/#organization",
+     "name": "Chattanooga Tourism Co.",
+     "url": "https://www.visitchattanooga.com/",
+     "telephone": "423-756-8687",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "736 Market Street, 18th Floor",
+      "addressLocality": "Chattanooga",
+      "addressRegion": "Tennessee",
+      "postalCode": "37402"
+     }
+    },
+    "url": "https://www.visitchattanooga.com/blog/post/the-martin-hotel/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "736 Market Street, 18th Floor, Chattanooga, TN, 37402",
+     "type": "Exact",
+     "matched": "736 MARKET ST, CHATTANOOGA, TN, 37402",
+     "lat": 35.047901,
+     "lon": -85.309417,
+     "tiger_line_id": "59303977",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "065",
+     "tract": "003100",
+     "block": "2067",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "736 Market Street, 18th Floor",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37402",
+    "from": "own website",
+    "line": "736 Market Street, 18th Floor, Chattanooga, TN 37402"
+   },
+   "point": {
+    "lat": 35.047901,
+    "lon": -85.309417,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-mount-pleasant-baptist-church-cemetery": {
+   "site": {
+    "street": "4926 Lyons View Pike",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37919",
+    "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+    "read": "2026-10-27"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4926 Lyons View Pike, Knoxville, TN, 37919",
+     "type": "Exact",
+     "matched": "4926 LYONS VIEW PIKE, KNOXVILLE, TN, 37919",
+     "lat": 35.936615,
+     "lon": -83.982853,
+     "tiger_line_id": "42663970",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "093",
+     "tract": "007100",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4926 Lyons View Pike",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37919",
+    "from": "listing source",
+    "line": "4926 Lyons View Pike, Knoxville, TN 37919"
+   },
+   "point": {
+    "lat": 35.936615,
+    "lon": -83.982853,
+    "match": "Exact"
+   }
+  },
+  "tn-r22-oddfellows-cemetery": {
+   "site": {
+    "street": "2001 Bethel Avenue",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37915",
+    "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+    "read": "2026-10-27"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2001 Bethel Avenue, Knoxville, TN, 37915",
+     "type": "Exact",
+     "matched": "2001 BETHEL AVE, KNOXVILLE, TN, 37915",
+     "lat": 35.975646,
+     "lon": -83.898156,
+     "tiger_line_id": "42622715",
+     "side": "L",
+     "state_fips": "47",
+     "county_fips": "093",
+     "tract": "006800",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2001 Bethel Avenue",
+    "city": "Knoxville",
+    "state": "TN",
+    "zip": "37915",
+    "from": "listing source",
+    "line": "2001 Bethel Avenue, Knoxville, TN 37915"
+   },
+   "point": {
+    "lat": 35.975646,
+    "lon": -83.898156,
+    "match": "Exact"
    }
   },
   "tn-r8-clark-memorial-united-methodist-church": {
@@ -154781,15 +158796,6 @@
    }
   },
   "tx-abilene-black-chamber": {
-   "site": {
-    "street": "401 Cypress St., Suite 420",
-    "city": "Abilene",
-    "state": "TX",
-    "zip": "79601",
-    "how": "street address printed on the page",
-    "url": "https://abileneblackchamber.com/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "510177821",
     "NAME": "ABILENE BLACK CHAMBER OF COMMERCE",
@@ -154819,38 +158825,6 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "401 Cypress St., Suite 420, Abilene, TX, 79601",
-     "type": "Exact",
-     "matched": "401 CYPRESS ST, ABILENE, TX, 79601",
-     "lat": 32.4527,
-     "lon": -99.733914,
-     "tiger_line_id": "129962530",
-     "side": "R",
-     "state_fips": "48",
-     "county_fips": "441",
-     "tract": "011000",
-     "block": "1064",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "401 Cypress St., Suite 420",
-    "city": "Abilene",
-    "state": "TX",
-    "zip": "79601",
-    "from": "own website",
-    "line": "401 Cypress St., Suite 420, Abilene, TX 79601"
-   },
-   "point": {
-    "lat": 32.4527,
-    "lon": -99.733914,
-    "match": "Exact"
    }
   },
   "tx-austin-area-urban-league": {
@@ -156281,15 +160255,6 @@
    }
   },
   "tx-inclusive-communities-project": {
-   "site": {
-    "street": "3301 Elm Street",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75226",
-    "how": "street address printed on the page",
-    "url": "https://inclusivecommunities.net/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "752352462",
     "NAME": "THE INCLUSIVE COMMUNITIES PROJECT",
@@ -156321,23 +160286,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "3301 Elm Street, Dallas, TX, 75226",
-     "type": "Exact",
-     "matched": "3301 ELM ST, DALLAS, TX, 75226",
-     "lat": 32.785647,
-     "lon": -96.779095,
-     "tiger_line_id": "657109977",
-     "side": "L",
-     "state_fips": "48",
-     "county_fips": "113",
-     "tract": "020401",
-     "block": "2005",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "Match",
      "input": "3301 ELM ST, Dallas, TX, 75226",
@@ -156357,12 +160305,12 @@
     }
    },
    "address": {
-    "street": "3301 Elm Street",
+    "street": "3301 ELM ST",
     "city": "Dallas",
     "state": "TX",
     "zip": "75226",
-    "from": "own website",
-    "line": "3301 Elm Street, Dallas, TX 75226"
+    "from": "IRS record",
+    "line": "3301 ELM ST, Dallas, TX 75226"
    },
    "point": {
     "lat": 32.785647,
@@ -156489,6 +160437,15 @@
    }
   },
   "tx-light-commerce-cu": {
+   "site": {
+    "street": "1535 Greensmark Drive",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77067",
+    "how": "street address printed on the page",
+    "url": "https://lightcommercecu.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "030505731",
     "NAME": "LIGHT COMMERCE CREDIT UNION",
@@ -156520,6 +160477,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1535 Greensmark Drive, Houston, TX, 77067",
+     "type": "Exact",
+     "matched": "1535 GREENSMARK DR, HOUSTON, TX, 77067",
+     "lat": 29.942818,
+     "lon": -95.446646,
+     "tiger_line_id": "96656071",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "550500",
+     "block": "3019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
     "bmf": {
      "status": "Match",
      "input": "1535 GREENSMARK DR, Houston, TX, 77067",
@@ -156539,12 +160513,12 @@
     }
    },
    "address": {
-    "street": "1535 GREENSMARK DR",
+    "street": "1535 Greensmark Drive",
     "city": "Houston",
     "state": "TX",
     "zip": "77067",
-    "from": "IRS record",
-    "line": "1535 GREENSMARK DR, Houston, TX 77067"
+    "from": "own website",
+    "line": "1535 Greensmark Drive, Houston, TX 77067"
    },
    "point": {
     "lat": 29.942818,
@@ -156913,6 +160887,49 @@
    "point": {
     "lat": 33.027288,
     "lon": -96.711657,
+    "match": "Exact"
+   }
+  },
+  "tx-oak-cliff-christian-fcu": {
+   "site": {
+    "street": "1130 W. Camp Wisdom Road",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75232",
+    "how": "street address printed on the page",
+    "url": "https://occfcu.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1130 W. Camp Wisdom Road, Dallas, TX, 75232",
+     "type": "Exact",
+     "matched": "1130 W CAMP WISDOM RD, DALLAS, TX, 75232",
+     "lat": 32.662011,
+     "lon": -96.840538,
+     "tiger_line_id": "102952882",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "011101",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1130 W. Camp Wisdom Road",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75232",
+    "from": "own website",
+    "line": "1130 W. Camp Wisdom Road, Dallas, TX 75232"
+   },
+   "point": {
+    "lat": 32.662011,
+    "lon": -96.840538,
     "match": "Exact"
    }
   },
@@ -166816,26 +170833,6 @@
     "match": "Non_Exact"
    }
   },
-  "ut-united-africans-of-utah": {
-   "site": {
-    "street": "600 Harvey Milk Blvd",
-    "city": "Salt Lake City",
-    "state": "UT",
-    "zip": "84105",
-    "how": "street address printed on the page",
-    "url": "https://www.theuau.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "600 Harvey Milk Blvd, Salt Lake City, UT, 84105",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   }
-  },
   "va-alexandria-black-history-museum": {
    "site": {
     "street": "902 Wythe Street",
@@ -170821,15 +174818,6 @@
    }
   },
   "wa-black-heritage-society-of-washington-state": {
-   "site": {
-    "street": "5933 6th Ave S",
-    "city": "Seattle",
-    "state": "WA",
-    "zip": "98108",
-    "how": "street address printed on the page",
-    "url": "https://www.bhswa.org/wordpress/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "911182509",
     "NAME": "BLACK HERITAGE SOCIETY OF WASHINGTON STATE",
@@ -170859,38 +174847,6 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wa.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5933 6th Ave S, Seattle, WA, 98108",
-     "type": "Exact",
-     "matched": "5933 6TH AVE S, SEATTLE, WA, 98108",
-     "lat": 47.549665,
-     "lon": -122.326745,
-     "tiger_line_id": "186592047",
-     "side": "R",
-     "state_fips": "53",
-     "county_fips": "033",
-     "tract": "010900",
-     "block": "2064",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "5933 6th Ave S",
-    "city": "Seattle",
-    "state": "WA",
-    "zip": "98108",
-    "from": "own website",
-    "line": "5933 6th Ave S, Seattle, WA 98108"
-   },
-   "point": {
-    "lat": 47.549665,
-    "lon": -122.326745,
-    "match": "Exact"
    }
   },
   "wa-byrd-barr-place": {
@@ -172689,6 +176645,49 @@
     "lat": 47.62358,
     "lon": -122.291088,
     "match": "Non_Exact"
+   }
+  },
+  "wa-therapy-fund-foundation": {
+   "site": {
+    "street": "4501 15th Ave South, Suite 102",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "how": "street address printed on the page",
+    "url": "https://therapyfundfoundation.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4501 15th Ave South, Suite 102, Seattle, WA, 98108",
+     "type": "Exact",
+     "matched": "4501 15TH AVE S, SEATTLE, WA, 98108",
+     "lat": 47.563445,
+     "lon": -122.313599,
+     "tiger_line_id": "239775149",
+     "side": "R",
+     "state_fips": "53",
+     "county_fips": "033",
+     "tract": "010001",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4501 15th Ave South, Suite 102",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "from": "own website",
+    "line": "4501 15th Ave South, Suite 102, Seattle, WA 98108"
+   },
+   "point": {
+    "lat": 47.563445,
+    "lon": -122.313599,
+    "match": "Exact"
    }
   },
   "wa-washington-aacc": {
@@ -174962,6 +178961,40 @@
     "site": {
      "status": "No_Match",
      "input": "648 N Plankinton Ave, Ste 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r22-414loral": {
+   "site": {
+    "street": "648 N. Plankinton Avenue, Suite 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitmilwaukee.org/#organization",
+     "name": "VISIT Milwaukee",
+     "url": "https://www.visitmilwaukee.org/",
+     "telephone": "4142733950",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "648 N. Plankinton Avenue, Suite 220",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "Wisconsin",
+      "postalCode": "53203"
+     }
+    },
+    "url": "https://www.visitmilwaukee.org/plan-a-visit/trip-ideas-itineraries/brittany-simmons/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N. Plankinton Avenue, Suite 220, Milwaukee, WI, 53203",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-14"
