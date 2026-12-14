@@ -2963,5 +2963,265 @@
   "url": "https://nsula.edu/regionalfolklife/aamct/pages/30.html",
   "source": "https://nsula.edu/regionalfolklife/aamct/pages/30.html",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "la-r15-louis-armstrong-park",
+  "name": "Louis Armstrong Park",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park in the Tremé neighborhood that holds Congo Square. New Orleans & Company lists it among the city's Black history sites.",
+  "who": "New Orleans families and visitors",
+  "start": "Visit the park and Congo Square; check the listing for events.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/louis-armstrong-park/32549/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-trem",
+  "name": "Tremé",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic neighborhood north of the French Quarter that New Orleans & Company describes as the oldest African American neighborhood in the U.S. It is home to Congo Square and St. Augustine Catholic Church.",
+  "who": "New Orleans families and visitors",
+  "start": "Use the neighborhood guide to plan a walk.",
+  "phone": "",
+  "url": "https://www.neworleans.com/plan/neighborhoods/treme/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-bayou-road-corridor",
+  "name": "Bayou Road corridor",
+  "place": "New Orleans, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A street in Esplanade Ridge that New Orleans & Company describes as a corridor of Black-owned shops, restaurants and clubs.",
+  "who": "Shoppers and visitors in New Orleans",
+  "start": "Use the street guide to find shops along the corridor.",
+  "phone": "",
+  "url": "https://www.neworleans.com/plan/streets/bayou-road/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-oretha-castle-haley-boulevard",
+  "name": "Oretha Castle Haley Boulevard",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Central City street known for its murals and Civil Rights history, and a base for second lines, Mardi Gras Indians and Black entrepreneurs, according to New Orleans & Company.",
+  "who": "New Orleans families and visitors",
+  "start": "Use the street guide to plan a visit.",
+  "phone": "",
+  "url": "https://www.neworleans.com/plan/streets/oretha-castle-haley/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-lil-dizzy-s-cafe",
+  "name": "Lil' Dizzy's Cafe",
+  "place": "New Orleans, Louisiana",
+  "need": "business",
+  "also": [],
+  "what": "A Creole restaurant of nearly 75 years that New Orleans & Company lists in its Black culinary culture section, saying it was saved from closing in 2020.",
+  "who": "Diners and visitors in New Orleans",
+  "start": "Check the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/lil-dizzys-cafe/53600/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-all-bout-dat-tours",
+  "name": "All Bout Dat Tours",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A tour company that New Orleans & Company lists for Black heritage and jazz tours covering Congo Square, Tremé and Bayou Road.",
+  "who": "Visitors and residents in New Orleans",
+  "start": "Check the listing to book a tour.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/all-bout-dat-tours-llc/35379/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-mahalia-jackson-theater-for-the-performing-arts",
+  "name": "Mahalia Jackson Theater for the Performing Arts",
+  "place": "New Orleans, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A performing arts venue named for gospel singer Mahalia Jackson. New Orleans & Company lists it as a stop on a local civil rights tour.",
+  "who": "Audiences and visitors in New Orleans",
+  "start": "Check the listing for the show schedule.",
+  "phone": "",
+  "url": "https://www.neworleans.com/listing/mahalia-jackson-theater/14350/",
+  "source": "https://neworleans.com/plan/itineraries/new-orleans-black-history-itinerary",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-louisiana-civil-rights-trail",
+  "name": "Louisiana Civil Rights Trail",
+  "place": "Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statewide set of interpretive markers telling stories from the 1950s and 1960s, including Texas Avenue in Shreveport, Claiborne Avenue in New Orleans, the Baton Rouge bus boycott and the Bogalusa to Baton Rouge march.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Use the trail website to find markers near you.",
+  "phone": "",
+  "url": "https://www.louisianacivilrightstrail.com",
+  "source": "https://www.louisianacivilrightstrail.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-john-minor-wisdom-u-s-court-of-appeals-building",
+  "name": "John Minor Wisdom U.S. Court of Appeals Building",
+  "place": "New Orleans, Louisiana",
+  "need": "legal",
+  "also": [],
+  "what": "A National Historic Landmark where federal judges issued rulings in favor of school integration, according to the U.S. Civil Rights Trail's Louisiana itinerary (which calls it the United States Court of Appeals Building).",
+  "who": "Louisiana families, schools and visitors",
+  "start": "View it from the street; the building is a working federal courthouse.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-canal-street-sit-in-sites",
+  "name": "Canal Street sit-in sites",
+  "place": "New Orleans, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The U.S. Civil Rights Trail's Louisiana itinerary names Canal Street as the front line of 1960 protests, including lunch counter sit-ins at Woolworth's and McCrory's.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Walk Canal Street and use the itinerary for context.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-old-state-capitol-1953-bus-boycott-carpool-site",
+  "name": "Old State Capitol (1953 bus boycott carpool site)",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The U.S. Civil Rights Trail's Louisiana itinerary says riders gathered under the Bicentennial Oak at the Old State Capitol for carpool pickups during the 1953 Baton Rouge bus boycott.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Visit downtown Baton Rouge and use the itinerary for context.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-memorial-stadium-1953-bus-boycott-rally-site",
+  "name": "Memorial Stadium (1953 bus boycott rally site)",
+  "place": "Baton Rouge, Louisiana",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The U.S. Civil Rights Trail's Louisiana itinerary names Memorial Stadium as a protest site and staging area for crowds too large for churches and schools during the 1953 bus boycott.",
+  "who": "Louisiana families, schools and visitors",
+  "start": "Use the itinerary for context when visiting.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "source": "https://civilrightstrail.com/wp-content/themes/uscrt/assets/pdf/Louisiana_itinerary_v2.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-huddie-ledbetter-statue",
+  "name": "Huddie Ledbetter Statue",
+  "place": "Shreveport, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A statue on Texas Street honoring bluesman Huddie \"Lead Belly\" Ledbetter, listed in the Louisiana Office of Tourism's Monroe and Shreveport heritage trail itinerary.",
+  "who": "Music fans, families and visitors",
+  "start": "Visit it on Texas Street in downtown Shreveport.",
+  "phone": "",
+  "url": "https://www.explorelouisiana.com/articles/louisiana-african-american-heritage-trail-monroe-shreveport",
+  "source": "https://www.explorelouisiana.com/articles/louisiana-african-american-heritage-trail-monroe-shreveport",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-shreveport-municipal-auditorium",
+  "name": "Shreveport Municipal Auditorium",
+  "place": "Shreveport, Louisiana",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Home of the Louisiana Hayride radio show and of 1960s and 1970s performances by African American artists, according to the Louisiana Office of Tourism's heritage trail itinerary.",
+  "who": "Music fans, families and visitors",
+  "start": "Check the auditorium's schedule for events and tours.",
+  "phone": "",
+  "url": "https://www.explorelouisiana.com/articles/louisiana-african-american-heritage-trail-monroe-shreveport",
+  "source": "https://www.explorelouisiana.com/articles/louisiana-african-american-heritage-trail-monroe-shreveport",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-greater-new-orleans-chapter-of-the-louis-a-martinet-legal-so",
+  "name": "Greater New Orleans Chapter of the Louis A. Martinet Legal Society",
+  "place": "New Orleans, Louisiana",
+  "need": "legal",
+  "also": [],
+  "what": "A chapter of the Louis A. Martinet Legal Society, an association of Black lawyers in Louisiana. A 2022 Louisiana House resolution recognizes its work on legal scholarship, the administration of justice and fighting discrimination.",
+  "who": "Black lawyers, law students and the New Orleans community",
+  "start": "Search for the chapter's events or contact it about legal programs.",
+  "phone": "",
+  "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1283616",
+  "source": "https://legis.la.gov/legis/ViewDocument.aspx?d=1283616",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-noble-baton-rouge-middle-district-chapter",
+  "name": "NOBLE Baton Rouge Middle District Chapter",
+  "place": "Baton Rouge, Louisiana",
+  "need": "work",
+  "also": [],
+  "what": "The Baton Rouge Middle District chapter of the National Organization of Black Law Enforcement Executives, listed in NOBLE's national region and chapter directory.",
+  "who": "Black law enforcement professionals in the Baton Rouge area",
+  "start": "Contact NOBLE national through its directory page to reach the chapter.",
+  "phone": "",
+  "url": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "source": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "la-r15-noble-louisiana-southwest-chapter",
+  "name": "NOBLE Louisiana Southwest Chapter",
+  "place": "Louisiana",
+  "need": "work",
+  "also": [],
+  "what": "The Louisiana Southwest chapter of the National Organization of Black Law Enforcement Executives, listed in NOBLE's national region and chapter directory.",
+  "who": "Black law enforcement professionals in southwest Louisiana",
+  "start": "Contact NOBLE national through its directory page to reach the chapter.",
+  "phone": "",
+  "url": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "source": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "checked": "2026-12-14"
  }
 ]
