@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-14",
- "listings_with_a_city_point": 5570,
- "placed_at_an_address": 2150,
+ "listings_with_a_city_point": 5782,
+ "placed_at_an_address": 2221,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -51,46 +51,46 @@
     "match": "Non_Exact"
    }
   },
-  "adams-county-public-library": {
+  "adams-county-osu-extension": {
    "site": {
-    "street": "212 East Sparks Street",
+    "street": "836 Boyd Ave.",
     "city": "West Union",
     "state": "OH",
     "zip": "45693",
     "how": "street address printed on the page",
-    "url": "https://www.adamscolibrary.org/",
+    "url": "https://adams.osu.edu/",
     "read": "2026-12-14"
    },
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "212 East Sparks Street, West Union, OH, 45693",
+     "input": "836 Boyd Ave., West Union, OH, 45693",
      "type": "Exact",
-     "matched": "212 E SPARKS ST, WEST UNION, OH, 45693",
-     "lat": 38.798048,
-     "lon": -83.544186,
-     "tiger_line_id": "100850959",
+     "matched": "836 BOYD AVE, WEST UNION, OH, 45693",
+     "lat": 38.799616,
+     "lon": -83.540205,
+     "tiger_line_id": "627857224",
      "side": "R",
      "state_fips": "39",
      "county_fips": "001",
      "tract": "770400",
-     "block": "2031",
+     "block": "2008",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
    },
    "address": {
-    "street": "212 East Sparks Street",
+    "street": "836 Boyd Ave.",
     "city": "West Union",
     "state": "OH",
     "zip": "45693",
     "from": "own website",
-    "line": "212 East Sparks Street, West Union, OH 45693"
+    "line": "836 Boyd Ave., West Union, OH 45693"
    },
    "point": {
-    "lat": 38.798048,
-    "lon": -83.544186,
+    "lat": 38.799616,
+    "lon": -83.540205,
     "match": "Exact"
    }
   },
@@ -956,6 +956,49 @@
     "lat": 30.737435,
     "lon": -88.058453,
     "match": "Non_Exact"
+   }
+  },
+  "al-alabama-state-university": {
+   "site": {
+    "street": "915 S. Jackson Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "36104",
+    "how": "street address printed on the page",
+    "url": "https://www.alasu.edu/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "915 S. Jackson Street, Montgomery, AL, 36104",
+     "type": "Exact",
+     "matched": "915 S JACKSON ST, MONTGOMERY, AL, 36104",
+     "lat": 32.366348,
+     "lon": -86.296153,
+     "tiger_line_id": "1470252",
+     "side": "L",
+     "state_fips": "01",
+     "county_fips": "101",
+     "tract": "001500",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "915 S. Jackson Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "36104",
+    "from": "own website",
+    "line": "915 S. Jackson Street, Montgomery, AL 36104"
+   },
+   "point": {
+    "lat": 32.366348,
+    "lon": -86.296153,
+    "match": "Exact"
    }
   },
   "al-asu-national-center-civil-rights": {
@@ -6991,49 +7034,6 @@
    "point": {
     "lat": 33.4171,
     "lon": -111.995493,
-    "match": "Exact"
-   }
-  },
-  "az-tucson-sierra-vista-alumni-kappa-alpha-psi": {
-   "site": {
-    "street": "325 W 2nd St",
-    "city": "Tucson",
-    "state": "AZ",
-    "zip": "85705",
-    "how": "street address printed on the page",
-    "url": "https://tsvalumni.com/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "325 W 2nd St, Tucson, AZ, 85705",
-     "type": "Exact",
-     "matched": "325 W 2ND ST, TUCSON, AZ, 85705",
-     "lat": 32.232835,
-     "lon": -110.976604,
-     "tiger_line_id": "121169446",
-     "side": "L",
-     "state_fips": "04",
-     "county_fips": "019",
-     "tract": "000300",
-     "block": "1018",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "325 W 2nd St",
-    "city": "Tucson",
-    "state": "AZ",
-    "zip": "85705",
-    "from": "own website",
-    "line": "325 W 2nd St, Tucson, AZ 85705"
-   },
-   "point": {
-    "lat": 32.232835,
-    "lon": -110.976604,
     "match": "Exact"
    }
   },
@@ -22158,49 +22158,6 @@
     "match": "Exact"
    }
   },
-  "east-cleveland-public-library": {
-   "site": {
-    "street": "14101 Euclid Avenue",
-    "city": "East Cleveland",
-    "state": "OH",
-    "zip": "44112",
-    "how": "street address printed on the page",
-    "url": "https://www.eastclevelandpubliclibrary.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "14101 Euclid Avenue, East Cleveland, OH, 44112",
-     "type": "Exact",
-     "matched": "14101 EUCLID AVE, EAST CLEVELAND, OH, 44112",
-     "lat": 41.527976,
-     "lon": -81.584656,
-     "tiger_line_id": "61121652",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "151500",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "14101 Euclid Avenue",
-    "city": "East Cleveland",
-    "state": "OH",
-    "zip": "44112",
-    "from": "own website",
-    "line": "14101 Euclid Avenue, East Cleveland, OH 44112"
-   },
-   "point": {
-    "lat": 41.527976,
-    "lon": -81.584656,
-    "match": "Exact"
-   }
-  },
   "east-cleveland-stephanie-tubbs-jones-health-center": {
    "site": {
     "street": "9500 Euclid Avenue",
@@ -22241,49 +22198,6 @@
    "point": {
     "lat": 41.503344,
     "lon": -81.622885,
-    "match": "Exact"
-   }
-  },
-  "euclid-public-library": {
-   "site": {
-    "street": "631 East 222nd Street",
-    "city": "Euclid",
-    "state": "OH",
-    "zip": "44123",
-    "how": "street address printed on the page",
-    "url": "https://www.euclidlibrary.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "631 East 222nd Street, Euclid, OH, 44123",
-     "type": "Exact",
-     "matched": "631 E 222ND ST, EUCLID, OH, 44123",
-     "lat": 41.59764,
-     "lon": -81.526722,
-     "tiger_line_id": "61108560",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "152502",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "631 East 222nd Street",
-    "city": "Euclid",
-    "state": "OH",
-    "zip": "44123",
-    "from": "own website",
-    "line": "631 East 222nd Street, Euclid, OH 44123"
-   },
-   "point": {
-    "lat": 41.59764,
-    "lon": -81.526722,
     "match": "Exact"
    }
   },
@@ -31019,6 +30933,888 @@
     "match": "Exact"
    }
   },
+  "fl-r17-bethel-baptist-church-lincolnville-freedom-trail-marker": {
+   "site": {
+    "street": "222 Riberia Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "222 Riberia Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "222 RIBERIA ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.883768,
+     "lon": -81.315958,
+     "tiger_line_id": "92582716",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "222 Riberia Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "222 Riberia Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.883768,
+    "lon": -81.315958,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-civil-rights-house-freedom-trail-marker": {
+   "site": {
+    "street": "160 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "160 M L King Avenue, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "160 M L KING AVE, ST AUGUSTINE, FL, 32084",
+     "lat": 29.881601,
+     "lon": -81.313338,
+     "tiger_line_id": "92582815",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2050",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "160 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "160 M L King Avenue, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.881601,
+    "lon": -81.313338,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-dr-robert-b-hayling-home-freedom-trail-marker": {
+   "site": {
+    "street": "8 R B Hayling Place",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "8 R B Hayling Place, St. Augustine, FL, ",
+     "type": "Non_Exact",
+     "matched": "8 DR R B HAYLING PL, ST AUGUSTINE, FL, 32084",
+     "lat": 29.888532,
+     "lon": -81.332106,
+     "tiger_line_id": "92582423",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020300",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "8 R B Hayling Place",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "8 R B Hayling Place, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.888532,
+    "lon": -81.332106,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r17-dr-robert-b-hayling-s-office-freedom-trail-marker": {
+   "site": {
+    "street": "79 Bridge Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "79 Bridge Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "79 BRIDGE ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.889035,
+     "lon": -81.31414,
+     "tiger_line_id": "92582400",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "79 Bridge Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "79 Bridge Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.889035,
+    "lon": -81.31414,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-firebombed-beach-cottage-freedom-trail-marker": {
+   "site": {
+    "street": "5480 Atlantic View",
+    "city": "St. Augustine Beach",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5480 Atlantic View, St. Augustine Beach, FL, ",
+     "type": "Exact",
+     "matched": "5480 ATLANTIC VW, ST AUGUSTINE BEACH, FL, 32080",
+     "lat": 29.793138,
+     "lon": -81.260068,
+     "tiger_line_id": "92597925",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "021403",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5480 Atlantic View",
+    "city": "St. Augustine Beach",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "5480 Atlantic View, St. Augustine Beach, FL"
+   },
+   "point": {
+    "lat": 29.793138,
+    "lon": -81.260068,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-former-lincolnville-public-library-freedom-trail-marker": {
+   "site": {
+    "street": "97 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "97 M L King Avenue, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "97 M L KING AVE, ST AUGUSTINE, FL, 32084",
+     "lat": 29.886246,
+     "lon": -81.314816,
+     "tiger_line_id": "92582609",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "97 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "97 M L King Avenue, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.886246,
+    "lon": -81.314816,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-former-sclc-headquarters-freedom-trail-marker": {
+   "site": {
+    "street": "64 Washington Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "64 Washington Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "64 WASHINGTON ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.88805,
+     "lon": -81.313435,
+     "tiger_line_id": "92582481",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "64 Washington Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "64 Washington Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.88805,
+    "lon": -81.313435,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-fullerwood-school-freedom-trail-marker": {
+   "site": {
+    "street": "10 Hildreth Drive",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "10 Hildreth Drive, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "10 HILDRETH DR, ST AUGUSTINE, FL, 32084",
+     "lat": 29.918419,
+     "lon": -81.320994,
+     "tiger_line_id": "92581468",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020200",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "10 Hildreth Drive",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "10 Hildreth Drive, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.918419,
+    "lon": -81.320994,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-janie-price-home-freedom-trail-marker": {
+   "site": {
+    "street": "156 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "156 M L King Avenue, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "156 M L KING AVE, ST AUGUSTINE, FL, 32084",
+     "lat": 29.881935,
+     "lon": -81.313453,
+     "tiger_line_id": "92582815",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2050",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "156 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "156 M L King Avenue, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.881935,
+    "lon": -81.313453,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-john-and-cora-tyson-residence-freedom-trail-marker": {
+   "site": {
+    "street": "81 Bridge Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "81 Bridge Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "81 BRIDGE ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.889,
+     "lon": -81.314266,
+     "tiger_line_id": "92582409",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "81 Bridge Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "81 Bridge Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.889,
+    "lon": -81.314266,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-leo-c-chase-funeral-home-freedom-trail-marker": {
+   "site": {
+    "street": "262 West King Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "262 West King Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "262 W KING ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.890511,
+     "lon": -81.330846,
+     "tiger_line_id": "92582304",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020300",
+     "block": "2028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "262 West King Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "262 West King Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.890511,
+    "lon": -81.330846,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-lucille-plummer-home-freedom-trail-marker": {
+   "site": {
+    "street": "177 Twine Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "177 Twine Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "177 TWINE ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.880246,
+     "lon": -81.313525,
+     "tiger_line_id": "92582830",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "177 Twine Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "177 Twine Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.880246,
+    "lon": -81.313525,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-naacp-headquarters-site-freedom-trail-marker": {
+   "site": {
+    "street": "76 Washington Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "76 Washington Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "76 WASHINGTON ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.887836,
+     "lon": -81.313379,
+     "tiger_line_id": "92582481",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "76 Washington Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "76 Washington Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.887836,
+    "lon": -81.313379,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-oscar-turner-home-freedom-trail-marker": {
+   "site": {
+    "street": "113 DeHaven Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase3.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "113 DeHaven Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "113 DE HAVEN ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.885965,
+     "lon": -81.315922,
+     "tiger_line_id": "92582605",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "113 DeHaven Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "113 DeHaven Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.885965,
+    "lon": -81.315922,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-rena-ayers-home-freedom-trail-marker": {
+   "site": {
+    "street": "120 DeHaven Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "120 DeHaven Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "120 DE HAVEN ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.885969,
+     "lon": -81.316409,
+     "tiger_line_id": "92582605",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "120 DeHaven Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "120 DeHaven Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.885969,
+    "lon": -81.316409,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-rev-roscoe-halyard-home-freedom-trail-marker": {
+   "site": {
+    "street": "570 Christopher Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "570 Christopher Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "570 CHRISTOPHER ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.887816,
+     "lon": -81.333845,
+     "tiger_line_id": "92582475",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020300",
+     "block": "1022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "570 Christopher Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "570 Christopher Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.887816,
+    "lon": -81.333845,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-rev-thomas-a-wright-home-freedom-trail-marker": {
+   "site": {
+    "street": "111 Lincoln Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "111 Lincoln Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "111 LINCOLN ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.884621,
+     "lon": -81.314575,
+     "tiger_line_id": "92582696",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "111 Lincoln Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "111 Lincoln Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.884621,
+    "lon": -81.314575,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-robert-bell-home-freedom-trail-marker": {
+   "site": {
+    "street": "112 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "112 M L King Avenue, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "112 M L KING AVE, ST AUGUSTINE, FL, 32084",
+     "lat": 29.88532,
+     "lon": -81.314641,
+     "tiger_line_id": "92582650",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2053",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "112 M L King Avenue",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "112 M L King Avenue, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.88532,
+    "lon": -81.314641,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-st-paul-ame-church-rectory-freedom-trail-marker": {
+   "site": {
+    "street": "84 St. Benedict Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase2.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "84 St. Benedict Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "84 ST BENEDICT ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.886546,
+     "lon": -81.314571,
+     "tiger_line_id": "92582570",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020400",
+     "block": "2039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "84 St. Benedict Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "84 St. Benedict Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.886546,
+    "lon": -81.314571,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-willie-galimore-childhood-home-freedom-trail-marker": {
+   "site": {
+    "street": "57 Chapin Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "57 Chapin Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "57 CHAPIN ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.892698,
+     "lon": -81.329303,
+     "tiger_line_id": "92582199",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020300",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "57 Chapin Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "57 Chapin Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.892698,
+    "lon": -81.329303,
+    "match": "Exact"
+   }
+  },
+  "fl-r17-woolworth-s-sit-in-site-freedom-trail-marker": {
+   "site": {
+    "street": "31 King Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "url": "https://www.accordfreedomtrail.org/phase1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "31 King Street, St. Augustine, FL, ",
+     "type": "Exact",
+     "matched": "31 KING ST, ST AUGUSTINE, FL, 32084",
+     "lat": 29.892162,
+     "lon": -81.312658,
+     "tiger_line_id": "92583885",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "109",
+     "tract": "020500",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "31 King Street",
+    "city": "St. Augustine",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "31 King Street, St. Augustine, FL"
+   },
+   "point": {
+    "lat": 29.892162,
+    "lon": -81.312658,
+    "match": "Exact"
+   }
+  },
   "fl-riley-center-museum": {
    "site": {
     "street": "419 East Jefferson Street",
@@ -37851,6 +38647,606 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "ga-r17-albany-civil-rights-march-route": {
+   "site": {
+    "street": "112 North Front Street",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "31701",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://visitalbanyga.com/#creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Albany",
+      "addressRegion": "GA",
+      "postalCode": "31701",
+      "streetAddress": "112 North Front Street"
+     },
+     "alternateName": "Albany Convention and Visitors Bureau",
+     "description": "The official travel information website for Visit Albany, Georgia.",
+     "email": "info@visitalbanyga.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "92",
+      "url": "https://albany-ga.s3.amazonaws.com/images/logos/ABNY_logo-color.svg?v=1706121144",
+      "width": "200"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "276",
+      "width": "600"
+     },
+     "name": "Visit Albany, Georgia",
+     "telephone": "+1-229-317-4760",
+     "url": "https://visitalbanyga.com/"
+    },
+    "url": "https://visitalbanyga.com/explore/civil-rights-trail/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "112 North Front Street, Albany, GA, 31701",
+     "type": "Exact",
+     "matched": "112 N FRONT ST, ALBANY, GA, 31701",
+     "lat": 31.57835,
+     "lon": -84.148974,
+     "tiger_line_id": "84325567",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "095",
+     "tract": "011400",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "112 North Front Street",
+    "city": "Albany",
+    "state": "GA",
+    "zip": "31701",
+    "from": "own website",
+    "line": "112 North Front Street, Albany, GA 31701"
+   },
+   "point": {
+    "lat": 31.57835,
+    "lon": -84.148974,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-athens-african-american-heritage-pathway": {
+   "site": {
+    "street": "300 N. Thomas Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitathensga.com/#organization",
+     "name": "Athens Convention & Visitors Bureau",
+     "url": "https://www.visitathensga.com/",
+     "telephone": "706.357.4430",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "300 N. Thomas Street",
+      "addressLocality": "Athens",
+      "addressRegion": "Georgia",
+      "postalCode": "30601"
+     }
+    },
+    "url": "https://www.visitathensga.com/things-to-do/black-owned/the-african-american-heritage-pathway/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "300 N. Thomas Street, Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "300 N THOMAS ST, ATHENS, GA, 30601",
+     "lat": 33.959515,
+     "lon": -83.373117,
+     "tiger_line_id": "4802622",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "1015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "300 N. Thomas Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "300 N. Thomas Street, Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.959515,
+    "lon": -83.373117,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-chestnut-grove-school": {
+   "site": {
+    "street": "610 Epps Bridge Parkway",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+    "read": "2026-11-28"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "610 Epps Bridge Parkway, Athens, GA, ",
+     "type": "Exact",
+     "matched": "610 EPPS BRIDGE PKWY, ATHENS, GA, 30606",
+     "lat": 33.932991,
+     "lon": -83.437843,
+     "tiger_line_id": "653446138",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "130701",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "610 Epps Bridge Parkway",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "",
+    "from": "listing source",
+    "line": "610 Epps Bridge Parkway, Athens, GA"
+   },
+   "point": {
+    "lat": 33.932991,
+    "lon": -83.437843,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-dawg-gone-good-bbq": {
+   "site": {
+    "street": "224 W. Hancock Ave.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/dawg-gone-good-bbq/57/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "224 W. Hancock Ave., Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "224 W HANCOCK AVE, ATHENS, GA, 30601",
+     "lat": 33.959479,
+     "lon": -83.379502,
+     "tiger_line_id": "4802206",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "224 W. Hancock Ave.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "224 W. Hancock Ave., Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.959479,
+    "lon": -83.379502,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-food-for-the-soul": {
+   "site": {
+    "street": "1965 W. Broad St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30606",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/food-for-the-soul/58/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1965 W. Broad St, Athens, GA, 30606",
+     "type": "Exact",
+     "matched": "1965 W BROAD ST, ATHENS, GA, 30606",
+     "lat": 33.951551,
+     "lon": -83.40215,
+     "tiger_line_id": "4801917",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000900",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1965 W. Broad St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30606",
+    "from": "own website",
+    "line": "1965 W. Broad St, Athens, GA 30606"
+   },
+   "point": {
+    "lat": 33.951551,
+    "lon": -83.40215,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-hill-first-baptist-church": {
+   "site": {
+    "street": "205 North Pope Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "url": "https://www.hillfirstbaptist.org/about",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "205 North Pope Street, Athens, GA, 30605",
+     "type": "Non_Exact",
+     "matched": "205 S POPE ST, ATHENS, GA, 30605",
+     "lat": 33.954699,
+     "lon": -83.383748,
+     "tiger_line_id": "4802304",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000600",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "205 North Pope Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "from": "listing source",
+    "line": "205 North Pope Street, Athens, GA 30605"
+   },
+   "point": {
+    "lat": 33.954699,
+    "lon": -83.383748,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r17-historic-athens-welcome-center": {
+   "site": {
+    "street": "280 E. Dougherty St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/historic-athens-welcome-center/5060/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "280 E. Dougherty St., Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "280 E DOUGHERTY ST, ATHENS, GA, 30601",
+     "lat": 33.961447,
+     "lon": -83.375603,
+     "tiger_line_id": "4802605",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "280 E. Dougherty St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "280 E. Dougherty St., Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.961447,
+    "lon": -83.375603,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-hot-corner-celebration-soul-food-festival": {
+   "site": {
+    "street": "343 North Hull Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/event/hot-corner-celebration-%26-soul-food-festival/20668/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "343 North Hull Street, Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "343 N HULL ST, ATHENS, GA, 30601",
+     "lat": 33.959059,
+     "lon": -83.378988,
+     "tiger_line_id": "4802207",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "343 North Hull Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "343 North Hull Street, Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.959059,
+    "lon": -83.378988,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-hot-corner-legacy-mural": {
+   "site": {
+    "street": "133 East Washington Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30606",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/hot-corner-an-athens-legacy-mural/3205/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "133 East Washington Street, Athens, GA, 30606",
+     "type": "Non_Exact",
+     "matched": "133 E WASHINGTON ST, ATHENS, GA, 30601",
+     "lat": 33.959206,
+     "lon": -83.376808,
+     "tiger_line_id": "4802593",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "000100",
+     "block": "2015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "133 East Washington Street",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30606",
+    "from": "own website",
+    "line": "133 East Washington Street, Athens, GA 30606"
+   },
+   "point": {
+    "lat": 33.959206,
+    "lon": -83.376808,
+    "match": "Non_Exact"
+   }
+  },
+  "ga-r17-kelly-s-jamaican-foods": {
+   "site": {
+    "street": "1583 S. Lumpkin St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/kellys-jamaican-foods/160/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1583 S. Lumpkin St, Athens, GA, 30605",
+     "type": "Exact",
+     "matched": "1583 S LUMPKIN ST, ATHENS, GA, 30605",
+     "lat": 33.940191,
+     "lon": -83.386058,
+     "tiger_line_id": "4811702",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "002100",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1583 S. Lumpkin St",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "from": "own website",
+    "line": "1583 S. Lumpkin St, Athens, GA 30605"
+   },
+   "point": {
+    "lat": 33.940191,
+    "lon": -83.386058,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-mannaweenta-ethiopian-restaurant": {
+   "site": {
+    "street": "1055 Gaines School Road, #107",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/mannaweenta-ethiopian-restaurant/2011/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1055 Gaines School Road, #107, Athens, GA, 30605",
+     "type": "Exact",
+     "matched": "1055 GAINES SCHOOL RD, ATHENS, GA, 30605",
+     "lat": 33.926791,
+     "lon": -83.338078,
+     "tiger_line_id": "4804137",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "150800",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1055 Gaines School Road, #107",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30605",
+    "from": "own website",
+    "line": "1055 Gaines School Road, #107, Athens, GA 30605"
+   },
+   "point": {
+    "lat": 33.926791,
+    "lon": -83.338078,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-rashe-s-cuisine": {
+   "site": {
+    "street": "585 Vine St, Suite 3",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/rashes-cuisine/1662/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "585 Vine St, Suite 3, Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "585 VINE ST, ATHENS, GA, 30601",
+     "lat": 33.955769,
+     "lon": -83.354819,
+     "tiger_line_id": "4802977",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "030200",
+     "block": "3028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "585 Vine St, Suite 3",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "585 Vine St, Suite 3, Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.955769,
+    "lon": -83.354819,
+    "match": "Exact"
+   }
+  },
+  "ga-r17-ware-lyndon-house-museum": {
+   "site": {
+    "street": "293 Hoyt St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "how": "street address printed on the page",
+    "url": "https://www.visitathensga.com/listing/ware-lyndon-house/229/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "293 Hoyt St., Athens, GA, 30601",
+     "type": "Exact",
+     "matched": "293 HOYT ST, ATHENS, GA, 30601",
+     "lat": 33.963771,
+     "lon": -83.37608,
+     "tiger_line_id": "4808160",
+     "side": "L",
+     "state_fips": "13",
+     "county_fips": "059",
+     "tract": "001900",
+     "block": "2026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "293 Hoyt St.",
+    "city": "Athens",
+    "state": "GA",
+    "zip": "30601",
+    "from": "own website",
+    "line": "293 Hoyt St., Athens, GA 30601"
+   },
+   "point": {
+    "lat": 33.963771,
+    "lon": -83.37608,
+    "match": "Exact"
    }
   },
   "ga-r7-alonzo-herndon-historical-marker": {
@@ -46421,6 +47817,885 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "in-r17-bar-b-q-heaven-mlk": {
+   "site": {
+    "street": "2515 Dr. Martin Luther King Jr. St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2515 Dr. Martin Luther King Jr. St., Indianapolis, IN, 46208",
+     "type": "Exact",
+     "matched": "2515 DR MARTIN LUTHER KING JR ST, INDIANAPOLIS, IN, 46208",
+     "lat": 39.803016,
+     "lon": -86.170429,
+     "tiger_line_id": "107986878",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "351200",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2515 Dr. Martin Luther King Jr. St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "from": "listing source",
+    "line": "2515 Dr. Martin Luther King Jr. St., Indianapolis, IN 46208"
+   },
+   "point": {
+    "lat": 39.803016,
+    "lon": -86.170429,
+    "match": "Exact"
+   }
+  },
+  "in-r17-bishop-william-paul-quinn-historical-marker": {
+   "site": {
+    "street": "200 6th St.",
+    "city": "Richmond",
+    "state": "IN",
+    "zip": "47374",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/bishop-william-paul-quinn",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "200 6th St., Richmond, IN, 47374",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "in-r17-black-leaf-vegan": {
+   "site": {
+    "street": "335 West 9th Street",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "335 West 9th Street, Indianapolis, IN, 46202",
+     "type": "Exact",
+     "matched": "335 W 9TH ST, INDIANAPOLIS, IN, 46202",
+     "lat": 39.779398,
+     "lon": -86.164208,
+     "tiger_line_id": "657878236",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "391002",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "335 West 9th Street",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "from": "listing source",
+    "line": "335 West 9th Street, Indianapolis, IN 46202"
+   },
+   "point": {
+    "lat": 39.779398,
+    "lon": -86.164208,
+    "match": "Exact"
+   }
+  },
+  "in-r17-cleo-s-bodega": {
+   "site": {
+    "street": "2432 Dr. Martin Luther King Jr. St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2432 Dr. Martin Luther King Jr. St., Indianapolis, IN, 46208",
+     "type": "Exact",
+     "matched": "2432 DR MARTIN LUTHER KING JR ST, INDIANAPOLIS, IN, 46208",
+     "lat": 39.801724,
+     "lon": -86.170243,
+     "tiger_line_id": "107986882",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "351200",
+     "block": "1037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2432 Dr. Martin Luther King Jr. St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "from": "listing source",
+    "line": "2432 Dr. Martin Luther King Jr. St., Indianapolis, IN 46208"
+   },
+   "point": {
+    "lat": 39.801724,
+    "lon": -86.170243,
+    "match": "Exact"
+   }
+  },
+  "in-r17-garrett-s-smokehouse-barbeque": {
+   "site": {
+    "street": "5502 N. Emerson Way",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46226",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5502 N. Emerson Way, Indianapolis, IN, 46226",
+     "type": "Non_Exact",
+     "matched": "5502 EMERSON WAY, INDIANAPOLIS, IN, 46226",
+     "lat": 39.853624,
+     "lon": -86.08703,
+     "tiger_line_id": "107995983",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "321600",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5502 N. Emerson Way",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46226",
+    "from": "listing source",
+    "line": "5502 N. Emerson Way, Indianapolis, IN 46226"
+   },
+   "point": {
+    "lat": 39.853624,
+    "lon": -86.08703,
+    "match": "Non_Exact"
+   }
+  },
+  "in-r17-gip-got-tips": {
+   "site": {
+    "street": "2073 North Emerson Avenue",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46218",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2073 North Emerson Avenue, Indianapolis, IN, 46218",
+     "type": "Exact",
+     "matched": "2073 N EMERSON AVE, INDIANAPOLIS, IN, 46218",
+     "lat": 39.795682,
+     "lon": -86.083231,
+     "tiger_line_id": "107999800",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "360900",
+     "block": "4000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2073 North Emerson Avenue",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46218",
+    "from": "listing source",
+    "line": "2073 North Emerson Avenue, Indianapolis, IN 46218"
+   },
+   "point": {
+    "lat": 39.795682,
+    "lon": -86.083231,
+    "match": "Exact"
+   }
+  },
+  "in-r17-hank-s-smoked-brisket": {
+   "site": {
+    "street": "3736 Martin Luther King Jr. Dr.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3736 Martin Luther King Jr. Dr., Indianapolis, IN, 46208",
+     "type": "Non_Exact",
+     "matched": "3736 DR MARTIN LUTHER KING JR ST, INDIANAPOLIS, IN, 46208",
+     "lat": 39.819683,
+     "lon": -86.178472,
+     "tiger_line_id": "107986405",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "390500",
+     "block": "3014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3736 Martin Luther King Jr. Dr.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "from": "listing source",
+    "line": "3736 Martin Luther King Jr. Dr., Indianapolis, IN 46208"
+   },
+   "point": {
+    "lat": 39.819683,
+    "lon": -86.178472,
+    "match": "Non_Exact"
+   }
+  },
+  "in-r17-harriette-bailey-conn-historical-marker": {
+   "site": {
+    "street": "1 North Capitol Ave",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46201",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/harriettebaileyconn",
+    "read": "2026-12-03"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1 North Capitol Ave, Indianapolis, IN, 46201",
+     "type": "Non_Exact",
+     "matched": "1 N CAPITOL AVE, INDIANAPOLIS, IN, 46204",
+     "lat": 39.767218,
+     "lon": -86.161644,
+     "tiger_line_id": "647252666",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "391002",
+     "block": "2063",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1 North Capitol Ave",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46201",
+    "from": "listing source",
+    "line": "1 North Capitol Ave, Indianapolis, IN 46201"
+   },
+   "point": {
+    "lat": 39.767218,
+    "lon": -86.161644,
+    "match": "Non_Exact"
+   }
+  },
+  "in-r17-healthy-soul": {
+   "site": {
+    "street": "1220 Waterway Blvd.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1220 Waterway Blvd., Indianapolis, IN, 46202",
+     "type": "Exact",
+     "matched": "1220 WATERWAY BLVD, INDIANAPOLIS, IN, 46202",
+     "lat": 39.783793,
+     "lon": -86.183175,
+     "tiger_line_id": "657872631",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "353600",
+     "block": "2037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1220 Waterway Blvd.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "from": "listing source",
+    "line": "1220 Waterway Blvd., Indianapolis, IN 46202"
+   },
+   "point": {
+    "lat": 39.783793,
+    "lon": -86.183175,
+    "match": "Exact"
+   }
+  },
+  "in-r17-j-chester-and-elizabeth-allen-historical-marker": {
+   "site": {
+    "street": "115 S. Lafayette Blvd.",
+    "city": "South Bend",
+    "state": "IN",
+    "zip": "46601",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/j-chester-and-elizabeth-allen",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "115 S. Lafayette Blvd., South Bend, IN, 46601",
+     "type": "Exact",
+     "matched": "115 S LAFAYETTE BLVD, SOUTH BEND, IN, 46601",
+     "lat": 41.675989,
+     "lon": -86.253659,
+     "tiger_line_id": "8087988",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "141",
+     "tract": "001700",
+     "block": "1035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "115 S. Lafayette Blvd.",
+    "city": "South Bend",
+    "state": "IN",
+    "zip": "46601",
+    "from": "listing source",
+    "line": "115 S. Lafayette Blvd., South Bend, IN 46601"
+   },
+   "point": {
+    "lat": 41.675989,
+    "lon": -86.253659,
+    "match": "Exact"
+   }
+  },
+  "in-r17-kalakutah-republic-grill": {
+   "site": {
+    "street": "4718 Century Plaza Rd.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46254",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4718 Century Plaza Rd., Indianapolis, IN, 46254",
+     "type": "Exact",
+     "matched": "4718 CENTURY PLAZA RD, INDIANAPOLIS, IN, 46254",
+     "lat": 39.833555,
+     "lon": -86.239763,
+     "tiger_line_id": "640721804",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "310306",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4718 Century Plaza Rd.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46254",
+    "from": "listing source",
+    "line": "4718 Century Plaza Rd., Indianapolis, IN 46254"
+   },
+   "point": {
+    "lat": 39.833555,
+    "lon": -86.239763,
+    "match": "Exact"
+   }
+  },
+  "in-r17-kountry-kitchen-soul-food-place": {
+   "site": {
+    "street": "1831 North College Avenue",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1831 North College Avenue, Indianapolis, IN, 46202",
+     "type": "Exact",
+     "matched": "1831 N COLLEGE AVE, INDIANAPOLIS, IN, 46202",
+     "lat": 39.791487,
+     "lon": -86.14466,
+     "tiger_line_id": "107989943",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "390900",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1831 North College Avenue",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "from": "listing source",
+    "line": "1831 North College Avenue, Indianapolis, IN 46202"
+   },
+   "point": {
+    "lat": 39.791487,
+    "lon": -86.14466,
+    "match": "Exact"
+   }
+  },
+  "in-r17-lucy-higgs-nichols-historical-marker": {
+   "site": {
+    "street": "38 East 3rd Street",
+    "city": "New Albany",
+    "state": "IN",
+    "zip": "47150",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/lucy-higgs-nichols",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "38 East 3rd Street, New Albany, IN, 47150",
+     "type": "Exact",
+     "matched": "38 E 3RD ST, NEW ALBANY, IN, 47150",
+     "lat": 38.283885,
+     "lon": -85.81947,
+     "tiger_line_id": "89553384",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "043",
+     "tract": "070500",
+     "block": "2047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "38 East 3rd Street",
+    "city": "New Albany",
+    "state": "IN",
+    "zip": "47150",
+    "from": "listing source",
+    "line": "38 East 3rd Street, New Albany, IN 47150"
+   },
+   "point": {
+    "lat": 38.283885,
+    "lon": -85.81947,
+    "match": "Exact"
+   }
+  },
+  "in-r17-madam-c-j-walker-mural": {
+   "site": {
+    "street": "200 South Capitol Avenue, Suite 300",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46225",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitindy.com#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN",
+      "postalCode": "46225",
+      "streetAddress": "200 South Capitol Avenue, Suite 300"
+     },
+     "description": "Welcome to your guide for unique things to do in Indianapolis, IN! Browse the best Indy events, attractions, restaurants, shopping and hotels.",
+     "email": "AskAQuestion@VisitIndy.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "1282",
+      "url": "https://visit-indy.s3.amazonaws.com/images/main-images/skyline.jpg?v=1741633727",
+      "width": "1920"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "401",
+      "url": "https://visit-indy.s3.amazonaws.com/images/main-images/_600x600_fit_center-center_82_none/1146522/skyline.png?v=1796316437",
+      "width": "600"
+     },
+     "name": "Visit Indy",
+     "priceRange": "$",
+     "telephone": "+1-317-262-3000",
+     "url": "https://www.visitindy.com"
+    },
+    "url": "https://www.visitindy.com/directory/madam-cj-walker-mural/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 South Capitol Avenue, Suite 300, Indianapolis, IN, 46225",
+     "type": "Exact",
+     "matched": "200 S CAPITOL AVE, INDIANAPOLIS, IN, 46225",
+     "lat": 39.763653,
+     "lon": -86.161919,
+     "tiger_line_id": "657852197",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "391001",
+     "block": "1084",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "200 South Capitol Avenue, Suite 300",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46225",
+    "from": "own website",
+    "line": "200 South Capitol Avenue, Suite 300, Indianapolis, IN 46225"
+   },
+   "point": {
+    "lat": 39.763653,
+    "lon": -86.161919,
+    "match": "Exact"
+   }
+  },
+  "in-r17-miami-s-garden": {
+   "site": {
+    "street": "7102 Woodland Drive",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46278",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7102 Woodland Drive, Indianapolis, IN, 46278",
+     "type": "Exact",
+     "matched": "7102 WOODLAND DR, INDIANAPOLIS, IN, 46278",
+     "lat": 39.881706,
+     "lon": -86.26556,
+     "tiger_line_id": "108067919",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "310201",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "7102 Woodland Drive",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46278",
+    "from": "listing source",
+    "line": "7102 Woodland Drive, Indianapolis, IN 46278"
+   },
+   "point": {
+    "lat": 39.881706,
+    "lon": -86.26556,
+    "match": "Exact"
+   }
+  },
+  "in-r17-samuel-plato-historical-marker": {
+   "site": {
+    "street": "723 West Fourth Street",
+    "city": "Marion",
+    "state": "IN",
+    "zip": "46952",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/find-historical-markers-by-county/indiana-historical-markers-by-county/samuel-plato",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "723 West Fourth Street, Marion, IN, 46952",
+     "type": "Exact",
+     "matched": "723 W 4TH ST, MARION, IN, 46952",
+     "lat": 40.557801,
+     "lon": -85.667429,
+     "tiger_line_id": "95013038",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "053",
+     "tract": "000100",
+     "block": "1032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "723 West Fourth Street",
+    "city": "Marion",
+    "state": "IN",
+    "zip": "46952",
+    "from": "listing source",
+    "line": "723 West Fourth Street, Marion, IN 46952"
+   },
+   "point": {
+    "lat": 40.557801,
+    "lon": -85.667429,
+    "match": "Exact"
+   }
+  },
+  "in-r17-sheriff-s-residence-and-jail-historical-marker": {
+   "site": {
+    "street": "208 NW 4th St.",
+    "city": "Evansville",
+    "state": "IN",
+    "zip": "",
+    "url": "https://www.in.gov/history/state-historical-markers/find-a-marker/sheriffs-residence-and-jail",
+    "read": "2026-12-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "208 NW 4th St., Evansville, IN, ",
+     "type": "Exact",
+     "matched": "208 NW 4TH ST, EVANSVILLE, IN, 47708",
+     "lat": 37.973325,
+     "lon": -87.572605,
+     "tiger_line_id": "39782463",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "163",
+     "tract": "001800",
+     "block": "1057",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "208 NW 4th St.",
+    "city": "Evansville",
+    "state": "IN",
+    "zip": "",
+    "from": "listing source",
+    "line": "208 NW 4th St., Evansville, IN"
+   },
+   "point": {
+    "lat": 37.973325,
+    "lon": -87.572605,
+    "match": "Exact"
+   }
+  },
+  "in-r17-the-block-bistro-grill": {
+   "site": {
+    "street": "115 W. Market St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46204",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "115 W. Market St., Indianapolis, IN, 46204",
+     "type": "Exact",
+     "matched": "115 W MARKET ST, INDIANAPOLIS, IN, 46204",
+     "lat": 39.76853,
+     "lon": -86.160937,
+     "tiger_line_id": "107991577",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "391002",
+     "block": "2063",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "115 W. Market St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46204",
+    "from": "listing source",
+    "line": "115 W. Market St., Indianapolis, IN 46204"
+   },
+   "point": {
+    "lat": 39.76853,
+    "lon": -86.160937,
+    "match": "Exact"
+   }
+  },
+  "in-r17-the-grub-house": {
+   "site": {
+    "street": "1953 N. College Ave.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "url": "https://www.visitindy.com/restaurants/features/black-owned/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1953 N. College Ave., Indianapolis, IN, 46202",
+     "type": "Exact",
+     "matched": "1953 N COLLEGE AVE, INDIANAPOLIS, IN, 46202",
+     "lat": 39.793101,
+     "lon": -86.144678,
+     "tiger_line_id": "107989936",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "390900",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1953 N. College Ave.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46202",
+    "from": "listing source",
+    "line": "1953 N. College Ave., Indianapolis, IN 46202"
+   },
+   "point": {
+    "lat": 39.793101,
+    "lon": -86.144678,
+    "match": "Exact"
+   }
+  },
+  "in-r17-through2eyes-indiana": {
+   "site": {
+    "street": "200 South Capitol Avenue, Suite 300",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46225",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitindy.com#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN",
+      "postalCode": "46225",
+      "streetAddress": "200 South Capitol Avenue, Suite 300"
+     },
+     "description": "Welcome to your guide for unique things to do in Indianapolis, IN! Browse the best Indy events, attractions, restaurants, shopping and hotels.",
+     "email": "AskAQuestion@VisitIndy.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "1282",
+      "url": "https://visit-indy.s3.amazonaws.com/images/main-images/skyline.jpg?v=1741633727",
+      "width": "1920"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "401",
+      "url": "https://visit-indy.s3.amazonaws.com/images/main-images/_600x600_fit_center-center_82_none/1146522/skyline.png?v=1796316437",
+      "width": "600"
+     },
+     "name": "Visit Indy",
+     "priceRange": "$",
+     "telephone": "+1-317-262-3000",
+     "url": "https://www.visitindy.com"
+    },
+    "url": "https://www.visitindy.com/directory/through2eyes-indiana/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 South Capitol Avenue, Suite 300, Indianapolis, IN, 46225",
+     "type": "Exact",
+     "matched": "200 S CAPITOL AVE, INDIANAPOLIS, IN, 46225",
+     "lat": 39.763653,
+     "lon": -86.161919,
+     "tiger_line_id": "657852197",
+     "side": "R",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "391001",
+     "block": "1084",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "200 South Capitol Avenue, Suite 300",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46225",
+    "from": "own website",
+    "line": "200 South Capitol Avenue, Suite 300, Indianapolis, IN 46225"
+   },
+   "point": {
+    "lat": 39.763653,
+    "lon": -86.161919,
+    "match": "Exact"
+   }
+  },
   "in-r6-african-african-american-historical-society-museum": {
    "site": {
     "street": "436 E. Douglas Avenue",
@@ -50016,49 +52291,6 @@
    "point": {
     "lat": 29.99275,
     "lon": -90.067641,
-    "match": "Exact"
-   }
-  },
-  "la-iberville-fcu": {
-   "site": {
-    "street": "57920 Fort Street",
-    "city": "Plaquemine",
-    "state": "LA",
-    "zip": "70764",
-    "how": "street address printed on the page",
-    "url": "https://ibervillefcu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "57920 Fort Street, Plaquemine, LA, 70764",
-     "type": "Exact",
-     "matched": "57920 FORT ST, PLAQUEMINE, LA, 70764",
-     "lat": 30.284748,
-     "lon": -91.232134,
-     "tiger_line_id": "85548940",
-     "side": "R",
-     "state_fips": "22",
-     "county_fips": "047",
-     "tract": "953102",
-     "block": "1051",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "57920 Fort Street",
-    "city": "Plaquemine",
-    "state": "LA",
-    "zip": "70764",
-    "from": "own website",
-    "line": "57920 Fort Street, Plaquemine, LA 70764"
-   },
-   "point": {
-    "lat": 30.284748,
-    "lon": -91.232134,
     "match": "Exact"
    }
   },
@@ -54822,49 +57054,6 @@
    "point": {
     "lat": 40.743604,
     "lon": -84.107837,
-    "match": "Exact"
-   }
-  },
-  "lima-library-rooms": {
-   "site": {
-    "street": "650 West Market Street",
-    "city": "Lima",
-    "state": "OH",
-    "zip": "45801",
-    "how": "street address printed on the page",
-    "url": "https://limalibrary.com/node/3630",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "650 West Market Street, Lima, OH, 45801",
-     "type": "Exact",
-     "matched": "650 W MARKET ST, LIMA, OH, 45801",
-     "lat": 40.740051,
-     "lon": -84.11495,
-     "tiger_line_id": "209548257",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "003",
-     "tract": "012900",
-     "block": "1022",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "650 West Market Street",
-    "city": "Lima",
-    "state": "OH",
-    "zip": "45801",
-    "from": "own website",
-    "line": "650 West Market Street, Lima, OH 45801"
-   },
-   "point": {
-    "lat": 40.740051,
-    "lon": -84.11495,
     "match": "Exact"
    }
   },
@@ -65788,49 +67977,6 @@
     "match": "Exact"
    }
   },
-  "mo-archcity-defenders": {
-   "site": {
-    "street": "5939 Goodfellow Blvd",
-    "city": "St. Louis",
-    "state": "MO",
-    "zip": "63147",
-    "how": "street address printed on the page",
-    "url": "https://www.archcitydefenders.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5939 Goodfellow Blvd, St. Louis, MO, 63147",
-     "type": "Exact",
-     "matched": "5939 GOODFELLOW BLVD, SAINT LOUIS, MO, 63147",
-     "lat": 38.714326,
-     "lon": -90.254186,
-     "tiger_line_id": "107591818",
-     "side": "L",
-     "state_fips": "29",
-     "county_fips": "510",
-     "tract": "107300",
-     "block": "1003",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "5939 Goodfellow Blvd",
-    "city": "St. Louis",
-    "state": "MO",
-    "zip": "63147",
-    "from": "own website",
-    "line": "5939 Goodfellow Blvd, St. Louis, MO 63147"
-   },
-   "point": {
-    "lat": 38.714326,
-    "lon": -90.254186,
-    "match": "Exact"
-   }
-  },
   "mo-black-archives-of-mid-america": {
    "site": {
     "street": "1722 E. 17th Terrace",
@@ -66682,6 +68828,358 @@
    "point": {
     "lat": 38.648373,
     "lon": -90.255294,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-18th-vine-jazz-district": {
+   "site": {
+    "street": "1111 Main St. , Suite 180",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64106",
+    "how": "street address printed on the page",
+    "url": "https://www.visitkc.com/explore/neighborhoods/18th-and-vine/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "1111 Main St. , Suite 180, Kansas City, MO, 64106",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "mo-r17-4theville": {
+   "site": {
+    "street": "4067 Lincoln Ave.",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63113",
+    "how": "street address printed on the page",
+    "url": "https://www.4theville.org/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "853430968",
+    "NAME": "4THEVILLE",
+    "STREET": "4067 LINCOLN AVE",
+    "CITY": "SAINT LOUIS",
+    "STATE": "MO",
+    "ZIP": "63113-3221",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202103",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "6",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "1749853",
+    "INCOME_AMT": "827205",
+    "REVENUE_AMT": "827205",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_mo.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4067 Lincoln Ave., St. Louis, MO, 63113",
+     "type": "Exact",
+     "matched": "4067 LINCOLN AVE, SAINT LOUIS, MO, 63113",
+     "lat": 38.65771,
+     "lon": -90.23209,
+     "tiger_line_id": "107596243",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "127700",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "4067 LINCOLN AVE, Saint Louis, MO, 63113",
+     "type": "Exact",
+     "matched": "4067 LINCOLN AVE, SAINT LOUIS, MO, 63113",
+     "lat": 38.65771,
+     "lon": -90.23209,
+     "tiger_line_id": "107596243",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "127700",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4067 Lincoln Ave.",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63113",
+    "from": "own website",
+    "line": "4067 Lincoln Ave., St. Louis, MO 63113"
+   },
+   "point": {
+    "lat": 38.65771,
+    "lon": -90.23209,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-african-american-heritage-trail-columbia": {
+   "site": {
+    "street": "300 South Providence Road",
+    "city": "Columbia",
+    "state": "MO",
+    "zip": "65203",
+    "how": "street address printed on the page",
+    "url": "https://www.visitcolumbiamo.com/directory/african-american-heritage-trail/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "300 South Providence Road, Columbia, MO, 65203",
+     "type": "Exact",
+     "matched": "300 S PROVIDENCE RD, COLUMBIA, MO, 65203",
+     "lat": 38.948845,
+     "lon": -92.334152,
+     "tiger_line_id": "639707180",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "019",
+     "tract": "000500",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "300 South Providence Road",
+    "city": "Columbia",
+    "state": "MO",
+    "zip": "65203",
+    "from": "own website",
+    "line": "300 South Providence Road, Columbia, MO 65203"
+   },
+   "point": {
+    "lat": 38.948845,
+    "lon": -92.334152,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-chuck-berry-house": {
+   "site": {
+    "street": "3137 Whittier Street",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63115",
+    "url": "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/08001179.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3137 Whittier Street, St. Louis, MO, 63115",
+     "type": "Exact",
+     "matched": "3137 WHITTIER ST, SAINT LOUIS, MO, 63115",
+     "lat": 38.662996,
+     "lon": -90.231984,
+     "tiger_line_id": "636510988",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "110300",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3137 Whittier Street",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63115",
+    "from": "listing source",
+    "line": "3137 Whittier Street, St. Louis, MO 63115"
+   },
+   "point": {
+    "lat": 38.662996,
+    "lon": -90.231984,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-gem-theater": {
+   "site": {
+    "street": "1615 E 18th St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "url": "https://www.visitkc.com/listings/gem-theater",
+    "read": "2026-11-23"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1615 E 18th St., Kansas City, MO, 64108",
+     "type": "Exact",
+     "matched": "1615 E 18TH ST, KANSAS CITY, MO, 64108",
+     "lat": 39.091166,
+     "lon": -94.563133,
+     "tiger_line_id": "91449047",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "095",
+     "tract": "016100",
+     "block": "1005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1615 E 18th St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "from": "listing source",
+    "line": "1615 E 18th St., Kansas City, MO 64108"
+   },
+   "point": {
+    "lat": 39.091166,
+    "lon": -94.563133,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-the-blue-room": {
+   "site": {
+    "street": "1600 E. 18th St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "http://schema.org/",
+     "@type": "LocalBusiness",
+     "@id": "www.visitkc.com",
+     "name": "The Blue Room",
+     "brand": "Visit KC - The Blue Room",
+     "description": "A swinging jazz nightclub exhibiting authentic artifacts and featuring the finest in both Kansas City’s live jazz entertainment and national artists on Mon.",
+     "image": "https://www.visitkc.com/uploads/2025/02/8ab21b25-e4aa-419a-b271-641d565a740f.jpg",
+     "logo": "https://www.visitkc.com/uploads/site/logo.svg",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1600 E. 18th St.",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64108",
+      "addressCountry": "US"
+     },
+     "url": "https://www.visitkc.com/listings/the-blue-room/",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "39.091226",
+      "longitude": "-94.563315"
+     },
+     "hasMap": "https://www.google.com/maps/search/The%20Blue%20Room/@39.091226,-94.563315,18z",
+     "telephone": "+18164742929",
+     "sameAs": [
+      "https://americanjazzmuseum.org/the-blue-room",
+      "https://www.google.com/maps/search/The%20Blue%20Room/@39.091226,-94.563315,18z"
+     ]
+    },
+    "url": "https://www.visitkc.com/listings/the-blue-room/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1600 E. 18th St., Kansas City, MO, 64108",
+     "type": "Exact",
+     "matched": "1600 E 18TH ST, KANSAS CITY, MO, 64108",
+     "lat": 39.091286,
+     "lon": -94.563282,
+     "tiger_line_id": "91449047",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "095",
+     "tract": "016100",
+     "block": "2070",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1600 E. 18th St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "from": "own website",
+    "line": "1600 E. 18th St., Kansas City, MO 64108"
+   },
+   "point": {
+    "lat": 39.091286,
+    "lon": -94.563282,
+    "match": "Exact"
+   }
+  },
+  "mo-r17-vine-street-brewing-co": {
+   "site": {
+    "street": "2010 Vine St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "url": "https://www.visitkc.com/listings/vine-street-brewing-co/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2010 Vine St., Kansas City, MO, 64108",
+     "type": "Exact",
+     "matched": "2010 VINE ST, KANSAS CITY, MO, 64108",
+     "lat": 39.088188,
+     "lon": -94.563569,
+     "tiger_line_id": "91449558",
+     "side": "R",
+     "state_fips": "29",
+     "county_fips": "095",
+     "tract": "016100",
+     "block": "1026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2010 Vine St.",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64108",
+    "from": "listing source",
+    "line": "2010 Vine St., Kansas City, MO 64108"
+   },
+   "point": {
+    "lat": 39.088188,
+    "lon": -94.563569,
     "match": "Exact"
    }
   },
@@ -69317,6 +71815,464 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "ms-r17-alamo-theatre": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/alamo-theatre/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-big-apple-inn": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/big-apple-inn-farish-street/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-farish-street-historic-district": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/farish-street-historic-district/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-hill-holly-building": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/hill-holly-building/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-johnny-t-s-bistro-blues": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/johnny-ts-bistro-blues/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-medgar-evers-library-and-statue": {
+   "site": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.visitjackson.com #creator",
+     "@type": "Organization",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Jackson",
+      "addressRegion": "Mississippi",
+      "postalCode": "39201",
+      "streetAddress": "308 East Pearl Street, Suite 301"
+     },
+     "email": "info@visitjackson.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "306",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/CWS_Logo_Stacked_FullColor.svg?v=1632354882",
+      "width": "360"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "510",
+      "url": "https://visit-jackson.s3.amazonaws.com/images/icons/_600x600_fit_center-center_82_none/454334/CWS_Logo_Stacked_FullColor.jpg?v=1796840840",
+      "width": "600"
+     },
+     "name": "Visit Jackson",
+     "telephone": "800-354-7695",
+     "url": "https://www.visitjackson.com"
+    },
+    "url": "https://www.visitjackson.com/directory/medgar-evers-library-statue/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "308 East Pearl Street, Suite 301, Jackson, MS, 39201",
+     "type": "Exact",
+     "matched": "308 E PEARL ST, JACKSON, MS, 39201",
+     "lat": 32.298711,
+     "lon": -90.184194,
+     "tiger_line_id": "65372574",
+     "side": "L",
+     "state_fips": "28",
+     "county_fips": "049",
+     "tract": "002700",
+     "block": "2065",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "308 East Pearl Street, Suite 301",
+    "city": "Jackson",
+    "state": "MS",
+    "zip": "39201",
+    "from": "own website",
+    "line": "308 East Pearl Street, Suite 301, Jackson, MS 39201"
+   },
+   "point": {
+    "lat": 32.298711,
+    "lon": -90.184194,
+    "match": "Exact"
+   }
+  },
+  "ms-r17-st-joseph-catholic-church": {
+   "irs_bmf": {
+    "EIN": "640867648",
+    "NAME": "ST JOSEPH CATHOLIC CHURCH",
+    "CITY": "MERIDIAN",
+    "STATE": "MS",
+    "ZIP": "39302-0532",
+    "GROUP": "0928",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "1700",
+    "RULING": "194603",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "031150120",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ms.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "ms-rust-college": {
    "irs_bmf": {
     "EIN": "640303805",
@@ -71795,6 +74751,334 @@
    "point": {
     "lat": 35.889563,
     "lon": -78.748739,
+    "match": "Exact"
+   }
+  },
+  "nc-r17-bimb-cultural-arts-festival": {
+   "site": {
+    "street": "212 W Main St #101",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.discoverdurham.com/#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Durham",
+      "addressRegion": "NC",
+      "postalCode": "27701",
+      "streetAddress": "212 W Main St #101"
+     },
+     "email": "admin@discoverdurham.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "612",
+      "url": "https://durham-2026.s3.amazonaws.com/images/logos/Durham_Logo-Primary-Black.svg?v=1774015322",
+      "width": "792"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "464",
+      "width": "600"
+     },
+     "name": "Discover Durham",
+     "priceRange": "$",
+     "telephone": "+1-919-687-0288",
+     "url": "https://www.discoverdurham.com/"
+    },
+    "url": "https://www.discoverdurham.com/community-culture/black-stories/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "212 W Main St #101, Durham, NC, 27701",
+     "type": "Exact",
+     "matched": "212 W MAIN ST, DURHAM, NC, 27701",
+     "lat": 35.99581,
+     "lon": -78.901931,
+     "tiger_line_id": "71739610",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "002200",
+     "block": "2051",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "212 W Main St #101",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "from": "own website",
+    "line": "212 W Main St #101, Durham, NC 27701"
+   },
+   "point": {
+    "lat": 35.99581,
+    "lon": -78.901931,
+    "match": "Exact"
+   }
+  },
+  "nc-r17-black-wall-street-west-parrish-street": {
+   "site": {
+    "street": "212 W Main St #101",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "how": "schema.org address on the page",
+    "node": {
+     "@id": "https://www.discoverdurham.com/#creator",
+     "@type": "TouristInformationCenter",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Durham",
+      "addressRegion": "NC",
+      "postalCode": "27701",
+      "streetAddress": "212 W Main St #101"
+     },
+     "email": "admin@discoverdurham.com",
+     "image": {
+      "@type": "ImageObject",
+      "height": "612",
+      "url": "https://durham-2026.s3.amazonaws.com/images/logos/Durham_Logo-Primary-Black.svg?v=1774015322",
+      "width": "792"
+     },
+     "logo": {
+      "@type": "ImageObject",
+      "height": "464",
+      "width": "600"
+     },
+     "name": "Discover Durham",
+     "priceRange": "$",
+     "telephone": "+1-919-687-0288",
+     "url": "https://www.discoverdurham.com/"
+    },
+    "url": "https://www.discoverdurham.com/blog/durhams-parrish-street-a-legacy-of-black-wall-street/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "212 W Main St #101, Durham, NC, 27701",
+     "type": "Exact",
+     "matched": "212 W MAIN ST, DURHAM, NC, 27701",
+     "lat": 35.99581,
+     "lon": -78.901931,
+     "tiger_line_id": "71739610",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "002200",
+     "block": "2051",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "212 W Main St #101",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "from": "own website",
+    "line": "212 W Main St #101, Durham, NC 27701"
+   },
+   "point": {
+    "lat": 35.99581,
+    "lon": -78.901931,
+    "match": "Exact"
+   }
+  },
+  "nc-r17-bull-city-music-school": {
+   "site": {
+    "street": "3329 Durham-Chapel Hill Boulevard",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27707",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Bull City Music School",
+     "url": "https://www.bullcitymusicschool.com",
+     "image": "https://static.wixstatic.com/media/5ed706_9383f5d9ec5944ba92d8d03742215ddb~mv2.jpg",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Durham",
+      "addressRegion": "NC",
+      "postalCode": "27707",
+      "streetAddress": "3329 Durham-Chapel Hill Boulevard"
+     },
+     "telephone": "+ 919-423-5701"
+    },
+    "url": "https://bullcitymusicschool.com",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "3329 Durham-Chapel Hill Boulevard, Durham, NC, 27707",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "nc-r17-durham-family-medicine": {
+   "site": {
+    "street": "2400 Broad Street, Suite 1",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27704",
+    "how": "street address printed on the page",
+    "url": "https://durhamfamilymedicine.net",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "2400 Broad Street, Suite 1, Durham, NC, 27704",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "nc-r17-ellis-d-jones-sons-funeral-directors": {
+   "site": {
+    "street": "419 Dowd Street",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "name": "Ellis D. Jones & Sons, Inc.",
+     "url": "https://www.ellisdjones.com",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "United States",
+      "addressLocality": "Durham",
+      "addressRegion": "NC",
+      "postalCode": "27701",
+      "streetAddress": "419 Dowd Street"
+     },
+     "email": "info@ellisdjones.com",
+     "telephone": "(919) 688-1323",
+     "faxNumber": "(919) 688-1324",
+     "image": "https://d1cq4ou4t4y4do.cloudfront.net/images/no-logo-image.png",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "36.0005454000000000",
+      "longitude": "-78.8906667999999900"
+     }
+    },
+    "url": "https://ellisdjones.com",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "419 Dowd Street, Durham, NC, 27701",
+     "type": "Exact",
+     "matched": "419 DOWD ST, DURHAM, NC, 27701",
+     "lat": 36.000405,
+     "lon": -78.891438,
+     "tiger_line_id": "71741741",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "000900",
+     "block": "2016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "419 Dowd Street",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27701",
+    "from": "own website",
+    "line": "419 Dowd Street, Durham, NC 27701"
+   },
+   "point": {
+    "lat": 36.000405,
+    "lon": -78.891438,
+    "match": "Exact"
+   }
+  },
+  "nc-r17-walltown-children-s-theatre": {
+   "irs_bmf": {
+    "EIN": "562214825",
+    "NAME": "WALLTOWN CHILDRENS THEATRE",
+    "STREET": "1225 BERKELEY ST",
+    "CITY": "DURHAM",
+    "STATE": "NC",
+    "ZIP": "27705-3530",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "200205",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "383398",
+    "INCOME_AMT": "549312",
+    "REVENUE_AMT": "549312",
+    "NTEE_CD": "O99",
+    "SORT_NAME": "HENDERSON JOSEPH",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "1225 BERKELEY ST, Durham, NC, 27705",
+     "type": "Exact",
+     "matched": "1225 BERKELEY ST, DURHAM, NC, 27705",
+     "lat": 36.017707,
+     "lon": -78.915547,
+     "tiger_line_id": "71738780",
+     "side": "L",
+     "state_fips": "37",
+     "county_fips": "063",
+     "tract": "000301",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1225 BERKELEY ST",
+    "city": "Durham",
+    "state": "NC",
+    "zip": "27705",
+    "from": "IRS record",
+    "line": "1225 BERKELEY ST, Durham, NC 27705"
+   },
+   "point": {
+    "lat": 36.017707,
+    "lon": -78.915547,
     "match": "Exact"
    }
   },
@@ -87380,15 +90664,6 @@
    }
   },
   "oh-adams-genealogical-society": {
-   "site": {
-    "street": "212 East Sparks Street",
-    "city": "West Union",
-    "state": "OH",
-    "zip": "45693",
-    "how": "street address printed on the page",
-    "url": "https://adamscolibrary.org/findinfo/genealogy",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "311011705",
     "NAME": "ADAMS COUNTY GENEALOGICAL SOCIETY INC",
@@ -87418,38 +90693,6 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "212 East Sparks Street, West Union, OH, 45693",
-     "type": "Exact",
-     "matched": "212 E SPARKS ST, WEST UNION, OH, 45693",
-     "lat": 38.798048,
-     "lon": -83.544186,
-     "tiger_line_id": "100850959",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "001",
-     "tract": "770400",
-     "block": "2031",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "212 East Sparks Street",
-    "city": "West Union",
-    "state": "OH",
-    "zip": "45693",
-    "from": "own website",
-    "line": "212 East Sparks Street, West Union, OH 45693"
-   },
-   "point": {
-    "lat": 38.798048,
-    "lon": -83.544186,
-    "match": "Exact"
    }
   },
   "oh-adelphi-bank": {
@@ -95631,49 +98874,6 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
-  "oh-perry-county-district-library-rooms": {
-   "site": {
-    "street": "117 S. Jackson Street",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "how": "street address printed on the page",
-    "url": "https://pcdl.org/node/102",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
-     "type": "Exact",
-     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
-     "lat": 39.713817,
-     "lon": -82.205983,
-     "tiger_line_id": "37366371",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "127",
-     "tract": "966200",
-     "block": "4017",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "117 S. Jackson Street",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "from": "own website",
-    "line": "117 S. Jackson Street, New Lexington, OH 43764"
-   },
-   "point": {
-    "lat": 39.713817,
-    "lon": -82.205983,
-    "match": "Exact"
-   }
-  },
   "oh-perry-county-health": {
    "site": {
     "street": "2235 OH-13",
@@ -95739,49 +98939,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
-   }
-  },
-  "oh-perry-county-ogs-collection": {
-   "site": {
-    "street": "117 S. Jackson Street",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "how": "street address printed on the page",
-    "url": "https://www.pcdl.org/content/genealogy-local-history-collection-pcdl",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
-     "type": "Exact",
-     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
-     "lat": 39.713817,
-     "lon": -82.205983,
-     "tiger_line_id": "37366371",
-     "side": "R",
-     "state_fips": "39",
-     "county_fips": "127",
-     "tract": "966200",
-     "block": "4017",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "117 S. Jackson Street",
-    "city": "New Lexington",
-    "state": "OH",
-    "zip": "43764",
-    "from": "own website",
-    "line": "117 S. Jackson Street, New Lexington, OH 43764"
-   },
-   "point": {
-    "lat": 39.713817,
-    "lon": -82.205983,
-    "match": "Exact"
    }
   },
   "oh-plymc-genealogy": {
@@ -106074,6 +109231,328 @@
     "match": "Exact"
    }
   },
+  "ri-r17-bowen-s-wharf-slave-history-medallion": {
+   "site": {
+    "street": "74 Spring Street",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "02840",
+    "url": "https://rishm.org/newport-county/newport/bowens-wharf-newport/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "74 Spring Street, Newport, RI, 02840",
+     "type": "Exact",
+     "matched": "74 SPRING ST, NEWPORT, RI, 02840",
+     "lat": 41.489064,
+     "lon": -71.312708,
+     "tiger_line_id": "47349165",
+     "side": "L",
+     "state_fips": "44",
+     "county_fips": "005",
+     "tract": "040700",
+     "block": "3011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "74 Spring Street",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "02840",
+    "from": "listing source",
+    "line": "74 Spring Street, Newport, RI 02840"
+   },
+   "point": {
+    "lat": 41.489064,
+    "lon": -71.312708,
+    "match": "Exact"
+   }
+  },
+  "ri-r17-edward-w-kane-martha-j-wallace-center-for-black-history": {
+   "site": {
+    "street": "17 Broadway",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "",
+    "url": "https://www.discovernewport.org/deep-blue/history-retold/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "17 Broadway, Newport, RI, ",
+     "type": "Exact",
+     "matched": "17 BROADWAY, NEWPORT, RI, 02840",
+     "lat": 41.490891,
+     "lon": -71.312644,
+     "tiger_line_id": "47349158",
+     "side": "R",
+     "state_fips": "44",
+     "county_fips": "005",
+     "tract": "041000",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "17 Broadway",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "",
+    "from": "listing source",
+    "line": "17 Broadway, Newport, RI"
+   },
+   "point": {
+    "lat": 41.490891,
+    "lon": -71.312644,
+    "match": "Exact"
+   }
+  },
+  "ri-r17-linden-place-slave-history-medallion": {
+   "site": {
+    "street": "500 Hope Street",
+    "city": "Bristol",
+    "state": "RI",
+    "zip": "02809",
+    "url": "https://rishm.org/bristol-county/bristol/linden-place-bristol/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Hope Street, Bristol, RI, 02809",
+     "type": "Exact",
+     "matched": "500 HOPE ST, BRISTOL, RI, 02809",
+     "lat": 41.670673,
+     "lon": -71.276576,
+     "tiger_line_id": "46480928",
+     "side": "R",
+     "state_fips": "44",
+     "county_fips": "001",
+     "tract": "030700",
+     "block": "4014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Hope Street",
+    "city": "Bristol",
+    "state": "RI",
+    "zip": "02809",
+    "from": "listing source",
+    "line": "500 Hope Street, Bristol, RI 02809"
+   },
+   "point": {
+    "lat": 41.670673,
+    "lon": -71.276576,
+    "match": "Exact"
+   }
+  },
+  "ri-r17-providence-cultural-equity-initiative": {
+   "irs_bmf": {
+    "EIN": "833864570",
+    "NAME": "PROVIDENCE CULTURAL EQUITY INITIATIVE",
+    "STREET": "669 ELMWOOD AVE UNIT B9",
+    "CITY": "PROVIDENCE",
+    "STATE": "RI",
+    "ZIP": "02907-3363",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202509",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202412",
+    "ASSET_CD": "2",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "18924",
+    "INCOME_AMT": "146685",
+    "REVENUE_AMT": "146685",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "INSTITUTE FOR SOCIAL COHESION",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ri.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "669 ELMWOOD AVE UNIT B9, Providence, RI, 02907",
+     "type": "Exact",
+     "matched": "669 ELMWOOD AVE, PROVIDENCE, RI, 02907",
+     "lat": 41.793975,
+     "lon": -71.42412,
+     "tiger_line_id": "47515296",
+     "side": "R",
+     "state_fips": "44",
+     "county_fips": "007",
+     "tract": "000200",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "669 ELMWOOD AVE UNIT B9",
+    "city": "Providence",
+    "state": "RI",
+    "zip": "02907",
+    "from": "IRS record",
+    "line": "669 ELMWOOD AVE UNIT B9, Providence, RI 02907"
+   },
+   "point": {
+    "lat": 41.793975,
+    "lon": -71.42412,
+    "match": "Exact"
+   }
+  },
+  "ri-r17-stages-of-freedom": {
+   "site": {
+    "street": "225 Dyer Street, 3rd Floor",
+    "city": "Providence",
+    "state": "RI",
+    "zip": "02903",
+    "url": "https://www.stagesoffreedom.org/",
+    "read": "2026-12-13"
+   },
+   "irs_bmf": {
+    "EIN": "200027676",
+    "NAME": "STAGES OF FREEDOM",
+    "STREET": "101 DYER STREET",
+    "CITY": "PROVIDENCE",
+    "STATE": "RI",
+    "ZIP": "02903-3926",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202305",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "471722",
+    "INCOME_AMT": "216000",
+    "REVENUE_AMT": "216000",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ri.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "225 Dyer Street, 3rd Floor, Providence, RI, 02903",
+     "type": "Exact",
+     "matched": "225 DYER ST, PROVIDENCE, RI, 02903",
+     "lat": 41.822123,
+     "lon": -71.408289,
+     "tiger_line_id": "645439226",
+     "side": "L",
+     "state_fips": "44",
+     "county_fips": "007",
+     "tract": "000800",
+     "block": "3051",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "101 DYER STREET, Providence, RI, 02903",
+     "type": "Exact",
+     "matched": "101 DYER ST, PROVIDENCE, RI, 02903",
+     "lat": 41.822951,
+     "lon": -71.408383,
+     "tiger_line_id": "658220282",
+     "side": "R",
+     "state_fips": "44",
+     "county_fips": "007",
+     "tract": "000800",
+     "block": "3022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "225 Dyer Street, 3rd Floor",
+    "city": "Providence",
+    "state": "RI",
+    "zip": "02903",
+    "from": "listing source",
+    "line": "225 Dyer Street, 3rd Floor, Providence, RI 02903"
+   },
+   "point": {
+    "lat": 41.822123,
+    "lon": -71.408289,
+    "match": "Exact"
+   }
+  },
+  "ri-r17-unbound-freedom-making-in-newport-black-history-walking-tour": {
+   "site": {
+    "street": "82 Touro Street",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "02840",
+    "how": "street address printed on the page",
+    "url": "https://newporthistory.org/tours/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "82 Touro Street, Newport, RI, 02840",
+     "type": "Exact",
+     "matched": "82 TOURO ST, NEWPORT, RI, 02840",
+     "lat": 41.489283,
+     "lon": -71.311989,
+     "tiger_line_id": "47349178",
+     "side": "L",
+     "state_fips": "44",
+     "county_fips": "005",
+     "tract": "040700",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "82 Touro Street",
+    "city": "Newport",
+    "state": "RI",
+    "zip": "02840",
+    "from": "own website",
+    "line": "82 Touro Street, Newport, RI 02840"
+   },
+   "point": {
+    "lat": 41.489283,
+    "lon": -71.311989,
+    "match": "Exact"
+   }
+  },
   "ri-rhode-island-black-film-festival": {
    "irs_bmf": {
     "EIN": "852010855",
@@ -111720,15 +115199,6 @@
    }
   },
   "tn-nbmbaa-memphis-chapter": {
-   "site": {
-    "street": "3475 Central Ave.",
-    "city": "Memphis",
-    "state": "TN",
-    "zip": "38111",
-    "how": "street address printed on the page",
-    "url": "https://www.nbmbaamemphis.org/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "621569556",
     "NAME": "NATIONAL BLACK MBA ASSOCIATION INC-MEMPHIS CHAPTER",
@@ -111758,38 +115228,6 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tn.csv",
     "_street_left_out": "small group; its IRS address may be a home"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "3475 Central Ave., Memphis, TN, 38111",
-     "type": "Exact",
-     "matched": "3475 CENTRAL AVE, MEMPHIS, TN, 38111",
-     "lat": 35.123168,
-     "lon": -89.946504,
-     "tiger_line_id": "72915946",
-     "side": "R",
-     "state_fips": "47",
-     "county_fips": "157",
-     "tract": "007200",
-     "block": "1000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "3475 Central Ave.",
-    "city": "Memphis",
-    "state": "TN",
-    "zip": "38111",
-    "from": "own website",
-    "line": "3475 Central Ave., Memphis, TN 38111"
-   },
-   "point": {
-    "lat": 35.123168,
-    "lon": -89.946504,
-    "match": "Exact"
    }
   },
   "tn-ncbw-chattanooga": {
@@ -115959,6 +119397,49 @@
    "point": {
     "lat": 33.027288,
     "lon": -96.711657,
+    "match": "Exact"
+   }
+  },
+  "tx-oak-cliff-christian-fcu": {
+   "site": {
+    "street": "1130 W. Camp Wisdom Road",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75232",
+    "how": "street address printed on the page",
+    "url": "https://occfcu.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1130 W. Camp Wisdom Road, Dallas, TX, 75232",
+     "type": "Exact",
+     "matched": "1130 W CAMP WISDOM RD, DALLAS, TX, 75232",
+     "lat": 32.662011,
+     "lon": -96.840538,
+     "tiger_line_id": "102952882",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "011101",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1130 W. Camp Wisdom Road",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75232",
+    "from": "own website",
+    "line": "1130 W. Camp Wisdom Road, Dallas, TX 75232"
+   },
+   "point": {
+    "lat": 32.662011,
+    "lon": -96.840538,
     "match": "Exact"
    }
   },
@@ -130220,6 +133701,346 @@
     "match": "Exact"
    }
   },
+  "wi-r17-black-arts-fest-mke": {
+   "irs_bmf": {
+    "EIN": "825378701",
+    "NAME": "BLACK ARTS FEST MKE INC",
+    "CITY": "MILWAUKEE",
+    "STATE": "WI",
+    "ZIP": "53202-5836",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202206",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "A60",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "wi-r17-delicious-bites": {
+   "site": {
+    "street": "648 N. Plankinton Avenue, Suite 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitmilwaukee.org/#organization",
+     "name": "VISIT Milwaukee",
+     "url": "https://www.visitmilwaukee.org/",
+     "telephone": "4142733950",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "648 N. Plankinton Avenue, Suite 220",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "Wisconsin",
+      "postalCode": "53203"
+     }
+    },
+    "url": "https://www.visitmilwaukee.org/listing/delicious-bites/8491/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N. Plankinton Avenue, Suite 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r17-dr-james-cameron-pamphlet-collection-milwaukee-public-librar": {
+   "site": {
+    "street": "814 W. Wisconsin Avenue",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53233",
+    "how": "street address printed on the page",
+    "url": "https://mpl.org/special_collections/images/index.php?slug=dr-james-cameron-pamphlet-collection",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "814 W. Wisconsin Avenue, Milwaukee, WI, 53233",
+     "type": "Exact",
+     "matched": "814 W WISCONSIN AVE, MILWAUKEE, WI, 53233",
+     "lat": 43.038871,
+     "lon": -87.921949,
+     "tiger_line_id": "77741398",
+     "side": "R",
+     "state_fips": "55",
+     "county_fips": "079",
+     "tract": "186400",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "814 W. Wisconsin Avenue",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53233",
+    "from": "own website",
+    "line": "814 W. Wisconsin Avenue, Milwaukee, WI 53233"
+   },
+   "point": {
+    "lat": 43.038871,
+    "lon": -87.921949,
+    "match": "Exact"
+   }
+  },
+  "wi-r17-honeybee-sage-apothecary-wellness-cafe": {
+   "site": {
+    "street": "648 N Plankinton Ave, Ste 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "street address printed on the page",
+    "url": "https://www.visitmilwaukee.org/listing/honeybee-sage-apothecary-%26-wellness-cafe/8870/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N Plankinton Ave, Ste 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r17-joy-cleaners": {
+   "site": {
+    "street": "9122 W North Ave",
+    "city": "Wauwatosa",
+    "state": "WI",
+    "zip": "53226",
+    "how": "street address printed on the page",
+    "url": "https://www.joycleaners.net/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9122 W North Ave, Wauwatosa, WI, 53226",
+     "type": "Exact",
+     "matched": "9122 W NORTH AVE, WAUWATOSA, WI, 53226",
+     "lat": 43.060513,
+     "lon": -88.026551,
+     "tiger_line_id": "77728368",
+     "side": "R",
+     "state_fips": "55",
+     "county_fips": "079",
+     "tract": "090700",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "9122 W North Ave",
+    "city": "Wauwatosa",
+    "state": "WI",
+    "zip": "53226",
+    "from": "own website",
+    "line": "9122 W North Ave, Wauwatosa, WI 53226"
+   },
+   "point": {
+    "lat": 43.060513,
+    "lon": -88.026551,
+    "match": "Exact"
+   }
+  },
+  "wi-r17-mke-black": {
+   "irs_bmf": {
+    "EIN": "844268246",
+    "NAME": "MKE BLACK INCORPORATED",
+    "CITY": "MILWAUKEE",
+    "STATE": "WI",
+    "ZIP": "53212-2065",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202010",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "2",
+    "INCOME_CD": "3",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "13101",
+    "INCOME_AMT": "26138",
+    "REVENUE_AMT": "26138",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "wi-r17-no-studios-n-studios": {
+   "site": {
+    "street": "1037 W. McKinley Avenue",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53205",
+    "url": "https://www.nostudios.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1037 W. McKinley Avenue, Milwaukee, WI, 53205",
+     "type": "Exact",
+     "matched": "1037 W MCKINLEY AVE, MILWAUKEE, WI, 53205",
+     "lat": 43.04706,
+     "lon": -87.924853,
+     "tiger_line_id": "618718844",
+     "side": "L",
+     "state_fips": "55",
+     "county_fips": "079",
+     "tract": "014100",
+     "block": "1043",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1037 W. McKinley Avenue",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53205",
+    "from": "listing source",
+    "line": "1037 W. McKinley Avenue, Milwaukee, WI 53205"
+   },
+   "point": {
+    "lat": 43.04706,
+    "lon": -87.924853,
+    "match": "Exact"
+   }
+  },
+  "wi-r17-richard-and-erna-flagg-collection-of-haitian-art-milwaukee-a": {
+   "site": {
+    "street": "648 N Plankinton Ave, Ste 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "street address printed on the page",
+    "url": "https://www.visitmilwaukee.org/listing/milwaukee-art-museum/506/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N Plankinton Ave, Ste 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r17-style-pop-cafe": {
+   "site": {
+    "street": "648 N Plankinton Ave, Ste 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "street address printed on the page",
+    "url": "https://www.visitmilwaukee.org/listing/style-pop-cafe/8398/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N Plankinton Ave, Ste 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r17-unfinished-legacy": {
+   "site": {
+    "street": "648 N. Plankinton Avenue, Suite 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitmilwaukee.org/#organization",
+     "name": "VISIT Milwaukee",
+     "url": "https://www.visitmilwaukee.org/",
+     "telephone": "4142733950",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "648 N. Plankinton Avenue, Suite 220",
+      "addressLocality": "Milwaukee",
+      "addressRegion": "Wisconsin",
+      "postalCode": "53203"
+     }
+    },
+    "url": "https://www.visitmilwaukee.org/plan-a-visit/trip-ideas-itineraries/jonathan-newby/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N. Plankinton Avenue, Suite 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "wi-r17-wisconsin-black-historical-society-museum": {
+   "site": {
+    "street": "648 N Plankinton Ave, Ste 220",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53203",
+    "how": "street address printed on the page",
+    "url": "https://www.visitmilwaukee.org/listing/wisconsin-black-historical-society-and-museum/6188/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "648 N Plankinton Ave, Ste 220, Milwaukee, WI, 53203",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
   "wi-sickle-cell-warriors-of-wisconsin": {
    "irs_bmf": {
     "EIN": "814783287",
@@ -130285,15 +134106,6 @@
    }
   },
   "wi-urban-league-greater-madison": {
-   "site": {
-    "street": "2352 S Park St",
-    "city": "Madison",
-    "state": "WI",
-    "zip": "53713",
-    "how": "street address printed on the page",
-    "url": "https://www.ulgm.org/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "391098146",
     "NAME": "URBAN LEAGUE OF GREATER MADISON INC",
@@ -130325,23 +134137,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "2352 S Park St, Madison, WI, 53713",
-     "type": "Exact",
-     "matched": "2352 S PARK ST, MADISON, WI, 53713",
-     "lat": 43.040323,
-     "lon": -89.394092,
-     "tiger_line_id": "647209191",
-     "side": "R",
-     "state_fips": "55",
-     "county_fips": "025",
-     "tract": "001401",
-     "block": "3012",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "Match",
      "input": "2222 S PARK ST STE 200, Madison, WI, 53713",
@@ -130361,16 +134156,16 @@
     }
    },
    "address": {
-    "street": "2352 S Park St",
+    "street": "2222 S PARK ST STE 200",
     "city": "Madison",
     "state": "WI",
     "zip": "53713",
-    "from": "own website",
-    "line": "2352 S Park St, Madison, WI 53713"
+    "from": "IRS record",
+    "line": "2222 S PARK ST STE 200, Madison, WI 53713"
    },
    "point": {
-    "lat": 43.040323,
-    "lon": -89.394092,
+    "lat": 43.041542,
+    "lon": -89.394108,
     "match": "Exact"
    }
   },
@@ -131051,6 +134846,49 @@
     "lat": 42.851098,
     "lon": -106.320855,
     "match": "Exact"
+   }
+  },
+  "wy-wyoming-state-archives": {
+   "site": {
+    "street": "2301 Central Avenue",
+    "city": "Cheyenne",
+    "state": "WY",
+    "zip": "82002",
+    "how": "street address printed on the page",
+    "url": "https://wyospcr.wyo.gov/index.php/our-programs/wyoming-state-archives",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2301 Central Avenue, Cheyenne, WY, 82002",
+     "type": "Non_Exact",
+     "matched": "2301 CENTRAL AVE, CHEYENNE, WY, 82001",
+     "lat": 41.139394,
+     "lon": -104.818137,
+     "tiger_line_id": "160149339",
+     "side": "R",
+     "state_fips": "56",
+     "county_fips": "021",
+     "tract": "000702",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2301 Central Avenue",
+    "city": "Cheyenne",
+    "state": "WY",
+    "zip": "82002",
+    "from": "own website",
+    "line": "2301 Central Avenue, Cheyenne, WY 82002"
+   },
+   "point": {
+    "lat": 41.139394,
+    "lon": -104.818137,
+    "match": "Non_Exact"
    }
   },
   "youngstown-east-side-east-library": {
