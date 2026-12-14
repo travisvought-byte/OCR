@@ -6569,5 +6569,323 @@
    "city": "Galveston",
    "state": "TX"
   }
+ },
+ {
+  "id": "tx-r12-emancipation-park-huntsville",
+  "name": "Emancipation Park (Huntsville)",
+  "place": "Huntsville, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park where Juneteenth has been celebrated since 1915, about a mile from the Samuel Walker Houston Museum. The state historical commission's African American heritage guide lists it.",
+  "who": "Texas families, students and visitors",
+  "start": "Look for local Juneteenth events held at the park.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-african-american-cultural-and-heritage-facility",
+  "name": "African American Cultural and Heritage Facility",
+  "place": "Austin, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and visitor space that presents the history of East Austin's Black cultural district. The state historical commission's guide lists it at 912 E. 11th St.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "912 E. 11th St.",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r12-dedrick-hamilton-house",
+  "name": "Dedrick-Hamilton House",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A house built around 1880 that now serves as a visitor center and art studio in East Austin's Black cultural district, according to the state historical commission's heritage guide.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-king-tears-mortuary",
+  "name": "King-Tears Mortuary",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A mortuary building designed by John S. Chase, Texas' first licensed Black architect. The state historical commission's guide lists it at 1300 E. 12th St.",
+  "who": "Texas families, students and visitors",
+  "start": "View it from the street; it is a historic building, not a museum.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1300 E. 12th St.",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r12-oakwood-cemetery",
+  "name": "Oakwood Cemetery",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A city cemetery with a large section of unmarked African American graves. The state historical commission lists it at 1601 Navasota St.",
+  "who": "Texas families, students and visitors",
+  "start": "Visit during cemetery hours and check the city's cemetery page for rules.",
+  "phone": "",
+  "url": "https://texastimetravel.com/directory/oakwood-cemetery-2/",
+  "source": "https://texastimetravel.com/cultural-heritage/african-american-heritage/?page=2&pg=2",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1601 Navasota Street",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78702"
+  }
+ },
+ {
+  "id": "tx-r12-sweet-home-missionary-baptist-church",
+  "name": "Sweet Home Missionary Baptist Church",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic church in Clarksville, the freedmen's settlement founded in 1871. The state historical commission lists it at 1725 W. 11th St.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://texastimetravel.com/directory/sweet-home-missionary-baptist-church/",
+  "source": "https://texastimetravel.com/cultural-heritage/african-american-heritage/?page=3&pg=2",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1725 W 11th Street",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78703"
+  }
+ },
+ {
+  "id": "tx-r12-cephas-house",
+  "name": "Cephas House",
+  "place": "San Marcos, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of a 20th-century African American blacksmith, next to Eddie Durham Park. The state historical commission's guide lists it at 213 MLK Dr.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "213 MLK Dr.",
+   "city": "San Marcos",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r12-eddie-durham-park",
+  "name": "Eddie Durham Park",
+  "place": "San Marcos, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A park named for San Marcos-born jazz musician Eddie Durham, next to the Cephas House. Listed in the state historical commission's African American heritage guide.",
+  "who": "Texas families, students and visitors",
+  "start": "Pair a visit with the nearby Calaboose museum on MLK Dr.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-fourth-ward-cottage",
+  "name": "Fourth Ward Cottage",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic cottage on the grounds of Sam Houston Park, tied to Houston's Fourth Ward. Listed in the state historical commission's African American heritage guide.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the park's tour schedule before visiting.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-bates-allen-park",
+  "name": "Bates Allen Park",
+  "place": "Kendleton, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park along the river with two historic cemeteries, home to the Fort Bend County Heritage Unlimited Museum on the Kendleton freedom colony. The state historical commission lists it at 630 Charlie Roberts Lane.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://texastimetravel.com/cultural-heritage/african-american-heritage/?pg=2",
+  "source": "https://texastimetravel.com/cultural-heritage/african-american-heritage/?pg=2",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "630 Charlie Roberts Lane",
+   "city": "Kendleton",
+   "state": "TX",
+   "zip": "77451"
+  }
+ },
+ {
+  "id": "tx-r12-exline-park",
+  "name": "Exline Park",
+  "place": "Dallas, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A park inside the Queen City Historic District, a neighborhood settled by farmers and workers during Reconstruction. The state historical commission's guide places it at Eugene and Latimer streets.",
+  "who": "Texas families, students and visitors",
+  "start": "Use it as a stop while touring the Queen City neighborhood.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-wilson-potteries-archeological-site",
+  "name": "Wilson Potteries archeological site",
+  "place": "Seguin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former location of H. Wilson & Co., a pottery business founded by formerly enslaved craftsmen; it is a listed archeological site. Named in the state historical commission's guide; no address is given.",
+  "who": "Texas families, students and visitors",
+  "start": "See the pottery at The Heritage Museum in Seguin; the site itself has no listed visitor address.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r12-post-park-camp-pe-a-colorado",
+  "name": "Post Park (Camp Peña Colorado)",
+  "place": "Marathon, Texas",
+  "need": "veterans",
+  "also": [],
+  "what": "The site of Camp Peña Colorado, a frontier camp that housed the Tenth U.S. Cavalry Buffalo Soldiers in 1884. The state historical commission lists it at 543 Post Rd.",
+  "who": "Texas families, students and visitors and veterans",
+  "start": "Check the source page for visiting details before you go.",
+  "phone": "",
+  "url": "https://www.marathontexas.com",
+  "source": "https://texastimetravel.com/directory/post-park/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "543 Post Rd",
+   "city": "Marathon",
+   "state": "TX",
+   "zip": "79842"
+  }
+ },
+ {
+  "id": "tx-r12-alamo-branch-ymca",
+  "name": "Alamo Branch YMCA",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "The current home, since 1979, of the YMCA branch that began as San Antonio's Black Alamo City Branch. The state historical commission's survey places it at 1213 Iowa St. in Pittman-Sullivan Park.",
+  "who": "San Antonio families",
+  "start": "Contact the branch for programs and membership.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "1213 Iowa Street",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r12-texas-buffalo-soldiers-program-texas-parks-and-wildlife",
+  "name": "Texas Buffalo Soldiers program (Texas Parks and Wildlife)",
+  "place": "Austin, Texas",
+  "need": "veterans",
+  "also": [],
+  "what": "A state living history program that tells the story of the Buffalo Soldiers with campsite displays, costumes and hands-on activities at parks around Texas. It takes volunteers.",
+  "who": "Texas families, students and visitors and veterans",
+  "start": "Check the events calendar for upcoming programs or call about volunteering.",
+  "phone": "(512) 389-8568",
+  "url": "https://tpwd.texas.gov/state-parks/programs/buffalo-soldiers/",
+  "source": "https://tpwd.texas.gov/state-parks/programs/buffalo-soldiers/",
+  "checked": "2026-09-15",
+  "given_address": {
+   "street": "4200 Smith School Rd.",
+   "city": "Austin",
+   "state": "TX",
+   "zip": "78744"
+  }
+ },
+ {
+  "id": "tx-r12-alamo-city-black-chamber-of-commerce",
+  "name": "Alamo City Black Chamber of Commerce",
+  "place": "San Antonio, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A chamber that supports Black-owned businesses through networking and advocacy. Its website gives a San Antonio address at 4040 Broadway St.",
+  "who": "Black business owners in the San Antonio area",
+  "start": "Check its website for membership and events.",
+  "phone": "(210) 904-1286",
+  "url": "https://www.alamocityblackchamber.org/",
+  "source": "https://www.alamocityblackchamber.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4040 Broadway St., Ste 525",
+   "city": "San Antonio",
+   "state": "TX",
+   "zip": "78209"
+  }
+ },
+ {
+  "id": "tx-r12-dallas-weekly",
+  "name": "Dallas Weekly",
+  "place": "Dallas, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Dallas news publication that describes itself as a voice for Black social and cultural news in the South.",
+  "who": "Readers in the Dallas-Fort Worth area",
+  "start": "Read it online for local news and events.",
+  "phone": "",
+  "url": "https://dallasweekly.com/",
+  "source": "https://dallasweekly.com/",
+  "checked": "2026-12-13"
  }
 ]

@@ -3842,6 +3842,20 @@
 "Ames"
 ]
 ],
+"IA|Burlington, Iowa": [
+[
+40.8075,
+-91.1129,
+"Burlington"
+]
+],
+"IA|Cedar Falls, Iowa": [
+[
+42.5278,
+-92.4455,
+"Cedar Falls"
+]
+],
 "IA|Cedar Rapids, Iowa": [
 [
 42.0083,
@@ -3863,7 +3877,35 @@
 "Des Moines"
 ]
 ],
+"IA|Dubuque, Iowa": [
+[
+42.5006,
+-90.6646,
+"Dubuque"
+]
+],
+"IA|Fort Dodge, Iowa": [
+[
+42.4975,
+-94.168,
+"Fort Dodge"
+]
+],
+"IA|Grinnell, Iowa": [
+[
+41.743,
+-92.7224,
+"Grinnell"
+]
+],
 "IA|Iowa": [],
+"IA|Iowa City, Iowa": [
+[
+41.6611,
+-91.5302,
+"Iowa City"
+]
+],
 "IA|Johnston, Iowa": [
 [
 41.673,
@@ -3872,6 +3914,13 @@
 ]
 ],
 "IA|Paton, Iowa": [],
+"IA|Sioux City, Iowa": [
+[
+42.5,
+-96.4003,
+"Sioux City"
+]
+],
 "IA|Statewide": [],
 "IA|Waterloo, Iowa": [
 [
@@ -3942,6 +3991,13 @@
 41.6986,
 -88.0684,
 "Bolingbrook"
+]
+],
+"IL|Broadview, Illinois": [
+[
+41.8639,
+-87.8534,
+"Broadview"
 ]
 ],
 "IL|Cairo, Illinois": [
@@ -4057,6 +4113,13 @@
 "Countryside"
 ]
 ],
+"IL|Danville, Illinois": [
+[
+40.1245,
+-87.63,
+"Danville"
+]
+],
 "IL|Decatur, Illinois": [
 [
 39.8403,
@@ -4083,6 +4146,13 @@
 38.6245,
 -90.1509,
 "East Saint Louis"
+]
+],
+"IL|Edwardsville, Illinois": [
+[
+38.8114,
+-89.9532,
+"Edwardsville"
 ]
 ],
 "IL|Elgin, Illinois": [
@@ -4120,6 +4190,13 @@
 "Freeport"
 ]
 ],
+"IL|Galesburg, Illinois": [
+[
+40.9478,
+-90.3712,
+"Galesburg"
+]
+],
 "IL|Glen Carbon, Illinois": [
 [
 38.7484,
@@ -4148,6 +4225,13 @@
 "Homewood"
 ]
 ],
+"IL|Jacksonville, Illinois": [
+[
+39.7339,
+-90.229,
+"Jacksonville"
+]
+],
 "IL|Joliet, Illinois": [
 [
 41.5252,
@@ -4169,6 +4253,13 @@
 "Lansing"
 ]
 ],
+"IL|Lebanon, Illinois": [
+[
+38.6039,
+-89.8073,
+"Lebanon"
+]
+],
 "IL|Lemont, Illinois": [
 [
 41.6736,
@@ -4181,6 +4272,13 @@
 40.4592,
 -90.6718,
 "Macomb"
+]
+],
+"IL|Madison, Illinois": [
+[
+38.6825,
+-90.157,
+"Madison"
 ]
 ],
 "IL|Markham, Illinois": [
@@ -4204,6 +4302,7 @@
 "Monee"
 ]
 ],
+"IL|Mt. Vernon, Illinois": [],
 "IL|Normal, Illinois": [
 [
 40.5142,
@@ -4259,6 +4358,13 @@
 41.8978,
 -87.814,
 "River Forest"
+]
+],
+"IL|Rock Island, Illinois": [
+[
+41.5095,
+-90.5787,
+"Rock Island"
 ]
 ],
 "IL|Rockford, Illinois": [
@@ -4345,6 +4451,13 @@
 41.8506,
 -87.882,
 "Westchester"
+]
+],
+"IL|Wheaton, Illinois": [
+[
+41.8661,
+-88.107,
+"Wheaton"
 ]
 ],
 "IN|Angola, Indiana": [
@@ -5141,6 +5254,7 @@
 "Amherst"
 ]
 ],
+"MA|Aquinnah, Massachusetts": [],
 "MA|Arlington, Massachusetts": [
 [
 42.4154,
@@ -5195,6 +5309,13 @@
 "Chelsea"
 ]
 ],
+"MA|Chilmark, Massachusetts": [
+[
+41.3432,
+-70.7447,
+"Chilmark"
+]
+],
 "MA|Concord, Massachusetts": [
 [
 42.4604,
@@ -5221,6 +5342,13 @@
 42.3584,
 -71.0598,
 "Boston"
+]
+],
+"MA|Edgartown, Massachusetts": [
+[
+41.389,
+-70.5134,
+"Edgartown"
 ]
 ],
 "MA|Fall River, Massachusetts": [
@@ -5302,6 +5430,13 @@
 "Milton"
 ]
 ],
+"MA|Nantucket, Massachusetts": [
+[
+41.2835,
+-70.0995,
+"Nantucket"
+]
+],
 "MA|Natick, Massachusetts": [
 [
 42.2834,
@@ -5335,6 +5470,13 @@
 42.0245,
 -71.1287,
 "Easton"
+]
+],
+"MA|Oak Bluffs, Massachusetts": [
+[
+41.4543,
+-70.562,
+"Oak Bluffs"
 ]
 ],
 "MA|Pittsfield, Massachusetts": [
@@ -11965,6 +12107,7 @@
 "Mansfield"
 ]
 ],
+"TX|Marathon, Texas": [],
 "TX|Marshall, Texas": [
 [
 32.5449,
@@ -13115,6 +13258,13 @@
 "Appleton"
 ]
 ],
+"WI|Beaver Dam, Wisconsin": [
+[
+43.4578,
+-88.8373,
+"Beaver Dam"
+]
+],
 "WI|Brookfield, Wisconsin": [
 [
 43.0606,
@@ -13129,6 +13279,13 @@
 "Green Bay"
 ]
 ],
+"WI|Hillsboro, Wisconsin": [
+[
+43.6522,
+-90.344,
+"Hillsboro"
+]
+],
 "WI|Kenosha, Wisconsin": [
 [
 42.5847,
@@ -13136,11 +13293,25 @@
 "Kenosha"
 ]
 ],
+"WI|Lancaster, Wisconsin": [
+[
+42.8475,
+-90.7107,
+"Lancaster"
+]
+],
 "WI|Madison, Wisconsin": [
 [
 43.0731,
 -89.4012,
 "Madison"
+]
+],
+"WI|Milton, Wisconsin": [
+[
+42.7756,
+-88.944,
+"Milton"
 ]
 ],
 "WI|Milwaukee, Wisconsin": [

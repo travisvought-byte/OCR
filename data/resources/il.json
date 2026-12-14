@@ -1666,5 +1666,787 @@
    "city": "Chicago",
    "state": "IL"
   }
+ },
+ {
+  "id": "il-r12-alton-branch-naacp",
+  "name": "Alton Branch NAACP",
+  "place": "Alton, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3000-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Alton.",
+  "who": "Residents of the Alton area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-centralia-branch-naacp",
+  "name": "Centralia Branch NAACP",
+  "place": "Centralia, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3003-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Centralia.",
+  "who": "Residents of the Centralia area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "618-533-6737",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-champaign-county-branch-naacp",
+  "name": "Champaign County Branch NAACP",
+  "place": "Champaign, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3008-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Champaign.",
+  "who": "Residents of the Champaign area who want to join civil rights work",
+  "start": "Check the branch website or the state conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://naacpcc.org/",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-danville-branch-naacp",
+  "name": "Danville Branch NAACP",
+  "place": "Danville, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3009-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Danville.",
+  "who": "Residents of the Danville area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-decatur-branch-naacp",
+  "name": "Decatur Branch NAACP",
+  "place": "Decatur, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3011-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Decatur.",
+  "who": "Residents of the Decatur area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-dupage-county-branch-naacp",
+  "name": "DuPage County Branch NAACP",
+  "place": "Wheaton, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3012-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Wheaton.",
+  "who": "Residents of the Wheaton area who want to join civil rights work",
+  "start": "Check the branch website or the state conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://www.dupagecountynaacp.org/",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-edwardsville-branch-naacp",
+  "name": "Edwardsville Branch NAACP",
+  "place": "Edwardsville, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3014-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Edwardsville.",
+  "who": "Residents of the Edwardsville area who want to join civil rights work",
+  "start": "Check the branch website or the state conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://www.naacpedwardsvillebranch.org/",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-galesburg-branch-naacp",
+  "name": "Galesburg Branch NAACP",
+  "place": "Galesburg, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3016-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Galesburg.",
+  "who": "Residents of the Galesburg area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-jacksonville-branch-naacp",
+  "name": "Jacksonville Branch NAACP",
+  "place": "Jacksonville, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3017-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Jacksonville.",
+  "who": "Residents of the Jacksonville area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-joliet-branch-naacp",
+  "name": "Joliet Branch NAACP",
+  "place": "Joliet, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3018-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Joliet.",
+  "who": "Residents of the Joliet area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-lake-county-branch-naacp",
+  "name": "Lake County Branch NAACP",
+  "place": "Waukegan, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3020-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Waukegan.",
+  "who": "Residents of the Waukegan area who want to join civil rights work",
+  "start": "Check the branch website or the state conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://naacplakecoil.org/",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-madison-county-branch-naacp",
+  "name": "Madison County Branch NAACP",
+  "place": "Madison, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3021-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Madison.",
+  "who": "Residents of the Madison area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-peoria-branch-naacp",
+  "name": "Peoria Branch NAACP",
+  "place": "Peoria, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3024-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Peoria at 101 N. MacArthur Hwy.",
+  "who": "Residents of the Peoria area who want to join civil rights work",
+  "start": "Check the branch website or the state conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://peorianaacp.com/",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "101 N. MacArthur Hwy",
+   "city": "Peoria",
+   "state": "IL",
+   "zip": "61605"
+  }
+ },
+ {
+  "id": "il-r12-rockford-branch-naacp",
+  "name": "Rockford Branch NAACP",
+  "place": "Rockford, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3028-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Rockford at 3617 Delaware St..",
+  "who": "Residents of the Rockford area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3617 Delaware St.",
+   "city": "Rockford",
+   "state": "IL",
+   "zip": "61101"
+  }
+ },
+ {
+  "id": "il-r12-mt-vernon-branch-naacp",
+  "name": "Mt. Vernon Branch NAACP",
+  "place": "Mt. Vernon, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3036-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Mt. Vernon.",
+  "who": "Residents of the Mt. Vernon area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-o-fallon-branch-naacp",
+  "name": "O'Fallon Branch NAACP",
+  "place": "Lebanon, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3041-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Lebanon at 689 Scot Troy Road.",
+  "who": "Residents of the Lebanon area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "689 Scot Troy Road",
+   "city": "Lebanon",
+   "state": "IL",
+   "zip": "62254"
+  }
+ },
+ {
+  "id": "il-r12-rock-island-county-branch-naacp",
+  "name": "Rock Island County Branch NAACP",
+  "place": "Rock Island, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3268-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Rock Island.",
+  "who": "Residents of the Rock Island area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-proviso-west-suburban-branch-naacp",
+  "name": "Proviso West Suburban Branch NAACP",
+  "place": "Broadview, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Local NAACP branch (unit 3282-B) working on civil rights, voting and equal treatment. The NAACP Illinois State Conference lists it in Broadview.",
+  "who": "Residents of the Broadview area who want to join civil rights work",
+  "start": "Contact the NAACP Illinois State Conference for meeting times and membership.",
+  "phone": "",
+  "url": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "source": "https://illinoisnaacp.org/wp-content/uploads/2026/05/Illinois-State-Conference-Units-rev05-30-2026.pdf",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-a-philip-randolph-pullman-porter-museum",
+  "name": "A. Philip Randolph Pullman Porter Museum",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum of African American labor history covering the Pullman porters, A. Philip Randolph and the Brotherhood of Sleeping Car Porters. Choose Chicago lists it at 10406 S. Maryland Ave. in the Pullman district.",
+  "who": "Chicago families, students and visitors",
+  "start": "Open seasonally April to late December, Thursday to Saturday; reserve ahead for group tours.",
+  "phone": "(773) 850-8580",
+  "url": "https://www.choosechicago.com/listing/a-philip-randolph-pullman-porter-museum/",
+  "source": "https://www.choosechicago.com/listing/a-philip-randolph-pullman-porter-museum/",
+  "checked": "2026-10-18",
+  "given_address": {
+   "street": "10406 S. Maryland Ave.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60628"
+  }
+ },
+ {
+  "id": "il-r12-olivet-baptist-church",
+  "name": "Olivet Baptist Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1850, described as the oldest African American Baptist church in Chicago. Choose Chicago lists it at 3101 S. King Dr. in Bronzeville.",
+  "who": "Chicago worshippers, families and history visitors",
+  "start": "Call the church for service times and visits.",
+  "phone": "(312) 528-0124",
+  "url": "https://www.choosechicago.com/listing/olivet-baptist-church/",
+  "source": "https://www.choosechicago.com/listing/olivet-baptist-church/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3101 S. King Dr.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60616"
+  }
+ },
+ {
+  "id": "il-r12-former-home-of-mckinley-muddy-waters-morganfield",
+  "name": "Former Home of McKinley \"Muddy Waters\" Morganfield",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former Kenwood home of blues musician Muddy Waters. Choose Chicago lists it at 4339 S. Lake Park Ave. and notes it is a private residence, viewed from outside only.",
+  "who": "Blues fans and Chicago visitors",
+  "start": "View from the street; it is not open to the public.",
+  "phone": "",
+  "url": "https://www.choosechicago.com/listing/former-home-of-mckinley-muddy-waters-morganfield/",
+  "source": "https://www.choosechicago.com/listing/former-home-of-mckinley-muddy-waters-morganfield/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4339 S. Lake Park Ave.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60653"
+  }
+ },
+ {
+  "id": "il-r12-monument-to-the-great-migration",
+  "name": "Monument to the Great Migration",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bronze sculpture by Alison Saar honoring Black Americans who moved to Chicago in the Great Migration. Choose Chicago lists it at 2600 S. Martin Luther King Dr. in Bronzeville.",
+  "who": "Chicago families, schools and visitors",
+  "start": "Visit any time; it stands outdoors on King Drive.",
+  "phone": "",
+  "url": "https://www.choosechicago.com/listing/monument-to-the-great-migration/",
+  "source": "https://www.choosechicago.com/listing/monument-to-the-great-migration/",
+  "checked": "2026-10-23",
+  "given_address": {
+   "street": "2600 S. Martin Luther King Dr.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60616"
+  }
+ },
+ {
+  "id": "il-r12-gallery-guichard",
+  "name": "Gallery Guichard",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Fine art gallery in the Bronzeville Artist Lofts focused on artists of the African Diaspora. Choose Chicago lists it at 436 E. 47th St.",
+  "who": "Art lovers, collectors and artists in Chicago",
+  "start": "Visits are by appointment; call or check the website.",
+  "phone": "(708) 772-9315",
+  "url": "https://www.galleryguichard.com/",
+  "source": "https://www.choosechicago.com/listing/gallery-guichard-2/",
+  "checked": "2026-12-07",
+  "given_address": {
+   "street": "436 E. 47th St.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60653"
+  }
+ },
+ {
+  "id": "il-r12-former-residence-of-louis-armstrong",
+  "name": "Former Residence of Louis Armstrong",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Bronzeville house that Louis Armstrong and pianist Lil Hardin bought in 1925. Choose Chicago lists it at 421 E. 44th St. and notes it is a private residence.",
+  "who": "Jazz fans and Chicago visitors",
+  "start": "View from the street; it is not open to the public.",
+  "phone": "",
+  "url": "https://www.choosechicago.com/listing/former-residence-of-louis-armstrong/",
+  "source": "https://www.choosechicago.com/listing/former-residence-of-louis-armstrong/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "421 E. 44th St.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60653"
+  }
+ },
+ {
+  "id": "il-r12-sunset-cafe",
+  "name": "Sunset Cafe",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former jazz club where Louis Armstrong and Earl Hines played, later the Grand Terrace Cafe; one of nine buildings in the Black Metropolis-Bronzeville district. The City of Chicago lists the landmark at 315 E. 35th St.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1430",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1430",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "315 E. 35th St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-site-of-the-john-and-mary-jones-house",
+  "name": "Site of the John and Mary Jones House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the home of abolitionist John Jones, the first Black person elected to office in Cook County, and his wife Mary, who used it as an Underground Railroad station. The City of Chicago marks it at the southwest corner of W. 9th St. and S. Plymouth Ct.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "Visit the site at 9th St. and Plymouth Ct. in the South Loop.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=11381",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=11381",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-griffiths-burroughs-house",
+  "name": "Griffiths-Burroughs House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Mansion that later served African American railroad workers as a social club and in 1961 became the first home of the DuSable Museum. The City of Chicago lists it at 3806 S. Michigan Ave.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13028",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13028",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3806 S. Michigan Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-richard-wright-house",
+  "name": "Richard Wright House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of author Richard Wright and his family from 1929 to 1932, where he began his writing career. The City of Chicago lists it at 4831 S. Vincennes Ave.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13006",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13006",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4831 S. Vincennes Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-west-town-state-bank-building",
+  "name": "West Town State Bank Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former bank building that from the 1930s housed radio stations airing pioneering African American programs hosted by Jack L. Cooper and Al Benson. The City of Chicago lists it at 2400 W. Madison St.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1522",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1522",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2400 W. Madison St.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-unity-hall",
+  "name": "Unity Hall",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Headquarters from 1917 of the political club led by Oscar Stanton DePriest, Chicago's first Black alderman and the first Black northerner in Congress; part of the Black Metropolis-Bronzeville district. The City of Chicago lists it at 3140 S. Indiana Ave.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1442",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1442",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3140 S. Indiana Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-george-cleveland-hall-branch-chicago-public-library",
+  "name": "George Cleveland Hall Branch, Chicago Public Library",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Library branch opened in 1932 under Vivian G. Harsh, who built a major African American research collection there. The City of Chicago lists it at 4801 S. Michigan Ave.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "It is a working Chicago Public Library branch; check CPL for hours.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13162",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=13162",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4801 S. Michigan Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-metropolitan-apostolic-community-church",
+  "name": "Metropolitan Apostolic Community Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church whose members included Ida B. Wells-Barnett, Robert S. Abbott and Gwendolyn Brooks, and where the Brotherhood of Sleeping Car Porters met. The City of Chicago lists it at 4100 S. Dr. Martin Luther King, Jr. Drive.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=12171",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=12171",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4100 S. Dr. Martin Luther King, Jr. Drive",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-first-church-of-deliverance",
+  "name": "First Church of Deliverance",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Art Moderne church designed by Walter T. Bailey, the city's first African American architect, and important in gospel music and Christian radio. The City of Chicago lists it at 4315 S. Wabash Ave.",
+  "who": "Chicago families, schools and history visitors",
+  "start": "View it from the street; check with the current occupant before visiting inside.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1302",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1302",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4315 S. Wabash Ave.",
+   "city": "Chicago",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r12-martin-luther-king-jr-living-memorial",
+  "name": "Martin Luther King, Jr. Living Memorial",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Public art memorial marking Dr. King's 1966 open-housing march through Marquette Park, part of the Chicago Freedom Movement. The Chicago Park District lists it at 6743 S. Kedzie Ave.",
+  "who": "Chicago families, schools and visitors",
+  "start": "Visit it in Marquette Park during park hours.",
+  "phone": "",
+  "url": "https://www.chicagoparkdistrict.com/parks-facilities/martin-luther-king-jr-living-memorial",
+  "source": "https://www.chicagoparkdistrict.com/parks-facilities/martin-luther-king-jr-living-memorial",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6743 S. Kedzie Ave.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60629"
+  }
+ },
+ {
+  "id": "il-r12-little-black-pearl",
+  "name": "Little Black Pearl",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Nonprofit that trains youth and adults in art, design, food and leadership, with event space and a cafe. Its website gives 1060 East 47th Street.",
+  "who": "Young people, artists and entrepreneurs in Chicago",
+  "start": "Check its website for programs; it asks people to email while its phones are updated.",
+  "phone": "",
+  "url": "https://www.blackpearl.org/",
+  "source": "https://www.blackpearl.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1060 East 47th Street",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60653"
+  }
+ },
+ {
+  "id": "il-r12-muntu-dance-theatre",
+  "name": "Muntu Dance Theatre",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dance company sharing African Diaspora traditions through dance, music and storytelling, with community classes. Its website gives an office at 1809 East 71st Street, Suite 203.",
+  "who": "Dancers, families and audiences in Chicago",
+  "start": "Check its website for class times and performances.",
+  "phone": "773-241-6080",
+  "url": "https://www.muntu.com/",
+  "source": "https://www.muntu.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1809 East 71st Street, Suite 203",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60649"
+  }
+ },
+ {
+  "id": "il-r12-bronzeville-historical-society",
+  "name": "Bronzeville Historical Society",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Group preserving African American history in Chicago through archives, oral histories and Underground Railroad tours. Its website gives 4455 S. King Drive, Suite 103.",
+  "who": "Families, researchers and visitors interested in Bronzeville history",
+  "start": "Contact the society about tours and archive visits.",
+  "phone": "(312) 428-8033",
+  "url": "https://bronzevillearchives.com/",
+  "source": "https://bronzevillearchives.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4455 S. King Drive, Suite 103",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60653"
+  }
+ },
+ {
+  "id": "il-r12-mpaact-ma-at-production-association-of-afrikan-centered-thea",
+  "name": "MPAACT (Ma'at Production Association of Afrikan Centered Theatre)",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Chicago theatre company, active since 1991, that stages world premiere plays combining language, music and movement.",
+  "who": "Theatregoers and artists in Chicago",
+  "start": "Check its website for the current season.",
+  "phone": "",
+  "url": "https://www.mpaact.org/",
+  "source": "https://www.mpaact.org/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "il-r12-red-clay-dance-company",
+  "name": "Red Clay Dance Company",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Black, female-led dance company that creates, performs and teaches dances of the African Diaspora, with classes and a paid apprenticeship. Its website gives 808 East 63rd Street.",
+  "who": "Dancers, youth and audiences in Chicago",
+  "start": "Check its website for classes and the apprenticeship.",
+  "phone": "(773) 624-8411",
+  "url": "https://www.redclaydance.com/",
+  "source": "https://www.redclaydance.com/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "808 East 63rd Street",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60637"
+  }
+ },
+ {
+  "id": "il-r12-joel-hall-dancers-center",
+  "name": "Joel Hall Dancers & Center",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dance studio and company founded in 1974, focused on Urban Jazz and Black, Brown and LGBTQIA+ experiences. Its website gives 4511 N. Clark.",
+  "who": "Adult and youth dancers in Chicago",
+  "start": "Check its website for class schedules.",
+  "phone": "773-888-0477",
+  "url": "https://www.joelhall.org/",
+  "source": "https://www.joelhall.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4511 N. Clark",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60640"
+  }
+ },
+ {
+  "id": "il-r12-congo-square-theatre",
+  "name": "Congo Square Theatre",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Chicago theatre company that Choose Chicago lists among the city's Black theaters and performing arts groups.",
+  "who": "Theatregoers and artists in Chicago",
+  "start": "Check its website for productions.",
+  "phone": "",
+  "url": "https://www.congosquaretheatre.org/",
+  "source": "https://www.choosechicago.com/blog/arts-culture-entertainment/black-art-and-culture-in-chicago/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "il-r12-najwa-dance-corps",
+  "name": "Najwa Dance Corps",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Chicago dance company that Choose Chicago lists among the city's Black dance companies.",
+  "who": "Dancers and audiences in Chicago",
+  "start": "Check the linked page for performances and classes.",
+  "phone": "",
+  "url": "https://www.chicagoblackdancelegacy.org/companies/najwadancecorps",
+  "source": "https://www.choosechicago.com/blog/arts-culture-entertainment/black-art-and-culture-in-chicago/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "il-r12-the-forum-bronzeville",
+  "name": "The Forum (Bronzeville)",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Historic Bronzeville hall that Choose Chicago includes in its guide to Black history sites in Chicago.",
+  "who": "Chicago families and history visitors",
+  "start": "Check its website for events and visits.",
+  "phone": "",
+  "url": "https://www.theforumbronzeville.com/",
+  "source": "https://www.choosechicago.com/blog/architecture-history/explore-black-history-in-chicago/",
+  "checked": "2026-10-09"
  }
 ]
