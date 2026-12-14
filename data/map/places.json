@@ -4775,6 +4775,7 @@
 "Hammond"
 ]
 ],
+"IN|Indiana": [],
 "IN|Indianapolis, Indiana": [
 [
 39.7684,
@@ -4860,6 +4861,13 @@
 41.5342,
 -86.4272,
 "North Liberty"
+]
+],
+"IN|Richmond, Indiana": [
+[
+39.8289,
+-84.8902,
+"Richmond"
 ]
 ],
 "IN|Seymour, Indiana": [
@@ -7206,6 +7214,7 @@
 ]
 ],
 "MO|Marston, Missouri": [],
+"MO|Missouri": [],
 "MO|Normandy, Missouri": [
 [
 38.7209,
@@ -7221,6 +7230,13 @@
 ]
 ],
 "MO|O Fallon, Missouri": [],
+"MO|Parkville, Missouri": [
+[
+39.195,
+-94.6822,
+"Parkville"
+]
+],
 "MO|Poplar Bluff, Missouri": [
 [
 36.757,
@@ -7292,6 +7308,13 @@
 ]
 ],
 "MO|Statewide": [],
+"MO|Vandalia, Missouri": [
+[
+39.3109,
+-91.4885,
+"Vandalia"
+]
+],
 "MO|Warrensburg, Missouri": [
 [
 38.7628,
@@ -7304,6 +7327,13 @@
 37.8287,
 -92.2007,
 "Waynesville"
+]
+],
+"MO|near Marshall, Missouri": [
+[
+39.1231,
+-93.1969,
+"Marshall"
 ]
 ],
 "MS|Alcorn State, Mississippi": [],
@@ -7328,6 +7358,8 @@
 "Belzoni"
 ]
 ],
+"MS|Benton, Mississippi": [],
+"MS|Berclair, Mississippi": [],
 "MS|Biloxi, Mississippi": [
 [
 30.396,
@@ -7413,7 +7445,21 @@
 "De Kalb"
 ]
 ],
+"MS|Decatur, Mississippi": [
+[
+32.439,
+-89.1084,
+"Decatur"
+]
+],
 "MS|Deep South": [],
+"MS|Drew, Mississippi": [
+[
+33.8096,
+-90.5265,
+"Drew"
+]
+],
 "MS|Fayette, Mississippi": [
 [
 31.7115,
@@ -7468,6 +7514,13 @@
 31.3271,
 -89.2903,
 "Hattiesburg"
+]
+],
+"MS|Hazlehurst, Mississippi": [
+[
+31.8604,
+-90.3959,
+"Hazlehurst"
 ]
 ],
 "MS|Hernando, Mississippi": [
@@ -7590,6 +7643,7 @@
 "Meridian"
 ]
 ],
+"MS|Mississippi": [],
 "MS|Mississippi (also Arkansas and Louisiana)": [],
 "MS|Money, Mississippi": [],
 "MS|Moorhead, Mississippi": [
@@ -7676,6 +7730,13 @@
 "Raymond"
 ]
 ],
+"MS|Rolling Fork, Mississippi": [
+[
+32.9065,
+-90.8782,
+"Rolling Fork"
+]
+],
 "MS|Ruleville, Mississippi": [
 [
 33.7259,
@@ -7742,6 +7803,7 @@
 "University"
 ]
 ],
+"MS|Vance, Mississippi": [],
 "MS|Vicksburg, Mississippi": [
 [
 32.3526,
@@ -8322,6 +8384,13 @@
 "Rose Hill"
 ]
 ],
+"NC|Roxboro, North Carolina": [
+[
+36.3937,
+-78.9828,
+"Roxboro"
+]
+],
 "NC|Salisbury, North Carolina": [
 [
 35.671,
@@ -8349,6 +8418,13 @@
 35.2923,
 -81.5357,
 "Shelby"
+]
+],
+"NC|Smithfield, North Carolina": [
+[
+35.5085,
+-78.3394,
+"Smithfield"
 ]
 ],
 "NC|South Mills, North Carolina": [],
@@ -11183,11 +11259,32 @@
 "York"
 ]
 ],
+"RI|Bristol, Rhode Island": [
+[
+41.6771,
+-71.2662,
+"Bristol"
+]
+],
+"RI|Newport, Rhode Island": [
+[
+41.4901,
+-71.3128,
+"Newport"
+]
+],
 "RI|Pawtucket, Rhode Island": [
 [
 41.8787,
 -71.3826,
 "Pawtucket"
+]
+],
+"RI|Portsmouth, Rhode Island": [
+[
+41.6023,
+-71.2503,
+"Portsmouth"
 ]
 ],
 "RI|Providence, Rhode Island": [
@@ -13846,6 +13943,13 @@
 43.0606,
 -88.1065,
 "Brookfield"
+]
+],
+"WI|Grafton, Wisconsin": [
+[
+43.3197,
+-87.9534,
+"Grafton"
 ]
 ],
 "WI|Green Bay, Wisconsin": [

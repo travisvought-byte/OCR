@@ -7116,5 +7116,526 @@
   "url": "https://markers.flheritage.com/home/details/1256",
   "source": "https://markers.flheritage.com/home/details/1256",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-the-grove-museum-call-collins-house",
+  "name": "The Grove Museum (Call-Collins House)",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A house built around 1840 by enslaved craftspeople, later home of Governor LeRoy Collins; Visit Tallahassee says the museum engages the public on civil rights history.",
+  "who": "Tallahassee families, students and visitors",
+  "start": "Check the listing for tour hours.",
+  "phone": "",
+  "url": "https://visittallahassee.com/partners/the-grove-museum/",
+  "source": "https://visittallahassee.com/blog/tallahassee-civil-rights-history-museums-landmarks-and-stories/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-famu-eternal-flame",
+  "name": "FAMU Eternal Flame",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A flame that burns around the clock at the center of the Florida A&M University campus, where students honor fellow Rattlers, per Visit Tallahassee.",
+  "who": "FAMU students, alumni and visitors",
+  "start": "Visit it on a walk across the FAMU campus.",
+  "phone": "",
+  "url": "https://visittallahassee.com/partners/famu-eternal-flame/",
+  "source": "https://visittallahassee.com/blog/tallahassee-civil-rights-history-museums-landmarks-and-stories/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-tallahassee-history-and-culture-trail",
+  "name": "Tallahassee History and Culture Trail",
+  "place": "Tallahassee, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A public art trail along the Capital Cascades Trail and FAMU Way that highlights the history of Tallahassee's African American community, FAMU and the local civil rights movement, per the Council on Culture & Arts.",
+  "who": "Tallahassee families, students and visitors",
+  "start": "Walk or bike the trail along FAMU Way and Capital Cascades Trail.",
+  "phone": "",
+  "url": "https://tallahasseearts.org/art-in-public-places/history-and-culture-trail/",
+  "source": "https://tallahasseearts.org/art-in-public-places/history-and-culture-trail/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-dr-robert-b-hayling-s-office-freedom-trail-marker",
+  "name": "Dr. Robert B. Hayling's Office (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the office of the dentist and civil rights leader of the St. Augustine Movement, at 79 Bridge Street per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "79 Bridge Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-willie-galimore-childhood-home-freedom-trail-marker",
+  "name": "Willie Galimore Childhood Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the childhood home of football player Willie Galimore, at 57 Chapin Street per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "57 Chapin Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-roberson-family-home-gault-street-steps-freedom-trail-marker",
+  "name": "Roberson Family Home, Gault Street Steps (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the home of a family whose house was firebombed after they sent their sons to the previously all-white Fullerwood School. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-woolworth-s-sit-in-site-freedom-trail-marker",
+  "name": "Woolworth's Sit-in Site (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the former Woolworth's store at 31 King Street where Florida Memorial College students were arrested for sit-ins. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "31 King Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-former-lincolnville-public-library-freedom-trail-marker",
+  "name": "Former Lincolnville Public Library (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the former library building of the Lincolnville neighborhood, at 97 M L King Avenue per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "97 M L King Avenue",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-janie-price-home-freedom-trail-marker",
+  "name": "Janie Price Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the home of a nurse where Dr. King and Rev. Abernathy stayed during the movement. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "156 M L King Avenue",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-dr-robert-b-hayling-home-freedom-trail-marker",
+  "name": "Dr. Robert B. Hayling Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the home of the movement leader that became a target of racial attacks. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "8 R B Hayling Place",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-lucille-plummer-home-freedom-trail-marker",
+  "name": "Lucille Plummer Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the former home of a nurse and activist where Mrs. Peabody stayed during the movement. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "177 Twine Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-former-sclc-headquarters-freedom-trail-marker",
+  "name": "Former SCLC Headquarters (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the building that served as Southern Christian Leadership Conference headquarters during and after the 1964 demonstrations. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase1.html",
+  "source": "https://www.accordfreedomtrail.org/phase1.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "64 Washington Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-rev-roscoe-halyard-home-freedom-trail-marker",
+  "name": "Rev. Roscoe Halyard Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the West Augustine home of Rev. Roscoe Halyard, at 570 Christopher Street per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "570 Christopher Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-rena-ayers-home-freedom-trail-marker",
+  "name": "Rena Ayers Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the home of the woman ACCORD calls the \"Housemother to the Civil Rights Movement.\" It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "120 DeHaven Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-rev-thomas-a-wright-home-freedom-trail-marker",
+  "name": "Rev. Thomas A. Wright Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the Lincolnville home of a civil rights activist and minister. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "111 Lincoln Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-robert-bell-home-freedom-trail-marker",
+  "name": "Robert Bell Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the home of a post office worker who sheltered many activists. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "112 M L King Avenue",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-bethel-baptist-church-lincolnville-freedom-trail-marker",
+  "name": "Bethel Baptist Church, Lincolnville (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the church where many meetings, rallies and Freedom School sessions were held, at 222 Riberia Street per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "222 Riberia Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-st-paul-ame-church-rectory-freedom-trail-marker",
+  "name": "St. Paul AME Church Rectory (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the rectory of St. Paul AME Church in Lincolnville, at 84 St. Benedict Street per ACCORD. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "84 St. Benedict Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-naacp-headquarters-site-freedom-trail-marker",
+  "name": "NAACP Headquarters Site (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the Lincolnville building used as NAACP headquarters during the movement. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase2.html",
+  "source": "https://www.accordfreedomtrail.org/phase2.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "76 Washington Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-firebombed-beach-cottage-freedom-trail-marker",
+  "name": "Firebombed Beach Cottage (Freedom Trail marker)",
+  "place": "St. Augustine Beach, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks a beach cottage that was firebombed when it was believed Dr. King would stay there. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5480 Atlantic View",
+   "city": "St. Augustine Beach",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-john-and-cora-tyson-residence-freedom-trail-marker",
+  "name": "John and Cora Tyson Residence (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks a Lincolnville home that was a gathering place of hospitality for Dr. King and others in the movement. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "81 Bridge Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-oscar-turner-home-freedom-trail-marker",
+  "name": "Oscar Turner Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the Lincolnville home of a civil rights activist. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "113 DeHaven Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-fullerwood-school-freedom-trail-marker",
+  "name": "Fullerwood School (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the formerly all-white school desegregated by the Bronson and Roberson families. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "10 Hildreth Drive",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-civil-rights-house-freedom-trail-marker",
+  "name": "Civil Rights House (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the house once owned by a segregationist judge and later by movement leader Dr. Robert B. Hayling. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "160 M L King Avenue",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
+ },
+ {
+  "id": "fl-r17-st-johns-county-jail-annex-freedom-trail-marker",
+  "name": "St. Johns County Jail Annex (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks the jail that held Dr. King, Mrs. Peabody, Andrew Young and others during the movement. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "fl-r17-leo-c-chase-funeral-home-freedom-trail-marker",
+  "name": "Leo C. Chase Funeral Home (Freedom Trail marker)",
+  "place": "St. Augustine, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Marks one of the city's oldest businesses, which used its ambulance and hearse to carry injured demonstrators to the hospital. It is a marker on the ACCORD Freedom Trail.",
+  "who": "St. Augustine families, students and visitors",
+  "start": "See the marker on a self-guided ACCORD Freedom Trail walk; brochures are at the ACCORD Civil Rights Museum.",
+  "phone": "",
+  "url": "https://www.accordfreedomtrail.org/phase3.html",
+  "source": "https://www.accordfreedomtrail.org/phase3.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "262 West King Street",
+   "city": "St. Augustine",
+   "state": "FL"
+  }
  }
 ]
