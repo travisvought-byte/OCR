@@ -9741,5 +9741,27 @@
    "city": "Dania Beach",
    "state": "FL"
   }
+ },
+ {
+  "id": "fl-r22-voices-of-pensacola-multicultural-center",
+  "name": "Voices of Pensacola Multicultural Center",
+  "place": "Pensacola, Florida",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A center run under the UWF Historic Trust with exhibits on the cultural groups that shaped Pensacola, including its African American community, plus a research room. Visit Pensacola lists it on its African American history page at 117 E Government St.",
+  "who": "Pensacola-area families, students and visitors",
+  "start": "Check its hours before visiting; the listing gives Tuesday to Thursday, 10 a.m. to 4 p.m.",
+  "phone": "(850) 595-5840",
+  "url": "https://www.visitpensacola.com/directory/voices-of-pensacola-multicultural-center/",
+  "source": "https://www.visitpensacola.com/things-to-do/history-heritage/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "117 E Government St",
+   "city": "Pensacola",
+   "state": "FL",
+   "zip": "32502"
+  }
  }
 ]

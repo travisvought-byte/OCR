@@ -3490,6 +3490,13 @@
 "Gray"
 ]
 ],
+"GA|Grayson, Georgia": [
+[
+33.8943,
+-83.9557,
+"Grayson"
+]
+],
 "GA|Greensboro, Georgia": [
 [
 33.5757,
@@ -3937,11 +3944,25 @@
 "Stone Mountain"
 ]
 ],
+"GA|Stone Mountain, Georgia": [
+[
+33.8082,
+-84.1702,
+"Stone Mountain"
+]
+],
 "GA|Stonecrest, Georgia": [
 [
 33.7085,
 -84.1349,
 "Stonecrest"
+]
+],
+"GA|Sugar Hill, Georgia": [
+[
+34.1065,
+-84.0335,
+"Sugar Hill"
 ]
 ],
 "GA|Suwanee, Georgia": [
@@ -4122,6 +4143,20 @@
 "Cedar Rapids"
 ]
 ],
+"IA|Clive, Iowa": [
+[
+41.603,
+-93.7241,
+"Clive"
+]
+],
+"IA|Coralville, Iowa": [
+[
+41.6764,
+-91.5804,
+"Coralville"
+]
+],
 "IA|Davenport, Iowa": [
 [
 41.5236,
@@ -4172,6 +4207,13 @@
 "Johnston"
 ]
 ],
+"IA|North Liberty, Iowa": [
+[
+41.7492,
+-91.5979,
+"North Liberty"
+]
+],
 "IA|Paton, Iowa": [],
 "IA|Sioux City, Iowa": [
 [
@@ -4181,6 +4223,13 @@
 ]
 ],
 "IA|Statewide": [],
+"IA|Urbandale, Iowa": [
+[
+41.6267,
+-93.7122,
+"Urbandale"
+]
+],
 "IA|Waterloo, Iowa": [
 [
 42.4928,
