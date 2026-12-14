@@ -7273,5 +7273,1165 @@
   "url": "https://usblackchambers.org/chambers/",
   "source": "https://usblackchambers.org/chambers/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r14-ploeger-kerr-white-house",
+  "name": "Ploeger-Kerr-White House",
+  "place": "Bastrop, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A late-19th-century house that was home to Bastrop community leader Robert A. Kerr. The Texas Historical Commission's travel guide lists it at 806 Martin Luther King Jr. Dr.",
+  "who": "Bastrop families and history visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.thc.texas.gov/public/upload/African-Americans-in-Texas-2021.pdf",
+  "source": "https://www.thc.texas.gov/public/upload/African-Americans-in-Texas-2021.pdf",
+  "checked": "2026-10-02",
+  "given_address": {
+   "street": "806 Martin Luther King Jr. Dr.",
+   "city": "Bastrop",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-african-american-history-wall",
+  "name": "African American History Wall",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A wall on Fort Worth Central Station honoring the Black commercial and warehouse district that stood on the site from 1865 to 1940. Visit Fort Worth lists it at 1001 Jones Street.",
+  "who": "Fort Worth residents and visitors",
+  "start": "Stop by on a downtown walk; it is part of Visit Fort Worth's self-guided tour.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1001 Jones Street",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-freedom-train-artwork",
+  "name": "Freedom Train artwork",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Artwork in the Texas & Pacific terminal marking a former segregated waiting room and honoring Black railroad workers. Visit Fort Worth lists it at 221 W. Lancaster Avenue.",
+  "who": "Fort Worth residents and visitors",
+  "start": "See it on Visit Fort Worth's self-guided African American history tour.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "221 W. Lancaster Avenue",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-evans-avenue-plaza",
+  "name": "Evans Avenue Plaza",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A plaza with limestone, granite and bronze plaques honoring more than 35 leaders who shaped the Historic Southside. Visit Fort Worth lists it at 1012 Evans Avenue.",
+  "who": "Southside residents and visitors",
+  "start": "Visit the plaza and read the plaques.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1012 Evans Avenue",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-terrell-heights",
+  "name": "Terrell Heights",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An early-1900s Historic Southside neighborhood that became home to many African American families, per Visit Fort Worth.",
+  "who": "Fort Worth families and history visitors",
+  "start": "Include it on a Southside history walk.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-mount-gilead-baptist-church",
+  "name": "Mount Gilead Baptist Church",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1875 by twelve formerly enslaved people, it is described by Visit Fort Worth as the city's oldest continuously operating Black Baptist church. Listed at 600 Grove Street.",
+  "who": "Fort Worth worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "600 Grove Street",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-mount-zion-baptist-church",
+  "name": "Mount Zion Baptist Church",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church that served as a hub of religious, political and educational life, designated a historic site by the state and city. Visit Fort Worth lists it at 874 Verbena Street.",
+  "who": "Fort Worth worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "874 Verbena Street",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-ella-mae-shamblee-library",
+  "name": "Ella Mae Shamblee Library",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Fort Worth Public Library branch holding African American heritage collections, named for the librarian who created the bookmobile model. Visit Fort Worth lists it at 1062 Evans Avenue.",
+  "who": "Fort Worth families, students and researchers",
+  "start": "Visit the branch to use its heritage collections.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1062 Evans Avenue",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-i-m-terrell-academy-for-stem-and-vpa",
+  "name": "I.M. Terrell Academy for STEM and VPA",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1882 as the city's first school for Black students and renamed I.M. Terrell High School in 1921. Visit Fort Worth lists it at 1441 I.M. Terrell Circle.",
+  "who": "Fort Worth students, alumni and visitors",
+  "start": "Contact the school district for visits or alumni events.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1441 I.M. Terrell Circle",
+   "city": "Fort Worth",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-fred-rouse-lynching-site",
+  "name": "Fred Rouse Lynching Site",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the only documented lynching in Fort Worth, of laborer Fred Rouse in 1921. Visit Fort Worth places it at NE 12th Street and Samuels Avenue.",
+  "who": "Fort Worth residents and history visitors",
+  "start": "Visit as part of Visit Fort Worth's self-guided tour.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "source": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-kinfolk-house",
+  "name": "Kinfolk House",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit art space in a 100-year-old Polytechnic home that hosts exhibitions and community events, featured on Visit Fort Worth's African American heritage page.",
+  "who": "Art lovers and Eastside Fort Worth residents",
+  "start": "Check its listing for exhibitions and events.",
+  "phone": "",
+  "url": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "source": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-community-frontline-mural",
+  "name": "CommUnity Frontline mural",
+  "place": "Fort Worth, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A mural honoring past and present Black businesses and leaders who shaped Fort Worth's economy, per Visit Fort Worth's Southeast and Historic Southside guide.",
+  "who": "Fort Worth residents and visitors",
+  "start": "See it on a Southeast Fort Worth visit.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/southeast-fort-worth-historic-southside-guide/",
+  "source": "https://www.fortworth.com/blog/stories/post/southeast-fort-worth-historic-southside-guide/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-bill-pickett-invitational-rodeo",
+  "name": "Bill Pickett Invitational Rodeo",
+  "place": "Fort Worth, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "Founded in 1984, it is described by Visit Fort Worth as the longest-running Black rodeo in the U.S.; it has been held at Cowtown Coliseum in the Stockyards.",
+  "who": "Rodeo fans and families",
+  "start": "Check its website for the tour schedule.",
+  "phone": "",
+  "url": "https://www.billpickettrodeo.com/",
+  "source": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-fort-worth-african-american-roots-music-festival",
+  "name": "Fort Worth African American Roots Music Festival",
+  "place": "Fort Worth, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A festival celebrating African American roots music, listed among community events on Visit Fort Worth's African American heritage page.",
+  "who": "Music fans and families",
+  "start": "Check Visit Fort Worth's event listing for dates.",
+  "phone": "",
+  "url": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "source": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-new-mount-rose-missionary-baptist-church",
+  "name": "New Mount Rose Missionary Baptist Church",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church whose chapel was renamed to honor the community's history, as noted on Visit Fort Worth's African American heritage page.",
+  "who": "Fort Worth worshippers",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "source": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-carpenter-s-cafe",
+  "name": "Carpenter's Cafe",
+  "place": "Fort Worth, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Fort Worth cafe whose owners are profiled on Visit Fort Worth's African American heritage page.",
+  "who": "Diners in Fort Worth",
+  "start": "Check Visit Fort Worth's profile for location and hours.",
+  "phone": "",
+  "url": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "source": "https://www.fortworth.com/discover-unique-fort-worth/african-american-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-opal-s-walk",
+  "name": "Opal's Walk",
+  "place": "Fort Worth, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "An annual 2.5-mile Juneteenth walk, with in-person and virtual options, that Visit Fort Worth lists as starting at 1050 Evans Avenue.",
+  "who": "Fort Worth families and Juneteenth supporters",
+  "start": "Register on its race page ahead of June 19.",
+  "phone": "",
+  "url": "https://opalswalkftworth.raceroster.com/",
+  "source": "https://www.fortworth.com/blog/stories/post/celebrate-juneteenth-in-fort-worth/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-soul-of-sycamore-juneteenth-music-art-festival",
+  "name": "Soul of Sycamore Juneteenth Music & Art Festival",
+  "place": "Fort Worth, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A free community Juneteenth festival at Sycamore Park with art, music, a car show and games, listed by Visit Fort Worth.",
+  "who": "Fort Worth families",
+  "start": "Watch Visit Fort Worth's Juneteenth listings for the date.",
+  "phone": "",
+  "url": "https://www.fortworth.com/blog/stories/post/celebrate-juneteenth-in-fort-worth/",
+  "source": "https://www.fortworth.com/blog/stories/post/celebrate-juneteenth-in-fort-worth/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-bethel-park",
+  "name": "Bethel Park",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Freedmen's Town green space built from the remnants of Reverend Jack Yates' Bethel Missionary Baptist Church, per Visit Houston.",
+  "who": "Houston families and history visitors",
+  "start": "Visit while exploring Freedmen's Town.",
+  "phone": "",
+  "url": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+  "source": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-olivewood-cemetery",
+  "name": "Olivewood Cemetery",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Houston's first incorporated African American cemetery, resting place of nearly 4,000 people. Visit Houston lists it at 1300 Court St, Houston, TX 77007.",
+  "who": "Houston families and genealogists",
+  "start": "Search the online burial database before visiting.",
+  "phone": "",
+  "url": "https://www.descendantsofolivewood.org/explore/",
+  "source": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1300 Court St",
+   "city": "Houston",
+   "state": "TX",
+   "zip": "77007"
+  }
+ },
+ {
+  "id": "tx-r14-descendants-of-olivewood",
+  "name": "Descendants of Olivewood",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Keeps an online database that helps Black Houstonians research family history tied to Olivewood Cemetery, per Visit Houston.",
+  "who": "Genealogists and Houston families",
+  "start": "Use its online database to search for ancestors.",
+  "phone": "",
+  "url": "https://www.descendantsofolivewood.org/explore/",
+  "source": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-smokey-john-s-bar-b-que",
+  "name": "Smokey John's Bar-B-Que",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a Medical District barbecue spot serving hickory-smoked brisket since the 1970s.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.smokeyjohns.com/",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-off-the-bone-barbeque",
+  "name": "Off the Bone Barbeque",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a barbecue spot in The Cedars known for baby back ribs.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://offthebonebarbeque.com/",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-sweet-georgia-brown",
+  "name": "Sweet Georgia Brown",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a South Dallas spot serving homestyle soul food.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-aunt-irene-s-kitchen",
+  "name": "Aunt Irene's Kitchen",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a spot near Fair Park serving Cajun-style seafood and gumbo.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.aikdallas.com/",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-winsome-prime",
+  "name": "Winsome Prime",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a Trinity Groves restaurant serving steaks, seafood and sushi.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-kitchen-kocktails-by-kevin-kelley",
+  "name": "Kitchen + Kocktails by Kevin Kelley",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a downtown comfort-food restaurant near the Convention Center.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-cake-bar",
+  "name": "Cake Bar",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a Trinity Groves bakery known for slice cakes.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-breakfast-brothers",
+  "name": "Breakfast Brothers",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a breakfast and brunch spot.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-recipe-oak-cliff",
+  "name": "Recipe Oak Cliff",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: an Oak Cliff restaurant serving modern Southern comfort food.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-caribbean-cabana",
+  "name": "Caribbean Cabana",
+  "place": "Dallas, Texas",
+  "need": "business",
+  "also": [],
+  "what": "Visit Dallas lists it among Black-owned restaurants: a restaurant serving jerk chicken, oxtails and curry dishes.",
+  "who": "Diners in Dallas",
+  "start": "Check its website or listing for hours.",
+  "phone": "",
+  "url": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "source": "https://www.visitdallas.com/blog/honoring-black-history-in-dallas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-psi-alpha-foundation",
+  "name": "Psi Alpha Foundation",
+  "place": "San Antonio, Texas",
+  "need": "fund",
+  "also": [],
+  "what": "A nonprofit whose main fundraiser, the Omega Psi Phi Annual White Party each August, provides scholarships for local young adults, per Visit San Antonio.",
+  "who": "San Antonio students seeking scholarships",
+  "start": "Check its website for scholarship and event details.",
+  "phone": "",
+  "url": "https://www.psialphafoundation.com/",
+  "source": "https://www.visitsanantonio.com/san-antonio-culture/black-heritage/",
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "tx-r14-san-antonio-mlk-march",
+  "name": "San Antonio MLK March",
+  "place": "San Antonio, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "An annual Martin Luther King Jr. Day march that Visit San Antonio says draws upwards of 300,000 people on a nearly 3-mile route through the Eastside.",
+  "who": "San Antonio families and visitors",
+  "start": "Plan to join on MLK Day; Visit San Antonio posts details each January.",
+  "phone": "",
+  "url": "https://www.visitsanantonio.com/blog/post/san-antonios-civil-rights-sites-and-efforts/",
+  "source": "https://www.visitsanantonio.com/blog/post/san-antonios-civil-rights-sites-and-efforts/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-the-legislator-juneteenth-statue",
+  "name": "\"The Legislator\" Juneteenth statue",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A nine-foot bronze statue honoring the legislation that made Juneteenth an official Texas holiday, at 1859 Ashton Villa, 2328 Broadway, per Visit Galveston.",
+  "who": "Galveston visitors and families",
+  "start": "See it at Ashton Villa, which hosts the yearly Juneteenth commemoration.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/things-to-do/history-heritage/african-american-history/",
+  "source": "https://www.visitgalveston.com/things-to-do/history-heritage/african-american-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2328 Broadway",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-absolute-equality-mural",
+  "name": "Absolute Equality mural",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 5,000-square-foot mural tracing Black Americans' path from slavery to freedom, on the Old Galveston Square building at 22nd and Strand, per Visit Galveston.",
+  "who": "Galveston visitors and families",
+  "start": "View it downtown; the NIA Cultural Center is directly behind it.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "source": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-juneteenth-legacy-project",
+  "name": "Juneteenth Legacy Project",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The initiative behind the Absolute Equality mural, aimed at raising awareness of Juneteenth; Visit Galveston says it is housed at the NIA Cultural Center.",
+  "who": "Galveston residents and visitors",
+  "start": "Visit the NIA Cultural Center to learn about its work.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/things-to-do/history-heritage/african-american-history/",
+  "source": "https://www.visitgalveston.com/things-to-do/history-heritage/african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-and-still-we-rise-galveston-s-juneteenth-story-exhibit",
+  "name": "And Still We Rise: Galveston's Juneteenth Story (exhibit)",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An interactive exhibit on General Order No. 3 and what followed, in the carriage house of 1859 Ashton Villa, overseen by the Galveston Historical Foundation's African American Heritage Committee.",
+  "who": "Galveston visitors, students and families",
+  "start": "Visit Ashton Villa to see the exhibit.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "source": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-juneteenth-and-beyond",
+  "name": "Juneteenth and Beyond",
+  "place": "Galveston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Described by Visit Galveston as the island's first African American guided history tour franchise.",
+  "who": "Visitors to Galveston",
+  "start": "Check Visit Galveston's press release for the tour's contact link.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "source": "https://www.visitgalveston.com/media/press-releases/the-birthplace-of-juneteenth-galveston-island-celebrates-black-history-year-round",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-saint-paul-united-methodist-church-galveston",
+  "name": "Saint Paul United Methodist Church (Galveston)",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Organized in 1866 by members who left Reedy Chapel and later moved to 14th and Broadway. The Galveston African American heritage guidebook lists it at 1425 Broadway.",
+  "who": "Galveston worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1425 Broadway",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-saint-luke-missionary-baptist-church",
+  "name": "Saint Luke Missionary Baptist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Formed in 1894 by 36 members of Union Baptist; its early building was destroyed in the 1900 Storm. The guidebook lists it at 1301 Avenue L.",
+  "who": "Galveston worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1301 Avenue L",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-macedonia-missionary-baptist-church",
+  "name": "Macedonia Missionary Baptist Church",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1889; its building was destroyed in the 1900 Storm and later rebuilt. The guidebook lists it at 2920 Avenue M 1/2.",
+  "who": "Galveston worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2920 Avenue M 1/2",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-site-of-cotton-jammers-park",
+  "name": "Site of Cotton Jammers' Park",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former park of the cotton jammers, marking Galveston's early African American waterfront labor history. The guidebook lists it at 3726 Avenue S.",
+  "who": "Galveston residents and history visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3726 Avenue S",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-rosewood-cemetery",
+  "name": "Rosewood Cemetery",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cemetery founded around 1911 by African Americans, with a last burial in 1944. The guidebook places it near Central City Boulevard, 61st Street and Seawall.",
+  "who": "Galveston families and genealogists",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-site-of-jack-johnson-s-boyhood-home",
+  "name": "Site of Jack Johnson's boyhood home",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The guidebook marks 808-810 Broadway as the site of boxer Jack Johnson's boyhood home; the houses there now postdate him.",
+  "who": "Galveston visitors and boxing fans",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "source": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "808-810 Broadway",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-greenwood-cemetery",
+  "name": "Greenwood Cemetery",
+  "place": "Waco, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A segregated cemetery founded in 1875 that is the resting place of many notable Black Waco residents, per Waco History's African American history tour.",
+  "who": "Waco families and genealogists",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://wacohistory.org/tours/show/7",
+  "source": "https://wacohistory.org/tours/show/7",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-st-james-united-methodist-church",
+  "name": "St. James United Methodist Church",
+  "place": "Waco, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1874 by formerly enslaved Anderson Brack with about 53 members, per Waco History.",
+  "who": "Waco worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://wacohistory.org/tours/show/7",
+  "source": "https://wacohistory.org/tours/show/7",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-new-hope-baptist-church",
+  "name": "New Hope Baptist Church",
+  "place": "Waco, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Organized in 1866, it is one of Waco's oldest African American churches and is known for its music programs, per Waco History.",
+  "who": "Waco worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://wacohistory.org/tours/show/7",
+  "source": "https://wacohistory.org/tours/show/7",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-greater-ebenezer-baptist-church",
+  "name": "Greater Ebenezer Baptist Church",
+  "place": "Waco, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1915 in East Waco as Oak Street Baptist Church, per Waco History.",
+  "who": "Waco worshippers",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://wacohistory.org/tours/show/7",
+  "source": "https://wacohistory.org/tours/show/7",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-west-side-development-center",
+  "name": "West Side Development Center",
+  "place": "Port Arthur, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Displays honoring West Side pioneers, schools, businesses and civic clubs, with a YMCA branch on site. Visit Port Arthur lists it at 601-A Rev. Dr. Ransom Howard Street.",
+  "who": "Port Arthur families and visitors",
+  "start": "Stop by to see the history displays; it is part of the Soul of Port Arthur tour.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "601-A Rev. Dr. Ransom Howard Street",
+   "city": "Port Arthur",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-african-american-cultural-society-port-arthur",
+  "name": "African American Cultural Society (Port Arthur)",
+  "place": "Port Arthur, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "Organizes Port Arthur's Juneteenth events and has presented December programs for the Middle Passage observance, per Visit Port Arthur.",
+  "who": "Port Arthur residents",
+  "start": "Watch for its Juneteenth and Middle Passage events.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-barbara-jacket-park",
+  "name": "Barbara Jacket Park",
+  "place": "Port Arthur, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A family park honoring Barbara Jacket, the 1992 U.S. women's Olympic track coach who worked at Prairie View A&M for more than 30 years. Listed at 100 Gilham Circle.",
+  "who": "Port Arthur families",
+  "start": "Visit for playgrounds, spray park and courts.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "100 Gilham Circle",
+   "city": "Port Arthur",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-israel-chapel-a-m-e-church",
+  "name": "Israel Chapel A.M.E. Church",
+  "place": "Port Arthur, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1902, it once housed the area's African American public school and holds a Texas historical marker. Visit Port Arthur lists it at 948 Texas Avenue.",
+  "who": "Port Arthur worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "948 Texas Avenue",
+   "city": "Port Arthur",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-first-sixth-street-baptist-church",
+  "name": "First Sixth Street Baptist Church",
+  "place": "Port Arthur, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic church with a 1910 marker, listed by Visit Port Arthur at 548 Abe Lincoln Ave.",
+  "who": "Port Arthur worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "548 Abe Lincoln Ave.",
+   "city": "Port Arthur",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-rock-island-baptist-church",
+  "name": "Rock Island Baptist Church",
+  "place": "Port Arthur, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Began in 1922 in a rented house and started the city's first kindergarten at a Black church, per Visit Port Arthur. Listed at 549 W. 11th Street.",
+  "who": "Port Arthur worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "549 W. 11th Street",
+   "city": "Port Arthur",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-middle-passage-marker-at-popeye-holmes-park",
+  "name": "Middle Passage Marker at Popeye Holmes Park",
+  "place": "Port Arthur, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "One of only two Texas Middle Passage markers honoring enslaved Africans brought by sea, per Visit Port Arthur.",
+  "who": "Port Arthur residents and visitors",
+  "start": "Visit the park to see the marker.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-national-association-of-port-arthurans",
+  "name": "National Association of Port Arthurans",
+  "place": "Port Arthur, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "A reunion group of former Port Arthur residents that has met every other year since 1981, featured on Visit Port Arthur's African American heritage tour.",
+  "who": "Former and current Port Arthur residents",
+  "start": "Check Visit Port Arthur's tour page for contact details.",
+  "phone": "",
+  "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "source": "https://visitportarthurtx.com/african-american-heritage-tour/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-martin-luther-king-jr-park-beaumont",
+  "name": "Martin Luther King Jr. Park (Beaumont)",
+  "place": "Beaumont, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A quiet park with a statue of Dr. King and a stone wall carrying excerpts of the I Have a Dream speech, on the Beaumont CVB's Black history itinerary.",
+  "who": "Beaumont families and visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-joe-louis-monument",
+  "name": "Joe Louis Monument",
+  "place": "Beaumont, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A bronze statue of boxer Joe Louis downtown between City Hall and the Beaumont Civic Center, per the Beaumont CVB.",
+  "who": "Beaumont visitors and sports fans",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-charlton-pollard-historical-neighborhood",
+  "name": "Charlton-Pollard Historical Neighborhood",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A south-end neighborhood built by African American residents, who also founded schools and hospitals, per the Beaumont CVB.",
+  "who": "Beaumont residents and history visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-pear-orchard-historical-neighborhood",
+  "name": "Pear Orchard Historical Neighborhood",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic neighborhood built by African American residents, per the Beaumont CVB's Black history itinerary.",
+  "who": "Beaumont residents and history visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-charlton-pollard-mural",
+  "name": "Charlton-Pollard Mural",
+  "place": "Beaumont, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A mural honoring educators T.T. Pollard and T.J. Charlton Sr. at the MLK Parkway underpass on Irving Street, per the Beaumont CVB.",
+  "who": "Beaumont residents and visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-barbershop-mural",
+  "name": "Barbershop Mural",
+  "place": "Beaumont, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A downtown mural by a Beaumont-born artist showing four Black boys with barbershop hairstyles, per the Beaumont CVB.",
+  "who": "Beaumont residents and visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-felix-fox-harris-gallery-art-museum-of-southeast-texas",
+  "name": "Felix \"Fox\" Harris Gallery, Art Museum of Southeast Texas",
+  "place": "Beaumont, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A gallery of folk-art yard sculptures made from recycled materials by Felix \"Fox\" Harris, inside the Art Museum of Southeast Texas at 500 Main St.",
+  "who": "Art lovers and families",
+  "start": "Check the museum's hours before visiting.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "500 Main St.",
+   "city": "Beaumont",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-patillo-s-bar-b-q",
+  "name": "Patillo's Bar-B-Q",
+  "place": "Beaumont, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A family-owned barbecue restaurant opened in 1912 and known for hand-stuffed links, on the Beaumont CVB's Black history and culture itinerary. Listed at 2775 Washington Blvd.",
+  "who": "Diners in Beaumont",
+  "start": "Check hours before you go.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2775 Washington Blvd.",
+   "city": "Beaumont",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-jones-old-fashioned-sausage-restaurant",
+  "name": "Jones' Old-Fashioned Sausage & Restaurant",
+  "place": "Beaumont, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A soul food restaurant serving homemade beef sausage and fried chicken, on the Beaumont CVB's Black history and culture itinerary. Listed at 2950 4th Street.",
+  "who": "Diners in Beaumont",
+  "start": "Check hours before you go.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2950 4th Street",
+   "city": "Beaumont",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r14-pilgrim-s-rest-baptist-church",
+  "name": "Pilgrim's Rest Baptist Church",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of a historical marker for blues musician Blind Willie Johnson, per the Beaumont CVB.",
+  "who": "Music and history visitors",
+  "start": "Check the source page for visiting details.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-st-paul-african-methodist-episcopal-church-beaumont",
+  "name": "St. Paul African Methodist Episcopal Church (Beaumont)",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Described by the Beaumont CVB as the city's oldest Black church; its congregation once met in the Jefferson County Courthouse basement. It is on Waverly Street.",
+  "who": "Beaumont worshippers and history visitors",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r14-scott-olive-missionary-baptist-church",
+  "name": "Scott Olive Missionary Baptist Church",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic Beaumont church, 117 years old per the Beaumont CVB's Black history itinerary.",
+  "who": "Beaumont worshippers",
+  "start": "Check the church's schedule for services and visits.",
+  "phone": "",
+  "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+  "checked": "2026-12-14"
  }
 ]

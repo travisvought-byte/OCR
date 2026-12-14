@@ -1162,5 +1162,508 @@
   "url": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
   "source": "https://flagstaffarizona.org/things-to-do/tours/self-guided/green-book",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "az-r14-first-institutional-baptist-church",
+  "name": "First Institutional Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded as Second Colored Baptist Church; the City of Phoenix's 2004 African American Historic Property Survey lists its 1951 building at 1141 E. Jefferson St.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Use the city survey for its history; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1141 E. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-greater-shiloh-baptist-church",
+  "name": "Greater Shiloh Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist congregation founded in 1924; the City of Phoenix's 2004 African American Historic Property Survey lists it at 901 W. Buckeye Road.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "901 W. Buckeye Road",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-willow-grove-missionary-baptist-church",
+  "name": "Willow Grove Missionary Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist church whose 1950 building the City of Phoenix's 2004 African American Historic Property Survey lists at 3244 S. 40th St., after an earlier adobe church nearby.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3244 S. 40th St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-pilgrim-rest-missionary-baptist-church",
+  "name": "Pilgrim Rest Missionary Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist congregation organized in 1930; the City of Phoenix's 2004 survey describes it as active, with a sanctuary at 1401 E. Jefferson St. opened in 2000.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church for service times.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1401 E. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-bethel-colored-methodist-episcopal-church",
+  "name": "Bethel Colored Methodist Episcopal Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The City of Phoenix's 2004 African American Historic Property Survey lists this congregation's 1944 building at 998 S. 13th Ave. and says it still served the congregation.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "998 S. 13th Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-st-pius-x-catholic-church-former-saint-monica-s-mission",
+  "name": "St. Pius X Catholic Church (former Saint Monica's Mission)",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The City of Phoenix's 2004 African American Historic Property Survey lists Saint Monica's Mission, renamed in 1936 and now St. Pius X, at 801 S. 7th Ave.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the parish before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "801 S. 7th Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-saint-john-s-institutional-baptist-church",
+  "name": "Saint John's Institutional Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist church founded in 1946; the City of Phoenix's 2004 African American Historic Property Survey lists it at 1428 S. 13th Ave.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1428 S. 13th Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-old-ship-of-zion-missionary-baptist-church",
+  "name": "Old Ship of Zion Missionary Baptist Church",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist church dating to 1946; the City of Phoenix's 2004 African American Historic Property Survey lists it at 1145 W. Hadley St.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's church history section; contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1145 W. Hadley St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-mary-mcleod-bethune-elementary-school",
+  "name": "Mary McLeod Bethune Elementary School",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school that opened in 1947 to serve Black students on Phoenix's west side; the City of Phoenix's 2004 African American Historic Property Survey lists it at 1510 S. 15th Ave.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's school history section; the building is a working school, so visit only by arrangement.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1510 S. 15th Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-percy-l-julian-elementary-school",
+  "name": "Percy L. Julian Elementary School",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school that opened in 1946 in a Black neighborhood of south Phoenix; the City of Phoenix's 2004 African American Historic Property Survey lists it at 2149 E. Carver Road.",
+  "who": "Phoenix families, students and visitors",
+  "start": "Read the survey's school history section; visit only by arrangement.",
+  "phone": "",
+  "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "source": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2149 E. Carver Road",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-delta-beta-omega-chapter-alpha-kappa-alpha-sorority",
+  "name": "Delta Beta Omega Chapter, Alpha Kappa Alpha Sorority",
+  "place": "Phoenix, Arizona",
+  "need": "join",
+  "also": [],
+  "what": "A Phoenix graduate chapter of Alpha Kappa Alpha chartered in 1946, growing out of a 1931 chapter its site calls the first Black Greek organization in Arizona; programs include scholarships and an HBCU fair.",
+  "who": "College-educated women in the Phoenix area",
+  "start": "Check its website for membership interest and scholarship information.",
+  "phone": "",
+  "url": "https://www.dbo-aka.org",
+  "source": "https://www.dbo-aka.org/history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-tempe-alumnae-chapter-delta-sigma-theta-sorority",
+  "name": "Tempe Alumnae Chapter, Delta Sigma Theta Sorority",
+  "place": "Tempe, Arizona",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta alumnae chapter that has served Arizona's East Valley since 1973, running programs in education, economic development, health and civic involvement.",
+  "who": "College-educated women in Arizona's East Valley",
+  "start": "Check its website for programs and membership.",
+  "phone": "",
+  "url": "https://dsttempe.org/",
+  "source": "https://dsttempe.org/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-black-nurses-association-greater-phoenix-area",
+  "name": "Black Nurses Association Greater Phoenix Area",
+  "place": "Phoenix, Arizona",
+  "need": "health",
+  "also": [],
+  "what": "A National Black Nurses Association chapter offering health education to African American and other minority communities in Arizona and supporting minority nurses.",
+  "who": "Black nurses, nursing students and families in the Phoenix area",
+  "start": "Call the chapter or check the national chapter page for events and membership.",
+  "phone": "602-249-5667",
+  "url": "https://nbna.org/chapters/black-nurses-association-greater-phoenix-area/",
+  "source": "https://nbna.org/chapters/black-nurses-association-greater-phoenix-area/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-university-of-arizona-black-alumni-uaba",
+  "name": "University of Arizona Black Alumni (UABA)",
+  "place": "Tucson, Arizona",
+  "need": "join",
+  "also": [],
+  "what": "An alumni club founded in 1982 to support African American students at the University of Arizona; it raises money for events and a scholarship fund.",
+  "who": "Black University of Arizona graduates and former students",
+  "start": "Contact the Arizona Alumni office to join or support the scholarship fund.",
+  "phone": "520-621-7576",
+  "url": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-uaba",
+  "source": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-uaba",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-ua-black-alumni-phoenix-uaba-phoenix",
+  "name": "UA Black Alumni - Phoenix (UABA-Phoenix)",
+  "place": "Scottsdale, Arizona",
+  "need": "join",
+  "also": [],
+  "what": "The Maricopa County club of the University of Arizona Black Alumni, supporting outreach and fundraising; the alumni association lists its Phoenix-area office at 7135 E. Camelback Road, Suite 204, Scottsdale.",
+  "who": "Black University of Arizona alumni in Maricopa County",
+  "start": "Contact the Arizona Alumni office to get involved.",
+  "phone": "520-621-7576",
+  "url": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-phoenix-uaba-phoenix",
+  "source": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-phoenix-uaba-phoenix",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7135 E. Camelback Road, Suite 204",
+   "city": "Scottsdale",
+   "state": "AZ",
+   "zip": "85251"
+  }
+ },
+ {
+  "id": "az-r14-asu-black-alumni-chapter-asuba",
+  "name": "ASU Black Alumni Chapter (ASUBA)",
+  "place": "Tempe, Arizona",
+  "need": "join",
+  "also": [],
+  "what": "An Arizona State University Alumni Association chapter for African American, African, Black Caribbean and Afro-Latino alumni and students, with a scholarship fund, workshops and events such as Juneteenth and Homecoming.",
+  "who": "Black Arizona State University alumni and students",
+  "start": "Use the alumni association contact form or its page to get involved.",
+  "phone": "",
+  "url": "https://www.alumni.asu.edu/chapters/asu-black-alumni-chapter",
+  "source": "https://www.alumni.asu.edu/chapters/asu-black-alumni-chapter",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "az-r14-camp-naco",
+  "name": "Camp Naco",
+  "place": "Naco, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1919 adobe Army border camp; its site says the Buffalo Soldiers of the 9th and 10th Cavalry and 25th Infantry staffed the earlier camp at Naco. The City of Bisbee owns it and a nonprofit leads its rehabilitation.",
+  "who": "Arizona families, history groups and visitors",
+  "start": "Request a tour through its website; it does not list public hours.",
+  "phone": "(520) 432-9031",
+  "url": "https://www.campnacoaz.org/",
+  "source": "https://www.campnacoaz.org/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2118 W. Newell St.",
+   "city": "Naco",
+   "state": "AZ",
+   "zip": "85620"
+  }
+ },
+ {
+  "id": "az-r14-mountain-view-black-officers-club",
+  "name": "Mountain View Black Officers Club",
+  "place": "Fort Huachuca, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1942 officers club built for Black service members at Fort Huachuca, listed on the National Register in 2017; the Tucson Historic Preservation Foundation leads preservation planning.",
+  "who": "Veterans, military families and history visitors",
+  "start": "Read the foundation's page; the building is on an active Army post, so check access rules before going.",
+  "phone": "",
+  "url": "https://preservetucson.org/stories/mountain-view-black-officers-club/",
+  "source": "https://preservetucson.org/stories/mountain-view-black-officers-club/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-tucson-buffalo-soldier-memorial",
+  "name": "Tucson Buffalo Soldier Memorial",
+  "place": "Tucson, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A memorial to the Buffalo Soldiers who served in Arizona; the Arizona Preservation Foundation lists it among the state's African American historic sites.",
+  "who": "Tucson families, veterans and visitors",
+  "start": "Check the memorial's website for its location and events.",
+  "phone": "",
+  "url": "https://tucsonbuffalosoldiermemorial.com",
+  "source": "https://www.azpreservation.org/african-american-coalition",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-arizona-black-history-and-culture-consortium",
+  "name": "Arizona Black History and Culture Consortium",
+  "place": "Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statewide group that collects African American stories and works to preserve historic Black buildings in Arizona, with a list of books, photos and websites.",
+  "who": "Arizona preservation advocates, researchers and families",
+  "start": "Check its website for events and to join its email list.",
+  "phone": "",
+  "url": "https://sites.google.com/view/azblahcc/home",
+  "source": "https://sites.google.com/view/azblahcc/home",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-arizona-african-american-historic-preservation-coalition-ini",
+  "name": "Arizona African American Historic Preservation Coalition Initiative",
+  "place": "Phoenix, Arizona",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An Arizona Preservation Foundation page gathering African American historic sites, partner groups and research sources across the state.",
+  "who": "Arizona researchers, teachers and families",
+  "start": "Use the page to find sites and partner groups, and share information it is missing.",
+  "phone": "",
+  "url": "https://www.azpreservation.org/african-american-coalition",
+  "source": "https://www.azpreservation.org/african-american-coalition",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-lo-lo-s-chicken-waffles",
+  "name": "Lo-Lo's Chicken & Waffles",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned restaurant that Visit Phoenix lists at 1220 S. Central Ave., with other locations in Scottsdale and at Sky Harbor Airport.",
+  "who": "Anyone looking to support Black-owned businesses in Phoenix",
+  "start": "Call or visit; check hours before going.",
+  "phone": "602-340-1304",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1220 S. Central Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-cutino-sauce-co",
+  "name": "Cutino Sauce Co.",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned hot sauce company founded in 2015, featured by Visit Phoenix.",
+  "who": "Anyone looking to support Black-owned businesses in Phoenix",
+  "start": "Use the Visit Phoenix feature to find where it sells.",
+  "phone": "",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-chic-chef-co",
+  "name": "Chic Chef Co.",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned line of seasonings, olive oils and artisanal foods featured by Visit Phoenix.",
+  "who": "Anyone looking to support Black-owned businesses in Phoenix",
+  "start": "Call or check the Visit Phoenix feature for ordering.",
+  "phone": "1-866-799-1177",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-the-womack",
+  "name": "The Womack",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A retro cocktail lounge playing soul and R&B that Visit Phoenix lists among Black-owned businesses, at 5749 N. Seventh St.",
+  "who": "Adults looking to support Black-owned businesses in Phoenix",
+  "start": "Call ahead for hours.",
+  "phone": "602-283-5232",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5749 N. Seventh St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-archwood-exchange",
+  "name": "Archwood Exchange",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A Black business hub that hosts the Buy Black Marketplace and runs an online shop, featured by Visit Phoenix.",
+  "who": "Black entrepreneurs and shoppers in the Phoenix area",
+  "start": "Check its social page through the Visit Phoenix feature for the next marketplace.",
+  "phone": "",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r14-james-baldwin-installation",
+  "name": "James Baldwin installation",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nine-story public artwork with a bust of the author and his words, which Visit Phoenix lists at 1001 N. Central Ave.",
+  "who": "Phoenix residents and visitors",
+  "start": "View it from the street; no ticket needed.",
+  "phone": "",
+  "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "source": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1001 N. Central Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r14-black-history-month-mural-project",
+  "name": "Black History Month Mural Project",
+  "place": "Phoenix, Arizona",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An annual February project that has added nearly 30 murals honoring Black figures in downtown and central Phoenix; Visit Phoenix publishes a guide with each mural's location.",
+  "who": "Phoenix residents, students and visitors",
+  "start": "Use the Visit Phoenix guide to plan a walking or driving tour.",
+  "phone": "",
+  "url": "https://www.visitphoenix.com/stories/post/black-history-phoenix/",
+  "source": "https://www.visitphoenix.com/stories/post/black-history-phoenix/",
+  "checked": "2026-12-14"
  }
 ]
