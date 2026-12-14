@@ -6983,6 +6983,7 @@
 "Duluth"
 ]
 ],
+"MN|Fort Snelling, Minnesota": [],
 "MN|Fridley, Minnesota": [
 [
 45.0861,
@@ -7047,6 +7048,8 @@
 "Minneapolis"
 ]
 ],
+"MN|Minnesota": [],
+"MN|Minnesota, Minnesota": [],
 "MN|Moorhead, Minnesota": [
 [
 46.8739,
@@ -7110,6 +7113,13 @@
 "Shakopee"
 ]
 ],
+"MN|St. Joseph, Minnesota": [
+[
+45.565,
+-94.3183,
+"Saint Joseph"
+]
+],
 "MN|St. Louis Park, Minnesota": [
 [
 44.9483,
@@ -7131,6 +7141,13 @@
 44.98,
 -93.2638,
 "Minneapolis"
+]
+],
+"MN|Willmar, Minnesota": [
+[
+45.1219,
+-95.0433,
+"Willmar"
 ]
 ],
 "MN|Woodbury, Minnesota": [
@@ -9827,6 +9844,13 @@
 "Corona"
 ]
 ],
+"NY|Croton-on-Hudson, New York": [
+[
+41.2084,
+-73.8912,
+"Croton-on-Hudson"
+]
+],
 "NY|Douglaston, New York": [
 [
 40.7687,
@@ -9925,6 +9949,13 @@
 "Great Neck"
 ]
 ],
+"NY|Hamburg, New York": [
+[
+42.7159,
+-78.8295,
+"Hamburg"
+]
+],
 "NY|Harlem, Brooklyn and Queens, New York": [
 [
 40.8079,
@@ -9944,6 +9975,13 @@
 40.8079,
 -73.9454,
 "Harlem"
+]
+],
+"NY|Harrison, New York": [
+[
+40.969,
+-73.7126,
+"Harrison"
 ]
 ],
 "NY|Haverstraw, New York": [
@@ -10030,6 +10068,13 @@
 "Huntington"
 ]
 ],
+"NY|Irvington, New York": [
+[
+41.0392,
+-73.8682,
+"Irvington"
+]
+],
 "NY|Islip, New York": [
 [
 40.7298,
@@ -10063,6 +10108,20 @@
 40.6915,
 -73.8057,
 "Jamaica"
+]
+],
+"NY|Katonah, New York": [
+[
+41.259,
+-73.6854,
+"Katonah"
+]
+],
+"NY|Kenmore, New York": [
+[
+42.9659,
+-78.87,
+"Kenmore"
 ]
 ],
 "NY|Kingston, New York": [
@@ -10437,6 +10496,13 @@
 "Rome"
 ]
 ],
+"NY|Rye, New York": [
+[
+40.9806,
+-73.6837,
+"Rye"
+]
+],
 "NY|Sag Harbor, New York": [
 [
 40.9979,
@@ -10486,11 +10552,25 @@
 "Shoreham"
 ]
 ],
+"NY|Sleepy Hollow, New York": [
+[
+41.0857,
+-73.8585,
+"Sleepy Hollow"
+]
+],
 "NY|Smithtown, New York": [
 [
 40.8559,
 -73.2007,
 "Smithtown"
+]
+],
+"NY|Snyder, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|South Ozone Park, New York": [
@@ -10634,6 +10714,13 @@
 "New York City"
 ]
 ],
+"NY|West Seneca, New York": [
+[
+42.8501,
+-78.7998,
+"West Seneca"
+]
+],
 "NY|Westbury, New York": [
 [
 40.7557,
@@ -10667,6 +10754,13 @@
 40.9304,
 -73.8979,
 "Yonkers"
+]
+],
+"NY|Yorktown Heights, New York": [
+[
+41.2709,
+-73.7776,
+"Yorktown Heights"
 ]
 ],
 "OK|Anadarko, Oklahoma": [
@@ -11156,6 +11250,13 @@
 "Langhorne"
 ]
 ],
+"PA|Lansdale, Pennsylvania": [
+[
+40.2415,
+-75.2838,
+"Lansdale"
+]
+],
 "PA|Lincoln University, Pennsylvania": [
 [
 40.319,
@@ -11321,6 +11422,13 @@
 39.8526,
 -75.3827,
 "Upland"
+]
+],
+"PA|Upper Darby, Pennsylvania": [
+[
+39.9184,
+-75.2591,
+"Darby"
 ]
 ],
 "PA|Washington, Pennsylvania": [
