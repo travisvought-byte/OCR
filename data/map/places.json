@@ -384,11 +384,25 @@
 "Wetumpka"
 ]
 ],
+"AR|Arkadelphia, Arkansas": [
+[
+34.1209,
+-93.0538,
+"Arkadelphia"
+]
+],
 "AR|Arkansas City, Arkansas": [
 [
 33.6087,
 -91.2068,
 "Arkansas City"
+]
+],
+"AR|Ashdown, Arkansas": [
+[
+33.6743,
+-94.1313,
+"Ashdown"
 ]
 ],
 "AR|Augusta, Arkansas": [
@@ -419,12 +433,33 @@
 "Camden"
 ]
 ],
+"AR|Charleston, Arkansas": [
+[
+35.297,
+-94.0363,
+"Charleston"
+]
+],
 "AR|Chidester, Arkansas": [],
 "AR|Conway, Arkansas": [
 [
 35.0887,
 -92.4421,
 "Conway"
+]
+],
+"AR|Earle, Arkansas": [
+[
+35.2751,
+-90.4668,
+"Earle"
+]
+],
+"AR|Eudora, Arkansas": [
+[
+33.1096,
+-91.2621,
+"Eudora"
 ]
 ],
 "AR|Fayetteville, Arkansas": [
@@ -448,6 +483,13 @@
 "Helena"
 ]
 ],
+"AR|Helena-West Helena, Arkansas": [
+[
+34.5291,
+-90.59,
+"Helena-West Helena"
+]
+],
 "AR|Hot Springs, Arkansas": [
 [
 34.5037,
@@ -460,6 +502,13 @@
 35.8423,
 -90.7043,
 "Jonesboro"
+]
+],
+"AR|Lake Village, Arkansas": [
+[
+33.3287,
+-91.2818,
+"Lake Village"
 ]
 ],
 "AR|Little Rock, Arkansas": [
@@ -476,6 +525,13 @@
 "Lowell"
 ]
 ],
+"AR|Madison, Arkansas": [
+[
+35.0132,
+-90.7226,
+"Madison"
+]
+],
 "AR|Magnolia, Arkansas": [
 [
 33.2671,
@@ -483,6 +539,21 @@
 "Magnolia"
 ]
 ],
+"AR|Malvern, Arkansas": [
+[
+34.3623,
+-92.813,
+"Malvern"
+]
+],
+"AR|Marianna, Arkansas": [
+[
+34.7737,
+-90.7576,
+"Marianna"
+]
+],
+"AR|Mount Vernon, Arkansas": [],
 "AR|N Little Rock, Arkansas": [
 [
 34.7465,
@@ -511,8 +582,19 @@
 "Pine Bluff"
 ]
 ],
+"AR|Pocahontas, Arkansas": [
+[
+36.2615,
+-90.9712,
+"Pocahontas"
+]
+],
+"AR|Scott, Arkansas": [],
+"AR|Selma, Arkansas": [],
 "AR|State Univ, Arkansas": [],
 "AR|Statewide": [],
+"AR|Tillar, Arkansas": [],
+"AR|Twin Groves, Arkansas": [],
 "AR|West Memphis, Arkansas": [
 [
 35.1465,
@@ -520,6 +602,7 @@
 "West Memphis"
 ]
 ],
+"AZ|Arizona": [],
 "AZ|Avondale, Arizona": [
 [
 33.4356,
@@ -575,6 +658,13 @@
 33.4223,
 -111.8226,
 "Mesa"
+]
+],
+"AZ|Naco, Arizona": [
+[
+31.3354,
+-109.9481,
+"Naco"
 ]
 ],
 "AZ|Phoenix, Arizona": [
@@ -656,6 +746,13 @@
 "Anza"
 ]
 ],
+"CA|Apple Valley, California": [
+[
+34.5008,
+-117.1859,
+"Apple Valley"
+]
+],
 "CA|Artesia, California": [
 [
 33.8659,
@@ -670,6 +767,7 @@
 "Bakersfield"
 ]
 ],
+"CA|Beckwourth, California": [],
 "CA|Berkeley, California": [
 [
 37.8716,
@@ -691,6 +789,7 @@
 "Bradbury"
 ]
 ],
+"CA|California": [],
 "CA|Carson, California": [
 [
 33.8314,
@@ -738,6 +837,13 @@
 38.7999,
 -120.8902,
 "Coloma"
+]
+],
+"CA|Columbia, California": [
+[
+38.0363,
+-120.4013,
+"Columbia"
 ]
 ],
 "CA|Compton, California": [
@@ -803,6 +909,13 @@
 "Eastvale"
 ]
 ],
+"CA|El Centro, California": [
+[
+32.792,
+-115.5631,
+"El Centro"
+]
+],
 "CA|Elk Grove, California": [
 [
 38.4088,
@@ -860,6 +973,7 @@
 ]
 ],
 "CA|Granada Hills, California": [],
+"CA|Guinda, California": [],
 "CA|Hawthorne, California": [
 [
 33.9164,
@@ -1000,6 +1114,13 @@
 "Manhattan Beach"
 ]
 ],
+"CA|Marina del Rey, California": [
+[
+33.9816,
+-118.4537,
+"Marina del Rey"
+]
+],
 "CA|Martinez, California": [
 [
 38.0194,
@@ -1047,6 +1168,13 @@
 34.0775,
 -117.6898,
 "Montclair"
+]
+],
+"CA|Monterey, California": [
+[
+36.6002,
+-121.8947,
+"Monterey"
 ]
 ],
 "CA|Moreno Valley, California": [
@@ -1325,6 +1453,13 @@
 "San Jose"
 ]
 ],
+"CA|Sonora, California": [
+[
+37.9841,
+-120.3821,
+"Sonora"
+]
+],
 "CA|South Los Angeles, California": [
 [
 34.0522,
@@ -1359,6 +1494,13 @@
 34.3078,
 -118.4493,
 "Sylmar"
+]
+],
+"CA|Temecula, California": [
+[
+33.4936,
+-117.1484,
+"Temecula"
 ]
 ],
 "CA|Toluca Lake, California": [],
@@ -1418,6 +1560,20 @@
 34.0203,
 -117.8653,
 "Walnut"
+]
+],
+"CA|Watsonville, California": [
+[
+36.9102,
+-121.7569,
+"Watsonville"
+]
+],
+"CA|Weed, California": [
+[
+41.4226,
+-122.3861,
+"Weed"
 ]
 ],
 "CA|West Hollywood, California": [
@@ -1921,6 +2077,13 @@
 "Apopka"
 ]
 ],
+"FL|Archer, Florida": [
+[
+29.53,
+-82.519,
+"Archer"
+]
+],
 "FL|Avon Park, Florida": [
 [
 27.5959,
@@ -2151,7 +2314,15 @@
 "Edgewater"
 ]
 ],
+"FL|Fellsmere, Florida": [
+[
+27.7678,
+-80.6014,
+"Fellsmere"
+]
+],
 "FL|Fern Beach, Florida": [],
+"FL|Florida": [],
 "FL|Fort Lauderdale, Florida": [
 [
 26.1223,
@@ -2263,6 +2434,13 @@
 30.3322,
 -81.6556,
 "Jacksonville"
+]
+],
+"FL|Jupiter, Florida": [
+[
+26.9342,
+-80.0942,
+"Jupiter"
 ]
 ],
 "FL|Key West, Florida": [

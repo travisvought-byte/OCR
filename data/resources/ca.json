@@ -2999,5 +2999,797 @@
   "url": "https://cahinaacp.org/branch-roster/",
   "source": "https://cahinaacp.org/branch-roster/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ca-r14-beckwourth-cabin-trading-post",
+  "name": "Beckwourth Cabin/Trading Post",
+  "place": "Beckwourth, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Log cabin about 1.25 miles from the hamlet of Beckwourth, tied to Black explorer and trader James P. Beckwourth, who opened a Sierra wagon route in 1851 and ran an inn and trading post here. The National Park Service survey of California ethnic historic sites lists it.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h10.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h10.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-booker-t-washington-community-service-center",
+  "name": "Booker T. Washington Community Service Center",
+  "place": "San Francisco, California",
+  "need": "gather",
+  "also": [],
+  "what": "Community center founded by Black women in 1919 to serve Black service members and their families, later serving youth and adults in the Western Addition. The National Park Service survey places its home on Presidio Avenue.",
+  "who": "San Francisco families and young people",
+  "start": "Read the survey entry, then check with the center for current programs.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h17.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h17.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-sugg-mcdonald-house",
+  "name": "Sugg/McDonald House",
+  "place": "Sonora, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home whose adobe core was built in 1860 by William Sugg, a formerly enslaved man, and his wife Mary Elizabeth, and later enlarged by the family. The National Park Service survey lists it in Sonora, Tuolumne County.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h95.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h95.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-douglass-high-school-now-masonic-hall",
+  "name": "Douglass High School (now Masonic Hall)",
+  "place": "El Centro, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Built in 1929 as the segregated Eastside High School and renamed Douglass in 1936; it closed in 1954 and the building, moved in 1959, now serves as a Masonic hall. The National Park Service survey lists it in El Centro.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h38.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h38.htm",
+  "checked": "2026-11-09"
+ },
+ {
+  "id": "ca-r14-fifty-first-street-school-holmes-avenue-school",
+  "name": "Fifty-first Street School (Holmes Avenue School)",
+  "place": "Los Angeles, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened around 1910 as the first Los Angeles public elementary school built in a Black neighborhood, in the Furlong Tract; the district's first Black teacher was hired there in 1911. The National Park Service survey lists it on 51st Street and Holmes Avenue.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h46.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h46.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-san-pablo-park",
+  "name": "San Pablo Park",
+  "place": "Berkeley, California",
+  "need": "gather",
+  "also": [],
+  "what": "City of Berkeley park that became a center of Black community life and the home field of Oakland and Berkeley Black baseball teams when other fields excluded them. The National Park Service survey lists it in Berkeley.",
+  "who": "Berkeley families and visitors",
+  "start": "Visit the park; read the survey entry for its history.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h88.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h88.htm",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "ca-r14-the-quarters-lincoln-heights",
+  "name": "The Quarters (Lincoln Heights)",
+  "place": "Weed, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "All-Black neighborhood on the northwest side of Weed settled in the 1920s by workers recruited from Long Bell Lumber's Louisiana mills, with its own businesses, churches and cemetery. The National Park Service survey lists it.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-mt-shasta-baptist-church",
+  "name": "Mt. Shasta Baptist Church",
+  "place": "Weed, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church organized around 1922 in the Lincoln Heights neighborhood, with a building completed in 1924. The National Park Service survey lists it among Weed's Black historic sites.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-lincoln-heights-cemetery-mt-shasta-baptist-church-cemetery",
+  "name": "Lincoln Heights Cemetery (Mt. Shasta Baptist Church Cemetery)",
+  "place": "Weed, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Black cemetery on a 1.7-acre tract in Lincoln Heights with burials from 1924, long run by Mt. Shasta Baptist Church. The National Park Service survey lists it.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-wayside-church-of-god-in-christ",
+  "name": "Wayside Church of God in Christ",
+  "place": "Weed, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Congregation organized around 1927 whose 1930 building in Lincoln Heights has stayed in use. The National Park Service survey lists it.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h83.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-murray-s-dude-ranch-site",
+  "name": "Murray's Dude Ranch (site)",
+  "place": "Apple Valley, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Black-owned ranch resort that ran from the 1920s into the 1940s with a pool, cabins and riding stables, when segregation kept Black Californians out of many resorts. The National Park Service survey lists it in Apple Valley.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h76.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h76.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-bray-residence-bunk-house-himalayan-mine",
+  "name": "Bray Residence/Bunk House (Himalayan Mine)",
+  "place": "California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Surviving bunk house of the Himalayan gem tourmaline mine developed by Black geologist J. Goodman Bray, who ran it until 1913. The National Park Service survey lists it in the Mesa Grande area of San Diego County.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h19.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h19.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-colored-school-watsonville",
+  "name": "Colored School (Watsonville)",
+  "place": "Watsonville, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Cottage built in 1866 as a separate school for Black children; Black families' boycott led trustees to end the separate policy in 1879. The National Park Service survey lists it on East Lake Street; it is now a private home.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry; the building is a private home, so view it only from the street.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h31.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h31.htm",
+  "checked": "2026-11-13"
+ },
+ {
+  "id": "ca-r14-steven-spencer-hill-ranch-site",
+  "name": "Steven Spencer Hill Ranch (site)",
+  "place": "Columbia, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Ranch land near Gold Springs claimed in 1853 by Steven Spencer Hill, who had bought his freedom and later lost the property after a fugitive-slave claim. The National Park Service survey lists it in Tuolumne County.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h94.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h94.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-brotherhood-of-sleeping-car-porters-headquarters-site",
+  "name": "Brotherhood of Sleeping Car Porters Headquarters Site",
+  "place": "Oakland, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the first West Coast headquarters of the Brotherhood of Sleeping Car Porters, the first Black union chartered by the AFL. The National Park Service survey lists it at 517 Wood Street, now a post office parking lot.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h20.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h20.htm",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "517 Wood Street",
+   "city": "Oakland",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-owl-rock",
+  "name": "Owl Rock",
+  "place": "Guinda, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Boulder carved with the names of Black and White settlers that marks a pioneer Black ranching settlement on an area called The Hill. The National Park Service survey lists it near Guinda.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h80.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h80.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-phoenixonian-institute-site",
+  "name": "Phoenixonian Institute (site)",
+  "place": "San Jose, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Residential secondary school founded in 1861 for Black students, considered the first Black secondary school in the western United States. The National Park Service survey lists it in San Jose.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h81.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h81.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-lower-presidio-hill",
+  "name": "Lower Presidio Hill",
+  "place": "Monterey, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Knoll at the Presidio of Monterey where Alex Nino, a free Black boat caulker who died in 1770, is reported to be the first Black person buried in Alta California. The National Park Service survey lists it.",
+  "who": "California families, students and visitors",
+  "start": "Read the survey entry for its history and location before visiting.",
+  "phone": "",
+  "url": "https://npshistory.com/publications/california/5views/5views2h68.htm",
+  "source": "https://npshistory.com/publications/california/5views/5views2h68.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-golden-state-mutual-life-insurance-company-building-central-",
+  "name": "Golden State Mutual Life Insurance Company Building (Central Avenue)",
+  "place": "Los Angeles, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "1928 home of the Black-owned Golden State Mutual Life Insurance Company. The SurveyLA context lists it at 4261 Central Avenue as Los Angeles Historic-Cultural Monument No. 580.",
+  "who": "California families, students and visitors",
+  "start": "Read the SurveyLA context for its history before visiting the Central Avenue corridor.",
+  "phone": "",
+  "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "source": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "4261 Central Avenue",
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-lincoln-theatre-central-avenue",
+  "name": "Lincoln Theatre (Central Avenue)",
+  "place": "Los Angeles, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "1926 theater on the Central Avenue corridor. The SurveyLA context lists it at 2300 Central Avenue as Los Angeles Historic-Cultural Monument No. 744.",
+  "who": "California families, students and visitors",
+  "start": "Read the SurveyLA context for its history before visiting.",
+  "phone": "",
+  "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "source": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "2300 Central Avenue",
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-second-baptist-church-los-angeles",
+  "name": "Second Baptist Church (Los Angeles)",
+  "place": "Los Angeles, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Historic Black congregation whose 1926 church stands at 2412 Griffith Avenue, according to the SurveyLA context.",
+  "who": "California families, students and visitors",
+  "start": "Read the SurveyLA context, then check with the church before visiting.",
+  "phone": "",
+  "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "source": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "2412 Griffith Avenue",
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-wilfandel-club",
+  "name": "Wilfandel Club",
+  "place": "Los Angeles, California",
+  "need": "gather",
+  "also": [],
+  "what": "Black women's club founded in 1945; the SurveyLA context lists its clubhouse at 3425 W. Adams Boulevard and notes it is still used for events.",
+  "who": "Los Angeles residents and visitors",
+  "start": "Read the SurveyLA context, then contact the club about events.",
+  "phone": "",
+  "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "source": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "3425 W. Adams Boulevard",
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-blodgett-building",
+  "name": "Blodgett Building",
+  "place": "Los Angeles, California",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "1928 commercial building on the Central Avenue corridor. The SurveyLA context lists it at 2508 Central Avenue.",
+  "who": "California families, students and visitors",
+  "start": "Read the SurveyLA context for its history.",
+  "phone": "",
+  "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "source": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "2508 Central Avenue",
+   "city": "Los Angeles",
+   "state": "CA"
+  }
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-eta-sigma-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Eta Sigma Lambda Chapter",
+  "place": "San Jose, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the San Jose area.",
+  "who": "Black college graduates and young people in the San Jose area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.norcal-alphas1906.com",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-gamma-chi-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Gamma Chi Lambda Chapter",
+  "place": "San Francisco, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the San Francisco area.",
+  "who": "Black college graduates and young people in the San Francisco area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.norcal-alphas1906.com",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-omicron-theta-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Omicron Theta Lambda Chapter",
+  "place": "Hayward, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the East Bay.",
+  "who": "Black college graduates and young people in the East Bay",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.norcal-alphas1906.com",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-kappa-omicron-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Kappa Omicron Lambda Chapter",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the Solano County area.",
+  "who": "Black college graduates and young people in the Solano County area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.kol1906.net/",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-nu-beta-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Nu Beta Lambda Chapter",
+  "place": "Stockton, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the Stockton area.",
+  "who": "Black college graduates and young people in the Stockton area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.norcal-alphas1906.com",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-iota-nu-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Iota Nu Lambda Chapter",
+  "place": "Fresno, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Phi Alpha, a historically Black fraternity. The fraternity's Northern California District lists it for the Fresno area.",
+  "who": "Black college graduates and young people in the Fresno area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://fresnoalphas.com/",
+  "source": "https://www.norcal-alphas1906.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-beta-psi-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Beta Psi Lambda Chapter",
+  "place": "Los Angeles, California",
+  "need": "join",
+  "also": [],
+  "what": "Los Angeles graduate chapter of Alpha Phi Alpha, chartered in 1940. Its website gives its home as the L.A. Alpha House at 3712 W. 54th Street.",
+  "who": "Black college graduates and young people in the Los Angeles area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://bpl1940.org/",
+  "source": "https://bpl1940.org/beta-psi-lambda-chapter",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3712 W. 54th Street",
+   "city": "Los Angeles",
+   "state": "CA",
+   "zip": "90043"
+  }
+ },
+ {
+  "id": "ca-r14-alpha-phi-alpha-fraternity-zeta-sigma-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Zeta Sigma Lambda Chapter",
+  "place": "San Diego, California",
+  "need": "join",
+  "also": [],
+  "what": "San Diego graduate chapter of Alpha Phi Alpha, established in 1957, running scholarships, mentoring and a voter program, per its website.",
+  "who": "Black college graduates and young people in the San Diego area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://sandiegoalphas.com",
+  "source": "https://sandiegoalphas.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-delta-sigma-theta-sorority-san-francisco-peninsula-alumnae-c",
+  "name": "Delta Sigma Theta Sorority, San Francisco-Peninsula Alumnae Chapter",
+  "place": "San Mateo, California",
+  "need": "join",
+  "also": [],
+  "what": "Alumnae chapter of Delta Sigma Theta chartered in 1979, serving San Francisco and Peninsula communities through education, health, economic and civic programs, per its website.",
+  "who": "Black college-educated women in San Francisco and the Peninsula",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.dstsfpa.org",
+  "source": "https://www.dstsfpa.org",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-delta-sigma-theta-sorority-compton-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Compton Alumnae Chapter",
+  "place": "Compton, California",
+  "need": "join",
+  "also": [],
+  "what": "Compton alumnae chapter of Delta Sigma Theta with youth, social action and scholarship programs, per its website.",
+  "who": "Black college-educated women in the Compton area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://cadst.org",
+  "source": "https://cadst.org/?p=24",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-kappa-alpha-psi-fraternity-san-diego-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, San Diego Alumni Chapter",
+  "place": "San Diego, California",
+  "need": "join",
+  "also": [],
+  "what": "San Diego alumni chapter of Kappa Alpha Psi, chartered in 1950, running a holiday bike drive, scholarship golf tournament and mentoring fund, per its website.",
+  "who": "Black college graduates and young people in the San Diego area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.sandiegokappas.org",
+  "source": "https://www.sandiegokappas.org/about-our-chapter",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-kappa-alpha-psi-fraternity-san-fernando-santa-clarita-alumni",
+  "name": "Kappa Alpha Psi Fraternity, San Fernando-Santa Clarita Alumni Chapter",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Alumni chapter of Kappa Alpha Psi chartered in 2013 for the San Fernando and Santa Clarita valleys, with youth (Kappa League), health and social justice programs, per its website.",
+  "who": "Black college graduates and young people in the San Fernando and Santa Clarita valleys",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://valleynupes.com",
+  "source": "https://valleynupes.com",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-kappa-alpha-psi-fraternity-carlsbad-laguna-temecula-alumni-c",
+  "name": "Kappa Alpha Psi Fraternity, Carlsbad Laguna Temecula Alumni Chapter",
+  "place": "Temecula, California",
+  "need": "join",
+  "also": [],
+  "what": "Alumni chapter of Kappa Alpha Psi chartered in 2009 serving North San Diego County, South Riverside County and South Orange County. Its website lists an address on Temecula Parkway.",
+  "who": "Black college graduates and young people in the North San Diego, South Riverside and South Orange counties",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.cltalumnikappas.org",
+  "source": "https://www.cltalumnikappas.org",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "31805 Temecula Parkway, Suite 555",
+   "city": "Temecula",
+   "state": "CA",
+   "zip": "92592"
+  }
+ },
+ {
+  "id": "ca-r14-kappa-alpha-psi-fraternity-berkeley-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Berkeley Alumni Chapter",
+  "place": "Berkeley, California",
+  "need": "join",
+  "also": [],
+  "what": "Alumni chapter of Kappa Alpha Psi listed by the fraternity's Western Province.",
+  "who": "Black college graduates and young people in the East Bay",
+  "start": "Contact the Western Province for chapter contacts and meeting times.",
+  "phone": "",
+  "url": "https://sites.google.com/kapsi-western.org/public/about",
+  "source": "https://sites.google.com/kapsi-western.org/public/about",
+  "checked": "2026-10-11"
+ },
+ {
+  "id": "ca-r14-kappa-alpha-psi-fraternity-pasadena-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Pasadena Alumni Chapter",
+  "place": "Pasadena, California",
+  "need": "join",
+  "also": [],
+  "what": "Alumni chapter of Kappa Alpha Psi listed by the fraternity's Western Province.",
+  "who": "Black college graduates and young people in the Pasadena area",
+  "start": "Contact the Western Province for chapter contacts and meeting times.",
+  "phone": "",
+  "url": "https://sites.google.com/kapsi-western.org/public/about",
+  "source": "https://sites.google.com/kapsi-western.org/public/about",
+  "checked": "2026-10-11"
+ },
+ {
+  "id": "ca-r14-council-of-black-nurses-los-angeles",
+  "name": "Council of Black Nurses, Los Angeles",
+  "place": "Los Angeles, California",
+  "need": "health",
+  "also": [],
+  "what": "Los Angeles chapter of the National Black Nurses Association; the national directory lists a mailing address in Los Angeles and a chapter phone.",
+  "who": "Black nurses and nursing students in the Los Angeles area",
+  "start": "Call or visit the chapter's listing for meetings and membership.",
+  "phone": "(213) 892-6986",
+  "url": "https://nbna.org/?p=2828",
+  "source": "https://nbna.org/?p=2828",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-california-african-american-chamber-of-commerce",
+  "name": "California African American Chamber of Commerce",
+  "place": "Sacramento, California",
+  "need": "business",
+  "also": [],
+  "what": "Business chamber for African American businesses, listed with a Sacramento location on Caltrans' Small Business Council roster.",
+  "who": "Black business owners in California",
+  "start": "Look up the chamber through the roster and contact it about membership.",
+  "phone": "",
+  "url": "https://dot.ca.gov/-/media/dot-media/programs/civil-rights/documents/small-business-council/sbc-roster-2025-8-25-2025-a11y.pdf",
+  "source": "https://dot.ca.gov/-/media/dot-media/programs/civil-rights/documents/small-business-council/sbc-roster-2025-8-25-2025-a11y.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-national-association-of-black-accountants-los-angeles-chapte",
+  "name": "National Association of Black Accountants, Los Angeles Chapter",
+  "place": "Los Angeles, California",
+  "need": "work",
+  "also": [],
+  "what": "Los Angeles chapter of the National Association of Black Accountants, offering career development, high school and college programs, community service and CPA exam review, per its chapter page.",
+  "who": "Black accounting and finance professionals and students in Los Angeles",
+  "start": "Check the chapter page for events and membership.",
+  "phone": "",
+  "url": "https://community.nabainc.org/losangeles/home",
+  "source": "https://community.nabainc.org/losangeles/home",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-national-association-of-black-accountants-san-francisco-bay-",
+  "name": "National Association of Black Accountants, San Francisco Bay Area Chapter",
+  "place": "San Francisco, California",
+  "need": "work",
+  "also": [],
+  "what": "Bay Area chapter of the National Association of Black Accountants with high school, college pipeline, career development and CPA review programs, per its chapter page.",
+  "who": "Black accounting and finance professionals and students in the Bay Area",
+  "start": "Check the chapter page for events and membership.",
+  "phone": "",
+  "url": "https://community.nabainc.org/sanfrancisco/home",
+  "source": "https://community.nabainc.org/sanfrancisco/home",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-howard-university-alumni-club-of-san-francisco-bay-area",
+  "name": "Howard University Alumni Club of San Francisco Bay Area",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Regional alumni club of Howard University, a historically Black university, listed in the Howard University Alumni Association's regional club directory.",
+  "who": "Howard University graduates and families in the Bay Area",
+  "start": "Contact the club through the Howard alumni directory.",
+  "phone": "",
+  "url": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "source": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-howard-university-alumni-club-of-southern-california",
+  "name": "Howard University Alumni Club of Southern California",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Regional alumni club of Howard University, a historically Black university, listed in the Howard University Alumni Association's regional club directory.",
+  "who": "Howard University graduates and families in Southern California",
+  "start": "Contact the club through the Howard alumni directory.",
+  "phone": "",
+  "url": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "source": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-kappa-alpha-sorority-tau-beta-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Tau Beta Omega Chapter",
+  "place": "Marina del Rey, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Kappa Alpha chartered in 1991, serving metropolitan Los Angeles, per its website.",
+  "who": "Black college-educated women in the Los Angeles area",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.taubetaomega.com",
+  "source": "https://www.taubetaomega.com/about",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-kappa-alpha-sorority-mu-epsilon-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Mu Epsilon Omega Chapter",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Kappa Alpha chartered in 1978; its website calls it the only AKA graduate chapter in Orange County.",
+  "who": "Black college-educated women in Orange County",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.akameo.org",
+  "source": "https://www.akameo.org/welcome",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-kappa-alpha-sorority-omega-delta-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Omega Delta Omega Chapter",
+  "place": "California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Kappa Alpha chartered in 2015, serving the Inland Empire and Low Desert, with a scholarship program, per its website.",
+  "who": "Black college-educated women in the Inland Empire and Low Desert",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.akaodo.org",
+  "source": "https://www.akaodo.org/membership",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-alpha-kappa-alpha-sorority-epsilon-xi-omega-chapter",
+  "name": "Alpha Kappa Alpha Sorority, Epsilon Xi Omega Chapter",
+  "place": "San Diego, California",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Alpha Kappa Alpha that has served San Diego County since 1949, with local programs and community outreach, per its website.",
+  "who": "Black college-educated women in San Diego County",
+  "start": "Check the chapter's website for meetings, programs and membership.",
+  "phone": "",
+  "url": "https://www.akasandiego.com",
+  "source": "https://www.akasandiego.com/officers",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-lula-washington-dance-theatre",
+  "name": "Lula Washington Dance Theatre",
+  "place": "Los Angeles, California",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Dance company, school and nonprofit foundation started in 1980 to give minority dance artists in South Los Angeles a place to train and perform, per its website.",
+  "who": "Dancers, students and families in South Los Angeles",
+  "start": "Check the website for classes and performances.",
+  "phone": "",
+  "url": "https://www.lulawashington.org/",
+  "source": "https://www.lulawashington.org/?p=16",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ca-r14-the-world-stage",
+  "name": "The World Stage",
+  "place": "Los Angeles, California",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Performance and education space in Leimert Park Village, founded in 1989, offering low-cost weekly music and literary workshops and shows centered on African American music and oral tradition. Its website lists 4321 Degnan Blvd.",
+  "who": "Musicians, writers and audiences in Los Angeles",
+  "start": "Check the website for workshop nights and shows.",
+  "phone": "(323) 293-2451",
+  "url": "https://theworldstage.org",
+  "source": "https://theworldstage.org/about.html",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4321 Degnan Blvd.",
+   "city": "Los Angeles",
+   "state": "CA",
+   "zip": "90008"
+  }
  }
 ]
