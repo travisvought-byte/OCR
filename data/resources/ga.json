@@ -7721,5 +7721,81 @@
    "city": "Augusta",
    "state": "GA"
   }
+ },
+ {
+  "id": "ga-r21-ebo-landing",
+  "name": "Ebo Landing",
+  "place": "St. Simons Island, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Sacred site at Dunbar Creek on St. Simons Island where, in 1803, a group of about 75 captive Igbo people walked into the creek together rather than be enslaved. The Golden Isles visitors bureau notes that street access is limited.",
+  "who": "Georgia families, schools and visitors",
+  "start": "Read the visitors bureau's page before going, since access to the site is limited.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/ebo-landing/",
+  "source": "https://www.goldenisles.com/ebo-landing/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r21-otis-redding-museum",
+  "name": "Otis Redding Museum",
+  "place": "Macon, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Downtown museum with family photos, artifacts and stories from Otis Redding's life and career; sales and donations support the Otis Redding Foundation's youth music programs. Visit Macon lists it at 339 Cotton Avenue.",
+  "who": "Music fans, families and visitors in Middle Georgia",
+  "start": "Check the foundation's visit page for hours.",
+  "phone": "(478) 742-5737",
+  "url": "https://www.otisreddingfoundation.org/visit",
+  "source": "https://visitmacon.org/directory/otis-redding-museum/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "339 Cotton Avenue",
+   "city": "Macon",
+   "state": "GA",
+   "zip": "31201"
+  }
+ },
+ {
+  "id": "ga-r21-otis-redding-center-for-the-arts-orca",
+  "name": "Otis Redding Center for the Arts (ORCA)",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Arts and music space for students ages 5 to 18 with practice rooms, a digital lab and a recording studio, offering lessons, workshops and summer camps. Visit Macon lists it at 436 Cotton Avenue.",
+  "who": "Macon-area young people ages 5 to 18 and their families",
+  "start": "See its website for lessons, camps and how to enroll.",
+  "phone": "(478) 742-5737",
+  "url": "https://otisreddingfoundation.org/center-for-the-arts/",
+  "source": "https://visitmacon.org/directory/otis-redding-center-for-the-arts/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "436 Cotton Avenue",
+   "city": "Macon",
+   "state": "GA",
+   "zip": "31201"
+  }
+ },
+ {
+  "id": "ga-r21-otis-redding-foundation-otis-music-camp",
+  "name": "Otis Redding Foundation (Otis Music Camp)",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Foundation set up in 2007 by Otis Redding's family that runs youth music programs, including the annual Otis Music Camp each June, according to Visit Macon.",
+  "who": "Young musicians in Macon and Middle Georgia",
+  "start": "Watch the foundation's website for Otis Music Camp dates each spring.",
+  "phone": "",
+  "url": "https://visitmacon.org/music/otis-redding/",
+  "source": "https://visitmacon.org/music/otis-redding/",
+  "checked": "2026-12-14"
  }
 ]

@@ -326,5 +326,432 @@
   "url": "https://www.mwphglks.com/",
   "source": "https://www.mwphglks.com/events",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ks-r21-st-mark-s-ame-church",
+  "name": "St. Mark's AME Church",
+  "place": "Topeka, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Topeka lists this North Topeka church on its African American history trail; it says Black settlers who came in the 1879 Exodus founded it in 1880 and that members had ties to Brown v. Board of Education.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the Visit Topeka page, then check with the church before visiting.",
+  "phone": "",
+  "url": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/st-marks-ame/",
+  "source": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/st-marks-ame/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-mamie-williams-house",
+  "name": "Mamie Williams House",
+  "place": "Topeka, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Topeka lists this house on its African American history trail in honor of Mamie Williams, a Topeka educator who was the only African American graduate of Washburn University in 1915.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the Visit Topeka page for the story and location details.",
+  "phone": "",
+  "url": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/mamie-williams-house/",
+  "source": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/mamie-williams-house/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-old-federal-courthouse-and-u-s-post-office",
+  "name": "Old Federal Courthouse and U.S. Post Office",
+  "place": "Topeka, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Topeka lists this building at 424 S. Kansas Ave. on its African American history trail; the Brown v. Board of Education case was argued in its third-floor courtroom in 1951.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the Visit Topeka page before you go; it is a working federal building.",
+  "phone": "",
+  "url": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/old-federal-courthouse-us-post-office/",
+  "source": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/old-federal-courthouse-us-post-office/",
+  "checked": "2026-10-20",
+  "given_address": {
+   "street": "424 S. Kansas Ave",
+   "city": "Topeka",
+   "state": "KS"
+  }
+ },
+ {
+  "id": "ks-r21-brown-v-board-of-education-mural",
+  "name": "Brown v. Board of Education Mural",
+  "place": "Topeka, Kansas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Topeka lists this 130-by-30-foot mural, finished in 2018 by an artist and community volunteers, across the street from the Brown v. Board of Education site at 1515 SE Monroe Street.",
+  "who": "Kansas families, students and visitors",
+  "start": "Pair it with a visit to the Brown v. Board national park site across the street.",
+  "phone": "",
+  "url": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/african-american-murals/",
+  "source": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/african-american-murals/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-aaron-douglas-mural-tennessee-town",
+  "name": "Aaron Douglas Mural (Tennessee Town)",
+  "place": "Topeka, Kansas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Topeka lists this reproduction of a 1934 panel by Topeka-born artist Aaron Douglas, painted by local students and residents on a wall in the Tennessee Town neighborhood.",
+  "who": "Kansas families, students and visitors",
+  "start": "See the Visit Topeka murals page for the neighborhood location.",
+  "phone": "",
+  "url": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/african-american-murals/",
+  "source": "https://www.visittopeka.com/things-to-do/the-crossroads-to-freedom/african-american-history/african-american-murals/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-nicodemus-township-hall",
+  "name": "Nicodemus Township Hall",
+  "place": "Nicodemus, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service lists the 1939 limestone township hall as one of the five historic buildings of Nicodemus National Historic Site; it also serves as the visitor center phone line.",
+  "who": "Kansas families, students and visitors",
+  "start": "Call the visitor center line before you travel to confirm hours.",
+  "phone": "785-839-4233",
+  "url": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "source": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "checked": "2026-07-09"
+ },
+ {
+  "id": "ks-r21-st-francis-hotel-fletcher-switzer-residence",
+  "name": "St. Francis Hotel (Fletcher-Switzer Residence)",
+  "place": "Nicodemus, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service lists this former hotel and family home, also the town's first post office and schoolhouse, among the five historic buildings of Nicodemus National Historic Site.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the park page and plan a visit through Nicodemus National Historic Site.",
+  "phone": "",
+  "url": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "source": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "checked": "2026-07-09"
+ },
+ {
+  "id": "ks-r21-historic-first-baptist-church-of-nicodemus",
+  "name": "Historic First Baptist Church of Nicodemus",
+  "place": "Nicodemus, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service lists this church, whose congregation began in a dugout in 1877 and whose present building dates to 1907, among the five historic buildings of Nicodemus; the park says services continue.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the park page and plan a visit through Nicodemus National Historic Site.",
+  "phone": "",
+  "url": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "source": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "checked": "2026-07-09"
+ },
+ {
+  "id": "ks-r21-nicodemus-a-m-e-church",
+  "name": "Nicodemus A.M.E. Church",
+  "place": "Nicodemus, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service lists this African Methodist Episcopal church building, used by a congregation founded in 1878 and restored in 2021, among the five historic buildings of Nicodemus; the park says it is open to the public during the day.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the park page and plan a daytime visit.",
+  "phone": "",
+  "url": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "source": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "checked": "2026-07-09"
+ },
+ {
+  "id": "ks-r21-nicodemus-district-number-1-school",
+  "name": "Nicodemus District Number 1 School",
+  "place": "Nicodemus, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service lists the 1918 schoolhouse of School District Number 1, the first official school district in Graham County, among the five historic buildings of Nicodemus.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the park page and plan a visit through Nicodemus National Historic Site.",
+  "phone": "",
+  "url": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "source": "https://www.nps.gov/nico/planyourvisit/the-five-historic-buildings.htm",
+  "checked": "2026-07-09"
+ },
+ {
+  "id": "ks-r21-prudence-crandall-historical-marker",
+  "name": "Prudence Crandall Historical Marker",
+  "place": "Elk Falls, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Kansas Historical Society lists marker 112 on Osage Street in Elk Falls (US-160, Elk County) for Prudence Crandall, who ran a school for Black girls in Connecticut and later lived near Elk Falls; it says her trial arguments were cited in Brown v. Board.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the marker text on the Kansas Historical Society list before you go.",
+  "phone": "",
+  "url": "https://www.kansashistory.gov/p/kansas-historical-markers/14999",
+  "source": "https://www.kansashistory.gov/p/kansas-historical-markers/14999",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-battle-of-the-spurs-historical-marker",
+  "name": "Battle of the Spurs Historical Marker",
+  "place": "Holton, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Kansas Historical Society lists marker 17 on US-75 seven miles north of Holton, describing John Brown escorting 11 enslaved people toward freedom on the Underground Railroad.",
+  "who": "Kansas families, students and visitors",
+  "start": "Read the marker text on the Kansas Historical Society list before you go.",
+  "phone": "",
+  "url": "https://www.kansashistory.gov/p/kansas-historical-markers/14999",
+  "source": "https://www.kansashistory.gov/p/kansas-historical-markers/14999",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ks-r21-quindaro-overlook-and-ruins",
+  "name": "Quindaro Overlook and Ruins",
+  "place": "Kansas City, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Freedom's Frontier National Heritage Area lists the Quindaro Overlook and Ruins in Wyandotte County as a partner site.",
+  "who": "Kansas families, students and visitors",
+  "start": "Check the Freedom's Frontier partner list for access details before visiting.",
+  "phone": "",
+  "url": "https://freedomsfrontier.org/partner-sites/",
+  "source": "https://freedomsfrontier.org/partner-sites/",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "ks-r21-quindaro-underground-railroad-museum-vernon-multipurpose-cen",
+  "name": "Quindaro Underground Railroad Museum (Vernon Multipurpose Center)",
+  "place": "Kansas City, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Freedom's Frontier lists this museum in the historic Vernon School as a partner site; the center's own site says its building dates to 1858 as the Colored School of Quindaro, is on the National Register and hosts Underground Railroad Museum tours.",
+  "who": "Kansas families, students and visitors in Wyandotte County",
+  "start": "Check the center's website for tour times.",
+  "phone": "",
+  "url": "https://www.vernonmpc.org/",
+  "source": "https://www.vernonmpc.org/",
+  "checked": "2026-10-13",
+  "given_address": {
+   "street": "3436 North 27th Street",
+   "city": "Kansas City",
+   "state": "KS",
+   "zip": "66104"
+  }
+ },
+ {
+  "id": "ks-r21-richard-allen-cultural-center-and-museum",
+  "name": "Richard Allen Cultural Center and Museum",
+  "place": "Leavenworth, Kansas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and cultural center that presents local and national African American history, with exhibits, tours, educational programs and year-round tutoring; its own site gives 412 Kiowa Street.",
+  "who": "Kansas families, students and visitors in the Leavenworth area",
+  "start": "Check the website for hours, tours and tutoring sign-up.",
+  "phone": "",
+  "url": "https://www.richardallenculturalcenter.org/",
+  "source": "https://www.richardallenculturalcenter.org/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "412 Kiowa Street",
+   "city": "Leavenworth",
+   "state": "KS",
+   "zip": "66048"
+  }
+ },
+ {
+  "id": "ks-r21-black-american-blueprint-collective",
+  "name": "Black American Blueprint Collective",
+  "place": "Topeka, Kansas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Freedom's Frontier National Heritage Area lists this Shawnee County group as a partner site.",
+  "who": "Black residents and visitors in the Topeka area",
+  "start": "Visit its website to see programs and events.",
+  "phone": "",
+  "url": "https://black-collective.org/",
+  "source": "https://freedomsfrontier.org/partner-sites/",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "ks-r21-sumner-elementary-school-brown-v-board-sumner-legacy-trust",
+  "name": "Sumner Elementary School (Brown v. Board Sumner Legacy Trust)",
+  "place": "Topeka, Kansas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Freedom's Frontier lists the former Sumner Elementary School, tied to the Brown v. Board of Education case, as a partner site under the Brown v. Board Sumner Legacy Trust.",
+  "who": "Kansas families, students and visitors",
+  "start": "Check the Freedom's Frontier partner list and the national park site for visit details.",
+  "phone": "",
+  "url": "https://freedomsfrontier.org/partner-sites/",
+  "source": "https://freedomsfrontier.org/partner-sites/",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "ks-r21-naacp-atchison-branch",
+  "name": "NAACP Atchison Branch",
+  "place": "Atchison, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Atchison Branch as unit 4027 in its branch directory.",
+  "who": "Atchison-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-bonner-springs-branch",
+  "name": "NAACP Bonner Springs Branch",
+  "place": "Bonner Springs, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Bonner Springs Branch as unit 4029 in its branch directory.",
+  "who": "Bonner Springs-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "913-400-1188",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-hutchinson-branch",
+  "name": "NAACP Hutchinson Branch",
+  "place": "Hutchinson, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Hutchinson Branch as unit 4032 in its branch directory. It gives an office at 610 E. 2nd Street.",
+  "who": "Hutchinson-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "620-669-7202",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "610 E. 2nd Street",
+   "city": "Hutchinson",
+   "state": "KS",
+   "zip": "67501"
+  }
+ },
+ {
+  "id": "ks-r21-naacp-kansas-city-branch",
+  "name": "NAACP Kansas City Branch",
+  "place": "Kansas City, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Kansas City Branch as unit 4033 in its branch directory. It gives an office at 21 North 12th Street, Suite 320.",
+  "who": "Kansas City-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "913-281-7901",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "21 North 12th Street, Suite 320",
+   "city": "Kansas City",
+   "state": "KS",
+   "zip": "66102"
+  }
+ },
+ {
+  "id": "ks-r21-naacp-lawrence-branch",
+  "name": "NAACP Lawrence Branch",
+  "place": "Lawrence, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Lawrence Branch as unit 4045 in its branch directory.",
+  "who": "Lawrence-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "785-749-1712",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-leavenworth-branch",
+  "name": "NAACP Leavenworth Branch",
+  "place": "Leavenworth, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Leavenworth Branch as unit 4036 in its branch directory.",
+  "who": "Leavenworth-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "913-674-9612",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-olathe-branch",
+  "name": "NAACP Olathe Branch",
+  "place": "Olathe, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Olathe Branch as unit 4039 in its branch directory.",
+  "who": "Olathe-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "913-912-7195",
+  "url": "https://kansasnaacp.org/find-your-local-branch/",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-salina-branch",
+  "name": "NAACP Salina Branch",
+  "place": "Salina, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Salina Branch as unit 4041 in its branch directory.",
+  "who": "Salina-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "785-819-4637",
+  "url": "https://naacpsalina.weebly.com",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ks-r21-naacp-topeka-branch",
+  "name": "NAACP Topeka Branch",
+  "place": "Topeka, Kansas",
+  "need": "organize",
+  "also": [],
+  "what": "The Kansas State Conference of NAACP Branches lists the Topeka Branch as unit 4042 in its branch directory.",
+  "who": "Topeka-area residents working on civil rights",
+  "start": "Call the branch or check the state conference directory for meeting times and membership.",
+  "phone": "785-266-2227",
+  "url": "https://topekanaacp.tripod.com",
+  "source": "https://kansasnaacp.org/find-your-local-branch/",
+  "checked": "2026-12-13"
  }
 ]
