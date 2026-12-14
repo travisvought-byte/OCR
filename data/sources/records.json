@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-14",
- "listings_with_a_city_point": 4926,
- "placed_at_an_address": 1945,
+ "listings_with_a_city_point": 5118,
+ "placed_at_an_address": 2012,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -956,49 +956,6 @@
     "lat": 30.737435,
     "lon": -88.058453,
     "match": "Non_Exact"
-   }
-  },
-  "al-alabama-state-university": {
-   "site": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "how": "street address printed on the page",
-    "url": "https://www.alasu.edu/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "915 S. Jackson Street, Montgomery, AL, 36104",
-     "type": "Exact",
-     "matched": "915 S JACKSON ST, MONTGOMERY, AL, 36104",
-     "lat": 32.366348,
-     "lon": -86.296153,
-     "tiger_line_id": "1470252",
-     "side": "L",
-     "state_fips": "01",
-     "county_fips": "101",
-     "tract": "001500",
-     "block": "3020",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "from": "own website",
-    "line": "915 S. Jackson Street, Montgomery, AL 36104"
-   },
-   "point": {
-    "lat": 32.366348,
-    "lon": -86.296153,
-    "match": "Exact"
    }
   },
   "al-asu-national-center-civil-rights": {
@@ -2809,15 +2766,6 @@
    }
   },
   "ar-philander-smith": {
-   "site": {
-    "street": "900 W. Daisy L Gatson Bates Dr.",
-    "city": "Little Rock",
-    "state": "AR",
-    "zip": "72202",
-    "how": "street address printed on the page",
-    "url": "https://www.philander.edu/",
-    "read": "2026-12-14"
-   },
    "irs_bmf": {
     "EIN": "710239729",
     "NAME": "PHILANDER SMITH UNIVERSITY",
@@ -2849,23 +2797,6 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ar.csv"
    },
    "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "900 W. Daisy L Gatson Bates Dr., Little Rock, AR, 72202",
-     "type": "Exact",
-     "matched": "900 W DAISY L GATSON BATES DR, LITTLE ROCK, AR, 72202",
-     "lat": 34.736789,
-     "lon": -92.28304,
-     "tiger_line_id": "83564260",
-     "side": "R",
-     "state_fips": "05",
-     "county_fips": "119",
-     "tract": "004500",
-     "block": "2122",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    },
     "bmf": {
      "status": "No_Match",
      "input": "812 W 13TH ST, Little Rock, AR, 72202",
@@ -2873,19 +2804,6 @@
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
-   },
-   "address": {
-    "street": "900 W. Daisy L Gatson Bates Dr.",
-    "city": "Little Rock",
-    "state": "AR",
-    "zip": "72202",
-    "from": "own website",
-    "line": "900 W. Daisy L Gatson Bates Dr., Little Rock, AR 72202"
-   },
-   "point": {
-    "lat": 34.736789,
-    "lon": -92.28304,
-    "match": "Exact"
    }
   },
   "ar-pi-lambda-alpha-phi-alpha": {
@@ -2972,6 +2890,494 @@
     "lat": 34.209026,
     "lon": -91.971583,
     "match": "Exact"
+   }
+  },
+  "ar-r14-african-american-cultural-center": {
+   "site": {
+    "street": "1005 Logan Ave.",
+    "city": "Jonesboro",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1005 Logan Ave., Jonesboro, AR, ",
+     "type": "Exact",
+     "matched": "1005 LOGAN AVE, JONESBORO, AR, 72401",
+     "lat": 35.836906,
+     "lon": -90.695017,
+     "tiger_line_id": "46909340",
+     "side": "L",
+     "state_fips": "05",
+     "county_fips": "031",
+     "tract": "000102",
+     "block": "3015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1005 Logan Ave.",
+    "city": "Jonesboro",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "1005 Logan Ave., Jonesboro, AR"
+   },
+   "point": {
+    "lat": 35.836906,
+    "lon": -90.695017,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-delta-cultural-center": {
+   "site": {
+    "street": "141 Cherry St.",
+    "city": "Helena-West Helena",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "141 Cherry St., Helena-West Helena, AR, ",
+     "type": "Non_Exact",
+     "matched": "141 CHERRY ST, HELENA, AR, 72342",
+     "lat": 34.522899,
+     "lon": -90.586322,
+     "tiger_line_id": "12307975",
+     "side": "L",
+     "state_fips": "05",
+     "county_fips": "107",
+     "tract": "480400",
+     "block": "3034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "141 Cherry St.",
+    "city": "Helena-West Helena",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "141 Cherry St., Helena-West Helena, AR"
+   },
+   "point": {
+    "lat": 34.522899,
+    "lon": -90.586322,
+    "match": "Non_Exact"
+   }
+  },
+  "ar-r14-eddie-mae-herron-center-museum": {
+   "site": {
+    "street": "1708 Archer St.",
+    "city": "Pocahontas",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1708 Archer St., Pocahontas, AR, ",
+     "type": "Exact",
+     "matched": "1708 ARCHER ST, POCAHONTAS, AR, 72455",
+     "lat": 36.260249,
+     "lon": -90.980773,
+     "tiger_line_id": "52376002",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "121",
+     "tract": "960302",
+     "block": "2026",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1708 Archer St.",
+    "city": "Pocahontas",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "1708 Archer St., Pocahontas, AR"
+   },
+   "point": {
+    "lat": 36.260249,
+    "lon": -90.980773,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-first-missionary-baptist-church": {
+   "site": {
+    "street": "701 S. Gaines St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "521336940",
+    "NAME": "FIRST MISSIONARY BAPTIST CHURCH",
+    "CITY": "LITTLE ROCK",
+    "STATE": "AR",
+    "ZIP": "72201-4021",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "201109",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X21",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ar.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "701 S. Gaines St., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "701 S GAINES ST, LITTLE ROCK, AR, 72201",
+     "lat": 34.743091,
+     "lon": -92.278618,
+     "tiger_line_id": "83510428",
+     "side": "L",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004500",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "701 S. Gaines St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "701 S. Gaines St., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.743091,
+    "lon": -92.278618,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-freedom-park": {
+   "site": {
+    "street": "700 Biscoe St.",
+    "city": "Helena-West Helena",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "700 Biscoe St., Helena-West Helena, AR, ",
+     "type": "Non_Exact",
+     "matched": "700 BISCOE ST, HELENA, AR, 72342",
+     "lat": 34.512455,
+     "lon": -90.593713,
+     "tiger_line_id": "12309878",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "107",
+     "tract": "480400",
+     "block": "3052",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "700 Biscoe St.",
+    "city": "Helena-West Helena",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "700 Biscoe St., Helena-West Helena, AR"
+   },
+   "point": {
+    "lat": 34.512455,
+    "lon": -90.593713,
+    "match": "Non_Exact"
+   }
+  },
+  "ar-r14-giving-voice-memorial-historic-arkansas-museum": {
+   "site": {
+    "street": "200 E. 3rd St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://www.littlerock.com/things-to-do/tours/civil-rights-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "200 E. 3rd St., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "200 E 3RD ST, LITTLE ROCK, AR, 72201",
+     "lat": 34.746026,
+     "lon": -92.269398,
+     "tiger_line_id": "83564447",
+     "side": "L",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004400",
+     "block": "1033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "200 E. 3rd St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "200 E. 3rd St., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.746026,
+    "lon": -92.269398,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-haven-of-rest-cemetery": {
+   "site": {
+    "street": "7102 W. 12th St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7102 W. 12th St., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "7102 W 12TH ST, LITTLE ROCK, AR, 72204",
+     "lat": 34.741863,
+     "lon": -92.353315,
+     "tiger_line_id": "83562715",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "002103",
+     "block": "2030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "7102 W. 12th St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "7102 W. 12th St., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.741863,
+    "lon": -92.353315,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-lakeport-plantation": {
+   "site": {
+    "street": "601 AR-142",
+    "city": "Lake Village",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "601 AR-142, Lake Village, AR, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ar-r14-old-state-house-museum-first-black-legislators": {
+   "site": {
+    "street": "201 W. Markham St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://www.arkansas.com/natural-state/articles/road-civil-rights-arkansas",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "201 W. Markham St., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "201 W MARKHAM ST, LITTLE ROCK, AR, 72201",
+     "lat": 34.748208,
+     "lon": -92.271594,
+     "tiger_line_id": "647728205",
+     "side": "L",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004400",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "201 W. Markham St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "201 W. Markham St., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.748208,
+    "lon": -92.271594,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-paul-laurence-dunbar-high-school-dunbar-magnet-middle-school": {
+   "site": {
+    "street": "1100 Wright Ave.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://www.littlerock.gov/media/23926/ar_pulaski-county_dunbar-school-site-nrhp-nomination-1.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1100 Wright Ave., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "1100 WRIGHT AVE, LITTLE ROCK, AR, 72206",
+     "lat": 34.731949,
+     "lon": -92.285819,
+     "tiger_line_id": "83564269",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004700",
+     "block": "4028",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1100 Wright Ave.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "1100 Wright Ave., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.731949,
+    "lon": -92.285819,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-taborian-hall-and-dreamland-ballroom": {
+   "site": {
+    "street": "800 W. 9th St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "url": "https://arkansasheritage.com/blog/dah/2024/01/15/24-black-history-sites-to-see-in-arkansas-in-2024",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "800 W. 9th St., Little Rock, AR, ",
+     "type": "Exact",
+     "matched": "800 W 9TH ST, LITTLE ROCK, AR, 72201",
+     "lat": 34.741424,
+     "lon": -92.280301,
+     "tiger_line_id": "83564095",
+     "side": "R",
+     "state_fips": "05",
+     "county_fips": "119",
+     "tract": "004500",
+     "block": "2050",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "800 W. 9th St.",
+    "city": "Little Rock",
+    "state": "AR",
+    "zip": "",
+    "from": "listing source",
+    "line": "800 W. 9th St., Little Rock, AR"
+   },
+   "point": {
+    "lat": 34.741424,
+    "lon": -92.280301,
+    "match": "Exact"
+   }
+  },
+  "ar-r14-uapb-am-n-national-alumni-association": {
+   "site": {
+    "street": "27 Watson Blvd.",
+    "city": "Pine Bluff",
+    "state": "AR",
+    "zip": "71601",
+    "url": "https://uapbalumni.org",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "27 Watson Blvd., Pine Bluff, AR, 71601",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
    }
   },
   "ar-r8-arkansas-civil-rights-heritage-trail": {
@@ -5141,6 +5547,845 @@
    "point": {
     "lat": 32.247664,
     "lon": -110.968747,
+    "match": "Exact"
+   }
+  },
+  "az-r14-arizona-african-american-historic-preservation-coalition-ini": {
+   "site": {
+    "street": "2300 N. Fort Valley Rd.",
+    "city": "Flagstaff",
+    "state": "AZ",
+    "zip": "86001",
+    "how": "street address printed on the page",
+    "url": "https://www.azpreservation.org/african-american-coalition",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2300 N. Fort Valley Rd., Flagstaff, AZ, 86001",
+     "type": "Exact",
+     "matched": "2300 N FORT VALLEY RD, FLAGSTAFF, AZ, 86001",
+     "lat": 35.222744,
+     "lon": -111.654526,
+     "tiger_line_id": "189076667",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "005",
+     "tract": "000200",
+     "block": "2027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "az-r14-bethel-colored-methodist-episcopal-church": {
+   "site": {
+    "street": "998 S. 13th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "998 S. 13th Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "998 S 13TH AVE, PHOENIX, AZ, 85007",
+     "lat": 33.437848,
+     "lon": -112.089187,
+     "tiger_line_id": "128212044",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114302",
+     "block": "2019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "998 S. 13th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "998 S. 13th Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.437848,
+    "lon": -112.089187,
+    "match": "Exact"
+   }
+  },
+  "az-r14-black-history-month-mural-project": {
+   "site": {
+    "street": "400 East Van Buren Street, Suite 600",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85004",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitphoenix.com/#organization",
+     "name": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/",
+     "telephone": "602-254-6500",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 East Van Buren Street, Suite 600",
+      "addressLocality": "Phoenix",
+      "addressRegion": "Arizona",
+      "postalCode": "85004"
+     }
+    },
+    "url": "https://www.visitphoenix.com/stories/post/black-history-phoenix/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 East Van Buren Street, Suite 600, Phoenix, AZ, 85004",
+     "type": "Exact",
+     "matched": "400 E VAN BUREN ST, PHOENIX, AZ, 85004",
+     "lat": 33.451443,
+     "lon": -112.06863,
+     "tiger_line_id": "128213575",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "113100",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "400 East Van Buren Street, Suite 600",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85004",
+    "from": "own website",
+    "line": "400 East Van Buren Street, Suite 600, Phoenix, AZ 85004"
+   },
+   "point": {
+    "lat": 33.451443,
+    "lon": -112.06863,
+    "match": "Exact"
+   }
+  },
+  "az-r14-camp-naco": {
+   "site": {
+    "street": "2118 W. Newell St.",
+    "city": "Naco",
+    "state": "AZ",
+    "zip": "85620",
+    "url": "https://www.campnacoaz.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2118 W. Newell St., Naco, AZ, 85620",
+     "type": "Exact",
+     "matched": "2118 W NEWELL ST, NACO, AZ, 85620",
+     "lat": 31.340139,
+     "lon": -109.951448,
+     "tiger_line_id": "120909039",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "003",
+     "tract": "001100",
+     "block": "2049",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2118 W. Newell St.",
+    "city": "Naco",
+    "state": "AZ",
+    "zip": "85620",
+    "from": "listing source",
+    "line": "2118 W. Newell St., Naco, AZ 85620"
+   },
+   "point": {
+    "lat": 31.340139,
+    "lon": -109.951448,
+    "match": "Exact"
+   }
+  },
+  "az-r14-first-institutional-baptist-church": {
+   "site": {
+    "street": "1141 E. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "237260292",
+    "NAME": "FIRST INSTITUTIONAL BAPTIST CHURCH",
+    "CITY": "PHOENIX",
+    "STATE": "AZ",
+    "ZIP": "85034-2223",
+    "GROUP": "3125",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "7000",
+    "RULING": "195504",
+    "DEDUCTIBILITY": "0",
+    "FOUNDATION": "10",
+    "ACTIVITY": "001000000",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "",
+    "SORT_NAME": "8172 PHOENIX",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_az.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1141 E. Jefferson St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1141 E JEFFERSON ST, PHOENIX, AZ, 85034",
+     "lat": 33.447119,
+     "lon": -112.057915,
+     "tiger_line_id": "128213975",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114000",
+     "block": "4012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1141 E. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1141 E. Jefferson St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.447119,
+    "lon": -112.057915,
+    "match": "Exact"
+   }
+  },
+  "az-r14-greater-shiloh-baptist-church": {
+   "site": {
+    "street": "901 W. Buckeye Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "901 W. Buckeye Road, Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "901 W BUCKEYE RD, PHOENIX, AZ, 85007",
+     "lat": 33.436754,
+     "lon": -112.084735,
+     "tiger_line_id": "128212062",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114800",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "901 W. Buckeye Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "901 W. Buckeye Road, Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.436754,
+    "lon": -112.084735,
+    "match": "Exact"
+   }
+  },
+  "az-r14-james-baldwin-installation": {
+   "site": {
+    "street": "1001 N. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 N. Central Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1001 N CENTRAL AVE, PHOENIX, AZ, 85004",
+     "lat": 33.45873,
+     "lon": -112.073735,
+     "tiger_line_id": "128213043",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "113000",
+     "block": "1017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1001 N. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1001 N. Central Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.45873,
+    "lon": -112.073735,
+    "match": "Exact"
+   }
+  },
+  "az-r14-lo-lo-s-chicken-waffles": {
+   "site": {
+    "street": "1220 S. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1220 S. Central Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1220 S CENTRAL AVE, PHOENIX, AZ, 85004",
+     "lat": 33.436361,
+     "lon": -112.073832,
+     "tiger_line_id": "128213705",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114900",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1220 S. Central Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1220 S. Central Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.436361,
+    "lon": -112.073832,
+    "match": "Exact"
+   }
+  },
+  "az-r14-mary-mcleod-bethune-elementary-school": {
+   "site": {
+    "street": "1510 S. 15th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "1510 S. 15th Ave., Phoenix, AZ, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "az-r14-old-ship-of-zion-missionary-baptist-church": {
+   "site": {
+    "street": "1145 W. Hadley St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1145 W. Hadley St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1145 W HADLEY ST, PHOENIX, AZ, 85007",
+     "lat": 33.438779,
+     "lon": -112.087433,
+     "tiger_line_id": "128212045",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114302",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1145 W. Hadley St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1145 W. Hadley St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.438779,
+    "lon": -112.087433,
+    "match": "Exact"
+   }
+  },
+  "az-r14-percy-l-julian-elementary-school": {
+   "site": {
+    "street": "2149 E. Carver Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2149 E. Carver Road, Phoenix, AZ, ",
+     "type": "Non_Exact",
+     "matched": "2149 E CARVER DR, PHOENIX, AZ, 85040",
+     "lat": 33.403489,
+     "lon": -112.035647,
+     "tiger_line_id": "128216221",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "116000",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2149 E. Carver Road",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "2149 E. Carver Road, Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.403489,
+    "lon": -112.035647,
+    "match": "Non_Exact"
+   }
+  },
+  "az-r14-pilgrim-rest-missionary-baptist-church": {
+   "site": {
+    "street": "1401 E. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1401 E. Jefferson St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1401 E JEFFERSON ST, PHOENIX, AZ, 85034",
+     "lat": 33.447141,
+     "lon": -112.051984,
+     "tiger_line_id": "128214705",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114000",
+     "block": "4015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1401 E. Jefferson St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1401 E. Jefferson St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.447141,
+    "lon": -112.051984,
+    "match": "Exact"
+   }
+  },
+  "az-r14-saint-john-s-institutional-baptist-church": {
+   "site": {
+    "street": "1428 S. 13th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1428 S. 13th Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "1428 S 13TH AVE, PHOENIX, AZ, 85007",
+     "lat": 33.433598,
+     "lon": -112.089106,
+     "tiger_line_id": "128212049",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114800",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1428 S. 13th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "1428 S. 13th Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.433598,
+    "lon": -112.089106,
+    "match": "Exact"
+   }
+  },
+  "az-r14-st-pius-x-catholic-church-former-saint-monica-s-mission": {
+   "site": {
+    "street": "801 S. 7th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "801 S. 7th Ave., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "801 S 7TH AVE, PHOENIX, AZ, 85007",
+     "lat": 33.439825,
+     "lon": -112.082464,
+     "tiger_line_id": "128212094",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "114200",
+     "block": "1047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "801 S. 7th Ave.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "801 S. 7th Ave., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.439825,
+    "lon": -112.082464,
+    "match": "Exact"
+   }
+  },
+  "az-r14-the-womack": {
+   "site": {
+    "street": "5749 N. Seventh St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.visitphoenix.com/stories/post/celebrating-black-stories/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5749 N. Seventh St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "5749 N 7TH ST, PHOENIX, AZ, 85014",
+     "lat": 33.520991,
+     "lon": -112.064924,
+     "tiger_line_id": "128208312",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "107601",
+     "block": "2008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5749 N. Seventh St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "5749 N. Seventh St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.520991,
+    "lon": -112.064924,
+    "match": "Exact"
+   }
+  },
+  "az-r14-ua-black-alumni-phoenix-uaba-phoenix": {
+   "site": {
+    "street": "7135 E. Camelback Road, Suite 204",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85251",
+    "url": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-phoenix-uaba-phoenix",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "7135 E. Camelback Road, Suite 204, Scottsdale, AZ, 85251",
+     "type": "Exact",
+     "matched": "7135 E CAMELBACK RD, SCOTTSDALE, AZ, 85251",
+     "lat": 33.502199,
+     "lon": -111.927764,
+     "tiger_line_id": "128829353",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "217300",
+     "block": "4007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "7135 E. Camelback Road, Suite 204",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "zip": "85251",
+    "from": "listing source",
+    "line": "7135 E. Camelback Road, Suite 204, Scottsdale, AZ 85251"
+   },
+   "point": {
+    "lat": 33.502199,
+    "lon": -111.927764,
+    "match": "Exact"
+   }
+  },
+  "az-r14-university-of-arizona-black-alumni-uaba": {
+   "site": {
+    "street": "1401 E University Blvd",
+    "city": "Tucson",
+    "state": "AZ",
+    "zip": "85721",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "EducationalOrganization",
+     "@id": "https://www.arizona.edu/",
+     "name": "University of Arizona",
+     "url": "https://www.arizona.edu/",
+     "sameAs": [
+      "https://www.facebook.com/uarizona",
+      "https://x.com/uarizona",
+      "https://www.instagram.com/uarizona",
+      "https://linkedin.com/edu/university-of-arizona-17783",
+      "https://www.youtube.com/universityofarizona",
+      "https://en.wikipedia.org/wiki/University_of_Arizona"
+     ],
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1401 E University Blvd",
+      "addressLocality": "Tucson",
+      "addressRegion": "AZ",
+      "postalCode": "85721",
+      "addressCountry": "US"
+     }
+    },
+    "url": "https://alumni.arizona.edu/stay-connected/alumni-clubs/ua-black-alumni-uaba",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1401 E University Blvd, Tucson, AZ, 85721",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "az-r14-willow-grove-missionary-baptist-church": {
+   "site": {
+    "street": "3244 S. 40th St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "url": "https://www.phoenix.gov:443/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "861024112",
+    "NAME": "WILLOW GROVE MISSIONARY BAPTIST CHURCH",
+    "CITY": "PHOENIX",
+    "STATE": "AZ",
+    "ZIP": "85066-1003",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "7000",
+    "RULING": "200808",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X21",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_az.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3244 S. 40th St., Phoenix, AZ, ",
+     "type": "Exact",
+     "matched": "3244 S 40TH ST, PHOENIX, AZ, 85040",
+     "lat": 33.4171,
+     "lon": -111.995493,
+     "tiger_line_id": "128224571",
+     "side": "R",
+     "state_fips": "04",
+     "county_fips": "013",
+     "tract": "115200",
+     "block": "1030",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3244 S. 40th St.",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "",
+    "from": "listing source",
+    "line": "3244 S. 40th St., Phoenix, AZ"
+   },
+   "point": {
+    "lat": 33.4171,
+    "lon": -111.995493,
+    "match": "Exact"
+   }
+  },
+  "az-tucson-sierra-vista-alumni-kappa-alpha-psi": {
+   "site": {
+    "street": "325 W 2nd St",
+    "city": "Tucson",
+    "state": "AZ",
+    "zip": "85705",
+    "how": "street address printed on the page",
+    "url": "https://tsvalumni.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "325 W 2nd St, Tucson, AZ, 85705",
+     "type": "Exact",
+     "matched": "325 W 2ND ST, TUCSON, AZ, 85705",
+     "lat": 32.232835,
+     "lon": -110.976604,
+     "tiger_line_id": "121169446",
+     "side": "L",
+     "state_fips": "04",
+     "county_fips": "019",
+     "tract": "000300",
+     "block": "1018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "325 W 2nd St",
+    "city": "Tucson",
+    "state": "AZ",
+    "zip": "85705",
+    "from": "own website",
+    "line": "325 W 2nd St, Tucson, AZ 85705"
+   },
+   "point": {
+    "lat": 32.232835,
+    "lon": -110.976604,
     "match": "Exact"
    }
   },
@@ -7431,6 +8676,557 @@
    "point": {
     "lat": 33.954841,
     "lon": -118.282761,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-alpha-phi-alpha-fraternity-beta-psi-lambda-chapter": {
+   "site": {
+    "street": "3712 W. 54th Street",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90043",
+    "url": "https://bpl1940.org/beta-psi-lambda-chapter",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "953853606",
+    "NAME": "ALPHA PHI ALPHA FRATERNITY BETA PSI LAMBDA CHAPTER",
+    "CITY": "LOS ANGELES",
+    "STATE": "CA",
+    "ZIP": "90043-0000",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202601",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "201912",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "Y40",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ca.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3712 W. 54th Street, Los Angeles, CA, 90043",
+     "type": "Exact",
+     "matched": "3712 W 54TH ST, LOS ANGELES, CA, 90043",
+     "lat": 33.993013,
+     "lon": -118.338063,
+     "tiger_line_id": "141654739",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "703200",
+     "block": "6001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3712 W. 54th Street",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90043",
+    "from": "listing source",
+    "line": "3712 W. 54th Street, Los Angeles, CA 90043"
+   },
+   "point": {
+    "lat": 33.993013,
+    "lon": -118.338063,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-blodgett-building": {
+   "site": {
+    "street": "2508 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2508 Central Avenue, Los Angeles, CA, ",
+     "type": "Non_Exact",
+     "matched": "2508 S CENTRAL AVE, LOS ANGELES, CA, 90011",
+     "lat": 34.019456,
+     "lon": -118.254574,
+     "tiger_line_id": "634936032",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "227020",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2508 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2508 Central Avenue, Los Angeles, CA"
+   },
+   "point": {
+    "lat": 34.019456,
+    "lon": -118.254574,
+    "match": "Non_Exact"
+   }
+  },
+  "ca-r14-booker-t-washington-community-service-center": {
+   "irs_bmf": {
+    "EIN": "941160952",
+    "NAME": "BOOKER T WASHINGTON COMMUNITY SERVICE CENTER",
+    "STREET": "800 PRESIDIO AVE",
+    "CITY": "SAN FRANCISCO",
+    "STATE": "CA",
+    "ZIP": "94115-2921",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "195512",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "059000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "8",
+    "INCOME_CD": "7",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "15557262",
+    "INCOME_AMT": "8740927",
+    "REVENUE_AMT": "8445666",
+    "NTEE_CD": "O200",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ca.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "800 PRESIDIO AVE, San Francisco, CA, 94115",
+     "type": "Exact",
+     "matched": "800 PRESIDIO AVE, SAN FRANCISCO, CA, 94115",
+     "lat": 37.784392,
+     "lon": -122.446163,
+     "tiger_line_id": "192282186",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "075",
+     "tract": "015401",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "800 PRESIDIO AVE",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94115",
+    "from": "IRS record",
+    "line": "800 PRESIDIO AVE, San Francisco, CA 94115"
+   },
+   "point": {
+    "lat": 37.784392,
+    "lon": -122.446163,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-brotherhood-of-sleeping-car-porters-headquarters-site": {
+   "site": {
+    "street": "517 Wood Street",
+    "city": "Oakland",
+    "state": "CA",
+    "zip": "",
+    "url": "https://npshistory.com/publications/california/5views/5views2h20.htm",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "517 Wood Street, Oakland, CA, ",
+     "type": "Exact",
+     "matched": "517 WOOD ST, OAKLAND, CA, 94607",
+     "lat": 37.8069,
+     "lon": -122.302551,
+     "tiger_line_id": "124995336",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "001",
+     "tract": "402200",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "517 Wood Street",
+    "city": "Oakland",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "517 Wood Street, Oakland, CA"
+   },
+   "point": {
+    "lat": 37.8069,
+    "lon": -122.302551,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-council-of-black-nurses-los-angeles": {
+   "irs_bmf": {
+    "EIN": "237172050",
+    "NAME": "NATIONAL BLACK NURSES ASSOCIATION INC",
+    "CITY": "LOS ANGELES",
+    "STATE": "CA",
+    "ZIP": "90009-8399",
+    "GROUP": "3307",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "1000",
+    "RULING": "198406",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "179000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "COUNCIL OF BLACK NURSES LOS ANGELES",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ca.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "ca-r14-golden-state-mutual-life-insurance-company-building-central-": {
+   "site": {
+    "street": "4261 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4261 Central Avenue, Los Angeles, CA, ",
+     "type": "Non_Exact",
+     "matched": "4261 S CENTRAL AVE, LOS ANGELES, CA, 90011",
+     "lat": 34.006437,
+     "lon": -118.256556,
+     "tiger_line_id": "141620135",
+     "side": "R",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "228600",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4261 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "4261 Central Avenue, Los Angeles, CA"
+   },
+   "point": {
+    "lat": 34.006437,
+    "lon": -118.256556,
+    "match": "Non_Exact"
+   }
+  },
+  "ca-r14-kappa-alpha-psi-fraternity-carlsbad-laguna-temecula-alumni-c": {
+   "site": {
+    "street": "31805 Temecula Parkway, Suite 555",
+    "city": "Temecula",
+    "state": "CA",
+    "zip": "92592",
+    "url": "https://www.cltalumnikappas.org",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "31805 Temecula Parkway, Suite 555, Temecula, CA, 92592",
+     "type": "Exact",
+     "matched": "31805 TEMECULA PKWY, TEMECULA, CA, 92592",
+     "lat": 33.479927,
+     "lon": -117.102789,
+     "tiger_line_id": "658301087",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "065",
+     "tract": "043207",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "31805 Temecula Parkway, Suite 555",
+    "city": "Temecula",
+    "state": "CA",
+    "zip": "92592",
+    "from": "listing source",
+    "line": "31805 Temecula Parkway, Suite 555, Temecula, CA 92592"
+   },
+   "point": {
+    "lat": 33.479927,
+    "lon": -117.102789,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-lincoln-theatre-central-avenue": {
+   "site": {
+    "street": "2300 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2300 Central Avenue, Los Angeles, CA, ",
+     "type": "Non_Exact",
+     "matched": "2300 S CENTRAL AVE, LOS ANGELES, CA, 90011",
+     "lat": 34.020735,
+     "lon": -118.253858,
+     "tiger_line_id": "141619989",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "227010",
+     "block": "3003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2300 Central Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2300 Central Avenue, Los Angeles, CA"
+   },
+   "point": {
+    "lat": 34.020735,
+    "lon": -118.253858,
+    "match": "Non_Exact"
+   }
+  },
+  "ca-r14-second-baptist-church-los-angeles": {
+   "site": {
+    "street": "2412 Griffith Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+    "read": "2026-11-18"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2412 Griffith Avenue, Los Angeles, CA, ",
+     "type": "Exact",
+     "matched": "2412 GRIFFITH AVE, LOS ANGELES, CA, 90011",
+     "lat": 34.021395,
+     "lon": -118.256421,
+     "tiger_line_id": "141619981",
+     "side": "L",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "226420",
+     "block": "3003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2412 Griffith Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2412 Griffith Avenue, Los Angeles, CA"
+   },
+   "point": {
+    "lat": 34.021395,
+    "lon": -118.256421,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-the-world-stage": {
+   "site": {
+    "street": "4321 Degnan Blvd.",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90008",
+    "url": "https://theworldstage.org/about.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4321 Degnan Blvd., Los Angeles, CA, 90008",
+     "type": "Exact",
+     "matched": "4321 DEGNAN BLVD, LOS ANGELES, CA, 90008",
+     "lat": 34.005592,
+     "lon": -118.331522,
+     "tiger_line_id": "141602684",
+     "side": "R",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "234301",
+     "block": "1009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4321 Degnan Blvd.",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90008",
+    "from": "listing source",
+    "line": "4321 Degnan Blvd., Los Angeles, CA 90008"
+   },
+   "point": {
+    "lat": 34.005592,
+    "lon": -118.331522,
+    "match": "Exact"
+   }
+  },
+  "ca-r14-wilfandel-club": {
+   "site": {
+    "street": "3425 W. Adams Boulevard",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "url": "https://ohp.parks.ca.gov/pages/1054/files/SurveyLA_AfricanAmericanHCS_Nov2017.pdf",
+    "read": "2026-11-18"
+   },
+   "irs_bmf": {
+    "EIN": "952317857",
+    "NAME": "WILFANDEL CLUB",
+    "STREET": "3425 W ADAMS BLVD",
+    "CITY": "LOS ANGELES",
+    "STATE": "CA",
+    "ZIP": "90018-1821",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "199903",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "5",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "683130",
+    "INCOME_AMT": "774320",
+    "REVENUE_AMT": "774320",
+    "NTEE_CD": "S20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ca.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3425 W. Adams Boulevard, Los Angeles, CA, ",
+     "type": "Exact",
+     "matched": "3425 W ADAMS BLVD, LOS ANGELES, CA, 90018",
+     "lat": 34.032685,
+     "lon": -118.321561,
+     "tiger_line_id": "141605692",
+     "side": "R",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "218900",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
+    "bmf": {
+     "status": "Match",
+     "input": "3425 W ADAMS BLVD, Los Angeles, CA, 90018",
+     "type": "Exact",
+     "matched": "3425 W ADAMS BLVD, LOS ANGELES, CA, 90018",
+     "lat": 34.032685,
+     "lon": -118.321561,
+     "tiger_line_id": "141605692",
+     "side": "R",
+     "state_fips": "06",
+     "county_fips": "037",
+     "tract": "218900",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3425 W. Adams Boulevard",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "",
+    "from": "listing source",
+    "line": "3425 W. Adams Boulevard, Los Angeles, CA"
+   },
+   "point": {
+    "lat": 34.032685,
+    "lon": -118.321561,
     "match": "Exact"
    }
   },
@@ -26986,6 +28782,268 @@
     }
    }
   },
+  "fl-r14-jacksonville-black-chamber-of-commerce": {
+   "irs_bmf": {
+    "EIN": "464356713",
+    "NAME": "JACKSONVILLE BLACK CHAMBER OF COMMERCE INC",
+    "CITY": "JACKSONVILLE",
+    "STATE": "FL",
+    "ZIP": "32206-2258",
+    "GROUP": "0000",
+    "SUBSECTION": "06",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "3000",
+    "RULING": "201705",
+    "DEDUCTIBILITY": "0",
+    "FOUNDATION": "00",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202512",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_fl.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "fl-r14-miami-alumnae-chapter-of-delta-sigma-theta-sorority": {
+   "site": {
+    "street": "3747 Main Highway",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33133",
+    "how": "street address printed on the page",
+    "url": "https://www.dstmiami.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3747 Main Highway, Miami, FL, 33133",
+     "type": "Exact",
+     "matched": "3747 MAIN HWY, MIAMI, FL, 33133",
+     "lat": 25.721019,
+     "lon": -80.248627,
+     "tiger_line_id": "116015221",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "086",
+     "tract": "007300",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3747 Main Highway",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33133",
+    "from": "own website",
+    "line": "3747 Main Highway, Miami, FL 33133"
+   },
+   "point": {
+    "lat": 25.721019,
+    "lon": -80.248627,
+    "match": "Exact"
+   }
+  },
+  "fl-r14-mt-carmel-missionary-baptist-church-and-cemetery": {
+   "site": {
+    "street": "6623 Church Street",
+    "city": "Jupiter",
+    "state": "FL",
+    "zip": "",
+    "url": "https://markers.flheritage.com/home/details/804",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "6623 Church Street, Jupiter, FL, ",
+     "type": "Exact",
+     "matched": "6623 CHURCH ST, JUPITER, FL, 33458",
+     "lat": 26.941733,
+     "lon": -80.136299,
+     "tiger_line_id": "656887567",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "099",
+     "tract": "000210",
+     "block": "3000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "6623 Church Street",
+    "city": "Jupiter",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "6623 Church Street, Jupiter, FL"
+   },
+   "point": {
+    "lat": 26.941733,
+    "lon": -80.136299,
+    "match": "Exact"
+   }
+  },
+  "fl-r14-north-greenwood-african-american-memorial-cemetery": {
+   "site": {
+    "street": "1287 Holt Avenue",
+    "city": "Clearwater",
+    "state": "FL",
+    "zip": "",
+    "url": "https://markers.flheritage.com/home/details/1173",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1287 Holt Avenue, Clearwater, FL, ",
+     "type": "Exact",
+     "matched": "1287 HOLT AVE, CLEARWATER, FL, 33755",
+     "lat": 27.978982,
+     "lon": -82.785556,
+     "tiger_line_id": "124667913",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "103",
+     "tract": "026200",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1287 Holt Avenue",
+    "city": "Clearwater",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "1287 Holt Avenue, Clearwater, FL"
+   },
+   "point": {
+    "lat": 27.978982,
+    "lon": -82.785556,
+    "match": "Exact"
+   }
+  },
+  "fl-r14-pinellas-county-african-american-history-museum": {
+   "site": {
+    "street": "1101 Marshall St.",
+    "city": "Clearwater",
+    "state": "FL",
+    "zip": "33755",
+    "url": "https://pinellas.gov/history-cultural-museums-educational-centers",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1101 Marshall St., Clearwater, FL, 33755",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "fl-r14-sociedad-la-union-marti-maceo": {
+   "site": {
+    "street": "1226 7th Avenue",
+    "city": "Tampa",
+    "state": "FL",
+    "zip": "",
+    "url": "https://markers.flheritage.com/home/details/257",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1226 7th Avenue, Tampa, FL, ",
+     "type": "Non_Exact",
+     "matched": "1226 E 7TH AVE, TAMPA, FL, 33605",
+     "lat": 27.960332,
+     "lon": -82.446354,
+     "tiger_line_id": "104523614",
+     "side": "L",
+     "state_fips": "12",
+     "county_fips": "057",
+     "tract": "014200",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1226 7th Avenue",
+    "city": "Tampa",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "1226 7th Avenue, Tampa, FL"
+   },
+   "point": {
+    "lat": 27.960332,
+    "lon": -82.446354,
+    "match": "Non_Exact"
+   }
+  },
+  "fl-r14-st-peter-cemetery-of-archer": {
+   "site": {
+    "street": "17026 SW 83 Avenue",
+    "city": "Archer",
+    "state": "FL",
+    "zip": "",
+    "url": "https://markers.flheritage.com/home/details/1159",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "17026 SW 83 Avenue, Archer, FL, ",
+     "type": "Exact",
+     "matched": "17026 SW 83RD AVE, ARCHER, FL, 32618",
+     "lat": 29.577335,
+     "lon": -82.523966,
+     "tiger_line_id": "629935311",
+     "side": "R",
+     "state_fips": "12",
+     "county_fips": "001",
+     "tract": "002202",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "17026 SW 83 Avenue",
+    "city": "Archer",
+    "state": "FL",
+    "zip": "",
+    "from": "listing source",
+    "line": "17026 SW 83 Avenue, Archer, FL"
+   },
+   "point": {
+    "lat": 29.577335,
+    "lon": -82.523966,
+    "match": "Exact"
+   }
+  },
   "fl-riley-center-museum": {
    "site": {
     "street": "419 East Jefferson Street",
@@ -43179,6 +45237,49 @@
     "match": "Exact"
    }
   },
+  "in-zeta-iota-zeta": {
+   "site": {
+    "street": "3000 N. Meridian St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "how": "street address printed on the page",
+    "url": "https://iotazeta1920.org/Home",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3000 N. Meridian St., Indianapolis, IN, 46208",
+     "type": "Exact",
+     "matched": "3000 N MERIDIAN ST, INDIANAPOLIS, IN, 46208",
+     "lat": 39.810223,
+     "lon": -86.156783,
+     "tiger_line_id": "107989094",
+     "side": "L",
+     "state_fips": "18",
+     "county_fips": "097",
+     "tract": "351000",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3000 N. Meridian St.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "zip": "46208",
+    "from": "own website",
+    "line": "3000 N. Meridian St., Indianapolis, IN 46208"
+   },
+   "point": {
+    "lat": 39.810223,
+    "lon": -86.156783,
+    "match": "Exact"
+   }
+  },
   "karamu-house": {
    "site": {
     "street": "2355 East 89th Street",
@@ -44823,49 +46924,6 @@
     "match": "Exact"
    }
   },
-  "la-ashe-cultural-arts-center": {
-   "site": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "how": "street address printed on the page",
-    "url": "https://www.ashenola.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1712 Oretha Castle Haley Blvd., New Orleans, LA, 70113",
-     "type": "Exact",
-     "matched": "1712 ORETHA CASTLE HALEY BLVD, NEW ORLEANS, LA, 70113",
-     "lat": 29.939549,
-     "lon": -90.080201,
-     "tiger_line_id": "191713676",
-     "side": "L",
-     "state_fips": "22",
-     "county_fips": "071",
-     "tract": "013900",
-     "block": "2008",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "from": "own website",
-    "line": "1712 Oretha Castle Haley Blvd., New Orleans, LA 70113"
-   },
-   "point": {
-    "lat": 29.939549,
-    "lon": -90.080201,
-    "match": "Exact"
-   }
-  },
   "la-backstreet-cultural-museum": {
    "site": {
     "street": "1531 St. Philip Street",
@@ -45093,49 +47151,6 @@
    "point": {
     "lat": 29.99275,
     "lon": -90.067641,
-    "match": "Exact"
-   }
-  },
-  "la-iberville-fcu": {
-   "site": {
-    "street": "57920 Fort Street",
-    "city": "Plaquemine",
-    "state": "LA",
-    "zip": "70764",
-    "how": "street address printed on the page",
-    "url": "https://ibervillefcu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "57920 Fort Street, Plaquemine, LA, 70764",
-     "type": "Exact",
-     "matched": "57920 FORT ST, PLAQUEMINE, LA, 70764",
-     "lat": 30.284748,
-     "lon": -91.232134,
-     "tiger_line_id": "85548940",
-     "side": "R",
-     "state_fips": "22",
-     "county_fips": "047",
-     "tract": "953102",
-     "block": "1051",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "57920 Fort Street",
-    "city": "Plaquemine",
-    "state": "LA",
-    "zip": "70764",
-    "from": "own website",
-    "line": "57920 Fort Street, Plaquemine, LA 70764"
-   },
-   "point": {
-    "lat": 30.284748,
-    "lon": -91.232134,
     "match": "Exact"
    }
   },
@@ -52381,49 +54396,6 @@
     "match": "Exact"
    }
   },
-  "maple-heights-senior-center": {
-   "site": {
-    "street": "5353 Lee Road",
-    "city": "Maple Heights",
-    "state": "OH",
-    "zip": "44137",
-    "how": "street address printed on the page",
-    "url": "https://mapleheightsohio.gov/community/senior-center/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "5353 Lee Road, Maple Heights, OH, 44137",
-     "type": "Exact",
-     "matched": "5353 LEE RD, MAPLE HEIGHTS, OH, 44137",
-     "lat": 41.415075,
-     "lon": -81.565881,
-     "tiger_line_id": "638795393",
-     "side": "L",
-     "state_fips": "39",
-     "county_fips": "035",
-     "tract": "171102",
-     "block": "5003",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "5353 Lee Road",
-    "city": "Maple Heights",
-    "state": "OH",
-    "zip": "44137",
-    "from": "own website",
-    "line": "5353 Lee Road, Maple Heights, OH 44137"
-   },
-   "point": {
-    "lat": 41.415075,
-    "lon": -81.565881,
-    "match": "Exact"
-   }
-  },
   "md-100-black-men-maryland": {
    "irs_bmf": {
     "EIN": "521730939",
@@ -59081,6 +61053,49 @@
     "match": "Exact"
    }
   },
+  "mo-archcity-defenders": {
+   "site": {
+    "street": "5939 Goodfellow Blvd",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63147",
+    "how": "street address printed on the page",
+    "url": "https://www.archcitydefenders.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5939 Goodfellow Blvd, St. Louis, MO, 63147",
+     "type": "Exact",
+     "matched": "5939 GOODFELLOW BLVD, SAINT LOUIS, MO, 63147",
+     "lat": 38.714326,
+     "lon": -90.254186,
+     "tiger_line_id": "107591818",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "107300",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5939 Goodfellow Blvd",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63147",
+    "from": "own website",
+    "line": "5939 Goodfellow Blvd, St. Louis, MO 63147"
+   },
+   "point": {
+    "lat": 38.714326,
+    "lon": -90.254186,
+    "match": "Exact"
+   }
+  },
   "mo-black-archives-of-mid-america": {
    "site": {
     "street": "1722 E. 17th Terrace",
@@ -60584,26 +62599,6 @@
     "site": {
      "status": "No_Match",
      "input": "3240 Friars Point Rd., Clarksdale, MS, 38614",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   }
-  },
-  "ms-delta-blues-museum": {
-   "site": {
-    "street": "1 Blues Alley Lane",
-    "city": "Clarksdale",
-    "state": "MS",
-    "zip": "38614",
-    "how": "street address printed on the page",
-    "url": "https://www.deltabluesmuseum.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "No_Match",
-     "input": "1 Blues Alley Lane, Clarksdale, MS, 38614",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-14"
@@ -62357,6 +64352,26 @@
     "lat": 32.297575,
     "lon": -90.205869,
     "match": "Exact"
+   }
+  },
+  "ms-mississippi-civil-rights-museum": {
+   "site": {
+    "street": "120 North Court Street",
+    "city": "Sumner",
+    "state": "MS",
+    "zip": "38957",
+    "how": "street address printed on the page",
+    "url": "https://mcrm.mdah.ms.gov/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "120 North Court Street, Sumner, MS, 38957",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
    }
   },
   "ms-mississippi-sickle-cell-foundation": {
@@ -65920,6 +67935,15 @@
    }
   },
   "nc-r7-north-carolina-freedom-park": {
+   "site": {
+    "street": "218 N. Wilmington St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "how": "street address printed on the page",
+    "url": "https://ncfreedompark.com/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "020733001",
     "NAME": "NORTH CAROLINA FREEDOM PARK",
@@ -65949,6 +67973,38 @@
     "NTEE_CD": "A84",
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "218 N. Wilmington St., Raleigh, NC, 27601",
+     "type": "Exact",
+     "matched": "218 N WILMINGTON ST, RALEIGH, NC, 27601",
+     "lat": 35.782789,
+     "lon": -78.637904,
+     "tiger_line_id": "72508463",
+     "side": "R",
+     "state_fips": "37",
+     "county_fips": "183",
+     "tract": "050100",
+     "block": "3020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "218 N. Wilmington St.",
+    "city": "Raleigh",
+    "state": "NC",
+    "zip": "27601",
+    "from": "own website",
+    "line": "218 N. Wilmington St., Raleigh, NC 27601"
+   },
+   "point": {
+    "lat": 35.782789,
+    "lon": -78.637904,
+    "match": "Exact"
    }
   },
   "nc-r7-north-carolina-state-university-african-american-cultural-ce": {
@@ -95171,49 +97227,6 @@
     "match": "Exact"
    }
   },
-  "pa-r6-delta-sigma-theta-sorority-philadelphia-alumnae-chapter": {
-   "site": {
-    "street": "1717 W. Allegheny Ave.",
-    "city": "Philadelphia",
-    "state": "PA",
-    "zip": "19132",
-    "how": "street address printed on the page",
-    "url": "https://phillyalumnae-dst.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1717 W. Allegheny Ave., Philadelphia, PA, 19132",
-     "type": "Exact",
-     "matched": "1717 W ALLEGHENY AVE, PHILADELPHIA, PA, 19132",
-     "lat": 40.002312,
-     "lon": -75.158027,
-     "tiger_line_id": "131417815",
-     "side": "R",
-     "state_fips": "42",
-     "county_fips": "101",
-     "tract": "017300",
-     "block": "2000",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1717 W. Allegheny Ave.",
-    "city": "Philadelphia",
-    "state": "PA",
-    "zip": "19132",
-    "from": "own website",
-    "line": "1717 W. Allegheny Ave., Philadelphia, PA 19132"
-   },
-   "point": {
-    "lat": 40.002312,
-    "lon": -75.158027,
-    "match": "Exact"
-   }
-  },
   "pa-r6-founder-s-hall-museum-at-girard-college": {
    "site": {
     "street": "2101 S. College Ave.",
@@ -107147,49 +109160,6 @@
     "match": "Exact"
    }
   },
-  "tx-oak-cliff-christian-fcu": {
-   "site": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "how": "street address printed on the page",
-    "url": "https://occfcu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1130 W. Camp Wisdom Road, Dallas, TX, 75232",
-     "type": "Exact",
-     "matched": "1130 W CAMP WISDOM RD, DALLAS, TX, 75232",
-     "lat": 32.662011,
-     "lon": -96.840538,
-     "tiger_line_id": "102952882",
-     "side": "L",
-     "state_fips": "48",
-     "county_fips": "113",
-     "tract": "011101",
-     "block": "2010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "from": "own website",
-    "line": "1130 W. Camp Wisdom Road, Dallas, TX 75232"
-   },
-   "point": {
-    "lat": 32.662011,
-    "lon": -96.840538,
-    "match": "Exact"
-   }
-  },
   "tx-pan-african-connection": {
    "site": {
     "street": "4466 S. Marsalis Ave",
@@ -109501,6 +111471,1437 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "tx-r14-african-american-cultural-society-port-arthur": {
+   "irs_bmf": {
+    "EIN": "760308686",
+    "NAME": "AFRICAN AMERICAN CULTURAL SOCIETY",
+    "CITY": "PORT ARTHUR",
+    "STATE": "TX",
+    "ZIP": "77641-1218",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1200",
+    "RULING": "202410",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "119062149",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "1",
+    "INCOME_CD": "1",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "09",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "A23",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "tx-r14-african-american-history-wall": {
+   "site": {
+    "street": "1001 Jones Street",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1001 Jones Street, Fort Worth, TX, ",
+     "type": "Exact",
+     "matched": "1001 JONES ST, FORT WORTH, TX, 76102",
+     "lat": 32.752522,
+     "lon": -97.326693,
+     "tiger_line_id": "101888894",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123302",
+     "block": "2057",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1001 Jones Street",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1001 Jones Street, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.752522,
+    "lon": -97.326693,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-aunt-irene-s-kitchen": {
+   "site": {
+    "street": "2737 Elsie Faye Heggins St",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75215",
+    "how": "street address printed on the page",
+    "url": "https://www.aikdallas.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2737 Elsie Faye Heggins St, Dallas, TX, 75215",
+     "type": "Exact",
+     "matched": "2737 ELSIE FAYE HEGGINS ST, DALLAS, TX, 75215",
+     "lat": 32.755436,
+     "lon": -96.754106,
+     "tiger_line_id": "103227277",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "113",
+     "tract": "020800",
+     "block": "4007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2737 Elsie Faye Heggins St",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75215",
+    "from": "own website",
+    "line": "2737 Elsie Faye Heggins St, Dallas, TX 75215"
+   },
+   "point": {
+    "lat": 32.755436,
+    "lon": -96.754106,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-barbara-jacket-park": {
+   "site": {
+    "street": "100 Gilham Circle",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 Gilham Circle, Port Arthur, TX, ",
+     "type": "Exact",
+     "matched": "100 GILHAM CIR, PORT ARTHUR, TX, 77640",
+     "lat": 29.88462,
+     "lon": -93.933195,
+     "tiger_line_id": "73890260",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "011800",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "100 Gilham Circle",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "100 Gilham Circle, Port Arthur, TX"
+   },
+   "point": {
+    "lat": 29.88462,
+    "lon": -93.933195,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-bethel-park": {
+   "site": {
+    "street": "701 Avenida de las Americas",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77010",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visithoustontexas.com/#organization",
+     "name": "Houston First Corporation",
+     "url": "https://www.visithoustontexas.com/",
+     "telephone": "713-853-8100",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "701 Avenida de las Americas",
+      "addressLocality": "Houston",
+      "addressRegion": "Texas",
+      "postalCode": "77010"
+     }
+    },
+    "url": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "701 Avenida de las Americas, Houston, TX, 77010",
+     "type": "Exact",
+     "matched": "701 AVE DE LAS AMERICAS, HOUSTON, TX, 77010",
+     "lat": 29.755161,
+     "lon": -95.356556,
+     "tiger_line_id": "625665612",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "201",
+     "tract": "100001",
+     "block": "2081",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "701 Avenida de las Americas",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77010",
+    "from": "own website",
+    "line": "701 Avenida de las Americas, Houston, TX 77010"
+   },
+   "point": {
+    "lat": 29.755161,
+    "lon": -95.356556,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-community-frontline-mural": {
+   "site": {
+    "street": "111 W. 4th Street, Suite 200",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76102",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.fortworth.com/#organization",
+     "name": "Visit Fort Worth",
+     "url": "https://www.fortworth.com/",
+     "telephone": "800-433-5747",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "111 W. 4th Street, Suite 200",
+      "addressLocality": "Fort Worth",
+      "addressRegion": "Texas",
+      "postalCode": "76102"
+     }
+    },
+    "url": "https://www.fortworth.com/blog/stories/post/southeast-fort-worth-historic-southside-guide/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "111 W. 4th Street, Suite 200, Fort Worth, TX, 76102",
+     "type": "Exact",
+     "matched": "111 W 4TH ST, FORT WORTH, TX, 76102",
+     "lat": 32.754377,
+     "lon": -97.331207,
+     "tiger_line_id": "101888807",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123302",
+     "block": "2077",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "111 W. 4th Street, Suite 200",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76102",
+    "from": "own website",
+    "line": "111 W. 4th Street, Suite 200, Fort Worth, TX 76102"
+   },
+   "point": {
+    "lat": 32.754377,
+    "lon": -97.331207,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-ella-mae-shamblee-library": {
+   "site": {
+    "street": "1062 Evans Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1062 Evans Avenue, Fort Worth, TX, ",
+     "type": "Exact",
+     "matched": "1062 EVANS AVE, FORT WORTH, TX, 76104",
+     "lat": 32.733203,
+     "lon": -97.318373,
+     "tiger_line_id": "101890363",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123100",
+     "block": "1055",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1062 Evans Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1062 Evans Avenue, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.733203,
+    "lon": -97.318373,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-evans-avenue-plaza": {
+   "site": {
+    "street": "1012 Evans Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1012 Evans Avenue, Fort Worth, TX, ",
+     "type": "Exact",
+     "matched": "1012 EVANS AVE, FORT WORTH, TX, 76104",
+     "lat": 32.733493,
+     "lon": -97.318377,
+     "tiger_line_id": "101890363",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123100",
+     "block": "1055",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1012 Evans Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1012 Evans Avenue, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.733493,
+    "lon": -97.318377,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-felix-fox-harris-gallery-art-museum-of-southeast-texas": {
+   "site": {
+    "street": "500 Main St.",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Main St., Beaumont, TX, ",
+     "type": "Exact",
+     "matched": "500 MAIN ST, BEAUMONT, TX, 77701",
+     "lat": 30.083866,
+     "lon": -94.097453,
+     "tiger_line_id": "73856337",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "011700",
+     "block": "2040",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Main St.",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "500 Main St., Beaumont, TX"
+   },
+   "point": {
+    "lat": 30.083866,
+    "lon": -94.097453,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-first-sixth-street-baptist-church": {
+   "site": {
+    "street": "548 Abe Lincoln Ave.",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "548 Abe Lincoln Ave., Port Arthur, TX, ",
+     "type": "Exact",
+     "matched": "548 ABE LINCOLN AVE, PORT ARTHUR, TX, 77640",
+     "lat": 29.863814,
+     "lon": -93.944494,
+     "tiger_line_id": "73867759",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "005100",
+     "block": "1038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "548 Abe Lincoln Ave.",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "548 Abe Lincoln Ave., Port Arthur, TX"
+   },
+   "point": {
+    "lat": 29.863814,
+    "lon": -93.944494,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-freedom-train-artwork": {
+   "site": {
+    "street": "221 W. Lancaster Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "221 W. Lancaster Avenue, Fort Worth, TX, ",
+     "type": "Exact",
+     "matched": "221 W LANCASTER AVE, FORT WORTH, TX, 76102",
+     "lat": 32.746533,
+     "lon": -97.327655,
+     "tiger_line_id": "101888973",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123302",
+     "block": "1071",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "221 W. Lancaster Avenue",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "221 W. Lancaster Avenue, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.746533,
+    "lon": -97.327655,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-i-m-terrell-academy-for-stem-and-vpa": {
+   "site": {
+    "street": "1441 I.M. Terrell Circle",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1441 I.M. Terrell Circle, Fort Worth, TX, ",
+     "type": "Non_Exact",
+     "matched": "1441 I M TERRELL CIR S, FORT WORTH, TX, 76102",
+     "lat": 32.748807,
+     "lon": -97.315137,
+     "tiger_line_id": "101889485",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "101700",
+     "block": "1078",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1441 I.M. Terrell Circle",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1441 I.M. Terrell Circle, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.748807,
+    "lon": -97.315137,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-israel-chapel-a-m-e-church": {
+   "site": {
+    "street": "948 Texas Avenue",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "311624692",
+    "NAME": "ISRAEL CHAPEL A M E CHURCH",
+    "CITY": "PORT ARTHUR",
+    "STATE": "TX",
+    "ZIP": "77640-5133",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "199902",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "10",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "X21",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "948 Texas Avenue, Port Arthur, TX, ",
+     "type": "Exact",
+     "matched": "948 TEXAS AVE, PORT ARTHUR, TX, 77640",
+     "lat": 29.868624,
+     "lon": -93.945754,
+     "tiger_line_id": "73867637",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "005100",
+     "block": "2012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "948 Texas Avenue",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "948 Texas Avenue, Port Arthur, TX"
+   },
+   "point": {
+    "lat": 29.868624,
+    "lon": -93.945754,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-jones-old-fashioned-sausage-restaurant": {
+   "site": {
+    "street": "2950 4th Street",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2950 4th Street, Beaumont, TX, ",
+     "type": "Non_Exact",
+     "matched": "2950 S 4TH ST, BEAUMONT, TX, 77701",
+     "lat": 30.056917,
+     "lon": -94.115579,
+     "tiger_line_id": "73854923",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "002100",
+     "block": "3029",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2950 4th Street",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2950 4th Street, Beaumont, TX"
+   },
+   "point": {
+    "lat": 30.056917,
+    "lon": -94.115579,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-kinfolk-house": {
+   "irs_bmf": {
+    "EIN": "880914191",
+    "NAME": "KINFOLK HOUSE",
+    "STREET": "1913 WALLACE ST",
+    "CITY": "FORT WORTH",
+    "STATE": "TX",
+    "ZIP": "76105-2507",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "2000",
+    "RULING": "202207",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "03",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202412",
+    "ASSET_CD": "2",
+    "INCOME_CD": "3",
+    "FILING_REQ_CD": "00",
+    "PF_FILING_REQ_CD": "1",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "15873",
+    "INCOME_AMT": "70680",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "A25",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "1913 WALLACE ST, Fort Worth, TX, 76105",
+     "type": "Exact",
+     "matched": "1913 WALLACE ST, FORT WORTH, TX, 76105",
+     "lat": 32.725608,
+     "lon": -97.269186,
+     "tiger_line_id": "101896965",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "103702",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1913 WALLACE ST",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76105",
+    "from": "IRS record",
+    "line": "1913 WALLACE ST, Fort Worth, TX 76105"
+   },
+   "point": {
+    "lat": 32.725608,
+    "lon": -97.269186,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-macedonia-missionary-baptist-church": {
+   "site": {
+    "street": "2920 Avenue M 1/2",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2920 Avenue M 1/2, Galveston, TX, ",
+     "type": "Exact",
+     "matched": "2920 AVE M 1/2, GALVESTON, TX, 77550",
+     "lat": 29.294647,
+     "lon": -94.798004,
+     "tiger_line_id": "96679737",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724700",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2920 Avenue M 1/2",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2920 Avenue M 1/2, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.294647,
+    "lon": -94.798004,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-mount-gilead-baptist-church": {
+   "site": {
+    "street": "600 Grove Street",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "600 Grove Street, Fort Worth, TX, ",
+     "type": "Exact",
+     "matched": "600 GROVE ST, FORT WORTH, TX, 76102",
+     "lat": 32.755243,
+     "lon": -97.327737,
+     "tiger_line_id": "101888595",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123302",
+     "block": "2066",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "600 Grove Street",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "600 Grove Street, Fort Worth, TX"
+   },
+   "point": {
+    "lat": 32.755243,
+    "lon": -97.327737,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-mount-zion-baptist-church": {
+   "site": {
+    "street": "874 Verbena Street",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.fortworth.com/blog/stories/post/african-american-history-self-guided-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "874 Verbena Street, Fort Worth, TX, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "tx-r14-olivewood-cemetery": {
+   "site": {
+    "street": "1300 Court St",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77007",
+    "url": "https://www.visithoustontexas.com/blog/post/black-history-month-a-guide-to-houstons-african-american-landmarks/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1300 Court St, Houston, TX, 77007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "tx-r14-opal-s-walk": {
+   "site": {
+    "street": "3401 W Lancaster Ave",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76107",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3401 W Lancaster Ave",
+      "addressLocality": "Fort Worth",
+      "addressRegion": "TX",
+      "postalCode": "76107",
+      "addressCountry": "US"
+     },
+     "name": "3401 W Lancaster Ave, Fort Worth, TX 76107"
+    },
+    "url": "https://opalswalkftworth.raceroster.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3401 W Lancaster Ave, Fort Worth, TX, 76107",
+     "type": "Exact",
+     "matched": "3401 W LANCASTER AVE, FORT WORTH, TX, 76107",
+     "lat": 32.747375,
+     "lon": -97.366893,
+     "tiger_line_id": "102136351",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "102000",
+     "block": "2037",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3401 W Lancaster Ave",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76107",
+    "from": "own website",
+    "line": "3401 W Lancaster Ave, Fort Worth, TX 76107"
+   },
+   "point": {
+    "lat": 32.747375,
+    "lon": -97.366893,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-patillo-s-bar-b-q": {
+   "site": {
+    "street": "2775 Washington Blvd.",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2775 Washington Blvd., Beaumont, TX, ",
+     "type": "Exact",
+     "matched": "2775 WASHINGTON BLVD, BEAUMONT, TX, 77705",
+     "lat": 30.055794,
+     "lon": -94.113826,
+     "tiger_line_id": "73854967",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "002300",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2775 Washington Blvd.",
+    "city": "Beaumont",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2775 Washington Blvd., Beaumont, TX"
+   },
+   "point": {
+    "lat": 30.055794,
+    "lon": -94.113826,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-ploeger-kerr-white-house": {
+   "site": {
+    "street": "806 Martin Luther King Jr. Dr.",
+    "city": "Bastrop",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.thc.texas.gov/public/upload/African-Americans-in-Texas-2021.pdf",
+    "read": "2026-10-02"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "806 Martin Luther King Jr. Dr., Bastrop, TX, ",
+     "type": "Exact",
+     "matched": "806 MARTIN LUTHER KING DR, BASTROP, TX, 78602",
+     "lat": 30.108559,
+     "lon": -97.311353,
+     "tiger_line_id": "45466973",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "021",
+     "tract": "950401",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "806 Martin Luther King Jr. Dr.",
+    "city": "Bastrop",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "806 Martin Luther King Jr. Dr., Bastrop, TX"
+   },
+   "point": {
+    "lat": 30.108559,
+    "lon": -97.311353,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-psi-alpha-foundation": {
+   "site": {
+    "street": "1135 Virginia Boulevard",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78203-1831",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org/",
+     "@type": "LocalBusiness",
+     "name": "Psi Alpha Scholarship Foundation",
+     "url": "https://www.psialphafoundation.com",
+     "image": "https://static.wixstatic.com/media/b85651_166692602d6f4675969dddb182913ed7~mv2.png",
+     "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78203-1831",
+      "streetAddress": "1135 Virginia Boulevard"
+     },
+     "telephone": "210.725.6506"
+    },
+    "url": "https://www.psialphafoundation.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1135 Virginia Boulevard, San Antonio, TX, 78203-1831",
+     "type": "Non_Exact",
+     "matched": "1135 VIRGINIA BLVD, SAN ANTONIO, TX, 78203",
+     "lat": 29.411117,
+     "lon": -98.464647,
+     "tiger_line_id": "101529352",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "130300",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1135 Virginia Boulevard",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78203",
+    "from": "own website",
+    "line": "1135 Virginia Boulevard, San Antonio, TX 78203"
+   },
+   "point": {
+    "lat": 29.411117,
+    "lon": -98.464647,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-rock-island-baptist-church": {
+   "site": {
+    "street": "549 W. 11th Street",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "549 W. 11th Street, Port Arthur, TX, ",
+     "type": "Exact",
+     "matched": "549 W 11TH ST, PORT ARTHUR, TX, 77640",
+     "lat": 29.869163,
+     "lon": -93.947541,
+     "tiger_line_id": "73867590",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "005100",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "549 W. 11th Street",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "549 W. 11th Street, Port Arthur, TX"
+   },
+   "point": {
+    "lat": 29.869163,
+    "lon": -93.947541,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-saint-luke-missionary-baptist-church": {
+   "site": {
+    "street": "1301 Avenue L",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1301 Avenue L, Galveston, TX, ",
+     "type": "Exact",
+     "matched": "1301 AVE L, GALVESTON, TX, 77550",
+     "lat": 29.301152,
+     "lon": -94.779968,
+     "tiger_line_id": "96680522",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724400",
+     "block": "3004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1301 Avenue L",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1301 Avenue L, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.301152,
+    "lon": -94.779968,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-saint-paul-united-methodist-church-galveston": {
+   "site": {
+    "street": "1425 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1425 Broadway, Galveston, TX, ",
+     "type": "Non_Exact",
+     "matched": "1425 BROADWAY ST, GALVESTON, TX, 77550",
+     "lat": 29.302634,
+     "lon": -94.781992,
+     "tiger_line_id": "96680480",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724400",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1425 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "1425 Broadway, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.302634,
+    "lon": -94.781992,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-san-antonio-mlk-march": {
+   "site": {
+    "street": "110 Losoya St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.visitsanantonio.com/#organization",
+     "name": "Visit San Antonio",
+     "url": "https://www.visitsanantonio.com/",
+     "telephone": "210-207-6700",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "110 Losoya St",
+      "addressLocality": "San Antonio",
+      "addressRegion": "Texas",
+      "postalCode": "78205"
+     }
+    },
+    "url": "https://www.visitsanantonio.com/blog/post/san-antonios-civil-rights-sites-and-efforts/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "110 Losoya St, San Antonio, TX, 78205",
+     "type": "Exact",
+     "matched": "110 LOSOYA ST, SAN ANTONIO, TX, 78205",
+     "lat": 29.426164,
+     "lon": -98.487884,
+     "tiger_line_id": "101526516",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "029",
+     "tract": "110100",
+     "block": "1077",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "110 Losoya St",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78205",
+    "from": "own website",
+    "line": "110 Losoya St, San Antonio, TX 78205"
+   },
+   "point": {
+    "lat": 29.426164,
+    "lon": -98.487884,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-site-of-cotton-jammers-park": {
+   "site": {
+    "street": "3726 Avenue S",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3726 Avenue S, Galveston, TX, ",
+     "type": "Exact",
+     "matched": "3726 AVENUE S, GALVESTON, TX, 77550",
+     "lat": 29.282711,
+     "lon": -94.803868,
+     "tiger_line_id": "96681204",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "725000",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3726 Avenue S",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "3726 Avenue S, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.282711,
+    "lon": -94.803868,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-site-of-jack-johnson-s-boyhood-home": {
+   "site": {
+    "street": "808-810 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visit-galveston-2024.s3.amazonaws.com/images/06-files-and-downloads/African-American-Places-Guide-Book-Revised-2015-reduced.pdf?v=1734317975",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "808-810 Broadway, Galveston, TX, ",
+     "type": "Non_Exact",
+     "matched": "810 BROADWAY ST, GALVESTON, TX, 77550",
+     "lat": 29.304587,
+     "lon": -94.775025,
+     "tiger_line_id": "96680620",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724300",
+     "block": "2027",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "808-810 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "808-810 Broadway, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.304587,
+    "lon": -94.775025,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-soul-of-sycamore-juneteenth-music-art-festival": {
+   "site": {
+    "street": "111 W. 4th Street, Suite 200",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76102",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.fortworth.com/#organization",
+     "name": "Visit Fort Worth",
+     "url": "https://www.fortworth.com/",
+     "telephone": "800-433-5747",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "111 W. 4th Street, Suite 200",
+      "addressLocality": "Fort Worth",
+      "addressRegion": "Texas",
+      "postalCode": "76102"
+     }
+    },
+    "url": "https://www.fortworth.com/blog/stories/post/celebrate-juneteenth-in-fort-worth/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "111 W. 4th Street, Suite 200, Fort Worth, TX, 76102",
+     "type": "Exact",
+     "matched": "111 W 4TH ST, FORT WORTH, TX, 76102",
+     "lat": 32.754377,
+     "lon": -97.331207,
+     "tiger_line_id": "101888807",
+     "side": "L",
+     "state_fips": "48",
+     "county_fips": "439",
+     "tract": "123302",
+     "block": "2077",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "111 W. 4th Street, Suite 200",
+    "city": "Fort Worth",
+    "state": "TX",
+    "zip": "76102",
+    "from": "own website",
+    "line": "111 W. 4th Street, Suite 200, Fort Worth, TX 76102"
+   },
+   "point": {
+    "lat": 32.754377,
+    "lon": -97.331207,
+    "match": "Exact"
+   }
+  },
+  "tx-r14-the-legislator-juneteenth-statue": {
+   "site": {
+    "street": "2328 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "url": "https://www.visitgalveston.com/things-to-do/history-heritage/african-american-history/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2328 Broadway, Galveston, TX, ",
+     "type": "Non_Exact",
+     "matched": "2328 BROADWAY ST, GALVESTON, TX, 77550",
+     "lat": 29.30007,
+     "lon": -94.792354,
+     "tiger_line_id": "96680017",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "167",
+     "tract": "724500",
+     "block": "1111",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2328 Broadway",
+    "city": "Galveston",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "2328 Broadway, Galveston, TX"
+   },
+   "point": {
+    "lat": 29.30007,
+    "lon": -94.792354,
+    "match": "Non_Exact"
+   }
+  },
+  "tx-r14-west-side-development-center": {
+   "site": {
+    "street": "601-A Rev. Dr. Ransom Howard Street",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "url": "https://visitportarthurtx.com/african-american-heritage-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "601-A Rev. Dr. Ransom Howard Street, Port Arthur, TX, ",
+     "type": "Non_Exact",
+     "matched": "601 REV DR RANSOM HOWARD ST, PORT ARTHUR, TX, 77640",
+     "lat": 29.866225,
+     "lon": -93.944428,
+     "tiger_line_id": "73867744",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "245",
+     "tract": "005100",
+     "block": "2034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "601-A Rev. Dr. Ransom Howard Street",
+    "city": "Port Arthur",
+    "state": "TX",
+    "zip": "",
+    "from": "listing source",
+    "line": "601-A Rev. Dr. Ransom Howard Street, Port Arthur, TX"
+   },
+   "point": {
+    "lat": 29.866225,
+    "lon": -93.944428,
+    "match": "Non_Exact"
    }
   },
   "tx-r6-avenue-l-missionary-baptist-church": {
@@ -117873,6 +121274,49 @@
     "lat": 47.62358,
     "lon": -122.291088,
     "match": "Non_Exact"
+   }
+  },
+  "wa-therapy-fund-foundation": {
+   "site": {
+    "street": "4501 15th Ave South, Suite 102",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "how": "street address printed on the page",
+    "url": "https://therapyfundfoundation.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4501 15th Ave South, Suite 102, Seattle, WA, 98108",
+     "type": "Exact",
+     "matched": "4501 15TH AVE S, SEATTLE, WA, 98108",
+     "lat": 47.563445,
+     "lon": -122.313599,
+     "tiger_line_id": "239775149",
+     "side": "R",
+     "state_fips": "53",
+     "county_fips": "033",
+     "tract": "010001",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4501 15th Ave South, Suite 102",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "from": "own website",
+    "line": "4501 15th Ave South, Suite 102, Seattle, WA 98108"
+   },
+   "point": {
+    "lat": 47.563445,
+    "lon": -122.313599,
+    "match": "Exact"
    }
   },
   "wa-washington-aacc": {
