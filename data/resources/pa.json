@@ -3460,5 +3460,2595 @@
   "url": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
   "source": "https://www.phila.gov/departments/mayors-office-of-panhellenic-hbcu-and-fraternal-organization-engagement/partners/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "pa-r19-48th-street-grille",
+  "name": "48th Street Grille",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a West Philly BYOB serving soul, Caribbean and American food at 310 S. 48th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "310 S. 48th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-abyssinia",
+  "name": "Abyssinia",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an Ethiopian restaurant at 229 S. 45th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "229 S. 45th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-african-small-pot",
+  "name": "African Small Pot",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a West African, Italian and American restaurant in Africatown at 6133 Woodland Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6133 Woodland Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-all-the-way-live",
+  "name": "All the Way Live",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a raw food and vegan cafe at 6108 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6108 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-amina",
+  "name": "Amina",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Fishtown restaurant serving Southern food with African influences at 1102 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.aminaphilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1102 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-avana",
+  "name": "Avana",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a modern American restaurant at Park Towne Place at 2200 Benjamin Franklin Parkway in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.avanaphilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2200 Benjamin Franklin Parkway",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-bake-n-bacon",
+  "name": "Bake'n Bacon",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a bacon-focused restaurant that also has a Fashion District location at 1148 S. 11th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://bakenbacon.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1148 S. 11th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-bar-jawn",
+  "name": "Bar Jawn",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a bar serving burgers and cheesesteaks at 4247 Main Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.barjawn.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4247 Main Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-barkley-s-bbq",
+  "name": "Barkley's BBQ",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a soul food and barbecue spot at 2017 N. 29th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2017 N. 29th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-black-dragon-takeout",
+  "name": "Black Dragon Takeout",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a West Philly takeout blending Black culinary traditions with Chinese dishes at 5260 Rodman Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://blackdragontakeout.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5260 Rodman Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-blackhen-fried-chicken",
+  "name": "BlackHen Fried Chicken",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an Old City fried chicken BYOB at 120 Chestnut Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.blackhenphilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "120 Chestnut Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-booker-s-restaurant-bar",
+  "name": "Booker's Restaurant & Bar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Southern-inspired restaurant with daily brunch at 5021 Baltimore Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.bookersrestaurantandbar.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5021 Baltimore Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-breakfast-boutique",
+  "name": "Breakfast Boutique",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a breakfast restaurant with Chestnut Hill, Mount Airy and East Falls locations at 8630 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.breakfastboutiquepa.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8630 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-butter-s-soul-food-to-go",
+  "name": "Butter's Soul Food To Go",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Brewerytown soul food takeout at 2730 W. Girard Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://butterssoulfood.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2730 W. Girard Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-caribbean-feast-restaurant",
+  "name": "Caribbean Feast Restaurant",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Jamaican restaurant at 1338 Rising Sun Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://caribbeanfeastrestaurant.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1338 Rising Sun Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-chateau-rouge",
+  "name": "Chateau Rouge",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an Afro-French BYOB with Cameroonian and West African dishes at 2108 South Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://chateaurougephilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2108 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-cray-taste",
+  "name": "Cray Taste",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a takeout known for Southern dishes and brunch at 3865 N. 7th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3865 N. 7th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dahlak",
+  "name": "Dahlak",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a family-owned Eritrean-Ethiopian restaurant and bar at 4708 Baltimore Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.dahlakrestaurant.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4708 Baltimore Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dibbs-bbq",
+  "name": "Dibbs BBQ",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a barbecue spot at 5617 Lancaster Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5617 Lancaster Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-doro-bet",
+  "name": "Doro Bet",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an Ethiopian chicken house at 4533 Baltimore Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.alifamilyrestaurants.com/doro-bet",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4533 Baltimore Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-down-north-pizza",
+  "name": "Down North Pizza",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Strawberry Mansion pizza restaurant that employs formerly incarcerated people at 2804 W. Lehigh Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.downnorthpizza.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2804 W. Lehigh Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-fallin-off-the-bone",
+  "name": "Fallin Off the Bone",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a late-night spot for wings, cheesesteaks and seafood with several locations at 3677 Frankford Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3677 Frankford Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-farina-pasta-bar",
+  "name": "Farina Pasta Bar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a handmade pasta bar at 132 S. 17th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://farinaphl.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "132 S. 17th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-friday-saturday-sunday",
+  "name": "Friday Saturday Sunday",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a tasting-menu restaurant at 261 S. 21st Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.fridaysaturdaysunday.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "261 S. 21st Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-halal-fusion-chinese-restaurant",
+  "name": "Halal Fusion Chinese Restaurant",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a halal Chinese takeout with several locations at 2748 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.halalfusion.co/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2748 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-honeysuckle",
+  "name": "Honeysuckle",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a tasting-menu restaurant built around Black foodways at 631 N. Broad Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.honeysucklephl.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "631 N. Broad Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-imunch-cafe",
+  "name": "iMunch Cafe",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a breakfast and lunch cafe near the zoo at 1233 N. 31st Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://imunchcafe.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1233 N. 31st Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-in-crust-we-trust",
+  "name": "In Crust We Trust",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Fishtown pizza restaurant with African diaspora flavors at 965 Frankford Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.incrustwestrustfishtown.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "965 Frankford Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-jim-s-west",
+  "name": "Jim's West",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a cheesesteak shop at 431 N. 62nd Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "431 N. 62nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-kilimandjaro",
+  "name": "Kilimandjaro",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Senegalese restaurant at 4301 Chestnut Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4301 Chestnut Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-kitchen-kocktails-philadelphia",
+  "name": "Kitchen + Kocktails Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Southern comfort food restaurant in the Cambria Hotel at 225 S. Broad Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.kitchenkocktailsusa.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "225 S. Broad Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-l-mandingue-african-restaurant",
+  "name": "Lè Mandingue African Restaurant",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a West African restaurant with several locations at 6620 Woodland Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.lemandingue.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6620 Woodland Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-lou-choo-s-lounge",
+  "name": "Lou & Choo's Lounge",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a lounge with seafood, live music and a patio at 2101 W. Hunting Park Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://thelouandchoos.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2101 W. Hunting Park Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-ma-lessie-s-chicken-waffles",
+  "name": "Ma Lessie's Chicken & Waffles",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a chicken and waffles stand in Reading Terminal Market at 51 N. 12th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "51 N. 12th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-maxwell-s-caribbean-american-takeout",
+  "name": "Maxwell's Caribbean/American Takeout",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Caribbean takeout at 2200 N. 17th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2200 N. 17th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-new-barber-s-hall",
+  "name": "New Barber's Hall",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a historic bar and event space at 1402 W. Oxford Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1402 W. Oxford Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-the-nile-cafe",
+  "name": "The Nile Cafe",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a vegan soul food and Caribbean cafe in Germantown at 6008 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.nilevegancafe.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6008 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-reggae-reggae-vibes",
+  "name": "Reggae Reggae Vibes",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Jamaican restaurant at 517 W. Girard Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.reggaereggaevibes.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "517 W. Girard Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-sav",
+  "name": "Savú",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a New American restaurant and weekend lounge at 208 S. 13th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.savuphl.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "208 S. 13th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-south-flavors",
+  "name": "South Flavors",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a halal-friendly comfort food BYOB at 429 South Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.southflavors.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "429 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-south-restaurant-jazz-club",
+  "name": "SOUTH Restaurant & Jazz Club",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Southern restaurant and jazz club with nightly live music at 600 N. Broad Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://southjazzkitchen.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "600 N. Broad Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-star-fusion-express",
+  "name": "Star Fusion Express",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a grab-and-go American, Caribbean and Thai spot at 5178 Parkside Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.starfusionrestaurant.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5178 Parkside Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-suya-suya-west-african-grill",
+  "name": "Suya Suya West African Grill",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Nigerian grill at 400 Fairmount Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.suyasuya.co/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 Fairmount Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-sy-s-palace",
+  "name": "Sy's Palace",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Southern homestyle restaurant at 2832 Ridge Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.syspalacephilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2832 Ridge Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-taste-cheesesteak-bar",
+  "name": "Taste Cheesesteak Bar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a cheesesteak restaurant at 1809 John F. Kennedy Boulevard in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.tastecheesesteaks.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1809 John F. Kennedy Boulevard",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-tasties",
+  "name": "Tasties",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a soul food restaurant with a full bar at 1214 N. 52nd Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1214 N. 52nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-alif-brew-mini-mart",
+  "name": "Alif Brew & Mini Mart",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an Ethiopian restaurant, coffee shop and corner store at 4501 Baltimore Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.alifamilyrestaurants.com/alif-brew",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4501 Baltimore Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-arterial-coffee",
+  "name": "Arterial Coffee",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a cafe at 3100-02 Spring Garden Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3100-02 Spring Garden Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-bower-caf",
+  "name": "Bower Café",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a coffee and sandwich cafe at 1 Convention Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://bower-cafe.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1 Convention Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-coffee-cream-dreams",
+  "name": "Coffee Cream & Dreams",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a cafe at 1436 Fairmount Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1436 Fairmount Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-good-karma-caf",
+  "name": "Good Karma Café",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a fair trade coffee cafe with several locations at 265 Broad Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "265 Broad Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-haven-cafe",
+  "name": "Haven Cafe",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a family-run all-day cafe at 3528 Wharton Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3528 Wharton Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-thunder-mug-cafe",
+  "name": "Thunder Mug Cafe",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an East Falls cafe at 4233 Ridge Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.thundermugcafe.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4233 Ridge Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-banana-mousse",
+  "name": "Banana Mousse",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a dessert shop for milkshakes and mousses at 5602 Spruce Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.bananamousse.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5602 Spruce Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-cloud-cups-gelato",
+  "name": "Cloud Cups Gelato",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a gelato shop at 2311 Frankford Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2311 Frankford Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-darnel-s-cakes",
+  "name": "Darnel's Cakes",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a bakery and cafe at 444 N. 3rd Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.darnelscakes.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "444 N. 3rd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-denise-s-delicacies",
+  "name": "Denise's Delicacies",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a North Philly bakery at 2916 N. 22nd Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.cakesbydenises.com/home",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2916 N. 22nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-second-daughter-artisanal-bakery",
+  "name": "Second Daughter Artisanal Bakery",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an artisanal bakery in the Bok building at 1901 S. 9th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.helloseconddaughter.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1901 S. 9th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-sweet45",
+  "name": "Sweet45",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an ice cream shop and listening room at 2000 N. Front Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2000 N. Front Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-sweet-t-s-bakery",
+  "name": "Sweet T's Bakery",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a pie bakery in Reading Terminal Market at 51 N. 12th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://readingterminalmarket.org/merchant/sweet-ts-bakery/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "51 N. 12th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-the-sweet-life-bakeshop",
+  "name": "The Sweet Life Bakeshop",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a bakery at 740 South Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.sweetlifephilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "740 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-akwaaba-tea-salon",
+  "name": "Akwaaba Tea Salon",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a tea salon at 3811 Lancaster Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.akwaabatea.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3811 Lancaster Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-blkberry-juice-bar",
+  "name": "Blkberry Juice Bar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a juice and smoothie bar at 1213 N. 29th Street in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1213 N. 29th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-two-locals-brewing-company",
+  "name": "Two Locals Brewing Company",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a brewery the page calls the state's first Black-owned brewery at 3675 Market Street, Suite 100 in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.twolocalsbrewing.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3675 Market Street, Suite 100",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-young-american-hard-cider",
+  "name": "Young American Hard Cider",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a small-batch cidery at 6350 Germantown Avenue in its guide to Black-owned restaurants.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.youngamericancider.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-restaurants-to-seek-out-in-philadelphia/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "6350 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-american-grammar",
+  "name": "American Grammar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a coffee and bookshop at 2046 N. Front Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2046 N. Front Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-atomic-city-comics",
+  "name": "Atomic City Comics",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a comic shop at 638 South Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "638 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-black-and-nobel",
+  "name": "Black and Nobel",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists a bookstore and cultural center that also ships books to people in prison at 422 South Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.blackandnobel.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "422 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-the-black-reserve-bookstore",
+  "name": "The Black Reserve Bookstore",
+  "place": "Lansdale, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists a bookstore with books on Black history and culture at 319 W. Main Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://theblackreservebookstore.shop/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "319 W. Main Street",
+   "city": "Lansdale",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-harriett-s-bookshop",
+  "name": "Harriett's Bookshop",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Fishtown bookstore with a second location at 921 Market Street at 258 E. Girard Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.harriettsbookshop.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "258 E. Girard Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-multiverse",
+  "name": "Multiverse",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a comics, novels and games shop at 8026 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.multiversephilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "8026 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-uncle-bobbie-s-coffee-books",
+  "name": "Uncle Bobbie's Coffee & Books",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "gather",
+  "also": [],
+  "what": "Visit Philadelphia lists a coffee and bookshop that hosts author events at 5445 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5445 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-between-friends-boutique",
+  "name": "Between Friends Boutique",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a clothing boutique at 7833 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://betweenfriendsboutiquephl.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7833 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-cadr",
+  "name": "CADRÆ",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a men's custom suiting boutique at 72 N. 2nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://cadrae.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "72 N. 2nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-common-ground",
+  "name": "Common Ground",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a sneaker and streetwear consignment shop at 134 S. 11th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://commonground12.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "134 S. 11th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dolly-s-boutique-consignment",
+  "name": "Dolly's Boutique & Consignment",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women's clothing boutique at 6778 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.dollys-boutique.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6778 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-jonesys-accessories",
+  "name": "Jonesys Accessories",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women's apparel and accessories boutique at 7916 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.jonesysacc.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7916 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-kylie-rose-fashion",
+  "name": "Kylie Rose Fashion",
+  "place": "Darby, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a formal dress and streetwear shop at 506 Main Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://kylierosefashion.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "506 Main Street",
+   "city": "Darby",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-loomen-labs",
+  "name": "Loomen Labs",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a workshop studio for making candles and fragrances at 322 South Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://loomenlabs.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "322 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-love-yourself-by-shea-elizabeth",
+  "name": "Love Yourself by Shea Elizabeth",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women's boutique at 503 S. 52nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.shoplysbyse.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "503 S. 52nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-moore-vintage-archive",
+  "name": "Moore Vintage Archive",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a vintage designer fashion shop at 725 S. 4th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://moorevintage.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "725 S. 4th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-mount-airy-candle-co",
+  "name": "Mount Airy Candle Co.",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a candle and fragrance maker at 633 W. Rittenhouse Street, Suite 3 in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://mountairycandle.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "633 W. Rittenhouse Street, Suite 3",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-the-movement-philly",
+  "name": "The Movement Philly",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a shop for handmade clothing and bath products at 7133 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7133 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-retro-rewind-vintage-thrift",
+  "name": "Retro Rewind Vintage & Thrift",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a vintage and thrift shop at 2804 W. Girard Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.retrorewindvt.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2804 W. Girard Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-senoj-clothing",
+  "name": "Senoj Clothing",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women's apparel boutique at 1609 South Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1609 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-blue-sole-shoes",
+  "name": "Blue Sole Shoes",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a men's shoe shop at 1805 Chestnut Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://bluesoleshoes.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1805 Chestnut Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-love-liberty",
+  "name": "Love & Liberty",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a lifestyle and jewelry boutique at 1009 N. Marshall Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://libertyslifestyle.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1009 N. Marshall Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-philadelphia-diamond-company",
+  "name": "Philadelphia Diamond Company",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a custom jeweler (by appointment) at 421 Chestnut Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.philadelphiadiamondco.com",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "421 Chestnut Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-style-by-blain",
+  "name": "Style by Blain",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a shoe shop at 8433 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://stylebyblain.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "8433 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-1040-creative",
+  "name": "1040 Creative",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists an art studio with classes, workshops and exhibitions at 1040 N. 2nd Street, Suite 301 in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1040 N. 2nd Street, Suite 301",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-amazulu-collections",
+  "name": "Amazulu Collections",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Reading Terminal Market shop for jewelry, dolls and African-inspired clothing at 51 N. 12th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://amazulucollections.shop/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "51 N. 12th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-artrageous-brush-flow",
+  "name": "ARTrageous Brush & Flow",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists a mixed-media art studio with paint parties at 6345 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.artrageousbrushandflow.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6345 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-de-village",
+  "name": "De'Village",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Reading Terminal Market shop for goods from Kenya, Ghana and Nigeria at 1136 Arch Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://readingterminalmarket.org/merchant/devillage/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1136 Arch Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-expect-lace",
+  "name": "Expect Lace",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an intimate apparel shop at 4403 Main Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://expectlace.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4403 Main Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-kellijane",
+  "name": "Kellijane",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a home decor shop at 1415 S. Broad Street #1 in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.kellijane.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1415 S. Broad Street #1",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-little-marrakesh-bazaar",
+  "name": "Little Marrakesh Bazaar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a Moroccan home goods shop at 1136 Arch Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.lmbazaar.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1136 Arch Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-noname-gallery",
+  "name": "NoName Gallery",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists an art gallery with monthly exhibitions at 8127 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.nonamegalleryphilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "8127 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-south-street-art-mart",
+  "name": "South Street Art Mart",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a shop for work by local makers at 530 S. 4th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://southstreetartmart.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "530 S. 4th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-trunc",
+  "name": "Trunc",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a home, body and clothing shop at 929 N. 2nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.trunc.net/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "929 N. 2nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-ubuntu-fine-art",
+  "name": "Ubuntu Fine Art",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists a fine art photography gallery at 5423 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.ubuntufa.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5423 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-urban-art-gallery",
+  "name": "Urban Art Gallery",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Visit Philadelphia lists a West Philly gallery for emerging artists at 262 S. 52nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.urban-artgallery.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "262 S. 52nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-vamp-boutique",
+  "name": "Vamp Boutique",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women's apparel boutique at 4231 Main Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4231 Main Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-yowie",
+  "name": "Yowie",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a home and lifestyle shop with a boutique hotel and cafe at 226 South Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://helloyowie.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "226 South Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-avenue-215-self-care-studio",
+  "name": "Avenue 215 Self Care Studio",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a day spa and hair salon at 5450 Wissahickon Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5450 Wissahickon Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-abiyah-naturals",
+  "name": "Abiyah Naturals",
+  "place": "Ardmore, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a maker of natural soaps and body products (by appointment) at 206 Simpson Road in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://abiyahnaturals.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "206 Simpson Road",
+   "city": "Ardmore",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dope-botanicals",
+  "name": "Dope Botanicals",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [],
+  "what": "Visit Philadelphia lists a plant-based apothecary at 257 S. 20th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://mydopebotanicals.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "257 S. 20th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dosso-beauty",
+  "name": "Dosso Beauty",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a braiding hair and salon business at 5102 Rochelle Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.dossobeauty.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5102 Rochelle Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-duafe-holistic-hair-care",
+  "name": "Duafe Holistic Hair Care",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a natural hair salon at 3129 N. 22nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.duafehairsalon.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3129 N. 22nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-faheem-s-hands-of-precision",
+  "name": "Faheem's Hands of Precision",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a barber at 2100 S. 20th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2100 S. 20th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-girls-auto-clinic-repair-center",
+  "name": "Girls Auto Clinic Repair Center",
+  "place": "Upper Darby, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a women-run auto repair shop at 7425 W. Chester Pike in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7425 W. Chester Pike",
+   "city": "Upper Darby",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-the-naked-peach-waxing-boutique",
+  "name": "The Naked Peach Waxing Boutique",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a waxing and brow studio with several Philadelphia locations at 708 S. 5th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://thenakedpeach.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "708 S. 5th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-nbeauty-inc",
+  "name": "Nbeauty Inc.",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a salon for Black hair textures at 3933 Ridge Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.nbeautysalonsuites.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3933 Ridge Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-cosset-beauty-lounge",
+  "name": "Cosset Beauty Lounge",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a hair restoration, extension and wig salon at 6901 Theodore Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.cossetbeautylounge.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6901 Theodore Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-posh-hair-artistry",
+  "name": "Posh Hair Artistry",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a hair salon at 8010 Germantown Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.poshhairartistry.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "8010 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-queenstylista-s-mane-artistry",
+  "name": "QueenStylista's Mane Artistry",
+  "place": "Ardmore, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a hair salon at 55 W. Lancaster Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.salonqma.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "55 W. Lancaster Avenue",
+   "city": "Ardmore",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-remedy-spa-wellness",
+  "name": "Remedy Spa & Wellness",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [],
+  "what": "Visit Philadelphia lists a spa at 1208 N. 29th Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.discoverremedy.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1208 N. 29th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-rise-ritual",
+  "name": "Rise & Ritual",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a tea house and apothecary at 1439 N. 52nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.riseandritual.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1439 N. 52nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-salon-a-marie",
+  "name": "Salon A'Marie",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a hair, brow and lash studio at 5261 Ridge Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.salonamarie.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "5261 Ridge Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-safi-skinsentials",
+  "name": "Safi Skinsentials",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a facial studio at 4001 Main Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.safiskinsentials.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4001 Main Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-sistah-scents-fragrance-bar",
+  "name": "Sistah Scents Fragrance Bar",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a make-your-own fragrance and candle bar at 1433 W. Girard Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.sistahscents.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1433 W. Girard Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-wash-day",
+  "name": "Wash Day",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a natural hair salon at 736 N. 2nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://washdayphl.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "736 N. 2nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-beautifitstrong",
+  "name": "BeautiFitStrong",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [],
+  "what": "Visit Philadelphia lists a personal training and fitness studio at 4027 Ridge Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.beautifitstrong.com/home",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4027 Ridge Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-dancefit-chestnut-hill",
+  "name": "DanceFit Chestnut Hill",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "health",
+  "also": [],
+  "what": "Visit Philadelphia lists a dance fitness studio at 98 Bethlehem Pike in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.dancefitex.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "98 Bethlehem Pike",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-farmerjawn-agriculture",
+  "name": "FarmerJawn Agriculture",
+  "place": "West Chester, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists an organic produce farm and garden center at 1225 East Street Road in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.farmerjawnphilly.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1225 East Street Road",
+   "city": "West Chester",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-paul-beale-s-florist",
+  "name": "Paul Beale's Florist",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a family-owned florist since 1971 at 7220 Ogontz Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://www.paulbealesflorist.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "7220 Ogontz Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-plant-and-people",
+  "name": "Plant and People",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a plant shop that hosts community workshops at 1431 N. 52nd Street in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://plantandpeople.com/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1431 N. 52nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-vault-vine",
+  "name": "Vault + Vine",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "business",
+  "also": [],
+  "what": "Visit Philadelphia lists a greenhouse, flower shop and coffee shop at 3507 Midvale Avenue in its guide to Black-owned shops.",
+  "who": "Philadelphia-area residents and visitors",
+  "start": "Check its website or social page for hours before you go.",
+  "phone": "",
+  "url": "https://vault.vaultandvine.co/shop/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/black-owned-shops-and-boutiques-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3507 Midvale Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-cliveden",
+  "name": "Cliveden",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Germantown historic house whose tours, per Visit Philadelphia, cover northern plantation life, escape attempts and the Chew family's slaveholding; open May to November.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/cliveden/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6401 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-concord-school-house-and-upper-burying-ground-of-germantown",
+  "name": "Concord School House and Upper Burying Ground of Germantown",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1775 schoolroom and a burial ground dating to 1693 that Visit Philadelphia says records show were both integrated.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6309 Germantown Avenue",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-stenton",
+  "name": "Stenton",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "James Logan's 18th-century estate, which Visit Philadelphia notes once held enslaved people, including the housekeeper Dinah.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/stenton/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4601 N. 18th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-fireman-s-hall-museum",
+  "name": "Fireman's Hall Museum",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A free firefighting history museum that Visit Philadelphia says covers Black firefighters and the segregated Engine #11.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/firemans-hall/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "147 N. 2nd Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-arch-street-friends-meeting-house",
+  "name": "Arch Street Friends Meeting House",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Quaker meeting house tied to outspoken abolitionists, with a free self-guided tour, per Visit Philadelphia.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.historicasmh.org/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "320 Arch Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-christ-church-philadelphia",
+  "name": "Christ Church (Philadelphia)",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The church that ordained Absalom Jones and served enslaved and free Africans; Visit Philadelphia says it is open daily for tours.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/things-to-do/attractions/christ-church/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "20 N. American Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-historic-st-george-s-united-methodist-church",
+  "name": "Historic St. George's United Methodist Church",
+  "place": "Philadelphia, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The oldest continuously used Methodist church in the country; Visit Philadelphia notes its 1787 seating dispute led to the founding of two Black congregations.",
+  "who": "Philadelphia families, schools and visitors",
+  "start": "Check the site's page for hours and tours before visiting.",
+  "phone": "",
+  "url": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "source": "https://www.visitphilly.com/articles/philadelphia/african-american-historic-sites-in-philadelphia/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "235 N. 4th Street",
+   "city": "Philadelphia",
+   "state": "PA"
+  }
+ },
+ {
+  "id": "pa-r19-young-preservationists-association-of-pittsburgh-african-ame",
+  "name": "Young Preservationists Association of Pittsburgh: African American historic sites map",
+  "place": "Pittsburgh, Pennsylvania",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Pittsburgh says this group compiled a tour guide and interactive map of African American historic sites in and around Pittsburgh.",
+  "who": "Pittsburgh families, schools and visitors",
+  "start": "Open the map on the group's website to plan a self-guided tour.",
+  "phone": "",
+  "url": "https://youngpreservationists.org/resources/maps/",
+  "source": "https://www.visitpittsburgh.com/things-to-do/arts-culture/history/african-american-history/",
+  "checked": "2026-12-14"
  }
 ]

@@ -8983,5 +8983,132 @@
   "url": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
   "source": "https://www.visithoustontexas.com/travel-planning/trip-ideas/cultural-districts/fifth-ward/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-murals-of-east-austin-self-guided-tour",
+  "name": "Murals of East Austin Self-Guided Tour",
+  "place": "Austin, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A self-guided tour of murals in East Austin. The Texas Historical Commission's Texas Time Travel site lists it in its African American heritage directory with a contact phone; no street address is given.",
+  "who": "Austin residents, families and visitors",
+  "start": "Call the listed number or check the directory page for the tour route.",
+  "phone": "(512) 442-8773",
+  "url": "https://texastimetravel.com/directory/murals-of-east-austin-self-guided-tour/",
+  "source": "https://texastimetravel.com/cultural-heritage/african-american-heritage/?page=2&",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-yeager-seawall-viewer",
+  "name": "Yeager Seawall Viewer",
+  "place": "Galveston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A seawall viewer in Menard Park honoring Albertine Hall Yeager. Visit Galveston includes it in its African American history guide at 2222 28th St.",
+  "who": "Galveston residents and visitors",
+  "start": "Visit Menard Park on the seawall; it is an outdoor marker open to the public.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "source": "https://www.visitgalveston.com/blog/african-american-history-on-galveston-island/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2222 28th St",
+   "city": "Galveston",
+   "state": "TX",
+   "zip": "77550"
+  }
+ },
+ {
+  "id": "tx-r19-in-the-zone-fishing-charters",
+  "name": "In The Zone Fishing Charters",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A fishing charter running trips from the Galveston Yacht Basin. Visit Galveston lists it in its guide to Black-owned businesses at 715 N Holiday Dr.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/directory/in-the-zone-fishing-charters/",
+  "source": "https://www.visitgalveston.com/blog/best-ways-to-support-black-owned-business-in-galveston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "715 N Holiday Dr",
+   "city": "Galveston",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r19-leon-s-finest-in-out-barbecue-house",
+  "name": "Leon's Finest In & Out Barbecue House",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A barbecue restaurant. Visit Galveston lists it among Black-owned restaurants on the island.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/directory/leons-finest-in-out-barbecue-house/",
+  "source": "https://www.visitgalveston.com/blog/best-ways-to-support-black-owned-business-in-galveston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-soul2soul-cafe",
+  "name": "Soul2Soul Cafe",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant. Visit Galveston lists it among Black-owned restaurants on the island.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/directory/soul-2-soul-bar-grill/",
+  "source": "https://www.visitgalveston.com/blog/best-ways-to-support-black-owned-business-in-galveston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-allen-s-kitchen-and-grill",
+  "name": "Allen's Kitchen and Grill",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant. Visit Galveston lists it among Black-owned restaurants on the island.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/directory/allens-kitchen-and-grill/",
+  "source": "https://www.visitgalveston.com/blog/best-ways-to-support-black-owned-business-in-galveston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-smokin-j-s-curbside-kitchen-bbq",
+  "name": "Smokin J's Curbside Kitchen & BBQ",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A barbecue curbside kitchen. Visit Galveston lists it among Black-owned restaurants on the island.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/directory/smokin-js-curbside-kitchen-bbq/",
+  "source": "https://www.visitgalveston.com/blog/best-ways-to-support-black-owned-business-in-galveston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r19-lady-brown-s-boutique",
+  "name": "Lady Brown's Boutique",
+  "place": "Galveston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A boutique shop. Visit Galveston lists it under Black-owned businesses in Galveston on its Black History Month page; no address or website is given.",
+  "who": "Galveston residents and visitors",
+  "start": "Check the listing for hours and location before you go.",
+  "phone": "",
+  "url": "https://www.visitgalveston.com/blog/celebrate-black-history-month-in-galveston/",
+  "source": "https://www.visitgalveston.com/blog/celebrate-black-history-month-in-galveston/",
+  "checked": "2026-12-14"
  }
 ]
