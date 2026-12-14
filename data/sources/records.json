@@ -1,8 +1,8 @@
 {
  "note": "Written by scripts/addresses.py. Keyed by listing id. Every field each source gives is kept (the IRS in-care-of name is left out because it names a person, and so is the street of a small group whose IRS address may be a home); pages choose what to show. \"address\" and \"point\" are set only when the Census geocoder matched the address within 25 miles of the listing's city.",
  "read": "2026-12-14",
- "listings_with_a_city_point": 5293,
- "placed_at_an_address": 2054,
+ "listings_with_a_city_point": 5570,
+ "placed_at_an_address": 2150,
  "sources": {
   "irs_bmf": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "census_geocoder": "https://geocoding.geo.census.gov/geocoder/"
@@ -51,46 +51,46 @@
     "match": "Non_Exact"
    }
   },
-  "adams-county-osu-extension": {
+  "adams-county-public-library": {
    "site": {
-    "street": "836 Boyd Ave.",
+    "street": "212 East Sparks Street",
     "city": "West Union",
     "state": "OH",
     "zip": "45693",
     "how": "street address printed on the page",
-    "url": "https://adams.osu.edu/",
+    "url": "https://www.adamscolibrary.org/",
     "read": "2026-12-14"
    },
    "geocode": {
     "site": {
      "status": "Match",
-     "input": "836 Boyd Ave., West Union, OH, 45693",
+     "input": "212 East Sparks Street, West Union, OH, 45693",
      "type": "Exact",
-     "matched": "836 BOYD AVE, WEST UNION, OH, 45693",
-     "lat": 38.799616,
-     "lon": -83.540205,
-     "tiger_line_id": "627857224",
+     "matched": "212 E SPARKS ST, WEST UNION, OH, 45693",
+     "lat": 38.798048,
+     "lon": -83.544186,
+     "tiger_line_id": "100850959",
      "side": "R",
      "state_fips": "39",
      "county_fips": "001",
      "tract": "770400",
-     "block": "2008",
+     "block": "2031",
      "benchmark": "Public_AR_Current",
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
    },
    "address": {
-    "street": "836 Boyd Ave.",
+    "street": "212 East Sparks Street",
     "city": "West Union",
     "state": "OH",
     "zip": "45693",
     "from": "own website",
-    "line": "836 Boyd Ave., West Union, OH 45693"
+    "line": "212 East Sparks Street, West Union, OH 45693"
    },
    "point": {
-    "lat": 38.799616,
-    "lon": -83.540205,
+    "lat": 38.798048,
+    "lon": -83.544186,
     "match": "Exact"
    }
   },
@@ -958,49 +958,6 @@
     "match": "Non_Exact"
    }
   },
-  "al-alabama-state-university": {
-   "site": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "how": "street address printed on the page",
-    "url": "https://www.alasu.edu/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "915 S. Jackson Street, Montgomery, AL, 36104",
-     "type": "Exact",
-     "matched": "915 S JACKSON ST, MONTGOMERY, AL, 36104",
-     "lat": 32.366348,
-     "lon": -86.296153,
-     "tiger_line_id": "1470252",
-     "side": "L",
-     "state_fips": "01",
-     "county_fips": "101",
-     "tract": "001500",
-     "block": "3020",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "915 S. Jackson Street",
-    "city": "Montgomery",
-    "state": "AL",
-    "zip": "36104",
-    "from": "own website",
-    "line": "915 S. Jackson Street, Montgomery, AL 36104"
-   },
-   "point": {
-    "lat": 32.366348,
-    "lon": -86.296153,
-    "match": "Exact"
-   }
-  },
   "al-asu-national-center-civil-rights": {
    "site": {
     "street": "915 South Jackson Street",
@@ -1768,6 +1725,615 @@
    "point": {
     "lat": 34.756424,
     "lon": -86.661221,
+    "match": "Exact"
+   }
+  },
+  "al-r16-10th-cavalry-buffalo-soldiers-memorial": {
+   "site": {
+    "street": "2800 Poplar Ave NW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "",
+    "url": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2800 Poplar Ave NW, Huntsville, AL, ",
+     "type": "Exact",
+     "matched": "2800 POPLAR AVE NW, HUNTSVILLE, AL, 35816",
+     "lat": 34.738618,
+     "lon": -86.609099,
+     "tiger_line_id": "58185527",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "001200",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2800 Poplar Ave NW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "",
+    "from": "listing source",
+    "line": "2800 Poplar Ave NW, Huntsville, AL"
+   },
+   "point": {
+    "lat": 34.738618,
+    "lon": -86.609099,
+    "match": "Exact"
+   }
+  },
+  "al-r16-african-american-heritage-trail-athens": {
+   "site": {
+    "street": "100 North Beaty Street",
+    "city": "Athens",
+    "state": "AL",
+    "zip": "35611",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "TouristAttraction",
+     "name": "African-American Heritage Trail---Athens",
+     "url": "https://alabama.travel/places-to-go/africanamerican-heritage-trailathens",
+     "description": "Sharing the contributions of Limestone County's African-American citizens and organizations. Visit website for information brochure.",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 North Beaty Street",
+      "addressLocality": "Athens",
+      "addressRegion": "AL",
+      "postalCode": "35611",
+      "addressCountry": "US"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 34.8032631,
+      "longitude": -86.9674536
+     },
+     "telephone": "(256) 232-5411",
+     "isAccessibleForFree": true
+    },
+    "url": "https://alabama.travel/places-to-go/africanamerican-heritage-trailathens/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 North Beaty Street, Athens, AL, 35611",
+     "type": "Exact",
+     "matched": "100 N BEATY ST, ATHENS, AL, 35611",
+     "lat": 34.803233,
+     "lon": -86.967599,
+     "tiger_line_id": "95231587",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "083",
+     "tract": "020900",
+     "block": "2006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "100 North Beaty Street",
+    "city": "Athens",
+    "state": "AL",
+    "zip": "35611",
+    "from": "own website",
+    "line": "100 North Beaty Street, Athens, AL 35611"
+   },
+   "point": {
+    "lat": 34.803233,
+    "lon": -86.967599,
+    "match": "Exact"
+   }
+  },
+  "al-r16-black-heritage-council-alabama-historical-commission": {
+   "site": {
+    "street": "468 South Perry St.",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "",
+    "url": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "468 South Perry St., Montgomery, AL, ",
+     "type": "Exact",
+     "matched": "468 S PERRY ST, MONTGOMERY, AL, 36104",
+     "lat": 32.372393,
+     "lon": -86.307276,
+     "tiger_line_id": "1469398",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "101",
+     "tract": "000200",
+     "block": "1039",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "468 South Perry St.",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "",
+    "from": "listing source",
+    "line": "468 South Perry St., Montgomery, AL"
+   },
+   "point": {
+    "lat": 32.372393,
+    "lon": -86.307276,
+    "match": "Exact"
+   }
+  },
+  "al-r16-centennial-hill-bronze-reliefs": {
+   "site": {
+    "street": "600 South Court Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "36104",
+    "how": "street address printed on the page",
+    "url": "https://experiencemontgomeryal.org/listing/centennial-hill-bronze-reliefs/1402/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "600 South Court Street, Montgomery, AL, 36104",
+     "type": "Exact",
+     "matched": "600 S COURT ST, MONTGOMERY, AL, 36104",
+     "lat": 32.36971,
+     "lon": -86.308844,
+     "tiger_line_id": "1469540",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "101",
+     "tract": "000200",
+     "block": "2021",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "600 South Court Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "36104",
+    "from": "own website",
+    "line": "600 South Court Street, Montgomery, AL 36104"
+   },
+   "point": {
+    "lat": 32.36971,
+    "lon": -86.308844,
+    "match": "Exact"
+   }
+  },
+  "al-r16-councill-high-memorial-park": {
+   "site": {
+    "street": "620 St Clair Ave SW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "",
+    "url": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "620 St Clair Ave SW, Huntsville, AL, ",
+     "type": "Exact",
+     "matched": "620 ST CLAIR AVE SW, HUNTSVILLE, AL, 35801",
+     "lat": 34.721795,
+     "lon": -86.587292,
+     "tiger_line_id": "58192083",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "003100",
+     "block": "3035",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "620 St Clair Ave SW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "",
+    "from": "listing source",
+    "line": "620 St Clair Ave SW, Huntsville, AL"
+   },
+   "point": {
+    "lat": 34.721795,
+    "lon": -86.587292,
+    "match": "Exact"
+   }
+  },
+  "al-r16-dexter-parsonage-museum": {
+   "site": {
+    "street": "309 South Jackson Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "",
+    "url": "https://civilrightstrail.com/attraction/dexter-parsonage-museum/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "309 South Jackson Street, Montgomery, AL, ",
+     "type": "Exact",
+     "matched": "309 S JACKSON ST, MONTGOMERY, AL, 36104",
+     "lat": 32.373164,
+     "lon": -86.296292,
+     "tiger_line_id": "1470116",
+     "side": "L",
+     "state_fips": "01",
+     "county_fips": "101",
+     "tract": "000600",
+     "block": "1016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "309 South Jackson Street",
+    "city": "Montgomery",
+    "state": "AL",
+    "zip": "",
+    "from": "listing source",
+    "line": "309 South Jackson Street, Montgomery, AL"
+   },
+   "point": {
+    "lat": 32.373164,
+    "lon": -86.296292,
+    "match": "Exact"
+   }
+  },
+  "al-r16-fifth-avenue-school": {
+   "site": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.huntsville.org/#organization",
+     "name": "Huntsville/Madison County Convention & Visitors Bureau",
+     "url": "https://www.huntsville.org/",
+     "telephone": "256-551-2230",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "500 Church Street NW, Suite One",
+      "addressLocality": "Huntsville",
+      "addressRegion": "Alabama",
+      "postalCode": "35801"
+     }
+    },
+    "url": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Church Street NW, Suite One, Huntsville, AL, 35801",
+     "type": "Non_Exact",
+     "matched": "500 CHURCH ST NW, HUNTSVILLE, AL, 35801",
+     "lat": 34.735815,
+     "lon": -86.59184,
+     "tiger_line_id": "58186244",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "003100",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "from": "own website",
+    "line": "500 Church Street NW, Suite One, Huntsville, AL 35801"
+   },
+   "point": {
+    "lat": 34.735815,
+    "lon": -86.59184,
+    "match": "Non_Exact"
+   }
+  },
+  "al-r16-glenwood-cemetery": {
+   "site": {
+    "street": "305 Fountain Cir. SW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "how": "street address printed on the page",
+    "url": "https://cityblog.huntsvilleal.gov/paying-respects-glenwood-cemetery/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "305 Fountain Cir. SW, Huntsville, AL, 35801",
+     "type": "Exact",
+     "matched": "305 FOUNTAIN CIR SW, HUNTSVILLE, AL, 35801",
+     "lat": 34.729029,
+     "lon": -86.585995,
+     "tiger_line_id": "58192081",
+     "side": "L",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "003100",
+     "block": "1047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "305 Fountain Cir. SW",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "from": "own website",
+    "line": "305 Fountain Cir. SW, Huntsville, AL 35801"
+   },
+   "point": {
+    "lat": 34.729029,
+    "lon": -86.585995,
+    "match": "Exact"
+   }
+  },
+  "al-r16-huntsville-revisited-museum": {
+   "site": {
+    "street": "2007 N. Memorial Parkway, Suite O",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "",
+    "url": "https://www.huntsville.org/huntsville-al-black-travel-guide/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "2007 N. Memorial Parkway, Suite O, Huntsville, AL, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "al-r16-rocket-city-civil-rights-driving-tour": {
+   "site": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.huntsville.org/#organization",
+     "name": "Huntsville/Madison County Convention & Visitors Bureau",
+     "url": "https://www.huntsville.org/",
+     "telephone": "256-551-2230",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "500 Church Street NW, Suite One",
+      "addressLocality": "Huntsville",
+      "addressRegion": "Alabama",
+      "postalCode": "35801"
+     }
+    },
+    "url": "https://www.huntsville.org/blog/list/post/rocket-city-civil-rights-driving-tour/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Church Street NW, Suite One, Huntsville, AL, 35801",
+     "type": "Non_Exact",
+     "matched": "500 CHURCH ST NW, HUNTSVILLE, AL, 35801",
+     "lat": 34.735815,
+     "lon": -86.59184,
+     "tiger_line_id": "58186244",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "003100",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "from": "own website",
+    "line": "500 Church Street NW, Suite One, Huntsville, AL 35801"
+   },
+   "point": {
+    "lat": 34.735815,
+    "lon": -86.59184,
+    "match": "Non_Exact"
+   }
+  },
+  "al-r16-selma-interpretive-center-selma-to-montgomery-national-histo": {
+   "site": {
+    "street": "222 Broad Street",
+    "city": "Selma",
+    "state": "AL",
+    "zip": "36701",
+    "how": "street address printed on the page",
+    "url": "https://selma-al.gov/things-to-do/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "222 Broad Street, Selma, AL, 36701",
+     "type": "Exact",
+     "matched": "222 BROAD ST, SELMA, AL, 36701",
+     "lat": 32.409297,
+     "lon": -87.020714,
+     "tiger_line_id": "1284052",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "047",
+     "tract": "956500",
+     "block": "3046",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "222 Broad Street",
+    "city": "Selma",
+    "state": "AL",
+    "zip": "36701",
+    "from": "own website",
+    "line": "222 Broad Street, Selma, AL 36701"
+   },
+   "point": {
+    "lat": 32.409297,
+    "lon": -87.020714,
+    "match": "Exact"
+   }
+  },
+  "al-r16-state-black-archives-research-center-museum": {
+   "site": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.huntsville.org/#organization",
+     "name": "Huntsville/Madison County Convention & Visitors Bureau",
+     "url": "https://www.huntsville.org/",
+     "telephone": "256-551-2230",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "500 Church Street NW, Suite One",
+      "addressLocality": "Huntsville",
+      "addressRegion": "Alabama",
+      "postalCode": "35801"
+     }
+    },
+    "url": "https://www.huntsville.org/listing/state-black-archives-research-center-%26-museum/62/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Church Street NW, Suite One, Huntsville, AL, 35801",
+     "type": "Non_Exact",
+     "matched": "500 CHURCH ST NW, HUNTSVILLE, AL, 35801",
+     "lat": 34.735815,
+     "lon": -86.59184,
+     "tiger_line_id": "58186244",
+     "side": "R",
+     "state_fips": "01",
+     "county_fips": "089",
+     "tract": "003100",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Church Street NW, Suite One",
+    "city": "Huntsville",
+    "state": "AL",
+    "zip": "35801",
+    "from": "own website",
+    "line": "500 Church Street NW, Suite One, Huntsville, AL 35801"
+   },
+   "point": {
+    "lat": 34.735815,
+    "lon": -86.59184,
+    "match": "Non_Exact"
+   }
+  },
+  "al-r16-union-missionary-baptist-church-cudjoe-lewis-bust": {
+   "site": {
+    "street": "One South Water Street",
+    "city": "Mobile",
+    "state": "AL",
+    "zip": "36602",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.mobile.org/#organization",
+     "name": "Visit Mobile",
+     "url": "https://www.mobile.org/",
+     "telephone": "251-208-2000",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "One South Water Street",
+      "addressLocality": "Mobile",
+      "addressRegion": "Alabama",
+      "postalCode": "36602"
+     }
+    },
+    "url": "https://www.mobile.org/plan-your-visit/mobile-trail-mix/mobiles-black-history-culture-trail/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "One South Water Street, Mobile, AL, 36602",
+     "type": "Exact",
+     "matched": "1 S WATER ST, MOBILE, AL, 36602",
+     "lat": 30.692817,
+     "lon": -88.039073,
+     "tiger_line_id": "62012591",
+     "side": "L",
+     "state_fips": "01",
+     "county_fips": "097",
+     "tract": "001200",
+     "block": "1110",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "One South Water Street",
+    "city": "Mobile",
+    "state": "AL",
+    "zip": "36602",
+    "from": "own website",
+    "line": "One South Water Street, Mobile, AL 36602"
+   },
+   "point": {
+    "lat": 30.692817,
+    "lon": -88.039073,
     "match": "Exact"
    }
   },
@@ -15623,7 +16189,59 @@
     "match": "Exact"
    }
   },
+  "columbus-trades-academy": {
+   "site": {
+    "street": "788 Mount Vernon Avenue",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43203",
+    "how": "street address printed on the page",
+    "url": "https://www.cul.org/career-connect/franklin-county-trades-academy/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "788 Mount Vernon Avenue, Columbus, OH, 43203",
+     "type": "Exact",
+     "matched": "788 MOUNT VERNON AVE, COLUMBUS, OH, 43203",
+     "lat": 39.970821,
+     "lon": -82.981155,
+     "tiger_line_id": "641122701",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "049",
+     "tract": "003600",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "788 Mount Vernon Avenue",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43203",
+    "from": "own website",
+    "line": "788 Mount Vernon Avenue, Columbus, OH 43203"
+   },
+   "point": {
+    "lat": 39.970821,
+    "lon": -82.981155,
+    "match": "Exact"
+   }
+  },
   "columbus-urban-league": {
+   "site": {
+    "street": "788 Mount Vernon Avenue",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43203",
+    "how": "street address printed on the page",
+    "url": "https://www.cul.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "314379453",
     "NAME": "COLUMBUS URBAN LEAGUE",
@@ -15655,6 +16273,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "788 Mount Vernon Avenue, Columbus, OH, 43203",
+     "type": "Exact",
+     "matched": "788 MOUNT VERNON AVE, COLUMBUS, OH, 43203",
+     "lat": 39.970821,
+     "lon": -82.981155,
+     "tiger_line_id": "641122701",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "049",
+     "tract": "003600",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
     "bmf": {
      "status": "Match",
      "input": "788 MOUNT VERNON AVE, Columbus, OH, 43203",
@@ -15674,12 +16309,12 @@
     }
    },
    "address": {
-    "street": "788 MOUNT VERNON AVE",
+    "street": "788 Mount Vernon Avenue",
     "city": "Columbus",
     "state": "OH",
     "zip": "43203",
-    "from": "IRS record",
-    "line": "788 MOUNT VERNON AVE, Columbus, OH 43203"
+    "from": "own website",
+    "line": "788 Mount Vernon Avenue, Columbus, OH 43203"
    },
    "point": {
     "lat": 39.970821,
@@ -19382,6 +20017,1333 @@
     "match": "Non_Exact"
    }
   },
+  "dc-r16-anna-julia-cooper-residence": {
+   "site": {
+    "street": "201 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "201 T Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "201 T ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.915944,
+     "lon": -77.014447,
+     "tiger_line_id": "76224602",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "003400",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "201 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "201 T Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.915944,
+    "lon": -77.014447,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-beta-zeta-chapter-zeta-phi-beta-sorority-inc": {
+   "site": {
+    "street": "3000 Pennsylvania Ave S",
+    "city": "E Washington",
+    "state": "DC",
+    "zip": "20020",
+    "how": "street address printed on the page",
+    "url": "https://betazeta1925.org",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "3000 Pennsylvania Ave S, E Washington, DC, 20020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "dc-r16-campbell-african-methodist-episcopal-church": {
+   "site": {
+    "street": "2562 Martin Luther King Jr. Avenue SE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2562 Martin Luther King Jr. Avenue SE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "2562 M L KING JR AVE SE, WASHINGTON, DC, 20020",
+     "lat": 38.860306,
+     "lon": -76.994466,
+     "tiger_line_id": "638273685",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "007401",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2562 Martin Luther King Jr. Avenue SE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "2562 Martin Luther King Jr. Avenue SE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.860306,
+    "lon": -76.994466,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-carter-g-woodson-home": {
+   "site": {
+    "street": "1538 Ninth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1538 Ninth Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1538 9TH ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.910232,
+     "lon": -77.024043,
+     "tiger_line_id": "76226104",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004901",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1538 Ninth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1538 Ninth Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.910232,
+    "lon": -77.024043,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-charles-hamilton-houston-residence": {
+   "site": {
+    "street": "1744 S Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1744 S Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1744 S ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.914037,
+     "lon": -77.040149,
+     "tiger_line_id": "76223077",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004202",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1744 S Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1744 S Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.914037,
+    "lon": -77.040149,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-ebenezer-united-methodist-church": {
+   "site": {
+    "street": "400 D Street SE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "400 D Street SE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "400 D ST SE, WASHINGTON, DC, 20003",
+     "lat": 38.884326,
+     "lon": -77.000504,
+     "tiger_line_id": "76230584",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "006500",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "400 D Street SE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "400 D Street SE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.884326,
+    "lon": -77.000504,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-emory-united-methodist-church": {
+   "site": {
+    "street": "6100 Georgia Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "6100 Georgia Avenue NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "6100 GEORGIA AVE NW, WASHINGTON, DC, 20011",
+     "lat": 38.963833,
+     "lon": -77.027873,
+     "tiger_line_id": "76221860",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "001804",
+     "block": "2009",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "6100 Georgia Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "6100 Georgia Avenue NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.963833,
+    "lon": -77.027873,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-first-baptist-church-of-georgetown": {
+   "site": {
+    "street": "2624 Dumbarton Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2624 Dumbarton Street NW, Washington, DC, ",
+     "type": "Non_Exact",
+     "matched": "2624 DUMBARTON AVE NW, WASHINGTON, DC, 20007",
+     "lat": 38.907653,
+     "lon": -77.055411,
+     "tiger_line_id": "76225154",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "000101",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2624 Dumbarton Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "2624 Dumbarton Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.907653,
+    "lon": -77.055411,
+    "match": "Non_Exact"
+   }
+  },
+  "dc-r16-founders-library-and-moorland-spingarn-research-center": {
+   "site": {
+    "street": "500 Howard Place NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "500 Howard Place NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "500 HOWARD PL NW, WASHINGTON, DC, 20059",
+     "lat": 38.92253,
+     "lon": -77.019721,
+     "tiger_line_id": "76224385",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "003400",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "500 Howard Place NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "500 Howard Place NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.92253,
+    "lon": -77.019721,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-frederick-douglass-museum-and-hall-of-fame-for-caring-americ": {
+   "site": {
+    "street": "320 A Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "320 A Street NE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "320 A ST NE, WASHINGTON, DC, 20002",
+     "lat": 38.890994,
+     "lon": -77.001239,
+     "tiger_line_id": "76237008",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "008200",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "320 A Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "320 A Street NE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.890994,
+    "lon": -77.001239,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-howard-theatre": {
+   "site": {
+    "street": "620 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "620 T Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "620 T ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.915511,
+     "lon": -77.020943,
+     "tiger_line_id": "76224405",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004801",
+     "block": "2004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "620 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "620 T Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.915511,
+    "lon": -77.020943,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-international-brotherhood-of-sleeping-car-porters-office": {
+   "site": {
+    "street": "817 Q Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "817 Q Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "817 Q ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.911182,
+     "lon": -77.023163,
+     "tiger_line_id": "76226105",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004901",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "817 Q Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "817 Q Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.911182,
+    "lon": -77.023163,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-langston-hughes-residence": {
+   "site": {
+    "street": "1749 S Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1749 S Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1749 S ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.91415,
+     "lon": -77.040446,
+     "tiger_line_id": "76223077",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004201",
+     "block": "3002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1749 S Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1749 S Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.91415,
+    "lon": -77.040446,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-lincoln-theatre-and-lincoln-colonnade": {
+   "site": {
+    "street": "1215 U Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1215 U Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1215 U ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.917056,
+     "lon": -77.028355,
+     "tiger_line_id": "76224288",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004401",
+     "block": "1008",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1215 U Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1215 U Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.917056,
+    "lon": -77.028355,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-martin-luther-king-jr-memorial": {
+   "site": {
+    "street": "1850 West Basin Drive SW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1850 West Basin Drive SW, Washington, DC, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "dc-r16-mary-church-terrell-and-robert-h-terrell-residence": {
+   "site": {
+    "street": "326 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "326 T Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "326 T ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.915881,
+     "lon": -77.016368,
+     "tiger_line_id": "76224452",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "003400",
+     "block": "3010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "326 T Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "326 T Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.915881,
+    "lon": -77.016368,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-mary-mcleod-bethune-council-house-national-historic-site": {
+   "site": {
+    "street": "1318 Vermont Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20005",
+    "url": "https://www.nps.gov/mamc/planyourvisit/basicinfo.htm",
+    "read": "2026-11-10"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1318 Vermont Avenue NW, Washington, DC, 20005",
+     "type": "Exact",
+     "matched": "1318 VERMONT AVE NW, WASHINGTON, DC, 20005",
+     "lat": 38.907963,
+     "lon": -77.030678,
+     "tiger_line_id": "76225731",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "005003",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1318 Vermont Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20005",
+    "from": "listing source",
+    "line": "1318 Vermont Avenue NW, Washington, DC 20005"
+   },
+   "point": {
+    "lat": 38.907963,
+    "lon": -77.030678,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-mayfair-mansions": {
+   "site": {
+    "street": "3819 Jay Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3819 Jay Street NE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "3819 JAY ST NE, WASHINGTON, DC, 20019",
+     "lat": 38.904165,
+     "lon": -76.947537,
+     "tiger_line_id": "657467449",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "009602",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3819 Jay Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "3819 Jay Street NE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.904165,
+    "lon": -76.947537,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-metropolitan-african-methodist-episcopal-church": {
+   "site": {
+    "street": "1518 M Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1518 M Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1518 M ST NW, WASHINGTON, DC, 20005",
+     "lat": 38.905591,
+     "lon": -77.034977,
+     "tiger_line_id": "76225741",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "010100",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1518 M Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1518 M Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.905591,
+    "lon": -77.034977,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-military-road-school": {
+   "site": {
+    "street": "1375 Missouri Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1375 Missouri Avenue NW, Washington, DC, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "dc-r16-miner-teachers-college": {
+   "site": {
+    "street": "2565 Georgia Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2565 Georgia Avenue NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "2565 GEORGIA AVE NW, WASHINGTON, DC, 20001",
+     "lat": 38.923532,
+     "lon": -77.022358,
+     "tiger_line_id": "76224366",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "003400",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2565 Georgia Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "2565 Georgia Avenue NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.923532,
+    "lon": -77.022358,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-mount-zion-united-methodist-church-heritage-house-and-cemete": {
+   "site": {
+    "street": "1334 29th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1334 29th Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1334 29TH ST NW, WASHINGTON, DC, 20007",
+     "lat": 38.907794,
+     "lon": -77.058222,
+     "tiger_line_id": "76224991",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "000102",
+     "block": "2010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1334 29th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1334 29th Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.907794,
+    "lon": -77.058222,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-nannie-helen-burroughs-s-national-training-school-for-women-": {
+   "site": {
+    "street": "605 50th Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "605 50th Street NE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "605 50TH ST NE, WASHINGTON, DC, 20019",
+     "lat": 38.897118,
+     "lon": -76.929811,
+     "tiger_line_id": "657465649",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "007804",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "605 50th Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "605 50th Street NE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.897118,
+    "lon": -76.929811,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-national-council-of-negro-women-inc-headquarters": {
+   "site": {
+    "street": "633 Pennsylvania Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "633 Pennsylvania Avenue NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "633 PENNSYLVANIA AVE NW, WASHINGTON, DC, 20004",
+     "lat": 38.893004,
+     "lon": -77.020553,
+     "tiger_line_id": "657465414",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "005801",
+     "block": "1004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "633 Pennsylvania Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "633 Pennsylvania Avenue NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.893004,
+    "lon": -77.020553,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-paul-laurence-dunbar-and-alice-dunbar-nelson-residence": {
+   "site": {
+    "street": "1934 Fourth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1934 Fourth Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1934 4TH ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.916829,
+     "lon": -77.017545,
+     "tiger_line_id": "76224442",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "003400",
+     "block": "3003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1934 Fourth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1934 Fourth Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.916829,
+    "lon": -77.017545,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-phyllis-wheatley-ywca": {
+   "site": {
+    "street": "901 Rhode Island Avenue NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Tie",
+     "input": "901 Rhode Island Avenue NW, Washington, DC, ",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "dc-r16-ralph-j-bunche-residence": {
+   "site": {
+    "street": "1510 Jackson Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1510 Jackson Street NE, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1510 JACKSON ST NE, WASHINGTON, DC, 20017",
+     "lat": 38.929975,
+     "lon": -76.98397,
+     "tiger_line_id": "76228836",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "009301",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1510 Jackson Street NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1510 Jackson Street NE, Washington, DC"
+   },
+   "point": {
+    "lat": 38.929975,
+    "lon": -76.98397,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-shiloh-baptist-church-of-washington-dc": {
+   "site": {
+    "street": "1500 Ninth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1500 Ninth Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1500 9TH ST NW, WASHINGTON, DC, 20001",
+     "lat": 38.909704,
+     "lon": -77.024043,
+     "tiger_line_id": "76226104",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004901",
+     "block": "3005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1500 Ninth Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1500 Ninth Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.909704,
+    "lon": -77.024043,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-st-luke-s-episcopal-church": {
+   "site": {
+    "street": "1514 15th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1514 15th Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1514 15TH ST NW, WASHINGTON, DC, 20005",
+     "lat": 38.910329,
+     "lon": -77.03463,
+     "tiger_line_id": "76225686",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "005202",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1514 15th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1514 15th Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.910329,
+    "lon": -77.03463,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-thurgood-marshall-center-for-service-and-heritage-12th-stree": {
+   "site": {
+    "street": "1816 12th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1816 12th Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1816 12TH ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.914373,
+     "lon": -77.028155,
+     "tiger_line_id": "636203010",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004402",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1816 12th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1816 12th Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.914373,
+    "lon": -77.028155,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-true-reformer-building": {
+   "site": {
+    "street": "1200 U Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1200 U Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1200 U ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.91694,
+     "lon": -77.028157,
+     "tiger_line_id": "76224288",
+     "side": "L",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004402",
+     "block": "1002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1200 U Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1200 U Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.91694,
+    "lon": -77.028157,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-washington-dc-alumni-chapter-kappa-alpha-psi-fraternity": {
+   "irs_bmf": {
+    "EIN": "530205684",
+    "NAME": "THE WASHINGTON ALUMNI CHAPTER KAPPA ALPHA PSI FRATERNITY",
+    "STREET": "PO BOX 90473",
+    "CITY": "WASHINGTON",
+    "STATE": "DC",
+    "ZIP": "20090-0473",
+    "GROUP": "0000",
+    "SUBSECTION": "07",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201406",
+    "DEDUCTIBILITY": "2",
+    "FOUNDATION": "00",
+    "ACTIVITY": "036040000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202609",
+    "ASSET_CD": "4",
+    "INCOME_CD": "4",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "09",
+    "ASSET_AMT": "437147",
+    "INCOME_AMT": "448271",
+    "REVENUE_AMT": "448271",
+    "NTEE_CD": "Y42",
+    "SORT_NAME": "WASHINGTON ALUMNI CHAPTER",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_dc.csv"
+   }
+  },
+  "dc-r16-whitelaw-hotel": {
+   "site": {
+    "street": "1839 13th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1839 13th Street NW, Washington, DC, ",
+     "type": "Exact",
+     "matched": "1839 13TH ST NW, WASHINGTON, DC, 20009",
+     "lat": 38.914677,
+     "lon": -77.029549,
+     "tiger_line_id": "636203012",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "004402",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1839 13th Street NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "",
+    "from": "listing source",
+    "line": "1839 13th Street NW, Washington, DC"
+   },
+   "point": {
+    "lat": 38.914677,
+    "lon": -77.029549,
+    "match": "Exact"
+   }
+  },
+  "dc-r16-xi-omega-chapter-alpha-kappa-alpha-sorority-incorporated": {
+   "site": {
+    "street": "4411 14th St NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20011",
+    "url": "https://www.akaxo.org/contact-us",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4411 14th St NW, Washington, DC, 20011",
+     "type": "Exact",
+     "matched": "4411 14TH ST NW, WASHINGTON, DC, 20011",
+     "lat": 38.94415,
+     "lon": -77.032653,
+     "tiger_line_id": "76222460",
+     "side": "R",
+     "state_fips": "11",
+     "county_fips": "001",
+     "tract": "002501",
+     "block": "1006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4411 14th St NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20011",
+    "from": "listing source",
+    "line": "4411 14th St NW, Washington, DC 20011"
+   },
+   "point": {
+    "lat": 38.94415,
+    "lon": -77.032653,
+    "match": "Exact"
+   }
+  },
   "dc-sankofa-video-books-cafe": {
    "site": {
     "street": "2714 Georgia Avenue Northwest",
@@ -20196,6 +22158,49 @@
     "match": "Exact"
    }
   },
+  "east-cleveland-public-library": {
+   "site": {
+    "street": "14101 Euclid Avenue",
+    "city": "East Cleveland",
+    "state": "OH",
+    "zip": "44112",
+    "how": "street address printed on the page",
+    "url": "https://www.eastclevelandpubliclibrary.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "14101 Euclid Avenue, East Cleveland, OH, 44112",
+     "type": "Exact",
+     "matched": "14101 EUCLID AVE, EAST CLEVELAND, OH, 44112",
+     "lat": 41.527976,
+     "lon": -81.584656,
+     "tiger_line_id": "61121652",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "035",
+     "tract": "151500",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "14101 Euclid Avenue",
+    "city": "East Cleveland",
+    "state": "OH",
+    "zip": "44112",
+    "from": "own website",
+    "line": "14101 Euclid Avenue, East Cleveland, OH 44112"
+   },
+   "point": {
+    "lat": 41.527976,
+    "lon": -81.584656,
+    "match": "Exact"
+   }
+  },
   "east-cleveland-stephanie-tubbs-jones-health-center": {
    "site": {
     "street": "9500 Euclid Avenue",
@@ -20236,6 +22241,49 @@
    "point": {
     "lat": 41.503344,
     "lon": -81.622885,
+    "match": "Exact"
+   }
+  },
+  "euclid-public-library": {
+   "site": {
+    "street": "631 East 222nd Street",
+    "city": "Euclid",
+    "state": "OH",
+    "zip": "44123",
+    "how": "street address printed on the page",
+    "url": "https://www.euclidlibrary.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "631 East 222nd Street, Euclid, OH, 44123",
+     "type": "Exact",
+     "matched": "631 E 222ND ST, EUCLID, OH, 44123",
+     "lat": 41.59764,
+     "lon": -81.526722,
+     "tiger_line_id": "61108560",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "035",
+     "tract": "152502",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "631 East 222nd Street",
+    "city": "Euclid",
+    "state": "OH",
+    "zip": "44123",
+    "from": "own website",
+    "line": "631 East 222nd Street, Euclid, OH 44123"
+   },
+   "point": {
+    "lat": 41.59764,
+    "lon": -81.526722,
     "match": "Exact"
    }
   },
@@ -34381,6 +36429,15 @@
    }
   },
   "ga-paine-college": {
+   "site": {
+    "street": "1235 Fifteenth Street",
+    "city": "Augusta",
+    "state": "GA",
+    "zip": "30901",
+    "how": "street address printed on the page",
+    "url": "https://www.paine.edu/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "237434499",
     "NAME": "PAINE COLLEGE",
@@ -34412,6 +36469,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1235 Fifteenth Street, Augusta, GA, 30901",
+     "type": "Exact",
+     "matched": "1235 15TH ST, AUGUSTA, GA, 30901",
+     "lat": 33.468847,
+     "lon": -81.992579,
+     "tiger_line_id": "656422717",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "245",
+     "tract": "001000",
+     "block": "3018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
     "bmf": {
      "status": "Match",
      "input": "1235 15TH ST, Augusta, GA, 30901",
@@ -34431,12 +36505,12 @@
     }
    },
    "address": {
-    "street": "1235 15TH ST",
+    "street": "1235 Fifteenth Street",
     "city": "Augusta",
     "state": "GA",
     "zip": "30901",
-    "from": "IRS record",
-    "line": "1235 15TH ST, Augusta, GA 30901"
+    "from": "own website",
+    "line": "1235 Fifteenth Street, Augusta, GA 30901"
    },
    "point": {
     "lat": 33.468847,
@@ -36471,6 +38545,49 @@
     }
    }
   },
+  "ga-st-simons-african-american-heritage-coalition": {
+   "site": {
+    "street": "291 South Harrington Road",
+    "city": "St. Simons Island",
+    "state": "GA",
+    "zip": "31522",
+    "how": "street address printed on the page",
+    "url": "https://www.ssiheritagecoalition.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "291 South Harrington Road, St. Simons Island, GA, 31522",
+     "type": "Exact",
+     "matched": "291 S HARRINGTON RD, ST SIMONS ISLAND, GA, 31522",
+     "lat": 31.206524,
+     "lon": -81.367936,
+     "tiger_line_id": "654018524",
+     "side": "R",
+     "state_fips": "13",
+     "county_fips": "127",
+     "tract": "000302",
+     "block": "2038",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "291 South Harrington Road",
+    "city": "St. Simons Island",
+    "state": "GA",
+    "zip": "31522",
+    "from": "own website",
+    "line": "291 South Harrington Road, St. Simons Island, GA 31522"
+   },
+   "point": {
+    "lat": 31.206524,
+    "lon": -81.367936,
+    "match": "Exact"
+   }
+  },
   "ga-tubman-museum": {
    "site": {
     "street": "310 Cherry Street",
@@ -38169,6 +40286,42 @@
    }
   },
   "id-intermountain-fair-housing-council": {
+   "site": {
+    "street": "2201 Woodlawn Ave, Suite #1",
+    "city": "Boise",
+    "state": "ID",
+    "zip": "83702",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "name": "Intermountain Fair Housing Council",
+     "@id": "https://ifhcidaho.org",
+     "url": "https://ifhcidaho.org",
+     "logo": "https://ifhcidaho.org/wp-content/uploads/2025/09/ihfc-logo.webp",
+     "image": "https://ifhcidaho.org/wp-content/uploads/2025/09/ihfc-logo.webp",
+     "telephone": "1-208-383-0695",
+     "priceRange": "$$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2201 Woodlawn Ave, Suite #1",
+      "addressLocality": "Boise",
+      "addressRegion": "ID",
+      "postalCode": "83702",
+      "addressCountry": "US"
+     },
+     "sameAs": [
+      "https://www.facebook.com/ifhcidaho",
+      "https://www.instagram.com/ifhcidaho/",
+      "https://twitter.com/IFHCIdaho",
+      "https://www.tiktok.com/@ifhcidaho",
+      "https://www.linkedin.com/company/intermountain-fair-housing-council-inc/",
+      "https://www.pinterest.com/IFHCIdaho/"
+     ]
+    },
+    "url": "https://ifhcidaho.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "820490846",
     "NAME": "INTERMOUNTAIN FAIR HOUSING COUNCIL INC",
@@ -38200,6 +40353,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_id.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2201 Woodlawn Ave, Suite #1, Boise, ID, 83702",
+     "type": "Exact",
+     "matched": "2201 WOODLAWN AVE, BOISE, ID, 83702",
+     "lat": 43.626741,
+     "lon": -116.217705,
+     "tiger_line_id": "117859601",
+     "side": "L",
+     "state_fips": "16",
+     "county_fips": "001",
+     "tract": "000402",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
     "bmf": {
      "status": "Match",
      "input": "2201 W WOODLAWN AVE, Boise, ID, 83702",
@@ -38219,17 +40389,17 @@
     }
    },
    "address": {
-    "street": "2201 W WOODLAWN AVE",
+    "street": "2201 Woodlawn Ave, Suite #1",
     "city": "Boise",
     "state": "ID",
     "zip": "83702",
-    "from": "IRS record",
-    "line": "2201 W WOODLAWN AVE, Boise, ID 83702"
+    "from": "own website",
+    "line": "2201 Woodlawn Ave, Suite #1, Boise, ID 83702"
    },
    "point": {
     "lat": 43.626741,
     "lon": -116.217705,
-    "match": "Non_Exact"
+    "match": "Exact"
    }
   },
   "il-100-black-men-central-illinois": {
@@ -41564,6 +43734,464 @@
     "lat": 41.881218,
     "lon": -87.686509,
     "match": "Exact"
+   }
+  },
+  "il-r16-ambidexter-institute": {
+   "site": {
+    "street": "902 S. 12th Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "",
+    "url": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+    "read": "2026-11-06"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "902 S. 12th Street, Springfield, IL, ",
+     "type": "Exact",
+     "matched": "902 S 12TH ST, SPRINGFIELD, IL, 62703",
+     "lat": 39.792513,
+     "lon": -89.639578,
+     "tiger_line_id": "97325445",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "167",
+     "tract": "004200",
+     "block": "1033",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "902 S. 12th Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "",
+    "from": "listing source",
+    "line": "902 S. 12th Street, Springfield, IL"
+   },
+   "point": {
+    "lat": 39.792513,
+    "lon": -89.639578,
+    "match": "Exact"
+   }
+  },
+  "il-r16-booker-washington-community-center": {
+   "site": {
+    "street": "102 N. Main Street",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61101",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "Organization",
+     "@id": "https://www.gorockford.com/#organization",
+     "name": "Rockford Area Convention and Visitors Bureau",
+     "url": "https://www.gorockford.com/",
+     "telephone": "815-963-8111",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "102 N. Main Street",
+      "addressLocality": "Rockford",
+      "addressRegion": "Illinois",
+      "postalCode": "61101"
+     }
+    },
+    "url": "https://www.gorockford.com/blog/stories/post/we-voted-experience-african-american-political-history-in-rockford/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "102 N. Main Street, Rockford, IL, 61101",
+     "type": "Exact",
+     "matched": "102 N MAIN ST, ROCKFORD, IL, 61101",
+     "lat": 42.271338,
+     "lon": -89.094525,
+     "tiger_line_id": "49266401",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "201",
+     "tract": "002900",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "102 N. Main Street",
+    "city": "Rockford",
+    "state": "IL",
+    "zip": "61101",
+    "from": "own website",
+    "line": "102 N. Main Street, Rockford, IL 61101"
+   },
+   "point": {
+    "lat": 42.271338,
+    "lon": -89.094525,
+    "match": "Exact"
+   }
+  },
+  "il-r16-eighth-church-of-christ-scientist": {
+   "irs_bmf": {
+    "EIN": "366003192",
+    "NAME": "EIGHTH CHURCH OF CHRIST SCIENTIST",
+    "CITY": "CHICAGO",
+    "STATE": "IL",
+    "ZIP": "60615-2701",
+    "GROUP": "0425",
+    "SUBSECTION": "03",
+    "AFFILIATION": "9",
+    "CLASSIFICATION": "7000",
+    "RULING": "194106",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "10",
+    "ACTIVITY": "001000000",
+    "ORGANIZATION": "5",
+    "STATUS": "01",
+    "TAX_PERIOD": "",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "06",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "12",
+    "ASSET_AMT": "",
+    "INCOME_AMT": "",
+    "REVENUE_AMT": "",
+    "NTEE_CD": "",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_il.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
+  "il-r16-hoffman-estates-chapter-of-the-links-incorporated": {
+   "site": {
+    "street": "3 Golf Center #312",
+    "city": "Hoffman Estates",
+    "state": "IL",
+    "zip": "60169",
+    "how": "schema.org address on the page",
+    "node": {
+     "@context": "https://schema.org",
+     "@type": "LocalBusiness",
+     "image": [
+      "http://img1.wsimg.com/isteam/ip/ef2c9f38-7cae-4472-a0fe-928de65c19ee/blob-476fdfe.png"
+     ],
+     "@id": "http://ef2c9f38.7cae.4472.a0fe.928de65c19ee.com",
+     "url": "hoffmanestateslinks.org",
+     "name": "Hoffman Estates (IL) Chapter of The Links, Incorporated",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3 Golf Center #312",
+      "addressLocality": "Hoffman Estates",
+      "addressRegion": "IL",
+      "postalCode": "60169",
+      "addressCountry": ""
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "42.0473233",
+      "longitude": "-88.08222239999999"
+     }
+    },
+    "url": "https://hoffmanestateslinks.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3 Golf Center #312, Hoffman Estates, IL, 60169",
+     "type": "Exact",
+     "matched": "3 GOLF CENTER, HOFFMAN ESTATES, IL, 60169",
+     "lat": 42.048476,
+     "lon": -88.082105,
+     "tiger_line_id": "616888179",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "804709",
+     "block": "1012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3 Golf Center #312",
+    "city": "Hoffman Estates",
+    "state": "IL",
+    "zip": "60169",
+    "from": "own website",
+    "line": "3 Golf Center #312, Hoffman Estates, IL 60169"
+   },
+   "point": {
+    "lat": 42.048476,
+    "lon": -88.082105,
+    "match": "Exact"
+   }
+  },
+  "il-r16-jacksonville-african-american-history-museum": {
+   "site": {
+    "street": "859 Grove St",
+    "city": "Jacksonville",
+    "state": "IL",
+    "zip": "62650",
+    "url": "https://www.enjoyillinois.com/explore/listing/jacksonville-african-american-history-museum/",
+    "read": "2026-12-14"
+   },
+   "irs_bmf": {
+    "EIN": "861860529",
+    "NAME": "JACKSONVILLE AFRICAN AMERICAN HISTORY MUSEUM",
+    "CITY": "JACKSONVILLE",
+    "STATE": "IL",
+    "ZIP": "62650-2002",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1230",
+    "RULING": "202303",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202606",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "A54",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_il.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "859 Grove St, Jacksonville, IL, 62650",
+     "type": "Exact",
+     "matched": "859 GROVE ST, JACKSONVILLE, IL, 62650",
+     "lat": 39.73059,
+     "lon": -90.240641,
+     "tiger_line_id": "81432280",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "137",
+     "tract": "951800",
+     "block": "4010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "859 Grove St",
+    "city": "Jacksonville",
+    "state": "IL",
+    "zip": "62650",
+    "from": "listing source",
+    "line": "859 Grove St, Jacksonville, IL 62650"
+   },
+   "point": {
+    "lat": 39.73059,
+    "lon": -90.240641,
+    "match": "Exact"
+   }
+  },
+  "il-r16-katherine-dunham-museum-katherine-dunham-centers-for-arts-an": {
+   "site": {
+    "street": "1005 Pennsylvania Avenue",
+    "city": "East St. Louis",
+    "state": "IL",
+    "zip": "62201",
+    "url": "https://www.enjoyillinois.com/explore/listing/katherine-dunham-centers-for-arts-and-humanities/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1005 Pennsylvania Avenue, East St. Louis, IL, 62201",
+     "type": "Exact",
+     "matched": "1005 PENNSYLVANIA AVE, EAST SAINT LOUIS, IL, 62201",
+     "lat": 38.628747,
+     "lon": -90.144847,
+     "tiger_line_id": "107830121",
+     "side": "L",
+     "state_fips": "17",
+     "county_fips": "163",
+     "tract": "504600",
+     "block": "2001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1005 Pennsylvania Avenue",
+    "city": "East St. Louis",
+    "state": "IL",
+    "zip": "62201",
+    "from": "listing source",
+    "line": "1005 Pennsylvania Avenue, East St. Louis, IL 62201"
+   },
+   "point": {
+    "lat": 38.628747,
+    "lon": -90.144847,
+    "match": "Exact"
+   }
+  },
+  "il-r16-lincoln-colored-home": {
+   "site": {
+    "street": "427 S. 12th Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "",
+    "url": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+    "read": "2026-11-06"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "427 S. 12th Street, Springfield, IL, ",
+     "type": "Exact",
+     "matched": "427 S 12TH ST, SPRINGFIELD, IL, 62703",
+     "lat": 39.797855,
+     "lon": -89.639586,
+     "tiger_line_id": "97325290",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "167",
+     "tract": "004200",
+     "block": "3032",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "427 S. 12th Street",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "",
+    "from": "listing source",
+    "line": "427 S. 12th Street, Springfield, IL"
+   },
+   "point": {
+    "lat": 39.797855,
+    "lon": -89.639586,
+    "match": "Exact"
+   }
+  },
+  "il-r16-quincy-underground-railroad-museum-at-the-dr-richard-eells-h": {
+   "site": {
+    "street": "415 Jersey Street",
+    "city": "Quincy",
+    "state": "IL",
+    "zip": "62301",
+    "how": "street address printed on the page",
+    "url": "https://www.enjoyillinois.com/explore/listing/dr-richard-eells-house-1/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "415 Jersey Street, Quincy, IL, 62301",
+     "type": "Exact",
+     "matched": "415 JERSEY ST, QUINCY, IL, 62301",
+     "lat": 39.930689,
+     "lon": -91.409796,
+     "tiger_line_id": "35064363",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "001",
+     "tract": "000700",
+     "block": "2044",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "415 Jersey Street",
+    "city": "Quincy",
+    "state": "IL",
+    "zip": "62301",
+    "from": "own website",
+    "line": "415 Jersey Street, Quincy, IL 62301"
+   },
+   "point": {
+    "lat": 39.930689,
+    "lon": -91.409796,
+    "match": "Exact"
+   }
+  },
+  "il-r16-willie-dixon-s-blues-heaven-foundation": {
+   "site": {
+    "street": "2120 S. Michigan Ave.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "url": "https://www.enjoyillinois.com/explore/listing/willie-dixons-blues-heaven-foundation/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2120 S. Michigan Ave., Chicago, IL, 60616",
+     "type": "Exact",
+     "matched": "2120 S MICHIGAN AVE, CHICAGO, IL, 60616",
+     "lat": 41.853976,
+     "lon": -87.62392,
+     "tiger_line_id": "111769980",
+     "side": "R",
+     "state_fips": "17",
+     "county_fips": "031",
+     "tract": "330103",
+     "block": "3013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2120 S. Michigan Ave.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60616",
+    "from": "listing source",
+    "line": "2120 S. Michigan Ave., Chicago, IL 60616"
+   },
+   "point": {
+    "lat": 41.853976,
+    "lon": -87.62392,
+    "match": "Exact"
+   }
+  },
+  "il-r16-woodlawn-farm-underground-railroad-site": {
+   "site": {
+    "street": "1463 Gierke Lane",
+    "city": "Jacksonville",
+    "state": "IL",
+    "zip": "62650",
+    "how": "street address printed on the page",
+    "url": "https://www.enjoyillinois.com/explore/listing/woodlawn-farm-underground-railroad-site/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1463 Gierke Lane, Jacksonville, IL, 62650",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
    }
   },
   "il-r8-chess-records-office-and-studio": {
@@ -46349,6 +48977,173 @@
     "match": "Exact"
    }
   },
+  "ky-r16-historic-cherokee-park-kenlake-state-resort-park": {
+   "site": {
+    "street": "542 Kenlake Rd",
+    "city": "Hardin",
+    "state": "KY",
+    "zip": "42048",
+    "url": "https://parks.ky.gov/kentucky-african-american-heritage-trail",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "542 Kenlake Rd, Hardin, KY, 42048",
+     "type": "Exact",
+     "matched": "542 KENLAKE RD, HARDIN, KY, 42048",
+     "lat": 36.765182,
+     "lon": -88.144372,
+     "tiger_line_id": "648501411",
+     "side": "L",
+     "state_fips": "21",
+     "county_fips": "157",
+     "tract": "950602",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "542 Kenlake Rd",
+    "city": "Hardin",
+    "state": "KY",
+    "zip": "42048",
+    "from": "listing source",
+    "line": "542 Kenlake Rd, Hardin, KY 42048"
+   },
+   "point": {
+    "lat": 36.765182,
+    "lon": -88.144372,
+    "match": "Exact"
+   }
+  },
+  "ky-r16-lyric-theatre-and-cultural-arts-center": {
+   "irs_bmf": {
+    "EIN": "272608879",
+    "NAME": "LYRIC THEATRE AND CULTURAL ARTS CENTER",
+    "STREET": "300 E THIRD ST",
+    "CITY": "LEXINGTON",
+    "STATE": "KY",
+    "ZIP": "40508-1945",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "201103",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "15",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202506",
+    "ASSET_CD": "5",
+    "INCOME_CD": "5",
+    "FILING_REQ_CD": "01",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "861289",
+    "INCOME_AMT": "587254",
+    "REVENUE_AMT": "573972",
+    "NTEE_CD": "A20",
+    "SORT_NAME": "",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_ky.csv"
+   },
+   "geocode": {
+    "bmf": {
+     "status": "Match",
+     "input": "300 E THIRD ST, Lexington, KY, 40508",
+     "type": "Exact",
+     "matched": "300 E 3RD ST, LEXINGTON, KY, 40508",
+     "lat": 38.046397,
+     "lon": -84.48919,
+     "tiger_line_id": "31946763",
+     "side": "R",
+     "state_fips": "21",
+     "county_fips": "067",
+     "tract": "000101",
+     "block": "1047",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "300 E THIRD ST",
+    "city": "Lexington",
+    "state": "KY",
+    "zip": "40508",
+    "from": "IRS record",
+    "line": "300 E THIRD ST, Lexington, KY 40508"
+   },
+   "point": {
+    "lat": 38.046397,
+    "lon": -84.48919,
+    "match": "Exact"
+   }
+  },
+  "ky-r16-sleettown-at-perryville-battlefield-state-historic-site": {
+   "site": {
+    "street": "1825 Battlefield Rd",
+    "city": "Perryville",
+    "state": "KY",
+    "zip": "40468",
+    "url": "https://parks.ky.gov/kentucky-african-american-heritage-trail",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "1825 Battlefield Rd, Perryville, KY, 40468",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "ky-r16-waveland-state-historic-site": {
+   "site": {
+    "street": "225 Waveland Museum Ln",
+    "city": "Lexington",
+    "state": "KY",
+    "zip": "40514",
+    "url": "https://parks.ky.gov/kentucky-african-american-heritage-trail",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "225 Waveland Museum Ln, Lexington, KY, 40514",
+     "type": "Exact",
+     "matched": "225 WAVELAND MUSEUM LN, LEXINGTON, KY, 40514",
+     "lat": 37.970864,
+     "lon": -84.537437,
+     "tiger_line_id": "636245587",
+     "side": "R",
+     "state_fips": "21",
+     "county_fips": "067",
+     "tract": "004210",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "225 Waveland Museum Ln",
+    "city": "Lexington",
+    "state": "KY",
+    "zip": "40514",
+    "from": "listing source",
+    "line": "225 Waveland Museum Ln, Lexington, KY 40514"
+   },
+   "point": {
+    "lat": 37.970864,
+    "lon": -84.537437,
+    "match": "Exact"
+   }
+  },
   "ky-rebound-inc": {
    "site": {
     "street": "1628 W. Market Street",
@@ -46991,49 +49786,6 @@
    "point": {
     "lat": 29.917093,
     "lon": -90.102654,
-    "match": "Exact"
-   }
-  },
-  "la-ashe-cultural-arts-center": {
-   "site": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "how": "street address printed on the page",
-    "url": "https://www.ashenola.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1712 Oretha Castle Haley Blvd., New Orleans, LA, 70113",
-     "type": "Exact",
-     "matched": "1712 ORETHA CASTLE HALEY BLVD, NEW ORLEANS, LA, 70113",
-     "lat": 29.939549,
-     "lon": -90.080201,
-     "tiger_line_id": "191713676",
-     "side": "L",
-     "state_fips": "22",
-     "county_fips": "071",
-     "tract": "013900",
-     "block": "2008",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1712 Oretha Castle Haley Blvd.",
-    "city": "New Orleans",
-    "state": "LA",
-    "zip": "70113",
-    "from": "own website",
-    "line": "1712 Oretha Castle Haley Blvd., New Orleans, LA 70113"
-   },
-   "point": {
-    "lat": 29.939549,
-    "lon": -90.080201,
     "match": "Exact"
    }
   },
@@ -52073,6 +54825,49 @@
     "match": "Exact"
    }
   },
+  "lima-library-rooms": {
+   "site": {
+    "street": "650 West Market Street",
+    "city": "Lima",
+    "state": "OH",
+    "zip": "45801",
+    "how": "street address printed on the page",
+    "url": "https://limalibrary.com/node/3630",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "650 West Market Street, Lima, OH, 45801",
+     "type": "Exact",
+     "matched": "650 W MARKET ST, LIMA, OH, 45801",
+     "lat": 40.740051,
+     "lon": -84.11495,
+     "tiger_line_id": "209548257",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "003",
+     "tract": "012900",
+     "block": "1022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "650 West Market Street",
+    "city": "Lima",
+    "state": "OH",
+    "zip": "45801",
+    "from": "own website",
+    "line": "650 West Market Street, Lima, OH 45801"
+   },
+   "point": {
+    "lat": 40.740051,
+    "lon": -84.11495,
+    "match": "Exact"
+   }
+  },
   "lima-wocap": {
    "site": {
     "street": "540 S. Central Ave.",
@@ -56688,6 +59483,922 @@
     "match": "Exact"
    }
   },
+  "md-r16-adventures-of-harriet-tubman-and-the-underground-railroad-at": {
+   "site": {
+    "street": "2524 Key Wallace Drive",
+    "city": "Cambridge",
+    "state": "MD",
+    "zip": "21613",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2524 Key Wallace Drive, Cambridge, MD, 21613",
+     "type": "Exact",
+     "matched": "2524 KEY WALLACE DR, CAMBRIDGE, MD, 21613",
+     "lat": 38.446844,
+     "lon": -76.080592,
+     "tiger_line_id": "99680312",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "019",
+     "tract": "970900",
+     "block": "1160",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2524 Key Wallace Drive",
+    "city": "Cambridge",
+    "state": "MD",
+    "zip": "21613",
+    "from": "listing source",
+    "line": "2524 Key Wallace Drive, Cambridge, MD 21613"
+   },
+   "point": {
+    "lat": 38.446844,
+    "lon": -76.080592,
+    "match": "Exact"
+   }
+  },
+  "md-r16-belair-mansion-african-american-slaves-at-belair-exhibit": {
+   "site": {
+    "street": "12207 Tulip Grove Drive",
+    "city": "Bowie",
+    "state": "MD",
+    "zip": "20715",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "12207 Tulip Grove Drive, Bowie, MD, 20715",
+     "type": "Exact",
+     "matched": "12207 TULIP GROVE DR, BOWIE, MD, 20715",
+     "lat": 38.966854,
+     "lon": -76.746423,
+     "tiger_line_id": "76363512",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "033",
+     "tract": "800513",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "12207 Tulip Grove Drive",
+    "city": "Bowie",
+    "state": "MD",
+    "zip": "20715",
+    "from": "listing source",
+    "line": "12207 Tulip Grove Drive, Bowie, MD 20715"
+   },
+   "point": {
+    "lat": 38.966854,
+    "lon": -76.746423,
+    "match": "Exact"
+   }
+  },
+  "md-r16-berry-farm-at-oxon-cove-park": {
+   "site": {
+    "street": "6411 Oxon Hill Road",
+    "city": "Oxon Hill",
+    "state": "MD",
+    "zip": "20745",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "6411 Oxon Hill Road, Oxon Hill, MD, 20745",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "md-r16-catoctin-furnace-and-museum-of-the-ironworker": {
+   "site": {
+    "street": "12525 Catoctin Furnace Road",
+    "city": "Thurmont",
+    "state": "MD",
+    "zip": "21788",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "12525 Catoctin Furnace Road, Thurmont, MD, 21788",
+     "type": "Exact",
+     "matched": "12525 CATOCTIN FURNACE RD, THURMONT, MD, 21788",
+     "lat": 39.57498,
+     "lon": -77.432404,
+     "tiger_line_id": "657214852",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "021",
+     "tract": "751302",
+     "block": "2005",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "12525 Catoctin Furnace Road",
+    "city": "Thurmont",
+    "state": "MD",
+    "zip": "21788",
+    "from": "listing source",
+    "line": "12525 Catoctin Furnace Road, Thurmont, MD 21788"
+   },
+   "point": {
+    "lat": 39.57498,
+    "lon": -77.432404,
+    "match": "Exact"
+   }
+  },
+  "md-r16-concord-historic-site": {
+   "site": {
+    "street": "8000 Walker Mill Road",
+    "city": "District Heights",
+    "state": "MD",
+    "zip": "20747",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "8000 Walker Mill Road, District Heights, MD, 20747",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "md-r16-forging-freedom-endurance-and-escape-on-rockville-s-undergro": {
+   "site": {
+    "street": "29 Courthouse Square",
+    "city": "Rockville",
+    "state": "MD",
+    "zip": "20850",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "29 Courthouse Square, Rockville, MD, 20850",
+     "type": "Exact",
+     "matched": "29 COURTHOUSE SQ, ROCKVILLE, MD, 20850",
+     "lat": 39.084062,
+     "lon": -77.152347,
+     "tiger_line_id": "62141229",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "031",
+     "tract": "700901",
+     "block": "1010",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "29 Courthouse Square",
+    "city": "Rockville",
+    "state": "MD",
+    "zip": "20850",
+    "from": "listing source",
+    "line": "29 Courthouse Square, Rockville, MD 20850"
+   },
+   "point": {
+    "lat": 39.084062,
+    "lon": -77.152347,
+    "match": "Exact"
+   }
+  },
+  "md-r16-frederick-douglass-driving-tour-of-talbot-county": {
+   "site": {
+    "street": "11 S. Harrison Street",
+    "city": "Easton",
+    "state": "MD",
+    "zip": "21601",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "11 S. Harrison Street, Easton, MD, 21601",
+     "type": "Exact",
+     "matched": "11 S HARRISON ST, EASTON, MD, 21601",
+     "lat": 38.773689,
+     "lon": -76.074779,
+     "tiger_line_id": "68370206",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "041",
+     "tract": "960400",
+     "block": "3004",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "11 S. Harrison Street",
+    "city": "Easton",
+    "state": "MD",
+    "zip": "21601",
+    "from": "listing source",
+    "line": "11 S. Harrison Street, Easton, MD 21601"
+   },
+   "point": {
+    "lat": 38.773689,
+    "lon": -76.074779,
+    "match": "Exact"
+   }
+  },
+  "md-r16-goshen-farm": {
+   "site": {
+    "street": "1420 Cape St. Claire Road",
+    "city": "Annapolis",
+    "state": "MD",
+    "zip": "21409",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1420 Cape St. Claire Road, Annapolis, MD, 21409",
+     "type": "Exact",
+     "matched": "1420 CAPE ST CLAIRE RD, ANNAPOLIS, MD, 21409",
+     "lat": 39.035178,
+     "lon": -76.440103,
+     "tiger_line_id": "68193308",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "003",
+     "tract": "731003",
+     "block": "2018",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1420 Cape St. Claire Road",
+    "city": "Annapolis",
+    "state": "MD",
+    "zip": "21409",
+    "from": "listing source",
+    "line": "1420 Cape St. Claire Road, Annapolis, MD 21409"
+   },
+   "point": {
+    "lat": 39.035178,
+    "lon": -76.440103,
+    "match": "Exact"
+   }
+  },
+  "md-r16-harriet-tubman-statue-and-historic-marker-salisbury-universi": {
+   "site": {
+    "street": "1101 Camden Ave.",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21801",
+    "url": "https://www.visitmaryland.org/listing/attraction/harriet-tubman-statue-and-historic-marker",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1101 Camden Ave., Salisbury, MD, 21801",
+     "type": "Exact",
+     "matched": "1101 CAMDEN AVE, SALISBURY, MD, 21801",
+     "lat": 38.343874,
+     "lon": -75.609138,
+     "tiger_line_id": "656999243",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "045",
+     "tract": "010400",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1101 Camden Ave.",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21801",
+    "from": "listing source",
+    "line": "1101 Camden Ave., Salisbury, MD 21801"
+   },
+   "point": {
+    "lat": 38.343874,
+    "lon": -75.609138,
+    "match": "Exact"
+   }
+  },
+  "md-r16-hays-heighe-house": {
+   "site": {
+    "street": "401 Thomas Run Road",
+    "city": "Bel Air",
+    "state": "MD",
+    "zip": "21015",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "401 Thomas Run Road, Bel Air, MD, 21015",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "md-r16-isaac-mason-escape-site": {
+   "site": {
+    "street": "101 Spring Avenue",
+    "city": "Chestertown",
+    "state": "MD",
+    "zip": "21620",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "101 Spring Avenue, Chestertown, MD, 21620",
+     "type": "Exact",
+     "matched": "101 SPRING AVE, CHESTERTOWN, MD, 21620",
+     "lat": 39.210344,
+     "lon": -76.066477,
+     "tiger_line_id": "68337977",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "029",
+     "tract": "950300",
+     "block": "4012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "101 Spring Avenue",
+    "city": "Chestertown",
+    "state": "MD",
+    "zip": "21620",
+    "from": "listing source",
+    "line": "101 Spring Avenue, Chestertown, MD 21620"
+   },
+   "point": {
+    "lat": 39.210344,
+    "lon": -76.066477,
+    "match": "Exact"
+   }
+  },
+  "md-r16-lynching-in-wicomico-county-historic-marker": {
+   "site": {
+    "street": "101 N. Division St.",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21801",
+    "url": "https://www.visitmaryland.org/listing/history-heritage/lynching-wicomico-county-historic-marker",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "101 N. Division St., Salisbury, MD, 21801",
+     "type": "Exact",
+     "matched": "101 N DIVISION ST, SALISBURY, MD, 21801",
+     "lat": 38.365542,
+     "lon": -75.60049,
+     "tiger_line_id": "114495471",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "045",
+     "tract": "000200",
+     "block": "2034",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "101 N. Division St.",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21801",
+    "from": "listing source",
+    "line": "101 N. Division St., Salisbury, MD 21801"
+   },
+   "point": {
+    "lat": 38.365542,
+    "lon": -75.60049,
+    "match": "Exact"
+   }
+  },
+  "md-r16-mount-clare-station-b-o-railroad-museum": {
+   "site": {
+    "street": "901 W. Pratt Street",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21223",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "901 W. Pratt Street, Baltimore, MD, 21223",
+     "type": "Exact",
+     "matched": "901 W PRATT ST, BALTIMORE, MD, 21223",
+     "lat": 39.285806,
+     "lon": -76.632029,
+     "tiger_line_id": "206418182",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "510",
+     "tract": "210200",
+     "block": "2003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "901 W. Pratt Street",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21223",
+    "from": "listing source",
+    "line": "901 W. Pratt Street, Baltimore, MD 21223"
+   },
+   "point": {
+    "lat": 39.285806,
+    "lon": -76.632029,
+    "match": "Exact"
+   }
+  },
+  "md-r16-northampton-slave-quarters-and-archeological-park": {
+   "site": {
+    "street": "10915 Water Port Court",
+    "city": "Bowie",
+    "state": "MD",
+    "zip": "20721",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "10915 Water Port Court, Bowie, MD, 20721",
+     "type": "Exact",
+     "matched": "10915 WATER PORT CT, BOWIE, MD, 20721",
+     "lat": 38.903341,
+     "lon": -76.816416,
+     "tiger_line_id": "76334084",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "033",
+     "tract": "803528",
+     "block": "4000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "10915 Water Port Court",
+    "city": "Bowie",
+    "state": "MD",
+    "zip": "20721",
+    "from": "listing source",
+    "line": "10915 Water Port Court, Bowie, MD 20721"
+   },
+   "point": {
+    "lat": 38.903341,
+    "lon": -76.816416,
+    "match": "Exact"
+   }
+  },
+  "md-r16-oakley-cabin-african-american-museum-park": {
+   "site": {
+    "street": "3610 Brookeville Road",
+    "city": "Olney",
+    "state": "MD",
+    "zip": "20832",
+    "url": "https://montgomeryparks.org/parks-and-trails/oakley-cabin-african-american-museum-park/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "3610 Brookeville Road, Olney, MD, 20832",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "md-r16-old-jail-of-st-mary-s-county": {
+   "site": {
+    "street": "41625 Court House Drive",
+    "city": "Leonardtown",
+    "state": "MD",
+    "zip": "20650",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "41625 Court House Drive, Leonardtown, MD, 20650",
+     "type": "Exact",
+     "matched": "41625 COURT HOUSE DR, LEONARDTOWN, MD, 20650",
+     "lat": 38.289282,
+     "lon": -76.634302,
+     "tiger_line_id": "36644461",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "037",
+     "tract": "875400",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "41625 Court House Drive",
+    "city": "Leonardtown",
+    "state": "MD",
+    "zip": "20650",
+    "from": "listing source",
+    "line": "41625 Court House Drive, Leonardtown, MD 20650"
+   },
+   "point": {
+    "lat": 38.289282,
+    "lon": -76.634302,
+    "match": "Exact"
+   }
+  },
+  "md-r16-other-voices-of-freedom-exhibit-havre-de-grace-maritime-muse": {
+   "site": {
+    "street": "100 Lafayette Street",
+    "city": "Havre de Grace",
+    "state": "MD",
+    "zip": "21078",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "100 Lafayette Street, Havre de Grace, MD, 21078",
+     "type": "Exact",
+     "matched": "100 LAFAYETTE ST, HAVRE DE GRACE, MD, 21078",
+     "lat": 39.540628,
+     "lon": -76.085569,
+     "tiger_line_id": "191657940",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "025",
+     "tract": "306200",
+     "block": "3002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "100 Lafayette Street",
+    "city": "Havre de Grace",
+    "state": "MD",
+    "zip": "21078",
+    "from": "listing source",
+    "line": "100 Lafayette Street, Havre de Grace, MD 21078"
+   },
+   "point": {
+    "lat": 39.540628,
+    "lon": -76.085569,
+    "match": "Exact"
+   }
+  },
+  "md-r16-president-street-station-baltimore-civil-war-museum": {
+   "site": {
+    "street": "601 President Street",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21202",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "601 President Street, Baltimore, MD, 21202",
+     "type": "Exact",
+     "matched": "601 PRESIDENT ST, BALTIMORE, MD, 21202",
+     "lat": 39.284114,
+     "lon": -76.60259,
+     "tiger_line_id": "645460558",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "510",
+     "tract": "030200",
+     "block": "2011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "601 President Street",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21202",
+    "from": "listing source",
+    "line": "601 President Street, Baltimore, MD 21202"
+   },
+   "point": {
+    "lat": 39.284114,
+    "lon": -76.60259,
+    "match": "Exact"
+   }
+  },
+  "md-r16-prince-george-s-african-american-museum-cultural-center": {
+   "site": {
+    "street": "4519 Rhode Island Ave",
+    "city": "North Brentwood",
+    "state": "MD",
+    "zip": "20722",
+    "url": "https://www.visitmaryland.org/listing/performing-arts/prince-georges-african-american-museum-cultural-center",
+    "read": "2026-10-30"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4519 Rhode Island Ave, North Brentwood, MD, 20722",
+     "type": "Exact",
+     "matched": "4519 RHODE ISLAND AVE, NORTH BRENTWOOD, MD, 20722",
+     "lat": 38.943628,
+     "lon": -76.949083,
+     "tiger_line_id": "647275107",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "033",
+     "tract": "804600",
+     "block": "2014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4519 Rhode Island Ave",
+    "city": "North Brentwood",
+    "state": "MD",
+    "zip": "20722",
+    "from": "listing source",
+    "line": "4519 Rhode Island Ave, North Brentwood, MD 20722"
+   },
+   "point": {
+    "lat": 38.943628,
+    "lon": -76.949083,
+    "match": "Exact"
+   }
+  },
+  "md-r16-reddy-gray-burial-site": {
+   "site": {
+    "street": "3445 Frederick Avenue",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21229",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3445 Frederick Avenue, Baltimore, MD, 21229",
+     "type": "Exact",
+     "matched": "3445 FREDERICK AVE, BALTIMORE, MD, 21229",
+     "lat": 39.281106,
+     "lon": -76.673749,
+     "tiger_line_id": "206413833",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "510",
+     "tract": "200800",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3445 Frederick Avenue",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21229",
+    "from": "listing source",
+    "line": "3445 Frederick Avenue, Baltimore, MD 21229"
+   },
+   "point": {
+    "lat": 39.281106,
+    "lon": -76.673749,
+    "match": "Exact"
+   }
+  },
+  "md-r16-richard-potter-home-site": {
+   "site": {
+    "street": "9 N. 4th Street",
+    "city": "Denton",
+    "state": "MD",
+    "zip": "21629",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9 N. 4th Street, Denton, MD, 21629",
+     "type": "Exact",
+     "matched": "9 N 4TH ST, DENTON, MD, 21629",
+     "lat": 38.885906,
+     "lon": -75.830577,
+     "tiger_line_id": "68295973",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "011",
+     "tract": "955302",
+     "block": "2007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "9 N. 4th Street",
+    "city": "Denton",
+    "state": "MD",
+    "zip": "21629",
+    "from": "listing source",
+    "line": "9 N. 4th Street, Denton, MD 21629"
+   },
+   "point": {
+    "lat": 38.885906,
+    "lon": -75.830577,
+    "match": "Exact"
+   }
+  },
+  "md-r16-staplefort-farm-bob-manokey-escape-site": {
+   "site": {
+    "street": "2145 Key Wallace Drive",
+    "city": "Cambridge",
+    "state": "MD",
+    "zip": "21613",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2145 Key Wallace Drive, Cambridge, MD, 21613",
+     "type": "Exact",
+     "matched": "2145 KEY WALLACE DR, CAMBRIDGE, MD, 21613",
+     "lat": 38.446946,
+     "lon": -76.123437,
+     "tiger_line_id": "99653261",
+     "side": "L",
+     "state_fips": "24",
+     "county_fips": "019",
+     "tract": "970804",
+     "block": "2041",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2145 Key Wallace Drive",
+    "city": "Cambridge",
+    "state": "MD",
+    "zip": "21613",
+    "from": "listing source",
+    "line": "2145 Key Wallace Drive, Cambridge, MD 21613"
+   },
+   "point": {
+    "lat": 38.446946,
+    "lon": -76.123437,
+    "match": "Exact"
+   }
+  },
+  "md-r16-underground-railroad-experience-trail-at-woodlawn-manor": {
+   "site": {
+    "street": "16501 Norwood Road",
+    "city": "Sandy Spring",
+    "state": "MD",
+    "zip": "20860",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "16501 Norwood Road, Sandy Spring, MD, 20860",
+     "type": "Exact",
+     "matched": "16501 NORWOOD RD, SANDY SPRING, MD, 20860",
+     "lat": 39.127272,
+     "lon": -77.028064,
+     "tiger_line_id": "62089742",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "031",
+     "tract": "701316",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "16501 Norwood Road",
+    "city": "Sandy Spring",
+    "state": "MD",
+    "zip": "20860",
+    "from": "listing source",
+    "line": "16501 Norwood Road, Sandy Spring, MD 20860"
+   },
+   "point": {
+    "lat": 39.127272,
+    "lon": -77.028064,
+    "match": "Exact"
+   }
+  },
+  "md-r16-union-bethel-a-m-e-church-of-cecilton": {
+   "site": {
+    "street": "161 Church Street",
+    "city": "Cecilton",
+    "state": "MD",
+    "zip": "21913",
+    "url": "https://www.visitmaryland.org/article/maryland-network-to-freedom-sites-programs-and-tours",
+    "read": "2026-10-25"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "161 Church Street, Cecilton, MD, 21913",
+     "type": "Exact",
+     "matched": "161 CHURCH ST, CECILTON, MD, 21913",
+     "lat": 39.403145,
+     "lon": -75.870884,
+     "tiger_line_id": "187381598",
+     "side": "R",
+     "state_fips": "24",
+     "county_fips": "015",
+     "tract": "030100",
+     "block": "2022",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "161 Church Street",
+    "city": "Cecilton",
+    "state": "MD",
+    "zip": "21913",
+    "from": "listing source",
+    "line": "161 Church Street, Cecilton, MD 21913"
+   },
+   "point": {
+    "lat": 39.403145,
+    "lon": -75.870884,
+    "match": "Exact"
+   }
+  },
   "md-r8-dorchester-county-courthouse-and-beacon-of-hope-sculpture": {
    "site": {
     "street": "206 High Street",
@@ -58267,6 +61978,49 @@
    "point": {
     "lat": 42.391257,
     "lon": -82.980564,
+    "match": "Exact"
+   }
+  },
+  "mi-gamma-lambda-alpha-phi-alpha": {
+   "site": {
+    "street": "293 Eliot St",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48201",
+    "how": "street address printed on the page",
+    "url": "https://detroitalphas.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "293 Eliot St, Detroit, MI, 48201",
+     "type": "Exact",
+     "matched": "293 ELIOT ST, DETROIT, MI, 48201",
+     "lat": 42.348074,
+     "lon": -83.053798,
+     "tiger_line_id": "638745431",
+     "side": "L",
+     "state_fips": "26",
+     "county_fips": "163",
+     "tract": "517300",
+     "block": "2000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "293 Eliot St",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48201",
+    "from": "own website",
+    "line": "293 Eliot St, Detroit, MI 48201"
+   },
+   "point": {
+    "lat": 42.348074,
+    "lon": -83.053798,
     "match": "Exact"
    }
   },
@@ -62034,6 +65788,49 @@
     "match": "Exact"
    }
   },
+  "mo-archcity-defenders": {
+   "site": {
+    "street": "5939 Goodfellow Blvd",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63147",
+    "how": "street address printed on the page",
+    "url": "https://www.archcitydefenders.org/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5939 Goodfellow Blvd, St. Louis, MO, 63147",
+     "type": "Exact",
+     "matched": "5939 GOODFELLOW BLVD, SAINT LOUIS, MO, 63147",
+     "lat": 38.714326,
+     "lon": -90.254186,
+     "tiger_line_id": "107591818",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "510",
+     "tract": "107300",
+     "block": "1003",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5939 Goodfellow Blvd",
+    "city": "St. Louis",
+    "state": "MO",
+    "zip": "63147",
+    "from": "own website",
+    "line": "5939 Goodfellow Blvd, St. Louis, MO 63147"
+   },
+   "point": {
+    "lat": 38.714326,
+    "lon": -90.254186,
+    "match": "Exact"
+   }
+  },
   "mo-black-archives-of-mid-america": {
    "site": {
     "street": "1722 E. 17th Terrace",
@@ -62168,6 +65965,15 @@
    }
   },
   "mo-greater-kansas-city-black-nurses-association": {
+   "site": {
+    "street": "9409 Grandview Road",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64132",
+    "how": "street address printed on the page",
+    "url": "https://gkcbna.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "202156455",
     "NAME": "GREATER KANSAS CITY BLACK NURSES ASSOCIATION",
@@ -62197,6 +66003,38 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_mo.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "9409 Grandview Road, Kansas City, MO, 64132",
+     "type": "Exact",
+     "matched": "9409 GRANDVIEW RD, KANSAS CITY, MO, 64132",
+     "lat": 38.955999,
+     "lon": -94.551263,
+     "tiger_line_id": "91457650",
+     "side": "L",
+     "state_fips": "29",
+     "county_fips": "095",
+     "tract": "010201",
+     "block": "2020",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "9409 Grandview Road",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64132",
+    "from": "own website",
+    "line": "9409 Grandview Road, Kansas City, MO 64132"
+   },
+   "point": {
+    "lat": 38.955999,
+    "lon": -94.551263,
+    "match": "Exact"
    }
   },
   "mo-griot-museum-of-black-history": {
@@ -74980,6 +78818,177 @@
     "match": "Exact"
    }
   },
+  "nv-r16-jackson-avenue-historic-westside-business-district": {
+   "site": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "how": "street address printed on the page",
+    "url": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-history-of-black-history-month",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "495 S. Main St., Las Vegas, NV, 89101",
+     "type": "Exact",
+     "matched": "495 S MAIN ST, LAS VEGAS, NV, 89101",
+     "lat": 36.167104,
+     "lon": -115.149269,
+     "tiger_line_id": "651804189",
+     "side": "L",
+     "state_fips": "32",
+     "county_fips": "003",
+     "tract": "000700",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "from": "own website",
+    "line": "495 S. Main St., Las Vegas, NV 89101"
+   },
+   "point": {
+    "lat": 36.167104,
+    "lon": -115.149269,
+    "match": "Exact"
+   }
+  },
+  "nv-r16-my-brother-s-keeper-las-vegas-alliance": {
+   "site": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "url": "https://www.lasvegasnevada.gov/Residents/Education/My-Brothers-Keeper",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "495 S. Main St., Las Vegas, NV, 89101",
+     "type": "Exact",
+     "matched": "495 S MAIN ST, LAS VEGAS, NV, 89101",
+     "lat": 36.167104,
+     "lon": -115.149269,
+     "tiger_line_id": "651804189",
+     "side": "L",
+     "state_fips": "32",
+     "county_fips": "003",
+     "tract": "000700",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "from": "listing source",
+    "line": "495 S. Main St., Las Vegas, NV 89101"
+   },
+   "point": {
+    "lat": 36.167104,
+    "lon": -115.149269,
+    "match": "Exact"
+   }
+  },
+  "nv-r16-unlv-alliance-of-professionals-of-african-heritage": {
+   "site": {
+    "street": "4505 S. Maryland Pkwy.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89154",
+    "how": "street address printed on the page",
+    "url": "https://www.unlv.edu/caeo/alliance",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "4505 S. Maryland Pkwy., Las Vegas, NV, 89154",
+     "type": "Exact",
+     "matched": "4505 S MARYLAND PKWY, LAS VEGAS, NV, 89154",
+     "lat": 36.110002,
+     "lon": -115.137613,
+     "tiger_line_id": "658290406",
+     "side": "R",
+     "state_fips": "32",
+     "county_fips": "003",
+     "tract": "002603",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "4505 S. Maryland Pkwy.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89154",
+    "from": "own website",
+    "line": "4505 S. Maryland Pkwy., Las Vegas, NV 89154"
+   },
+   "point": {
+    "lat": 36.110002,
+    "lon": -115.137613,
+    "match": "Exact"
+   }
+  },
+  "nv-r16-zion-methodist-church": {
+   "site": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "how": "street address printed on the page",
+    "url": "https://www.lasvegasnevada.gov/Government/Initiatives/Hundred-Plan/Westside-Timeline",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "495 S. Main St., Las Vegas, NV, 89101",
+     "type": "Exact",
+     "matched": "495 S MAIN ST, LAS VEGAS, NV, 89101",
+     "lat": 36.167104,
+     "lon": -115.149269,
+     "tiger_line_id": "651804189",
+     "side": "L",
+     "state_fips": "32",
+     "county_fips": "003",
+     "tract": "000700",
+     "block": "1001",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "495 S. Main St.",
+    "city": "Las Vegas",
+    "state": "NV",
+    "zip": "89101",
+    "from": "own website",
+    "line": "495 S. Main St., Las Vegas, NV 89101"
+   },
+   "point": {
+    "lat": 36.167104,
+    "lon": -115.149269,
+    "match": "Exact"
+   }
+  },
   "nv-r6-alpha-phi-alpha-and-kappa-alpha-psi-chapters-at-unr": {
    "site": {
     "street": "1664 N. Virginia Street",
@@ -83371,6 +87380,15 @@
    }
   },
   "oh-adams-genealogical-society": {
+   "site": {
+    "street": "212 East Sparks Street",
+    "city": "West Union",
+    "state": "OH",
+    "zip": "45693",
+    "how": "street address printed on the page",
+    "url": "https://adamscolibrary.org/findinfo/genealogy",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "311011705",
     "NAME": "ADAMS COUNTY GENEALOGICAL SOCIETY INC",
@@ -83400,6 +87418,38 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_oh.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "212 East Sparks Street, West Union, OH, 45693",
+     "type": "Exact",
+     "matched": "212 E SPARKS ST, WEST UNION, OH, 45693",
+     "lat": 38.798048,
+     "lon": -83.544186,
+     "tiger_line_id": "100850959",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "001",
+     "tract": "770400",
+     "block": "2031",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "212 East Sparks Street",
+    "city": "West Union",
+    "state": "OH",
+    "zip": "45693",
+    "from": "own website",
+    "line": "212 East Sparks Street, West Union, OH 45693"
+   },
+   "point": {
+    "lat": 38.798048,
+    "lon": -83.544186,
+    "match": "Exact"
    }
   },
   "oh-adelphi-bank": {
@@ -87587,6 +91637,49 @@
     "match": "Exact"
    }
   },
+  "oh-cul-record-sealing": {
+   "site": {
+    "street": "788 Mount Vernon Avenue",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43203",
+    "how": "street address printed on the page",
+    "url": "https://www.cul.org/career-connect/re-entry-workforce-hub/record-expungement-intake-form/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "788 Mount Vernon Avenue, Columbus, OH, 43203",
+     "type": "Exact",
+     "matched": "788 MOUNT VERNON AVE, COLUMBUS, OH, 43203",
+     "lat": 39.970821,
+     "lon": -82.981155,
+     "tiger_line_id": "641122701",
+     "side": "L",
+     "state_fips": "39",
+     "county_fips": "049",
+     "tract": "003600",
+     "block": "2013",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "788 Mount Vernon Avenue",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43203",
+    "from": "own website",
+    "line": "788 Mount Vernon Avenue, Columbus, OH 43203"
+   },
+   "point": {
+    "lat": 39.970821,
+    "lon": -82.981155,
+    "match": "Exact"
+   }
+  },
   "oh-darke-county-foundation": {
    "irs_bmf": {
     "EIN": "311177601",
@@ -91538,6 +95631,49 @@
     "_street_left_out": "small group; its IRS address may be a home"
    }
   },
+  "oh-perry-county-district-library-rooms": {
+   "site": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "how": "street address printed on the page",
+    "url": "https://pcdl.org/node/102",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
+     "type": "Exact",
+     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
+     "lat": 39.713817,
+     "lon": -82.205983,
+     "tiger_line_id": "37366371",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "127",
+     "tract": "966200",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "from": "own website",
+    "line": "117 S. Jackson Street, New Lexington, OH 43764"
+   },
+   "point": {
+    "lat": 39.713817,
+    "lon": -82.205983,
+    "match": "Exact"
+   }
+  },
   "oh-perry-county-health": {
    "site": {
     "street": "2235 OH-13",
@@ -91603,6 +95739,49 @@
      "vintage": "Current_Current",
      "read": "2026-12-14"
     }
+   }
+  },
+  "oh-perry-county-ogs-collection": {
+   "site": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "how": "street address printed on the page",
+    "url": "https://www.pcdl.org/content/genealogy-local-history-collection-pcdl",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "117 S. Jackson Street, New Lexington, OH, 43764",
+     "type": "Exact",
+     "matched": "117 S JACKSON ST, NEW LEXINGTON, OH, 43764",
+     "lat": 39.713817,
+     "lon": -82.205983,
+     "tiger_line_id": "37366371",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "127",
+     "tract": "966200",
+     "block": "4017",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "117 S. Jackson Street",
+    "city": "New Lexington",
+    "state": "OH",
+    "zip": "43764",
+    "from": "own website",
+    "line": "117 S. Jackson Street, New Lexington, OH 43764"
+   },
+   "point": {
+    "lat": 39.713817,
+    "lon": -82.205983,
+    "match": "Exact"
    }
   },
   "oh-plymc-genealogy": {
@@ -93751,6 +97930,49 @@
     "lat": 41.094406,
     "lon": -80.659488,
     "match": "Non_Exact"
+   }
+  },
+  "oh-youngstown-yumadaop": {
+   "site": {
+    "street": "1327 Florencedale Ave.",
+    "city": "Youngstown",
+    "state": "OH",
+    "zip": "44505",
+    "how": "street address printed on the page",
+    "url": "https://yumadaop.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1327 Florencedale Ave., Youngstown, OH, 44505",
+     "type": "Exact",
+     "matched": "1327 FLORENCEDALE AVE, YOUNGSTOWN, OH, 44505",
+     "lat": 41.117036,
+     "lon": -80.644141,
+     "tiger_line_id": "64594258",
+     "side": "R",
+     "state_fips": "39",
+     "county_fips": "099",
+     "tract": "804000",
+     "block": "1019",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1327 Florencedale Ave.",
+    "city": "Youngstown",
+    "state": "OH",
+    "zip": "44505",
+    "from": "own website",
+    "line": "1327 Florencedale Ave., Youngstown, OH 44505"
+   },
+   "point": {
+    "lat": 41.117036,
+    "lon": -80.644141,
+    "match": "Exact"
    }
   },
   "ok-black-queer-tulsa": {
@@ -98972,6 +103194,300 @@
    "point": {
     "lat": 39.943756,
     "lon": -75.157469,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-alain-leroy-locke-historical-marker": {
+   "site": {
+    "street": "2221 S. 5th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-3F2.html",
+    "read": "2026-11-24"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2221 S. 5th St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "2221 S 5TH ST, PHILADELPHIA, PA, 19148",
+     "lat": 39.920694,
+     "lon": -75.155367,
+     "tiger_line_id": "131436656",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "004201",
+     "block": "2011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2221 S. 5th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2221 S. 5th St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.920694,
+    "lon": -75.155367,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-david-bustill-bowser-historical-marker": {
+   "site": {
+    "street": "481 N. 4th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-18D.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "481 N. 4th St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "481 N 4TH ST, PHILADELPHIA, PA, 19123",
+     "lat": 39.958476,
+     "lon": -75.145445,
+     "tiger_line_id": "131449551",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "036700",
+     "block": "1011",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "481 N. 4th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "481 N. 4th St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.958476,
+    "lon": -75.145445,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-henry-o-tanner-historical-marker": {
+   "site": {
+    "street": "2908 W. Diamond St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-1A4.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2908 W. Diamond St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "2908 W DIAMOND ST, PHILADELPHIA, PA, 19121",
+     "lat": 39.987788,
+     "lon": -75.180815,
+     "tiger_line_id": "131402013",
+     "side": "L",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "015102",
+     "block": "1007",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "2908 W. Diamond St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "2908 W. Diamond St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.987788,
+    "lon": -75.180815,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-horace-pippin-historical-marker": {
+   "site": {
+    "street": "327 W. Gay St.",
+    "city": "West Chester",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-1A0.html",
+    "read": "2026-11-07"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "327 W. Gay St., West Chester, PA, ",
+     "type": "Exact",
+     "matched": "327 W GAY ST, WEST CHESTER, PA, 19380",
+     "lat": 39.95844,
+     "lon": -75.610046,
+     "tiger_line_id": "179539571",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "029",
+     "tract": "302400",
+     "block": "1042",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "327 W. Gay St.",
+    "city": "West Chester",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "327 W. Gay St., West Chester, PA"
+   },
+   "point": {
+    "lat": 39.95844,
+    "lon": -75.610046,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-institute-for-colored-youth-historical-marker": {
+   "site": {
+    "street": "915 Bainbridge St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-37D.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "915 Bainbridge St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "915 BAINBRIDGE ST, PHILADELPHIA, PA, 19147",
+     "lat": 39.941876,
+     "lon": -75.157877,
+     "tiger_line_id": "131423986",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "001500",
+     "block": "2002",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "915 Bainbridge St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "915 Bainbridge St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.941876,
+    "lon": -75.157877,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-jessie-redmon-fauset-historical-marker": {
+   "site": {
+    "street": "1853 N. 17th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-3F1.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "1853 N. 17th St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "1853 N 17TH ST, PHILADELPHIA, PA, 19121",
+     "lat": 39.981616,
+     "lon": -75.162124,
+     "tiger_line_id": "131405909",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "015300",
+     "block": "4016",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "1853 N. 17th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "1853 N. 17th St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.981616,
+    "lon": -75.162124,
+    "match": "Exact"
+   }
+  },
+  "pa-r16-meta-v-w-fuller-historical-marker": {
+   "site": {
+    "street": "254 S. 12th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "url": "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-194.html",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "254 S. 12th St., Philadelphia, PA, ",
+     "type": "Exact",
+     "matched": "254 S 12TH ST, PHILADELPHIA, PA, 19107",
+     "lat": 39.947055,
+     "lon": -75.161015,
+     "tiger_line_id": "131423719",
+     "side": "R",
+     "state_fips": "42",
+     "county_fips": "101",
+     "tract": "000901",
+     "block": "1014",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "254 S. 12th St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "",
+    "from": "listing source",
+    "line": "254 S. 12th St., Philadelphia, PA"
+   },
+   "point": {
+    "lat": 39.947055,
+    "lon": -75.161015,
     "match": "Exact"
    }
   },
@@ -106150,6 +110666,49 @@
     "match": "Non_Exact"
    }
   },
+  "tn-black-business-association-memphis": {
+   "site": {
+    "street": "480 Dr. M.L.K. Jr Avenue",
+    "city": "Memphis",
+    "state": "TN",
+    "zip": "38126",
+    "how": "street address printed on the page",
+    "url": "https://www.bbamemphis.com/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "480 Dr. M.L.K. Jr Avenue, Memphis, TN, 38126",
+     "type": "Non_Exact",
+     "matched": "480 KING RD, MEMPHIS, TN, 38109",
+     "lat": 35.060667,
+     "lon": -90.08007,
+     "tiger_line_id": "72906774",
+     "side": "R",
+     "state_fips": "47",
+     "county_fips": "157",
+     "tract": "022220",
+     "block": "4006",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "480 Dr. M.L.K. Jr Avenue",
+    "city": "Memphis",
+    "state": "TN",
+    "zip": "38126",
+    "from": "own website",
+    "line": "480 Dr. M.L.K. Jr Avenue, Memphis, TN 38126"
+   },
+   "point": {
+    "lat": 35.060667,
+    "lon": -90.08007,
+    "match": "Non_Exact"
+   }
+  },
   "tn-blues-hall-of-fame-museum": {
    "site": {
     "street": "421 South Main Street",
@@ -107161,6 +111720,15 @@
    }
   },
   "tn-nbmbaa-memphis-chapter": {
+   "site": {
+    "street": "3475 Central Ave.",
+    "city": "Memphis",
+    "state": "TN",
+    "zip": "38111",
+    "how": "street address printed on the page",
+    "url": "https://www.nbmbaamemphis.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "621569556",
     "NAME": "NATIONAL BLACK MBA ASSOCIATION INC-MEMPHIS CHAPTER",
@@ -107190,6 +111758,38 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tn.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "3475 Central Ave., Memphis, TN, 38111",
+     "type": "Exact",
+     "matched": "3475 CENTRAL AVE, MEMPHIS, TN, 38111",
+     "lat": 35.123168,
+     "lon": -89.946504,
+     "tiger_line_id": "72915946",
+     "side": "R",
+     "state_fips": "47",
+     "county_fips": "157",
+     "tract": "007200",
+     "block": "1000",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "3475 Central Ave.",
+    "city": "Memphis",
+    "state": "TN",
+    "zip": "38111",
+    "from": "own website",
+    "line": "3475 Central Ave., Memphis, TN 38111"
+   },
+   "point": {
+    "lat": 35.123168,
+    "lon": -89.946504,
+    "match": "Exact"
    }
   },
   "tn-ncbw-chattanooga": {
@@ -109201,6 +113801,15 @@
    }
   },
   "tx-abilene-black-chamber": {
+   "site": {
+    "street": "401 Cypress St., Suite 420",
+    "city": "Abilene",
+    "state": "TX",
+    "zip": "79601",
+    "how": "street address printed on the page",
+    "url": "https://abileneblackchamber.com/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "510177821",
     "NAME": "ABILENE BLACK CHAMBER OF COMMERCE",
@@ -109230,6 +113839,38 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_tx.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "401 Cypress St., Suite 420, Abilene, TX, 79601",
+     "type": "Exact",
+     "matched": "401 CYPRESS ST, ABILENE, TX, 79601",
+     "lat": 32.4527,
+     "lon": -99.733914,
+     "tiger_line_id": "129962530",
+     "side": "R",
+     "state_fips": "48",
+     "county_fips": "441",
+     "tract": "011000",
+     "block": "1064",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "401 Cypress St., Suite 420",
+    "city": "Abilene",
+    "state": "TX",
+    "zip": "79601",
+    "from": "own website",
+    "line": "401 Cypress St., Suite 420, Abilene, TX 79601"
+   },
+   "point": {
+    "lat": 32.4527,
+    "lon": -99.733914,
+    "match": "Exact"
    }
   },
   "tx-austin-area-urban-league": {
@@ -111318,49 +115959,6 @@
    "point": {
     "lat": 33.027288,
     "lon": -96.711657,
-    "match": "Exact"
-   }
-  },
-  "tx-oak-cliff-christian-fcu": {
-   "site": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "how": "street address printed on the page",
-    "url": "https://occfcu.org/",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "1130 W. Camp Wisdom Road, Dallas, TX, 75232",
-     "type": "Exact",
-     "matched": "1130 W CAMP WISDOM RD, DALLAS, TX, 75232",
-     "lat": 32.662011,
-     "lon": -96.840538,
-     "tiger_line_id": "102952882",
-     "side": "L",
-     "state_fips": "48",
-     "county_fips": "113",
-     "tract": "011101",
-     "block": "2010",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "1130 W. Camp Wisdom Road",
-    "city": "Dallas",
-    "state": "TX",
-    "zip": "75232",
-    "from": "own website",
-    "line": "1130 W. Camp Wisdom Road, Dallas, TX 75232"
-   },
-   "point": {
-    "lat": 32.662011,
-    "lon": -96.840538,
     "match": "Exact"
    }
   },
@@ -121146,6 +125744,94 @@
     "match": "Exact"
    }
   },
+  "va-r16-mount-vernon-lives-bound-together-exhibition": {
+   "site": {
+    "street": "3200 Mount Vernon Memorial Highway",
+    "city": "Mount Vernon",
+    "state": "VA",
+    "zip": "22121",
+    "how": "schema.org address on the page",
+    "node": {
+     "@type": "EntertainmentBusiness",
+     "@id": "https://www.mountvernon.org/",
+     "image": "https://www.mountvernon.org/themes/custom/mv/apple-touch-icon-152x152.png",
+     "name": "George Washington's Mount Vernon",
+     "identifier": "https://www.mountvernon.org/",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3200 Mount Vernon Memorial Highway",
+      "addressLocality": "Mount Vernon",
+      "addressRegion": "VA",
+      "postalCode": "22121",
+      "addressCountry": "US"
+     },
+     "url": "https://www.mountvernon.org/",
+     "telephone": "+17037802000",
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "9:00 am",
+      "closes": "4:00 pm"
+     },
+     "priceRange": "10-20",
+     "founder": "Mount Vernon Ladies Association of the Union",
+     "foundingDate": "1858",
+     "numberOfEmployees": "600",
+     "taxID": "54-0564701"
+    },
+    "url": "https://www.mountvernon.org/plan-your-visit/calendar/exhibitions/lives-bound-together-slavery-at-george-washington-s-mount-vernon/",
+    "read": "2026-12-14"
+   },
+   "geocode": {
+    "site": {
+     "status": "No_Match",
+     "input": "3200 Mount Vernon Memorial Highway, Mount Vernon, VA, 22121",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   }
+  },
+  "va-r16-nsuaa-richmond-chapter": {
+   "irs_bmf": {
+    "EIN": "993520612",
+    "NAME": "NORFOLK STATE UNIVERSITY ALUMNI ASSOCIATION - RICHMOND CHAPTER",
+    "CITY": "RICHMOND",
+    "STATE": "VA",
+    "ZIP": "23260-5296",
+    "GROUP": "0000",
+    "SUBSECTION": "03",
+    "AFFILIATION": "3",
+    "CLASSIFICATION": "1000",
+    "RULING": "202407",
+    "DEDUCTIBILITY": "1",
+    "FOUNDATION": "16",
+    "ACTIVITY": "000000000",
+    "ORGANIZATION": "1",
+    "STATUS": "01",
+    "TAX_PERIOD": "202606",
+    "ASSET_CD": "0",
+    "INCOME_CD": "0",
+    "FILING_REQ_CD": "02",
+    "PF_FILING_REQ_CD": "0",
+    "ACCT_PD": "06",
+    "ASSET_AMT": "0",
+    "INCOME_AMT": "0",
+    "REVENUE_AMT": "0",
+    "NTEE_CD": "B84",
+    "SORT_NAME": "NSUAA - RICHMOND CHAPTER",
+    "_file": "https://www.irs.gov/pub/irs-soi/eo_va.csv",
+    "_street_left_out": "small group; its IRS address may be a home"
+   }
+  },
   "va-r8-appalachian-african-american-cultural-center": {
    "site": {
     "street": "230 N. Leona St.",
@@ -122696,6 +127382,15 @@
    }
   },
   "wa-black-heritage-society-of-washington-state": {
+   "site": {
+    "street": "5933 6th Ave S",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "how": "street address printed on the page",
+    "url": "https://www.bhswa.org/wordpress/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "911182509",
     "NAME": "BLACK HERITAGE SOCIETY OF WASHINGTON STATE",
@@ -122725,6 +127420,38 @@
     "SORT_NAME": "",
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wa.csv",
     "_street_left_out": "small group; its IRS address may be a home"
+   },
+   "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "5933 6th Ave S, Seattle, WA, 98108",
+     "type": "Exact",
+     "matched": "5933 6TH AVE S, SEATTLE, WA, 98108",
+     "lat": 47.549665,
+     "lon": -122.326745,
+     "tiger_line_id": "186592047",
+     "side": "R",
+     "state_fips": "53",
+     "county_fips": "033",
+     "tract": "010900",
+     "block": "2064",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    }
+   },
+   "address": {
+    "street": "5933 6th Ave S",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98108",
+    "from": "own website",
+    "line": "5933 6th Ave S, Seattle, WA 98108"
+   },
+   "point": {
+    "lat": 47.549665,
+    "lon": -122.326745,
+    "match": "Exact"
    }
   },
   "wa-byrd-barr-place": {
@@ -125558,6 +130285,15 @@
    }
   },
   "wi-urban-league-greater-madison": {
+   "site": {
+    "street": "2352 S Park St",
+    "city": "Madison",
+    "state": "WI",
+    "zip": "53713",
+    "how": "street address printed on the page",
+    "url": "https://www.ulgm.org/",
+    "read": "2026-12-14"
+   },
    "irs_bmf": {
     "EIN": "391098146",
     "NAME": "URBAN LEAGUE OF GREATER MADISON INC",
@@ -125589,6 +130325,23 @@
     "_file": "https://www.irs.gov/pub/irs-soi/eo_wi.csv"
    },
    "geocode": {
+    "site": {
+     "status": "Match",
+     "input": "2352 S Park St, Madison, WI, 53713",
+     "type": "Exact",
+     "matched": "2352 S PARK ST, MADISON, WI, 53713",
+     "lat": 43.040323,
+     "lon": -89.394092,
+     "tiger_line_id": "647209191",
+     "side": "R",
+     "state_fips": "55",
+     "county_fips": "025",
+     "tract": "001401",
+     "block": "3012",
+     "benchmark": "Public_AR_Current",
+     "vintage": "Current_Current",
+     "read": "2026-12-14"
+    },
     "bmf": {
      "status": "Match",
      "input": "2222 S PARK ST STE 200, Madison, WI, 53713",
@@ -125608,16 +130361,16 @@
     }
    },
    "address": {
-    "street": "2222 S PARK ST STE 200",
+    "street": "2352 S Park St",
     "city": "Madison",
     "state": "WI",
     "zip": "53713",
-    "from": "IRS record",
-    "line": "2222 S PARK ST STE 200, Madison, WI 53713"
+    "from": "own website",
+    "line": "2352 S Park St, Madison, WI 53713"
    },
    "point": {
-    "lat": 43.041542,
-    "lon": -89.394108,
+    "lat": 43.040323,
+    "lon": -89.394092,
     "match": "Exact"
    }
   },
@@ -126298,49 +131051,6 @@
     "lat": 42.851098,
     "lon": -106.320855,
     "match": "Exact"
-   }
-  },
-  "wy-wyoming-state-archives": {
-   "site": {
-    "street": "2301 Central Avenue",
-    "city": "Cheyenne",
-    "state": "WY",
-    "zip": "82002",
-    "how": "street address printed on the page",
-    "url": "https://wyospcr.wyo.gov/index.php/our-programs/wyoming-state-archives",
-    "read": "2026-12-14"
-   },
-   "geocode": {
-    "site": {
-     "status": "Match",
-     "input": "2301 Central Avenue, Cheyenne, WY, 82002",
-     "type": "Non_Exact",
-     "matched": "2301 CENTRAL AVE, CHEYENNE, WY, 82001",
-     "lat": 41.139394,
-     "lon": -104.818137,
-     "tiger_line_id": "160149339",
-     "side": "R",
-     "state_fips": "56",
-     "county_fips": "021",
-     "tract": "000702",
-     "block": "1001",
-     "benchmark": "Public_AR_Current",
-     "vintage": "Current_Current",
-     "read": "2026-12-14"
-    }
-   },
-   "address": {
-    "street": "2301 Central Avenue",
-    "city": "Cheyenne",
-    "state": "WY",
-    "zip": "82002",
-    "from": "own website",
-    "line": "2301 Central Avenue, Cheyenne, WY 82002"
-   },
-   "point": {
-    "lat": 41.139394,
-    "lon": -104.818137,
-    "match": "Non_Exact"
    }
   },
   "youngstown-east-side-east-library": {
