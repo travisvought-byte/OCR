@@ -2993,5 +2993,715 @@
   "url": "https://ashevillelinksinc.org/",
   "source": "https://ashevillelinksinc.org/?p=203",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-spring-hope-historical-association-and-museum",
+  "name": "Spring Hope Historical Association and Museum",
+  "place": "Spring Hope, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A local history museum the NC African American Heritage Commission lists among the state's African American history museums, at 400 W. Main Street. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check its website for hours and admission before you go.",
+  "phone": "",
+  "url": "https://www.springhopemuseum.com/",
+  "source": "https://aahc.nc.gov/places/history-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "400 W. Main Street",
+   "city": "Spring Hope",
+   "state": "NC",
+   "zip": "27804"
+  }
+ },
+ {
+  "id": "nc-r13-north-carolina-baseball-museum",
+  "name": "North Carolina Baseball Museum",
+  "place": "Wilson, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A baseball museum the NC African American Heritage Commission lists among the state's African American history museums, at 300 Stadium St. SW. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check the commission's listing for the museum's link, and confirm hours before visiting.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/places/history-museums",
+  "source": "https://aahc.nc.gov/places/history-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "300 Stadium St. SW",
+   "city": "Wilson",
+   "state": "NC",
+   "zip": "27893"
+  }
+ },
+ {
+  "id": "nc-r13-north-carolina-museum-of-history",
+  "name": "North Carolina Museum of History",
+  "place": "Raleigh, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The state history museum, which the NC African American Heritage Commission lists among museums with African American history content, at 5 E. Edenton St. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check its website for hours and admission before you go.",
+  "phone": "",
+  "url": "https://www.ncmuseumofhistory.org/",
+  "source": "https://aahc.nc.gov/places/history-museums",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "5 E. Edenton St.",
+   "city": "Raleigh",
+   "state": "NC",
+   "zip": "27601"
+  }
+ },
+ {
+  "id": "nc-r13-latibah-collard-green-museum-digital-museum",
+  "name": "LATIBAH Collard Green Museum (digital museum)",
+  "place": "North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An online museum the NC African American Heritage Commission lists among North Carolina's African American history museums. The listing gives no physical location.",
+  "who": "Anyone interested in North Carolina African American foodways and history",
+  "start": "Visit it online through the commission's listing.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/places/history-museums",
+  "source": "https://aahc.nc.gov/places/history-museums",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-historic-edenton-state-historic-site",
+  "name": "Historic Edenton State Historic Site",
+  "place": "Edenton, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site at 108 N. Broad St. that the NC African American Heritage Commission lists among African American historic sites. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check its website for hours and admission before you go.",
+  "phone": "",
+  "url": "https://historicsites.nc.gov/all-sites/historic-edenton",
+  "source": "https://aahc.nc.gov/places/historic-sites",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "108 N. Broad St.",
+   "city": "Edenton",
+   "state": "NC",
+   "zip": "27932"
+  }
+ },
+ {
+  "id": "nc-r13-historic-halifax-state-historic-site",
+  "name": "Historic Halifax State Historic Site",
+  "place": "Halifax, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site at 25 St. David Street that the NC African American Heritage Commission lists among African American historic sites. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check its website for hours and admission before you go.",
+  "phone": "",
+  "url": "https://historicsites.nc.gov/all-sites/historic-halifax",
+  "source": "https://aahc.nc.gov/places/historic-sites",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "25 St. David Street",
+   "city": "Halifax",
+   "state": "NC",
+   "zip": "27839"
+  }
+ },
+ {
+  "id": "nc-r13-brunswick-town-fort-anderson-state-historic-site",
+  "name": "Brunswick Town/Fort Anderson State Historic Site",
+  "place": "Winnabow, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site at 8884 St Phillips Rd. SE that the NC African American Heritage Commission lists among African American historic sites; the commission's Africa to Carolina project names Brunswick as a port where enslaved Africans arrived. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check its website for hours and admission before you go.",
+  "phone": "",
+  "url": "https://historicsites.nc.gov/all-sites/brunswick-town-fort-anderson",
+  "source": "https://aahc.nc.gov/places/historic-sites",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8884 St Phillips Rd. SE",
+   "city": "Winnabow",
+   "state": "NC",
+   "zip": "28479"
+  }
+ },
+ {
+  "id": "nc-r13-boyette-slave-house-and-schoolhouse",
+  "name": "Boyette Slave House and Schoolhouse",
+  "place": "Kenly, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A slave house and schoolhouse the NC African American Heritage Commission lists among African American historic sites, at NC Hwy 222 and Glendale Rd., tied to the Tobacco Farm Life Museum. The commission marks it as offering partial African American interpretation.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check the commission's listing for the museum's link, and confirm hours before visiting.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/places/historic-sites",
+  "source": "https://aahc.nc.gov/places/historic-sites",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-red-springs-historical-commission-museum",
+  "name": "Red Springs Historical Commission & Museum",
+  "place": "Red Springs, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A local museum at 506 E 4th Ave. that the NC African American Heritage Commission lists among the state's African American historic sites.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Contact the town or museum to confirm visiting hours.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/places/historic-sites",
+  "source": "https://aahc.nc.gov/places/historic-sites",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "506 E 4th Ave.",
+   "city": "Red Springs",
+   "state": "NC",
+   "zip": "28377"
+  }
+ },
+ {
+  "id": "nc-r13-william-b-umstead-state-park",
+  "name": "William B. Umstead State Park",
+  "place": "Raleigh, North Carolina",
+  "need": "gather",
+  "also": [],
+  "what": "A state park at 8801 Glenwood Ave. that the NC African American Heritage Commission lists among historically African American parks in North Carolina.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check the state parks website for hours and trail conditions.",
+  "phone": "",
+  "url": "https://www.ncparks.gov/william-b-umstead-state-park",
+  "source": "https://aahc.nc.gov/places/parks",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "8801 Glenwood Ave.",
+   "city": "Raleigh",
+   "state": "NC",
+   "zip": "27617"
+  }
+ },
+ {
+  "id": "nc-r13-dismal-swamp-state-park",
+  "name": "Dismal Swamp State Park",
+  "place": "South Mills, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state park at 2294 U.S. 17 N.; the NC Department of Natural and Cultural Resources says its landscape witnessed the Underground Railroad.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Check the park's page for hours and programs.",
+  "phone": "",
+  "url": "https://www.dncr.nc.gov/place-finder/dismal-swamp-state-park",
+  "source": "https://www.dncr.nc.gov/visit/DNCR-Sites",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2294 U.S. 17 N.",
+   "city": "South Mills",
+   "state": "NC",
+   "zip": "27976"
+  }
+ },
+ {
+  "id": "nc-r13-raleigh-black-history-walking-tours",
+  "name": "Raleigh Black History Walking Tours",
+  "place": "Raleigh, North Carolina",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "City of Raleigh walking tours of the Third Ward, Black Wall Street, historic churches and Dr. M.T. Pope's neighborhood. All tours meet at the Pope House Museum, 511 South Wilmington Street.",
+  "who": "Raleigh residents, schools and visitors",
+  "start": "Check the city's page for tour dates and sign-up.",
+  "phone": "919-996-4190",
+  "url": "https://raleighnc.gov/parks-and-recreation/news/raleigh-black-history-walking-tours",
+  "source": "https://raleighnc.gov/parks-and-recreation/news/raleigh-black-history-walking-tours",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "511 South Wilmington Street",
+   "city": "Raleigh",
+   "state": "NC",
+   "zip": "27601"
+  }
+ },
+ {
+  "id": "nc-r13-oberlin-village",
+  "name": "Oberlin Village",
+  "place": "Raleigh, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An African American community founded after the Civil War on the edge of Raleigh, as the City of Raleigh describes it; the city runs an Emancipation Day trolley tour of the village.",
+  "who": "Raleigh residents, schools and visitors",
+  "start": "Check the city's page for the Oberlin Village trolley tour schedule.",
+  "phone": "",
+  "url": "https://raleighnc.gov/parks-and-recreation/news/emancipation-day-trolley-oberlin-village-tour",
+  "source": "https://raleighnc.gov/parks-and-recreation/news/emancipation-day-trolley-oberlin-village-tour",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-blair-park-municipal-golf-course-nc-civil-rights-trail",
+  "name": "Blair Park Municipal Golf Course (NC Civil Rights Trail)",
+  "place": "High Point, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An NC Civil Rights Trail entry: in December 1954 Black doctors denied use of High Point's Blair Park course left greens fees and played anyway, pushing the city to open the course to Black golfers in 1956.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Read the trail entry for the full history.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/blair-park-municipal-golf-course",
+  "source": "https://aahc.nc.gov/blair-park-municipal-golf-course",
+  "checked": "2026-11-28"
+ },
+ {
+  "id": "nc-r13-cameron-village-sit-ins-nc-civil-rights-trail",
+  "name": "Cameron Village Sit-Ins (NC Civil Rights Trail)",
+  "place": "Raleigh, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An NC Civil Rights Trail entry on February 10, 1960, when about 130 Black students, reportedly from Shaw and St. Augustine's, sought service at eight Raleigh businesses, including the Cameron Village Woolworth's.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Read the trail entry for the full history.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/cameron-village-sit-ins-february-10-1960",
+  "source": "https://aahc.nc.gov/cameron-village-sit-ins-february-10-1960",
+  "checked": "2026-11-01"
+ },
+ {
+  "id": "nc-r13-greensboro-six-nc-civil-rights-trail",
+  "name": "Greensboro Six (NC Civil Rights Trail)",
+  "place": "Greensboro, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An NC Civil Rights Trail entry on December 7, 1955, when six Black men were arrested for playing the city-owned Gillespie Park golf course, which was leased as a private club; a judge later found the lease invalid.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Read the trail entry for the full history.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/greensboro-six-december-7-1955",
+  "source": "https://aahc.nc.gov/greensboro-six-december-7-1955",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "nc-r13-james-h-jones-nc-civil-rights-trail",
+  "name": "James H. Jones (NC Civil Rights Trail)",
+  "place": "Northampton County, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An NC Civil Rights Trail entry on a Northampton County parent leader who organized around voter registration and schools, helped design the county's 1969 school integration plan, and in 1971 became its first Black school board member.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Read the trail entry for the full history.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/nc-civil-rights-trail/nc-civil-rights-virtual-trail/james-h-jones-1916-1984",
+  "source": "https://aahc.nc.gov/programs/nc-civil-rights-trail/nc-civil-rights-virtual-trail/james-h-jones-1916-1984",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-johnson-v-branch-nc-civil-rights-trail",
+  "name": "Johnson v. Branch (NC Civil Rights Trail)",
+  "place": "Enfield, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An NC Civil Rights Trail entry on a 1966 lawsuit by a teacher at the all-Black Thomas S. Inborden High School in Enfield, whose job was threatened over her civil rights work; the case bore on Black teachers across the South.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Read the trail entry for the full history.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/johnson-v-branch-1966",
+  "source": "https://aahc.nc.gov/johnson-v-branch-1966",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "nc-r13-raleigh-green-book-hub",
+  "name": "Raleigh Green Book Hub",
+  "place": "Raleigh, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: Hall's Beauty Parlor, Capital Cab Company, New York Cafe, G&M Tailoring and Peter & Mike Grill. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-rocky-mount-green-book-hub",
+  "name": "Rocky Mount Green Book Hub",
+  "place": "Rocky Mount, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: Lincoln Park Restaurant and Motel, John Wimberly Tailor, City Barber Shop, Wright's Chick-Shack Motel and Shaw's Service Station. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-wilmington-green-book-hub-murphy-hotel",
+  "name": "Wilmington Green Book Hub: Murphy Hotel",
+  "place": "Wilmington, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: the Murphy Hotel, Ollie's Restaurant, Gertrude's and LeMae beauty parlors, Greyhound Taxi and Johnson's Barber Shop on Castle Street. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-wilmington-green-book-hub-paynes-tourist-home",
+  "name": "Wilmington Green Book Hub: Paynes Tourist Home",
+  "place": "Wilmington, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: Paynes Tourist Home, Johnson's and Hill's restaurants, and Beth's, Germany's and Lezora's beauty parlors. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-fayetteville-downtown-green-book-hub",
+  "name": "Fayetteville Downtown Green Book Hub",
+  "place": "Fayetteville, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: Royal and Modiste beauty parlors, Silver Grill and Big Busters Tavern. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-greensboro-green-book-hub",
+  "name": "Greensboro Green Book Hub",
+  "place": "Greensboro, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: the Plaza Manor Hotel, the Magnolia Hotel and Harris East End Gulf Service Station. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-asheville-green-book-hub",
+  "name": "Asheville Green Book Hub",
+  "place": "Asheville, North Carolina",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cluster of Negro Motorist Green Book listings mapped by the NC African American Heritage Commission: Wilson's Barber Shop, Palace Grill and Wilson's Tavern. The commission says these sites were standing when the project began in 2020 but some have since been demolished.",
+  "who": "North Carolina families, schools and visitors",
+  "start": "Use the commission's Green Book hubs map to find the sites.",
+  "phone": "",
+  "url": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "source": "https://aahc.nc.gov/programs/green-book-project/nc-and-sc-green-book-hubs/nc-green-book-hubs",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nc-r13-phi-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Phi Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Raleigh, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Raleigh, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Raleigh area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-alpha-pi-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Alpha Pi Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Winston-Salem, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Winston-Salem, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Winston-Salem area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-beta-theta-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Beta Theta Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Durham, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Durham, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Durham area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-beta-nu-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Beta Nu Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Charlotte, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Charlotte, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Charlotte area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-beta-mu-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Beta Mu Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Salisbury, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Salisbury, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Salisbury area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-gamma-kappa-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Gamma Kappa Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Wilmington, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Wilmington, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Wilmington area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-epsilon-rho-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Epsilon Rho Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Fayetteville, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Fayetteville, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Fayetteville area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-epsilon-chi-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Epsilon Chi Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Elizabeth City, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Elizabeth City, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Elizabeth City area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-zeta-eta-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Zeta Eta Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Greenville, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Greenville, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Greenville area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-theta-omicron-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Theta Omicron Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Goldsboro, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Goldsboro, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Goldsboro area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-epsilon-sigma-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Epsilon Sigma Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Rocky Mount, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Rocky Mount, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Rocky Mount area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-nu-iota-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Nu Iota Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Kinston, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Kinston, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Kinston area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-rho-alpha-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Rho Alpha Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Jacksonville, North Carolina",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Alpha Phi Alpha Fraternity in Jacksonville, listed on the North Carolina District's chapter roster.",
+  "who": "College-educated men and community members in the Jacksonville area",
+  "start": "Check the North Carolina District's site for chapter contacts and community programs.",
+  "phone": "",
+  "url": "https://ncalphas.org/anca-chapters/",
+  "source": "https://ncalphas.org/anca-chapters/",
+  "checked": "2026-11-05"
+ },
+ {
+  "id": "nc-r13-greensboro-medical-society",
+  "name": "Greensboro Medical Society",
+  "place": "Greensboro, North Carolina",
+  "need": "health",
+  "also": [],
+  "what": "An active local component society of the Old North State Medical Society, serving Greensboro and the Triad, including High Point and Burlington.",
+  "who": "Black physicians and health professionals in Greensboro and the Triad, including High Point and Burlington",
+  "start": "See the Old North State Medical Society's component societies page for the society's website.",
+  "phone": "",
+  "url": "https://onsms.org/component-societies/",
+  "source": "https://onsms.org/component-societies/",
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "nc-r13-durham-academy-of-medicine-dentistry-and-pharmacy",
+  "name": "Durham Academy of Medicine, Dentistry and Pharmacy",
+  "place": "Durham, North Carolina",
+  "need": "health",
+  "also": [],
+  "what": "An active local component society of the Old North State Medical Society, serving Durham, Chapel Hill and nearby counties.",
+  "who": "Black physicians and health professionals in Durham, Chapel Hill and nearby counties",
+  "start": "See the Old North State Medical Society's component societies page for how to reach it.",
+  "phone": "",
+  "url": "https://onsms.org/component-societies/",
+  "source": "https://onsms.org/component-societies/",
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "nc-r13-charlotte-medical-pharmaceutical-society",
+  "name": "Charlotte Medical & Pharmaceutical Society",
+  "place": "Charlotte, North Carolina",
+  "need": "health",
+  "also": [],
+  "what": "An active local component society of the Old North State Medical Society, serving Charlotte.",
+  "who": "Black physicians and health professionals in Charlotte",
+  "start": "See the Old North State Medical Society's component societies page for the society's website.",
+  "phone": "",
+  "url": "https://onsms.org/component-societies/",
+  "source": "https://onsms.org/component-societies/",
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "nc-r13-twin-city-medical-society",
+  "name": "Twin City Medical Society",
+  "place": "Winston-Salem, North Carolina",
+  "need": "health",
+  "also": [],
+  "what": "An active local component society of the Old North State Medical Society, serving Winston-Salem and Forsyth County.",
+  "who": "Black physicians and health professionals in Winston-Salem and Forsyth County",
+  "start": "See the Old North State Medical Society's component societies page for the society's website.",
+  "phone": "",
+  "url": "https://onsms.org/component-societies/",
+  "source": "https://onsms.org/component-societies/",
+  "checked": "2026-12-11"
+ },
+ {
+  "id": "nc-r13-l-a-scruggs-medical-society",
+  "name": "L.A. Scruggs Medical Society",
+  "place": "Raleigh, North Carolina",
+  "need": "health",
+  "also": [],
+  "what": "An active local component society of the Old North State Medical Society, serving Raleigh and Wake County.",
+  "who": "Black physicians and health professionals in Raleigh and Wake County",
+  "start": "See the Old North State Medical Society's component societies page for the society's website.",
+  "phone": "",
+  "url": "https://onsms.org/component-societies/",
+  "source": "https://onsms.org/component-societies/",
+  "checked": "2026-12-11"
  }
 ]

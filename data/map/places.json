@@ -3488,6 +3488,7 @@
 "Montezuma"
 ]
 ],
+"GA|Moreland, Georgia": [],
 "GA|Morrow, Georgia": [
 [
 33.5832,
@@ -6460,6 +6461,13 @@
 "Muskegon"
 ]
 ],
+"MI|Niles, Michigan": [
+[
+41.8298,
+-86.2542,
+"Niles"
+]
+],
 "MI|Oak Park, Michigan": [
 [
 42.4595,
@@ -7748,6 +7756,13 @@
 "Kannapolis"
 ]
 ],
+"NC|Kenly, North Carolina": [
+[
+35.5963,
+-78.1242,
+"Kenly"
+]
+],
 "NC|Kernersville, North Carolina": [
 [
 36.1199,
@@ -7884,6 +7899,7 @@
 "North Topsail Beach"
 ]
 ],
+"NC|Northampton County, North Carolina": [],
 "NC|Oxford, North Carolina": [
 [
 36.3107,
@@ -7945,6 +7961,13 @@
 "Raleigh"
 ]
 ],
+"NC|Red Springs, North Carolina": [
+[
+34.8152,
+-79.1831,
+"Red Springs"
+]
+],
 "NC|Roanoke Rapid, North Carolina": [],
 "NC|Robersonville, North Carolina": [
 [
@@ -7994,6 +8017,14 @@
 35.2923,
 -81.5357,
 "Shelby"
+]
+],
+"NC|South Mills, North Carolina": [],
+"NC|Spring Hope, North Carolina": [
+[
+35.9451,
+-78.1119,
+"Spring Hope"
 ]
 ],
 "NC|Spring Lake, North Carolina": [
@@ -8109,6 +8140,7 @@
 "Wingate"
 ]
 ],
+"NC|Winnabow, North Carolina": [],
 "NC|Winston Salem, North Carolina": [
 [
 35.6987,
@@ -9237,6 +9269,13 @@
 "Cambria Heights"
 ]
 ],
+"NY|Cayuga County, New York": [
+[
+42.919,
+-76.7263,
+"Cayuga"
+]
+],
 "NY|Center Moriches, New York": [
 [
 40.8004,
@@ -9256,6 +9295,13 @@
 41.1595,
 -73.7648,
 "Chappaqua"
+]
+],
+"NY|Chautauqua County, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Clifton Park, New York": [
@@ -9412,6 +9458,13 @@
 "Highland"
 ]
 ],
+"NY|Highland, New York": [
+[
+41.7209,
+-73.9601,
+"Highland"
+]
+],
 "NY|Hilton, New York": [
 [
 43.2881,
@@ -9496,6 +9549,13 @@
 "Kingston"
 ]
 ],
+"NY|Lake Placid, New York": [
+[
+44.2796,
+-73.982,
+"Lake Placid"
+]
+],
 "NY|Lakeview, New York": [
 [
 42.432,
@@ -9515,6 +9575,13 @@
 40.6157,
 -73.7296,
 "Lawrence"
+]
+],
+"NY|Lloyd Harbor, New York": [
+[
+40.9034,
+-73.4598,
+"Lloyd Harbor"
 ]
 ],
 "NY|Long Island, New York": [
@@ -9854,6 +9921,13 @@
 "New York City"
 ]
 ],
+"NY|Saratoga Springs, New York": [
+[
+43.0831,
+-73.7846,
+"Saratoga Springs"
+]
+],
 "NY|Scarsdale, New York": [
 [
 41.0051,
@@ -10000,6 +10074,13 @@
 40.6643,
 -73.7085,
 "Valley Stream"
+]
+],
+"NY|Volney, New York": [
+[
+43.3428,
+-76.3577,
+"Volney"
 ]
 ],
 "NY|Wappingers FL, New York": [
@@ -10361,6 +10442,13 @@
 "West Chester"
 ]
 ],
+"PA|Christiana, Pennsylvania": [
+[
+39.9548,
+-75.9969,
+"Christiana"
+]
+],
 "PA|Columbia, Pennsylvania": [
 [
 40.0337,
@@ -10610,6 +10698,13 @@
 40.4406,
 -79.9959,
 "Pittsburgh"
+]
+],
+"PA|Reading, Pennsylvania": [
+[
+40.3357,
+-75.9269,
+"Reading"
 ]
 ],
 "PA|Scranton, Pennsylvania": [
@@ -11860,6 +11955,13 @@
 "Elgin"
 ]
 ],
+"TX|Ennis, Texas": [
+[
+32.3293,
+-96.6253,
+"Ennis"
+]
+],
 "TX|Forney, Texas": [
 [
 32.7482,
@@ -12150,6 +12252,13 @@
 "Mexia"
 ]
 ],
+"TX|Midland, Texas": [
+[
+31.9974,
+-102.0779,
+"Midland"
+]
+],
 "TX|Missouri City, Texas": [
 [
 29.6186,
@@ -12176,6 +12285,13 @@
 33.4598,
 -94.4155,
 "New Boston"
+]
+],
+"TX|Odessa, Texas": [
+[
+31.8457,
+-102.3676,
+"Odessa"
 ]
 ],
 "TX|Pearland, Texas": [
@@ -12313,6 +12429,13 @@
 ],
 "TX|Shankleville, Texas": [],
 "TX|Sheffield, Texas": [],
+"TX|Sierra Blanca, Texas": [
+[
+31.1746,
+-105.3572,
+"Sierra Blanca"
+]
+],
 "TX|Southlake, Texas": [
 [
 32.9412,
@@ -12408,6 +12531,7 @@
 "Wichita Falls"
 ]
 ],
+"TX|Williamson County, Texas": [],
 "TX|Wylie, Texas": [
 [
 33.0151,

@@ -4919,5 +4919,630 @@
   "url": "https://gatecityjudicial.org/",
   "source": "https://gatecityjudicial.org/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-macon-terminal-station",
+  "name": "Macon Terminal Station",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1916 rail station where segregation-era signs such as the 'Colored Waiting Room' were kept as a reminder of the past. Visit Macon lists it on its African American heritage page; the city now uses it as an event venue.",
+  "who": "Middle Georgia families, schools and visitors",
+  "start": "Check Visit Macon for visiting and event details.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-cotton-avenue-district",
+  "name": "Cotton Avenue District",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "For more than 100 years this was a main street of Black-owned businesses in Macon, tied to figures such as Jefferson Long, the first Black member of the U.S. House. Visit Macon places it near D.T. Walton Way and Forsyth Street.",
+  "who": "Middle Georgia families, schools and visitors",
+  "start": "Walk the district with the Cotton Avenue District walking tour brochure from Historic Macon Foundation.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-pleasant-hill-historic-district",
+  "name": "Pleasant Hill Historic District",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "One of the first Black neighborhoods listed on the National Register of Historic Places, including Little Richard's childhood home. Visit Macon notes its ties to Black artists, educators and civil rights leaders.",
+  "who": "Middle Georgia families, schools and visitors",
+  "start": "Plan a walk through the neighborhood using Visit Macon's heritage page.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-linwood-cemetery",
+  "name": "Linwood Cemetery",
+  "place": "Macon, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic African American cemetery founded in 1894 and the resting place of many prominent Maconites. Visit Macon places it on Walnut Street.",
+  "who": "Families researching Middle Georgia ancestors, and visitors",
+  "start": "Visit during daylight hours and check Visit Macon for directions.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-holsey-temple-cme-church",
+  "name": "Holsey Temple CME Church",
+  "place": "Macon, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "An African American congregation of more than 150 years that rebuilt in brick after fire and tornadoes, keeping its original pews and windows. Visit Macon lists it on its African American heritage page.",
+  "who": "Macon worshippers and heritage visitors",
+  "start": "Contact the church before visiting for service times.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-first-baptist-church-macon",
+  "name": "First Baptist Church (Macon)",
+  "place": "Macon, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "Considered Macon's oldest African American church, founded in 1835 and at its current location since 1897. Visit Macon lists it on its African American heritage page.",
+  "who": "Macon worshippers and heritage visitors",
+  "start": "Contact the church before visiting for service times.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-pan-african-festival-of-georgia",
+  "name": "Pan African Festival of Georgia",
+  "place": "Macon, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Macon festival celebrating African influences from around the world. Visit Macon lists it on its African American heritage page.",
+  "who": "Middle Georgia families and visitors",
+  "start": "Check Visit Macon's event listing for the next festival dates.",
+  "phone": "",
+  "url": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "source": "https://visitmacon.org/things-to-do/history/african-american-heritage/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-springfield-village-park",
+  "name": "Springfield Village Park",
+  "place": "Augusta, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2.5-acre park next to Springfield Baptist Church that Visit Augusta includes on its Augusta Black History Pass and describes as a hub for Black history in Augusta. Visit Augusta lists it at 1200 Reynolds Street.",
+  "who": "Augusta families, schools and visitors",
+  "start": "Visit the park and use the free Augusta Black History Pass to plan nearby stops.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/augusta-black-history-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/augusta-black-history-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1200 Reynolds Street",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-hot-corner",
+  "name": "Hot Corner",
+  "place": "Athens, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An early center of Black commerce in Athens, including the dental office of Ida May Hiram, the first African American woman to pass the Georgia Dental Board exams. Visit Athens places it at the corner of Washington and Hull Streets, where a 2019 'Hot Corner Legacy' mural honors its history.",
+  "who": "Athens families, students and visitors",
+  "start": "Visit the corner and mural, or book a group tour through Historic Athens.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28"
+ },
+ {
+  "id": "ga-r13-first-african-methodist-episcopal-church-athens",
+  "name": "First African Methodist Episcopal Church (Athens)",
+  "place": "Athens, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "An AME congregation established in 1866 that Visit Athens lists on its Black heritage page at 521 N. Hull St.",
+  "who": "Athens worshippers and heritage visitors",
+  "start": "Contact the church before visiting for service times.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28",
+  "given_address": {
+   "street": "521 N. Hull St.",
+   "city": "Athens",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-athens-high-and-industrial-school",
+  "name": "Athens High and Industrial School",
+  "place": "Athens, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1913 as Georgia's first four-year high school for African American students. Visit Athens lists the site at 496 Reese St.",
+  "who": "Athens families, alumni and visitors",
+  "start": "See the site on a Historic Athens group tour or Visit Athens's Black heritage page.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28",
+  "given_address": {
+   "street": "496 Reese St.",
+   "city": "Athens",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-frank-t-nixon-and-solomon-nixon-sr-historical-marker",
+  "name": "Frank T. Nixon and Solomon Nixon, Sr. historical marker",
+  "place": "Tifton, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Georgia Civil Rights Trail marker on a father and son whose Tifton funeral home, motel and other businesses served Black residents of southwest Georgia and supported civil rights and voter registration work. The Georgia Historical Society places it at the Frank and Solomon Nixon Funeral Home, 2700 S Park Avenue.",
+  "who": "South Georgia families, schools and visitors",
+  "start": "Read the marker text on the Georgia Historical Society page before visiting.",
+  "phone": "",
+  "url": "https://www.georgiahistory.com/ghmi_marker_updated/frank-t-nixon-1895-1996-and-solomon-nixon-sr-1928-1993/",
+  "source": "https://www.georgiahistory.com/ghmi_marker_updated/frank-t-nixon-1895-1996-and-solomon-nixon-sr-1928-1993/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2700 S Park Avenue",
+   "city": "Tifton",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-the-riot-of-may-11-12-1970-historical-marker",
+  "name": "The Riot of May 11-12, 1970 historical marker",
+  "place": "Augusta, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2020 Georgia Civil Rights Trail marker on the Augusta uprising that followed the jail death of 16-year-old Charles Oatman, when Black residents gathered to demand an investigation. The Georgia Historical Society places it at the entrance to the Augusta-Richmond County Municipal Building.",
+  "who": "Augusta families, schools and visitors",
+  "start": "Read the marker text on the Georgia Historical Society page before visiting.",
+  "phone": "",
+  "url": "https://www.georgiahistory.com/ghmi_marker_updated/the-riot-of-may-11-12-1970/",
+  "source": "https://www.georgiahistory.com/ghmi_marker_updated/the-riot-of-may-11-12-1970/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-denna-strickland-and-estella-strickland-historical-marker",
+  "name": "Denna Strickland and Estella Strickland historical marker",
+  "place": "Moreland, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2026 Georgia Civil Rights Trail marker on a Black mother and daughter killed in their Coweta County home in 1932, a crime for which no one was charged. The Georgia Historical Society places it at Mt. Calvary Baptist Church Cemetery on Cecil Hunter Road near Bear Creek Road.",
+  "who": "Coweta County families, schools and visitors",
+  "start": "Read the marker text on the Georgia Historical Society page before visiting.",
+  "phone": "",
+  "url": "https://www.georgiahistory.com/ghmi_marker_updated/denna-strickland-and-estella-strickland-d-1932/",
+  "source": "https://www.georgiahistory.com/ghmi_marker_updated/denna-strickland-and-estella-strickland-d-1932/",
+  "checked": "2026-10-03"
+ },
+ {
+  "id": "ga-r13-savannah-high-school-historical-marker",
+  "name": "Savannah High School historical marker",
+  "place": "Savannah, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 2002 marker noting that in 1963 the NAACP chose twelve Black students to desegregate Savannah High, one of the first two Chatham County schools to desegregate. The Georgia Historical Society places it at 500 Washington Avenue.",
+  "who": "Savannah families, schools and visitors",
+  "start": "Read the marker text on the Georgia Historical Society page before visiting.",
+  "phone": "",
+  "url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-high-school/",
+  "source": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-high-school/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "500 Washington Avenue",
+   "city": "Savannah",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-historic-hamilton-plantation-cabins-and-grounds",
+  "name": "Historic Hamilton Plantation Cabins and Grounds",
+  "place": "St. Simons Island, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Preserved plantation cabins and grounds that the Golden Isles visitors bureau lists on its African American history page as tied to the area's African American history.",
+  "who": "Coastal Georgia families, schools and visitors",
+  "start": "Check the Golden Isles listing for visiting details.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-harrington-school-house",
+  "name": "Harrington School House",
+  "place": "St. Simons Island, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic schoolhouse on St. Simons Island that the Golden Isles visitors bureau names as a site with a significant role in African American history.",
+  "who": "Coastal Georgia families, schools and visitors",
+  "start": "Check the Golden Isles African American history page for visiting details.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-georgia-sea-island-singers",
+  "name": "Georgia Sea Island Singers",
+  "place": "St. Simons Island, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A performing group that has preserved and shared the songs and heritage of the Sea Islands across the U.S. and abroad. The Golden Isles visitors bureau features it on its African American history page.",
+  "who": "Audiences, schools and event organizers",
+  "start": "Check the Golden Isles page for performance information.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-georgia-sea-island-festival",
+  "name": "Georgia Sea Island Festival",
+  "place": "St. Simons Island, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "An annual June celebration of African American music, food and crafts of the coastal barrier islands, held for nearly 30 years according to the Golden Isles visitors bureau.",
+  "who": "Coastal Georgia families and visitors",
+  "start": "Check the Golden Isles events calendar for this year's festival date.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-abbott-monument-at-fort-frederica",
+  "name": "Abbott Monument at Fort Frederica",
+  "place": "St. Simons Island, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A monument commissioned in 1929 by Robert S. Abbott, founder of the Chicago Defender, now standing at Fort Frederica National Monument. The Golden Isles visitors bureau lists it on its African American history page.",
+  "who": "Coastal Georgia families, schools and visitors",
+  "start": "See it during a visit to Fort Frederica National Monument.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/abbott-monument.htm",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-cannon-s-point-preserve",
+  "name": "Cannon's Point Preserve",
+  "place": "St. Simons Island, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A former coastal plantation whose enslaved workers' descendants formed their own communities after emancipation. The Golden Isles visitors bureau lists it on its African American history page.",
+  "who": "Coastal Georgia families, schools and visitors",
+  "start": "Check the Golden Isles listing for preserve hours.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-hofwyl-broadfield-plantation",
+  "name": "Hofwyl-Broadfield Plantation",
+  "place": "Brunswick, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A former coastal plantation that the Golden Isles visitors bureau lists on its African American history page as a site to explore the history of enslaved people and their descendants' communities.",
+  "who": "Coastal Georgia families, schools and visitors",
+  "start": "Check the Golden Isles listing for hours and admission.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-coastal-african-american-historic-preservation-commission",
+  "name": "Coastal African American Historic Preservation Commission",
+  "place": "Brunswick, Georgia",
+  "need": "organize",
+  "also": [],
+  "what": "A local commission working to preserve African American historic sites in coastal Georgia. The Golden Isles visitors bureau names it on its African American history page.",
+  "who": "Coastal Georgia residents and preservation volunteers",
+  "start": "Follow the commission's public page linked from the Golden Isles page for meetings and projects.",
+  "phone": "",
+  "url": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "source": "https://www.goldenisles.com/things-to-do/museums-history/african-american-history/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-day-clean-journeys",
+  "name": "Day Clean Journeys",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A tour company exploring Savannah and Lowcountry Black history and the resilience of Black communities. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah visitors, families and school groups",
+  "start": "Check the Visit Savannah profile to book a tour.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/day-clean-journeys/29284",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-carnegie-library-heritage-center",
+  "name": "Carnegie Library Heritage Center",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Live Oak Public Libraries heritage center with exhibits and oral histories on the legacy of Savannah's Black community. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah families, students and researchers",
+  "start": "Check the Visit Savannah profile or Live Oak Public Libraries for hours.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/carnegie-library-heritage-center-live-oak-public-library/29444",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-owens-thomas-house-slave-quarters",
+  "name": "Owens-Thomas House & Slave Quarters",
+  "place": "Savannah, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic house museum whose guided tours include its slave quarters. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah visitors, families and school groups",
+  "start": "Check the Visit Savannah profile for tour times and admission.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/owens-thomas-house-slave-quarters/5601",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-african-american-monument",
+  "name": "African-American Monument",
+  "place": "Savannah, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A River Street monument that Visit Savannah describes as the city's most prominent tribute to Black history.",
+  "who": "Savannah families and visitors",
+  "start": "Visit the monument on River Street.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/african-american-monument/6128",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-savannah-black-history-tours",
+  "name": "Savannah Black History Tours",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Storytelling-based tours of African American history in Savannah. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah visitors and school groups",
+  "start": "Check the Visit Savannah profile to book a tour.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/savannah-black-history-tours/21257",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-hidden-in-plain-sight-african-american-heritage-trails",
+  "name": "Hidden in Plain Sight: African American Heritage Trails",
+  "place": "Savannah, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Self-guided trails highlighting African American history in Savannah. Visit Savannah lists them on its Black heritage page.",
+  "who": "Savannah families, schools and visitors",
+  "start": "Use the Visit Savannah profile to find the trail maps.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/hidden-plain-sight-african-american-heritage-trails/29739",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-the-weeping-time-historical-marker",
+  "name": "'The Weeping Time' historical marker",
+  "place": "Savannah, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A marker at the original site of the event known as The Weeping Time, just west of historic Savannah. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah families, schools and visitors",
+  "start": "See Visit Savannah's Black heritage page for directions.",
+  "phone": "",
+  "url": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-savannah-african-art-museum",
+  "name": "Savannah African Art Museum",
+  "place": "Savannah, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum displaying African art and culture from across the continent. Visit Savannah lists it on its Black heritage page.",
+  "who": "Savannah families, students and visitors",
+  "start": "Check the Visit Savannah profile for hours.",
+  "phone": "",
+  "url": "https://visitsavannah.com/profile/savannah-african-art-museum/5849",
+  "source": "https://visitsavannah.com/savannah-black-heritage-cultural-experiences",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ga-r13-kitchen-kings",
+  "name": "Kitchen Kings",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A seafood and soul food restaurant on Visit Augusta's Bold Black-Owned Business Pass, listed at 1370 Gordon Hwy.",
+  "who": "Augusta diners and visitors",
+  "start": "Check Visit Augusta's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1370 Gordon Hwy",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-jamaica-way",
+  "name": "Jamaica Way",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A Caribbean restaurant on Visit Augusta's Bold Black-Owned Business Pass, listed at 2650 Tobacco Rd.",
+  "who": "Augusta diners and visitors",
+  "start": "Check Visit Augusta's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2650 Tobacco Rd.",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-coleman-s-lunch-box",
+  "name": "Coleman's Lunch Box",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A family-owned restaurant on Visit Augusta's Bold Black-Owned Business Pass, listed at 1022 Walton Way.",
+  "who": "Augusta diners and visitors",
+  "start": "Check Visit Augusta's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1022 Walton Way",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-the-country-shack",
+  "name": "The Country Shack",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "An American comfort food restaurant on Visit Augusta's Bold Black-Owned Business Pass, listed at 2052 Gordon Hwy.",
+  "who": "Augusta diners and visitors",
+  "start": "Check Visit Augusta's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2052 Gordon Hwy",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-big-mama-s-soulfood",
+  "name": "Big Mama's Soulfood",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A soul food restaurant on Visit Augusta's Bold Black-Owned Business Pass, listed at 2803 Wrightsboro Rd.",
+  "who": "Augusta diners and visitors",
+  "start": "Check Visit Augusta's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "2803 Wrightsboro Rd.",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r13-wallace-family-farm",
+  "name": "Wallace Family Farm",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A farm with a petting area, open by appointment, on Visit Augusta's Bold Black-Owned Business Pass, listed at 1898 Brown Road.",
+  "who": "Augusta-area families",
+  "start": "Book a visit by appointment through Visit Augusta's listing.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1898 Brown Road",
+   "city": "Augusta",
+   "state": "GA"
+  }
  }
 ]
