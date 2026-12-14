@@ -4122,6 +4122,7 @@
 "Ames"
 ]
 ],
+"IA|Appanoose County, Iowa": [],
 "IA|Burlington, Iowa": [
 [
 40.8075,
@@ -4129,6 +4130,7 @@
 "Burlington"
 ]
 ],
+"IA|Cass County, Iowa": [],
 "IA|Cedar Falls, Iowa": [
 [
 42.5278,
@@ -4141,6 +4143,13 @@
 42.0083,
 -91.6441,
 "Cedar Rapids"
+]
+],
+"IA|Clinton County, Iowa": [
+[
+41.8445,
+-90.1887,
+"Clinton"
 ]
 ],
 "IA|Clive, Iowa": [
@@ -4164,6 +4173,14 @@
 "Davenport"
 ]
 ],
+"IA|Denmark, Iowa": [],
+"IA|Des Moines County, Iowa": [
+[
+41.6005,
+-93.6091,
+"Des Moines"
+]
+],
 "IA|Des Moines, Iowa": [
 [
 41.6005,
@@ -4178,6 +4195,7 @@
 "Dubuque"
 ]
 ],
+"IA|Eastern Iowa, Iowa": [],
 "IA|Fort Dodge, Iowa": [
 [
 42.4975,
@@ -4192,6 +4210,7 @@
 "Grinnell"
 ]
 ],
+"IA|Hardin County, Iowa": [],
 "IA|Iowa": [],
 "IA|Iowa City, Iowa": [
 [
@@ -4207,6 +4226,35 @@
 "Johnston"
 ]
 ],
+"IA|Lovilia (Monroe County), Iowa": [
+[
+41.1358,
+-92.9041,
+"Lovilia"
+]
+],
+"IA|Montgomery County, Iowa": [],
+"IA|Mount Pleasant, Iowa": [
+[
+40.9636,
+-91.5579,
+"Mount Pleasant"
+]
+],
+"IA|Muscatine, Iowa": [
+[
+41.4245,
+-91.0432,
+"Muscatine"
+]
+],
+"IA|Newton Township (Jasper County), Iowa": [
+[
+41.6997,
+-93.048,
+"Newton"
+]
+],
 "IA|North Liberty, Iowa": [
 [
 41.7492,
@@ -4215,6 +4263,8 @@
 ]
 ],
 "IA|Paton, Iowa": [],
+"IA|Percival, Iowa": [],
+"IA|Salem, Iowa": [],
 "IA|Sioux City, Iowa": [
 [
 42.5,
@@ -4223,6 +4273,13 @@
 ]
 ],
 "IA|Statewide": [],
+"IA|Tabor, Iowa": [
+[
+40.8983,
+-95.6714,
+"Tabor"
+]
+],
 "IA|Urbandale, Iowa": [
 [
 41.6267,
@@ -4287,6 +4344,13 @@
 "Aurora"
 ]
 ],
+"IL|Batavia, Illinois": [
+[
+41.85,
+-88.3126,
+"Batavia"
+]
+],
 "IL|Bloomington, Illinois": [
 [
 40.4842,
@@ -4306,6 +4370,13 @@
 41.8639,
 -87.8534,
 "Broadview"
+]
+],
+"IL|Brooklyn, Illinois": [
+[
+38.6587,
+-90.1659,
+"Brooklyn"
 ]
 ],
 "IL|Cairo, Illinois": [
@@ -4512,6 +4583,13 @@
 "Glen Carbon"
 ]
 ],
+"IL|Glen Ellyn, Illinois": [
+[
+41.8775,
+-88.067,
+"Glen Ellyn"
+]
+],
 "IL|Godfrey, Illinois": [
 [
 38.9556,
@@ -4526,6 +4604,7 @@
 "Gurnee"
 ]
 ],
+"IL|Hadley Township (Pike County), Illinois": [],
 "IL|Hazel Crest, Illinois": [
 [
 41.5717,
@@ -4538,6 +4617,13 @@
 42.0428,
 -88.0798,
 "Hoffman Estates"
+]
+],
+"IL|Homer, Illinois": [
+[
+40.0348,
+-87.9581,
+"Homer"
 ]
 ],
 "IL|Homewood, Illinois": [
@@ -4588,6 +4674,20 @@
 41.6736,
 -88.0017,
 "Lemont"
+]
+],
+"IL|Lisle, Illinois": [
+[
+41.8011,
+-88.0748,
+"Lisle"
+]
+],
+"IL|Lombard, Illinois": [
+[
+41.88,
+-88.0078,
+"Lombard"
 ]
 ],
 "IL|Macomb, Illinois": [
@@ -4641,6 +4741,13 @@
 ]
 ],
 "IL|O Fallon, Illinois": [],
+"IL|Oak Brook, Illinois": [
+[
+41.8328,
+-87.929,
+"Oak Brook"
+]
+],
 "IL|Oak Lawn, Illinois": [
 [
 41.7109,
@@ -4653,6 +4760,13 @@
 41.885,
 -87.7845,
 "Oak Park"
+]
+],
+"IL|Oakland, Illinois": [
+[
+39.6539,
+-88.0262,
+"Oakland"
 ]
 ],
 "IL|Otterville, Illinois": [],
@@ -4675,6 +4789,13 @@
 39.9356,
 -91.4099,
 "Quincy"
+]
+],
+"IL|Rantoul, Illinois": [
+[
+40.3084,
+-88.1559,
+"Rantoul"
 ]
 ],
 "IL|Richton Park, Illinois": [
@@ -4720,6 +4841,13 @@
 "Round Lake"
 ]
 ],
+"IL|Schaumburg, Illinois": [
+[
+42.0334,
+-88.0834,
+"Schaumburg"
+]
+],
 "IL|Skokie, Illinois": [
 [
 42.0334,
@@ -4739,6 +4867,13 @@
 39.8017,
 -89.6437,
 "Springfield"
+]
+],
+"IL|St. Charles, Illinois": [
+[
+41.9142,
+-88.3087,
+"St. Charles"
 ]
 ],
 "IL|Statewide": [],
@@ -5921,6 +6056,13 @@
 "Easton"
 ]
 ],
+"MA|Northampton, Massachusetts": [
+[
+42.3251,
+-72.6412,
+"Northampton"
+]
+],
 "MA|Norwood, Massachusetts": [
 [
 42.1945,
@@ -5985,6 +6127,13 @@
 ]
 ],
 "MA|Roxbury, Massachusetts": [],
+"MA|Sheffield, Massachusetts": [
+[
+42.1104,
+-73.3551,
+"Sheffield"
+]
+],
 "MA|Somerville, Massachusetts": [
 [
 42.3876,
@@ -12842,6 +12991,13 @@
 "Bryan"
 ]
 ],
+"TX|Buda, Texas": [
+[
+30.0852,
+-97.8403,
+"Buda"
+]
+],
 "TX|Calvert, Texas": [
 [
 30.978,
@@ -12856,6 +13012,7 @@
 "Carrollton"
 ]
 ],
+"TX|Cedar Creek, Texas": [],
 "TX|Cibolo, Texas": [
 [
 29.5616,
@@ -12936,6 +13093,7 @@
 ]
 ],
 "TX|DFW Airport, Texas": [],
+"TX|Dale, Texas": [],
 "TX|Dallas, Harris, Bexar, Fort Bend and Tarrant counties, Texas": [
 [
 32.7831,
@@ -12950,6 +13108,13 @@
 "Dallas"
 ]
 ],
+"TX|DeSoto, Texas": [
+[
+32.5899,
+-96.8569,
+"DeSoto"
+]
+],
 "TX|Denton, Texas": [
 [
 33.2148,
@@ -12962,6 +13127,13 @@
 32.5899,
 -96.8569,
 "DeSoto"
+]
+],
+"TX|Edinburg, Texas": [
+[
+26.3017,
+-98.1633,
+"Edinburg"
 ]
 ],
 "TX|El Paso, Texas": [
@@ -12983,6 +13155,13 @@
 32.3293,
 -96.6253,
 "Ennis"
+]
+],
+"TX|Euless, Texas": [
+[
+32.8371,
+-97.082,
+"Euless"
 ]
 ],
 "TX|Forney, Texas": [
@@ -13069,11 +13248,39 @@
 "Georgetown"
 ]
 ],
+"TX|Giddings, Texas": [
+[
+30.1827,
+-96.9364,
+"Giddings"
+]
+],
+"TX|Grapeland, Texas": [
+[
+31.4918,
+-95.4786,
+"Grapeland"
+]
+],
 "TX|Grapevine, Texas": [
 [
 32.9343,
 -97.0781,
 "Grapevine"
+]
+],
+"TX|Greenville, Texas": [
+[
+33.1384,
+-96.1108,
+"Greenville"
+]
+],
+"TX|Haltom City, Texas": [
+[
+32.7996,
+-97.2692,
+"Haltom City"
 ]
 ],
 "TX|Hawkins, Texas": [
@@ -13154,6 +13361,13 @@
 ]
 ],
 "TX|Kendleton, Texas": [],
+"TX|Kerrville, Texas": [
+[
+30.0474,
+-99.1403,
+"Kerrville"
+]
+],
 "TX|Killeen, Texas": [
 [
 31.1171,
@@ -13190,6 +13404,13 @@
 "Lewisville"
 ]
 ],
+"TX|Lexington, Texas": [
+[
+30.4191,
+-97.0117,
+"Lexington"
+]
+],
 "TX|Linden, Texas": [
 [
 33.0123,
@@ -13223,6 +13444,20 @@
 31.3382,
 -94.7291,
 "Lufkin"
+]
+],
+"TX|Manchaca, Texas": [
+[
+30.1408,
+-97.8331,
+"Manchaca"
+]
+],
+"TX|Manor, Texas": [
+[
+30.3408,
+-97.557,
+"Manor"
 ]
 ],
 "TX|Mansfield, Texas": [
@@ -13336,6 +13571,13 @@
 26.1948,
 -98.1836,
 "Pharr"
+]
+],
+"TX|Pilot Point, Texas": [
+[
+33.3965,
+-96.9606,
+"Pilot Point"
 ]
 ],
 "TX|Plano, Texas": [
@@ -13452,11 +13694,25 @@
 ],
 "TX|Shankleville, Texas": [],
 "TX|Sheffield, Texas": [],
+"TX|Shenandoah, Texas": [
+[
+30.1802,
+-95.4558,
+"Shenandoah"
+]
+],
 "TX|Sierra Blanca, Texas": [
 [
 31.1746,
 -105.3572,
 "Sierra Blanca"
+]
+],
+"TX|Somerville, Texas": [
+[
+30.346,
+-96.5283,
+"Somerville"
 ]
 ],
 "TX|Southlake, Texas": [

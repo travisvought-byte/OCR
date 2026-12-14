@@ -9110,5 +9110,649 @@
   "url": "https://www.visitgalveston.com/blog/celebrate-black-history-month-in-galveston/",
   "source": "https://www.visitgalveston.com/blog/celebrate-black-history-month-in-galveston/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-county-line-freedom-colony",
+  "name": "County Line freedom colony",
+  "place": "Nacogdoches, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A freedom colony founded by formerly enslaved people in the Piney Woods, about 20 miles northwest of Nacogdoches. Texas Highways features it as one of three East Texas freedom colonies.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for its history before visiting the area.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "source": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-tamina-freedom-colony",
+  "name": "Tamina freedom colony",
+  "place": "Shenandoah, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A freedom colony near The Woodlands and Shenandoah in Montgomery County. Texas Highways features it as one of three Texas freedom colonies still home to descendants.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for its history and current community efforts.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "source": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-dixie-missionary-baptist-church-dixie-freedom-colony",
+  "name": "Dixie Missionary Baptist Church (Dixie Freedom Colony)",
+  "place": "Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church in the Dixie freedom colony that Texas Highways describes as the oldest slave-built church in Texas; the settlement and church carry historical markers.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article, then confirm the location before visiting.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "source": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-doyle-colored-school-marker-doyle-district",
+  "name": "Doyle Colored School marker (Doyle District)",
+  "place": "Kerrville, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historical marker for the one-room Doyle Colored School in Kerrville's Doyle District, a historically Black neighborhood named by Texas Highways.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for background before visiting the marker.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "source": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-restlawn-cemetery",
+  "name": "Restlawn Cemetery",
+  "place": "Edinburg, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic African American cemetery in Edinburg, Hidalgo County, with a historical marker, named by Texas Highways among Texas Black heritage sites.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article, then visit the cemetery and its marker.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "source": "https://texashighways.com/culture/three-texas-freedom-colonies-illuminate-life-after-emancipation/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-antioch-colony",
+  "name": "Antioch Colony",
+  "place": "Buda, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A freedmen's settlement in northern Hays County near Buda and Mountain City; its school ran from 1874 to 1939 and its Methodist church from 1881 to 1942, per Texas Beyond History at UT Austin.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Beyond History page for its history and the Williams family story.",
+  "phone": "",
+  "url": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "source": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-rose-colony",
+  "name": "Rose Colony",
+  "place": "Manchaca, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A freedmen's community in southern Travis County that became the African American section of Manchaca; its school was founded in 1877, per Texas Beyond History at UT Austin.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Beyond History page for its history.",
+  "phone": "",
+  "url": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "source": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-new-bethel-ame-church",
+  "name": "New Bethel AME Church",
+  "place": "Manchaca, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A congregation on Manchaca Road that grew from the African Methodist Episcopal church founded at Rose Colony in 1891, per Texas Beyond History at UT Austin.",
+  "who": "Manchaca and south Austin area residents and descendants",
+  "start": "Read the Texas Beyond History page for the church's roots.",
+  "phone": "",
+  "url": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "source": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-ransom-and-sarah-williams-farmstead",
+  "name": "Ransom and Sarah Williams Farmstead",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The archaeological site of a 45-acre farm owned by a freedman family on Bear Creek, about 12 miles south of Austin on the Travis-Hays county line, documented by Texas Beyond History at UT Austin.",
+  "who": "Texas students, families and history researchers",
+  "start": "Explore the Texas Beyond History online exhibit about the farmstead.",
+  "phone": "",
+  "url": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "source": "https://www.texasbeyondhistory.net/ransom/settlement.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-amarillo-alumnae-chapter-of-delta-sigma-theta-sorority-inc",
+  "name": "Amarillo Alumnae Chapter of Delta Sigma Theta Sorority, Inc.",
+  "place": "Amarillo, Texas",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta graduate chapter chartered in 1962; its site lists a health fair, scholarships and an HBCU college fair.",
+  "who": "College-educated women and students in the Amarillo area",
+  "start": "Check its website for programs, scholarships and events.",
+  "phone": "",
+  "url": "https://www.dstamarillo.org/chapter-history",
+  "source": "https://www.dstamarillo.org/chapter-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-katy-area-alumnae-chapter-of-delta-sigma-theta-sorority-inc",
+  "name": "Katy Area Alumnae Chapter of Delta Sigma Theta Sorority, Inc.",
+  "place": "Katy, Texas",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta graduate chapter chartered in 2020, serving Brookshire, Fulshear, Katy, Sealy and Simonton.",
+  "who": "College-educated women in the Katy area",
+  "start": "Check its website for public events and service programs.",
+  "phone": "",
+  "url": "https://www.katydeltas.org/chapter-history",
+  "source": "https://www.katydeltas.org/chapter-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-southwest-dallas-county-alumnae-chapter-of-delta-sigma-theta",
+  "name": "Southwest Dallas County Alumnae Chapter of Delta Sigma Theta Sorority, Inc.",
+  "place": "DeSoto, Texas",
+  "need": "join",
+  "also": [],
+  "what": "A Delta Sigma Theta graduate chapter serving Cedar Hill, Duncanville, DeSoto, Lancaster, Wilmer and Hutchins, with scholarships and youth programs.",
+  "who": "College-educated women and families in southwest Dallas County",
+  "start": "Check its website for scholarships and youth programs.",
+  "phone": "",
+  "url": "https://www.swdcadeltas.net/community.html",
+  "source": "https://www.swdcadeltas.net/community.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-texas-southern-university-national-alumni-association-san-an",
+  "name": "Texas Southern University National Alumni Association, San Antonio Chapter",
+  "place": "San Antonio, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An active San Antonio chapter of the TSU National Alumni Association, listed on the association's chapter page.",
+  "who": "Texas Southern University alumni in the San Antonio area",
+  "start": "See the TSUNAA chapters page to reach the chapter.",
+  "phone": "",
+  "url": "https://www.tsunaa.com/chapters",
+  "source": "https://www.tsunaa.com/chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-texas-southern-university-national-alumni-association-golden",
+  "name": "Texas Southern University National Alumni Association, Golden Triangle Chapter",
+  "place": "Beaumont, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Golden Triangle (Beaumont, Port Arthur, Orange area) chapter of the TSU National Alumni Association, listed on the association's chapter page.",
+  "who": "Texas Southern University alumni in Southeast Texas",
+  "start": "See the TSUNAA chapters page to reach the chapter.",
+  "phone": "",
+  "url": "https://www.tsunaa.com/chapters",
+  "source": "https://www.tsunaa.com/chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-fort-clark",
+  "name": "Fort Clark",
+  "place": "Brackettville, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A historic frontier fort listed in the Texas Historical Commission's African American heritage travel theme, at U.S. Hwy 90 and Fort Clark Road.",
+  "who": "Texas families, veterans and visitors",
+  "start": "Check the Texas Time Travel listing before visiting.",
+  "phone": "",
+  "url": "https://texastimetravel.com/directory/fort-clark/",
+  "source": "https://texastimetravel.com/travel-themes/african-american-heritage",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-kendleton",
+  "name": "Kendleton",
+  "place": "Kendleton, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Fort Bend County town at US 59 and FM 2919 that grew from land sold to freedpeople in the 1870s, described by the University of North Texas Libraries' Uncovering St. John's site.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UNT page for its history; the Fort Bend County Heritage Unlimited Museum is in town.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/kendleton",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/kendleton",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-grant-s-colony",
+  "name": "Grant's Colony",
+  "place": "Huntsville, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A former freedmen's farming community five miles east of Huntsville in Walker County, founded in 1866; little remains besides a cemetery and roads, per UNT Libraries.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UNT page for its history before visiting the area.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/grantscolony",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/grantscolony",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-mosier-valley",
+  "name": "Mosier Valley",
+  "place": "Euless, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A freedmen's community founded in the 1870s on the Trinity River near Euless, Hurst and Bedford in Tarrant County, known for a 1950 school desegregation attempt, per UNT Libraries.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UNT page for its history.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/mosiervalley",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/mosiervalley",
+  "checked": "2026-10-11"
+ },
+ {
+  "id": "tx-r23-st-john-missionary-baptist-church-mosier-valley",
+  "name": "St. John Missionary Baptist Church (Mosier Valley)",
+  "place": "Euless, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 1874 as Oak Grove Baptist Church in the Mosier Valley freedmen's community; UNT Libraries says it still stands on its original land.",
+  "who": "Mosier Valley descendants and Tarrant County residents",
+  "start": "Read the UNT page, then contact the church for service times.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/mosiervalley",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/mosiervalley",
+  "checked": "2026-10-11"
+ },
+ {
+  "id": "tx-r23-garden-of-eden-community",
+  "name": "Garden of Eden community",
+  "place": "Haltom City, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic Black community settled after the Civil War between the Trinity River and Little Fossil Creek in today's Haltom City; its Birdville Colored School opened in 1888. Descendants work to preserve its history, per UNT Libraries.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UNT page for its history.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/gardenofeden",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/gardenofeden",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-st-john-s-cemetery",
+  "name": "St. John's Cemetery",
+  "place": "Pilot Point, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic African American cemetery in Pilot Point, Denton County, with burials from 1882 and an estimated 400 graves, most unmarked; it is reached only by private rights of way, per UNT Libraries.",
+  "who": "Denton County descendants and researchers",
+  "start": "Read the UNT project pages; access crosses private land, so arrange it before visiting.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/stjohnscemetery",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/stjohnscemetery",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-mudville-steele-s-store",
+  "name": "Mudville (Steele's Store)",
+  "place": "Bryan, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic community at FM 50 and FM 1687, about eleven miles west of Bryan in Brazos County, reported as 75 percent Black in 1878, per UNT Libraries.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UNT page for its history.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/mudville",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/mudville",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-new-town",
+  "name": "New Town",
+  "place": "Marshall, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic African American neighborhood on Marshall's west side that grew around Wiley College; UNT Libraries names Ebenezer United Methodist Church (1867) and Miles Memorial CME Church (1872) there.",
+  "who": "Marshall residents, Wiley alumni and visitors",
+  "start": "Read the UNT page, then explore the neighborhood around Wiley University.",
+  "phone": "",
+  "url": "https://omeka.library.unt.edu/s/st-johns/page/newtown",
+  "source": "https://omeka.library.unt.edu/s/st-johns/page/newtown",
+  "checked": "2026-10-10"
+ },
+ {
+  "id": "tx-r23-moab-freedom-colony",
+  "name": "Moab freedom colony",
+  "place": "Lexington, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Lee County freedom colony about 10 miles southwest of Lexington that peaked in the 1930s; mostly cemeteries remain, per Bluebonnet Electric Cooperative's 2024 feature.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article for its history; Mt. Nebo AME Church brings descendants back.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-mt-nebo-african-methodist-episcopal-church-moab",
+  "name": "Mt. Nebo African Methodist Episcopal Church (Moab)",
+  "place": "Lexington, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An AME church tied to the Moab freedom colony in Lee County that has brought descendants back to honor their heritage, per Bluebonnet Electric Cooperative.",
+  "who": "Moab descendants and Lee County residents",
+  "start": "Read the article, then contact the church about gatherings.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-cedar-creek-freedom-colony",
+  "name": "Cedar Creek freedom colony",
+  "place": "Cedar Creek, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Bastrop County freedom colony between Bastrop and Austin that had 225 residents, stores and a gin in 1914, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article; the nearby Hopewell Rosenwald School is being restored.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-birch-creek-freedom-colony-and-sweet-home-baptist-church",
+  "name": "Birch Creek freedom colony and Sweet Home Baptist Church",
+  "place": "Somerville, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Burleson County freedom colony north of Somerville established around 1890 and anchored by Sweet Home Baptist Church and its cemetery, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article, then contact the church about its cemetery and history.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-watrousville-freedom-colony",
+  "name": "Watrousville freedom colony",
+  "place": "Brenham, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Washington County freedom colony west of Brenham named for a delegate to the 1868-69 Texas Constitutional Convention, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article for its history.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-antioch-freedom-colony-and-antioch-baptist-church-lee-county",
+  "name": "Antioch freedom colony and Antioch Baptist Church (Lee County)",
+  "place": "Giddings, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The largest historic Black community in Lee County, about 11 miles east of Giddings near FM 141; its church and cemetery are still in use, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article, then contact the church about visits.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-sweet-home-community-lee-county",
+  "name": "Sweet Home community (Lee County)",
+  "place": "Giddings, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Lee County freedom colony reportedly founded by 12 Antioch families; its church and cemetery are still in use, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article for its history.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-post-oak-freedom-colony",
+  "name": "Post Oak freedom colony",
+  "place": "Lexington, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Lee County community along FM 180 formed around 1900, with a Baptist church, a 1930s school and a cemetery, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article for its history.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-littig-freedom-colony-and-shiloh-baptist-church",
+  "name": "Littig freedom colony and Shiloh Baptist Church",
+  "place": "Manor, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "One of Texas's oldest freedom colonies, founded in the early 1880s between Manor and Elgin off Littig Road; Shiloh Baptist Church still holds services, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article, then contact Shiloh Baptist Church about services.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-hills-prairie-freedom-colony",
+  "name": "Hills Prairie freedom colony",
+  "place": "Bastrop, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Bastrop County community about 10 miles south of Bastrop settled by formerly enslaved people after emancipation, per Bluebonnet Electric Cooperative.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the article for its history.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-st-john-regular-baptist-church",
+  "name": "St. John Regular Baptist Church",
+  "place": "Dale, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The church at the heart of St. John Colony in Caldwell County, which still holds Sunday services; Bluebonnet Electric Cooperative gives its address as 110 St. Johns Road.",
+  "who": "St. John Colony residents, descendants and visitors",
+  "start": "Contact the church for service times.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "110 St. Johns Road",
+   "city": "Dale",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r23-st-john-school-museum",
+  "name": "St. John School Museum",
+  "place": "Dale, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A volunteer-run museum in a renovated schoolhouse about the early days of St. John Colony; Bluebonnet Electric Cooperative places it at 112 St. Johns Road near Dale.",
+  "who": "Families, students and visitors",
+  "start": "Check ahead for open hours before visiting.",
+  "phone": "",
+  "url": "https://www.bluebonnet.coop/rediscovering-roots",
+  "source": "https://www.bluebonnet.coop/rediscovering-roots",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "112 St. Johns Road",
+   "city": "Dale",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r23-wheeler-springs-freedom-colony",
+  "name": "Wheeler Springs freedom colony",
+  "place": "Grapeland, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Houston County freedom colony west of Grapeland whose stone church dates to 1944 and whose congregation dates to 1885, per Texas Highways.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for directions via FM 227 and CR 2080.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/roads-to-freedom/",
+  "source": "https://texashighways.com/culture/roads-to-freedom/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-halls-bluff-and-pleasant-grove-cme-church",
+  "name": "Halls Bluff and Pleasant Grove CME Church",
+  "place": "Grapeland, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A small Houston County farming community near Grapeland; its Pleasant Grove CME Church was rebuilt in 1995 and kept its original bell, per Texas Highways.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for its history.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/roads-to-freedom/",
+  "source": "https://texashighways.com/culture/roads-to-freedom/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-cedar-branch-freedom-colony-and-cedar-branch-missionary-bapt",
+  "name": "Cedar Branch freedom colony and Cedar Branch Missionary Baptist Church",
+  "place": "Grapeland, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Houston County community on CR 2210 founded on land given to freedpeople in the 1860s; its church tower dates to 1924 and a plaque marks the Rosenwald-funded Cedar Branch School across the road, per Texas Highways.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the Texas Highways article for directions.",
+  "phone": "",
+  "url": "https://texashighways.com/culture/roads-to-freedom/",
+  "source": "https://texashighways.com/culture/roads-to-freedom/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-neylandville",
+  "name": "Neylandville",
+  "place": "Greenville, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic Black town about ten miles north of Greenville in Hunt County on what is now FM 2874, with St. Paul School by 1880, per the University of Texas at Austin's Black History in Texas site.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UT page for its history.",
+  "phone": "",
+  "url": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
+  "source": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r23-solomon-hill",
+  "name": "Solomon Hill",
+  "place": "Denton, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Denton neighborhood across the railroad tracks where the city moved Quakertown residents after 1922, per the University of Texas at Austin's Black History in Texas site.",
+  "who": "Texas families, descendants and visitors",
+  "start": "Read the UT page, and visit the Quakertown House museum for more.",
+  "phone": "",
+  "url": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
+  "source": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
+  "checked": "2026-12-14"
  }
 ]
