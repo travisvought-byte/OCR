@@ -4350,5 +4350,657 @@
   "url": "https://www.turnerhausbrew.com/",
   "source": "https://www.choosechicago.com/blog/architecture-history/24-hours-in-chicagos-bronzeville/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-new-philadelphia-national-historic-site",
+  "name": "New Philadelphia National Historic Site",
+  "place": "Hadley Township (Pike County), Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of the rural town founded in 1836 by Free Frank McWorter, a formerly enslaved man, considered the first U.S. town laid out and recorded by a Black founder. The National Park Service took it over in 2022; on-site services are limited, and the listed phone reaches the Lincoln Home visitor center in Springfield.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Call the park's listed number before visiting, since on-site services are still limited.",
+  "phone": "(217) 492-4241",
+  "url": "https://www.nps.gov/neph/learn/index.htm",
+  "source": "https://www.nps.gov/neph/learn/index.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-historic-brooklyn-freedom-village",
+  "name": "Historic Brooklyn (Freedom Village)",
+  "place": "Brooklyn, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Metro East town that began as a settlement of people escaping slavery, platted in 1837 and incorporated in 1873; Priscilla Baltimore brought families there from Missouri. The University of Illinois Mythic Mississippi project lists it among downstate African American heritage sites.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Read the project page and its linked radio stories before planning a visit.",
+  "phone": "",
+  "url": "https://mythicmississippi.illinois.edu/brooklyn/",
+  "source": "https://mythicmississippi.illinois.edu/brooklyn/",
+  "checked": "2026-10-16"
+ },
+ {
+  "id": "il-r23-bethel-african-methodist-episcopal-church-champaign",
+  "name": "Bethel African Methodist Episcopal Church (Champaign)",
+  "place": "Champaign, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Champaign County African American Heritage Trail lists it at 401 E. Park Street as the county's oldest African American-led church, founded in 1863, and the place where the local NAACP chapter was founded in 1915.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for the marker, or attend a service.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14",
+  "given_address": {
+   "street": "401 E. Park Street",
+   "city": "Champaign",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r23-home-of-jacob-earnest",
+  "name": "Home of Jacob Earnest",
+  "place": "Homer, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The heritage trail marks this house at 208 S. East Street, bought in 1897 by Jacob Earnest, a farmer, blacksmith and inventor of a steam-powered thresher. The trail notes the current house is not the original.",
+  "who": "Illinois families, schools and visitors",
+  "start": "View the marker from the street; see the trail page for the full story.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14",
+  "given_address": {
+   "street": "208 S. East Street",
+   "city": "Homer",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r23-homer-park",
+  "name": "Homer Park",
+  "place": "Homer, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The heritage trail marks the former Homer Park amusement park (1905-1936) on South Homer Lake Road off Route 49, where Black residents held picnics, church outings and concerts.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Find the marker using the trail page's directions.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-frederick-douglass-visit-to-champaign-marker",
+  "name": "Frederick Douglass' Visit to Champaign (marker)",
+  "place": "Champaign, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The heritage trail marks the site of Frederick Douglass's February 15, 1869 lecture at Barrett Hall, now One Main Plaza at Neil and Main streets.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Visit the marker downtown at Neil and Main.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-salem-baptist-church-champaign",
+  "name": "Salem Baptist Church (Champaign)",
+  "place": "Champaign, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-st-luke-christian-methodist-episcopal-church",
+  "name": "St. Luke Christian Methodist Episcopal Church",
+  "place": "Champaign, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-william-f-earnest-american-legion-post-559",
+  "name": "William F. Earnest American Legion Post 559",
+  "place": "Champaign, Illinois",
+  "need": "veterans",
+  "also": [],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail.",
+  "who": "Veterans and families in Champaign County",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-douglass-park-and-douglass-center",
+  "name": "Douglass Park and Douglass Center",
+  "place": "Champaign, Illinois",
+  "need": "gather",
+  "also": [],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-champaign-public-library-douglass-branch",
+  "name": "Champaign Public Library Douglass Branch",
+  "place": "Champaign, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-homer-g-a-r-cemetery",
+  "name": "Homer G.A.R. Cemetery",
+  "place": "Homer, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail; the trail notes Wiley and Frances Jones of Homer are buried there.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-mt-hope-cemetery-african-american-civil-war-burials",
+  "name": "Mt. Hope Cemetery (African American Civil War burials)",
+  "place": "Champaign, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail for its African American Civil War burials.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-former-chanute-air-force-base-and-the-99th-pursuit-squadron",
+  "name": "Former Chanute Air Force Base and the 99th Pursuit Squadron",
+  "place": "Rantoul, Illinois",
+  "need": "veterans",
+  "also": [],
+  "what": "Listed as a stop on the Champaign County African American Heritage Trail, tied to the 99th Pursuit Squadron.",
+  "who": "Veterans, families and visitors",
+  "start": "See the heritage trail page for this stop's marker text.",
+  "phone": "",
+  "url": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "source": "https://ccafricanamericanheritage.org/explore-the-trail/",
+  "checked": "2026-11-14"
+ },
+ {
+  "id": "il-r23-bruce-d-nesbitt-african-american-cultural-center",
+  "name": "Bruce D. Nesbitt African American Cultural Center",
+  "place": "Urbana, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "University of Illinois Urbana-Champaign cultural center offering weekly discussions, pre-orientation and ambassador programs, scholarships, Black History Month and MLK Day events. Its website lists 1212 W. Nevada Street.",
+  "who": "Students and the campus community at the University of Illinois",
+  "start": "Check the center's website for events and drop-in services.",
+  "phone": "(217) 333-2092",
+  "url": "https://bnaacc.illinois.edu/",
+  "source": "https://bnaacc.illinois.edu/",
+  "checked": "2026-11-30",
+  "given_address": {
+   "street": "1212 W. Nevada Street",
+   "city": "Urbana",
+   "state": "IL",
+   "zip": "61801"
+  }
+ },
+ {
+  "id": "il-r23-naacp-university-of-illinois-urbana-champaign",
+  "name": "NAACP University of Illinois Urbana-Champaign",
+  "place": "Urbana, Illinois",
+  "need": "organize",
+  "also": [],
+  "what": "Campus NAACP student group working on civil rights, education and economic security for Black students and other students of color.",
+  "who": "University of Illinois students",
+  "start": "Use the group's sign-up page to join.",
+  "phone": "",
+  "url": "https://one.illinois.edu/NAACP/",
+  "source": "https://one.illinois.edu/NAACP/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-shorefront-legacy-center",
+  "name": "Shorefront Legacy Center",
+  "place": "Evanston, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Nonprofit archive that collects and preserves Black history on Chicago's North Shore, with documents, photos and exhibits, public programs and youth programs. Its website lists 2214 Ridge Avenue.",
+  "who": "North Shore families, researchers and students",
+  "start": "Check the website for exhibit hours and research visits.",
+  "phone": "",
+  "url": "https://shorefrontlegacy.org/about/",
+  "source": "https://shorefrontlegacy.org/about/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2214 Ridge Avenue",
+   "city": "Evanston",
+   "state": "IL",
+   "zip": "60201"
+  }
+ },
+ {
+  "id": "il-r23-freedom-to-equality-tours",
+  "name": "Freedom to Equality Tours",
+  "place": "Alton, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Guided shuttle tour of Black history in Alton, covering the Underground Railroad, abolitionists and local civil rights leaders, with stops at Rocky Fork Church, the Lovejoy Monument, Union Baptist Church and the Miles Davis statue. The tourism board lists it at 200 Piasa St.; the shuttle is not ADA accessible.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Tours run on request; book through the tourism board's ticket page.",
+  "phone": "(618) 465-6676",
+  "url": "https://www.riversandroutes.com/things-to-do/buy-tickets/",
+  "source": "https://www.riversandroutes.com/directory/freedom-to-equality-tours/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "200 Piasa St.",
+   "city": "Alton",
+   "state": "IL",
+   "zip": "62002"
+  }
+ },
+ {
+  "id": "il-r23-elijah-p-lovejoy-monument",
+  "name": "Elijah P. Lovejoy Monument",
+  "place": "Alton, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Monument to the abolitionist newspaper editor killed for his anti-slavery work; a stop on Alton's Freedom to Equality tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Visit it on your own or with the Freedom to Equality tour.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/directory/freedom-to-equality-tours/",
+  "source": "https://www.riversandroutes.com/directory/freedom-to-equality-tours/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-union-baptist-church-alton",
+  "name": "Union Baptist Church (Alton)",
+  "place": "Alton, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Church founded in 1836 by formerly enslaved and free Black people; it hosted a statewide colored convention in 1856. A stop on the Freedom to Equality tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See it with the Freedom to Equality tour or attend a service.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/directory/freedom-to-equality-tours/",
+  "source": "https://www.riversandroutes.com/directory/freedom-to-equality-tours/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-alton-museum-of-history-and-art",
+  "name": "Alton Museum of History and Art",
+  "place": "Alton, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Local history museum in Loomis Hall at 2809 College Ave. The Illinois Office of Tourism's African American heritage itinerary names it for honoring African American church, school and community leaders.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Call ahead for hours.",
+  "phone": "(618) 462-2763",
+  "url": "https://www.enjoyillinois.com/explore/listing/alton-museum-of-history-and-art/",
+  "source": "https://www.enjoyillinois.com/explore/listing/alton-museum-of-history-and-art/",
+  "checked": "2026-09-27",
+  "given_address": {
+   "street": "2809 College Ave.",
+   "city": "Alton",
+   "state": "IL",
+   "zip": "62002"
+  }
+ },
+ {
+  "id": "il-r23-old-rock-house-alton",
+  "name": "Old Rock House (Alton)",
+  "place": "Alton, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Illinois Office of Tourism's African American heritage itinerary lists it as the site of the Anti-Slavery Society.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the state itinerary for how it fits into an Alton visit.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-graue-mill-and-museum",
+  "name": "Graue Mill and Museum",
+  "place": "Oak Brook, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Working waterwheel gristmill at 3800 S. York Road, on the National Register; the state tourism office notes it as one of three authenticated Underground Railroad stations in Illinois, where freedom seekers were housed in the basement.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the forest preserve's page for seasonal hours and school programs.",
+  "phone": "(630) 850-8112",
+  "url": "https://www.dupageforest.org/places-to-go/centers/graue-mill-and-museum",
+  "source": "https://www.enjoyillinois.com/explore/listing/graue-mill-and-museum/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3800 S. York Road",
+   "city": "Oak Brook",
+   "state": "IL",
+   "zip": "60523"
+  }
+ },
+ {
+  "id": "il-r23-sheldon-peck-homestead",
+  "name": "Sheldon Peck Homestead",
+  "place": "Lombard, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Lombard's oldest house, at 355 E. Parkside, home of artist and abolitionist Sheldon Peck; exhibits cover the Underground Railroad and pioneer life.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Tours are seasonal; check the historical society's page.",
+  "phone": "(630) 629-1885",
+  "url": "https://www.lombardhistory.org/peckhomestead",
+  "source": "https://www.enjoyillinois.com/explore/listing/sheldon-peck-homestead/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "355 E. Parkside",
+   "city": "Lombard",
+   "state": "IL",
+   "zip": "60148"
+  }
+ },
+ {
+  "id": "il-r23-blanchard-hall-wheaton-college",
+  "name": "Blanchard Hall, Wheaton College",
+  "place": "Wheaton, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state tourism office says this campus building sheltered freedom seekers; a first-floor exhibit covers that history.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the college's visitor page before going.",
+  "phone": "",
+  "url": "https://www.wheaton.edu/about-wheaton/visit-wheaton/campus-buildings/blanchard-hall/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/illinois-underground-railroad/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-dr-hiram-rutherford-house",
+  "name": "Dr. Hiram Rutherford House",
+  "place": "Oakland, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state tourism office lists the home of Dr. Hiram Rutherford as a safe haven for freedom seekers in eastern Illinois.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the state's Underground Railroad page for visiting details.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/illinois-underground-railroad/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/illinois-underground-railroad/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-beecher-hall-illinois-college",
+  "name": "Beecher Hall, Illinois College",
+  "place": "Jacksonville, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state tourism office lists Beecher Hall as a stop on Jacksonville's Underground Railroad tour, whose community risked penalties to aid freedom seekers.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the state's Underground Railroad page for the Jacksonville tour.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/illinois-underground-railroad/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/illinois-underground-railroad/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-congregational-united-church-of-christ-jacksonville",
+  "name": "Congregational United Church of Christ (Jacksonville)",
+  "place": "Jacksonville, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The state's African American heritage itinerary describes it as known in the 1830s as 'the abolitionist church.'",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the itinerary for the Jacksonville stops.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-jean-baptiste-point-dusable-bust",
+  "name": "Jean Baptiste Point DuSable Bust",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bust on Michigan Avenue of the Haitian-born trader recognized as Chicago's founder; the state's African American heritage itinerary includes it.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Stop by on a downtown walk.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-midwest-underground-railroad-network",
+  "name": "Midwest Underground Railroad Network",
+  "place": "South Holland, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Community educational program offering tours, performances and projects on Midwest Underground Railroad history; listed by the National Park Service Network to Freedom in 2026.",
+  "who": "Illinois families, schools and visitors",
+  "start": "See the National Park Service listing to learn about its tours.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "il-r23-rev-john-and-lucinda-cross-home",
+  "name": "Rev. John and Lucinda Cross Home",
+  "place": "Batavia, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Network to Freedom site: home of John Cross, who ran a network across several Midwest states and was arrested for aiding freedom seekers. Not open to the public.",
+  "who": "Illinois families, schools and visitors",
+  "start": "View from the street only; it is not open to the public.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "il-r23-st-charles-history-museum",
+  "name": "St. Charles History Museum",
+  "place": "St. Charles, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Network to Freedom research facility holding documents on antislavery activity in a town where hundreds of freedom seekers passed through from 1842.",
+  "who": "Researchers, families and students",
+  "start": "Contact the museum about using its research collection.",
+  "phone": "",
+  "url": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "source": "https://nps.gov/subjects/undergroundrailroad/latest-network-members-of-2026.htm",
+  "checked": "2026-10-23"
+ },
+ {
+  "id": "il-r23-andrew-and-lucinda-allison-homesite",
+  "name": "Andrew and Lucinda Allison Homesite",
+  "place": "Quincy, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Network to Freedom site honoring station masters who helped freedom seekers cross the Mississippi from Missouri into Illinois. Not open to the public.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Not open to the public; read the National Park Service listing.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "source": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "checked": "2026-09-30"
+ },
+ {
+  "id": "il-r23-site-of-the-illinois-central-railroad-passenger-depot",
+  "name": "Site of the Illinois Central Railroad Passenger Depot",
+  "place": "Cairo, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Network to Freedom site where freedom seekers hid on train cars, often helped by Black residents and railroad workers.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Read the National Park Service listing before visiting the site.",
+  "phone": "",
+  "url": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "source": "https://www.nps.gov/orgs/1207/ugrrntf_10-25-2024.htm",
+  "checked": "2026-09-30"
+ },
+ {
+  "id": "il-r23-delta-sigma-theta-sorority-peoria-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Peoria Alumnae Chapter",
+  "place": "Peoria, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Delta Sigma Theta serving Peoria through local programs, support for other groups and community awards. Mail goes to a P.O. Box.",
+  "who": "Black college-educated women and the Peoria community",
+  "start": "Check the chapter website for programs and membership.",
+  "phone": "",
+  "url": "https://dstpeoriaalumnae.com/",
+  "source": "https://dstpeoriaalumnae.com/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-delta-sigma-theta-sorority-schaumburg-hoffman-estates-alumna",
+  "name": "Delta Sigma Theta Sorority, Schaumburg-Hoffman Estates Alumnae Chapter",
+  "place": "Schaumburg, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter of Delta Sigma Theta in the northwest suburbs with programs in economic and educational development, health, political awareness and international awareness. Mail goes to a P.O. Box.",
+  "who": "Black college-educated women and northwest suburban communities",
+  "start": "Check the chapter website for programs and membership.",
+  "phone": "",
+  "url": "https://dstschaumburg.org/?p=2574",
+  "source": "https://dstschaumburg.org/?p=2574",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-delta-sigma-theta-sorority-glen-ellyn-area-alumnae-chapter",
+  "name": "Delta Sigma Theta Sorority, Glen Ellyn Area Alumnae Chapter",
+  "place": "Lisle, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter chartered in 1977 serving the western suburbs across six counties, with scholarships, youth programs, health and financial education and voter education. Mail goes to a P.O. Box in Lisle.",
+  "who": "Black college-educated women and western suburban families",
+  "start": "Check the chapter website for youth programs and events.",
+  "phone": "",
+  "url": "https://dstglenellyn.org/?p=154",
+  "source": "https://dstglenellyn.org/?p=154",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-delta-sigma-theta-sorority-bloomington-normal-alumnae-chapte",
+  "name": "Delta Sigma Theta Sorority, Bloomington-Normal Alumnae Chapter",
+  "place": "Bloomington, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "Graduate chapter chartered in 1983 serving Bloomington-Normal, with Delta GEMS, Delta Academy, Delta Dears and community award programs. Mail goes to a P.O. Box.",
+  "who": "Black college-educated women and Bloomington-Normal families",
+  "start": "Check the chapter website for programs and membership.",
+  "phone": "",
+  "url": "https://dstbloomington-normal.org/about-us",
+  "source": "https://dstbloomington-normal.org/about-us",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r23-alpha-phi-alpha-fraternity-mu-mu-lambda-chapter",
+  "name": "Alpha Phi Alpha Fraternity, Mu Mu Lambda Chapter",
+  "place": "Glen Ellyn, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "Alumni chapter chartered in 1976 serving Glen Ellyn and the western suburbs, known for its Alpha Lite youth program and Beautillion scholarship fundraiser.",
+  "who": "Black college-educated men and western suburban youth",
+  "start": "Check the chapter website for youth programs and scholarships.",
+  "phone": "",
+  "url": "https://mmlalphas.squarespace.com/chapter-history",
+  "source": "https://mmlalphas.squarespace.com/chapter-history",
+  "checked": "2026-10-31"
  }
 ]
