@@ -3002,5 +3002,317 @@
   "url": "https://asalh.org/branches/",
   "source": "https://asalh.org/branches/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "nj-r18-rocks-in-the-garden-walking-tour",
+  "name": "Rocks in the Garden walking tour",
+  "place": "Morristown, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A presentation and walking tour on the history of slavery in Morristown. The New Jersey Historical Commission lists it in its guide to Black history tours.",
+  "who": "Morris County families, schools and visitors",
+  "start": "Check the Historical Commission's tour guide for the event link and dates.",
+  "phone": "",
+  "url": "https://nj.gov/state/historical/assets/pdf/african-american/2025-8-black-history-tours-new-jersey.pdf",
+  "source": "https://nj.gov/state/historical/assets/pdf/african-american/2025-8-black-history-tours-new-jersey.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-black-power-19th-century",
+  "name": "Black Power! 19th Century",
+  "place": "Newark, New Jersey",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A website and exhibition on Black abolitionists and activists in Newark and New Jersey, with maps of historic sites, videos and a brochure. The New Jersey Historical Commission lists its online mapping of New Jersey Black history.",
+  "who": "Newark families, students and teachers",
+  "start": "Use its maps online or check its website for the current exhibition.",
+  "phone": "",
+  "url": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "source": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-burlington-county-african-american-historic-sites-guide",
+  "name": "Burlington County African American Historic Sites guide",
+  "place": "New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A county guide to 19 African American historic sites across Burlington County, from Bordentown to Cinnaminson, with addresses for many of them.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Download the guide and plan a driving tour.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-preserving-black-haddonfield-history-project",
+  "name": "Preserving Black Haddonfield History Project",
+  "place": "Haddonfield, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A project of the Haddonfield Alumni Society, hosted on the Haddonfield Public Library's local history page, gathering oral histories of elders from Haddonfield's African American community and planning a walking tour, digital map and historic markers.",
+  "who": "Haddonfield families, students and teachers",
+  "start": "Check the library's local history page for interviews and events.",
+  "phone": "",
+  "url": "https://www.haddonfieldlibrary.org/local-history",
+  "source": "https://www.haddonfieldlibrary.org/local-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-william-f-powell-monument",
+  "name": "William F. Powell Monument",
+  "place": "Bordentown, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A monument to an educator and politician who served as U.S. minister to Haiti. Burlington County's African American historic sites guide lists it at 52 East Burlington Street.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Visit the monument on East Burlington Street.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "52 East Burlington Street",
+   "city": "Bordentown",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r18-oliver-cromwell-house",
+  "name": "Oliver Cromwell House",
+  "place": "Burlington, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of a Black Revolutionary War soldier who served through the war, including at Trenton. Burlington County's guide notes it is a private residence.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "View it only from the street; it is a private home.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-burlington-friends-meeting-house",
+  "name": "Burlington Friends Meeting House",
+  "place": "Burlington, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Quaker meeting house that hosted an early anti-slavery reading and is the burial site of Black clockmaker Peter Hill. Burlington County's guide lists it at 341 High Street.",
+  "who": "Burlington County families, schools and visitors",
+  "start": "Check with the meeting for visiting hours.",
+  "phone": "",
+  "url": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "source": "https://www.burlingtoncountynj.gov/DocumentCenter/View/19034/African-American-Historic-Sites-FINAL",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "341 High Street",
+   "city": "Burlington",
+   "state": "NJ"
+  }
+ },
+ {
+  "id": "nj-r18-morning-star-church-of-god-in-christ-heritage-plaque",
+  "name": "Morning Star Church of God in Christ (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 19 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-masonic-temple-witherspoon-jackson-heritage-plaque",
+  "name": "Masonic Temple (Witherspoon-Jackson heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 9 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-charles-robinson-american-legion-heritage-plaque",
+  "name": "Charles Robinson American Legion (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 12 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-witherspoon-yw-ymca-heritage-plaque",
+  "name": "Witherspoon YW/YMCA (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 27 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-entrance-to-the-colored-cemetery-heritage-plaque",
+  "name": "Entrance to the Colored Cemetery (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 21 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-houses-moved-from-baker-street-to-build-palmer-square-herita",
+  "name": "Houses Moved from Baker Street to Build Palmer Square (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 17 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood. The society says Baker's Alley, a historic African American neighborhood, was demolished to make way for Palmer Square.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-mary-b-moss-playground-heritage-plaque",
+  "name": "Mary B. Moss Playground (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 11 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-princeton-nursery-school-heritage-plaque",
+  "name": "Princeton Nursery School (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 16 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-robeson-family-house-heritage-plaque",
+  "name": "Robeson Family House (heritage plaque)",
+  "place": "Princeton, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Plaque 26 on the Witherspoon-Jackson Historical and Cultural Society's African American heritage tour of Princeton's Witherspoon-Jackson neighborhood.",
+  "who": "Princeton families, schools and visitors",
+  "start": "See the society's heritage tour page for the map and plaque locations.",
+  "phone": "",
+  "url": "https://princetonwjhcs.org/heritage-tour/",
+  "source": "https://princetonwjhcs.org/heritage-tour/",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "nj-r18-enslaved-and-free-black-burial-site-marker-at-njpac",
+  "name": "Enslaved and Free Black Burial Site marker at NJPAC",
+  "place": "Newark, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A burial site and historical marker on the former Trinity Church burial ground, now the New Jersey Performing Arts Center site. The Black Power! 19th Century project lists it on its Newark map.",
+  "who": "Newark families, schools and visitors",
+  "start": "Visit the marker at the NJPAC site in downtown Newark.",
+  "phone": "",
+  "url": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "source": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-plane-street-colored-church-site-thirteenth-avenue-church",
+  "name": "Plane Street Colored Church site (Thirteenth Avenue Church)",
+  "place": "Newark, New Jersey",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of a historic Black church in Newark, featured on the Black Power! 19th Century project's map of Newark Black history.",
+  "who": "Newark families, schools and visitors",
+  "start": "Use the project's online map to find the location.",
+  "phone": "",
+  "url": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "source": "https://blackpower19thcentury.com/mapping-nj-black-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-r18-national-coalition-of-100-black-women-central-new-jersey-cha",
+  "name": "National Coalition of 100 Black Women, Central New Jersey Chapter",
+  "place": "Central New Jersey, New Jersey",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of the national coalition that advocates for Black women's health, education and economic empowerment. The national chapter locator lists it under New Jersey without a website.",
+  "who": "Black women in Central New Jersey",
+  "start": "Contact the national office through its website to reach the chapter.",
+  "phone": "",
+  "url": "https://ncbw.org/membership/",
+  "source": "https://ncbw.org/membership/",
+  "checked": "2026-12-14"
  }
 ]

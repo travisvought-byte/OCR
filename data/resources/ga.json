@@ -6245,5 +6245,1481 @@
   "url": "https://visitalbanyga.com/explore/civil-rights-trail/",
   "source": "https://visitalbanyga.com/explore/civil-rights-trail/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-paschal-s-restaurant-bar",
+  "name": "Paschal's Restaurant & Bar",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Long-running Atlanta restaurant known for fried chicken. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 180 Northside Drive SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "180 Northside Drive SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-breakfast-at-barneys",
+  "name": "Breakfast at Barneys",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Breakfast and brunch spot serving Southern comfort food. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 349 Decatur St..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "349 Decatur St.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-fellaship-atl",
+  "name": "Fellaship ATL",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Downtown lounge with dining, cigars and a Sunday jazz brunch. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 110 Centennial Olympic Park Drive.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "110 Centennial Olympic Park Drive",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-escobar-restaurant-tapas-esco",
+  "name": "Escobar Restaurant & Tapas (ESCO)",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Tapas-style restaurant in Castleberry Hill. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 327 Peters St. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "327 Peters St. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-mangos-caribbean-restaurant",
+  "name": "Mangos Caribbean Restaurant",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Caribbean restaurant on Auburn Avenue serving oxtails, saltfish and curry goat. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 180 Auburn Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "180 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-sweet-stack-creamery",
+  "name": "Sweet-Stack Creamery",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Dessert bar making ice cream sandwiches, with vegan options. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 25 Piedmont Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "25 Piedmont Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-busy-bee-cafe",
+  "name": "Busy Bee Cafe",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Soul food restaurant in operation since 1947. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 810 Martin Luther King Jr. Drive SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "810 Martin Luther King Jr. Drive SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-q-time-restaurant",
+  "name": "Q-Time Restaurant",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "West End soul food restaurant. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 1120 Ralph David Abernathy Blvd. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1120 Ralph David Abernathy Blvd. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-local-green-atlanta",
+  "name": "Local Green Atlanta",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Plant-based restaurant in Vine City serving burgers, tacos and quesadillas. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 19 Joseph E. Lowery Blvd. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "19 Joseph E. Lowery Blvd. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-healthful-essence",
+  "name": "Healthful Essence",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Caribbean-style vegan restaurant in the West End. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 944 McDaniel St. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "944 McDaniel St. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-tassili-s-raw-reality",
+  "name": "Tassili's Raw Reality",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Fast-casual vegan restaurant with raw options. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 1059 Ralph David Abernathy Blvd..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1059 Ralph David Abernathy Blvd.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-vegan-dream-doughnuts",
+  "name": "Vegan Dream Doughnuts",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Bakery making vegan, gluten-free doughnuts. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 576 Lee St. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "576 Lee St. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-southern-national",
+  "name": "Southern National",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Summerhill restaurant serving Southern food with international touches. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 72 Georgia Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "72 Georgia Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-marcus-bar-grille",
+  "name": "Marcus Bar & Grille",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Old Fourth Ward restaurant serving comfort food. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 525 Edgewood Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "525 Edgewood Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-9-mile-station",
+  "name": "9 Mile Station",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Rooftop restaurant at Ponce City Market serving brunch and dinner. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 675 Ponce de Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce de Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-soul-vegetarian-no-2",
+  "name": "Soul Vegetarian No. 2",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Vegan restaurant. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 652 North Highland Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "652 North Highland Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-plant-based-pizzeria",
+  "name": "Plant-Based Pizzeria",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Carry-out vegan pizzeria. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 730 Barnett St. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "730 Barnett St. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-twisted-soul-cookhouse-pours",
+  "name": "Twisted Soul Cookhouse & Pours",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "West Midtown restaurant serving modern soul food. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 1133 Huff Road NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1133 Huff Road NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-rock-steady",
+  "name": "Rock Steady",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "West Indies-inspired restaurant in West Midtown. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 907 Marietta St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "907 Marietta St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-urban-grind",
+  "name": "Urban Grind",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Coffee house that also hosts live music and open mic poetry. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 962 Marietta St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "962 Marietta St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-toast-on-lenox",
+  "name": "Toast on Lenox",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Brunch restaurant with locations in Buckhead and Midtown (349 Fourteenth St. NW). Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 2770 Lenox Road NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2770 Lenox Road NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-sublime-doughnuts",
+  "name": "Sublime Doughnuts",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "24-hour doughnut shop with a second shop at 2566 Briarcliff Road NE. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 535 Tenth St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "535 Tenth St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-the-beautiful-restaurant",
+  "name": "The Beautiful Restaurant",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Southwest Atlanta restaurant serving home-style cooking since 1979. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 2260 Cascade Road.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2260 Cascade Road",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-tom-dick-hank",
+  "name": "Tom, Dick & Hank",
+  "place": "College Park, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Barbecue restaurant serving smoked wings and brisket. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 3807 Main St..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3807 Main St.",
+   "city": "College Park",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-chicken-beer",
+  "name": "Chicken + Beer",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Airport restaurant serving Southern food and beer flights. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at Concourse D, Hartsfield-Jackson Atlanta International Airport.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-not-as-famous-cookie-co",
+  "name": "Not As Famous Cookie Co.",
+  "place": "Smyrna, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Gourmet cookie shop with vegan and gluten-free options. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 1080 Windy Hill Road SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1080 Windy Hill Road SE",
+   "city": "Smyrna",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-hippin-hops-brewstillery",
+  "name": "Hippin Hops Brewstillery",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Taproom and beer garden in East Atlanta Village; the guide calls it Georgia's first Black-owned brick-and-mortar brewery. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 1308 Glenwood Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1308 Glenwood Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-atlantucky-brewing",
+  "name": "Atlantucky Brewing",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Craft brewery near Mercedes-Benz Stadium with rotating beers and food vendors. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries at 170 Northside Drive SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "170 Northside Drive SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-down-home-brewing",
+  "name": "Down Home Brewing",
+  "place": "Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Georgia brewing company sold through retailers; the guide calls it Georgia's first Black-owned and operated brewing company. Discover Atlanta lists it in its guide to Black-owned restaurants and breweries.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "source": "https://discoveratlanta.com/stories/eat/atlantas-favorite-black-owned-restaurants/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-a-ma-maniere",
+  "name": "A Ma Maniere",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Westside fashion boutique carrying streetwear, footwear and its own label. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 969 Marietta St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "969 Marietta St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-brown-sugar-babe",
+  "name": "Brown Sugar Babe",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Flagship store of a fragrance brand, with a scent bar. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1161 Ridge Ave. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1161 Ridge Ave. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-god-is-dope",
+  "name": "God Is Dope",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Faith-themed clothing and accessories brand. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 787 Windsor St. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "787 Windsor St. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-pressed",
+  "name": "Pressed",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Boutique for clothing, accessories, sneakers and cosmetics. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 296 Fourteenth St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "296 Fourteenth St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-souk-bohemian-nomad",
+  "name": "Souk Bohemian + Nomad",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Boutique selling clothing, accessories, fragrance and home goods. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 675 Ponce De Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce De Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-tags-boutique",
+  "name": "TAGS Boutique",
+  "place": "Sandy Springs, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Women's clothing boutique. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 230 Hammond Drive.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "230 Hammond Drive",
+   "city": "Sandy Springs",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-versus-atl",
+  "name": "Versus ATL",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Buy, sell and trade shop for vintage clothing, sneakers and streetwear in Castleberry Hill. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 323 Nelson St. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "323 Nelson St. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-the-village-at-pcm",
+  "name": "The Village at PCM",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Marketplace on the second floor of Ponce City Market's Central Food Hall selling products from local Black business owners and artists. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 675 Ponce De Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce De Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-zucot-gallery",
+  "name": "ZuCot Gallery",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Gallery featuring living African American artists. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 100 Centennial Olympic Park Dr..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "100 Centennial Olympic Park Dr.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-dbs-sounds",
+  "name": "DBS Sounds",
+  "place": "Riverdale, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Independent music store selling vinyl, CDs and books. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 6604 GA-85.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6604 GA-85",
+   "city": "Riverdale",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-for-keeps-bookstore",
+  "name": "For Keeps Bookstore",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Shop and reading room selling rare and classic Black books. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 171 Auburn Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "171 Auburn Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-sessions-atlanta",
+  "name": "SESSIONS Atlanta",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Music and design studio space for artists and producers. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1400 Hills Pl. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1400 Hills Pl. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-black-coffee-atl",
+  "name": "Black Coffee ATL",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Coffee shop on the Southwest BeltLine trail. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1246 Allene Ave. SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1246 Allene Ave. SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-the-village-retail",
+  "name": "The Village Retail",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Retail shop at Ponce City Market that spotlights Black-owned small businesses. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 675 Ponce De Leon Ave. NE, Suite 225.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce De Leon Ave. NE, Suite 225",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-bridge-boutique",
+  "name": "Bridge Boutique",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Boutique for dresses, jewelry and lotions. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 675 Ponce De Leon Ave. NE, Unit N220.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce De Leon Ave. NE, Unit N220",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-westside-creamery",
+  "name": "Westside Creamery",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Shop making baked goods and hand-dipped ice cream. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 880 Glenwood Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "880 Glenwood Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-just-add-honey-tea-company",
+  "name": "Just Add Honey Tea Company",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Cafe serving loose-leaf tea, coffee and pastries near the Eastside BeltLine. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 684 John Wesley Dobbs Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "684 John Wesley Dobbs Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-larayia-s-bodega",
+  "name": "LaRayia's Bodega",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Vegan grab-and-go bodega at Ponce City Market. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 675 Ponce De Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "675 Ponce De Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-miss-d-s-pralines",
+  "name": "Miss D's Pralines",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Candy shop in the Sweet Auburn Curb Market selling pralines and popcorn. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 209 Edgewood Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "209 Edgewood Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-3-parks-wine",
+  "name": "3 Parks Wine",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Wine shop with tastings; a second shop is at 451 Bill Kennedy Way SE. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 405 N Angier Ave. NE, Suite 200.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "405 N Angier Ave. NE, Suite 200",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-pecan-jacks-ice-cream-candy",
+  "name": "Pecan Jacks Ice Cream & Candy",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Ice cream and candy shop in West Midtown. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 800 Marietta St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "800 Marietta St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-big-peach-running-co",
+  "name": "Big Peach Running Co.",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Running shop with several metro Atlanta locations. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-face-foundrie",
+  "name": "FACE FOUNDRIE",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "West Midtown spa focused on facial treatments. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1055 Howell Mill Road.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1055 Howell Mill Road",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-celestial-spa",
+  "name": "Celestial Spa",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Spa offering massage, facials and body wraps. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 2930 Cascade Road.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2930 Cascade Road",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-d-lor-salon-spa",
+  "name": "D'lor Salon & Spa",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Salon and spa offering hair, nail and body services. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1180 Fairburn Road SW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1180 Fairburn Road SW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-iwi-fresh-garden-day-spa",
+  "name": "Iwi Fresh Garden Day Spa",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Day spa using produce-based treatments. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1800 Jonesboro Road SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1800 Jonesboro Road SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-honeysuckle-moon",
+  "name": "Honeysuckle Moon",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Small-batch skincare maker that also offers facials and reflexology. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 1099 Boulevard SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1099 Boulevard SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-gauge-fitness",
+  "name": "Gauge Fitness",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Outdoor fitness boot camp company in the Old Fourth Ward. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 665 North Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "665 North Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-jtm-fitness",
+  "name": "JTM Fitness",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Personal training gym. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 3365 W Hospital Ave..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3365 W Hospital Ave.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-swem-school",
+  "name": "Swem School",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Year-round swim school for children and adults. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta at 114 E Ponce de Leon Ave..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "114 E Ponce de Leon Ave.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-atl-cruzers-electric-car-segway-tours",
+  "name": "ATL-Cruzers Electric Car & Segway Tours",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Tour company offering electric car, Segway and trolley tours of historic neighborhoods. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-unexpected-atlanta-tours-stories",
+  "name": "Unexpected Atlanta Tours & Stories",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Tour company running food walks and history tours, including Civil Rights Movement history. Discover Atlanta lists it in its guide to Black-owned businesses in Atlanta.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "source": "https://discoveratlanta.com/blog/black-owned-businesses-in-atlanta-you-should-know",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r18-bar-vegan",
+  "name": "Bar Vegan",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Cocktail bar and vegan restaurant at Ponce City Market. Discover Atlanta lists it in its list of Black-owned cocktail bars and hangout spots at 675 Ponce de Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "675 Ponce de Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-boogalou-restaurant-lounge",
+  "name": "Boogalou Restaurant & Lounge",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Restaurant and lounge known for happy hour. Discover Atlanta lists it in its list of Black-owned cocktail bars and hangout spots at 239 Ponce De Leon Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "239 Ponce De Leon Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-continent-restaurant-cigar-lounge",
+  "name": "Continent Restaurant & Cigar Lounge",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Restaurant and cigar lounge serving Afro-Caribbean and Asian-inspired food. Discover Atlanta lists it in its list of Black-owned cocktail bars and hangout spots at 4300 Buford Highway NE, No. 201-202.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/top-black-owned-cocktail-bars-and-hangout-spots-in-atlanta/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "4300 Buford Highway NE, No. 201-202",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-apache-xlr",
+  "name": "Apache XLR",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Club pairing food with live jazz, world music and open mic nights. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 393 Marietta St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "393 Marietta St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-aye-tea-elle-elevated-tapas",
+  "name": "Aye Tea Elle Elevated Tapas",
+  "place": "College Park, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Tapas restaurant with live jazz. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 3755 College St..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3755 College St.",
+   "city": "College Park",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-kats-cafe",
+  "name": "Kats Cafe",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Creative space with open mic nights and live bands. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 970 Piedmont Ave. NE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "970 Piedmont Ave. NE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-sweet-georgia-s-juke-joint",
+  "name": "Sweet Georgia's Juke Joint",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Live music venue serving Southern cooking. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 200 Peachtree St..",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "200 Peachtree St.",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-ten-atl-bar-lounge",
+  "name": "TEN ATL Bar & Lounge",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "East Atlanta Village lounge with live jam sessions and comedy nights. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 495 Flat Shoals Ave. SE.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "495 Flat Shoals Ave. SE",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-the-james-room",
+  "name": "The James Room",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Patisserie by day and cocktail lounge by night, with live music. Discover Atlanta lists it in its list of Black-owned restaurants with live music at 661 Auburn Ave. NE, Suite 280.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "source": "https://discoveratlanta.com/stories/things-to-do/black-owned-restaurants-with-live-music-in-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "661 Auburn Ave. NE, Suite 280",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-suite-food-lounge",
+  "name": "Suite Food Lounge",
+  "place": "Atlanta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Two-story restaurant and lounge with Southern-style food, DJs and comedy; the itinerary calls it one of Atlanta's largest Black-owned restaurants. Discover Atlanta lists it in its two-day Black-owned Atlanta itinerary at 375 Luckie St. NW.",
+  "who": "Atlanta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://discoveratlanta.com/explore/itineraries/2-days-in-black-owned-atlanta/",
+  "source": "https://discoveratlanta.com/explore/itineraries/2-days-in-black-owned-atlanta/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "375 Luckie St. NW",
+   "city": "Atlanta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-cafe-on-eighth-coe",
+  "name": "Cafe on Eighth (COE)",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Downtown Augusta cafe. Visit Augusta lists it in its Bold Black-Owned Business Pass at 226 8th St.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "226 8th St",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-studio-neighborhood-bar",
+  "name": "Studio Neighborhood Bar",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Lounge with live music and cocktails. Visit Augusta lists it in its Bold Black-Owned Business Pass at 473 Broad Street.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "473 Broad Street",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-cliffisms-sports-spirits",
+  "name": "Cliffisms Sports & Spirits",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Casual sports bar. Visit Augusta lists it in its Bold Black-Owned Business Pass at 2416 Windsor Spring Road.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "2416 Windsor Spring Road",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-club-velvet",
+  "name": "Club Velvet",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Nightclub with DJs and happy hour specials. Visit Augusta lists it in its Bold Black-Owned Business Pass at 2306 Gordon Hwy.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "2306 Gordon Hwy",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-glamm-deli-catering",
+  "name": "Glamm Deli + Catering",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Deli and caterer known for corned beef sandwiches and egg rolls. Visit Augusta lists it in its Bold Black-Owned Business Pass at 1646 Gordon Hwy.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "1646 Gordon Hwy",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-jackie-m-s-and-son",
+  "name": "Jackie M's and Son",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Deli. Visit Augusta lists it in its Bold Black-Owned Business Pass at 3308 Milledgeville Road.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "3308 Milledgeville Road",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-dahman-s-revenge-rage-room",
+  "name": "Dahman's Revenge Rage Room",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Downtown rage room. Visit Augusta lists it in its Bold Black-Owned Business Pass at 811 12th Street.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "811 12th Street",
+   "city": "Augusta",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r18-miami-vybz",
+  "name": "Miami Vybz",
+  "place": "Augusta, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "Nightlife venue. Visit Augusta lists it in its Bold Black-Owned Business Pass at 730 Broad Street.",
+  "who": "Augusta residents and visitors looking for Black-owned businesses",
+  "start": "Check the listing for location details and call or visit before you go.",
+  "phone": "",
+  "url": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "source": "https://www.visitaugusta.com/plan/experience-passes/bold-black-owned-business-pass/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "730 Broad Street",
+   "city": "Augusta",
+   "state": "GA"
+  }
  }
 ]

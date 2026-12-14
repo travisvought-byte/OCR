@@ -2076,6 +2076,7 @@
 "Altamonte Springs"
 ]
 ],
+"FL|Amelia Island, Florida": [],
 "FL|American Beach (Amelia Island), Nassau County, Florida": [],
 "FL|Apollo Beach, Florida": [
 [
@@ -2096,6 +2097,13 @@
 29.53,
 -82.519,
 "Archer"
+]
+],
+"FL|Atlantic Beach, Florida": [
+[
+30.3344,
+-81.3987,
+"Atlantic Beach"
 ]
 ],
 "FL|Avon Park, Florida": [
@@ -2768,6 +2776,13 @@
 29.585,
 -81.2078,
 "Palm Coast"
+]
+],
+"FL|Palm Harbor, Florida": [
+[
+28.0781,
+-82.7637,
+"Palm Harbor"
 ]
 ],
 "FL|Palmetto, Florida": [
@@ -3794,6 +3809,13 @@
 32.9815,
 -82.8101,
 "Sandersville"
+]
+],
+"GA|Sandy Springs, Georgia": [
+[
+33.9243,
+-84.3785,
+"Sandy Springs"
 ]
 ],
 "GA|Sapelo Island and McIntosh County, Georgia": [],
@@ -5359,6 +5381,13 @@
 "Mandeville"
 ]
 ],
+"LA|Many, Louisiana": [
+[
+31.5688,
+-93.4841,
+"Many"
+]
+],
 "LA|Melrose, Louisiana": [],
 "LA|Metairie, Louisiana": [
 [
@@ -5509,6 +5538,13 @@
 ]
 ],
 "LA|Vacherie, Louisiana": [],
+"LA|Vidalia, Louisiana": [
+[
+31.5654,
+-91.426,
+"Vidalia"
+]
+],
 "LA|Wallace, Louisiana": [
 [
 30.0433,
@@ -6707,6 +6743,13 @@
 "Grand Rapids"
 ]
 ],
+"MI|Grandville, Michigan": [
+[
+42.9098,
+-85.7631,
+"Grandville"
+]
+],
 "MI|Grosse Pointe, Michigan": [
 [
 42.3862,
@@ -6722,6 +6765,13 @@
 ]
 ],
 "MI|Hickory Corners, Michigan": [],
+"MI|Holt, Michigan": [
+[
+42.6406,
+-84.5152,
+"Holt"
+]
+],
 "MI|Idlewild, Michigan": [],
 "MI|Inkster, Michigan": [
 [
@@ -6756,6 +6806,13 @@
 42.7325,
 -84.5555,
 "Lansing"
+]
+],
+"MI|Lathrup Village, Michigan": [
+[
+42.4964,
+-83.2227,
+"Lathrup Village"
 ]
 ],
 "MI|Livonia, Michigan": [
@@ -8772,6 +8829,7 @@
 "Cape May"
 ]
 ],
+"NJ|Central New Jersey, New Jersey": [],
 "NJ|Cherry Hill, New Jersey": [
 [
 39.9348,
@@ -9566,6 +9624,13 @@
 "Amherst"
 ]
 ],
+"NY|Amityville, New York": [
+[
+40.679,
+-73.4171,
+"Amityville"
+]
+],
 "NY|Apalachin, New York": [
 [
 42.0695,
@@ -9594,11 +9659,25 @@
 "Bay Shore"
 ]
 ],
+"NY|Big Indian, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
+]
+],
 "NY|Binghamton, New York": [
 [
 42.0987,
 -75.918,
 "Binghamton"
+]
+],
+"NY|Blue Mountain, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Bohemia, New York": [
@@ -9676,6 +9755,13 @@
 42.8865,
 -78.8784,
 "Buffalo"
+]
+],
+"NY|Cairo, New York": [
+[
+42.299,
+-73.9985,
+"Cairo"
 ]
 ],
 "NY|Cambria Heights, New York": [
@@ -9921,6 +10007,13 @@
 42.2529,
 -73.791,
 "Hudson"
+]
+],
+"NY|Hunter, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Huntingtn Station, New York": [
@@ -10377,6 +10470,13 @@
 42.8142,
 -73.9396,
 "Schenectady"
+]
+],
+"NY|Shandaken, New York": [
+[
+40.7143,
+-74.006,
+"New York City"
 ]
 ],
 "NY|Shoreham, New York": [
