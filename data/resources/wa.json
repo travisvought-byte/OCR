@@ -628,5 +628,882 @@
   "url": "https://www.phgcoeswa.org/",
   "source": "https://www.phgcoeswa.org/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "wa-r20-wa-na-wari",
+  "name": "Wa Na Wari",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Central District arts, historic preservation and community space that shows the Black experience through art and hosts the Walk the Block festival each September. Visit Seattle lists it among the city's Black-led cultural institutions.",
+  "who": "Seattle families, students and visitors",
+  "start": "Check its website for exhibits, open hours and events.",
+  "phone": "",
+  "url": "https://www.wanawari.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-martin-luther-king-jr-memorial-park",
+  "name": "Martin Luther King Jr. Memorial Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A city park with a black granite monument by Robert Kelly, built in honor of Dr. King. Visit Seattle's heritage guide lists it at 2200 Martin Luther King Jr. Way.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the memorial; check the parks page for details.",
+  "phone": "",
+  "url": "https://www.seattle.gov/parks/allparks/martin-luther-king-jr-memorial-park",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2200 Martin Luther King Jr. Way",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-washington-hall",
+  "name": "Washington Hall",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic dance hall where Duke Ellington, Count Basie and Billie Holiday played, long owned by the Sons of Haiti and now an event space for cultural groups. Visit Seattle's heritage guide lists it at 153 14th Ave.",
+  "who": "Seattle families, students and visitors",
+  "start": "Check its website for events and rentals.",
+  "phone": "",
+  "url": "https://washingtonhall.org/",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "153 14th Ave",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-douglass-truth-branch-seattle-public-library",
+  "name": "Douglass-Truth Branch, Seattle Public Library",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A library branch named for Frederick Douglass and Sojourner Truth that holds an African American Collection of over 10,000 items. Visit Seattle's heritage guide lists it at 2300 E Yesler Way.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the branch or check the library page for hours.",
+  "phone": "",
+  "url": "https://www.spl.org/hours-and-locations/douglass-truth-branch",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2300 E Yesler Way",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-thelma-dewitty-theater-youngstown-cultural-arts-center",
+  "name": "Thelma Dewitty Theater (Youngstown Cultural Arts Center)",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A theater in West Seattle's Delridge neighborhood named for Thelma Dewitty, the first African American teacher in the Seattle School District. Visit Seattle lists it on its Black cultural heritage page.",
+  "who": "Seattle families, students and visitors",
+  "start": "Check the Youngstown website for performances.",
+  "phone": "",
+  "url": "https://youngstownarts.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-james-janie-washington-cultural-center",
+  "name": "James & Janie Washington Cultural Center",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The preserved studio, home and garden of sculptor and painter James W. Washington Jr., which also runs artist residencies. Visit Seattle's heritage guide lists it at 1816 26th Ave.",
+  "who": "Seattle families, students and visitors",
+  "start": "Check its website for tours and programs.",
+  "phone": "",
+  "url": "https://jameswashingtonculturalcenter.com/",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1816 26th Ave",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-jimi-hendrix-park",
+  "name": "Jimi Hendrix Park",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [],
+  "what": "A park next to the Northwest African American Museum honoring the Seattle-born musician; it hosts the Juneteenth Festival. Visit Seattle's heritage guide lists it at 2400 S Massachusetts St.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park; check the city parks page for events.",
+  "phone": "",
+  "url": "https://www.seattle.gov/parks/allparks/jimi-hendrix-park",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2400 S Massachusetts St",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-fort-lawton-historic-district",
+  "name": "Fort Lawton Historic District",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A former army base in Discovery Park that was home to the 25th Infantry Regiment, the Buffalo Soldiers. Visit Seattle's heritage guide lists it at 3801 Discovery Park Blvd.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit Discovery Park and read the city's historic district page.",
+  "phone": "",
+  "url": "https://www.seattle.gov/neighborhoods/historic-preservation/historic-districts/fort-lawton-landmark-district",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3801 Discovery Park Blvd",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-august-wilson-way",
+  "name": "August Wilson Way",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A walkway and art installation at Seattle Center, at Warren Ave, honoring playwright August Wilson. Visit Seattle's heritage guide lists it as an African American heritage site.",
+  "who": "Seattle families, students and visitors",
+  "start": "Walk it on a visit to Seattle Center.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-jimi-hendrix-statue",
+  "name": "Jimi Hendrix Statue",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A life-size bronze of Jimi Hendrix by Daryl Smith at Broadway Ave E and E Pine St on Capitol Hill. Visit Seattle's heritage guide lists it as an African American heritage site.",
+  "who": "Seattle families, students and visitors",
+  "start": "Stop by on Broadway on Capitol Hill.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-king-county-courthouse-march-on-washington-floor-artwork",
+  "name": "King County Courthouse March on Washington floor artwork",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Lobby floor artwork by Linda Beaumont marking the 1963 March on Washington; the county was renamed for Dr. King in 1986. Visit Seattle's heritage guide lists the courthouse at 516 Third Ave.",
+  "who": "Seattle families, students and visitors",
+  "start": "See it in the courthouse lobby during public hours.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "516 Third Ave",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-jackson-street-jazz-corridor-ernestine-anderson-way",
+  "name": "Jackson Street jazz corridor (Ernestine Anderson Way)",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Historic home of jazz clubs such as the Black & Tan and the Blue Note and of Local 493, the Negro Musicians' Union; Jackson Street from 20th to 23rd is now Ernestine Anderson Way. Visit Seattle's heritage guide lists it as an African American heritage site.",
+  "who": "Seattle families, students and visitors",
+  "start": "Walk the corridor between 1st and 23rd Aves.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-jimi-hendrix-memorial-greenwood-memorial-park",
+  "name": "Jimi Hendrix Memorial (Greenwood Memorial Park)",
+  "place": "Renton, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The memorial at Jimi Hendrix's grave, visited by fans from around the world. Visit Seattle's heritage guide lists it at Greenwood Memorial Park, 350 Monroe Ave NE.",
+  "who": "Music fans, families and visitors in the Seattle area",
+  "start": "Check the memorial's website before visiting.",
+  "phone": "",
+  "url": "https://jimihendrixmemorial.com/",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "350 Monroe Ave NE",
+   "city": "Renton",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-roslyn-historic-district-and-mount-olivet-cemetery",
+  "name": "Roslyn Historic District and Mount Olivet Cemetery",
+  "place": "Roslyn, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Roslyn recruited Black miners in 1891 and was the first Washington town to elect a Black mayor; the district includes the Mount Olivet African American cemetery. Visit Seattle's heritage guide lists it at First St and Pennsylvania Ave.",
+  "who": "Washington families, history students and visitors",
+  "start": "Plan a day trip; check the town's visitor page.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-first-african-methodist-episcopal-church-seattle",
+  "name": "First African Methodist Episcopal Church (Seattle)",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Established in 1886, it is described as the oldest Black church in Seattle. Visit Seattle's heritage guide lists it among historic Black churches.",
+  "who": "Seattle families, students and visitors",
+  "start": "Look up the church for service times before visiting.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-mt-zion-baptist-church-seattle",
+  "name": "Mt. Zion Baptist Church (Seattle)",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Black Baptist church organized in 1894. Visit Seattle's heritage guide lists it among historic Black churches.",
+  "who": "Seattle families, students and visitors",
+  "start": "Look up the church for service times before visiting.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-edwin-t-pratt-park",
+  "name": "Edwin T. Pratt Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Central Area park named for slain civil rights leader Edwin T. Pratt; it has hosted the Juneteenth Freedom Festival. Visit Seattle's heritage guide lists it at 1800 S Main St.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1800 S Main St",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-pratt-fine-arts-center",
+  "name": "Pratt Fine Arts Center",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An arts center named for civil rights leader Edwin T. Pratt. Visit Seattle's heritage guide lists it at 1902 S Main St.",
+  "who": "Seattle families, students and visitors",
+  "start": "Check its schedule for classes and studio access.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1902 S Main St",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-homer-harris-park",
+  "name": "Homer Harris Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park named for Homer Harris, an athlete and physician. Visit Seattle's heritage guide lists it among parks named for African Americans, at 2401 E Howell St.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2401 E Howell St",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-flo-ware-park",
+  "name": "Flo Ware Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park named for Central Area activist Flo Ware, at 28th Ave S and S Jackson St. Visit Seattle's heritage guide lists it among parks named for African Americans.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-powell-barnett-park",
+  "name": "Powell Barnett Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park named for Powell Barnett, a pioneering coal miner and community leader. Visit Seattle's heritage guide lists it at 352 Martin Luther King Jr. Way.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "352 Martin Luther King Jr. Way",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-sam-smith-park",
+  "name": "Sam Smith Park",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park named for Sam Smith, the first African American elected to the Seattle City Council. Visit Seattle's heritage guide lists it at 1400 Martin Luther King Jr. Way S.",
+  "who": "Seattle families, students and visitors",
+  "start": "Visit the park.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1400 Martin Luther King Jr. Way S",
+   "city": "Seattle",
+   "state": "WA"
+  }
+ },
+ {
+  "id": "wa-r20-dr-king-bust-at-a-contemporary-theatre-act",
+  "name": "Dr. King bust at A Contemporary Theatre (ACT)",
+  "place": "Seattle, Washington",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "ACT occupies the former Fraternal Order of Eagles building where Dr. King spoke in 1961, and displays a bronze bust of him by Jeff Day. Visit Seattle's heritage guide lists it as a heritage site.",
+  "who": "Seattle families, students and visitors",
+  "start": "See it on a visit to the theater.",
+  "phone": "",
+  "url": "https://acttheatre.org/",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-historic-central-area-arts-and-cultural-district",
+  "name": "Historic Central Area Arts and Cultural District",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A city-designated arts and cultural district meant to preserve the Central Area's Black heritage. Visit Seattle's heritage guide describes it.",
+  "who": "Seattle families, students and visitors",
+  "start": "Read about the district on the city's arts page.",
+  "phone": "",
+  "url": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "source": "https://uploads.visitseattle.org/2016/10/06064549/VS_AfricanAmerican_Guide_2016_FIN.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-hansberry-project",
+  "name": "The Hansberry Project",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A professional Black theatre company. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Seattle theater audiences and Black artists",
+  "start": "Check its website for productions.",
+  "phone": "",
+  "url": "https://hansberryproject.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-onyx-fine-arts-collective",
+  "name": "Onyx Fine Arts Collective",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A collective that works to raise the visibility of artists of African descent. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Black artists and art lovers in the Seattle area",
+  "start": "Check its website for exhibitions and membership.",
+  "phone": "",
+  "url": "https://www.onyxarts.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-african-american-writers-alliance",
+  "name": "African American Writers' Alliance",
+  "place": "Seattle, Washington",
+  "need": "join",
+  "also": [],
+  "what": "A forum for Seattle-area writers of African descent. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Black writers in the Seattle area",
+  "start": "Check its website for readings and how to join.",
+  "phone": "",
+  "url": "https://www.aawa-seattle.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-umoja-fest",
+  "name": "Umoja Fest",
+  "place": "Seattle, Washington",
+  "need": "gather",
+  "also": [],
+  "what": "A festival on African heritage in the region, held in August as part of Seafair. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Seattle families and visitors",
+  "start": "Check its website for dates and vendor sign-up.",
+  "phone": "",
+  "url": "https://umojafestnw.com/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-spectrum-dance-theater",
+  "name": "Spectrum Dance Theater",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Seattle dance company. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Seattle dance audiences and students",
+  "start": "Check its website for performances and classes.",
+  "phone": "",
+  "url": "https://spectrumdance.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-northwest-tap-connection",
+  "name": "Northwest Tap Connection",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A dance studio with a social justice focus. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Seattle youth and families",
+  "start": "Check its website for classes and performances.",
+  "phone": "",
+  "url": "https://www.nwtapconnection.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-arte-noir",
+  "name": "ARTE NOIR",
+  "place": "Seattle, Washington",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Central District nonprofit gallery and retail space that sells work made by Black creators and offers education for local artists. Visit Seattle lists it under Support Black-Led Cultural Institutions.",
+  "who": "Black artists and shoppers in Seattle",
+  "start": "Check its website for hours and exhibits.",
+  "phone": "",
+  "url": "https://www.artenoir.org/",
+  "source": "https://visitseattle.org/things-to-do/arts-culture/cultural-heritage/african-american/support-for-black-lives-in-seattle/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-lil-brown-girl",
+  "name": "Lil' Brown Girl",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "A quick-serve restaurant by Chef Kristi Brown inspired by family traditions and Black heritage. Visit Seattle's Black History Month 2025 release lists it among Black-owned restaurants and tasting rooms that recently opened.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.thatbrowngirl.com/lilbrowngirl",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-lenox",
+  "name": "Lenox",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "An Afro-Latin restaurant in Belltown that opened in June 2024. Visit Seattle's Black History Month 2025 release lists it among Black-owned restaurants and tasting rooms that recently opened.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.lenoxwa.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-werise-wines",
+  "name": "WeRise Wines",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "A downtown tasting room featuring wines from Black and other BIPOC winemakers in the Pacific Northwest. Visit Seattle's Black History Month 2025 release lists it among Black-owned restaurants and tasting rooms that recently opened.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.werisewines.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-boon-boona",
+  "name": "Boon Boona",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A coffee shop inspired by Eritrean and Ethiopian coffee ceremonies. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.boonboonacoffee.com/pages/seattle",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-blmf-literary-saloon",
+  "name": "BLMF Literary Saloon",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "A curated bookstore in Pike Place Market. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.pikeplacemarket.org/vendor/blmf-literary-saloon/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-cafe-selam",
+  "name": "Cafe Selam",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "An Ethiopian restaurant in the Central District. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.cafeselam.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-cafe-campagne",
+  "name": "Cafe Campagne",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "A Parisian-style cafe on Post Alley in Pike Place Market. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://cafecampagne.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-central-cafe-and-juice-bar",
+  "name": "Central Cafe and Juice Bar",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A cafe serving coffee, smoothies and deli items. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.centralcafeseattle.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-comfort-zone",
+  "name": "The Comfort Zone",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A soul food restaurant run by a mother-daughter team. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://thecomfortzonesoulfood.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-footprint-wine-tap",
+  "name": "Footprint Wine Tap",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A wine-on-tap bar pouring Pacific Northwest wines. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://footprintwine.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-flora-and-fauna",
+  "name": "Flora and Fauna",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A houseplant and plant products shop. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://florafaunaplants.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-jerk-shack-kitchen",
+  "name": "Jerk Shack Kitchen",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A Caribbean restaurant and caterer. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://jerkshackseattle.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-lemon-grove",
+  "name": "The Lemon Grove",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A shop for vintage clothing, accessories and art. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://thelemongrove.co/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-m-tier-brewing",
+  "name": "Métier Brewing",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A craft brewery. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://metierbrewing.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-noir-lux-candle-bar",
+  "name": "Noir Lux Candle Bar",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A candle studio and apothecary. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.noirluxcandleco.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-pass-d-jollof",
+  "name": "Pass D Jollof",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A Nigerian restaurant. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://passdjollof.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-resole-206",
+  "name": "The ReSole 206",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A shop that cleans, restores and customizes athletic shoes. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://theresole206.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-scene-in-south-park",
+  "name": "The Scene in South Park",
+  "place": "Seattle, Washington",
+  "need": "business",
+  "also": [],
+  "what": "A community space and cafe in South Park. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-simply-soulful-cafe",
+  "name": "Simply Soulful Cafe",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A soul food restaurant. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://simplysoulfulcafe.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-sugar-plum-waxing",
+  "name": "Sugar Plum Waxing",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A waxing and skin care studio. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.sugarplum.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-the-station",
+  "name": "The Station",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A coffee house and wine bar. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.thestationbh.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-queencare",
+  "name": "QueenCare",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "A maker of natural body care products such as scrubs and bath bombs. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.queencareproducts.com/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wa-r20-wonder-of-women-international-wow-gallery",
+  "name": "Wonder of Women International (WOW Gallery)",
+  "place": "Washington",
+  "need": "business",
+  "also": [],
+  "what": "An art space and cultural organization focused on holistic healing. Visit Seattle's Black History Month 2025 release lists it under Eat and Shop Black-Owned Businesses.",
+  "who": "Seattle residents and visitors",
+  "start": "Check its website for hours and location.",
+  "phone": "",
+  "url": "https://www.thewonderofwomen.org/",
+  "source": "https://visitseattle.org/press/press-releases/black-history-month-seattle-2025/",
+  "checked": "2026-12-14"
  }
 ]

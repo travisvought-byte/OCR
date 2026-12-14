@@ -5728,6 +5728,7 @@
 "Oak Bluffs"
 ]
 ],
+"MA|Massachusetts": [],
 "MA|Mattapan, Massachusetts": [
 [
 42.2723,
@@ -5789,6 +5790,13 @@
 42.0245,
 -71.1287,
 "Easton"
+]
+],
+"MA|Norwood, Massachusetts": [
+[
+42.1945,
+-71.1995,
+"Norwood"
 ]
 ],
 "MA|Oak Bluffs, Massachusetts": [
@@ -5878,6 +5886,13 @@
 "Stoughton"
 ]
 ],
+"MA|Vineyard Haven, Massachusetts": [
+[
+41.454,
+-70.6012,
+"Vineyard Haven"
+]
+],
 "MA|Wakefield, Massachusetts": [
 [
 42.5065,
@@ -5890,6 +5905,13 @@
 42.3765,
 -71.2356,
 "Waltham"
+]
+],
+"MA|Watertown, Massachusetts": [
+[
+42.3709,
+-71.1828,
+"Watertown"
 ]
 ],
 "MA|West Tisbury, Massachusetts": [
@@ -9823,6 +9845,13 @@
 "New York City"
 ]
 ],
+"NY|Cheektowaga, New York": [
+[
+42.9034,
+-78.7548,
+"Cheektowaga"
+]
+],
 "NY|Clifton Park, New York": [
 [
 42.8656,
@@ -9856,6 +9885,13 @@
 40.7687,
 -73.7471,
 "Douglaston"
+]
+],
+"NY|East Amherst, New York": [
+[
+43.0184,
+-78.6967,
+"East Amherst"
 ]
 ],
 "NY|Ellenville, New York": [
@@ -10996,11 +11032,25 @@
 "Bala Cynwyd"
 ]
 ],
+"PA|Bellevue, Pennsylvania": [
+[
+40.494,
+-80.0517,
+"Bellevue"
+]
+],
 "PA|Berwyn, Pennsylvania": [
 [
 40.0448,
 -75.4388,
 "Berwyn"
+]
+],
+"PA|Bethel Park, Pennsylvania": [
+[
+40.3276,
+-80.0395,
+"Bethel Park"
 ]
 ],
 "PA|Bethlehem, Pennsylvania": [
@@ -11059,6 +11109,13 @@
 "Carlisle"
 ]
 ],
+"PA|Carnegie, Pennsylvania": [
+[
+40.4087,
+-80.0834,
+"Carnegie"
+]
+],
 "PA|Center Valley, Pennsylvania": [
 [
 40.5293,
@@ -11099,6 +11156,13 @@
 40.0337,
 -76.5044,
 "Columbia"
+]
+],
+"PA|Crafton, Pennsylvania": [
+[
+40.4351,
+-80.0662,
+"Crafton"
 ]
 ],
 "PA|Dallastown, Pennsylvania": [
@@ -11169,6 +11233,13 @@
 40.1034,
 -75.2124,
 "Flourtown"
+]
+],
+"PA|Forest Hills, Pennsylvania": [
+[
+40.4198,
+-79.85,
+"Forest Hills"
 ]
 ],
 "PA|Fort Washington, Pennsylvania": [
@@ -11272,6 +11343,13 @@
 ]
 ],
 "PA|Loyalsock Township, Pennsylvania": [],
+"PA|McKeesport, Pennsylvania": [
+[
+40.3479,
+-79.8642,
+"McKeesport"
+]
+],
 "PA|Media, Pennsylvania": [
 [
 39.9168,
@@ -11279,11 +11357,32 @@
 "Media"
 ]
 ],
+"PA|Millvale, Pennsylvania": [
+[
+40.4801,
+-79.9784,
+"Millvale"
+]
+],
 "PA|Montgomery County, Pennsylvania": [
 [
 41.1704,
 -76.8769,
 "Montgomery"
+]
+],
+"PA|Mount Oliver, Pennsylvania": [
+[
+40.4142,
+-79.9878,
+"Mount Oliver"
+]
+],
+"PA|Munhall, Pennsylvania": [
+[
+40.3923,
+-79.9,
+"Munhall"
 ]
 ],
 "PA|New Kingstown, Pennsylvania": [],
@@ -11374,6 +11473,13 @@
 "Scranton"
 ]
 ],
+"PA|Sewickley, Pennsylvania": [
+[
+40.5365,
+-80.1845,
+"Sewickley"
+]
+],
 "PA|Sharon Hill, Pennsylvania": [
 [
 39.9065,
@@ -11452,7 +11558,21 @@
 "West Chester"
 ]
 ],
+"PA|West Mifflin, Pennsylvania": [
+[
+40.3634,
+-79.8664,
+"West Mifflin"
+]
+],
 "PA|Westtown, Pennsylvania": [],
+"PA|Wilkinsburg, Pennsylvania": [
+[
+40.4417,
+-79.882,
+"Wilkinsburg"
+]
+],
 "PA|Wrightsville, Pennsylvania": [
 [
 40.0256,
@@ -11971,6 +12091,7 @@
 "SC|Salley, South Carolina": [],
 "SC|Salters, South Carolina": [],
 "SC|Smoaks, South Carolina": [],
+"SC|South Carolina": [],
 "SC|Spartanburg, South Carolina": [
 [
 34.9496,
@@ -13790,6 +13911,13 @@
 "Roanoke"
 ]
 ],
+"VA|Scottsville, Virginia": [
+[
+37.7987,
+-78.4956,
+"Scottsville"
+]
+],
 "VA|South Chesterfield, Virginia": [
 [
 37.3771,
@@ -14060,6 +14188,13 @@
 46.2857,
 -119.2845,
 "Richland"
+]
+],
+"WA|Roslyn, Washington": [
+[
+47.2234,
+-120.9931,
+"Roslyn"
 ]
 ],
 "WA|Seatac, Washington": [

@@ -1576,5 +1576,1571 @@
   "url": "https://mvafricanamericanheritagetrail.org/",
   "source": "https://mvafricanamericanheritagetrail.org/sites/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ma-r20-safari-african-food",
+  "name": "Safari African Food",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "African staples such as ginger juice and thiebu djen, in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1336A Blue Hill Ave.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 296-0011",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1336A Blue Hill Ave",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-bred-gourmet",
+  "name": "Bred Gourmet",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Southern-influenced burgers and plates, with locations in Kendall Square (Cambridge) and Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.bredgourmet.com/locations/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-ore-love-story",
+  "name": "Ore Love Story",
+  "place": "Stoughton, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Caribbean-American brunch. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 434 Pearl Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://orelovestoryrestaurant.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "434 Pearl Street",
+   "city": "Stoughton",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-rock-city-pizza",
+  "name": "Rock City Pizza",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Pizza, calzones, pasta, wings and wraps in Allston. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 568 Cambridge Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://rockcitypizzeria.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "568 Cambridge Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-top-mix-bar-kitchen",
+  "name": "Top Mix Bar & Kitchen",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Classic dishes with global flavors, with locations in Cambridge, Jamaica Plain and Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.topmixbar.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-cafe-juice-up",
+  "name": "Cafe Juice Up",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Juices, acai bowls and Haitian patties in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1290 Blue Hill Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.cafejuiceup.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1290 Blue Hill Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-farmer-horse-coffee",
+  "name": "Farmer Horse Coffee",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Ethiopian coffee, pastries and lunch in Back Bay. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 374 Massachusetts Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.farmershorsecoffee.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "374 Massachusetts Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-french-press-bakery-cafe",
+  "name": "French Press Bakery & Cafe",
+  "place": "Needham, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "European-style croissants, danishes and pastries. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 74 Chapel Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.frenchpressbakery.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "74 Chapel Street",
+   "city": "Needham",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-yely-s-coffee-shop",
+  "name": "Yely's Coffee Shop",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Coffee with Dominican flavors in Jamaica Plain. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 284 Centre Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://yelyscoffeeshop.shop/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "284 Centre Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-larry-j-s-bbq-cafe",
+  "name": "Larry J's BBQ Cafe",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Southern barbecue, chili, catfish and jambalaya in the Seaport. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 600 D Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://larryjsbbqcafe.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "600 D Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-m-m-bbq",
+  "name": "M & M BBQ",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Barbecue sandwiches, rib platters and Cajun fries in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1250 Massachusetts Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.mandmbbq.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1250 Massachusetts Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-exodus-bagels",
+  "name": "Exodus Bagels",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Hand-shaped bagels in Roslindale. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 2 McCraw Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.exodusbagels.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2 McCraw Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-silver-slipper-restaurant",
+  "name": "Silver Slipper Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Homemade diner food in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 2387 Washington Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 442-4853",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2387 Washington Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-nos-casa-cafe",
+  "name": "Nos Casa Cafe",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Cape Verdean dishes such as jagacida, cuscus and katchupa in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 475 Dudley Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.noscasacafeboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "475 Dudley Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-restaurante-cesaria",
+  "name": "Restaurante Cesaria",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Cape Verdean classics with live music in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 266 Bowdoin Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://restaurantcesaria.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "266 Bowdoin Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-blue-mountain",
+  "name": "Blue Mountain",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Jamaican dishes such as oxtail and curry goat in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1301 Blue Hill Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.bluemountainjamaicanrestaurant.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1301 Blue Hill Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-flames",
+  "name": "Flames",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Jamaican meals and American staples, with locations in Back Bay, Dorchester, Mattapan and beyond. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.flamesjamaicanrestaurants.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-neighborhood-kitchen",
+  "name": "Neighborhood Kitchen",
+  "place": "Medford, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Haitian meals with Asian influence. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 84 Spring Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.nkboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "84 Spring Street",
+   "city": "Medford",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-oasis-caribbean-cuisine",
+  "name": "Oasis Caribbean Cuisine",
+  "place": "Norwood, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Homemade Caribbean specialties on weekdays. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 487 Washington Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(781) 352-0061",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "487 Washington Street",
+   "city": "Norwood",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-koshari-mama",
+  "name": "Koshari Mama",
+  "place": "Somerville, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Modern vegan Egyptian dishes. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 585 Somerville Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://kosharimama.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "585 Somerville Avenue",
+   "city": "Somerville",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-asmara-restaurant",
+  "name": "Asmara Restaurant",
+  "place": "Cambridge, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Eritrean and Ethiopian meals. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 739 Massachusetts Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 864-7447",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "739 Massachusetts Avenue",
+   "city": "Cambridge",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-blue-nile-restaurant",
+  "name": "Blue Nile Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Ethiopian dishes with injera in Jamaica Plain. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 389 Centre Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.bluenileboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "389 Centre Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-ethiopian-cafe",
+  "name": "Ethiopian Cafe",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Traditional Ethiopian dishes with vegan options in Jamaica Plain. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 377 Centre Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 942-7192",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "377 Centre Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-habesha-ethiopia-restaurant",
+  "name": "Habesha Ethiopia Restaurant",
+  "place": "Malden, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Ethiopian stews and dishes. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 535 Main Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.habeshamalden.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "535 Main Street",
+   "city": "Malden",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-50kitchen",
+  "name": "50Kitchen",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A South American and Asian fusion food truck. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://50kitchen.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-nzuko",
+  "name": "Nzuko",
+  "place": "Watertown, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Mediterranean and Caribbean fusion and meze boards. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 60 Howard Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://nzukowatertown.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "60 Howard Street",
+   "city": "Watertown",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-teranga-grill",
+  "name": "Teranga Grill",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A fusion of African, American, Mediterranean and South Asian food in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 150 Dudley Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.terangagrill.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "150 Dudley Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-viva-mi-arepa",
+  "name": "Viva Mi Arepa",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Arepas, cachapas and empanadas, with locations in Jamaica Plain, Roxbury and West Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://vivamiarepas.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-zaz-restaurant",
+  "name": "Zaz Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Caribbean fusion in Hyde Park, plus a food truck in the Seaport. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.zazrestaurant.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-au-beurre-chaud-bakery",
+  "name": "Au Beurre Chaud Bakery",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Haitian turnovers and savory patties in Hyde Park. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 72 River Park Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 364-3066",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "72 River Park Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-highland-creole-cuisine",
+  "name": "Highland Creole Cuisine",
+  "place": "Somerville, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Haitian dishes. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 2 Highland Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2 Highland Avenue",
+   "city": "Somerville",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-las-vegas-seafood",
+  "name": "Las Vegas Seafood",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Seafood and Haitian staples, with locations in Hyde Park and Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-le-foyer-bakery",
+  "name": "Le Foyer Bakery",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Haitian pate and baked goods in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 132 Babson Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "132 Babson Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-nu-flav-restaurant",
+  "name": "Nu Flav Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Haitian dishes in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1100 Blue Hill Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.nuflavrestaurantboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1100 Blue Hill Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-mida",
+  "name": "MIDA",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Italian pasta and pizza with global influences, with locations in East Boston, Fenway, the South End and Newton. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-oggi-gourmet",
+  "name": "Oggi Gourmet",
+  "place": "Cambridge, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Daily Italian specials with a full bar. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 30 Dunster Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.oggigourmet.com/about",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "30 Dunster Street",
+   "city": "Cambridge",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-irie-jamaican-style-restaurant",
+  "name": "Irie Jamaican Style Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Jamaican food with vegetarian options in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1450 Dorchester Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1450 Dorchester Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-only-one-jamaican-restaurant",
+  "name": "Only One Jamaican Restaurant",
+  "place": "Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Jerk chicken, curry goat and oxtail, with locations in Dorchester, Hyde Park and Brockton. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-p-r-restaurant",
+  "name": "P&R Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Family-recipe Jamaican dishes and ice cream, with locations in Mattapan and Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.eatpandr.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-right-taste-jamaican-restaurant",
+  "name": "Right Taste Jamaican Restaurant",
+  "place": "Stoughton, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Jamaican dishes and drinks. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 354 Washington Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.righttastejamaicanboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "354 Washington Street",
+   "city": "Stoughton",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-fort-hill-bar-grill",
+  "name": "Fort Hill Bar & Grill",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A Dominican-rooted bar and grill in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 2805 Washington St.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.forthillbarngrill.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2805 Washington St",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-ghost-pepper-taco-tequila-bar",
+  "name": "Ghost Pepper Taco + Tequila Bar",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Latin and Mexican small plates and cocktails in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 120 Savin Hill Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.ghostpepperboston.com/menu",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "120 Savin Hill Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-pikalo-restaurant",
+  "name": "Pikalo Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Dominican and Argentine dishes including empanadas in Jamaica Plain. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 360 Centre Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://pikalo-empanadas.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "360 Centre Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-vejigantes-restaurant",
+  "name": "Vejigantes Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Puerto Rican dishes in the South End. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 57 W Dedham St.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://vejigantesrestaurant.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "57 W Dedham St",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-obosa-restaurant",
+  "name": "Obosa Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Nigerian dishes such as jollof rice in Roslindale. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 146 Belgrade Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "146 Belgrade Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-suya-joint",
+  "name": "Suya Joint",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Nigerian classics and cocktails in a lounge in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 185 Dudley Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.ordersuyajoint.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "185 Dudley Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-ashur-restaurant",
+  "name": "Ashur Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "African and Middle Eastern food including Somali dishes in Roxbury. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 291 Roxbury Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 427-0599",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "291 Roxbury Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-the-coast-cafe",
+  "name": "The Coast Cafe",
+  "place": "Cambridge, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Southern soul food such as fried chicken and mac and cheese. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 233 River Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://coastsoulcafe.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "233 River Street",
+   "city": "Cambridge",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-park-54",
+  "name": "Park 54",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Southern dishes including shrimp and crab grits in Hyde Park. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 81 Fairmount Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://park54restaurant.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "81 Fairmount Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-ali-s-roti-restaurant",
+  "name": "Ali's Roti Restaurant",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Trinidadian and Caribbean food with vegetarian options in Mattapan. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1188 Blue Hill Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "(617) 298-9850",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1188 Blue Hill Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-d-coal-pot",
+  "name": "D Coal Pot",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Trinidadian dishes such as chicken roti in Hyde Park. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 984 Hyde Park Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.dcoalpot.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "984 Hyde Park Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-jp-roti-shop",
+  "name": "JP Roti Shop",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Trinidadian curries and roti wraps in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 482 Washington Street.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "482 Washington Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-singh-s-roti-shop",
+  "name": "Singh's Roti Shop",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Roti, samosas, doubles and kebabs in Dorchester. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 554 Columbia Road.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.singhsrotishop.net/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "554 Columbia Road",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-rhythm-n-wraps",
+  "name": "Rhythm 'n Wraps",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "Vegan soul food with gluten-free options in Allston. Meet Boston lists it in its guide to Black-owned restaurants in Boston, at 1096 Commonwealth Avenue.",
+  "who": "Boston-area diners and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.rhythmnwraps.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/black-owned-restaurants-in-boston/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1096 Commonwealth Avenue",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-nubian-square",
+  "name": "Nubian Square",
+  "place": "Boston, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "Roxbury's main commercial center at Dudley and Washington Streets, which Meet Boston describes as the long-time center of African American culture in Boston.",
+  "who": "Boston residents and visitors",
+  "start": "Visit the square's shops and landmarks; check Nubian Square Main Streets for events.",
+  "phone": "",
+  "url": "https://nubiansquaremainstreets.com",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-boston-while-black",
+  "name": "Boston While Black",
+  "place": "Boston, Massachusetts",
+  "need": "join",
+  "also": [],
+  "what": "A membership network for Black professionals, entrepreneurs and students looking for connection and community. Meet Boston lists it in its Guide to Black Boston.",
+  "who": "Black professionals, entrepreneurs and students in Greater Boston",
+  "start": "Check its website for membership and events.",
+  "phone": "",
+  "url": "https://bostonwhileblack.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-link-black-boston",
+  "name": "Link Black Boston",
+  "place": "Boston, Massachusetts",
+  "need": "join",
+  "also": [],
+  "what": "A platform that promotes places and spaces that connect Black professionals across the region. Meet Boston lists it in its Guide to Black Boston.",
+  "who": "Black professionals in Greater Boston",
+  "start": "Check its website for listings and events.",
+  "phone": "",
+  "url": "https://linkblackboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-black-owned-bos",
+  "name": "Black Owned Bos.",
+  "place": "Boston, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A platform and directory that highlights Black-owned businesses in Boston. Meet Boston lists it in its Guide to Black Boston.",
+  "who": "Shoppers and Black business owners in Boston",
+  "start": "Search its directory for businesses by category.",
+  "phone": "",
+  "url": "https://www.blackownedbos.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-the-bay-state-banner",
+  "name": "The Bay State Banner",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Boston news weekly that Meet Boston's Guide to Black Boston describes as African American owned.",
+  "who": "Boston readers",
+  "start": "Read it online for local news and events.",
+  "phone": "",
+  "url": "https://www.baystatebanner.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-the-black-improper-magazine",
+  "name": "The Black Improper Magazine",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Black and queer multimedia network and magazine based in Boston. Meet Boston lists it in its Guide to Black Boston.",
+  "who": "Black and LGBTQ readers in Boston",
+  "start": "Read it online for stories and events.",
+  "phone": "",
+  "url": "https://www.theblackimproper.org",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-blackboston-com",
+  "name": "BlackBoston.com",
+  "place": "Boston, Massachusetts",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A website on Black life, history and events in Boston. Meet Boston lists it in its Guide to Black Boston.",
+  "who": "Boston residents and visitors",
+  "start": "Check its website for events and history.",
+  "phone": "",
+  "url": "https://blackboston.com/",
+  "source": "https://www.meetboston.com/explore/guide-to-black-boston/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-boston-african-american-national-historic-site-black-heritag",
+  "name": "Boston African American National Historic Site (Black Heritage Trail tours)",
+  "place": "Boston, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The National Park Service offers free 90-minute seasonal ranger tours of the Black Heritage Trail on Beacon Hill from 46 Joy Street. Meet Boston's Black Heritage Trail page describes the tours.",
+  "who": "Boston families, students and visitors",
+  "start": "Check the National Park Service page for the seasonal tour schedule.",
+  "phone": "",
+  "url": "https://www.meetboston.com/things-to-do/sightseeing-and-tours/walking-tours/black-heritage-trail/",
+  "source": "https://www.meetboston.com/things-to-do/sightseeing-and-tours/walking-tours/black-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "46 Joy Street",
+   "city": "Boston",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-the-inkwell-oak-bluffs-town-beach",
+  "name": "The Inkwell (Oak Bluffs Town Beach)",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A stretch of Town Beach near downtown Oak Bluffs where Black families gathered during segregation. The Martha's Vineyard Chamber describes it in its Black history guide.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Visit the beach in Oak Bluffs.",
+  "phone": "",
+  "url": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-polar-bears-of-oak-bluffs",
+  "name": "Polar Bears of Oak Bluffs",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "gather",
+  "also": [],
+  "what": "A group that has met at the Inkwell for morning swims and fellowship since the 1940s and marked its 80th summer in 2026. The Martha's Vineyard Chamber describes it.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Join the morning swim at the Inkwell in summer.",
+  "phone": "",
+  "url": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-overton-house",
+  "name": "Overton House",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The summer home of union organizer Joe Overton, a gathering place for civil rights leaders in the 1960s. The Martha's Vineyard Chamber describes it in its Black history guide.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "View it on a walk through Oak Bluffs.",
+  "phone": "",
+  "url": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-black-owned-mv",
+  "name": "Black Owned MV",
+  "place": "Martha's Vineyard, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "An online directory of Black-owned businesses on Martha's Vineyard, including places to stay. The Martha's Vineyard Chamber links it.",
+  "who": "Visitors and residents of Martha's Vineyard",
+  "start": "Search its directory for places to stay, eat and shop.",
+  "phone": "",
+  "url": "https://www.blackownedmv.com/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-the-oak-bluffs-inn",
+  "name": "The Oak Bluffs Inn",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "An inn in Oak Bluffs. The Martha's Vineyard Chamber names it among locally Black-owned places to stay in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its listing for rooms and rates.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/oak-bluffs-inn/13/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-inkwell-beach-cottage",
+  "name": "Inkwell Beach Cottage",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A rental cottage in Oak Bluffs. The Martha's Vineyard Chamber names it among locally Black-owned places to stay in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its listing for availability.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/inkwell-beach-cottage-llc/575/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-dragonfly-house",
+  "name": "Dragonfly House",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A place to stay on Seaview Avenue that is also a site on the African American Heritage Trail of Martha's Vineyard. The Martha's Vineyard Chamber names it among locally Black-owned places to stay in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Look it up for availability before visiting.",
+  "phone": "",
+  "url": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-the-narragansett-house",
+  "name": "The Narragansett House",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A guest house in Oak Bluffs. The Martha's Vineyard Chamber names it among locally Black-owned places to stay in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Look it up for availability before visiting.",
+  "phone": "",
+  "url": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-eleven-circuit",
+  "name": "Eleven Circuit",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant on Circuit Avenue in Oak Bluffs. The Martha's Vineyard Chamber names it among Black-owned restaurants in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/eleven-circuit/527/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-inkwell-beach-club",
+  "name": "Inkwell Beach Club",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A restaurant and bar in Oak Bluffs. The Martha's Vineyard Chamber names it among Black-owned restaurants in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/inkwell-beach-club/609/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-tigerhawk-sandwich-co",
+  "name": "Tigerhawk Sandwich Co.",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A sandwich shop in Oak Bluffs. The Martha's Vineyard Chamber names it among Black-owned restaurants in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/tigerhawk-sandwich-co/434/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-fat-ronnie-s-burger-bar",
+  "name": "Fat Ronnie's Burger Bar",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "business",
+  "also": [],
+  "what": "A burger bar in Oak Bluffs. The Martha's Vineyard Chamber names it among Black-owned restaurants in Oak Bluffs.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Check its website or call ahead for hours.",
+  "phone": "",
+  "url": "https://www.mvy.com/listing/fat-ronnies-burger-bar/510/",
+  "source": "https://www.mvy.com/blog/post/the-history-of-oak-bluffs-black-culture-on-marthas-vineyard/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ma-r20-john-saunders-site-pulpit-rock",
+  "name": "John Saunders site (Pulpit Rock)",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail marker associated with John Saunders, at Pulpit Rock Way off County Road. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-old-marine-cemetery",
+  "name": "Old Marine Cemetery",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic cemetery on Shirley Avenue. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-baptist-temple-park",
+  "name": "Baptist Temple Park",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park in the Highlands associated with the Baptist Temple. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-powell-house-bunny-cottage",
+  "name": "Powell House (Bunny Cottage)",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Powell family's cottage on Dorothy West Avenue in the Highlands. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-coleman-s-corners",
+  "name": "Coleman's Corners",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Myrtle Avenue in the Highlands. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-anne-p-jennings-marker",
+  "name": "Anne P. Jennings marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Highland Avenue honoring Anne P. Jennings. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-louisa-izett-marker",
+  "name": "Louisa Izett marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on lower Circuit Avenue honoring Louisa Izett. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-emma-maitland-marker",
+  "name": "Emma Maitland marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site honoring Emma Maitland, at the Michael Blanchard Gallery on Dukes County Avenue. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-cottagers-corner",
+  "name": "Cottagers Corner",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Pequot Avenue. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-e-jacqueline-hunt-marker",
+  "name": "E. Jacqueline Hunt marker",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site in Nashawena Park honoring E. Jacqueline Hunt. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-taylor-s-playfair",
+  "name": "Taylor's Playfair",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site at 14 Pocasset Avenue. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07",
+  "given_address": {
+   "street": "14 Pocasset Avenue",
+   "city": "Oak Bluffs",
+   "state": "MA"
+  }
+ },
+ {
+  "id": "ma-r20-villa-rosa",
+  "name": "Villa Rosa",
+  "place": "Oak Bluffs, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Narragansett Avenue dedicated to Dr. Martin Luther King. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-william-martin-gravesite",
+  "name": "William Martin gravesite",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The gravesite of William Martin in the Chappaquiddick cemetery. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-william-and-sarah-martin-homestead",
+  "name": "William and Sarah Martin homestead",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The homestead of William and Sarah Martin on Chappaquiddick. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-edgartown-courthouse-judge-herbert-e-tucker-jr",
+  "name": "Edgartown Courthouse (Judge Herbert E. Tucker Jr.)",
+  "place": "Edgartown, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Dukes County courthouse on Main Street, dedicated to the career of Judge Herbert E. Tucker Jr. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-barber-hammond-marker",
+  "name": "Barber Hammond marker",
+  "place": "Vineyard Haven, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Main Street honoring Barber Hammond. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-grace-episcopal-church-vineyard-haven",
+  "name": "Grace Episcopal Church (Vineyard Haven)",
+  "place": "Vineyard Haven, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church on Woodlawn Avenue. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
+ },
+ {
+  "id": "ma-r20-the-vineyard-five",
+  "name": "The Vineyard Five",
+  "place": "West Tisbury, Massachusetts",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trail site on Music Street honoring the Vineyard Five. The African American Heritage Trail of Martha's Vineyard lists it as a trail site.",
+  "who": "Martha's Vineyard families and visitors",
+  "start": "Use the trail's site list or interactive map to find the marker.",
+  "phone": "",
+  "url": "https://mvafricanamericanheritagetrail.org/",
+  "source": "https://mvafricanamericanheritagetrail.org/sites/",
+  "checked": "2026-11-07"
  }
 ]
