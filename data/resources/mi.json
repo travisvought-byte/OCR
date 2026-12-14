@@ -2276,5 +2276,586 @@
   "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/hartford-memorial-baptist-church",
   "source": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/hartford-memorial-baptist-church",
   "checked": "2026-12-09"
+ },
+ {
+  "id": "mi-r15-detroit-whipping-post-site",
+  "name": "Detroit Whipping Post Site",
+  "place": "Detroit, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Detroit lists the southeast corner of Woodward and Jefferson Avenues as the spot of Detroit's only whipping post, removed in 1830, and notes it is mapped on the University of Michigan's Mapping Slavery in Detroit project.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Read the Visit Detroit entry and the Mapping Slavery in Detroit map before visiting the corner.",
+  "phone": "",
+  "url": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "source": "https://visitdetroit.com/inside-the-d/lesser-known-african-american-historical-sites-in-detroit/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-idlewild-historic-district",
+  "name": "Idlewild Historic District",
+  "place": "Idlewild, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A resort community founded in 1912 that became a well-known Black vacation destination during segregation and was listed in the Green Book from 1939 to 1967. The Cultural Landscape Foundation notes its National Register listing in 1979, expanded in 2010.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Read the foundation's profile, then plan a visit around Idlewild Lake and Williams Island.",
+  "phone": "",
+  "url": "https://www.tclf.org/idlewild-historic-district",
+  "source": "https://www.tclf.org/idlewild-historic-district",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-r15-woodland-park-historic-african-american-resort",
+  "name": "Woodland Park (historic African American resort)",
+  "place": "Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Cultural Landscape Foundation names Woodland Park in Newaygo County, alongside Idlewild, among Michigan sites in its guide to places tied to African American culture.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Read the foundation's note and look for local history resources before visiting.",
+  "phone": "",
+  "url": "https://www.tclf.org/african-american-resorts-michigan-recognized-national-guide",
+  "source": "https://www.tclf.org/african-american-resorts-michigan-recognized-national-guide",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-dr-nathan-thomas-house",
+  "name": "Dr. Nathan Thomas House",
+  "place": "Schoolcraft, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1835 home of an abolitionist doctor who aided people escaping slavery on the Underground Railroad. Discover Kalamazoo lists it at 613 East Cass Street, with tours by appointment through the Schoolcraft Historical Society.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Arrange a tour by appointment through the Schoolcraft Historical Society.",
+  "phone": "",
+  "url": "https://villageofschoolcraft.com/history/",
+  "source": "https://www.discoverkalamazoo.com/blog/post/celebrate-and-discover-black-history-and-culture-in-kalamazoo/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "613 East Cass Street",
+   "city": "Schoolcraft",
+   "state": "MI"
+  }
+ },
+ {
+  "id": "mi-r15-spring-hill-farm",
+  "name": "Spring Hill Farm",
+  "place": "Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Pure Michigan lists this historic farm as an Underground Railroad safe haven.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Check its website for tour dates.",
+  "phone": "",
+  "url": "https://www.springhillhistorichome.org/",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-loren-andrus-octagon-house",
+  "name": "Loren Andrus Octagon House",
+  "place": "Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Pure Michigan lists this octagon-shaped house as a historic Underground Railroad station.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Read the Pure Michigan entry and linked history page before visiting.",
+  "phone": "",
+  "url": "https://www.michigan.org/news/exploring-african-american-history",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-the-beacon-tree",
+  "name": "The Beacon Tree",
+  "place": "Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Pure Michigan lists the Beacon Tree as a historic Underground Railroad safe haven site.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Read the Pure Michigan entry and linked local history page for its location.",
+  "phone": "",
+  "url": "https://www.michigan.org/news/exploring-african-american-history",
+  "source": "https://www.michigan.org/news/exploring-african-american-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-black-wings-american-dreams-of-flight-air-zoo",
+  "name": "Black Wings: American Dreams of Flight (Air Zoo)",
+  "place": "Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A permanent exhibit at the Air Zoo, created by the Smithsonian, on African Americans in aviation and aerospace, from early pilots and the Tuskegee Airmen to the space program.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Check the Air Zoo website for hours and admission.",
+  "phone": "",
+  "url": "https://www.airzoo.org/black-wings-american-dreams-of-flight",
+  "source": "https://www.discoverkalamazoo.com/blog/post/celebrate-and-discover-black-history-and-culture-in-kalamazoo/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-green-book-exhibit-at-the-gilmore-car-museum",
+  "name": "Green Book Exhibit at the Gilmore Car Museum",
+  "place": "Hickory Corners, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An exhibit on how the Green Book travel guide helped Black travelers during segregation, with a diorama, a 1948 Buick and interview videos.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Check the museum's website for hours and admission.",
+  "phone": "",
+  "url": "https://www.gilmorecarmuseum.org/exhibit-recalls-an-era-when-green-book-helped-ease-the-way-for-african-american-travelers/",
+  "source": "https://www.discoverkalamazoo.com/blog/post/celebrate-and-discover-black-history-and-culture-in-kalamazoo/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-malcolm-x-historic-marker",
+  "name": "Malcolm X Historic Marker",
+  "place": "Lansing, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Greater Lansing's African American Heritage Trail lists this marker at 4705 Martin Luther King Jr. Blvd., at the childhood home site of Malcolm X, whose family lost the house to a fire.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Visit the marker site; see the heritage trail page for other nearby stops.",
+  "phone": "",
+  "url": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4705 Martin Luther King Jr. Blvd.",
+   "city": "Lansing",
+   "state": "MI",
+   "zip": "48910"
+  }
+ },
+ {
+  "id": "mi-r15-all-around-the-african-world-museum-and-resource-center",
+  "name": "All Around the African World Museum and Resource Center",
+  "place": "Lansing, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum of pictures, artifacts and displays on the African presence across several continents and the Americas, listed at 1134-1136 Shepard St.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Call ahead for tours, as the visitors bureau advises.",
+  "phone": "",
+  "url": "https://www.lansing.org/listings/all-around-the-african-world-museum-and-resource-center/766/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1134-1136 Shepard St.",
+   "city": "Lansing",
+   "state": "MI",
+   "zip": "48912"
+  }
+ },
+ {
+  "id": "mi-r15-lansing-association-of-women-s-club",
+  "name": "Lansing Association of Women's Club",
+  "place": "Lansing, Michigan",
+  "need": "gather",
+  "also": [],
+  "what": "Founded in 1945 as a meeting place for minority women, it appears on Greater Lansing's African American Heritage Trail at 301 N. Butler St.",
+  "who": "Lansing women and visitors",
+  "start": "See the heritage trail page; contact the club for events.",
+  "phone": "",
+  "url": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "301 N. Butler St.",
+   "city": "Lansing",
+   "state": "MI"
+  }
+ },
+ {
+  "id": "mi-r15-dr-robert-l-green-historic-marker",
+  "name": "Dr. Robert L. Green Historic Marker",
+  "place": "East Lansing, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marks the home of the first Black homeowner in East Lansing, whose federal housing discrimination suit led to his children integrating Pinecrest Elementary. Listed at 207 Bessemaur Dr.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Visit the marker; see the heritage trail page for other stops.",
+  "phone": "",
+  "url": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "207 Bessemaur Dr.",
+   "city": "East Lansing",
+   "state": "MI"
+  }
+ },
+ {
+  "id": "mi-r15-union-missionary-baptist-church",
+  "name": "Union Missionary Baptist Church",
+  "place": "Lansing, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1909 as Lansing's first African American Baptist church, listed on the heritage trail at 500 S. Martin Luther King Jr. Blvd.",
+  "who": "Lansing families and visitors",
+  "start": "Contact the church for service times or a visit.",
+  "phone": "",
+  "url": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "500 S. Martin Luther King Jr. Blvd.",
+   "city": "Lansing",
+   "state": "MI",
+   "zip": "48915"
+  }
+ },
+ {
+  "id": "mi-r15-trinity-ame-church",
+  "name": "Trinity AME Church",
+  "place": "Lansing, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Established in 1866, the visitors bureau calls it Lansing's oldest Black church; it is listed at 3500 W. Holmes Rd.",
+  "who": "Lansing families and visitors",
+  "start": "Contact the church for service times or a visit.",
+  "phone": "",
+  "url": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "source": "https://www.lansing.org/about-us/greater-lansing-history/african-american-heritage-trail/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3500 W. Holmes Rd.",
+   "city": "Lansing",
+   "state": "MI",
+   "zip": "48911"
+  }
+ },
+ {
+  "id": "mi-r15-black-wall-street-of-lansing",
+  "name": "Black Wall Street of Lansing",
+  "place": "Lansing, Michigan",
+  "need": "business",
+  "also": [],
+  "what": "A nonprofit focused on building equity and economic stability for future generations, listed among member-owned Black businesses by the Lansing visitors bureau.",
+  "who": "Black business owners and entrepreneurs in the Lansing area",
+  "start": "Read its listing and reach out about membership or events.",
+  "phone": "",
+  "url": "https://www.lansing.org/listings/black-wall-street-of-lansing/10084/",
+  "source": "https://www.lansing.org/things-to-do/multi-cultural/african-american-culture",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-the-new-citizens-press",
+  "name": "The New Citizens Press",
+  "place": "Lansing, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Lansing newspaper covering African American communities, listed by the Lansing visitors bureau.",
+  "who": "Lansing-area readers",
+  "start": "Read its listing to find current issues.",
+  "phone": "",
+  "url": "https://www.lansing.org/listings/the-new-citizens-press/665/",
+  "source": "https://www.lansing.org/things-to-do/multi-cultural/african-american-culture",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-mlk-holiday-luncheon-mid-michigan",
+  "name": "MLK Holiday Luncheon (Mid-Michigan)",
+  "place": "Lansing, Michigan",
+  "need": "gather",
+  "also": [],
+  "what": "An annual event the Lansing visitors bureau lists for promoting civil rights awareness and the legacy of Dr. Martin Luther King Jr.",
+  "who": "Mid-Michigan residents",
+  "start": "Check the website for the next luncheon date and tickets.",
+  "phone": "",
+  "url": "https://mlkmidmichigan.com/",
+  "source": "https://www.lansing.org/things-to-do/multi-cultural/african-american-culture",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-nia-centre-gr",
+  "name": "NIA Centre GR",
+  "place": "Grand Rapids, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An African American cultural nonprofit that shares Black culture through art, health, wealth and education, with exhibits, youth programs and a Black Excellence Series. Its site lists 300 Commerce Avenue SW.",
+  "who": "Grand Rapids families, artists and visitors",
+  "start": "Check its website for exhibits and events.",
+  "phone": "(616) 607-0030",
+  "url": "https://www.niacentregr.org/",
+  "source": "https://www.niacentregr.org/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "300 Commerce Avenue SW",
+   "city": "Grand Rapids",
+   "state": "MI",
+   "zip": "49503"
+  }
+ },
+ {
+  "id": "mi-r15-black-impact-collaborative",
+  "name": "Black Impact Collaborative",
+  "place": "Grand Rapids, Michigan",
+  "need": "aid",
+  "also": [],
+  "what": "A group of organizations that works to meet the needs of Black residents of Greater Grand Rapids in health, economic security, education, elder support and support for incarcerated people. Its site lists 1333 Alger St. SE.",
+  "who": "Black residents of Greater Grand Rapids",
+  "start": "Visit its website to find its impact areas and how to get help.",
+  "phone": "(616) 888-8411",
+  "url": "https://bicgr.com/",
+  "source": "https://bicgr.com/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1333 Alger St. SE",
+   "city": "Grand Rapids",
+   "state": "MI",
+   "zip": "49507"
+  }
+ },
+ {
+  "id": "mi-r15-rosa-parks-circle",
+  "name": "Rosa Parks Circle",
+  "place": "Grand Rapids, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A downtown public space with a Rosa Parks statue, a sculpture, an amphitheater and a seasonal ice rink.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Visit downtown; check the listing for events.",
+  "phone": "",
+  "url": "https://www.experiencegr.com/listing/rosa-parks-circle/3258/",
+  "source": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "checked": "2026-11-25"
+ },
+ {
+  "id": "mi-r15-grand-rapids-area-black-businesses",
+  "name": "Grand Rapids Area Black Businesses",
+  "place": "Grand Rapids, Michigan",
+  "need": "business",
+  "also": [],
+  "what": "Experience Grand Rapids describes it as an economic development group that expands opportunities for Black businesses and supports revitalization of mostly Black neighborhoods.",
+  "who": "Black business owners in Grand Rapids",
+  "start": "Ask local business groups how to connect with it.",
+  "phone": "",
+  "url": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "source": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "checked": "2026-11-25"
+ },
+ {
+  "id": "mi-r15-the-grand-rapids-times",
+  "name": "The Grand Rapids Times",
+  "place": "Grand Rapids, Michigan",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Experience Grand Rapids describes it as a publication serving the local African American community since 1957.",
+  "who": "Grand Rapids readers",
+  "start": "Look for current issues around Grand Rapids.",
+  "phone": "",
+  "url": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "source": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "checked": "2026-11-25"
+ },
+ {
+  "id": "mi-r15-black-calder-brewing-company",
+  "name": "Black Calder Brewing Company",
+  "place": "Grand Rapids, Michigan",
+  "need": "business",
+  "also": [],
+  "what": "Experience Grand Rapids describes it as Michigan's first Black-owned brewery, launched in Grand Rapids in 2020.",
+  "who": "Visitors and residents of Grand Rapids",
+  "start": "Check its listing for where to find its beers.",
+  "phone": "",
+  "url": "https://www.experiencegr.com/listing/black-calder-brewing-co/15481/",
+  "source": "https://www.experiencegr.com/articles/post/history-of-african-americans-in-gr/",
+  "checked": "2026-11-25"
+ },
+ {
+  "id": "mi-r15-martin-luther-king-jr-in-grosse-pointe-marker",
+  "name": "Martin Luther King Jr. in Grosse Pointe Marker",
+  "place": "Grosse Pointe, Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historical marker in Grosse Pointe about Dr. King's appearance there, shown on the Michigan History Center's marker page.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Use the state's online marker map to find its exact spot and text.",
+  "phone": "",
+  "url": "https://www.michigan.gov/mhc/historical-markers",
+  "source": "https://www.michigan.gov/mhc/historical-markers",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-michigan-freedom-trail",
+  "name": "Michigan Freedom Trail",
+  "place": "Michigan",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state program marking 24 Underground Railroad sites across Michigan, with an online story map, overseen by the governor-appointed Michigan Freedom Trail Commission.",
+  "who": "Michigan families, schools and visitors",
+  "start": "Open the story map to plan a route through the sites.",
+  "phone": "",
+  "url": "https://www.michigan.gov/mhc/michigan-history/michiganfreedomtrail",
+  "source": "https://www.michigan.gov/mhc/michigan-history/michiganfreedomtrail",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-theta-zeta-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Theta Zeta Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Ann Arbor, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter chartered in 1962 serving Ann Arbor, Ypsilanti and the Metro Detroit area, with youth mentoring, voter education, food assistance and high school scholarships.",
+  "who": "Black college-educated men in the Ann Arbor area",
+  "start": "Check its website for programs and how to connect.",
+  "phone": "",
+  "url": "https://www.annarboralphas.org/chapter/",
+  "source": "https://www.annarboralphas.org/chapter/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-iota-rho-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Iota Rho Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Pontiac, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter based in Pontiac, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in Oakland County",
+  "start": "See the district page for the chapter's website and mailing address.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/iota-rho-lambda.html",
+  "source": "https://www.midistrictalphas.org/iota-rho-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-sigma-delta-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Sigma Delta Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Southfield, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter based in Southfield, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Southfield area",
+  "start": "See the district page for the chapter's website and mailing address.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/sigma-delta-lambda.html",
+  "source": "https://www.midistrictalphas.org/sigma-delta-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-epsilon-upsilon-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Epsilon Upsilon Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Flint, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter based in Flint, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Flint area",
+  "start": "See the district page for the chapter's website and mailing address.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/epsilon-upsilon-lambda.html",
+  "source": "https://www.midistrictalphas.org/epsilon-upsilon-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-iota-chi-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Iota Chi Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Saginaw, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter based in Saginaw, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Saginaw area",
+  "start": "Follow its Facebook page for events.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/iota-chi-lambda.html",
+  "source": "https://www.midistrictalphas.org/iota-chi-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-eta-nu-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Eta Nu Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Grand Rapids, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter serving Grand Rapids, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Grand Rapids area",
+  "start": "See the district page for the chapter's website and mailing address.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/eta-nu-lambda.html",
+  "source": "https://www.midistrictalphas.org/eta-nu-lambda.html",
+  "checked": "2026-09-21"
+ },
+ {
+  "id": "mi-r15-kappa-delta-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Kappa Delta Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Lansing, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter based in Lansing, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Lansing area",
+  "start": "Follow its Facebook page for events.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/kappa-delta-lambda.html",
+  "source": "https://www.midistrictalphas.org/kappa-delta-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-kappa-psi-lambda-chapter-alpha-phi-alpha-fraternity",
+  "name": "Kappa Psi Lambda Chapter, Alpha Phi Alpha Fraternity",
+  "place": "Battle Creek, Michigan",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter serving Kalamazoo and Battle Creek, listed on the fraternity's Michigan District site.",
+  "who": "Black college-educated men in the Kalamazoo and Battle Creek area",
+  "start": "Follow its Facebook page for events.",
+  "phone": "",
+  "url": "https://www.midistrictalphas.org/kappa-psi-lambda.html",
+  "source": "https://www.midistrictalphas.org/kappa-psi-lambda.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-r15-naba-detroit-chapter-national-association-of-black-accountan",
+  "name": "NABA Detroit Chapter (National Association of Black Accountants)",
+  "place": "Detroit, Michigan",
+  "need": "work",
+  "also": [],
+  "what": "A chapter of the National Association of Black Accountants that encourages minorities to pursue accounting and finance careers, with continuing education, scholarships, CPA review and student chapters.",
+  "who": "Black accounting and finance professionals and students in Michigan",
+  "start": "Use the chapter site's contact page for membership and events.",
+  "phone": "",
+  "url": "https://community.nabainc.org/detroit/home",
+  "source": "https://community.nabainc.org/detroit/home",
+  "checked": "2026-12-14"
  }
 ]

@@ -362,5 +362,261 @@
   "url": "https://nbdc.unomaha.edu/",
   "source": "https://nbdc.unomaha.edu/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "ne-r15-north-24th-and-lake-streets-historic-district",
+  "name": "North 24th and Lake Streets Historic District",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Register district that the Park Service calls the heart of Omaha's Black community, centered on North 24th Street (Ohio Street to Patrick Avenue) and Lake Street (22nd to 26th Streets).",
+  "who": "Nebraska families, schools and visitors",
+  "start": "Walk the district; read the Park Service page for its history.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "source": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ne-r15-jewell-building",
+  "name": "Jewell Building",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An individually listed National Register building in the North 24th and Lake Streets district, tied to Omaha's African American history.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "Visit along North 24th Street; see the Park Service page.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "source": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ne-r15-broomfield-rowhouse",
+  "name": "Broomfield Rowhouse",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An individually listed National Register building that the Park Service names within the North 24th and Lake Streets Historic District.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "See the Park Service page before visiting the district.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "source": "https://www.nps.gov/places/north-24th-and-lake-streets-historic-district.htm",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "ne-r15-webster-telephone-exchange-building",
+  "name": "Webster Telephone Exchange Building",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Register building at 2213 Lake St.; the Park Service's record lists Black history among its areas of significance.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "See the National Register record; the building sits in the North 24th and Lake area.",
+  "phone": "",
+  "url": "https://npgallery.nps.gov/AssetDetail/5cf8c820-f1df-48b6-9b21-c9017022038d",
+  "source": "https://npgallery.nps.gov/AssetDetail/5cf8c820-f1df-48b6-9b21-c9017022038d",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2213 Lake St.",
+   "city": "Omaha",
+   "state": "NE"
+  }
+ },
+ {
+  "id": "ne-r15-omaha-star",
+  "name": "Omaha Star",
+  "place": "Omaha, Nebraska",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Nebraska Tourism describes it as Nebraska's longest-running Black-owned newspaper, published since 1938; its building is also on the National Register.",
+  "who": "Omaha readers and visitors",
+  "start": "Pick up a current issue or visit the building on North 24th Street.",
+  "phone": "",
+  "url": "https://visitnebraska.com/trip-idea/spend-day-north-omaha",
+  "source": "https://visitnebraska.com/trip-idea/spend-day-north-omaha",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-hope-lutheran-church",
+  "name": "Hope Lutheran Church",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Park Service lists it at 2721 North 30th Street as Nebraska's first African American Lutheran-Missouri Synod church, which hosted many civil rights meetings of the Citizens' Coordinating Committee for Civil Liberties.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "Read the Park Service page; contact the congregation before visiting.",
+  "phone": "",
+  "url": "https://www.nps.gov/places/hope-lutheran-church.htm",
+  "source": "https://www.nps.gov/places/hope-lutheran-church.htm",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2721 North 30th Street",
+   "city": "Omaha",
+   "state": "NE"
+  }
+ },
+ {
+  "id": "ne-r15-st-john-s-a-m-e-church",
+  "name": "St. John's A.M.E. Church",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Register-listed African Methodist Episcopal church at 2402 N. 22nd St., listed in 1980.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "See the National Register record; contact the congregation before visiting.",
+  "phone": "",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/80002449",
+  "source": "https://npgallery.nps.gov/AssetDetail/NRIS/80002449",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2402 N. 22nd St.",
+   "city": "Omaha",
+   "state": "NE"
+  }
+ },
+ {
+  "id": "ne-r15-quinn-chapel-african-methodist-episcopal-church-and-parsonag",
+  "name": "Quinn Chapel African Methodist Episcopal Church and Parsonage",
+  "place": "Lincoln, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A National Register-listed church and parsonage at 1225 S. 9th St., listed for Black history and religion.",
+  "who": "Lincoln families and visitors",
+  "start": "See the National Register record; contact the congregation before visiting.",
+  "phone": "",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/99000749",
+  "source": "https://npgallery.nps.gov/AssetDetail/NRIS/99000749",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1225 S. 9th St.",
+   "city": "Lincoln",
+   "state": "NE"
+  }
+ },
+ {
+  "id": "ne-r15-buffalo-soldiers-at-fort-robinson",
+  "name": "Buffalo Soldiers at Fort Robinson",
+  "place": "Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "History Nebraska explains that the Ninth Cavalry, one of the first regular Army regiments of Black soldiers, was headquartered at Fort Robinson from 1887 to 1898; the fort has a History Nebraska history center.",
+  "who": "Nebraska families, schools and visitors",
+  "start": "Read History Nebraska's page and plan a visit to the Fort Robinson History Center.",
+  "phone": "",
+  "url": "https://history.nebraska.gov/buffalo-soldiers",
+  "source": "https://history.nebraska.gov/buffalo-soldiers",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-brownlee-african-american-settlement",
+  "name": "Brownlee African American Settlement",
+  "place": "Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "History Nebraska's guide to its African American holdings lists photographs and papers on Brownlee and other early 1900s Black settlements in Cherry County.",
+  "who": "Nebraska families, researchers and genealogists",
+  "start": "Ask History Nebraska's library and archives about the Brownlee collections.",
+  "phone": "",
+  "url": "https://history.nebraska.gov/wp-content/uploads/2024/09/African-American-Resources-updated-Sept-2024.pdf",
+  "source": "https://history.nebraska.gov/wp-content/uploads/2024/09/African-American-Resources-updated-Sept-2024.pdf",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "ne-r15-nebraska-green-book-project",
+  "name": "Nebraska Green Book Project",
+  "place": "Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A History Nebraska project mapping places listed in the Green Book travel guide in Nebraska from 1936 to 1966, with a site list and an interactive map showing which buildings still stand.",
+  "who": "Nebraska families, researchers and visitors",
+  "start": "Open the map and site list on History Nebraska's website.",
+  "phone": "",
+  "url": "https://history.nebraska.gov/historic-preservation/nebraska-green-book/nebraska-green-book-map/",
+  "source": "https://history.nebraska.gov/historic-preservation/nebraska-green-book/nebraska-green-book-map/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-north-omaha-legacy-tour",
+  "name": "North Omaha Legacy Tour",
+  "place": "Omaha, Nebraska",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Guided tours and storytelling about North Omaha's Black community, listed by History Nebraska as a Green Book Project partner.",
+  "who": "Visitors, schools and groups in Omaha",
+  "start": "Book a tour through its website.",
+  "phone": "",
+  "url": "https://4urban.org/4-pillars/north-omaha-tour",
+  "source": "https://history.nebraska.gov/historic-preservation/nebraska-green-book/green-book-project-partners/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-making-invisible-histories-visible",
+  "name": "Making Invisible Histories Visible",
+  "place": "Omaha, Nebraska",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An Omaha Public Schools program where students and educators research local history through archives and oral histories; its students mapped 30 former Green Book sites in Omaha.",
+  "who": "Omaha students, teachers and families",
+  "start": "Visit the program website for lessons and maps.",
+  "phone": "",
+  "url": "https://www.ops.org/invisiblehistory",
+  "source": "https://history.nebraska.gov/historic-preservation/nebraska-green-book/green-book-project-partners/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-naacp-lincoln-branch",
+  "name": "NAACP Lincoln Branch",
+  "place": "Lincoln, Nebraska",
+  "need": "organize",
+  "also": [],
+  "what": "The Lincoln branch of the NAACP, which offers community service scholarships for Lincoln Public Schools seniors, an African American Honors Program and an annual Freedom Fund Banquet.",
+  "who": "Lincoln residents and students",
+  "start": "Check its website for events, scholarships and committees.",
+  "phone": "",
+  "url": "https://naacplincolnbranch.org/",
+  "source": "https://naacplincolnbranch.org/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ne-r15-kappa-alpha-psi-fraternity-omaha-alumni-chapter",
+  "name": "Kappa Alpha Psi Fraternity, Omaha Alumni Chapter",
+  "place": "Omaha, Nebraska",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter running the Omaha Kappa League youth program, mentoring and tutoring, and scholarships and college tours through its related nonprofit, Guide Right Omaha.",
+  "who": "Black college-educated men and youth in Omaha",
+  "start": "See its Get Involved page for programs and contact options.",
+  "phone": "",
+  "url": "https://www.onealumnikapsi.com/get-involved.html",
+  "source": "https://www.onealumnikapsi.com/get-involved.html",
+  "checked": "2026-12-14"
  }
 ]

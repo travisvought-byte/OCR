@@ -6562,6 +6562,13 @@
 "Grand Rapids"
 ]
 ],
+"MI|Grosse Pointe, Michigan": [
+[
+42.3862,
+-82.9119,
+"Grosse Pointe"
+]
+],
 "MI|Harper Woods, Michigan": [
 [
 42.4331,
@@ -6569,6 +6576,8 @@
 "Harper Woods"
 ]
 ],
+"MI|Hickory Corners, Michigan": [],
+"MI|Idlewild, Michigan": [],
 "MI|Inkster, Michigan": [
 [
 42.2942,
@@ -6611,6 +6620,7 @@
 "Livonia"
 ]
 ],
+"MI|Michigan": [],
 "MI|Mount Clemens, Michigan": [
 [
 42.5973,
@@ -6687,6 +6697,13 @@
 43.4195,
 -83.9508,
 "Saginaw"
+]
+],
+"MI|Schoolcraft, Michigan": [
+[
+42.1142,
+-85.6378,
+"Schoolcraft"
 ]
 ],
 "MI|Southfield, Michigan": [
@@ -8391,6 +8408,7 @@
 "Lincoln"
 ]
 ],
+"NE|Nebraska": [],
 "NE|North Omaha, Nebraska": [
 [
 41.2563,
@@ -9489,6 +9507,13 @@
 "Clifton Park"
 ]
 ],
+"NY|Cohoes, New York": [
+[
+42.7742,
+-73.7001,
+"Cohoes"
+]
+],
 "NY|Corona, New York": [
 [
 40.7471,
@@ -9571,6 +9596,13 @@
 42.869,
 -76.9777,
 "Geneva"
+]
+],
+"NY|Germantown, New York": [
+[
+42.1345,
+-73.8918,
+"Germantown"
 ]
 ],
 "NY|Glens Falls, New York": [
@@ -9753,6 +9785,13 @@
 40.6157,
 -73.7296,
 "Lawrence"
+]
+],
+"NY|Lewiston, New York": [
+[
+43.1726,
+-79.0359,
+"Lewiston"
 ]
 ],
 "NY|Lloyd Harbor, New York": [
@@ -10210,6 +10249,13 @@
 43.0481,
 -76.1474,
 "Syracuse"
+]
+],
+"NY|Tappan, New York": [
+[
+41.022,
+-73.9474,
+"Tappan"
 ]
 ],
 "NY|The Bronx, New York City, New York": [
@@ -11631,6 +11677,13 @@
 "Brownsville"
 ]
 ],
+"TN|Charlotte, Tennessee": [
+[
+36.1773,
+-87.3397,
+"Charlotte"
+]
+],
 "TN|Chattanooga, Tennessee": [
 [
 35.0456,
@@ -11871,6 +11924,7 @@
 ]
 ],
 "TN|Statewide": [],
+"TN|Tennessee": [],
 "TN|Winchester, Tennessee": [
 [
 35.1859,

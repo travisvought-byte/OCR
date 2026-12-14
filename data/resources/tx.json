@@ -8433,5 +8433,173 @@
   "url": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
   "source": "https://www.beaumontcvb.com/things-to-do/black-history-and-culture-itinerary/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-alpha-pi-zeta-chapter-of-zeta-phi-beta-sorority",
+  "name": "Alpha Pi Zeta Chapter of Zeta Phi Beta Sorority",
+  "place": "San Antonio, Texas",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Zeta Phi Beta Sorority in San Antonio. Its own site says it sponsors the city-wide Delta chapter and the chapters at Texas State University and UTSA.",
+  "who": "Black women and college students in the San Antonio area",
+  "start": "Check its website for membership, events and service projects.",
+  "phone": "",
+  "url": "https://zpbsa.org",
+  "source": "https://www.zpbsa.org/undergraduates/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-epsilon-tau-lambda-chapter-of-alpha-phi-alpha-fraternity",
+  "name": "Epsilon Tau Lambda Chapter of Alpha Phi Alpha Fraternity",
+  "place": "Prairie View, Texas",
+  "need": "join",
+  "also": [],
+  "what": "An Alpha Phi Alpha alumni chapter in Prairie View, chartered November 7, 1952 according to its own site. It runs Brother's Keeper, A Voteless People Is a Hopeless People, Go to High School Go to College, Project Alpha and a scholarship.",
+  "who": "Black men, students and families in the Prairie View area",
+  "start": "Check its website for programs and the scholarship application.",
+  "phone": "",
+  "url": "https://www.epsilontaulambda.com",
+  "source": "https://www.epsilontaulambda.com/presidentail-welcome",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-noble-central-texas-chapter",
+  "name": "NOBLE Central Texas Chapter",
+  "place": "Texas",
+  "need": "work",
+  "also": [],
+  "what": "The Central Texas chapter of the National Organization of Black Law Enforcement Executives, listed in NOBLE's national region and chapter directory.",
+  "who": "Black law enforcement professionals in Central Texas",
+  "start": "Contact NOBLE national through its directory page to reach the chapter.",
+  "phone": "",
+  "url": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "source": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-noble-greater-north-texas-chapter",
+  "name": "NOBLE Greater North Texas Chapter",
+  "place": "Texas",
+  "need": "work",
+  "also": [],
+  "what": "The Greater North Texas chapter of the National Organization of Black Law Enforcement Executives, listed in NOBLE's national region and chapter directory.",
+  "who": "Black law enforcement professionals in North Texas",
+  "start": "Contact NOBLE national through its directory page to reach the chapter.",
+  "phone": "",
+  "url": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "source": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-noble-houston-chapter",
+  "name": "NOBLE Houston Chapter",
+  "place": "Houston, Texas",
+  "need": "work",
+  "also": [],
+  "what": "The Houston chapter of the National Organization of Black Law Enforcement Executives, listed in NOBLE's national region and chapter directory.",
+  "who": "Black law enforcement professionals in the Houston area",
+  "start": "Contact NOBLE national through its directory page to reach the chapter.",
+  "phone": "",
+  "url": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "source": "https://noblenational.org/noble-region-and-chapter-directory/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-texas-southern-university-national-alumni-association-metrop",
+  "name": "Texas Southern University National Alumni Association Metropolitan Houston Chapter",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 501(c)(3) alumni chapter supporting Texas Southern University, its students and alumni through social events, professional enrichment, volunteering and scholarship fundraising.",
+  "who": "TSU graduates and supporters in the Houston area",
+  "start": "Check its website for membership and scholarship events.",
+  "phone": "",
+  "url": "https://tsualumnimetrohouston.squarespace.com",
+  "source": "https://tsualumnimetrohouston.squarespace.com",
+  "checked": "2026-11-02"
+ },
+ {
+  "id": "tx-r15-fort-worth-chapter-of-the-southern-university-alumni-federat",
+  "name": "Fort Worth Chapter of the Southern University Alumni Federation",
+  "place": "Fort Worth, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Fort Worth chapter of Southern University's alumni federation that offers mentorship, scholarships and alumni engagement.",
+  "who": "Southern University graduates and supporters in Fort Worth",
+  "start": "Check its website for membership and scholarship events.",
+  "phone": "",
+  "url": "https://fwjags.org/",
+  "source": "https://www.zeffy.com/organizations/fort-worth-chapter-of-southern-university-alumni-federation",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-pvamu-national-alumni-association-houston-chapter",
+  "name": "PVAMU National Alumni Association Houston Chapter",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Houston chapter of the Prairie View A&M University alumni association that supports the university through scholarships, community work and networking.",
+  "who": "Prairie View A&M graduates and supporters in Houston",
+  "start": "Check its website for membership and events.",
+  "phone": "",
+  "url": "https://pvamuhouston.com/",
+  "source": "https://www.zeffy.com/organizations/pvamu-national-alumni-association-houston-chapter",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-southern-university-alumni-federation-dallas-chapter",
+  "name": "Southern University Alumni Federation Dallas Chapter",
+  "place": "Dallas, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Dallas chapter of Southern University's alumni federation, established April 10, 1955, that raises scholarship money for North Texas students attending Southern University.",
+  "who": "Southern University graduates and North Texas students",
+  "start": "Check its website for scholarship and membership information.",
+  "phone": "",
+  "url": "https://www.suafdallas.org",
+  "source": "https://www.eventbrite.com/o/17742299769",
+  "checked": "2026-11-08"
+ },
+ {
+  "id": "tx-r15-african-american-jamaican-chamber-of-commerce",
+  "name": "African American & Jamaican Chamber of Commerce",
+  "place": "Houston, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Houston chamber of commerce listed in the U.S. Chamber of Commerce directory of Texas chambers, with a P.O. Box mailing address.",
+  "who": "Black and Jamaican business owners in the Houston area",
+  "start": "Check its website for membership and business events.",
+  "phone": "",
+  "url": "https://aajcc.org/",
+  "source": "https://uschamber.com/co/chambers/texas",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-r15-greater-southwest-black-chamber-of-commerce",
+  "name": "Greater Southwest Black Chamber of Commerce",
+  "place": "Lancaster, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Black chamber of commerce serving the Dallas-Fort Worth area. The U.S. Chamber of Commerce directory lists it at 1400 N Bluegrove Rd in Lancaster.",
+  "who": "Black business owners in the Dallas-Fort Worth area",
+  "start": "Check its website for membership and business programs.",
+  "phone": "",
+  "url": "https://gswbcc.com/",
+  "source": "https://uschamber.com/co/chambers/texas",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1400 N Bluegrove Rd",
+   "city": "Lancaster",
+   "state": "TX",
+   "zip": "75134"
+  }
  }
 ]

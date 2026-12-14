@@ -5715,5 +5715,938 @@
   "url": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
   "source": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r15-omicron-chapter-iota-phi-lambda-sorority",
+  "name": "Omicron Chapter, Iota Phi Lambda Sorority",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "A graduate chapter of Iota Phi Lambda, the business and professional sorority founded by African American women, chartered in New York City in 1935. The IPL Eastern Region lists it in New York, NY; the chapter runs youth and adult empowerment programs and scholarships.",
+  "who": "Black professional and business women in the New York City area",
+  "start": "Contact the chapter through its website about membership and programs.",
+  "phone": "",
+  "url": "https://www.iota-omicron1935.org/",
+  "source": "https://www.iotaeasternregion.org/our-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-hudson-valley-new-york-black-nurses-association",
+  "name": "Hudson Valley New York Black Nurses Association",
+  "place": "Tappan, New York",
+  "need": "health",
+  "also": [],
+  "what": "A chapter of the National Black Nurses Association founded in 2023 for nurses in the Hudson Valley. The national association's chapter page lists a mailing address in Tappan, NY.",
+  "who": "Black nurses and nursing students in the Hudson Valley",
+  "start": "Visit the chapter website for meetings and membership.",
+  "phone": "",
+  "url": "https://hudsonvalleynybna.org/",
+  "source": "https://nbna.org/chapters/hudson-valley-new-york-black-nurses-association/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-clermont-state-historic-site",
+  "name": "Clermont State Historic Site",
+  "place": "Germantown, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site in Columbia County, formerly part of Livingston Manor. NY State Parks features its exhibit 'Redefining the Family' on Christiana Taylor Livingston Williams Freeman, born there to an enslaved Black mother.",
+  "who": "New York families, students and visitors",
+  "start": "Check NY State Parks for hours and the exhibit before visiting.",
+  "phone": "",
+  "url": "https://parks.ny.gov/history/black-history/default.aspx",
+  "source": "https://parks.ny.gov/history/black-history/default.aspx",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-vulcan-society-black-firefighters-of-the-fdny",
+  "name": "Vulcan Society (Black firefighters of the FDNY)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "An organization of Black firefighters in the Fire Department of the City of New York, formed around 1940 to unify Black firefighters, recruit more into the department and run fire prevention programs in Harlem. The 9/11 Memorial & Museum describes its history.",
+  "who": "Black firefighters and people considering an FDNY career",
+  "start": "Visit its website for recruitment and membership information.",
+  "phone": "",
+  "url": "https://www.vulcansocietyfdny.org/",
+  "source": "https://911memorial.org/connect/blog/black-history-honoring-vulcan-society-and-its-ties-911",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-jacob-day-residence",
+  "name": "Jacob Day Residence",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Greek Revival row house at 50 West 13th Street in Greenwich Village, owned from 1857 to 1884 by Jacob Day, a Black caterer and abolitionist. The Landmarks Preservation Commission designated it a landmark on October 22, 2024.",
+  "who": "New York City residents, students and visitors",
+  "start": "View the exterior from the street; it is a private building.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2024/lpc-designates-the-jacob-day-residence.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2024/lpc-designates-the-jacob-day-residence.page",
+  "checked": "2026-10-27",
+  "given_address": {
+   "street": "50 West 13th Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r15-joseph-rodman-drake-park-and-enslaved-people-s-burial-ground",
+  "name": "Joseph Rodman Drake Park and Enslaved People's Burial Ground",
+  "place": "Bronx, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Bronx park containing a burial ground of enslaved people. The Landmarks Preservation Commission designated it in 2023 as one of five new landmarks tied to Black history.",
+  "who": "Bronx residents, descendants, students and visitors",
+  "start": "Visit the park and check NYC Parks for any commemorative events.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-former-colored-school-no-4",
+  "name": "(Former) Colored School No. 4",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The only known surviving Manhattan building that served only Black students during the era of segregated New York City public schools. The Landmarks Preservation Commission designated it in May 2023.",
+  "who": "New York City residents, students and visitors",
+  "start": "Read the LPC designation materials before seeing the building from the street.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-935-st-nicholas-avenue-building",
+  "name": "935 St. Nicholas Avenue Building",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Washington Heights apartment building that was the longtime home of jazz figures Duke Ellington and Noble Sissle. The Landmarks Preservation Commission designated it in 2023.",
+  "who": "Music lovers, students and visitors",
+  "start": "View it from the street; it is a residential building.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "935 St. Nicholas Avenue",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r15-john-birks-dizzy-gillespie-residence",
+  "name": "John Birks \"Dizzy\" Gillespie Residence",
+  "place": "Queens, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Corona, Queens home of jazz trumpeter Dizzy Gillespie. The Landmarks Preservation Commission designated it in 2023 after a citywide survey of sites tied to Black history.",
+  "who": "Music lovers, Queens residents and visitors",
+  "start": "View it from the street; it is a private home.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2023/lpc-advances-equity-and-climate-resiliency-goals-20231221.page",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-central-harlem-west-130th-132nd-streets-historic-district",
+  "name": "Central Harlem - West 130th-132nd Streets Historic District",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic district of more than 160 buildings on West 130th to 132nd Streets between Lenox and Seventh Avenues, designated May 29, 2018. The Landmarks Preservation Commission notes it was home to Black leaders, artists and civic groups from the 1920s to the 1960s and now has historic district markers.",
+  "who": "Harlem residents, students and visitors",
+  "start": "Walk the blocks and read the new district markers.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-friendship-baptist-church-harlem",
+  "name": "Friendship Baptist Church (Harlem)",
+  "place": "New York, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A church at 144-146 West 131st Street in the Central Harlem historic district, where the Landmarks Preservation Commission notes Dr. Martin Luther King Jr. preached.",
+  "who": "Harlem residents and visitors",
+  "start": "Check with the church for service times.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "144-146 West 131st Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r15-new-amsterdam-musical-association",
+  "name": "New Amsterdam Musical Association",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Founded in 1904 and described by the Landmarks Preservation Commission as the nation's oldest African American musical association; its home is at 107 West 130th Street in Harlem.",
+  "who": "Musicians and music lovers in Harlem",
+  "start": "Look up the association for events and membership.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "107 West 130th Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r15-the-frogs-clubhouse-site",
+  "name": "The Frogs clubhouse site",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former clubhouse of The Frogs, a Black theatrical club founded in 1908, at 111 West 132nd Street in Harlem. The Landmarks Preservation Commission names it within the Central Harlem historic district.",
+  "who": "Theater lovers, students and visitors",
+  "start": "View the building from the street during a Harlem walking tour.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "source": "https://www.nyc.gov/site/lpc/about/pr2026/lpc-unveils-new-historic-district-markers-commemorating-central-harlem.page",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "111 West 132nd Street",
+   "city": "New York",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r15-epsilon-chapter-omega-psi-phi-fraternity",
+  "name": "Epsilon Chapter, Omega Psi Phi Fraternity",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "Chartered April 18, 1919, the first Omega Psi Phi chapter in New York State, serving New York City. Its own site lists a youth leadership conference, a Christmas toy drive and service in education, health and economic empowerment, with a mailing address of P.O. Box 22867, Brooklyn, NY 11202.",
+  "who": "Black men and families in New York City",
+  "start": "Check the chapter website for programs and membership.",
+  "phone": "",
+  "url": "https://www.epsilonchapter.nyc/",
+  "source": "https://www.epsilonchapter.nyc/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-howard-university-alumni-club-of-greater-new-york-city",
+  "name": "Howard University Alumni Club of Greater New York City",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "A regional club of the Howard University Alumni Association for graduates living in New York City, listed in the association's Region I directory.",
+  "who": "Howard University graduates and families in New York City",
+  "start": "Contact the club through the Howard alumni association's regional clubs page.",
+  "phone": "",
+  "url": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "source": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-howard-university-school-of-law-alumni-club-of-new-york",
+  "name": "Howard University School of Law Alumni Club of New York",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "A Howard University Alumni Association club for graduates of Howard's law school living in New York, listed in the association's regional clubs directory.",
+  "who": "Howard law graduates in New York",
+  "start": "Reach the club through the Howard alumni association's regional clubs page.",
+  "phone": "",
+  "url": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "source": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-howard-university-alumni-club-of-westchester-and-rockland",
+  "name": "Howard University Alumni Club of Westchester and Rockland",
+  "place": "New York",
+  "need": "join",
+  "also": [],
+  "what": "A Howard University Alumni Association club for graduates in Westchester and Rockland counties, listed in the association's Region I directory.",
+  "who": "Howard University graduates and families in Westchester and Rockland",
+  "start": "Contact the club through the Howard alumni association's regional clubs page.",
+  "phone": "",
+  "url": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "source": "https://alum.howard.edu/huaa/regional-alumni-clubs",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-new-york-hampton-alumni-national-hampton-alumni-association",
+  "name": "New York Hampton Alumni (National Hampton Alumni Association)",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "The New York City chapter of the National Hampton Alumni Association, in its North Atlantic Region, for graduates of Hampton University.",
+  "who": "Hampton University graduates and supporters in New York City",
+  "start": "Use the contact form on the association's chapter locator.",
+  "phone": "",
+  "url": "https://www.nhaainc.org/chapter-locator/",
+  "source": "https://www.nhaainc.org/chapter-locator/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-long-island-chapter-national-hampton-alumni-association",
+  "name": "Long Island Chapter, National Hampton Alumni Association",
+  "place": "New York",
+  "need": "join",
+  "also": [],
+  "what": "The Long Island chapter of the National Hampton Alumni Association, in its North Atlantic Region, for graduates of Hampton University.",
+  "who": "Hampton University graduates and supporters on Long Island",
+  "start": "Use the contact form on the association's chapter locator.",
+  "phone": "",
+  "url": "https://www.nhaainc.org/chapter-locator/",
+  "source": "https://www.nhaainc.org/chapter-locator/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-most-worshipful-prince-hall-grand-lodge-of-new-york",
+  "name": "Most Worshipful Prince Hall Grand Lodge of New York",
+  "place": "New York, New York",
+  "need": "join",
+  "also": [],
+  "what": "The statewide grand lodge of Prince Hall Freemasonry in New York, the historically Black Masonic order. Its website lists its address as 454 W. 155th Street, New York, NY 10032.",
+  "who": "Black men interested in Prince Hall Masonry across New York",
+  "start": "Visit its website to find a local lodge.",
+  "phone": "",
+  "url": "https://princehallny.org/",
+  "source": "https://www.princehallny.org/contact",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "454 W. 155th Street",
+   "city": "New York",
+   "state": "NY",
+   "zip": "10032"
+  }
+ },
+ {
+  "id": "ny-r15-naba-new-york-chapter-national-association-of-black-accounta",
+  "name": "NABA New York Chapter (National Association of Black Accountants)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "The New York chapter of the National Association of Black Accountants, offering professional development, events, a job board and support for student chapters.",
+  "who": "Black accounting and finance professionals and students in New York",
+  "start": "Check the chapter's community site for events and membership.",
+  "phone": "",
+  "url": "https://community.nabainc.org/newyork/home",
+  "source": "https://community.nabainc.org/newyork/home",
+  "checked": "2026-10-20"
+ },
+ {
+  "id": "ny-r15-haitian-american-lawyers-association-of-new-york",
+  "name": "Haitian American Lawyers Association of New York",
+  "place": "New York, New York",
+  "need": "legal",
+  "also": [],
+  "what": "A bar association for Haitian American lawyers in New York, listed among the city's affinity bar associations by NYU School of Law.",
+  "who": "Haitian American lawyers and law students in New York",
+  "start": "Visit its website for membership and events.",
+  "phone": "",
+  "url": "https://halany.org/",
+  "source": "https://www.law.nyu.edu/students/diversity-and-inclusion/NY-Affinity-Bar-Association",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "ny-r15-guardians-association-nyc-department-of-correction",
+  "name": "Guardians Association (NYC Department of Correction)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "A fraternal organization founded in 1939 for uniformed and civilian staff connected to the NYC Department of Correction. The city's correction recruiting site lists scholarships for minority youth, mentoring, grievance help, toy drives and community service.",
+  "who": "Correction staff and people considering a correction career in New York City",
+  "start": "See the city's recruiting page for the organization's website and activities.",
+  "phone": "",
+  "url": "https://www.nyc.gov/site/jointheboldest/overview/guardians-association.page",
+  "source": "https://www.nyc.gov/site/jointheboldest/overview/guardians-association.page",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-haitian-american-law-enforcement-fraternal-organization",
+  "name": "Haitian American Law Enforcement Fraternal Organization",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "A fraternal organization for law enforcement officers of Haitian heritage, listed among NYPD fraternal organizations by the New York City Police Department.",
+  "who": "Haitian American police officers and recruits",
+  "start": "See the NYPD fraternals page for its website.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/nypd/careers/human-resources-info/fraternals.page",
+  "source": "https://home4.nyc.gov/site/nypd/careers/human-resources-info/fraternals.page",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-r15-jamaican-american-law-enforcement-organization-jamleo",
+  "name": "Jamaican American Law Enforcement Organization (JAMLEO)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "A fraternal organization for officers of Jamaican heritage, listed among NYPD fraternal organizations by the New York City Police Department.",
+  "who": "Jamaican American police officers and recruits",
+  "start": "Visit its website for membership and events.",
+  "phone": "",
+  "url": "https://jamleo.org/",
+  "source": "https://home4.nyc.gov/site/nypd/careers/human-resources-info/fraternals.page",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-r15-african-law-enforcement-organization-nypd",
+  "name": "African Law Enforcement Organization (NYPD)",
+  "place": "New York, New York",
+  "need": "work",
+  "also": [],
+  "what": "A fraternal organization for officers of African descent, listed among NYPD fraternal organizations by the New York City Police Department.",
+  "who": "Officers of African descent in the NYPD",
+  "start": "See the NYPD fraternals page for its social media link.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/nypd/careers/human-resources-info/fraternals.page",
+  "source": "https://home4.nyc.gov/site/nypd/careers/human-resources-info/fraternals.page",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-r15-lafayette-avenue-presbyterian-church",
+  "name": "Lafayette Avenue Presbyterian Church",
+  "place": "Brooklyn, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Fort Greene church that may have been an Underground Railroad station; its first pastor preached for the end of slavery. The Landmarks Preservation Commission includes it in its story map of abolitionist landmarks.",
+  "who": "Brooklyn residents, students and visitors",
+  "start": "Check with the church for visiting hours and services.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "source": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "checked": "2026-09-29"
+ },
+ {
+  "id": "ny-r15-lamartine-place-historic-district",
+  "name": "Lamartine Place Historic District",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Manhattan historic district tied to the abolition movement, the Underground Railroad and the 1863 draft riots, according to the Landmarks Preservation Commission's abolitionist story map.",
+  "who": "New York City residents, students and visitors",
+  "start": "Walk the block and read the LPC story map for its history.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "source": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "checked": "2026-09-29"
+ },
+ {
+  "id": "ny-r15-bowne-house",
+  "name": "Bowne House",
+  "place": "Queens, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Flushing house built by Quaker John Bowne; the Landmarks Preservation Commission notes that generations of the Bowne and Parsons families were active in anti-slavery work.",
+  "who": "Queens residents, students and visitors",
+  "start": "Check the house museum's schedule before visiting.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "source": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "checked": "2026-09-29"
+ },
+ {
+  "id": "ny-r15-friends-meeting-house-old-quaker-meeting-house-flushing",
+  "name": "Friends Meeting House (Old Quaker Meeting House, Flushing)",
+  "place": "Queens, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Described by the Landmarks Preservation Commission as the oldest house of worship in New York City, where abolitionist Quakers preached against slavery.",
+  "who": "Queens residents, students and visitors",
+  "start": "Check with the meeting for visiting times.",
+  "phone": "",
+  "url": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "source": "https://home4.nyc.gov/site/lpc/about/pr2019/lpc-releases-story-map-highlighting-50-years-of-designations-associated-with-nycs-abolitionist-history.page",
+  "checked": "2026-09-29"
+ },
+ {
+  "id": "ny-r15-syracuse-freedom-trail",
+  "name": "Syracuse Freedom Trail",
+  "place": "Syracuse, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided downtown walking trail with markers on 19th-century abolitionism and the Underground Railroad. Visit Syracuse lists stops including the Jerry Rescue Monument, Plymouth Congregational Church and the Courier Building.",
+  "who": "Syracuse families, students and visitors",
+  "start": "Pick up the route from the trail's website and walk it downtown.",
+  "phone": "",
+  "url": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "source": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-plymouth-congregational-church-syracuse",
+  "name": "Plymouth Congregational Church (Syracuse)",
+  "place": "Syracuse, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A downtown Syracuse church that Visit Syracuse describes as a hub of abolitionist organizing and a stop on the Syracuse Freedom Trail.",
+  "who": "Syracuse residents and visitors",
+  "start": "See it on a walk of the Syracuse Freedom Trail.",
+  "phone": "",
+  "url": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "source": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-noble-cellar-former-wesleyan-methodist-church",
+  "name": "Noble Cellar (former Wesleyan Methodist Church)",
+  "place": "Syracuse, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The former Wesleyan Methodist Church at 304 E. Onondaga Street, which Visit Syracuse describes as a key meeting place for abolitionists; the building now houses a restaurant.",
+  "who": "Syracuse residents and visitors",
+  "start": "Visit during business hours to see the historic building.",
+  "phone": "",
+  "url": "https://www.noble-cellar.com/",
+  "source": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "304 E. Onondaga Street",
+   "city": "Syracuse",
+   "state": "NY",
+   "zip": "13202"
+  }
+ },
+ {
+  "id": "ny-r15-freedom-bound-slavery-abolition-in-new-york-onondaga-histori",
+  "name": "Freedom Bound: Slavery & Abolition in New York (Onondaga Historical Association)",
+  "place": "Syracuse, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A permanent exhibit at the Onondaga Historical Association museum on the Underground Railroad and anti-slavery activism in Central New York, listed by Visit Syracuse.",
+  "who": "Central New York families, students and visitors",
+  "start": "Check the Onondaga Historical Association's hours before visiting.",
+  "phone": "",
+  "url": "https://www.cnyhistory.org/programs/freedom-bound/",
+  "source": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-our-stories-a-virtual-black-history-museum",
+  "name": "Our Stories: A Virtual Black History Museum",
+  "place": "Syracuse, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An online museum from the Black History Preservation Project with more than 220 digitized oral histories, photographs and documents about Black life in Syracuse, including the 15th Ward neighborhood displaced by urban renewal.",
+  "who": "Syracuse families, students and researchers",
+  "start": "Browse the collection online.",
+  "phone": "",
+  "url": "https://ourstories.syr.edu/",
+  "source": "https://www.visitsyracuse.com/blog/post/celebrate-black-history-month-in-syracuse/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-first-african-baptist-church-albany",
+  "name": "First African Baptist Church (Albany)",
+  "place": "Albany, New York",
+  "need": "gather",
+  "also": [],
+  "what": "An Albany congregation that Discover Albany says grew from the ministry of Rev. Nathaniel Paul, the first African American minister in the city.",
+  "who": "Albany residents and visitors",
+  "start": "Contact the church for service times.",
+  "phone": "",
+  "url": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-schuyler-mansion-state-historic-site",
+  "name": "Schuyler Mansion State Historic Site",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site at 32 Catherine St that Discover Albany lists among places to explore Albany's Black history.",
+  "who": "Albany families, students and visitors",
+  "start": "Check NY State Parks for hours and tours.",
+  "phone": "(518) 434-0834",
+  "url": "https://parks.ny.gov/historic-sites/33/details.aspx",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "32 Catherine St",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12202"
+  }
+ },
+ {
+  "id": "ny-r15-historic-cherry-hill",
+  "name": "Historic Cherry Hill",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic house museum at 523 1/2 S Pearl St that Discover Albany lists among places to explore Albany's Black history.",
+  "who": "Albany families, students and visitors",
+  "start": "Check the museum's website for tour times.",
+  "phone": "(518) 434-4791",
+  "url": "https://www.historiccherryhill.org/",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "523 1/2 S Pearl St",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12202"
+  }
+ },
+ {
+  "id": "ny-r15-ten-broeck-mansion-albany-county-historical-association",
+  "name": "Ten Broeck Mansion (Albany County Historical Association)",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic mansion at 9 Ten Broeck Place run by the Albany County Historical Association, listed by Discover Albany among places to explore Albany's Black history.",
+  "who": "Albany families, students and visitors",
+  "start": "Check the mansion's website for hours.",
+  "phone": "(518) 436-9826",
+  "url": "https://www.tenbroeckmansion.org/",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "9 Ten Broeck Place",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12210"
+  }
+ },
+ {
+  "id": "ny-r15-crailo-state-historic-site",
+  "name": "Crailo State Historic Site",
+  "place": "Rensselaer, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A state historic site at 9 1/2 Riverside Ave in Rensselaer that Discover Albany lists among places to explore the region's Black history.",
+  "who": "Capital Region families, students and visitors",
+  "start": "Check NY State Parks for hours.",
+  "phone": "(518) 463-8738",
+  "url": "https://parks.ny.gov/historic-sites/crailo/details.aspx",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "9 1/2 Riverside Ave",
+   "city": "Rensselaer",
+   "state": "NY",
+   "zip": "12144"
+  }
+ },
+ {
+  "id": "ny-r15-albany-rural-cemetery",
+  "name": "Albany Rural Cemetery",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cemetery at 3 Cemetery Ave that Discover Albany lists among places to explore Albany's Black history.",
+  "who": "Albany families, genealogists and visitors",
+  "start": "Check the cemetery's website for maps and hours.",
+  "phone": "(518) 463-7017",
+  "url": "https://www.albanyruralcemetery.org/",
+  "source": "https://albany.org/things-to-do/tours-and-itineraries/black-history-and-culture/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3 Cemetery Ave",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12204"
+  }
+ },
+ {
+  "id": "ny-r15-irie-vybez",
+  "name": "Irie Vybez",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Jamaican restaurant on Central Avenue that has operated for more than a decade, listed by Discover Albany.",
+  "who": "Albany diners",
+  "start": "Check its website for hours and menu.",
+  "phone": "",
+  "url": "https://www.irievybez.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-umana-yana-restaurant",
+  "name": "Umana Yana Restaurant",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned restaurant at 240 Washington Ave serving Ethiopian and African diaspora food, listed by Discover Albany.",
+  "who": "Albany diners",
+  "start": "Check its website for hours and the takeout menu.",
+  "phone": "(518) 915-1699",
+  "url": "https://www.umanarestaurant.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "240 Washington Ave",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12210"
+  }
+ },
+ {
+  "id": "ny-r15-nelly-s-treats-boutique-bakery",
+  "name": "Nelly's Treats Boutique Bakery",
+  "place": "Cohoes, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned bakery at 95 Remsen Street making cakes, cupcakes and charcuterie boards and offering baking classes, listed by Discover Albany.",
+  "who": "Capital Region customers and families",
+  "start": "Order online or visit the shop.",
+  "phone": "(518) 238-3473",
+  "url": "https://www.nellystreats.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "95 Remsen Street",
+   "city": "Cohoes",
+   "state": "NY",
+   "zip": "12047"
+  }
+ },
+ {
+  "id": "ny-r15-great-exbaketations",
+  "name": "Great Exbaketations",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned, Albany-based bakery making made-to-order cakes with products from Upstate New York distilleries; it has no storefront and sells online and at pop-ups, per Discover Albany.",
+  "who": "Capital Region customers",
+  "start": "Order through its website.",
+  "phone": "",
+  "url": "https://www.greatexbaketationsbakery.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-fresh-fly-clothing",
+  "name": "Fresh & Fly Clothing",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned clothing and accessories shop at 13 South Pearl Street downtown, with an online store, listed by Discover Albany.",
+  "who": "Albany shoppers",
+  "start": "Visit the shop or order online.",
+  "phone": "(518) 331-6279",
+  "url": "https://freshandflyinc.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "13 South Pearl Street",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12207"
+  }
+ },
+ {
+  "id": "ny-r15-blooms-by-marie",
+  "name": "Blooms by Marie",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned florist with a shop on Madison Avenue making custom arrangements for weddings and holidays, listed by Discover Albany.",
+  "who": "Albany customers",
+  "start": "Order through its website.",
+  "phone": "",
+  "url": "https://www.bloomsbymarie.com/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-youth-fx",
+  "name": "Youth FX",
+  "place": "Albany, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A nonprofit teaching digital filmmaking and media production to young people of color, mainly from Albany's South End, Arbor Hill and West Hill, listed by Discover Albany among Black-owned businesses and organizations.",
+  "who": "Young people of color in Albany",
+  "start": "Check its website for programs and how to join.",
+  "phone": "",
+  "url": "https://www.youthfx.org/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-tech-valley-hospitality-shuttle",
+  "name": "Tech Valley Hospitality Shuttle",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned transportation company based in Albany County with SUVs, vans and buses for weddings, conferences and events, listed by Discover Albany.",
+  "who": "Capital Region event planners and travelers",
+  "start": "See Discover Albany's listing for how to book.",
+  "phone": "",
+  "url": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "source": "https://www.albany.org/blog/black-owned-businesses-organizations-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-keobi-restaurant",
+  "name": "Keobi Restaurant",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned restaurant on Lark Street serving Nigerian and African dishes such as jollof rice and moi moi, with event catering, listed by Discover Albany.",
+  "who": "Albany diners",
+  "start": "Check its website for hours and catering.",
+  "phone": "",
+  "url": "https://keobirestaurant.com/",
+  "source": "https://www.albany.org/blog/black-owned-restaurants-bakeries-in-albany/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-freedom-crossing-monument",
+  "name": "Freedom Crossing Monument",
+  "place": "Lewiston, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A bronze sculpture on the Niagara River banks in Lewiston showing a family of freedom seekers aided by a local Underground Railroad station master, described by Niagara Falls USA.",
+  "who": "Niagara County families and visitors",
+  "start": "Visit the riverfront in Lewiston.",
+  "phone": "",
+  "url": "https://www.niagarafallsusa.com/the-source/a-walk-through-black-history-in-niagara-falls-usa/",
+  "source": "https://www.niagarafallsusa.com/the-source/a-walk-through-black-history-in-niagara-falls-usa/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-heritage-arts-mural-project-main-street-murals",
+  "name": "Heritage Arts Mural Project (Main Street murals)",
+  "place": "Niagara Falls, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A set of 10 murals along Depot Avenue and Main Street, many portraying members of Niagara Falls' Black community, described by Niagara Falls USA.",
+  "who": "Niagara Falls residents and visitors",
+  "start": "Walk Main Street and Depot Avenue to see the murals.",
+  "phone": "",
+  "url": "https://www.discoverniagara.org/mural-project",
+  "source": "https://www.niagarafallsusa.com/the-source/a-walk-through-black-history-in-niagara-falls-usa/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-betty-s-cafe",
+  "name": "Betty's Cafe",
+  "place": "Niagara Falls, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned downtown restaurant on Pine Avenue serving home-style soul food, listed by Niagara Falls USA.",
+  "who": "Niagara Falls diners and visitors",
+  "start": "Stop in downtown on Pine Avenue.",
+  "phone": "",
+  "url": "https://www.niagarafallsusa.com/the-source/a-walk-through-black-history-in-niagara-falls-usa/",
+  "source": "https://www.niagarafallsusa.com/the-source/a-walk-through-black-history-in-niagara-falls-usa/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-cataract-house-restaurant-academy",
+  "name": "Cataract House Restaurant & Academy",
+  "place": "Niagara Falls, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Listed by Visit Buffalo among Greater Buffalo-Niagara African American heritage sites, at 310 Rainbow Boulevard in Niagara Falls.",
+  "who": "Niagara Falls residents and visitors",
+  "start": "Call ahead for hours.",
+  "phone": "(716) 299-1002",
+  "url": "https://visitbuffalo.com/african-american-heritage/",
+  "source": "https://visitbuffalo.com/african-american-heritage/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "310 Rainbow Boulevard",
+   "city": "Niagara Falls",
+   "state": "NY",
+   "zip": "14303"
+  }
+ },
+ {
+  "id": "ny-r15-oswego-public-library",
+  "name": "Oswego Public Library",
+  "place": "Oswego, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A mid-19th-century library funded by abolitionist Gerrit Smith, described by Visit Oswego County as the oldest public library in America still in its original building, with an Underground Railroad exhibit.",
+  "who": "Oswego families, students and visitors",
+  "start": "Visit during library hours to see the exhibit.",
+  "phone": "",
+  "url": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
+  "source": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ny-r15-amy-and-isaac-post-home",
+  "name": "Amy and Isaac Post Home",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of Amy and Isaac Post, which Visit Rochester describes as an Underground Railroad station that sheltered as many as 20 freedom seekers at once; the Posts worked with Frederick Douglass.",
+  "who": "Rochester families, students and visitors",
+  "start": "Include it on a Frederick Douglass or Underground Railroad tour of Rochester.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/things-to-do/history/frederick-douglass/",
+  "source": "https://www.visitrochester.com/things-to-do/history/frederick-douglass/",
+  "checked": "2026-12-14"
  }
 ]
