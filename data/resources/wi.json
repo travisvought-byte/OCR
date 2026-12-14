@@ -1067,5 +1067,35 @@
   "url": "https://city.milwaukee.gov/Bronzeville",
   "source": "https://www.visitmilwaukee.org/about-milwaukee/unique-unites/milwaukee-celebrations/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-r22-niche-book-bar",
+  "name": "Niche Book Bar",
+  "place": "Milwaukee, Wisconsin",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bookstore devoted to Black literature across genres. Visit Milwaukee describes it as a Black-owned bookstore.",
+  "who": "Milwaukee readers and visitors",
+  "start": "Check its website for hours and events.",
+  "phone": "",
+  "url": "https://www.findyournichemke.com/",
+  "source": "https://www.visitmilwaukee.org/plan-a-visit/trip-ideas-itineraries/brittany-simmons/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "wi-r22-414loral",
+  "name": "414loral",
+  "place": "Milwaukee, Wisconsin",
+  "need": "business",
+  "also": [],
+  "what": "Flower shop on Historic King Drive in Bronzeville offering custom bouquets with delivery and pickup. Visit Milwaukee describes it as a Black woman-owned floral shop.",
+  "who": "Milwaukee residents and visitors",
+  "start": "Check its Visit Milwaukee listing for order days and pickup.",
+  "phone": "",
+  "url": "https://www.visitmilwaukee.org/plan-a-visit/trip-ideas-itineraries/brittany-simmons/",
+  "source": "https://www.visitmilwaukee.org/plan-a-visit/trip-ideas-itineraries/brittany-simmons/",
+  "checked": "2026-12-14"
  }
 ]

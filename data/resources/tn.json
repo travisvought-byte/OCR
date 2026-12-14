@@ -2324,5 +2324,245 @@
   "url": "https://www.blackseedsurbanfarm.com/",
   "source": "https://www.memphistravel.com/exploring-black-owned-art-spaces-memphis",
   "checked": "2026-11-27"
+ },
+ {
+  "id": "tn-r22-eastport-cemetery",
+  "name": "Eastport Cemetery",
+  "place": "Knoxville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Knoxville calls it the city's largest African American cemetery still unrestored, at 830 Addison Street. It is being restored and is not yet open to visitors.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Check for restoration updates before visiting; it is not yet open.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27",
+  "given_address": {
+   "street": "830 Addison Street",
+   "city": "Knoxville",
+   "state": "TN",
+   "zip": "37915"
+  }
+ },
+ {
+  "id": "tn-r22-oddfellows-cemetery",
+  "name": "Oddfellows Cemetery",
+  "place": "Knoxville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park-like group of Black cemeteries founded by fraternal and insurance groups beginning in 1880. Visit Knoxville lists it at 2001 Bethel Avenue as the best-known Black cemetery in the city.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Visit during daylight; Visit Knoxville's driving tour notes who is buried there.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27",
+  "given_address": {
+   "street": "2001 Bethel Avenue",
+   "city": "Knoxville",
+   "state": "TN",
+   "zip": "37915"
+  }
+ },
+ {
+  "id": "tn-r22-freedmen-s-mission-cemetery",
+  "name": "Freedmen's Mission Cemetery",
+  "place": "Knoxville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A hillside graveyard beside Knoxville College, formerly First United Presbyterian Cemetery, with graves of local Black leaders. Visit Knoxville places it next to the college.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Use Visit Knoxville's Black cemeteries driving tour to find it.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "tn-r22-west-view-cemetery",
+  "name": "West View Cemetery",
+  "place": "Knoxville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Formerly called Crestview or Hall Town, it is believed to be Knoxville's largest Black cemetery, with more than 15,000 graves. Visit Knoxville places it on Keith Avenue beside The New Way Church of Knoxville.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Use Visit Knoxville's Black cemeteries driving tour to find it.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "tn-r22-mount-pleasant-baptist-church-cemetery",
+  "name": "Mount Pleasant Baptist Church Cemetery",
+  "place": "Knoxville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A rural cemetery next to an active church with more than 100 graves, some from the 1800s, including a Black Union veteran. Visit Knoxville lists it at 4926 Lyons View Pike.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Be respectful of the active church next door when visiting.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27",
+  "given_address": {
+   "street": "4926 Lyons View Pike",
+   "city": "Knoxville",
+   "state": "TN",
+   "zip": "37919"
+  }
+ },
+ {
+  "id": "tn-r22-knoxville-college",
+  "name": "Knoxville College",
+  "place": "Knoxville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A historically Black college dating to 1876. Visit Knoxville says it is currently dormant while efforts to reopen it are underway.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "View the historic campus from outside; Visit Knoxville notes it is not currently operating.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "tn-r22-cal-johnson-building",
+  "name": "Cal Johnson Building",
+  "place": "Knoxville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An 1898 building on State Street downtown named for Cal Johnson, who is buried in Oddfellows Cemetery. Visit Knoxville mentions it in its Black cemeteries driving tour.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "See it from the street downtown.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "source": "https://www.visitknoxville.com/blog/post/knoxvilles-major-black-cemeteries-a-driving-tour/",
+  "checked": "2026-10-27"
+ },
+ {
+  "id": "tn-r22-alex-haley-heritage-square",
+  "name": "Alex Haley Heritage Square",
+  "place": "Knoxville, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A community-built space on the slopes of Morningside Park whose centerpiece is a 13-foot bronze statue of author Alex Haley. Visit Knoxville lists it among its history and heritage sites.",
+  "who": "Knoxville families, researchers and visitors",
+  "start": "Visit the park any time during daylight.",
+  "phone": "",
+  "url": "https://www.visitknoxville.com/listing/alex-haley-heritage-square/509/",
+  "source": "https://www.visitknoxville.com/listing/alex-haley-heritage-square/509/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-r22-ed-johnson-memorial",
+  "name": "Ed Johnson Memorial",
+  "place": "Chattanooga, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A reflective memorial on the south side of the Walnut Street Bridge honoring Ed Johnson, attorneys Noah Parden and Styles Hutchins, and the African American community that supported them. Chattanooga Tourism Co. describes it in its CHA Spotlight series.",
+  "who": "Chattanooga families, schools and visitors",
+  "start": "Visit the south end of the Walnut Street Bridge; the project website has the history.",
+  "phone": "",
+  "url": "https://edjohnsonproject.com/history",
+  "source": "https://www.visitchattanooga.com/blog/post/cha-spotlight-ed-johnson-memorial/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-r22-martin-hotel-historical-marker",
+  "name": "Martin Hotel historical marker",
+  "place": "Chattanooga, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Tennessee Historical Commission marker on the lawn of the Bessie Smith Cultural Center, where the Martin Hotel stood from 1924 to 1985 as a gathering place for African American residents and travelers. Chattanooga Tourism Co. tells its story.",
+  "who": "Chattanooga families, schools and visitors",
+  "start": "See the marker on the Bessie Smith Cultural Center lawn on MLK Boulevard.",
+  "phone": "",
+  "url": "https://www.visitchattanooga.com/blog/post/the-martin-hotel/",
+  "source": "https://www.visitchattanooga.com/blog/post/the-martin-hotel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-r22-blue-goose-hollow-murals",
+  "name": "Blue Goose Hollow murals",
+  "place": "Chattanooga, Tennessee",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Murals depicting Black history near the Tennessee Riverwalk in Blue Goose Hollow, where Bessie Smith grew up. Chattanooga Tourism Co. lists them on its Black history page.",
+  "who": "Chattanooga families, schools and visitors",
+  "start": "Walk the Riverwalk to see the murals.",
+  "phone": "",
+  "url": "https://www.visitchattanooga.com/things-to-do/history/black-history/",
+  "source": "https://www.visitchattanooga.com/things-to-do/history/black-history/",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "tn-r22-howard-high-school",
+  "name": "Howard High School",
+  "place": "Chattanooga, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Chattanooga high school whose students' 1960s civil rights actions are featured in Chattanooga Tourism Co.'s spotlight on the city's African American history.",
+  "who": "Chattanooga families, schools and visitors",
+  "start": "See the spotlight video for the history.",
+  "phone": "",
+  "url": "https://www.visitchattanooga.com/blog/post/cha-spotlight-explore-chattanoogas-african-american-history/",
+  "source": "https://www.visitchattanooga.com/blog/post/cha-spotlight-explore-chattanoogas-african-american-history/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-r22-mount-olive-cemetery-historical-preservation-society",
+  "name": "Mount Olive Cemetery Historical Preservation Society",
+  "place": "Clarksville, Tennessee",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A nonprofit that serves as the home of Clarksville's African American Legacy Trail, which covers the people, places and stories of the city's African American community. Visit Clarksville names it on the trail page.",
+  "who": "Clarksville families, researchers and visitors",
+  "start": "Check its website for the trail and preservation work.",
+  "phone": "",
+  "url": "https://mtolivechps.weebly.com",
+  "source": "https://www.visitclarksvilletn.com/things-to-do/museums-and-history/african-american-legacy-trail/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-r22-juneteenth-shop-black-festival",
+  "name": "Juneteenth Shop Black Festival",
+  "place": "Memphis, Tennessee",
+  "need": "business",
+  "also": [],
+  "what": "A Juneteenth market for local Black-owned shops and vendors. Memphis Tourism lists it on its Black history page.",
+  "who": "Memphis shoppers and Black-owned vendors",
+  "start": "Check its Instagram for dates and vendor sign-up.",
+  "phone": "",
+  "url": "https://www.memphistravel.com/trip-ideas/black-history-memphis",
+  "source": "https://www.memphistravel.com/trip-ideas/black-history-memphis",
+  "checked": "2026-12-14"
  }
 ]

@@ -1665,5 +1665,213 @@
   "url": "https://www.visitphoenix.com/stories/post/black-history-phoenix/",
   "source": "https://www.visitphoenix.com/stories/post/black-history-phoenix/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r22-stardust-sage",
+  "name": "Stardust & Sage",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A crystal shop and botanica in the Roosevelt Row area. Visit Phoenix lists it in its guide to Black-owned businesses in Phoenix at 610 E. Roosevelt St., #136.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Check its website for hours before visiting.",
+  "phone": "602-314-4409",
+  "url": "https://stardustandsage.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "610 E. Roosevelt St., #136",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-straw-and-wool",
+  "name": "Straw and Wool",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A family-owned men's hat boutique in the Roosevelt Row Arts District. Visit Phoenix lists it in its guides to Black-owned businesses and Black-owned fashion at 610 E. Roosevelt St., Unit 109.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Check its website for hours and styles.",
+  "phone": "602-888-4761",
+  "url": "https://strawandwool.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "610 E. Roosevelt St., Unit 109",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-monroe-s-hot-chicken",
+  "name": "Monroe's Hot Chicken",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A hot chicken restaurant downtown, part of the White family's restaurants. Visit Phoenix lists it in its guide to Black-owned businesses at 45 W. Jefferson St.",
+  "who": "Phoenix diners and visitors",
+  "start": "Call ahead or check the listing for hours.",
+  "phone": "602-872-7100",
+  "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "45 W. Jefferson St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-atl-wings",
+  "name": "ATL Wings",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A chicken wing restaurant with several locations in the Phoenix area. Visit Phoenix lists it in its guide to Black-owned businesses in Phoenix.",
+  "who": "Phoenix diners and visitors",
+  "start": "Check its website for the nearest location.",
+  "phone": "",
+  "url": "https://www.atlwings.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "az-r22-a-t-oasis-coffee-tea-shop",
+  "name": "A.T. Oasis Coffee & Tea Shop",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A coffee and tea shop. Visit Phoenix lists it in its guide to Black-owned businesses at 4613 E. Thomas Road.",
+  "who": "Phoenix diners and visitors",
+  "start": "Check its website for hours.",
+  "phone": "602-957-2054",
+  "url": "https://atoasiscoffee.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4613 E. Thomas Road",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-berry-berry-best-acai-bowls",
+  "name": "Berry Berry Best Acai Bowls",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "An acai bowl shop. Visit Phoenix lists it in its guide to Black-owned businesses at 1237 E. Northern Ave.",
+  "who": "Phoenix diners and visitors",
+  "start": "Call ahead for hours.",
+  "phone": "602-675-0458",
+  "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1237 E. Northern Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-caribbean-marketplace-grill",
+  "name": "Caribbean Marketplace Grill",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A Caribbean restaurant and market. Visit Phoenix lists it in its guide to Black-owned businesses at 4117 N. 19th Ave.",
+  "who": "Phoenix diners and visitors",
+  "start": "Call ahead for hours.",
+  "phone": "602-279-8444",
+  "url": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4117 N. 19th Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-honey-bear-s-bbq",
+  "name": "Honey Bear's BBQ",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A barbecue restaurant with two Phoenix locations. Visit Phoenix lists it in its guide to Black-owned businesses at 2824 N. Central Ave. and 5012 E. Van Buren St.",
+  "who": "Phoenix diners and visitors",
+  "start": "Check its website for hours at each location.",
+  "phone": "602-702-3060",
+  "url": "https://honeybearsbbq.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-businesses/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2824 N. Central Ave.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-black-russian-label",
+  "name": "Black Russian Label",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A ready-to-wear clothing line with two collections. Visit Phoenix lists it in its guide to Black-owned fashion businesses in Phoenix.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Shop the collections on its website.",
+  "phone": "",
+  "url": "https://www.blackrussianlabel.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "az-r22-sammie-dannie",
+  "name": "Sammie & Dannie",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A vintage clothing and accessories boutique focused on sustainable products, with an online shop. Visit Phoenix lists it in its guide to Black-owned fashion businesses at 4540 N. Seventh St.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Call ahead for store hours.",
+  "phone": "602-314-5935",
+  "url": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+  "checked": "2026-12-10",
+  "given_address": {
+   "street": "4540 N. Seventh St.",
+   "city": "Phoenix",
+   "state": "AZ"
+  }
+ },
+ {
+  "id": "az-r22-empath-clothing",
+  "name": "Empath Clothing",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "An online apparel company that gives part of its sales to causes such as animal rescue. Visit Phoenix lists it in its guide to Black-owned fashion businesses in Phoenix.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Shop on its website.",
+  "phone": "",
+  "url": "https://empathclothing.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "az-r22-olivia-laine",
+  "name": "Olivia Laine",
+  "place": "Phoenix, Arizona",
+  "need": "business",
+  "also": [],
+  "what": "A fashion consulting company offering special-occasion, virtual and travel wardrobe styling. Visit Phoenix lists it in its guide to Black-owned fashion businesses in Phoenix.",
+  "who": "Shoppers and visitors in the Phoenix area",
+  "start": "Book a styling consultation through its website.",
+  "phone": "",
+  "url": "https://olivialainestylist.com/",
+  "source": "https://www.visitphoenix.com/stories/post/black-owned-fashion/",
+  "checked": "2026-12-10"
  }
 ]
