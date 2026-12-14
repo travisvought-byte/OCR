@@ -348,5 +348,368 @@
   "url": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "source": "https://nul.org/sites/default/files/2024-10/2024_Urban_League_Census_Web.pdf",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ri-r17-stages-of-freedom",
+  "name": "Stages of Freedom",
+  "place": "Providence, Rhode Island",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A nonprofit that elevates African American lives through programs, exhibits and events, including free Swim Empowerment lessons for city youth, Rhode Island Black history walking tours and talks, and youth programs. Its site lists it at 225 Dyer Street, 3rd Floor; its museum and shop have closed.",
+  "who": "Rhode Island youth, families and history learners",
+  "start": "Check its website for swim lesson registration, tours and events.",
+  "phone": "",
+  "url": "https://www.stagesoffreedom.org/",
+  "source": "https://www.stagesoffreedom.org/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "225 Dyer Street, 3rd Floor",
+   "city": "Providence",
+   "state": "RI",
+   "zip": "02903"
+  }
+ },
+ {
+  "id": "ri-r17-edward-w-kane-martha-j-wallace-center-for-black-history",
+  "name": "Edward W. Kane & Martha J. Wallace Center for Black History",
+  "place": "Newport, Rhode Island",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Newport Historical Society's center for Black history, presenting Newport's place in the African diaspora through exhibits and artifacts, including an 18th-century nkisi bundle. It is housed in the Wanton-Lyman-Hazard House (c. 1697), a National Historic Landmark at 17 Broadway.",
+  "who": "Rhode Island families, students and visitors",
+  "start": "Check its website for hours and ticketed tours.",
+  "phone": "401-846-0813",
+  "url": "https://newportblackhistory.org/",
+  "source": "https://www.discovernewport.org/deep-blue/history-retold/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "17 Broadway",
+   "city": "Newport",
+   "state": "RI"
+  }
+ },
+ {
+  "id": "ri-r17-unbound-freedom-making-in-newport-black-history-walking-tour",
+  "name": "Unbound: Freedom-Making in Newport (Black History Walking Tour)",
+  "place": "Newport, Rhode Island",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A roughly 90-minute Newport Historical Society walking tour on Newport's enslaved and free people of color, offered on a rotating basis and departing from the Colony House in Washington Square.",
+  "who": "Visitors, students and families in Newport",
+  "start": "Check the tours page for dates and tickets.",
+  "phone": "",
+  "url": "https://newporthistory.org/tours/",
+  "source": "https://newporthistory.org/tours/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-god-s-little-acre",
+  "name": "God's Little Acre",
+  "place": "Newport, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An African American burying ground within Newport's Common Burying Ground along Farewell Street, used from about 1705 to 1990 and considered the largest intact Colonial-era African burying ground in the country, with many carved headstones.",
+  "who": "Families, researchers and visitors",
+  "start": "Visit the burial ground on Farewell Street; local groups offer community tours.",
+  "phone": "",
+  "url": "https://savingplaces.org/stories/at-gods-little-acre-clues-to-the-african-american-history-of-newport-rhode-island",
+  "source": "https://savingplaces.org/stories/at-gods-little-acre-clues-to-the-african-american-history-of-newport-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-patriots-park-slave-history-medallion",
+  "name": "Patriots Park Slave History Medallion",
+  "place": "Portsmouth, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Rhode Island Slave History Medallions placed a medallion here on August 25, 2019, honoring more than 120 African American and Native American soldiers of the 1st Rhode Island Regiment who fought at the Battle of Rhode Island in 1778.",
+  "who": "Families, students and visitors",
+  "start": "Visit the park in Portsmouth to see the medallion.",
+  "phone": "",
+  "url": "https://rishm.org/newport-county/portsmouth/patriots-park/",
+  "source": "https://rishm.org/newport-county/portsmouth/patriots-park/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-bowen-s-wharf-slave-history-medallion",
+  "name": "Bowen's Wharf Slave History Medallion",
+  "place": "Newport, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Rhode Island Slave History Medallions site marking Newport's role in the 18th-century slave trade, where enslaved people arrived and departed on ships and worked in maritime trades. The project lists it at 74 Spring Street at Bowen's Wharf.",
+  "who": "Families, students and visitors",
+  "start": "Visit Bowen's Wharf and read the medallion page first.",
+  "phone": "",
+  "url": "https://rishm.org/newport-county/newport/bowens-wharf-newport/",
+  "source": "https://rishm.org/newport-county/newport/bowens-wharf-newport/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "74 Spring Street",
+   "city": "Newport",
+   "state": "RI",
+   "zip": "02840"
+  }
+ },
+ {
+  "id": "ri-r17-linden-place-slave-history-medallion",
+  "name": "Linden Place Slave History Medallion",
+  "place": "Bristol, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Rhode Island Slave History Medallions site at 500 Hope Street marking a house built in 1800-1825 with wealth from the slave trade, on land of the enslavers George and James DeWolf.",
+  "who": "Families, students and visitors",
+  "start": "Read the medallion page, then visit the site in Bristol.",
+  "phone": "",
+  "url": "https://rishm.org/bristol-county/bristol/linden-place-bristol/",
+  "source": "https://rishm.org/bristol-county/bristol/linden-place-bristol/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "500 Hope Street",
+   "city": "Bristol",
+   "state": "RI",
+   "zip": "02809"
+  }
+ },
+ {
+  "id": "ri-r17-naacp-providence-branch",
+  "name": "NAACP Providence Branch",
+  "place": "Providence, Rhode Island",
+  "need": "organize",
+  "also": [],
+  "what": "The Providence branch of the NAACP, listed among the Urban League of Rhode Island's useful links; it works for political, educational, social and economic equality and runs a youth council for Greater Providence.",
+  "who": "Providence residents and young people interested in civil rights",
+  "start": "Check the branch website for meetings and membership.",
+  "phone": "",
+  "url": "https://naacpprov.org",
+  "source": "https://www.ulri.org/links.cfm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-dexter-training-ground",
+  "name": "Dexter Training Ground",
+  "place": "Providence, Rhode Island",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Formerly Camp Fremont, this Providence ground was a significant training site for Black Union Army troops during the Civil War, per GoProvidence.",
+  "who": "Providence families, students and visitors",
+  "start": "Read the GoProvidence Black history page, then visit the grounds.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/10-interesting-facts-about-black-history-month-in-rhode-island",
+  "source": "https://www.goprovidence.com/blog/10-interesting-facts-about-black-history-month-in-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-providence-cultural-equity-initiative",
+  "name": "Providence Cultural Equity Initiative",
+  "place": "Providence, Rhode Island",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A cultural development consulting company that promotes local Black history and culture, according to GoProvidence.",
+  "who": "Providence community groups and residents",
+  "start": "See the GoProvidence page for background; it gives no direct contact.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/10-interesting-facts-about-black-history-month-in-rhode-island",
+  "source": "https://www.goprovidence.com/blog/10-interesting-facts-about-black-history-month-in-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-afrique-d-lounge",
+  "name": "Afrique D'Lounge",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves African-inspired dishes and hosts music and spoken-word events. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-563-8265",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-deddeh-s-kitchen",
+  "name": "Deddeh's Kitchen",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves African cuisine and soul food. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-457-5106",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-flames-restaurant",
+  "name": "Flames Restaurant",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves Caribbean food. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-331-2225",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-food-for-the-soul",
+  "name": "Food for the Soul",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves Southern food. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-490-2796",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-four-29-brunch-and-supper-club",
+  "name": "Four/29 Brunch and Supper Club",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves comfort food inspired by people and places close to its owners. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-751-4900",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-island-house-restaurant",
+  "name": "Island House Restaurant",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves Jamaican food. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-572-3011",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-148-pavillion-bar-lounge",
+  "name": "148 Pavillion Bar & Lounge",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "A bar and lounge with music and drinks. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "401-467-0148",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-ja-patty",
+  "name": "Ja Patty",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves vegan Caribbean dishes. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-kebbeh-african-restaurant",
+  "name": "Kebbeh African Restaurant",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves African cuisine. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-suya-joint-providence",
+  "name": "Suya Joint Providence",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "A West African bar and lounge serving suya and Nigerian dishes. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-the-village-pvd",
+  "name": "The Village PVD",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves Nigerian meals such as jollof rice. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-troop-pvd",
+  "name": "Troop PVD",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Known for poutine and brunch Thursday through Sunday. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ri-r17-pan-a-day-take-away",
+  "name": "Pan-A-Day Take Away",
+  "place": "Providence, Rhode Island",
+  "need": "business",
+  "also": [],
+  "what": "Serves West Indian and Caribbean food. GoProvidence lists it in its guide to Black-owned restaurants in Providence.",
+  "who": "Providence residents and visitors",
+  "start": "Call or check its page for hours and location; the guide gives no street address.",
+  "phone": "",
+  "url": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "source": "https://www.goprovidence.com/blog/black-owned-restaurants-in-providence-rhode-island",
+  "checked": "2026-12-14"
  }
 ]

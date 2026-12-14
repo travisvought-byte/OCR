@@ -6024,5 +6024,226 @@
    "state": "GA",
    "zip": "31201"
   }
+ },
+ {
+  "id": "ga-r17-athens-african-american-heritage-pathway",
+  "name": "Athens African American Heritage Pathway",
+  "place": "Athens, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A self-guided walking route through downtown Athens with stops including Hot Corner, the Morton Theatre and First AME Church. Visit Athens lists it on its Black travel page.",
+  "who": "Athens-area families and visitors",
+  "start": "Pick up the self-guided route from the Historic Athens Welcome Center or the Visit Athens website.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/things-to-do/black-owned/the-african-american-heritage-pathway/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-ware-lyndon-house-museum",
+  "name": "Ware-Lyndon House Museum",
+  "place": "Athens, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic house museum whose exhibits cover the enslaved people and domestic workers who lived and worked there. Visit Athens lists it among Black heritage stops.",
+  "who": "Athens-area families and visitors",
+  "start": "Check the listing for hours before visiting.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/ware-lyndon-house/229/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-hill-first-baptist-church",
+  "name": "Hill First Baptist Church",
+  "place": "Athens, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "A Baptist church its own website says was started in 1866 by people freed from slavery; Visit Athens calls it the oldest Black church in Athens.",
+  "who": "Athens worshippers, families and visitors",
+  "start": "Check the church website for service times.",
+  "phone": "",
+  "url": "https://www.hillfirstbaptist.org/about",
+  "source": "https://www.hillfirstbaptist.org/about",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "205 North Pope Street",
+   "city": "Athens",
+   "state": "GA",
+   "zip": "30605"
+  }
+ },
+ {
+  "id": "ga-r17-historic-athens-welcome-center",
+  "name": "Historic Athens Welcome Center",
+  "place": "Athens, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Athens welcome center that hands out the self-guided African American history driving tour and books guided group tours, per Visit Athens.",
+  "who": "Athens-area families and visitors",
+  "start": "Stop in for the African American history tour brochure or call ahead to book a group tour.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/historic-athens-welcome-center/5060/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-hot-corner-celebration-soul-food-festival",
+  "name": "Hot Corner Celebration & Soul Food Festival",
+  "place": "Athens, Georgia",
+  "need": "gather",
+  "also": [],
+  "what": "An annual festival celebrating the Hot Corner district and soul food, listed on Visit Athens' Black travel page.",
+  "who": "Athens-area families and visitors",
+  "start": "Check the event listing for this year's date.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/event/hot-corner-celebration-%26-soul-food-festival/20668/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-rashe-s-cuisine",
+  "name": "Rashe's Cuisine",
+  "place": "Athens, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Caribbean-Southern restaurant serving jerk chicken, oxtails and plantains, per Visit Athens.",
+  "who": "Diners in the Athens area",
+  "start": "See the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/rashes-cuisine/1662/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-dawg-gone-good-bbq",
+  "name": "Dawg Gone Good BBQ",
+  "place": "Athens, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A barbecue restaurant that Visit Athens describes as Black-owned.",
+  "who": "Diners in the Athens area",
+  "start": "See the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/dawg-gone-good-bbq/57/",
+  "source": "https://www.visitathensga.com/things-to-do/black-travel/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "ga-r17-kelly-s-jamaican-foods",
+  "name": "Kelly's Jamaican Foods",
+  "place": "Athens, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A Jamaican restaurant on Visit Athens' list of Black-owned restaurants.",
+  "who": "Diners in the Athens area",
+  "start": "See the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/kellys-jamaican-foods/160/",
+  "source": "https://www.visitathensga.com/restaurants/black-owned-restaurants/",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "ga-r17-food-for-the-soul",
+  "name": "Food for the Soul",
+  "place": "Athens, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "A soul food restaurant on Visit Athens' list of Black-owned restaurants.",
+  "who": "Diners in the Athens area",
+  "start": "See the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/food-for-the-soul/58/",
+  "source": "https://www.visitathensga.com/restaurants/black-owned-restaurants/",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "ga-r17-mannaweenta-ethiopian-restaurant",
+  "name": "Mannaweenta Ethiopian Restaurant",
+  "place": "Athens, Georgia",
+  "need": "business",
+  "also": [],
+  "what": "An Ethiopian restaurant on Visit Athens' list of Black-owned restaurants.",
+  "who": "Diners in the Athens area",
+  "start": "See the listing for hours and location.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/mannaweenta-ethiopian-restaurant/2011/",
+  "source": "https://www.visitathensga.com/restaurants/black-owned-restaurants/",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "ga-r17-ida-may-hiram-dental-offices-site",
+  "name": "Ida May Hiram Dental Offices site",
+  "place": "Athens, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Hot Corner site of the dental offices of Ida May Hiram, whom Visit Athens names as the first African American woman to pass the Georgia Dental Board exams.",
+  "who": "Athens-area families and visitors",
+  "start": "See it on a walk around Hot Corner at Washington and Hull Streets.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28"
+ },
+ {
+  "id": "ga-r17-hot-corner-legacy-mural",
+  "name": "\"Hot Corner Legacy\" Mural",
+  "place": "Athens, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 2019 mural at Hot Corner honoring the district's history of Black business, listed by Visit Athens.",
+  "who": "Athens-area families and visitors",
+  "start": "View it at Hot Corner, Washington and Hull Streets.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/listing/hot-corner-an-athens-legacy-mural/3205/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28"
+ },
+ {
+  "id": "ga-r17-chestnut-grove-school",
+  "name": "Chestnut Grove School",
+  "place": "Athens, Georgia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A one-room schoolhouse built in 1896 and the end point of the Athens African American history driving tour. Visit Athens lists it at 610 Epps Bridge Parkway.",
+  "who": "Athens-area families and visitors",
+  "start": "Visit as the last stop on the African American history driving tour.",
+  "phone": "",
+  "url": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "source": "https://www.visitathensga.com/plan/heritage/african-american/",
+  "checked": "2026-11-28",
+  "given_address": {
+   "street": "610 Epps Bridge Parkway",
+   "city": "Athens",
+   "state": "GA"
+  }
+ },
+ {
+  "id": "ga-r17-albany-civil-rights-march-route",
+  "name": "Albany Civil Rights March Route",
+  "place": "Albany, Georgia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The route of the December 1961 march from Shiloh Baptist Church toward the Trailways bus station, marked with symbols in the sidewalk. Visit Albany lists it on its Civil Rights Trail.",
+  "who": "Albany families, students and visitors",
+  "start": "Start at the Albany Civil Rights Institute on Whitney Avenue and follow the sidewalk symbols.",
+  "phone": "",
+  "url": "https://visitalbanyga.com/explore/civil-rights-trail/",
+  "source": "https://visitalbanyga.com/explore/civil-rights-trail/",
+  "checked": "2026-12-14"
  }
 ]
