@@ -2200,5 +2200,645 @@
   "url": "https://www.iotazetarho.org/",
   "source": "https://www.iotaeasternregion.org/our-chapters",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "va-r16-james-madison-s-montpelier-the-mere-distinction-of-colour-ex",
+  "name": "James Madison's Montpelier: The Mere Distinction of Colour exhibit",
+  "place": "Montpelier Station, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Virginia Tourism lists this exhibit at Madison's estate, which tells the stories of the people enslaved there, presented with their descendants.",
+  "who": "Virginia families, students and visitors",
+  "start": "Check the estate's visitor information for hours and tickets before you go.",
+  "phone": "",
+  "url": "https://www.virginia.org/Listings/HistoricSites/JamesMadisonsMontpelier/",
+  "source": "https://www.virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-monticello-the-life-of-sally-hemings-exhibition",
+  "name": "Monticello: The Life of Sally Hemings exhibition",
+  "place": "Charlottesville, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Virginia Tourism lists this Monticello exhibition on the life of Sally Hemings, a woman enslaved on Thomas Jefferson's estate.",
+  "who": "Virginia families, students and visitors",
+  "start": "See the exhibition page for visiting details and tickets.",
+  "phone": "",
+  "url": "https://www.monticello.org/sallyhemings/",
+  "source": "https://www.virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-mount-vernon-lives-bound-together-exhibition",
+  "name": "Mount Vernon: Lives Bound Together exhibition",
+  "place": "Mount Vernon, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Virginia Tourism lists this exhibition at George Washington's estate, which follows 19 people enslaved there.",
+  "who": "Virginia families, students and visitors",
+  "start": "See the exhibition page for hours and tickets.",
+  "phone": "",
+  "url": "https://www.mountvernon.org/plan-your-visit/calendar/exhibitions/lives-bound-together-slavery-at-george-washington-s-mount-vernon/",
+  "source": "https://www.virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-stratford-hall-enslaved-and-african-american-life-exhibits",
+  "name": "Stratford Hall: enslaved and African American life exhibits",
+  "place": "Stratford, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Virginia Tourism lists exhibits and an audio tour at Stratford Hall on enslaved and African American life there from 1738 to 1865.",
+  "who": "Virginia families, students and visitors",
+  "start": "Check the site's website for tour times.",
+  "phone": "",
+  "url": "https://www.stratfordhall.org/",
+  "source": "https://www.virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-american-revolution-museum-at-yorktown-african-american-heri",
+  "name": "American Revolution Museum at Yorktown: African American heritage exhibits",
+  "place": "Yorktown, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Virginia Tourism lists this museum's exhibits and films on the first Africans brought to Virginia in 1619 and Black Americans in the Revolutionary War.",
+  "who": "Virginia families, students and visitors",
+  "start": "See the museum's African American heritage page for exhibits and hours.",
+  "phone": "",
+  "url": "https://www.jyfmuseums.org/visit/american-revolution-museum-at-yorktown/exhibits-galleries/african-american-heritage",
+  "source": "https://www.virginia.org/blog/post/black-history-sites/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-gloucester-museum-of-history",
+  "name": "Gloucester Museum of History",
+  "place": "Gloucester, Virginia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A U.S. Civil Rights Trail site that tells the stories of Irene Morgan (Morgan v. Virginia, 1946), lawyer T.C. Walker and Tuskegee leader Robert Russa Moton, and offers a free driving tour of the county's African American heritage sites.",
+  "who": "Virginia families, students and visitors",
+  "start": "Visit the museum on Main Street and ask about the county's free African American heritage driving tour.",
+  "phone": "",
+  "url": "https://civilrightstrail.com/attraction/gloucester-museum-of-history/",
+  "source": "https://civilrightstrail.com/attraction/gloucester-museum-of-history/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6539 Main Street",
+   "city": "Gloucester",
+   "state": "VA",
+   "zip": "23061"
+  }
+ },
+ {
+  "id": "va-r16-virginia-avenue-school",
+  "name": "Virginia Avenue School",
+  "place": "Petersburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school built in 1939 in the historically Black Delectable Heights neighborhood that served Black students during segregation. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 123-5476).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/123-5476/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-antioch-school",
+  "name": "Antioch School",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school in the Susan community built around 1927 with Julius Rosenwald Fund money. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 057-5052).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/057-5052/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-mount-carmel-baptist-church-and-cemetery",
+  "name": "Mount Carmel Baptist Church and Cemetery",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A congregation founded in 1879 by people formerly enslaved on nearby Brown family plantations. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 002-1127).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/002-1127/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-cumberland-community-center",
+  "name": "Cumberland Community Center",
+  "place": "Virginia",
+  "need": "gather",
+  "also": [],
+  "what": "A community center built in 1969-1970 on the site of a former Rosenwald School, which it replaced. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 063-5159).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/063-5159/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-mount-jackson-colored-cemetery",
+  "name": "Mount Jackson Colored Cemetery",
+  "place": "Mount Jackson, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The state calls it the main surviving resource tied to the town's historic African American community in Shenandoah County. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 265-5009).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/265-5009/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/2/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-bright-hope-baptist-church-and-cemetery",
+  "name": "Bright Hope Baptist Church and Cemetery",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church built around 1882 by a Reconstruction-era community of freedmen and freedwomen. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 054-5480).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/054-5480/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/2/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-rocky-branch-school",
+  "name": "Rocky Branch School",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A rural schoolhouse near Sutherland that served Black children from 1913 to 1963. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 026-5114).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/026-5114/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/2/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-lucy-addison-high-school",
+  "name": "Lucy Addison High School",
+  "place": "Roanoke, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A high school opened in 1929, during segregation, as a major city investment in education for Black students. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 128-6480).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/128-6480/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/2/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-fairview-cemetery",
+  "name": "Fairview Cemetery",
+  "place": "Staunton, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A cemetery founded in 1868-69 by two Staunton African American churches; the state counts it among the largest historically African American cemeteries in Virginia outside Richmond. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 132-5018).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/132-5018/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/2/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-loudoun-county-courthouse",
+  "name": "Loudoun County Courthouse",
+  "place": "Virginia",
+  "need": "legal",
+  "also": [],
+  "what": "The courthouse where the 1933-1934 Commonwealth of Virginia v. Crawford trial took place, which the state describes as a turning point in Black civil rights history. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 253-0006).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/253-0006/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-rosenwald-felts-school",
+  "name": "Rosenwald-Felts School",
+  "place": "Galax, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The only Rosenwald-funded school in Galax, built with money from the local Black community and the Rosenwald Fund. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 113-5041).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/113-5041/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-mica-school",
+  "name": "Mica School",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school built in 1915 at the request of Mount Zion Baptist Church members to educate Black children under segregation. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 018-0211).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/018-0211/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-union-zion-baptist-church-and-pole-bridge-cemetery",
+  "name": "Union Zion Baptist Church and Pole Bridge Cemetery",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1867 by members of Zion Poplars Baptist Church. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 036-5311).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/036-5311/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-james-a-bland-high-school",
+  "name": "James A. Bland High School",
+  "place": "Big Stone Gap, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school built in 1952-1953 that served Black students from 1954 to 1965. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 101-5013).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/101-5013/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-parrish-hill-rosenwald-school",
+  "name": "Parrish Hill Rosenwald School",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Rosenwald school east of the county seat that operated from 1920 to 1959. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 018-0165).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/018-0165/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/3/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-winslow-hospital",
+  "name": "Winslow Hospital",
+  "place": "Danville, Virginia",
+  "need": "health",
+  "also": [],
+  "what": "A hospital building on Betts Street built in 1940 in Danville's historic African American Almagro community. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 108-6194).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/108-6194/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/4/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-ida-mae-francis-tourist-home",
+  "name": "Ida Mae Francis Tourist Home",
+  "place": "Harrisonburg, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A tourist home northeast of downtown Harrisonburg. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 115-0430).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/115-0430/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/4/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-hickory-hill-school",
+  "name": "Hickory Hill School",
+  "place": "Richmond, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school in Richmond's Southside (formerly Chesterfield County) built in 1938 for African American students. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 127-0434).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/127-0434/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/4/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-st-clare-walker-school",
+  "name": "St. Clare Walker School",
+  "place": "Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A school at Cooks Corner, south of Urbanna, that served as a high school for Black students from 1939 to 1969. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 059-0078).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/059-0078/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/4/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-seatack-historic-district",
+  "name": "Seatack Historic District",
+  "place": "Virginia Beach, Virginia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic African American neighborhood about a mile west of the oceanfront, centered on Birdneck Road. It is in the Virginia Department of Historic Resources' African American historic register collection (ID 134-0969).",
+  "who": "Virginia families, students and visitors",
+  "start": "Read the state register listing for the site's history; ask locally before visiting, since many sites are private or in use.",
+  "phone": "",
+  "url": "https://www.dhr.virginia.gov/historic-registers/134-0969/",
+  "source": "https://www.dhr.virginia.gov/collection/african-american/page/4/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-chesapeake-virginia-beach-va-alumni-chapter-of-kappa-alpha-p",
+  "name": "Chesapeake-Virginia Beach (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Chesapeake, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Chesapeake and Virginia Beach area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://www.cvbkappas.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-dulles-leesburg-va-alumni-chapter-of-kappa-alpha-psi-fratern",
+  "name": "Dulles-Leesburg (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Leesburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Dulles and Leesburg area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://www.kappasofdulles.org/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-fort-gregg-adams-va-alumni-chapter-of-kappa-alpha-psi-frater",
+  "name": "Fort Gregg-Adams (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Fort Gregg-Adams, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Fort Gregg-Adams area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://www.fgva1980kappas.com/home",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-hampton-newport-news-va-alumni-chapter-of-kappa-alpha-psi-fr",
+  "name": "Hampton-Newport News (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Hampton, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Hampton and Newport News area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://www.hnnkappas.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-lynchburg-va-alumni-chapter-of-kappa-alpha-psi-fraternity",
+  "name": "Lynchburg (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Lynchburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Lynchburg area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://lynchburgkappas.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-norfolk-va-alumni-chapter-of-kappa-alpha-psi-fraternity",
+  "name": "Norfolk (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Norfolk, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Norfolk area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://www.norfolknupes.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-petersburg-va-alumni-chapter-of-kappa-alpha-psi-fraternity",
+  "name": "Petersburg (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Petersburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Petersburg area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://petersburgkappas.org/index.php",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-richmond-va-alumni-chapter-of-kappa-alpha-psi-fraternity",
+  "name": "Richmond (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Richmond, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Richmond area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://therac1945.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-roanoke-va-alumni-chapter-of-kappa-alpha-psi-fraternity",
+  "name": "Roanoke (VA) Alumni Chapter of Kappa Alpha Psi Fraternity",
+  "place": "Roanoke, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter of Kappa Alpha Psi, one of the historically Black Divine Nine fraternities, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in the Roanoke area",
+  "start": "Check the chapter's website for service programs, events and membership.",
+  "phone": "",
+  "url": "https://roanokekappas.com/",
+  "source": "https://epkapsi.org/membership/virginia-chapters/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-vsuaa-chesterfield-county-chapter",
+  "name": "VSUAA Chesterfield County Chapter",
+  "place": "Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A local chapter of the Virginia State University Alumni Association, listed in the association's in-state chapter directory, serving Chesterfield County.",
+  "who": "Virginia State University graduates and supporters in Chesterfield County",
+  "start": "Check the chapter listing for meeting details and how to join.",
+  "phone": "",
+  "url": "https://www.theccvsuaa.org/",
+  "source": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-vsuaa-northern-virginia-chapter",
+  "name": "VSUAA Northern Virginia Chapter",
+  "place": "Northern Virginia, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A local chapter of the Virginia State University Alumni Association, listed in the association's in-state chapter directory, serving Northern Virginia.",
+  "who": "Virginia State University graduates and supporters in Northern Virginia",
+  "start": "Check the chapter listing for meeting details and how to join.",
+  "phone": "",
+  "url": "https://www.vsuaanova.org/",
+  "source": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-vsuaa-central-virginia-chapter",
+  "name": "VSUAA Central Virginia Chapter",
+  "place": "Lynchburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A local chapter of the Virginia State University Alumni Association, listed in the association's in-state chapter directory, serving the Lynchburg area.",
+  "who": "Virginia State University graduates and supporters in the Lynchburg area",
+  "start": "Check the chapter listing for meeting details and how to join.",
+  "phone": "",
+  "url": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "source": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-vsuaa-tidewater-chapter",
+  "name": "VSUAA Tidewater Chapter",
+  "place": "Norfolk, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A local chapter of the Virginia State University Alumni Association, listed in the association's in-state chapter directory, serving Norfolk, Portsmouth, Virginia Beach, Chesapeake and Suffolk.",
+  "who": "Virginia State University graduates and supporters in Norfolk, Portsmouth, Virginia Beach, Chesapeake and Suffolk",
+  "start": "Check the chapter listing for meeting details and how to join.",
+  "phone": "",
+  "url": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "source": "https://www.vsuaaonline.com/in-state-chapters?start=15",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-nsuaa-greater-northern-virginia-chapter",
+  "name": "NSUAA Greater Northern Virginia Chapter",
+  "place": "Northern Virginia, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of the Norfolk State University Alumni Association, listed on the university's alumni chapter finder.",
+  "who": "Norfolk State University graduates in Northern Virginia",
+  "start": "Use the university's chapter finder to reach the chapter, or contact NSU Alumni Relations.",
+  "phone": "",
+  "url": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "source": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-nsuaa-richmond-chapter",
+  "name": "NSUAA Richmond Chapter",
+  "place": "Richmond, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of the Norfolk State University Alumni Association, listed on the university's alumni chapter finder.",
+  "who": "Norfolk State University graduates in the Richmond area",
+  "start": "Use the university's chapter finder to reach the chapter, or contact NSU Alumni Relations.",
+  "phone": "",
+  "url": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "source": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "va-r16-nsuaa-peninsula-chapter",
+  "name": "NSUAA Peninsula Chapter",
+  "place": "Virginia Peninsula, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "A chapter of the Norfolk State University Alumni Association, listed on the university's alumni chapter finder.",
+  "who": "Norfolk State University graduates in the Virginia Peninsula",
+  "start": "Use the university's chapter finder to reach the chapter, or contact NSU Alumni Relations.",
+  "phone": "",
+  "url": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "source": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "checked": "2026-12-14"
  }
 ]

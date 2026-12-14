@@ -1584,5 +1584,792 @@
   "url": "https://www.nps.gov/state/al/list.htm?program=all",
   "source": "https://www.nps.gov/state/al/list.htm?program=all",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "al-r16-st-paul-united-methodist-church",
+  "name": "St. Paul United Methodist Church",
+  "place": "Birmingham, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church inside the Birmingham Civil Rights National Monument boundary where many 1963 Project C marches, including the Children's Crusade, began. The National Park Service says tours are arranged directly with the church.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church directly to arrange a tour.",
+  "phone": "",
+  "url": "https://nps.gov/thingstodo/visit-historic-birmingham-churches.htm",
+  "source": "https://nps.gov/thingstodo/visit-historic-birmingham-churches.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-historic-bethel-baptist-church",
+  "name": "Historic Bethel Baptist Church",
+  "place": "Birmingham, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church tied to Rev. Fred Shuttlesworth and the Alabama Christian Movement for Human Rights, named in the proclamation creating the Birmingham Civil Rights National Monument. The National Park Service places it about six miles from the A.G. Gaston Motel.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church directly to arrange a tour.",
+  "phone": "",
+  "url": "https://nps.gov/thingstodo/visit-historic-birmingham-churches.htm",
+  "source": "https://nps.gov/thingstodo/visit-historic-birmingham-churches.htm",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-a-g-gaston-motel",
+  "name": "A.G. Gaston Motel",
+  "place": "Birmingham, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Motel in Birmingham's Northside where movement leaders stayed during the 1963 campaign; the national monument proclamation calls it a major resource of the Birmingham Civil Rights Historic District. It sits within walking distance of Sixteenth Street Baptist Church and Kelly Ingram Park.",
+  "who": "Alabama families, students and visitors",
+  "start": "Check the National Park Service monument pages for current access and tours.",
+  "phone": "",
+  "url": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "source": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-r16-fourth-avenue-business-district",
+  "name": "Fourth Avenue Business District",
+  "place": "Birmingham, Alabama",
+  "need": "business",
+  "also": [],
+  "what": "The historic Black commercial district of downtown Birmingham, named in the Birmingham Civil Rights National Monument proclamation as the business area that served the African American community under segregation.",
+  "who": "Alabama families, students and visitors",
+  "start": "Walk the district as part of a visit to the national monument.",
+  "phone": "",
+  "url": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "source": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-r16-masonic-temple-birmingham-civil-rights-national-monument",
+  "name": "Masonic Temple (Birmingham Civil Rights National Monument)",
+  "place": "Birmingham, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Birmingham building that housed the NAACP's regional headquarters, named in the proclamation that created the Birmingham Civil Rights National Monument.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it from outside during a walk of the monument area.",
+  "phone": "",
+  "url": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "source": "https://www.nps.gov/bicr/learn/proclamation.htm",
+  "checked": "2026-12-01"
+ },
+ {
+  "id": "al-r16-dexter-parsonage-museum",
+  "name": "Dexter Parsonage Museum",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The restored parsonage of Dexter Avenue King Memorial Baptist Church, furnished as it was when Dr. Martin Luther King Jr. and his family lived there from 1954 to 1960. The U.S. Civil Rights Trail lists it at 309 South Jackson Street.",
+  "who": "Alabama families, students and visitors",
+  "start": "Call ahead or check the website for tour times.",
+  "phone": "(334) 261-3270",
+  "url": "https://www.dexterkingmemorialtours.org",
+  "source": "https://civilrightstrail.com/attraction/dexter-parsonage-museum/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "309 South Jackson Street",
+   "city": "Montgomery",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r16-city-of-st-jude",
+  "name": "City of St. Jude",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Catholic social services center dating to the 1930s that hosted the March 24, 1965 Stars for Freedom Rally during the Selma to Montgomery March. Alabama State University's civil rights center lists it among Montgomery's historical sites.",
+  "who": "Alabama families, students and visitors",
+  "start": "Use the ASU center's sites map to plan a visit.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-ben-moore-hotel",
+  "name": "Ben Moore Hotel",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Opened in 1945 as a hotel for African Americans in Montgomery; civil rights leaders met there and used the Malden Brothers Barber Shop on its first floor. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Include it on a walking or driving tour of civil rights Montgomery.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-montgomery-interpretive-center-selma-to-montgomery-national-",
+  "name": "Montgomery Interpretive Center (Selma to Montgomery National Historic Trail)",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Park Service interpretive center on the Alabama State University campus covering the Montgomery phase of the 1965 voting rights campaign.",
+  "who": "Alabama families, students and visitors",
+  "start": "Check the National Park Service trail pages for hours before visiting.",
+  "phone": "",
+  "url": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "source": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "al-r16-rufus-lewis-house",
+  "name": "Rufus Lewis House",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of voting rights activist Rufus Lewis, who taught literacy-test preparation in the 1940s, founded the Citizens Club in 1952 and took part in the bus boycott. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it as a stop on a civil rights driving tour.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-mt-zion-ame-zion-church",
+  "name": "Mt. Zion AME Zion Church",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church dating to 1899 where the Montgomery Improvement Association, which organized the bus boycott, was formed in 1955. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Include it on a civil rights tour of Montgomery.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-e-d-nixon-house",
+  "name": "E.D. Nixon House",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of activist Edgar Daniel Nixon, who helped plan the Montgomery Bus Boycott with Jo Ann Robinson. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it as a stop on a civil rights driving tour.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-johnnie-carr-house",
+  "name": "Johnnie Carr House",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Home of Johnnie Carr, fourth president of the Montgomery Improvement Association and lead plaintiff with her husband in Carr v. Montgomery Board of Education. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it as a stop on a civil rights driving tour.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-first-baptist-church-ripley-street",
+  "name": "First Baptist Church (Ripley Street)",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Church pastored by Ralph David Abernathy from 1951 to 1961; it hosted meetings during the bus boycott and the Freedom Rides and was bombed in 1957. Listed by Alabama State University's civil rights center and the U.S. Civil Rights Trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church before visiting.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-jackson-community-house",
+  "name": "Jackson Community House",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1853 house bought in 1943 by the Montgomery City Federation of Colored Women's Clubs; it housed the Women's Political Council and a library open to African Americans. Listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Include it on a civil rights tour of Montgomery.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-centennial-hill",
+  "name": "Centennial Hill",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historically prestigious Black community in Montgomery, listed among the city's historical markers by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Walk the neighborhood near the ASU campus.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-centennial-hill-bronze-reliefs",
+  "name": "Centennial Hill Bronze Reliefs",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Bronze reliefs honoring the Centennial Hill community, on the Jackson Street side of the RSA Tower, featured by Montgomery's tourism office for Black History Month.",
+  "who": "Alabama families, students and visitors",
+  "start": "See them on foot downtown; check the tourism listing for details.",
+  "phone": "",
+  "url": "https://experiencemontgomeryal.org/listing/centennial-hill-bronze-reliefs/1402/",
+  "source": "https://experiencemontgomeryal.org/blog/stories/post/celebrate-black-history-month-in-montgomery/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-mothers-of-gynecology-monument",
+  "name": "Mothers of Gynecology Monument",
+  "place": "Montgomery, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A monument honoring the Black women used in a white doctor's gynecological research, listed among Montgomery's markers and monuments by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Use the ASU center's sites map to find it.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-e-l-posey-parking-lot-historical-marker",
+  "name": "E.L. Posey Parking Lot (historical marker)",
+  "place": "Montgomery, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Marked site of a transportation hub that carried riders during the Montgomery Bus Boycott, listed by Alabama State University's civil rights center.",
+  "who": "Alabama families, students and visitors",
+  "start": "Use the ASU center's sites map to find the marker.",
+  "phone": "",
+  "url": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "source": "https://lib.alasu.edu/natctr/historical-sites.html",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-selma-interpretive-center-selma-to-montgomery-national-histo",
+  "name": "Selma Interpretive Center (Selma to Montgomery National Historic Trail)",
+  "place": "Selma, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Park Service interpretive center at the foot of the Edmund Pettus Bridge, listed by the City of Selma among its civil rights sites.",
+  "who": "Alabama families, students and visitors",
+  "start": "Start a Selma visit here; check NPS hours first.",
+  "phone": "",
+  "url": "https://selma-al.gov/things-to-do/",
+  "source": "https://selma-al.gov/things-to-do/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-lowndes-interpretive-center-selma-to-montgomery-national-his",
+  "name": "Lowndes Interpretive Center (Selma to Montgomery National Historic Trail)",
+  "place": "White Hall, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "National Park Service interpretive center midway between Selma and Montgomery on the 1965 march route. The park's mailing address is 7002 U.S. Highway 80 West, Hayneville.",
+  "who": "Alabama families, students and visitors",
+  "start": "Stop here when driving U.S. 80 between Selma and Montgomery.",
+  "phone": "",
+  "url": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "source": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "al-r16-george-washington-carver-homes",
+  "name": "George Washington Carver Homes",
+  "place": "Selma, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Housing community on Selma's Martin Luther King Jr. Street walking tour, listed by the National Park Service among the march-related sites.",
+  "who": "Alabama families, students and visitors",
+  "start": "See it on the Martin Luther King Jr. Street walking tour.",
+  "phone": "",
+  "url": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "source": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "al-r16-tabernacle-baptist-church",
+  "name": "Tabernacle Baptist Church",
+  "place": "Selma, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Selma church the National Park Service lists among sites to visit on the Selma to Montgomery National Historic Trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "source": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "al-r16-martin-luther-king-jr-street-walking-tour",
+  "name": "Martin Luther King Jr. Street Walking Tour",
+  "place": "Selma, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A self-guided walking route the National Park Service recommends in Selma, passing Brown Chapel A.M.E. Church, First Baptist Church and the George Washington Carver Homes.",
+  "who": "Alabama families, students and visitors",
+  "start": "Walk it from the Selma Interpretive Center.",
+  "phone": "",
+  "url": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "source": "https://www.nps.gov/semo/planyourvisit/things2do.htm",
+  "checked": "2026-11-24"
+ },
+ {
+  "id": "al-r16-big-zion-a-m-e-zion-church",
+  "name": "Big Zion A.M.E. Zion Church",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A stop on the Dora Franklin Finley African American Heritage Trail, which places it at the corner of Church and Bayou streets.",
+  "who": "Alabama families, students and visitors",
+  "start": "See it on the heritage trail; check the trail site for tours.",
+  "phone": "",
+  "url": "https://www.dffaaht.org/explore-the-trail",
+  "source": "https://www.dffaaht.org/explore-the-trail",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-sand-town",
+  "name": "Sand Town",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Described by the Dora Franklin Finley African American Heritage Trail as the oldest African American neighborhood in Spring Hill.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit as part of the heritage trail.",
+  "phone": "",
+  "url": "https://www.dffaaht.org/explore-the-trail",
+  "source": "https://www.dffaaht.org/explore-the-trail",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-stone-street-baptist-church",
+  "name": "Stone Street Baptist Church",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Established in 1807 and described by Visit Mobile as the mother church of African American Baptist churches in Alabama.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.mobile.org/things-to-do/history/african-american/",
+  "source": "https://www.mobile.org/things-to-do/history/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-creole-fire-station-1",
+  "name": "Creole Fire Station #1",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Founded in 1819 as Alabama's first volunteer fire department by Mobile's Creole community; Visit Mobile notes it is restored, now a private residence, and a stop on the Dora Franklin Finley trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "View from outside only; it is a private home.",
+  "phone": "",
+  "url": "https://www.mobile.org/things-to-do/history/african-american/",
+  "source": "https://www.mobile.org/things-to-do/history/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-historic-avenue-cultural-center",
+  "name": "Historic Avenue Cultural Center",
+  "place": "Mobile, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Museum in the former Davis Avenue branch library, the only library for Black residents during Jim Crow; Visit Mobile lists hours Tuesday to Saturday, 10 a.m. to 5 p.m.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit Tuesday to Saturday; check the listing for current exhibits.",
+  "phone": "",
+  "url": "https://www.mobile.org/listing/historic-avenue-cultural-center/3250/",
+  "source": "https://www.mobile.org/things-to-do/history/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-excelsior-band",
+  "name": "Excelsior Band",
+  "place": "Mobile, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Brass band founded in 1883 that Visit Mobile calls the oldest marching jazz band in the U.S.; it has marched in Mardi Gras parades since 1884 and was named a National Heritage Fellow in 2022.",
+  "who": "Alabama families, students and visitors",
+  "start": "Catch it in Mobile's Mardi Gras parades.",
+  "phone": "",
+  "url": "https://www.mobile.org/things-to-do/history/african-american/",
+  "source": "https://www.mobile.org/things-to-do/history/african-american/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-union-missionary-baptist-church-cudjoe-lewis-bust",
+  "name": "Union Missionary Baptist Church (Cudjoe Lewis bust)",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Africatown church with a bust of Clotilda survivor Cudjoe Lewis in front, a stop on Visit Mobile's Black History and Culture Trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "See the bust on Visit Mobile's Black History and Culture Trail.",
+  "phone": "",
+  "url": "https://www.mobile.org/plan-your-visit/mobile-trail-mix/mobiles-black-history-culture-trail/",
+  "source": "https://www.mobile.org/plan-your-visit/mobile-trail-mix/mobiles-black-history-culture-trail/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-clotilda-shipwreck-site",
+  "name": "Clotilda shipwreck site",
+  "place": "Mobile, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The wreck of the last known slave ship to enter the U.S., identified in 2019 by the Alabama Historical Commission, listed in the National Register and preserved in place.",
+  "who": "Alabama families, students and visitors",
+  "start": "Learn about it through the Alabama Historical Commission page and the Africatown exhibition.",
+  "phone": "",
+  "url": "https://ahc.alabama.gov/Clotilda.aspx",
+  "source": "https://ahc.alabama.gov/Clotilda.aspx",
+  "checked": "2026-09-28"
+ },
+ {
+  "id": "al-r16-huntsville-revisited-museum",
+  "name": "Huntsville Revisited Museum",
+  "place": "Huntsville, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "History museum at the H.C. Blake Art & History Center with artifacts, photos and stories of local families; Huntsville's Black travel guide lists it at 2007 N. Memorial Parkway, Suite O.",
+  "who": "Alabama families, students and visitors",
+  "start": "Check the tourism listing for hours before visiting.",
+  "phone": "",
+  "url": "https://www.huntsville.org/listing/huntsville-revisited-museum/4488/",
+  "source": "https://www.huntsville.org/huntsville-al-black-travel-guide/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2007 N. Memorial Parkway, Suite O",
+   "city": "Huntsville",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r16-state-black-archives-research-center-museum",
+  "name": "State Black Archives Research Center & Museum",
+  "place": "Huntsville, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Archive and museum of Black history on the Alabama A&M University campus, featured in Huntsville's Black travel guide.",
+  "who": "Researchers, students and visitors",
+  "start": "Check the tourism listing for hours and research access.",
+  "phone": "",
+  "url": "https://www.huntsville.org/listing/state-black-archives-research-center-%26-museum/62/",
+  "source": "https://www.huntsville.org/huntsville-al-black-travel-guide/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-10th-cavalry-buffalo-soldiers-memorial",
+  "name": "10th Cavalry Buffalo Soldiers Memorial",
+  "place": "Huntsville, Alabama",
+  "need": "veterans",
+  "also": [],
+  "what": "Memorial honoring the African American soldiers of the 10th U.S. Cavalry, who camped in Huntsville after the Spanish-American War. Huntsville's tourism office lists it at 2800 Poplar Ave NW.",
+  "who": "Veterans, families and visitors",
+  "start": "Visit the memorial any time; check the listing for events.",
+  "phone": "",
+  "url": "https://www.huntsville.org/listing/10th-cavalry-buffalo-soldiers-memorial/3033/",
+  "source": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2800 Poplar Ave NW",
+   "city": "Huntsville",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r16-councill-high-memorial-park",
+  "name": "Councill High Memorial Park",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Park on the site of Huntsville's first school for African American students, honoring Dr. William Hooper Councill; it also holds a marker for six Black women who registered to vote in Madison County. Listed at 620 St Clair Ave SW.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit the park and its markers.",
+  "phone": "",
+  "url": "https://www.huntsville.org/listing/william-hooper-councill-park/4550/",
+  "source": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "620 St Clair Ave SW",
+   "city": "Huntsville",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r16-glenwood-cemetery",
+  "name": "Glenwood Cemetery",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Historic cemetery where early African American pioneers of Huntsville are buried, featured by the city's tourism office for Black History Month.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit respectfully during daylight hours.",
+  "phone": "",
+  "url": "https://cityblog.huntsvilleal.gov/paying-respects-glenwood-cemetery/",
+  "source": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-fifth-avenue-school",
+  "name": "Fifth Avenue School",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Named by Huntsville's tourism office as the first public school in Alabama to integrate.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it as part of a civil rights tour of Huntsville.",
+  "phone": "",
+  "url": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "source": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-rocket-city-civil-rights-driving-tour",
+  "name": "Rocket City Civil Rights Driving Tour",
+  "place": "Huntsville, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A self-guided smartphone driving tour of Huntsville civil rights sites, created by the Alabama Humanities Foundation and the Historic Huntsville Foundation.",
+  "who": "Alabama families, students and visitors",
+  "start": "Open the tour on your phone and drive it at your own pace.",
+  "phone": "",
+  "url": "https://www.huntsville.org/blog/list/post/rocket-city-civil-rights-driving-tour/",
+  "source": "https://www.huntsville.org/blog/list/post/celebrate-black-history-month-in-huntsville/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-st-bartley-primitive-baptist-church",
+  "name": "St. Bartley Primitive Baptist Church",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Described in Huntsville's African American heritage tour as the mother church of African American Primitive Baptist churches in Alabama.",
+  "who": "Alabama families, students and visitors",
+  "start": "Contact the church before visiting.",
+  "phone": "",
+  "url": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "source": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-cavalry-hill",
+  "name": "Cavalry Hill",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Area where the 9th and 10th Cavalry Buffalo Soldiers camped while recovering from malaria after the Spanish-American War, a stop on Huntsville's African American heritage tour.",
+  "who": "Alabama families, students and visitors",
+  "start": "Include it with a visit to the 10th Cavalry memorial.",
+  "phone": "",
+  "url": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "source": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-old-georgia-cemetery",
+  "name": "Old Georgia Cemetery",
+  "place": "Huntsville, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Early Huntsville burial ground that includes enslaved people and was once a site of church services led by Bartley Harris, a stop on the city's African American heritage tour.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit as part of the heritage tour.",
+  "phone": "",
+  "url": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "source": "https://res-5.cloudinary.com/simpleview/image/upload/v1/clients/huntsville/African_American_Heritage_Tour_2017_e0dac04a-24be-45f7-a628-5d8e75f7042f.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-african-american-heritage-trail-athens",
+  "name": "African-American Heritage Trail (Athens)",
+  "place": "Athens, Alabama",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A trail sharing the contributions of Limestone County's African American citizens and organizations, listed by Alabama Tourism.",
+  "who": "Alabama families, students and visitors",
+  "start": "Get the trail brochure through the tourism listing.",
+  "phone": "",
+  "url": "https://alabama.travel/places-to-go/africanamerican-heritage-trailathens/",
+  "source": "https://alabama.travel/places-to-go/africanamerican-heritage-trailathens",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "al-r16-trinity-fort-henderson-historic-site",
+  "name": "Trinity Fort Henderson Historic Site",
+  "place": "Athens, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Site of a fort built by people who escaped slavery and joined the Union Army, a stop on the Athens-Limestone African American Heritage Trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit as part of the Athens heritage trail.",
+  "phone": "",
+  "url": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "source": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-pincham-lincoln-center",
+  "name": "Pincham-Lincoln Center",
+  "place": "Athens, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Center honoring Trinity School, which Alabama Tourism says was the only school for Black students in Limestone County until the 1970s.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit as part of the Athens heritage trail.",
+  "phone": "",
+  "url": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "source": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-bridgeforth-home",
+  "name": "Bridgeforth Home",
+  "place": "Athens, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Residence of George Ruffin Bridgeforth, director of agriculture for Booker T. Washington at Tuskegee, on the Athens-Limestone African American Heritage Trail.",
+  "who": "Alabama families, students and visitors",
+  "start": "View it from outside on the heritage trail.",
+  "phone": "",
+  "url": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "source": "https://alabama.travel/article/visit-alabamas-african-american-communities-and-historic-sites-that-shaped-a-movement",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "al-r16-black-heritage-council-alabama-historical-commission",
+  "name": "Black Heritage Council (Alabama Historical Commission)",
+  "place": "Montgomery, Alabama",
+  "need": "organize",
+  "also": [],
+  "what": "All-volunteer advisory council created in 1984 by the state historic preservation office to protect African American historic places; it holds quarterly public meetings and helps groups document and mark sites.",
+  "who": "Communities, churches and families preserving Black historic places in Alabama",
+  "start": "Contact the Alabama Historical Commission about meetings and marker help.",
+  "phone": "(334) 242-3184",
+  "url": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
+  "source": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "468 South Perry St.",
+   "city": "Montgomery",
+   "state": "AL"
+  }
+ },
+ {
+  "id": "al-r16-town-of-hobson-city",
+  "name": "Town of Hobson City",
+  "place": "Hobson City, Alabama",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A town the Alabama Historical Commission's Black Heritage Council names among the African American places it has worked to preserve.",
+  "who": "Alabama families, students and visitors",
+  "start": "Visit the town and its historic places.",
+  "phone": "",
+  "url": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
+  "source": "https://ahc.alabama.gov/blackheritagecouncil.aspx",
+  "checked": "2026-12-14"
  }
 ]

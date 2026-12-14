@@ -167,6 +167,13 @@
 "Greenville"
 ]
 ],
+"AL|Hobson City, Alabama": [
+[
+33.6215,
+-85.8441,
+"Hobson City"
+]
+],
 "AL|Hoover, Alabama": [
 [
 33.4054,
@@ -382,6 +389,13 @@
 32.5437,
 -86.2119,
 "Wetumpka"
+]
+],
+"AL|White Hall, Alabama": [
+[
+32.3271,
+-86.7119,
+"White Hall"
 ]
 ],
 "AR|Arkadelphia, Arkansas": [
@@ -4383,6 +4397,13 @@
 "Glen Carbon"
 ]
 ],
+"IL|Godfrey, Illinois": [
+[
+38.9556,
+-90.1868,
+"Godfrey"
+]
+],
 "IL|Gurnee, Illinois": [
 [
 42.3703,
@@ -4397,6 +4418,13 @@
 "Hazel Crest"
 ]
 ],
+"IL|Hoffman Estates, Illinois": [
+[
+42.0428,
+-88.0798,
+"Hoffman Estates"
+]
+],
 "IL|Homewood, Illinois": [
 [
 41.5573,
@@ -4404,6 +4432,7 @@
 "Homewood"
 ]
 ],
+"IL|Illinois": [],
 "IL|Jacksonville, Illinois": [
 [
 39.7339,
@@ -4511,11 +4540,19 @@
 "Oak Park"
 ]
 ],
+"IL|Otterville, Illinois": [],
 "IL|Peoria, Illinois": [
 [
 40.6936,
 -89.589,
 "Peoria"
+]
+],
+"IL|Princeton, Illinois": [
+[
+41.3681,
+-89.4648,
+"Princeton"
 ]
 ],
 "IL|Quincy, Illinois": [
@@ -4968,11 +5005,26 @@
 "Bowling Green"
 ]
 ],
+"KY|Central Kentucky, Kentucky": [],
+"KY|Covington, Kentucky": [
+[
+39.0837,
+-84.5085,
+"Covington"
+]
+],
 "KY|Cynthiana, Kentucky": [
 [
 38.3903,
 -84.2941,
 "Cynthiana"
+]
+],
+"KY|Danville, Kentucky": [
+[
+37.6456,
+-84.7722,
+"Danville"
 ]
 ],
 "KY|Florence, Kentucky": [
@@ -4989,6 +5041,20 @@
 "Frankfort"
 ]
 ],
+"KY|Glasgow, Kentucky": [
+[
+36.9959,
+-85.9119,
+"Glasgow"
+]
+],
+"KY|Hardin, Kentucky": [
+[
+36.7648,
+-88.2953,
+"Hardin"
+]
+],
 "KY|Highland Heights, Kentucky": [
 [
 39.0331,
@@ -5003,6 +5069,7 @@
 "Hopkinsville"
 ]
 ],
+"KY|Kentucky": [],
 "KY|Lexington and statewide, Kentucky": [],
 "KY|Lexington, Kentucky": [
 [
@@ -5032,6 +5099,14 @@
 "Louisville"
 ]
 ],
+"KY|Lynch, Kentucky": [
+[
+36.9662,
+-82.9224,
+"Lynch"
+]
+],
+"KY|Mays Lick, Kentucky": [],
 "KY|Maysville, Kentucky": [
 [
 38.6412,
@@ -5060,6 +5135,13 @@
 "Paducah"
 ]
 ],
+"KY|Perryville, Kentucky": [
+[
+37.6504,
+-84.9516,
+"Perryville"
+]
+],
 "KY|Radcliff, Kentucky": [
 [
 37.8404,
@@ -5072,6 +5154,20 @@
 37.7479,
 -84.2947,
 "Richmond"
+]
+],
+"KY|Russellville, Kentucky": [
+[
+36.8453,
+-86.8872,
+"Russellville"
+]
+],
+"KY|Simpsonville, Kentucky": [
+[
+38.2226,
+-85.3552,
+"Simpsonville"
 ]
 ],
 "KY|Statewide": [],
@@ -5835,6 +5931,13 @@
 "Baltimore"
 ]
 ],
+"MD|Bel Air, Maryland": [
+[
+39.5359,
+-76.3483,
+"Bel Air"
+]
+],
 "MD|Beltsville (Rossville), Prince George's County, Maryland": [
 [
 39.0348,
@@ -5907,6 +6010,13 @@
 "Catonsville"
 ]
 ],
+"MD|Cecilton, Maryland": [
+[
+39.404,
+-75.8674,
+"Cecilton"
+]
+],
 "MD|Charles County, Maryland": [],
 "MD|Chesapeak Beach, Maryland": [],
 "MD|Chestertown, Maryland": [
@@ -5916,6 +6026,7 @@
 "Chestertown"
 ]
 ],
+"MD|Chesterville, Maryland": [],
 "MD|Church Creek, Dorchester County, Maryland": [
 [
 39.3318,
@@ -5974,6 +6085,7 @@
 "District Heights"
 ]
 ],
+"MD|Drayden, Maryland": [],
 "MD|East New Market, Maryland": [
 [
 39.3826,
@@ -6086,6 +6198,13 @@
 "Hanover"
 ]
 ],
+"MD|Havre de Grace, Maryland": [
+[
+39.5493,
+-76.0916,
+"Havre de Grace"
+]
+],
 "MD|Hollywood, Maryland": [],
 "MD|Hughesville, Maryland": [
 [
@@ -6158,6 +6277,7 @@
 "Lexington Park"
 ]
 ],
+"MD|Lower Eastern Shore, Maryland": [],
 "MD|Lutherville, Maryland": [
 [
 39.4212,
@@ -6167,6 +6287,7 @@
 ],
 "MD|Luthvle Timon, Maryland": [],
 "MD|Madison, Maryland": [],
+"MD|Maryland": [],
 "MD|Mechanicsvlle, Maryland": [],
 "MD|Middletown, Maryland": [
 [
@@ -6188,6 +6309,13 @@
 39.0446,
 -77.1189,
 "North Bethesda"
+]
+],
+"MD|North Brentwood, Maryland": [
+[
+38.9454,
+-76.9516,
+"North Brentwood"
 ]
 ],
 "MD|North Potomac, Maryland": [
@@ -6254,6 +6382,7 @@
 "Pikesville"
 ]
 ],
+"MD|Port Tobacco, Maryland": [],
 "MD|Preston, Maryland": [
 [
 38.7126,
@@ -6376,6 +6505,13 @@
 ]
 ],
 "MD|Taylors Island, Maryland": [],
+"MD|Thurmont, Maryland": [
+[
+39.6237,
+-77.4108,
+"Thurmont"
+]
+],
 "MD|Towson, Maryland": [
 [
 39.4015,
@@ -6383,6 +6519,7 @@
 "Towson"
 ]
 ],
+"MD|Unionville, Maryland": [],
 "MD|Upper Marlboro, Maryland": [
 [
 38.816,
@@ -9249,6 +9386,13 @@
 "Goldfield"
 ]
 ],
+"NV|Hawthorne, Nevada": [
+[
+38.5246,
+-118.6246,
+"Hawthorne"
+]
+],
 "NV|Henderson, Nevada": [
 [
 36.0397,
@@ -10561,6 +10705,13 @@
 "Abington"
 ]
 ],
+"PA|Allentown, Pennsylvania": [
+[
+40.6084,
+-75.4902,
+"Allentown"
+]
+],
 "PA|Ardmore, Pennsylvania": [
 [
 40.0068,
@@ -10692,6 +10843,13 @@
 39.9184,
 -75.2591,
 "Darby"
+]
+],
+"PA|Delmont, Pennsylvania": [
+[
+40.4131,
+-79.5703,
+"Delmont"
 ]
 ],
 "PA|Doylestown, Pennsylvania": [
@@ -10836,6 +10994,7 @@
 "Lititz"
 ]
 ],
+"PA|Loyalsock Township, Pennsylvania": [],
 "PA|Media, Pennsylvania": [
 [
 39.9168,
@@ -10979,6 +11138,13 @@
 41.9434,
 -75.5996,
 "Susquehanna"
+]
+],
+"PA|Upland, Pennsylvania": [
+[
+39.8526,
+-75.3827,
+"Upland"
 ]
 ],
 "PA|Washington, Pennsylvania": [
@@ -12869,6 +13035,13 @@
 "Berryville"
 ]
 ],
+"VA|Big Stone Gap, Virginia": [
+[
+36.8818,
+-82.7471,
+"Big Stone Gap"
+]
+],
 "VA|Blacksburg, Virginia": [
 [
 37.2296,
@@ -13033,6 +13206,7 @@
 ]
 ],
 "VA|Fort Eustis, Virginia": [],
+"VA|Fort Gregg-Adams, Virginia": [],
 "VA|Fort Monroe, Hampton Roads, Virginia": [
 [
 37.0299,
@@ -13060,6 +13234,13 @@
 38.7957,
 -77.6139,
 "Gainesville"
+]
+],
+"VA|Galax, Virginia": [
+[
+36.6612,
+-80.924,
+"Galax"
 ]
 ],
 "VA|Gloucester, Virginia": [],
@@ -13113,6 +13294,13 @@
 36.7576,
 -77.8469,
 "Lawrenceville"
+]
+],
+"VA|Leesburg, Virginia": [
+[
+39.1157,
+-77.5636,
+"Leesburg"
 ]
 ],
 "VA|Lexington, Virginia": [
@@ -13188,7 +13376,22 @@
 "Midlothian"
 ]
 ],
+"VA|Montpelier Station, Virginia": [],
 "VA|Moseley, Virginia": [],
+"VA|Mount Jackson, Virginia": [
+[
+38.746,
+-78.6422,
+"Mount Jackson"
+]
+],
+"VA|Mount Vernon, Virginia": [
+[
+38.7141,
+-77.1008,
+"Mount Vernon"
+]
+],
 "VA|Newport News, Virginia": [
 [
 36.9804,
@@ -13312,6 +13515,13 @@
 ]
 ],
 "VA|Statewide": [],
+"VA|Staunton, Virginia": [
+[
+38.1499,
+-79.0732,
+"Staunton"
+]
+],
 "VA|Sterling, Virginia": [
 [
 39.0062,
@@ -13319,6 +13529,7 @@
 "Sterling"
 ]
 ],
+"VA|Stratford, Virginia": [],
 "VA|Suffolk, Virginia": [
 [
 36.7284,
@@ -13326,6 +13537,7 @@
 "Suffolk"
 ]
 ],
+"VA|Virginia": [],
 "VA|Virginia Beach, Virginia": [
 [
 36.8529,
@@ -13333,6 +13545,7 @@
 "Virginia Beach"
 ]
 ],
+"VA|Virginia Peninsula, Virginia": [],
 "VA|Warrenton, Virginia": [
 [
 38.7135,
@@ -13359,6 +13572,13 @@
 38.6582,
 -77.2497,
 "Woodbridge"
+]
+],
+"VA|Yorktown, Virginia": [
+[
+37.2386,
+-76.5089,
+"Yorktown"
 ]
 ],
 "VT|Brattleboro, Vermont": [
