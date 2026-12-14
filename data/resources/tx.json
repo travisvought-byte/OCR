@@ -6887,5 +6887,391 @@
   "url": "https://dallasweekly.com/",
   "source": "https://dallasweekly.com/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-majestic-theatre-green-book-site",
+  "name": "Majestic Theatre (Green Book site)",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A theater that the Texas Historical Commission's African American travel guide survey lists as a Jim Crow-era site used by Black travelers, still standing at 230 College St.",
+  "who": "Texas families, students and visitors",
+  "start": "Check the theater's current schedule before visiting.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/african-american",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "230 College St",
+   "city": "San Antonio",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r13-camp-logan-site-at-memorial-park",
+  "name": "Camp Logan site at Memorial Park",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Memorial Park sits on the former Camp Logan, a World War I training camp; the Texas Historical Commission notes the 1917 confrontation involving Black soldiers of the 24th Infantry Regiment and the trials and executions that followed.",
+  "who": "Texas families, students and visitors",
+  "start": "Visit the park and use the conservancy's website for maps and history.",
+  "phone": "(713) 863-8403",
+  "url": "https://www.memorialparkconservancy.org/",
+  "source": "https://texastimetravel.com/directory/memorial-park/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "7575 North Picnic Lane",
+   "city": "Houston",
+   "state": "TX",
+   "zip": "77077"
+  }
+ },
+ {
+  "id": "tx-r13-pizzitola-s-heritage-bbq-former-shepherd-drive-barbecue",
+  "name": "Pizzitola's Heritage BBQ (former Shepherd Drive Barbecue)",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Texas Historical Commission says this barbecue spot began in 1935 as Shepherd Drive Barbecue, run by African American couple John and Leila Davis, and still uses the brick pits they built.",
+  "who": "Texas families, students and visitors",
+  "start": "Call or check the website for hours.",
+  "phone": "(713) 227-2283",
+  "url": "https://pizzitolasbbq.com/",
+  "source": "https://texastimetravel.com/directory/pizzitolas-heritage-bbq/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1703 Shepherd Drive",
+   "city": "Houston",
+   "state": "TX",
+   "zip": "77007"
+  }
+ },
+ {
+  "id": "tx-r13-buffalo-soldier-graves-at-indian-hot-springs",
+  "name": "Buffalo Soldier graves at Indian Hot Springs",
+  "place": "Sierra Blanca, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission marks the graves of Buffalo Soldiers of the 10th Cavalry killed in an 1880 attack, relocated here in the 1960s, off FM 1111 about 31 miles south of Sierra Blanca; the surrounding land is private.",
+  "who": "Texas families, veterans and history visitors",
+  "start": "Read the Texas Historical Commission listing first; nearby roads and land are private.",
+  "phone": "",
+  "url": "https://texastimetravel.com/directory/indian-hot-springs/",
+  "source": "https://texastimetravel.com/directory/indian-hot-springs/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-old-fort-bliss-replica-cultural-center",
+  "name": "Old Fort Bliss Replica Cultural Center",
+  "place": "El Paso, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A replica of the old fort on Fort Bliss, where the Texas Historical Commission notes Buffalo Soldiers were stationed from 1866 to 1901; listed at Building 5054 across from Noel Field.",
+  "who": "Texas families, veterans and visitors",
+  "start": "Call ahead about access to the post and hours.",
+  "phone": "915-568-4518",
+  "url": "https://bliss.armymwr.com/programs/old-fort-bliss-replica-cultural-center",
+  "source": "https://texastimetravel.com/directory/old-fort-bliss/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-sam-lightnin-hopkins-statue",
+  "name": "Sam \"Lightnin'\" Hopkins Statue",
+  "place": "Crockett, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A statue honoring blues musician Sam \"Lightnin'\" Hopkins, born near Crockett, on the street where he played in the 1930s and 1940s; the Texas Historical Commission lists it at 215 S. Third Street.",
+  "who": "Texas families, students and visitors",
+  "start": "Stop by South Third Street; the THC page has a short video on Black music in Texas.",
+  "phone": "",
+  "url": "https://texastimetravel.com/directory/sam-lightnin-hopkins-statue/",
+  "source": "https://texastimetravel.com/directory/sam-lightnin-hopkins-statue/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "215 S. Third Street",
+   "city": "Crockett",
+   "state": "TX",
+   "zip": "75835"
+  }
+ },
+ {
+  "id": "tx-r13-buffalo-soldier-memorial-at-concordia-cemetery",
+  "name": "Buffalo Soldier Memorial at Concordia Cemetery",
+  "place": "El Paso, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Concordia Cemetery holds the remains of more than forty Buffalo Soldiers; the Texas Historical Commission lists the memorial of plaques and granite markers at 3700 E Yandell Drive.",
+  "who": "Texas families, veterans and visitors",
+  "start": "Check cemetery hours before visiting.",
+  "phone": "(915) 842-8200",
+  "url": "https://visitelpaso.com/places/buffalo-soldier-memorial",
+  "source": "https://texastimetravel.com/directory/buffalo-soldier-memorial-concordia-cemetery/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "3700 E Yandell Drive",
+   "city": "El Paso",
+   "state": "TX",
+   "zip": "79903"
+  }
+ },
+ {
+  "id": "tx-r13-gunter-hotel-robert-johnson-recording-site",
+  "name": "Gunter Hotel (Robert Johnson recording site)",
+  "place": "San Antonio, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A downtown hotel on the Texas Historical Commission's African Americans in Texas tour, where blues musician Robert Johnson recorded in room 414 in November 1936.",
+  "who": "Texas families, students and visitors",
+  "start": "Ask at the front desk about the lobby displays on the recording session.",
+  "phone": "(210) 277-3241",
+  "url": "https://www.marriott.com/en-us/hotels/satdx-the-gunter-hotel-san-antonio-riverwalk/overview/",
+  "source": "https://texastimetravel.com/directory/gunter-hotel-tour/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "205 East Houston Street",
+   "city": "San Antonio",
+   "state": "TX",
+   "zip": "78205"
+  }
+ },
+ {
+  "id": "tx-r13-texas-state-cemetery-black-legislators-monument",
+  "name": "Texas State Cemetery (Black Legislators Monument)",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission's African American heritage guide notes the graves of Barbara Jordan and Myra McDaniel and the Black Legislators Monument here at 909 Navasota St.",
+  "who": "Texas families, students and visitors",
+  "start": "Visit during cemetery hours; the guide lists it among Six Square stops.",
+  "phone": "",
+  "url": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "source": "https://texas-time-travel.s3.amazonaws.com/images/files/FINAL-African-American-Guide_2025_compressed.pdf",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "909 Navasota St",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r13-jack-yates-high-school",
+  "name": "Jack Yates High School",
+  "place": "Houston, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Houston high school that the Texas Historical Commission says housed the Houston College for Negroes, the forerunner of Texas Southern University, until 1946.",
+  "who": "Houston families, students and alumni",
+  "start": "Check the school district's website for school information.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "tx-r13-florence-robinson-cottage-jarvis-christian-university",
+  "name": "Florence Robinson Cottage (Jarvis Christian University)",
+  "place": "Hawkins, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A historic building that the Texas Historical Commission lists among the historical listings of Jarvis Christian College, founded in 1913.",
+  "who": "East Texas families, students and visitors",
+  "start": "Contact Jarvis Christian University about visiting the campus.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "tx-r13-john-biggers-murals-hannah-hall-texas-southern-university",
+  "name": "John Biggers murals, Hannah Hall (Texas Southern University)",
+  "place": "Houston, Texas",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Texas Historical Commission lists the murals of Hannah Hall and John Thomas Biggers among the historical listings for Texas Southern University.",
+  "who": "Houston families, students and art visitors",
+  "start": "Contact Texas Southern University about viewing the murals.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "tx-r13-wiley-college-cemetery",
+  "name": "Wiley College Cemetery",
+  "place": "Marshall, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission places this cemetery near Wiley's original campus on Rosborough Springs Road, where the college began in two frame buildings after 1873.",
+  "who": "East Texas families, alumni and visitors",
+  "start": "Contact Wiley University before visiting.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "tx-r13-tillotson-college-historic-site",
+  "name": "Tillotson College historic site",
+  "place": "Austin, Texas",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Texas Historical Commission lists Tillotson College, chartered in 1877 and opened in 1881, at 1820 East 8th Street (Historical Site Atlas OTHM 12248); it merged with Samuel Huston College in 1952 to form Huston-Tillotson.",
+  "who": "Austin families, students and visitors",
+  "start": "See the THC survey page for the college's history.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/establishment-hbcus",
+  "checked": "2026-11-12",
+  "given_address": {
+   "street": "1820 East 8th Street",
+   "city": "Austin",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r13-l-l-melton-family-ymca",
+  "name": "L.L. Melton Family YMCA",
+  "place": "Beaumont, Texas",
+  "need": "gather",
+  "also": [],
+  "what": "The Texas Historical Commission traces this YMCA to Beaumont's Black YMCA branches; it relocated to 3455 Sarah Street and took its current name in December 1973.",
+  "who": "Beaumont families and youth",
+  "start": "Contact the YMCA for programs and membership.",
+  "phone": "",
+  "url": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "source": "https://thc.texas.gov/learn/historic-resources-survey/african-american-travel-guide-survey-project/ymcas-community",
+  "checked": "2026-11-23",
+  "given_address": {
+   "street": "3455 Sarah Street",
+   "city": "Beaumont",
+   "state": "TX"
+  }
+ },
+ {
+  "id": "tx-r13-black-chamber-of-commerce-of-the-permian-basin",
+  "name": "Black Chamber of Commerce of the Permian Basin",
+  "place": "Odessa, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Black chamber of commerce in the Permian Basin, listed in the U.S. Black Chambers network.",
+  "who": "Black business owners in the Permian Basin",
+  "start": "Check its website for membership and events.",
+  "phone": "",
+  "url": "https://www.odessablackchamber.com/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-tyler-metropolitan-chamber-of-commerce",
+  "name": "Tyler Metropolitan Chamber of Commerce",
+  "place": "Tyler, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Tyler chamber listed in the U.S. Black Chambers network and among the Texas Association of African American Chambers of Commerce members.",
+  "who": "Black business owners in the Tyler area",
+  "start": "Check its website for membership and events.",
+  "phone": "",
+  "url": "https://themetrochamber.org/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-midland-black-chamber-of-entrepreneurs",
+  "name": "Midland Black Chamber of Entrepreneurs",
+  "place": "Midland, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Midland chamber for Black entrepreneurs, listed in the U.S. Black Chambers network.",
+  "who": "Black business owners in Midland",
+  "start": "Use the listing to find contact details and membership.",
+  "phone": "",
+  "url": "https://www.midlandtxchamber.com/list/member/midland-african-american-chamber-of-entrepreneurs-inc-midland-1312",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-ennis-negro-chamber-of-commerce",
+  "name": "Ennis Negro Chamber of Commerce",
+  "place": "Ennis, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A chamber of commerce in Ennis listed in the U.S. Black Chambers network.",
+  "who": "Black business owners in Ennis",
+  "start": "Check its page for meetings and membership.",
+  "phone": "",
+  "url": "https://usblackchambers.org/chambers/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-longview-metro-chamber-of-commerce",
+  "name": "Longview Metro Chamber of Commerce",
+  "place": "Longview, Texas",
+  "need": "business",
+  "also": [],
+  "what": "A Longview chamber listed in the U.S. Black Chambers network.",
+  "who": "Black business owners in the Longview area",
+  "start": "Check its page for meetings and membership.",
+  "phone": "",
+  "url": "https://usblackchambers.org/chambers/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-prairie-view-chamber-of-commerce",
+  "name": "Prairie View Chamber of Commerce",
+  "place": "Prairie View, Texas",
+  "need": "business",
+  "also": [],
+  "what": "The chamber for the city of Prairie View, home of Prairie View A&M University, listed in the U.S. Black Chambers network.",
+  "who": "Business owners in Prairie View",
+  "start": "Check its website for membership and events.",
+  "phone": "",
+  "url": "https://www.prairieviewtxchamber.net/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "tx-r13-williamson-county-african-american-chamber",
+  "name": "Williamson County African American Chamber",
+  "place": "Williamson County, Texas",
+  "need": "business",
+  "also": [],
+  "what": "An African American chamber of commerce for Williamson County, listed in the U.S. Black Chambers network (no website given).",
+  "who": "Black business owners in Williamson County",
+  "start": "Use the U.S. Black Chambers directory to find contact details.",
+  "phone": "",
+  "url": "https://usblackchambers.org/chambers/",
+  "source": "https://usblackchambers.org/chambers/",
+  "checked": "2026-12-13"
  }
 ]

@@ -5114,5 +5114,606 @@
   "url": "https://www.nps.gov/hart/learn/historyculture/thompson-church.htm",
   "source": "https://www.nps.gov/hart/planyourvisit/placestogo.htm",
   "checked": "2026-12-10"
+ },
+ {
+  "id": "ny-r13-frederick-douglass-community-library",
+  "name": "Frederick Douglass Community Library",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Rochester Public Library branch with murals related to Frederick Douglass. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester families, students and visitors",
+  "start": "Visit during library hours to see the Douglass murals.",
+  "phone": "",
+  "url": "https://ffrpl.libraryweb.org/murals/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-let-s-have-tea-statue-susan-b-anthony-square-park",
+  "name": "'Let's Have Tea' statue, Susan B. Anthony Square Park",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A statue of Frederick Douglass and Susan B. Anthony sharing tea, marking their friendship and shared push for equal rights. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester families, schools and visitors",
+  "start": "Visit the park; see the City of Rochester's park page for location.",
+  "phone": "",
+  "url": "https://www.cityofrochester.gov/locations/susan-b-anthony-square-park",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-rochester-monroe-county-freedom-trail-commission",
+  "name": "Rochester-Monroe County Freedom Trail Commission",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A commission that publishes maps and locations of former Underground Railroad stations in the Rochester area. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester-area families, researchers and visitors",
+  "start": "Use the commission's maps to plan a visit to Underground Railroad sites.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-flight-to-freedom-exhibit-rochester-museum-and-science-cente",
+  "name": "Flight to Freedom exhibit, Rochester Museum and Science Center",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A permanent exhibit on Rochester's Underground Railroad and the freedom seekers who passed through the area. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester families, schools and visitors",
+  "start": "Check the museum's website for hours and admission.",
+  "phone": "",
+  "url": "https://rmsc.org/science-museum/exhibits/item/9-flight-to-freedom-rochesters-underground-railroad",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-i-am-speaking-john-lewis-mural",
+  "name": "'I Am Speaking' John Lewis mural",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A large mural of Rep. John Lewis based on a 1963 photograph, painted by four local artists. Visit Rochester places it at 55 State Street.",
+  "who": "Rochester families and visitors",
+  "start": "View the mural at 55 State Street.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25",
+  "given_address": {
+   "street": "55 State Street",
+   "city": "Rochester",
+   "state": "NY"
+  }
+ },
+ {
+  "id": "ny-r13-rochester-summer-soul-music-festival",
+  "name": "Rochester Summer Soul Music Festival",
+  "place": "Rochester, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A summer music festival produced with the City of Rochester that Visit Rochester lists among the area's African American festivals and celebrations.",
+  "who": "Rochester-area families and music fans",
+  "start": "Check the festival website for this year's dates and lineup.",
+  "phone": "",
+  "url": "https://www.rocsummersoulfest.com/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-city-of-rochester-black-history-committee",
+  "name": "City of Rochester Black History Committee",
+  "place": "Rochester, New York",
+  "need": "gather",
+  "also": [],
+  "what": "A city committee that hosts Black history events, including the annual Black Heritage and Youth Junior Galas. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester residents, youth and families",
+  "start": "Check the City of Rochester's Black History Month page for upcoming events.",
+  "phone": "",
+  "url": "https://www.cityofrochester.gov/bhm/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-black-owned-business-rochester-bob-directory",
+  "name": "Black-Owned Business Rochester (BOB) Directory",
+  "place": "Rochester, New York",
+  "need": "business",
+  "also": [],
+  "what": "A directory for finding and supporting Black-owned businesses in Rochester. Visit Rochester lists it on its African American heritage page.",
+  "who": "Rochester shoppers and Black business owners",
+  "start": "Search the directory for businesses by type.",
+  "phone": "",
+  "url": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "source": "https://www.visitrochester.com/things-to-do/history/african-american-heritage/",
+  "checked": "2026-10-25"
+ },
+ {
+  "id": "ny-r13-freedom-crossing-the-underground-railroad-in-greater-niagara",
+  "name": "Freedom Crossing: The Underground Railroad in Greater Niagara",
+  "place": "Niagara Falls, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An Underground Railroad history attraction for the Greater Niagara area. Visit Buffalo lists it on its African American heritage page at 1201 Pine Avenue, Niagara Falls, NY 14301.",
+  "who": "Western New York families, schools and visitors",
+  "start": "Call ahead or check Visit Buffalo's listing for hours.",
+  "phone": "(716) 282-7530",
+  "url": "https://visitbuffalo.com/businesses/freedom-crossing-the-underground-railroad-in-greater-niagara/",
+  "source": "https://visitbuffalo.com/african-american-heritage/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1201 Pine Avenue",
+   "city": "Niagara Falls",
+   "state": "NY",
+   "zip": "14301"
+  }
+ },
+ {
+  "id": "ny-r13-forest-lawn-cemetery-mary-talbert-gravesite",
+  "name": "Forest Lawn Cemetery (Mary Talbert gravesite)",
+  "place": "Buffalo, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Visit Buffalo lists this cemetery on its African American heritage page as the gravesite of Mary Talbert, a leader in the NAACP and the Niagara Movement. It is at 1990 Main Street, Buffalo, NY 14208.",
+  "who": "Buffalo families, researchers and visitors",
+  "start": "Call the cemetery office for directions to the gravesite.",
+  "phone": "(716) 885-1600",
+  "url": "https://visitbuffalo.com/businesses/forest-lawn/",
+  "source": "https://visitbuffalo.com/african-american-heritage/",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "1990 Main Street",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14208"
+  }
+ },
+ {
+  "id": "ny-r13-john-brown-farm-state-historic-site",
+  "name": "John Brown Farm State Historic Site",
+  "place": "Lake Placid, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home and grave of abolitionist John Brown, whose 1859 raid on Harper's Ferry aimed to free enslaved people; several of his followers are also buried there. NY State Parks lists it at 115 John Brown Road, Lake Placid, NY 12946.",
+  "who": "New York families, schools and visitors",
+  "start": "Check NY State Parks for seasonal hours before visiting.",
+  "phone": "(518) 523-3900",
+  "url": "https://parks.ny.gov/historic-sites/johnbrownfarm/details.aspx",
+  "source": "https://parks.ny.gov/historic-sites/johnbrownfarm/details.aspx",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "115 John Brown Road",
+   "city": "Lake Placid",
+   "state": "NY",
+   "zip": "12946"
+  }
+ },
+ {
+  "id": "ny-r13-fenton-history-center-intersections-exhibit",
+  "name": "Fenton History Center 'Intersections' exhibit",
+  "place": "Chautauqua County, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A history center whose 'Intersections' exhibit covers the Underground Railroad in Chautauqua County and freedom-seeker Catherine Harris. New York State's tourism office features it in its Black history article.",
+  "who": "Western New York families, schools and visitors",
+  "start": "Check the center's website for hours and exhibit details.",
+  "phone": "",
+  "url": "https://fentonhistorycenter.org",
+  "source": "https://www.iloveny.com/blog/post/little-known-facts-about-black-history-in-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-joseph-lloyd-manor-house",
+  "name": "Joseph Lloyd Manor House",
+  "place": "Lloyd Harbor, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Long Island historic house tied to Jupiter Hammon, an enslaved-born poet considered a founder of African American literature. New York State's tourism office features it in its Black history article.",
+  "who": "Long Island families, schools and visitors",
+  "start": "Check the I LOVE NY listing for seasonal hours.",
+  "phone": "",
+  "url": "https://www.iloveny.com/listing/joseph-lloyd-manor-house/44219/",
+  "source": "https://www.iloveny.com/blog/post/little-known-facts-about-black-history-in-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-saratoga-national-historical-park",
+  "name": "Saratoga National Historical Park",
+  "place": "Saratoga Springs, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of the 1777 Battles of Saratoga, where New York State's tourism office notes nearly 400 Black soldiers fought despite an initial ban on their enlistment.",
+  "who": "Capital Region families, schools and visitors",
+  "start": "Check the National Park Service page for visitor center hours.",
+  "phone": "",
+  "url": "https://www.nps.gov/sara/planyourvisit/saratoga-monument.htm",
+  "source": "https://www.iloveny.com/blog/post/little-known-facts-about-black-history-in-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-red-rooster-harlem",
+  "name": "Red Rooster Harlem",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Harlem restaurant that New York State's tourism office lists among Black-owned Harlem businesses and attractions.",
+  "who": "Harlem diners and visitors",
+  "start": "Check the I LOVE NY listing for hours and reservations.",
+  "phone": "",
+  "url": "https://www.iloveny.com/listing/red-rooster-harlem/25179/",
+  "source": "https://www.iloveny.com/blog/post/little-known-facts-about-black-history-in-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-sylvia-s-restaurant",
+  "name": "Sylvia's Restaurant",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Harlem restaurant that New York State's tourism office lists among Black-owned Harlem businesses and attractions.",
+  "who": "Harlem diners and visitors",
+  "start": "Check the restaurant's website for hours.",
+  "phone": "",
+  "url": "https://sylviasrestaurant.com",
+  "source": "https://www.iloveny.com/blog/post/little-known-facts-about-black-history-in-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-tatiana",
+  "name": "Tatiana",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A New York City restaurant led by a Black chef whose menu draws on Afro-Caribbean heritage. New York State's tourism office features it among places run by Black leaders.",
+  "who": "New York City diners and visitors",
+  "start": "Check the restaurant's website for hours and reservations.",
+  "phone": "",
+  "url": "https://tatiananyc.com",
+  "source": "https://www.iloveny.com/blog/post/places-to-visit-in-new-york-state-run-by-amazing-black-leaders/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-allie-b-s-cozy-kitchen",
+  "name": "Allie B's Cozy Kitchen",
+  "place": "Albany, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Albany restaurant serving American comfort food. New York State's tourism office features it among places run by Black leaders.",
+  "who": "Capital Region diners and visitors",
+  "start": "Check the restaurant's website for hours.",
+  "phone": "",
+  "url": "https://alliebscozykitchen.com",
+  "source": "https://www.iloveny.com/blog/post/places-to-visit-in-new-york-state-run-by-amazing-black-leaders/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-minton-s-playhouse",
+  "name": "Minton's Playhouse",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Harlem jazz club that New York State's tourism office calls the birthplace of bebop, featured in its guide to experiencing Black history in Harlem.",
+  "who": "Harlem visitors and jazz fans",
+  "start": "Check the I LOVE NY listing for hours and shows.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-sojourner-truth-statue-at-walkway-over-the-hudson",
+  "name": "Sojourner Truth statue at Walkway Over the Hudson",
+  "place": "Highland, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A bronze statue of abolitionist Sojourner Truth stands at the entrance to Walkway Over the Hudson, according to New York State's tourism office.",
+  "who": "Hudson Valley families and visitors",
+  "start": "Visit the Highland entrance of Walkway Over the Hudson.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-a-m-e-zion-church-kingston",
+  "name": "A.M.E. Zion Church (Kingston)",
+  "place": "Kingston, New York",
+  "need": "gather",
+  "also": [],
+  "what": "Ulster County's oldest African American congregation, which also maintains a burial ground, according to New York State's tourism office.",
+  "who": "Kingston worshippers and heritage visitors",
+  "start": "Contact the church before visiting for service times.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-mt-zion-african-american-burial-ground",
+  "name": "Mt. Zion African American Burial Ground",
+  "place": "Kingston, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Kingston burial ground that is the resting place of Black Civil War soldiers and, according to New York State's tourism office, one of the largest known slave cemeteries in the Northeast.",
+  "who": "Hudson Valley families, researchers and visitors",
+  "start": "Check Black History Kingston for events and visiting information.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-black-capital-harlem-in-the-20s-exhibit-new-york-state-museu",
+  "name": "'Black Capital: Harlem in the 20s' exhibit, New York State Museum",
+  "place": "Albany, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A permanent exhibit at the New York State Museum on Harlem in the 1920s, featured by New York State's tourism office in its Black history getaways guide.",
+  "who": "Capital Region families, schools and visitors",
+  "start": "Check the museum's website for hours; admission information is posted there.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-seward-house-museum",
+  "name": "Seward House Museum",
+  "place": "Auburn, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of William Seward, an ally who worked with Black leaders to end slavery; Harriet Tubman was a frequent guest and it was an Underground Railroad stop, according to New York State's tourism office.",
+  "who": "Finger Lakes families, schools and visitors",
+  "start": "Check the I LOVE NY listing for tour times.",
+  "phone": "",
+  "url": "https://www.iloveny.com/listing/seward-house-museum/3393/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-howland-stone-store-museum",
+  "name": "Howland Stone Store Museum",
+  "place": "Cayuga County, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum whose collection includes an 1840 Underground Railroad pass, listed by New York State's tourism office in its Auburn-area Black history guide.",
+  "who": "Finger Lakes families, schools and visitors",
+  "start": "Check the I LOVE NY listing for seasonal hours.",
+  "phone": "",
+  "url": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-frederick-douglass-walking-tour",
+  "name": "Frederick Douglass Walking Tour",
+  "place": "Rochester, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A walking tour of 13 statues that tell Frederick Douglass's life and legacy in Rochester, featured by New York State's tourism office.",
+  "who": "Rochester families, schools and visitors",
+  "start": "Use the tour page to map the statues before you go.",
+  "phone": "",
+  "url": "https://www.fingerlakesfilmtrail.org/frederick-douglass-tour",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-apogee-wine-bar",
+  "name": "Apogee Wine Bar",
+  "place": "Rochester, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned wine bar in Rochester listed by New York State's tourism office in its Black history getaways guide.",
+  "who": "Rochester-area customers and visitors",
+  "start": "Check the wine bar's website for hours.",
+  "phone": "",
+  "url": "https://www.apogeewinebar.com/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-black-cinema-series-at-the-little-theatre",
+  "name": "Black Cinema Series at The Little Theatre",
+  "place": "Rochester, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A film series of Black cinema hosted by The Little Theatre, listed by New York State's tourism office in its Black history getaways guide.",
+  "who": "Rochester film fans and families",
+  "start": "Check the theatre's series page for upcoming screenings.",
+  "phone": "",
+  "url": "https://thelittle.org/category/series/black-cinema-series/",
+  "source": "https://www.iloveny.com/blog/post/weekend-getaways-to-experience-black-history-new-york/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-gerrit-smith-estate-national-historic-landmark",
+  "name": "Gerrit Smith Estate National Historic Landmark",
+  "place": "New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The estate of abolitionist Gerrit Smith, who worked with Black leaders including Frederick Douglass and Harriet Tubman to end slavery, according to New York State's tourism office.",
+  "who": "Central New York families, schools and visitors",
+  "start": "Check the I LOVE NY listing for seasonal hours.",
+  "phone": "",
+  "url": "https://www.iloveny.com/listing/gerrit-smith-estate-national-historic-landmark/2133/",
+  "source": "https://www.iloveny.com/things-to-do/path-through-history/themes/civil-rights/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-trunk-show-designer-consignment",
+  "name": "Trunk Show Designer Consignment",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Harlem shop selling vintage designer pieces, listed by NYC's official tourism office in its Black-owned Harlem itinerary.",
+  "who": "Harlem shoppers and visitors",
+  "start": "Check the shop's website for hours.",
+  "phone": "",
+  "url": "https://www.trunkshowconsignment.com/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-flamekeepers-hat-club",
+  "name": "Flamekeepers Hat Club",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Harlem hat shop listed by NYC's official tourism office in its Black-owned Harlem itinerary.",
+  "who": "Harlem shoppers and visitors",
+  "start": "Check NYC Tourism's listing for hours.",
+  "phone": "",
+  "url": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-harlem-haberdashery",
+  "name": "Harlem Haberdashery",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Harlem clothing outfitter listed by NYC's official tourism office in its Black-owned Harlem itinerary.",
+  "who": "Harlem shoppers and visitors",
+  "start": "Check the shop's website for hours.",
+  "phone": "",
+  "url": "https://www.harlemhaberdashery.com/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-calabar-imports",
+  "name": "Calabar Imports",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Harlem shop selling African fashion, accessories, home goods and gifts, listed by NYC's official tourism office.",
+  "who": "Harlem shoppers and visitors",
+  "start": "Check the shop's website for hours.",
+  "phone": "",
+  "url": "https://www.calabar-imports.com/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-kente-royal-gallery",
+  "name": "Kente Royal Gallery",
+  "place": "New York, New York",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A Harlem African art gallery inspired by the concept of sankofa, listed by NYC's official tourism office in its Black-owned Harlem itinerary.",
+  "who": "Harlem art lovers and visitors",
+  "start": "Check the gallery's website for hours.",
+  "phone": "",
+  "url": "https://www.kenteroyalgallery.com/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-ponty-bistro",
+  "name": "Ponty Bistro",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Harlem restaurant run by Senegalese-born chefs serving traditional West African food with a modern twist, listed by NYC's official tourism office in its Black-owned Harlem itinerary.",
+  "who": "Harlem diners and visitors",
+  "start": "Check NYC Tourism's itinerary for details and hours.",
+  "phone": "",
+  "url": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-nilu",
+  "name": "Nilu",
+  "place": "New York, New York",
+  "need": "business",
+  "also": [],
+  "what": "A Black-owned Harlem gift shop selling items by local Black creators and makers, listed by NYC's official tourism office.",
+  "who": "Harlem shoppers and visitors",
+  "start": "Check NYC Tourism's listing for hours.",
+  "phone": "",
+  "url": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-edgecombe-avenue",
+  "name": "Edgecombe Avenue",
+  "place": "New York, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Harlem street that was once home to W.E.B. Du Bois, Walter White, Thurgood Marshall and Roy Wilkins, according to NYC's official tourism office.",
+  "who": "Harlem families, students and visitors",
+  "start": "Take a self-guided walk along the avenue.",
+  "phone": "",
+  "url": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "source": "https://www.nyctourism.com/articles/black-owned-harlem-itinerary/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "ny-r13-bristol-hill-congregational-church",
+  "name": "Bristol Hill Congregational Church",
+  "place": "Volney, New York",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1812 with Black and white members, many of them active in the Underground Railroad. Visit Oswego County lists it among the county's National Register Underground Railroad sites; viewing is by appointment.",
+  "who": "Central New York families, schools and visitors",
+  "start": "Arrange a visit by appointment through Visit Oswego County.",
+  "phone": "",
+  "url": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
+  "source": "https://visitoswegocounty.com/attractions/underground-railroad-sites/",
+  "checked": "2026-12-13"
  }
 ]
