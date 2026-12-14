@@ -859,5 +859,149 @@
    "city": "Las Vegas",
    "state": "NV"
   }
+ },
+ {
+  "id": "nv-r16-african-american-heritage-community-college-of-southern-neva",
+  "name": "African American Heritage Community (College of Southern Nevada)",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Group at the College of Southern Nevada that promotes cultural and educational awareness and advocates for African American and Black students, faculty and staff; it welcomes anyone who wants to support Black communities.",
+  "who": "Black students, faculty and staff at CSN",
+  "start": "Check the CSN page to join its email group and events.",
+  "phone": "",
+  "url": "https://csn.edu/AAHC",
+  "source": "https://csn.edu/AAHC",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-csn-black-student-union",
+  "name": "CSN Black Student Union",
+  "place": "Las Vegas, Nevada",
+  "need": "join",
+  "also": [],
+  "what": "Black Student Union at the College of Southern Nevada, linked from the college's African American Heritage Community page.",
+  "who": "Black students at CSN",
+  "start": "Follow its link page for meetings and events.",
+  "phone": "",
+  "url": "https://linktr.ee/csnbsu",
+  "source": "https://csn.edu/AAHC",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-unlv-alliance-of-professionals-of-african-heritage",
+  "name": "UNLV Alliance of Professionals of African Heritage",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "UNLV group that holds the yearly APAH Student Achievement Awards and gives the Roosevelt Fitzgerald Outstanding Student Award and the Thomas Wilson Community Service Award.",
+  "who": "UNLV students and graduates",
+  "start": "Call or email to nominate a student or attend the awards.",
+  "phone": "702-895-4777",
+  "url": "https://www.unlv.edu/caeo/alliance",
+  "source": "https://www.unlv.edu/caeo/alliance",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-my-brother-s-keeper-las-vegas-alliance",
+  "name": "My Brother's Keeper Las Vegas Alliance",
+  "place": "Las Vegas, Nevada",
+  "need": "organize",
+  "also": [],
+  "what": "City of Las Vegas initiative with community partners to improve outcomes for boys and young men of color, run through task forces on community engagement, educational equity and law enforcement.",
+  "who": "Boys and young men of color in Las Vegas and their families",
+  "start": "Contact the city to take part or partner.",
+  "phone": "(702) 229-6011",
+  "url": "https://www.lasvegasnevada.gov/Residents/Education/My-Brothers-Keeper",
+  "source": "https://www.lasvegasnevada.gov/Residents/Education/My-Brothers-Keeper",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "495 S. Main St.",
+   "city": "Las Vegas",
+   "state": "NV",
+   "zip": "89101"
+  }
+ },
+ {
+  "id": "nv-r16-zion-methodist-church",
+  "name": "Zion Methodist Church",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Historic Westside church named in the City of Las Vegas timeline of the neighborhood's history.",
+  "who": "Nevada families, students and visitors",
+  "start": "Contact the church before visiting.",
+  "phone": "",
+  "url": "https://www.lasvegasnevada.gov/Government/Initiatives/Hundred-Plan/Westside-Timeline",
+  "source": "https://www.lasvegasnevada.gov/Government/Initiatives/Hundred-Plan/Westside-Timeline",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "nv-r16-jackson-avenue-historic-westside-business-district",
+  "name": "Jackson Avenue (Historic Westside business district)",
+  "place": "Las Vegas, Nevada",
+  "need": "business",
+  "also": [],
+  "what": "The heart of the Westside's African American business district, once called the Black Strip, where Black-owned clubs and hotels such as the Brown Derby and Cotton Club opened in 1947.",
+  "who": "Nevada families, students and visitors",
+  "start": "Walk the street as part of a Historic Westside visit.",
+  "phone": "",
+  "url": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-history-of-black-history-month",
+  "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/the-history-of-black-history-month",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-town-tavern-new-town-tavern",
+  "name": "Town Tavern (New Town Tavern)",
+  "place": "Las Vegas, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Black-owned business on Jackson Avenue that opened in 1955 and served soul food with gaming and live music; the National Trust for Historic Preservation notes it is now boarded up.",
+  "who": "Nevada families, students and visitors",
+  "start": "View it from outside on a Westside walk.",
+  "phone": "",
+  "url": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "source": "https://savingplaces.org/stories/photo-essay-highlights-of-westside-las-vegas-a-treasure-trove-of-the-citys-black-history",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-carver-park",
+  "name": "Carver Park",
+  "place": "Henderson, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Housing built for Black workers at the World War II-era Basic Magnesium plant, described by UNLV in its Nevada Black history retrospective.",
+  "who": "Nevada families, students and visitors",
+  "start": "Learn more through UNLV Special Collections.",
+  "phone": "",
+  "url": "https://www.unlv.edu/news/article/black-history-month-nevada-retrospective",
+  "source": "https://www.unlv.edu/news/article/black-history-month-nevada-retrospective",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "nv-r16-babbitt",
+  "name": "Babbitt",
+  "place": "Hawthorne, Nevada",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A government-built African American community outside Hawthorne, described in the state historic preservation office's historic context on African American civil rights in Nevada.",
+  "who": "Nevada families, students and visitors",
+  "start": "Read the SHPO historic context for its history.",
+  "phone": "",
+  "url": "https://shpo.nv.gov/services/contexts/african-american-civil-rights-struggle-in-nevada-historic-context",
+  "source": "https://shpo.nv.gov/services/contexts/african-american-civil-rights-struggle-in-nevada-historic-context",
+  "checked": "2026-12-10"
  }
 ]

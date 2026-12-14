@@ -779,5 +779,823 @@
   "url": "https://www.danceplace.org/coyaba-academy/",
   "source": "https://www.danceplace.org/performances/kwanzaa-celebration-2/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "dc-r16-true-reformer-building",
+  "name": "True Reformer Building",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1903 Black-owned building that housed a benevolent society's headquarters on U Street. The DC African American Heritage Trail guide lists it at 1200 U Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1200 U Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-lincoln-theatre-and-lincoln-colonnade",
+  "name": "Lincoln Theatre and Lincoln Colonnade",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A 1922 movie house and public hall in the Greater U Street area. The DC African American Heritage Trail guide lists it at 1215 U Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the theatre's event listings for shows and public access.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1215 U Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-howard-theatre",
+  "name": "Howard Theatre",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A showcase for music and performance since 1910. The DC African American Heritage Trail guide lists it at 620 T Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the theatre's event listings for shows.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "620 T Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-thurgood-marshall-center-for-service-and-heritage-12th-stree",
+  "name": "Thurgood Marshall Center for Service and Heritage (12th Street YMCA)",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [],
+  "what": "The former first Black YMCA building, now a center for service and heritage. The DC African American Heritage Trail guide lists it at 1816 12th Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1816 12th Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-whitelaw-hotel",
+  "name": "Whitelaw Hotel",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1919 apartment hotel favored by Duke Ellington and other performers. The DC African American Heritage Trail guide lists it at 1839 13th Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private residential building today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1839 13th Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-mary-church-terrell-and-robert-h-terrell-residence",
+  "name": "Mary Church Terrell and Robert H. Terrell Residence",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of civil rights leader Mary Church Terrell and her husband, Judge Robert H. Terrell, in LeDroit Park. The DC African American Heritage Trail guide lists it at 326 T Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "326 T Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-anna-julia-cooper-residence",
+  "name": "Anna Julia Cooper Residence",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of educator and writer Anna Julia Cooper for nearly 50 years. The DC African American Heritage Trail guide lists it at 201 T Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "201 T Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-paul-laurence-dunbar-and-alice-dunbar-nelson-residence",
+  "name": "Paul Laurence Dunbar and Alice Dunbar Nelson Residence",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of the literary couple in LeDroit Park. The DC African American Heritage Trail guide lists it at 1934 Fourth Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1934 Fourth Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-st-luke-s-episcopal-church",
+  "name": "St. Luke's Episcopal Church",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The city's first independent Black Episcopal church, associated with Alexander Crummell. The DC African American Heritage Trail guide lists it at 1514 15th Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church's website for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1514 15th Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-shiloh-baptist-church-of-washington-dc",
+  "name": "Shiloh Baptist Church of Washington, DC",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [],
+  "what": "A major church and community service center in Shaw. The DC African American Heritage Trail guide lists it at 1500 Ninth Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church's website for services and community programs.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1500 Ninth Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-carter-g-woodson-home",
+  "name": "Carter G. Woodson Home",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The home where historian Carter G. Woodson founded key Black history organizations; it is a National Park Service site. The DC African American Heritage Trail guide lists it at 1538 Ninth Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the National Park Service for tour availability before you go.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1538 Ninth Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-international-brotherhood-of-sleeping-car-porters-office",
+  "name": "International Brotherhood of Sleeping Car Porters Office",
+  "place": "Washington, District of Columbia",
+  "need": "work",
+  "also": [],
+  "what": "The local office of the first successful Black trade union. The DC African American Heritage Trail guide lists it at 817 Q Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "817 Q Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-phyllis-wheatley-ywca",
+  "name": "Phyllis Wheatley YWCA",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [],
+  "what": "The first Black YWCA in the city and the nation. The DC African American Heritage Trail guide lists it at 901 Rhode Island Avenue NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "901 Rhode Island Avenue NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-asbury-united-methodist-church",
+  "name": "Asbury United Methodist Church",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1836 so its members could worship free of segregation; the guide places it at 11th and K streets NW. The DC African American Heritage Trail guide lists it.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church's website for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-national-council-of-negro-women-inc-headquarters",
+  "name": "National Council of Negro Women, Inc. Headquarters",
+  "place": "Washington, District of Columbia",
+  "need": "organize",
+  "also": [],
+  "what": "The current national headquarters of the National Council of Negro Women. The DC African American Heritage Trail guide lists it at 633 Pennsylvania Avenue NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the NCNW website for programs and sections near you.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "633 Pennsylvania Avenue NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-national-museum-of-african-american-history-and-culture",
+  "name": "National Museum of African American History and Culture",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Smithsonian's national museum of African American history, on Constitution Avenue NW between 14th and 15th streets. The DC African American Heritage Trail guide lists it.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the museum's website for free timed-entry passes and hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-martin-luther-king-jr-memorial",
+  "name": "Martin Luther King, Jr. Memorial",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The national memorial to Dr. Martin Luther King, Jr. near the Tidal Basin. The DC African American Heritage Trail guide lists it at 1850 West Basin Drive SW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "The memorial is outdoors and open to the public.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1850 West Basin Drive SW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-banneker-park",
+  "name": "Banneker Park",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A park honoring Benjamin Banneker's survey work, at the south end of L'Enfant Promenade SW. The DC African American Heritage Trail guide lists it.",
+  "who": "DC residents, families, students and visitors",
+  "start": "The park is outdoors and open to the public.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-frederick-douglass-museum-and-hall-of-fame-for-caring-americ",
+  "name": "Frederick Douglass Museum and Hall of Fame for Caring Americans",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Frederick Douglass's former homes on Capitol Hill, now a museum. The DC African American Heritage Trail guide lists it at 320 A Street NE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check ahead for visiting arrangements.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "320 A Street NE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-ebenezer-united-methodist-church",
+  "name": "Ebenezer United Methodist Church",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Capitol Hill's oldest independent Black congregation. The DC African American Heritage Trail guide lists it at 400 D Street SE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "400 D Street SE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-lincoln-park-freedmen-s-memorial-and-mary-mcleod-bethune-sta",
+  "name": "Lincoln Park (Freedmen's Memorial and Mary McLeod Bethune statue)",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A park with the Freedmen's Memorial and the Mary McLeod Bethune statue, at East Capitol and 11th streets NE. The DC African American Heritage Trail guide lists it.",
+  "who": "DC residents, families, students and visitors",
+  "start": "The park is outdoors and open to the public.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-campbell-african-methodist-episcopal-church",
+  "name": "Campbell African Methodist Episcopal Church",
+  "place": "Washington, District of Columbia",
+  "need": "legal",
+  "also": [],
+  "what": "An Anacostia church whose members were plaintiffs in Bolling v. Sharpe, the school desegregation case. The DC African American Heritage Trail guide lists it at 2562 Martin Luther King Jr. Avenue SE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2562 Martin Luther King Jr. Avenue SE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-mayfair-mansions",
+  "name": "Mayfair Mansions",
+  "place": "Washington, District of Columbia",
+  "need": "housing",
+  "also": [],
+  "what": "An early garden apartment complex built for Black families who were shut out of other housing. The DC African American Heritage Trail guide lists it at 3819 Jay Street NE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A residential complex today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "3819 Jay Street NE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-nannie-helen-burroughs-s-national-training-school-for-women-",
+  "name": "Nannie Helen Burroughs's National Training School for Women and Girls site",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The site of Nannie Helen Burroughs's school, now the Progressive National Baptist Convention. The DC African American Heritage Trail guide lists it at 605 50th Street NE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "605 50th Street NE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-ralph-j-bunche-residence",
+  "name": "Ralph J. Bunche Residence",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The home of Ralph Bunche, the first African American Nobel Peace Prize winner. The DC African American Heritage Trail guide lists it at 1510 Jackson Street NE.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1510 Jackson Street NE",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-military-road-school",
+  "name": "Military Road School",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A 1911 school building for Black students that closed after Brown v. Board. The DC African American Heritage Trail guide lists it at 1375 Missouri Avenue NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1375 Missouri Avenue NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-emory-united-methodist-church",
+  "name": "Emory United Methodist Church",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A church founded in 1832 that served as a hospital during the Civil War, in Brightwood. The DC African American Heritage Trail guide lists it at 6100 Georgia Avenue NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "6100 Georgia Avenue NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-founders-library-and-moorland-spingarn-research-center",
+  "name": "Founders Library and Moorland-Spingarn Research Center",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "Howard University's library and one of the major research centers for Black history and culture. The DC African American Heritage Trail guide lists it at 500 Howard Place NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check Moorland-Spingarn's website for research hours and access rules.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "500 Howard Place NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-miner-teachers-college",
+  "name": "Miner Teachers College",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The principal training school for Black teachers for more than 70 years. The DC African American Heritage Trail guide lists it at 2565 Georgia Avenue NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Visit the site or view it from the street; check ahead for public hours.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2565 Georgia Avenue NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-metropolitan-african-methodist-episcopal-church",
+  "name": "Metropolitan African Methodist Episcopal Church",
+  "place": "Washington, District of Columbia",
+  "need": "gather",
+  "also": [],
+  "what": "A national AME church and community center. The DC African American Heritage Trail guide lists it at 1518 M Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and events.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1518 M Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-sumner-school-museum-and-archives",
+  "name": "Sumner School Museum and Archives",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum and the DC Public Schools records repository, at 17th and M streets NW. The DC African American Heritage Trail guide lists it.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check ahead for exhibit hours and archives access.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-charles-hamilton-houston-residence",
+  "name": "Charles Hamilton Houston Residence",
+  "place": "Washington, District of Columbia",
+  "need": "legal",
+  "also": [],
+  "what": "The home of civil rights lawyer Charles Hamilton Houston. The DC African American Heritage Trail guide lists it at 1744 S Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1744 S Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-langston-hughes-residence",
+  "name": "Langston Hughes Residence",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The home of poet Langston Hughes during his Washington years. The DC African American Heritage Trail guide lists it at 1749 S Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "A private home today: view it from the street and read the trail guide's entry for its history.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1749 S Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-mount-zion-united-methodist-church-heritage-house-and-cemete",
+  "name": "Mount Zion United Methodist Church, Heritage House and Cemetery",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The city's oldest Black congregation, in Georgetown, with its heritage house, parsonage and cemetery. The DC African American Heritage Trail guide lists it at 1334 29th Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and cemetery visiting arrangements.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1334 29th Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-first-baptist-church-of-georgetown",
+  "name": "First Baptist Church of Georgetown",
+  "place": "Washington, District of Columbia",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A Georgetown church founded in 1862. The DC African American Heritage Trail guide lists it at 2624 Dumbarton Street NW.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Check the church for services and visiting times.",
+  "phone": "",
+  "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "source": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/AAHT%20Text%20Final%20for%20web.pdf",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2624 Dumbarton Street NW",
+   "city": "Washington",
+   "state": "DC"
+  }
+ },
+ {
+  "id": "dc-r16-mary-mcleod-bethune-council-house-national-historic-site",
+  "name": "Mary McLeod Bethune Council House National Historic Site",
+  "place": "Washington, District of Columbia",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The first headquarters of the National Council of Negro Women, run by the National Park Service; the park's page gives this address.",
+  "who": "DC residents, families, students and visitors",
+  "start": "Call the park before you go to confirm tour hours.",
+  "phone": "771-208-1583",
+  "url": "https://www.nps.gov/mamc/",
+  "source": "https://www.nps.gov/mamc/planyourvisit/basicinfo.htm",
+  "checked": "2026-11-10",
+  "given_address": {
+   "street": "1318 Vermont Avenue NW",
+   "city": "Washington",
+   "state": "DC",
+   "zip": "20005"
+  }
+ },
+ {
+  "id": "dc-r16-xi-omega-chapter-alpha-kappa-alpha-sorority-incorporated",
+  "name": "Xi Omega Chapter, Alpha Kappa Alpha Sorority, Incorporated",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "A Washington, DC graduate chapter of Alpha Kappa Alpha that runs community service programs and events; its contact page gives this address.",
+  "who": "Black college-educated women in Washington, DC",
+  "start": "See the chapter's website for service programs and events.",
+  "phone": "",
+  "url": "https://www.akaxo.org/",
+  "source": "https://www.akaxo.org/contact-us",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "4411 14th St NW",
+   "city": "Washington",
+   "state": "DC",
+   "zip": "20011"
+  }
+ },
+ {
+  "id": "dc-r16-washington-dc-alumnae-chapter-delta-sigma-theta-sorority-inc",
+  "name": "Washington DC Alumnae Chapter, Delta Sigma Theta Sorority, Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter founded in 1921 that offers scholarships and community programs in Washington, DC.",
+  "who": "Black college-educated women in Washington, DC",
+  "start": "See the chapter's website for scholarships, programs and membership.",
+  "phone": "",
+  "url": "https://wdcacdst.org/",
+  "source": "https://wdcacdst.org/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-federal-city-alumnae-chapter-delta-sigma-theta-sorority-inc",
+  "name": "Federal City Alumnae Chapter, Delta Sigma Theta Sorority, Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "An alumnae chapter focused on public service for the Black community in DC, organized around economic, educational, health, international and political programs.",
+  "who": "Black college-educated women in Washington, DC",
+  "start": "See the chapter's website for programs and events.",
+  "phone": "",
+  "url": "https://www.thefcacdst.org",
+  "source": "https://www.thefcacdst.org",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-beta-zeta-chapter-zeta-phi-beta-sorority-inc",
+  "name": "Beta Zeta Chapter, Zeta Phi Beta Sorority, Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "A Washington, DC graduate chapter chartered in 1925 that runs community service programs and a scholarship foundation.",
+  "who": "Black college-educated women in Washington, DC",
+  "start": "See the chapter's website for programs and scholarships.",
+  "phone": "",
+  "url": "https://betazeta1925.org",
+  "source": "https://betazeta1925.org",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-alpha-omega-chapter-omega-psi-phi-fraternity-inc",
+  "name": "Alpha Omega Chapter, Omega Psi Phi Fraternity, Inc.",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "A Washington, DC chapter that runs service and civic programs and fundraisers, including a Mardi Gras Ball that funds scholarships for DC-area students.",
+  "who": "Black college-educated men in Washington, DC",
+  "start": "See the chapter's website for events and scholarships.",
+  "phone": "",
+  "url": "https://alphaomegachapter.org",
+  "source": "https://alphaomegachapter.org",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "dc-r16-washington-dc-alumni-chapter-kappa-alpha-psi-fraternity",
+  "name": "Washington (DC) Alumni Chapter, Kappa Alpha Psi Fraternity",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "An alumni chapter chartered in 1924, listed in the fraternity's Eastern Province chapter directory.",
+  "who": "Black college-educated men in Washington, DC",
+  "start": "Check the chapter's website for service programs and membership.",
+  "phone": "",
+  "url": "https://dcnupes.org/",
+  "source": "https://epkapsi.org/membership/washington-d-c-chapters/",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "dc-r16-nsuaa-washington-chapter",
+  "name": "NSUAA Washington Chapter",
+  "place": "Washington, District of Columbia",
+  "need": "join",
+  "also": [],
+  "what": "The Washington, DC chapter of the Norfolk State University Alumni Association, listed on the university's alumni chapter finder.",
+  "who": "Norfolk State University graduates in the DC area",
+  "start": "Use the university's chapter finder to reach the chapter, or contact NSU Alumni Relations.",
+  "phone": "",
+  "url": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "source": "https://alumnirelations.nsu.edu/find-a-chapter",
+  "checked": "2026-12-14"
  }
 ]

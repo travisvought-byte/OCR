@@ -2448,5 +2448,765 @@
   "url": "https://www.theforumbronzeville.com/",
   "source": "https://www.choosechicago.com/blog/architecture-history/explore-black-history-in-chicago/",
   "checked": "2026-10-09"
+ },
+ {
+  "id": "il-r16-gateway-chapter-of-the-links-incorporated",
+  "name": "Gateway Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter serving the bi-state area of Metro East Illinois and St. Louis, listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in Metro East Illinois and St. Louis",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://gatewaylinksinc.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-harbor-lites-chapter-of-the-links-incorporated",
+  "name": "Harbor Lites Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter whose own site says it serves families in Lake County, Illinois. The Links Central Area directory lists it.",
+  "who": "Black women and families in Lake County",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://harborliteslinks.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-hoffman-estates-chapter-of-the-links-incorporated",
+  "name": "Hoffman Estates Chapter of The Links, Incorporated",
+  "place": "Hoffman Estates, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in the Hoffman Estates area",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://hoffmanestateslinks.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-lake-shore-chapter-of-the-links-incorporated",
+  "name": "Lake Shore Chapter of The Links, Incorporated",
+  "place": "Chicago, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter whose own site says it serves Chicago's West Side and was chartered in 1996. The Links Central Area directory lists it.",
+  "who": "Black women and families in Chicago's West Side",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://www.lakeshorelinksinc.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-north-shore-chapter-of-the-links-incorporated",
+  "name": "North Shore Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in the North Shore suburbs",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://www.northshorelinks.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-quad-cities-chapter-of-the-links-incorporated",
+  "name": "Quad Cities Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in the Quad Cities area",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://centralarealinks.org/area-chapters",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-south-suburban-chapter-of-the-links-incorporated",
+  "name": "South Suburban Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in the south Chicago suburbs",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://centralarealinks.org/area-chapters",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-tri-county-chapter-of-the-links-incorporated",
+  "name": "Tri-County Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory; the directory gives no website for it.",
+  "who": "Black women and families in Illinois",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://centralarealinks.org/area-chapters",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-west-towns-chapter-of-the-links-incorporated",
+  "name": "West Towns Chapter of The Links, Incorporated",
+  "place": "Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter listed under Illinois in the Links Central Area directory; its own site says it has served the West Town community since 1976.",
+  "who": "Black women and families in the West Towns area",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://www.westtownslinks.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-windy-city-chapter-of-the-links-incorporated",
+  "name": "Windy City Chapter of The Links, Incorporated",
+  "place": "Chicago, Illinois",
+  "need": "join",
+  "also": [],
+  "what": "A Links chapter in Chicago listed under Illinois in the Links Central Area directory.",
+  "who": "Black women and families in Chicago",
+  "start": "Check the chapter website or the Central Area directory for programs and contacts.",
+  "phone": "",
+  "url": "https://www.windycitylinks.org/",
+  "source": "https://centralarealinks.org/area-chapters",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-elam-house",
+  "name": "Elam House",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A designated Chicago Landmark that the City of Chicago includes on its African-American History Tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open the City of Chicago landmarks tour for the landmark's details and location.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-wendell-phillips-high-school",
+  "name": "Wendell Phillips High School",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A designated Chicago Landmark school building that the City of Chicago includes on its African-American History Tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open the City of Chicago landmarks tour for the landmark's details and location.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-first-baptist-congregational-church",
+  "name": "First Baptist Congregational Church",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A designated Chicago Landmark church that the City of Chicago includes on its African-American History Tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open the City of Chicago landmarks tour for the landmark's details and location.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-chicago-orphan-asylum-building",
+  "name": "Chicago Orphan Asylum Building",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A designated Chicago Landmark building that the City of Chicago includes on its African-American History Tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open the City of Chicago landmarks tour for the landmark's details and location.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-eighth-church-of-christ-scientist",
+  "name": "Eighth Church of Christ, Scientist",
+  "place": "Chicago, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A designated Chicago Landmark church building that the City of Chicago includes on its African-American History Tour.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open the City of Chicago landmarks tour for the landmark's details and location.",
+  "phone": "",
+  "url": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "source": "https://webapps1.chicago.gov/landmarksweb/web/tourdetails.htm?touId=27",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-lincoln-colored-home",
+  "name": "Lincoln Colored Home",
+  "place": "Springfield, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A home for Black children and older people founded by Eva Carroll Monroe and opened in 1898. The National Park Service lists it at 427 S. 12th Street.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Read the National Park Service article for its history.",
+  "phone": "",
+  "url": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "source": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "checked": "2026-11-06",
+  "given_address": {
+   "street": "427 S. 12th Street",
+   "city": "Springfield",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r16-ambidexter-institute",
+  "name": "Ambidexter Institute",
+  "place": "Springfield, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A trade school opened in 1901 on the Tuskegee Institute model. The National Park Service lists it at 902 S. 12th Street.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Read the National Park Service article for its history.",
+  "phone": "",
+  "url": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "source": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "checked": "2026-11-06",
+  "given_address": {
+   "street": "902 S. 12th Street",
+   "city": "Springfield",
+   "state": "IL"
+  }
+ },
+ {
+  "id": "il-r16-firehouse-no-5-springfield-s-first-black-firehouse",
+  "name": "Firehouse No. 5 (Springfield's First Black Firehouse)",
+  "place": "Springfield, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Springfield's first Black firehouse. The National Park Service describes it in its article on African American sites in Springfield; no address is given there.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Read the National Park Service article for its history.",
+  "phone": "",
+  "url": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "source": "https://home.nps.gov/articles/000/african-american-sites-in-springfield-il.htm",
+  "checked": "2026-11-06"
+ },
+ {
+  "id": "il-r16-route-history",
+  "name": "Route History",
+  "place": "Springfield, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum in a former Texaco station on Route 66 about African American history along the road, including the Green Book and the 1908 Race Riot. Visit Springfield says it opened in February 2019.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check Visit Springfield's listing for hours.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/LocationDetails/?id=Route-History",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-jameson-jenkins-home-site",
+  "name": "Jameson Jenkins Home Site",
+  "place": "Springfield, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The lot where Jameson Jenkins, who aided freedom seekers, lived, in the Lincoln Home neighborhood. Visit Springfield says the site joined the National Underground Railroad Network to Freedom in 2008.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Visit it as part of the Lincoln Home National Historic Site.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-dr-martin-luther-king-jr-marker-freedom-corner",
+  "name": "Dr. Martin Luther King Jr. Marker (Freedom Corner)",
+  "place": "Springfield, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A marker honoring Dr. King, dedicated in 1989. Visit Springfield places it at 2nd and Capitol Ave, known as Freedom Corner.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check Visit Springfield's listing for directions.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/LocationDetails/?id=Dr.-Martin-Luther-King-Jr.-Marker",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-1908-race-riot-walking-tour",
+  "name": "1908 Race Riot Walking Tour",
+  "place": "Springfield, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A walking tour of downtown sites tied to the August 1908 Springfield Race Riot, listed by Visit Springfield.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check Visit Springfield's listing for tour times.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/LocationDetails/?id=1908-Race-Riot-Walking-Tour",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-acts-of-intolerance-sculpture",
+  "name": "Acts of Intolerance Sculpture",
+  "place": "Springfield, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A downtown sculpture by Preston Jackson marking the centennial of the 1908 Race Riot, listed by Visit Springfield.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check Visit Springfield's listing for its location.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/LocationDetails/?id=Acts-of-Intolerance-Sculpture",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-1908-race-riot-mural",
+  "name": "1908 Race Riot Mural",
+  "place": "Springfield, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A multimedia mural on the 1908 Race Riot and the founding of the NAACP, inside the HSHS St. John's Hospital Women & Children's Clinic, according to Visit Springfield.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check Visit Springfield's listing before visiting.",
+  "phone": "",
+  "url": "https://www.visitspringfieldillinois.com/LocationDetails/?id=1908-Race-Riot-Mural",
+  "source": "https://www.visitspringfieldillinois.com/BlogDetails.aspx?id=128",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-rocky-fork-settlement",
+  "name": "Rocky Fork Settlement",
+  "place": "Godfrey, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An early Black settlement near Alton dating to 1816 that the regional tourism bureau describes as a stop on the Underground Railroad.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Great Rivers & Routes listing for directions.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "source": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-miles-davis-statue",
+  "name": "Miles Davis Statue",
+  "place": "Alton, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A life-size bronze statue of jazz musician Miles Davis by sculptor Preston Jackson in downtown Alton, listed by the regional tourism bureau.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Great Rivers & Routes listing for its location.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "source": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-east-st-louis-1917-race-riots-sacred-sites",
+  "name": "East St. Louis 1917 Race Riots Sacred Sites",
+  "place": "East St. Louis, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A self-guided tour of 24 marked sites commemorating the 1917 racial violence in East St. Louis, listed by the regional tourism bureau.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Great Rivers & Routes listing for a map.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "source": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-house-of-miles",
+  "name": "House of Miles",
+  "place": "East St. Louis, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "The Miles Davis family home in East St. Louis, now a museum and community center for young musicians, according to the regional tourism bureau.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Great Rivers & Routes listing for visiting details.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "source": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-katherine-dunham-museum-katherine-dunham-centers-for-arts-an",
+  "name": "Katherine Dunham Museum (Katherine Dunham Centers for Arts and Humanities)",
+  "place": "East St. Louis, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum holding dancer Katherine Dunham's collection of more than 250 African and Caribbean art pieces. Enjoy Illinois lists it at 1005 Pennsylvania Avenue.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Call the museum before visiting.",
+  "phone": "(618) 795-5970",
+  "url": "https://www.enjoyillinois.com/explore/listing/katherine-dunham-centers-for-arts-and-humanities/",
+  "source": "https://www.enjoyillinois.com/explore/listing/katherine-dunham-centers-for-arts-and-humanities/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "1005 Pennsylvania Avenue",
+   "city": "East St. Louis",
+   "state": "IL",
+   "zip": "62201"
+  }
+ },
+ {
+  "id": "il-r16-hamilton-primary-school",
+  "name": "Hamilton Primary School",
+  "place": "Otterville, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "An 1835 school funded by Dr. Silas Hamilton that the regional tourism bureau describes as free and integrated from the start.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Great Rivers & Routes listing for visiting details.",
+  "phone": "",
+  "url": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "source": "https://www.riversandroutes.com/plan/trip-ideas/journey-through-black-history-in-southwest-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-jacksonville-african-american-history-museum",
+  "name": "Jacksonville African American History Museum",
+  "place": "Jacksonville, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum in the Asa Talcott home, a former Underground Railroad stop, with exhibits from slavery to the present. Enjoy Illinois lists it at 859 Grove St.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Open by appointment, with some public hours May to September; call ahead.",
+  "phone": "(217) 243-5678",
+  "url": "https://jacksonvilleil.org/jacksonville-african-american-history-musuem/",
+  "source": "https://www.enjoyillinois.com/explore/listing/jacksonville-african-american-history-museum/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "859 Grove St",
+   "city": "Jacksonville",
+   "state": "IL",
+   "zip": "62650"
+  }
+ },
+ {
+  "id": "il-r16-champaign-county-african-american-heritage-trail",
+  "name": "Champaign County African American Heritage Trail",
+  "place": "Champaign, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A free self-guided trail of African American history sites across Champaign County, with community tours and a timeline. Its own site gives a Champaign mailing address and office phone.",
+  "who": "Champaign County families, schools and visitors",
+  "start": "Use the trail maps on its website or ask about community tours.",
+  "phone": "217-351-4133",
+  "url": "https://ccafricanamericanheritage.org/",
+  "source": "https://ccafricanamericanheritage.org/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-african-american-museum-of-southern-illinois",
+  "name": "African American Museum of Southern Illinois",
+  "place": "Carbondale, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A museum dedicated to preserving and presenting the achievements of African Americans. Enjoy Illinois places it at University Mall in Carbondale.",
+  "who": "Southern Illinois families, schools and visitors",
+  "start": "Call the museum for hours.",
+  "phone": "(618) 457-2217",
+  "url": "https://aamsi.org/",
+  "source": "https://www.enjoyillinois.com/explore/listing/the-african-american-museum-of-southern-illinois/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "il-r16-cairo-african-american-heritage-trail",
+  "name": "Cairo African American Heritage Trail",
+  "place": "Cairo, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An outdoor trail marking sites in Cairo's African American community, led by the Cairo Historical Preservation Project, according to Enjoy Illinois.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Use the trail's online map to plan a visit.",
+  "phone": "",
+  "url": "https://map-dev.historicalcairo.com/static/index.html",
+  "source": "https://www.enjoyillinois.com/celebrate-black-history-month-in-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-bronzeville-walk-of-fame",
+  "name": "Bronzeville Walk of Fame",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "About 91 bronze plaques along King Drive between 25th and 35th streets honoring African American figures such as Ida B. Wells and Gwendolyn Brooks, according to Enjoy Illinois.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Walk King Drive between 25th and 35th streets.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/african-american-heritage-on-the-south-side/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/african-american-heritage-on-the-south-side/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-willie-dixon-s-blues-heaven-foundation",
+  "name": "Willie Dixon's Blues Heaven Foundation",
+  "place": "Chicago, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "A foundation run by Willie Dixon's family in the former Chess Records building, with a museum, gallery and Blues Garden. Enjoy Illinois lists it at 2120 S. Michigan Ave.; another Enjoy Illinois page says tours are temporarily closed.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Call before visiting.",
+  "phone": "(312) 808-1286",
+  "url": "https://www.enjoyillinois.com/explore/listing/willie-dixons-blues-heaven-foundation/",
+  "source": "https://www.enjoyillinois.com/explore/listing/willie-dixons-blues-heaven-foundation/",
+  "checked": "2026-12-14",
+  "given_address": {
+   "street": "2120 S. Michigan Ave.",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60616"
+  }
+ },
+ {
+  "id": "il-r16-chicago-black-restaurant-week",
+  "name": "Chicago Black Restaurant Week",
+  "place": "Chicago, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "An annual event spotlighting Black-owned restaurants in Chicago, listed by Enjoy Illinois.",
+  "who": "Diners and Black-owned restaurants in Chicago",
+  "start": "Check the event page for this year's dates and restaurants.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/chicago-black-restaurant-week/",
+  "source": "https://www.enjoyillinois.com/celebrate-black-history-month-in-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-peoria-guild-of-black-artists",
+  "name": "Peoria Guild of Black Artists",
+  "place": "Peoria, Illinois",
+  "need": "culture",
+  "also": [
+   "roots"
+  ],
+  "what": "An arts group launched in Peoria by sculptor Preston Jackson and other Black artists, according to Enjoy Illinois.",
+  "who": "Black artists and art lovers in the Peoria area",
+  "start": "Check its website for shows and membership.",
+  "phone": "",
+  "url": "https://www.peoriagoba.com/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-quincy-underground-railroad-museum-at-the-dr-richard-eells-h",
+  "name": "Quincy Underground Railroad Museum at the Dr. Richard Eells House",
+  "place": "Quincy, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "A museum on Quincy's Underground Railroad in the home of Dr. Richard Eells, which Enjoy Illinois describes as the first Underground Railroad station across from slaveholding Missouri.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Enjoy Illinois listing for hours.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/explore/listing/dr-richard-eells-house-1/",
+  "source": "https://www.enjoyillinois.com/celebrate-black-history-month-in-illinois/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-owen-lovejoy-homestead",
+  "name": "Owen Lovejoy Homestead",
+  "place": "Princeton, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "Former home of an abolitionist minister who housed Underground Railroad travelers, with the Colton Schoolhouse on the grounds, according to Enjoy Illinois.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Enjoy Illinois listing for tour times.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/explore/listing/owen-lovejoy-homestead-1/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-woodlawn-farm-underground-railroad-site",
+  "name": "Woodlawn Farm Underground Railroad Site",
+  "place": "Jacksonville, Illinois",
+  "need": "roots",
+  "also": [
+   "culture"
+  ],
+  "what": "The Huffaker family homestead that aided freedom seekers, listed by Enjoy Illinois on its African American history road trip.",
+  "who": "Illinois families, schools and visitors",
+  "start": "Check the Enjoy Illinois listing for hours.",
+  "phone": "",
+  "url": "https://www.enjoyillinois.com/explore/listing/woodlawn-farm-underground-railroad-site/",
+  "source": "https://www.enjoyillinois.com/plan-your-trip/road-trip-itineraries/illinois-african-american-history-and-heritage/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-booker-washington-community-center",
+  "name": "Booker Washington Community Center",
+  "place": "Rockford, Illinois",
+  "need": "gather",
+  "also": [],
+  "what": "A Rockford community center whose students helped create the President Obama Quilt shown at the Ethnic Heritage Museum's African-American Gallery, according to Go Rockford.",
+  "who": "Rockford families and youth",
+  "start": "Contact the center for programs.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/we-voted-experience-african-american-political-history-in-rockford/",
+  "source": "https://www.gorockford.com/blog/stories/post/we-voted-experience-african-american-political-history-in-rockford/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-rick-s-ribs",
+  "name": "Rick's Ribs",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned restaurant known for ribs in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-banana-cherry-bakery",
+  "name": "Banana Cherry Bakery",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned bakery known for homemade pastries in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-wammy-s-kitchen",
+  "name": "Wammy's Kitchen",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned restaurant serving soul food in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-wired-cafe",
+  "name": "Wired Cafe",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned café in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-bonnie-s-boutique",
+  "name": "Bonnie's Boutique",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned clothing boutique in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
+ },
+ {
+  "id": "il-r16-infinite-soul-vibrations",
+  "name": "Infinite Soul Vibrations",
+  "place": "Rockford, Illinois",
+  "need": "business",
+  "also": [],
+  "what": "Go Rockford lists it as a Black-owned wellness business in its Black History Month guide.",
+  "who": "Rockford residents and visitors",
+  "start": "Check Go Rockford's listing for hours and location.",
+  "phone": "",
+  "url": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "source": "https://www.gorockford.com/blog/stories/post/black-history-month/",
+  "checked": "2026-12-14"
  }
 ]
