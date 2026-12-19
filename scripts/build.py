@@ -866,7 +866,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261213a">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219a">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
 <script src="{up}assets/site.js?v=20261209a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
@@ -936,7 +936,7 @@ def build_home():
 
 <section class="block near-home" aria-labelledby="near-home-h" data-nearlazy>
 <h2 id="near-home-h">{icon("pin", "", "ico hico")}Groups near you</h2>
-<p>{near_count(near):,} groups and help on one map. Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>
+<p>{near_count(near):,} groups and help, {near_pins(near):,} pinned at their street address. Share your location, type a ZIP code or pick a state. The list beside the map shows the closest ones first.</p>
 {near_block(near, 3)}
 </section>
 
@@ -1000,7 +1000,8 @@ def build_home():
 <h2 id="add-h">{icon("mail", "", "ico hico")}Know a group that belongs here?</h2>
 <p>Send it to <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>. Registered 501(c)(3) nonprofits doing community work can also <a href="{E(SITE['featured_request'])}">ask to be highlighted</a>; we check the IRS record and confirm with the group first. Listings are free.</p>
 </section>'''
-    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body, tiles=True)
+    page('index.html', f"{SITE['name']}: build community, find help", SITE['description'], body, tiles=True,
+         head='<script src="assets/nearlazy.js?v=20261219a" defer></script>')
 
 
 def group_page(group):
@@ -1544,7 +1545,7 @@ def build_about():
 <li>Each one says when it was last checked. Phone numbers appear only when the organization publishes them.</li>
 <li>Descriptions are written in plain words and leave out anything the source doesn't say. No names of individual staff.</li>
 <li>Some state listings come from the team's other free guides, such as Medicaid, job and disability help, veterans' claims and how to clear a cannabis record. Each one names the guide it came from and keeps that guide's source and check date.</li>
-<li>On the <a href="near.html">Near me</a> map, a listing sits at its street address when its own website or its IRS nonprofit record gives one and the <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a> can place it. Otherwise it sits at the center of the city it names. City points come from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), and the map itself from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
+<li>On the <a href="near.html">Near me</a> map, a listing sits at its street address when its own website or its IRS nonprofit record gives one and the <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a> can place it. A listing with no street address on file gets no pin: the list beside the map shows it by the city it names, using that city's point from <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0). A typed ZIP code is placed with the U.S. Census Bureau's <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html">ZIP code gazetteer</a>, read in your browser from this site's own copy. The map itself comes from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
 <li>Organizations can ask for a correction or removal at <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>, and we make it.</li>
 </ol>
 <h2 id="contact">Contact</h2>
@@ -1802,9 +1803,12 @@ def placed(r, pts):
 
 
 def near_points():
-    """Every listing that names a city: at its street address when data/sources/records.json has one
-    (scripts/addresses.py), otherwise at that city's center (Ohio from CITIES, other states from data/map/places.json,
-    scripts/geocode_places.py). Statewide and national listings get no point."""
+    """Every listing that names a city. A listing whose street address data/sources/records.json has
+    (scripts/addresses.py) gets a pin there (addr filled in). Owner rule: pins go on real street addresses, never city
+    centers, so a listing known only by its city carries that city's point (Ohio from CITIES, other states from
+    data/map/places.json, scripts/geocode_places.py) with an empty addr: near.js lists it by distance but draws no pin.
+    Statewide and national listings get no point. A state listing's page is stored as its #r- anchor; near.js puts the
+    state page in front of it (states[st][1]), which keeps the file small for phones."""
     cols = ['lat', 'lon', 'name', 'need', 'place', 'tel', 'url', 'page', 'st', 'addr']
     rows = []
     for r in RES['OH']:
@@ -1816,11 +1820,11 @@ def near_points():
             # A pin at a street address opens the page of the city in that address, when the listing is on that page.
             town = RECORDS.get(r['id'], {}).get('address', {}).get('city', '').lower() if addr else ''
             key = next((k for k in keys if CITY_NAME.get(k, '').lower() == town), key)
-            rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH', addr])
+            rows.append([round(lat, 5), round(lon, 5), r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'city/{key}.html#r-{r["id"]}', 'OH', addr])
     for code in STATE_CODES:
         for r in RES[code]:
             for lat, lon, _, addr in placed(r, PLACES.get(f'{code}|{r["place"]}', [])):
-                rows.append([lat, lon, r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'states/{STATES[code]["slug"]}.html#r-{r["id"]}', code, addr])
+                rows.append([round(lat, 5), round(lon, 5), r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'#r-{r["id"]}', code, addr])
     rows.sort(key=lambda x: (x[8], x[2].lower()))
     states = {c: [STATES[c]['name'], f'states/{STATES[c]["slug"]}.html'] for c in STATE_CODES}
     states['OH'] = ['Ohio', 'ohio.html']
@@ -1830,7 +1834,7 @@ def near_points():
 
 NEAR_HEAD = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
              '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
-             '<script src="assets/near.js?v=20261207b" defer></script>')
+             '<script src="assets/near.js?v=20261219a" defer></script>')
 
 
 def near_block(data, h=2):
@@ -1840,6 +1844,9 @@ def near_block(data, h=2):
     groups = ''.join(f'<option value="{g}">{E(label)}</option>' for g, label in (('build', 'Build community'), ('help', 'Find help'), ('roots', 'Roots')))
     return ('<div class="near-controls">'
             f'<p class="ctl"><button class="btn" type="button" id="n-loc">{icon("pin")}Use my location</button></p>'
+            '<form class="ctl near-zip" id="n-zipform"><label for="n-zip">or ZIP code</label><span class="zip-row">'
+            '<input id="n-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="43205">'
+            '<button class="btn line" type="submit">Go</button></span></form>'
             f'<p class="ctl"><label for="n-state">State</label><select id="n-state"><option value="">All states</option>{opts}</select></p>'
             f'<p class="ctl"><label for="n-group">Show</label><select id="n-group"><option value="">Everything</option>{groups}</select></p>'
             '<p class="ctl grow"><label for="n-q">Search</label><input id="n-q" type="search" placeholder="Try: land trust, legal aid, NAACP"></p></div>'
@@ -1850,14 +1857,18 @@ def near_block(data, h=2):
             f'<div class="near-list"><h{h} id="n-h">Closest listings</h{h}><ol id="n-list" class="near-items"></ol>'
             '<p id="n-wide" class="note" hidden></p></div></div>'
             '<noscript><p>The map needs JavaScript. Every listing is also on the <a href="states.html">state pages</a> and <a href="ohio.html">Ohio by city</a>.</p></noscript>'
-            '<p class="note">Your location stays in your browser: nothing is stored or sent anywhere. A listing sits at its street address when its own website or its IRS nonprofit record gives one; '
-            'otherwise it sits at the center of the city it names, and groups that serve all of a state are on that <a href="states.html">state\'s page</a>. '
-            'Street points: <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a>. City points: <a href="https://www.geonames.org/">GeoNames</a>. '
+            '<p class="note">Your location and ZIP code stay in your browser: nothing is stored or sent anywhere. A pin sits at a listing\'s street address, from its own website or its IRS nonprofit record. '
+            'A listing with no street address on file yet gets no pin: it shows in the list by the city it names, with the distance to that city. Groups that serve all of a state are on that <a href="states.html">state\'s page</a>. '
+            'Street points: <a href="https://geocoding.geo.census.gov/geocoder/">U.S. Census Bureau geocoder</a>. City and ZIP points: <a href="https://www.geonames.org/">GeoNames</a> and the <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html">Census Bureau gazetteer</a>. '
             'Map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>')
 
 
 def near_count(data):
     return len({(p[2], p[7]) for p in data['points']})
+
+
+def near_pins(data):
+    return len({(p[2], p[7]) for p in data['points'] if p[9]})
 
 
 def build_near():
@@ -1867,8 +1878,8 @@ def build_near():
     (out / 'data.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     n = near_count(data)
     body = (f'<h1>{icon("pin", "", "ico h1ico")}Near me</h1>'
-            f'<p class="lede">Groups and help close to you, on one map: {n} listings in the cities they name. '
-            'Share your location or pick a state, then zoom in. The list beside the map shows the closest ones first.</p>'
+            f'<p class="lede">Groups and help close to you: {n:,} listings in the cities they name, {near_pins(data):,} of them pinned at their street address. '
+            'Share your location, type a ZIP code or pick a state. The list beside the map shows the closest ones first, with buttons to call, get directions or visit.</p>'
             + near_block(data))
     page('near.html', 'Black community groups and help near you, on a map | Afromaps',
          f'A free map of {n} checked Black community groups and help across the U.S.: share your location or pick a state to see the closest ones.',

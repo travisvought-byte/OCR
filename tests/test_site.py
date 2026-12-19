@@ -266,6 +266,20 @@ for name, p in pages.items():
     if re.search(r'988|crisis', top, re.I):
         fail(f'{name}: crisis text above the main content')
 
+# 10. Near me map: the home page loads its lazy loader (it showed "Loading the map" forever without it), and a pin goes
+# only on a street address (owner rule): a row without one is listed by its city, never pinned at the city center.
+if 'assets/nearlazy.js' not in pages['index.html'].text or not (ROOT / 'assets' / 'nearlazy.js').exists():
+    fail('index.html does not load assets/nearlazy.js, so its map never loads')
+near = json.loads((ROOT / 'assets' / 'near' / 'data.json').read_text(encoding='utf-8'))
+if 'p.addr ? L.circleMarker' not in (ROOT / 'assets' / 'near.js').read_text(encoding='utf-8'):
+    fail('assets/near.js must pin only listings with a street address')
+for row in near['points']:
+    if row[9] and not re.search(r'\d', row[9]):
+        fail(f'near map: {row[2]} has an address with no street number: {row[9]}')
+for name in ('index.html', 'near.html', 'about.html'):
+    if re.search(r'center of the city', pages[name].text):
+        fail(f'{name}: still says listings sit at a city center')
+
 if (ROOT / 'CNAME').read_text().strip() != urlparse(base).hostname:
     fail('CNAME does not match base_url')
 
