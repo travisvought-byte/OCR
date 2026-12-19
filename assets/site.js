@@ -33,16 +33,75 @@
     return checked ? checked.value : 'all';
   }
 
+  // Closest to you (state pages): a ZIP code (this site's assets/near/zip/ files) or the browser's location gives a
+  // point; each card's data-ll holds its street address or the city it names (scripts/build.py with_ll). Cards are put
+  // closest first inside each section and can be limited to a distance. Nothing is sent anywhere.
+  var dist = form.querySelector('[data-dist]');
+  var center = null, centerLabel = '';
+  var miSel = dist ? dist.querySelector('#d-mi') : null;
+  var css = document.querySelector('link[href*="assets/site.css"]');
+  var up = css ? css.getAttribute('href').split('assets/')[0] : '';
+  function miles(a, b) {
+    var t = Math.PI / 180, x = Math.pow(Math.sin((b[0] - a[0]) * t / 2), 2) +
+      Math.cos(a[0] * t) * Math.cos(b[0] * t) * Math.pow(Math.sin((b[1] - a[1]) * t / 2), 2);
+    return 3958.8 * 2 * Math.asin(Math.sqrt(x));
+  }
+  function measure() {
+    list.querySelectorAll('.cards').forEach(function (grid) {
+      var cards = Array.prototype.slice.call(grid.children);
+      cards.forEach(function (card, i) {
+        if (!card.hasAttribute('data-i')) card.setAttribute('data-i', i);
+        var ll = card.getAttribute('data-ll'), tag = card.querySelector('.dist-tag');
+        var d = Infinity;
+        if (center && ll) ll.split(';').forEach(function (p) { var q = p.split(','); d = Math.min(d, miles(center, [+q[0], +q[1]])); });
+        card.setAttribute('data-mi', d === Infinity ? '' : d.toFixed(1));
+        if (d === Infinity) { if (tag) tag.remove(); return; }
+        if (!tag) { tag = document.createElement('p'); tag.className = 'dist-tag'; card.insertBefore(tag, card.children[1] || null); }
+        var n = d < 1 ? 'Under 1 mile' : 'About ' + Math.round(d) + (Math.round(d) === 1 ? ' mile' : ' miles');
+        tag.textContent = n + (card.getAttribute('data-at') === 'street' ? ' away' : ' away (measured to its town; no street address on file yet)');
+      });
+      cards.sort(function (a, b) {
+        if (!center) return a.getAttribute('data-i') - b.getAttribute('data-i');
+        var x = parseFloat(a.getAttribute('data-mi')), y = parseFloat(b.getAttribute('data-mi'));
+        x = isNaN(x) ? Infinity : x; y = isNaN(y) ? Infinity : y;
+        return x - y || a.getAttribute('data-i') - b.getAttribute('data-i');
+      }).forEach(function (c) { grid.appendChild(c); });
+    });
+  }
+  function setCenter(at, label) { center = at; centerLabel = label; measure(); run(); }
+  if (dist) {
+    var zipIn = dist.querySelector('#d-zip');
+    var useZip = function () {
+      var z = (zipIn.value || '').replace(/\D/g, '');
+      if (z.length !== 5) { count.textContent = 'Type a five-digit ZIP code.'; zipIn.focus(); return; }
+      count.textContent = 'Looking up ' + z + '…';
+      fetch(up + 'assets/near/zip/' + z.slice(0, 3) + '.json').then(function (r) { if (!r.ok) throw r; return r.json(); })
+        .then(function (zips) { if (zips[z]) setCenter(zips[z], 'ZIP ' + z); else count.textContent = 'We could not find ZIP code ' + z + '. Check it and try again.'; })
+        .catch(function () { count.textContent = 'We could not find ZIP code ' + z + '. Check it and try again.'; });
+    };
+    dist.querySelector('[data-dist-zip]').addEventListener('click', useZip);
+    form.addEventListener('submit', function () { if (document.activeElement === zipIn) useZip(); });
+    dist.querySelector('[data-dist-loc]').addEventListener('click', function () {
+      if (!navigator.geolocation) { count.textContent = 'This browser cannot share its location. Type a ZIP code instead.'; return; }
+      count.textContent = 'Finding your location…';
+      navigator.geolocation.getCurrentPosition(function (p) { setCenter([p.coords.latitude, p.coords.longitude], 'your location'); },
+        function () { count.textContent = 'Your location was not shared. Type a ZIP code instead.'; }, { timeout: 15000, maximumAge: 600000 });
+    });
+  }
+
   function run() {
     var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
     var where = area();
-    var filtering = words.length > 0 || where !== 'all';
+    var limit = miSel && miSel.value ? parseFloat(miSel.value) : 0;
+    var filtering = words.length > 0 || where !== 'all' || (limit > 0 && !!center);
     var shown = 0;
     sections.forEach(function (section) {
       var visible = 0;
       section.querySelectorAll('.card').forEach(function (card) {
         var text = card.getAttribute('data-text') || '';
+        var mi = parseFloat(card.getAttribute('data-mi'));
         var ok = (where === 'all' || card.getAttribute('data-area') === where) &&
+          (!limit || !center || mi <= limit) &&
           words.every(function (w) { return text.indexOf(w) !== -1; });
         card.hidden = !ok;
         if (ok) visible++;
@@ -58,9 +117,11 @@
       section.hidden = filtering && visible === 0;
       shown += visible;
     });
-    if (!filtering) count.textContent = '';
-    else if (shown === 0) count.textContent = 'Nothing matches. Try one word, a city, or clear the search.';
-    else count.textContent = shown + (shown === 1 ? ' listing shown' : ' listings shown');
+    var near = center ? ' Closest to ' + centerLabel + ' first.' : '';
+    if (limit && !center) near = ' Type a ZIP code or use your location to limit by distance.';
+    if (!filtering) count.textContent = near.trim();
+    else if (shown === 0) count.textContent = 'Nothing matches.' + (limit && center ? ' Try a wider distance.' : ' Try one word, a city, or clear the search.');
+    else count.textContent = shown + (shown === 1 ? ' listing shown' : ' listings shown') + (limit && center ? ' within ' + limit + ' miles of ' + centerLabel + '.' : '.') + near;
   }
 
   input.addEventListener('input', run);

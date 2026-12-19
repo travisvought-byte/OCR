@@ -884,9 +884,9 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219c">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219e">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261219b" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261219c" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -1054,7 +1054,21 @@ def group_page(group):
     page(f'{group}.html', title, desc, body)
 
 
+def ohio_row(r, key):
+    """One Ohio listing as a short line on ohio.html: its name (to its full card on the city page), where it is, and a
+    call link. The city page holds the full card (address, directions, website, source, Save and Share), so ohio.html
+    stays light on phones while every listing is still on it and searchable."""
+    where = address_of(r) or r['place']
+    # The phone mark and the word "Call" come from site.css (.rcall::before), which keeps each line short.
+    call = f' <a class="rcall" href="tel:{tel(r["phone"])}">{E(r["phone"])}</a>' if r.get('phone') else ''
+    return (f'<li class="card row" id="{key}-{E(r["id"])}" data-area="OH"><a href="city/{key}.html#r-{E(r["id"])}">{E(r["name"])}</a>'
+            f' <span class="rwhere">{E(where)}</span>{call}</li>')
+
+
 def build_ohio():
+    """Ohio by city. Statewide and "Elsewhere in Ohio" listings have no city page, so they show as full cards here. Each
+    city's listings show as short lines linking to their full cards on the city page (December 19, 2026: the page had
+    every card for every city twice over and weighed 1.3 MB on phones)."""
     by_city = {}
     for r in RES['OH']:
         rr = dict(r, area='OH')
@@ -1072,6 +1086,7 @@ def build_ohio():
         rows = by_city.get(key, [])
         if not rows:
             continue
+        full = key in ('statewide', 'elsewhere')
         order = [n['key'] for n in NEEDS]
         rows.sort(key=lambda r: (order.index(r['need']), r['name'].lower()))
         inner = ''
@@ -1079,16 +1094,23 @@ def build_ohio():
             part = [r for r in rows if r['need'] == nk]
             if part:
                 n = NEED[nk]
-                inner += (f'<h3 class="sub">{icon(n["icon"], "", "ico")}{E(n["label"])}</h3><div class="cards">'
-                          + ''.join(card(r, '', 4).replace(f'id="r-{r["id"]}"', f'id="{key}-{r["id"]}"') for r in part) + '</div>')
+                inner += f'<h3 class="sub">{icon(n["icon"], "", "ico")}{E(n["label"])} <span class="count">({len(part)})</span></h3>'
+                if full:
+                    inner += ('<div class="cards">' + ''.join(card(r, '', 4).replace(f'id="r-{r["id"]}"', f'id="{key}-{r["id"]}"') for r in part) + '</div>')
+                else:
+                    inner += '<ul class="cards rows">' + ''.join(ohio_row(r, key) for r in part) + '</ul>'
             if key == 'statewide' and nk == 'health':
                 inner += support_line
         if key == 'statewide' and support_line not in inner:
             inner += support_line
+        head = (f'<p class="lede">{len(rows)} listings. Tap a name for its address, directions, website and source on the {E(name)} page, '
+                'where you can also Save or Share it.</p>'
+                f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} page</a></p>') if not full else ''
         sections.append(f'<section class="need city" id="{key}" aria-labelledby="h-{key}"><h2 id="h-{key}">{icon("city", "", "ico hico")}{E(name)}</h2>'
-                        + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
+                        + (f'<p>{E(note)}</p>' if note else '') + head + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
-            f'<p class="lede">Ohio is the Heart of America: shaped like a heart, and sitting right where one would be. Every Ohio listing is here, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
+            f'<p class="lede">Ohio is the Heart of America: shaped like a heart, and sitting right where one would be. Every Ohio listing is here, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one. '
+            'Search finds any of them; each city\'s page has the full details.</p>'
             + near_cta('OH', 'Ohio', '') +
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
             + finder('finder-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
@@ -1630,6 +1652,31 @@ def near_cta(code, short, up, at=None):
             'Tap Save on any listing to keep it on this phone or computer.</span></p>')
 
 
+def with_ll(html, r, code):
+    """Gives a state page's card the points its distance sort measures from (assets/site.js): its street address when
+    data/sources/records.json has one (data-at="street"), else the city it names (data/map/places.json). A listing that
+    names no city we can place gets none and is left out when someone picks a distance. Nothing is drawn on a map."""
+    pts = placed(r, PLACES.get(f'{code}|{r["place"]}', []))
+    if not pts:
+        return html
+    ll = ';'.join(f'{lat:.4f},{lon:.4f}' for lat, lon, *_ in pts)
+    at = ' data-at="street"' if pts[0][3] else ''
+    return html.replace(f'id="r-{E(r["id"])}"', f'id="r-{E(r["id"])}" data-ll="{ll}"{at}', 1)
+
+
+def distance_ctl(short):
+    """Closest-first and a distance limit for a state page's search box. The ZIP code is looked up in this site's own
+    assets/near/zip/ files and the location stays in the browser; nothing is sent anywhere."""
+    miles = ''.join(f'<option value="{m}">{m} miles</option>' for m in (10, 25, 50, 100))
+    return ('<fieldset class="ctl dist" data-dist><legend>Closest to you</legend>'
+            '<span class="zip-row"><label for="d-zip">ZIP code</label>'
+            '<input id="d-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="ZIP">'
+            '<button class="btn line sm" type="button" data-dist-zip>Go</button>'
+            '<button class="btn line sm" type="button" data-dist-loc>Use my location</button></span>'
+            f'<label for="d-mi">Within</label><select id="d-mi"><option value="">Any distance</option>{miles}</select>'
+            f'<span class="dist-note">Puts the closest listings in {E(short)} first in each section. Your ZIP code and location stay in this browser.</span></fieldset>')
+
+
 def build_state(code):
     up = '../'
     st = STATES[code]
@@ -1649,9 +1696,9 @@ def build_state(code):
             mine = [r for r in part if not r.get('reg')]
             fed = [r for r in part if r.get('reg')]
             inner += (f'<section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h3 class="sub" id="h-{n["key"]}">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3>'
-                      + ('<div class="cards">' + ''.join(card(r, up, 4) for r in mine) + '</div>' if mine else '')
+                      + ('<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in mine) + '</div>' if mine else '')
                       + (f'<p class="fedhead">More from the IRS and federal college files ({len(fed):,})</p>'
-                         '<div class="cards">' + ''.join(card(r, up, 4) for r in fed) + '</div>' if fed else '')
+                         '<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in fed) + '</div>' if fed else '')
                       + '</section>')
         if inner:
             gl = {'build': 'Build community', 'help': 'Find help', 'roots': 'Roots: history and genealogy'}[g['key']]
@@ -1671,7 +1718,7 @@ def build_state(code):
                if REGISTRY.get(code, {}).get('n') else '')
             + near_cta(code, short, up)
             + f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
-            + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
+            + plain_finder('find-h', 'Try: land trust, legal aid, scholarship').replace('<p class="count"', distance_ctl(short) + '<p class="count"', 1)
             + '<div data-list>' + sections + '</div>'
             + learn_panel(up, name)
             # The same state on the family's other free guides, in the same words on every guide (scripts/family_states.py,

@@ -507,3 +507,17 @@ table.gaps{width:100%;border-collapse:collapse;font-size:16px}
 .saved-list li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--green);border-radius:8px;padding:10px 14px;margin:0 0 10px}
 .saved-list h2{font-size:20px;margin:.2em 0}
 @media print{.cardtools,.near-cta,.saved-list .pop-actions,[data-saved-tools]{display:none}}
+/* Ohio by city: each city's listings as short lines; the full card is on the city page (scripts/build.py ohio_row). */
+.cards.rows{list-style:none;padding:0;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 14px}
+.card.row{display:block;border-top-width:1px;border-left:4px solid var(--green);border-radius:8px;padding:.45rem .7rem;box-shadow:none}
+.card.row>a:first-child{font-weight:700}
+.card.row .rwhere{display:block;font-size:.88rem;color:var(--mute)}
+.card.row .rcall{display:inline-block;font-size:.88rem;margin-top:.15rem;padding:.2rem 0;min-height:24px}
+.card.row .rcall::before{content:"\260E\00a0";content:"\260E\00a0" / "Call "}
+/* State pages: closest first and a distance limit in the search box (assets/site.js) */
+.finder .dist{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.finder .dist .zip-row{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center}
+.finder .dist input{width:5.5em;min-height:44px;font-size:1rem;padding:8px;border-radius:8px;border:1px solid #6f6a62;background:#fff;color:var(--ink)}
+.finder .dist select{min-height:44px}
+.finder .dist .dist-note{flex:1 1 100%;font-size:.88rem;color:var(--mute)}
+.dist-tag{font-size:.88rem;font-weight:600;color:var(--green);margin:.1rem 0}
