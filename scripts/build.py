@@ -654,6 +654,7 @@ LEARN = [
          ('Start a business, step by step', ER + 'business/index.html', 'Value and pricing, a one-page plan, an LLC or other structure, the state filing, EIN, banking, taxes and insurance, in order.', 'Earth Rules'),
          ('Free business plan builder', ER + 'business/builder.html', 'Answer a few questions and get a checklist with your state filing office, a one-page plan, break-even math and starter agreements. Nothing is saved or sent.', 'Earth Rules'),
          ('Pay for it: loans, grants and investors', ER + 'business/funding.html', 'SBA microloans, community lenders (CDFIs), the truth about business grants, and help made for Black owners.', 'Earth Rules'),
+         ('Free Compliance School', 'https://travisvought.com/compliance/', 'Plain-language rules and free, fill-in policies for small businesses and nonprofits in regulated work, from food trucks to child care and money services.', 'Free Compliance School'),
          ('Start a nonprofit in Ohio', 'start-a-nonprofit.html', 'Eight steps, from the state filing to the yearly reports, with every fee and its source.', 'Afromaps'),
          ('Write a grant that wins', GUIDES['grants'][1], 'Find funders, build the budget and write the narrative, Ohio first.', 'Grant writing guide'),
          ('Black-owned business help', 'help.html#business', 'Chambers, lenders and programs for Black owners in Ohio and nationwide.', 'Afromaps'),
@@ -713,7 +714,7 @@ GUIDE_NOTES.update({
              f'then <a href="{ER}contact-representative.html">contact your representatives</a> and <a href="{ER}voting.html">vote</a>.'),
 })
 # The few that show in the "Learn and build" panel on the home, state, city and help pages.
-LEARN_PICKS = ['Start a business, step by step', 'Free business plan builder', 'How money works', 'Credit basics',
+LEARN_PICKS = ['Start a business, step by step', 'Free business plan builder', 'Free Compliance School', 'How money works', 'Credit basics',
                'For men: training, mutual aid and being a good ally', 'Your rights, in plain words',
                'Job programs that actually work', 'Phone calls: what to say']
 
