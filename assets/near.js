@@ -157,8 +157,9 @@
       return p;
     });
     window.AfromapsNear = true;
-    // near.html#GA opens on Georgia; on the home page, the state map may have picked one before this loaded
-    var hash = (location.hash || '').replace('#', '').toUpperCase();
+    // near.html?st=GA (or #GA) opens on Georgia; on the home page, the state map may have picked one before this loaded
+    var m = /[?&]st=([A-Za-z]{2})\b/.exec(location.search);
+    var hash = (m ? m[1] : (location.hash || '').replace('#', '')).toUpperCase();
     if (hash && d.states[hash]) stateSel.value = hash;
     redraw();
     if (stateSel.value) fitState();
