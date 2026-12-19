@@ -48,7 +48,12 @@ ALIASES = {
     'MN': {'twin cities': ['minneapolis', 'saint paul']},
     'MS': {'tougaloo': ['jackson']},
     'NJ': {'bergen county': ['hackensack'], 'essex county': ['newark'], 'northern new jersey': ['newark']},
-    'NY': {'new york': ['new york city'], 'flushing': ['new york city']},
+    'NY': {'new york': ['new york city'], 'flushing': ['new york city'], 'bronx': ['new york city'], 'st. albans': ['new york city'],
+           'saint albans': ['new york city'], 'rochdale village': ['new york city'], 'sprngfld gardens': ['new york city'],
+           'springfield gardens': ['new york city'], 'ithica': ['ithaca'], 'huntingtn station': ['huntington station'],
+           'rockville center': ['rockville centre'], 'wappingers fl': ['wappingers falls'], 'snyder': ['amherst'],
+           'ausable chasm': ['keeseville'], 'westchester county': ['white plains'], 'rockland county': ['new city'],
+           'suffolk county': ['riverhead'], 'chautauqua county': ['mayville']},
     'OR': {'corbett': ['gresham']},
     'PA': {'cheyney': ['west chester']},
     'SC': {'lowcountry': ['charleston'], 'st. helena island': ['beaufort']},
@@ -88,8 +93,11 @@ def points(code, place):
                 if len(found) == 3:
                     break
     if not found:
+        # The state's own name at the end of a place ("Westchester County, New York") is not the alias of the same name
+        # (December 19, 2026: every New York place that named no GeoNames city was landing on New York City).
+        bare = re.sub(r',\s*' + re.escape(state) + r'\s*$', '', low)
         for phrase, names in ALIASES.get(code, {}).items():
-            if re.search(r'(?<![\w\u02bb\u2018])' + re.escape(phrase) + r'\b', low):
+            if re.search(r'(?<![\w\u02bb\u2018])' + re.escape(phrase) + r'\b', bare):
                 found += [cities[n] for n in names if n in cities and cities[n] not in found]
     kept = []  # one point per city: a neighborhood named with its city ("Chicago (Englewood)") adds none
     for c in found:
