@@ -1,7 +1,7 @@
 """ZIP code points for the Near me map's "or ZIP code" box.
 
 Reads the Census Bureau's ZIP Code Tabulation Area gazetteer file (YYYY_Gaz_zcta_national.txt, tab-separated: GEOID,
-ALAND, AWATER, ALAND_SQMI, AWATER_SQMI, INTPTLAT, INTPTLONG) and writes one small file per three-digit ZIP prefix,
+ALAND, AWATER, ALAND_SQMI, AWATER_SQMI, INTPTLAT, INTPTLONG; the 2026 file is pipe-separated and adds GEOIDFQ) and writes one small file per three-digit ZIP prefix,
 assets/near/zip/NNN.json, mapping each five-digit ZIP to its internal point [lat, lon], so a phone downloads only the
 few kilobytes for the ZIP someone types. The lookup runs in the visitor's browser against this site's own copy;
 nothing is sent anywhere. assets/near/zip/source.json records the file and the date it was read.
@@ -30,7 +30,9 @@ def rows(path):
             text = z.read(name).decode('utf-8-sig')
     else:
         text = pathlib.Path(path).read_text(encoding='utf-8-sig')
-    reader = csv.reader(io.StringIO(text), delimiter='\t')
+    first = text.split('\n', 1)[0]
+    # Tab-separated through the 2025 files; the 2026 file is pipe-separated and adds GEOIDFQ.
+    reader = csv.reader(io.StringIO(text), delimiter='|' if first.count('|') > first.count('\t') else '\t')
     head = [c.strip() for c in next(reader)]
     HEAD[:] = head
     for r in reader:
