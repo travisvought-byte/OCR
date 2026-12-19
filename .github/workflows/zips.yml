@@ -1,0 +1,49 @@
+# Writes assets/near/zip/ from the Census Bureau's ZIP code gazetteer (scripts/zips.py), for the Near me map's ZIP code
+# box. The gazetteer comes out once a year, so this runs each October, by hand, and when the script changes; a run that
+# finds nothing new ends without a commit.
+name: ZIP code points
+
+on:
+  schedule:
+    - cron: '0 11 20 10 *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/zips.yml', 'scripts/zips.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zips-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the newest gazetteer and write the ZIP files
+        run: |
+          for y in $(seq "$(date +%Y)" -1 2023); do
+            url="https://www2.census.gov/geo/docs/maps-data/data/gazetteer/${y}_Gazetteer/${y}_Gaz_zcta_national.zip"
+            rm -f "$RUNNER_TEMP/zcta.zip"
+            # A year not out yet can answer with a page instead of the file, so only a real zip counts.
+            if curl -fsSL --retry 3 -o "$RUNNER_TEMP/zcta.zip" "$url" && unzip -l "$RUNNER_TEMP/zcta.zip" >/dev/null 2>&1; then
+              echo "Using $url"; unzip -l "$RUNNER_TEMP/zcta.zip"; break
+            fi
+            echo "Not usable: $url ($(stat -c %s "$RUNNER_TEMP/zcta.zip" 2>/dev/null || echo 0) bytes)"
+          done
+          test -s "$RUNNER_TEMP/zcta.zip"
+          python3 scripts/zips.py "$RUNNER_TEMP/zcta.zip" "$url"
+      - name: Commit if the points changed
+        run: |
+          git add assets/near/zip
+          # The read date alone is not a change worth a commit.
+          if git diff --cached -I '"read":' --quiet; then echo "No new ZIP points."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'ZIP code points for the Near me map, from the Census gazetteer'
+          branch="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git pull -q --rebase origin "$branch" && git push -q origin "HEAD:$branch" && exit 0; sleep 5; done
+          exit 1

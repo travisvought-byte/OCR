@@ -284,6 +284,8 @@ footer a:focus-visible{outline-color:var(--gold)}
 .near-items h3{margin:0 0 .2em;font-size:18px}
 .near-items p{margin:.2em 0;font-size:16px}
 .btn.sm{min-height:40px;padding:6px 12px;font-size:15px}
+.near-zip .zip-row{display:inline-flex;gap:6px}.near-zip input{width:6.5em;min-height:46px;font-size:1rem;padding:8px;border-radius:8px;border:1px solid #6f6a62;background:#fff;color:var(--ink)}
+.near-items .nopin{color:var(--mute);font-size:15px}.near-items li:has(.nopin){border-left-color:#8a857c}
 .pop-actions{display:flex;flex-wrap:wrap;gap:6px;margin:.5em 0 0}
 .leaflet-container{font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .leaflet-popup-content{margin:12px 14px}
