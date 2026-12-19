@@ -267,9 +267,7 @@ def mini_actions(r, up):
 def reg_card(r, up, h, irs):
     """A listing from the federal files (scripts/registry.py): compact, so a state's long list stays easy to scan.
     The name links to the group's own website when it has one that loads."""
-    ein_text = [irs['EIN'], f'{irs["EIN"][:2]}-{irs["EIN"][2:]}'] if irs else []
     where = address_of(r) or irs_mailing(r, irs) or r['place']
-    text = ' '.join([r['name'], r['place'], where, r['what']] + ein_text).lower()
     title = (f'<a href="{E(r["site"])}" rel="noopener">{E(r["name"])}</a>' if r.get('site') else E(r['name']))
     acts = []
     if r.get('phone'):
@@ -281,7 +279,7 @@ def reg_card(r, up, h, irs):
     if r.get('parent') and not r.get('site') and not r.get('phone'):
         acts.append(f'<a href="{E(r["parent"]["url"])}" rel="noopener">{icon("arrow", up, "ico tico")}{E(r["parent"]["name"][0].upper() + r["parent"]["name"][1:])} national website<span class="sr">, which lists chapters</span></a>')
     src_name = 'federal college directory' if r.get('reg') == 'college' else 'IRS exempt organizations file'
-    return (f'<article class="card mini reg" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+    return (f'<article class="card mini reg" id="r-{E(r["id"])}" data-area="{r["area"]}">'
             f'<{h}>{title}</{h}><p>{icon("pin", up, "ico tico")}{E(where)}</p><p>{E(r["what"])}</p>'
             + (f'<p class="actions">{" · ".join(acts)}</p>' if acts else '')
             + (irs_line(r, irs) if irs else f'<p class="checked">Checked {E(r["checked"])} · <a href="{E(r["source"])}" rel="noopener">{src_name}</a></p>')
@@ -293,12 +291,10 @@ def card(r, up='', level=3):
     irs = irs_of(r)
     if r.get('reg'):
         return reg_card(r, up, h, irs)
-    # The EIN is searchable with or without its dash.
-    ein_text = [irs['EIN'], f'{irs["EIN"][:2]}-{irs["EIN"][2:]}'] if irs else []
+    # Search reads the card's own text (assets/site.js), where the EIN shows with its dash; site.js adds it without.
     if is_business(r):
         kind = r['what'].split('. Listed')[0]
-        text = ' '.join([r['name'], r['place'], r['what']] + ein_text).lower()
-        return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+        return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}">'
                 f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
                 f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p>'
                 + mini_actions(r, up) + (irs_line(r, irs) if irs else '') + '</article>')
@@ -314,9 +310,8 @@ def card(r, up='', level=3):
     if directions(r):
         actions.append(f'<a class="btn line" href="{E(directions(r))}" rel="noopener">{icon("map", up)}Directions<span class="sr"> to {E(r["name"])}</span></a>')
     actions.append(f'<a class="btn line" href="{E(r["url"])}" rel="noopener">{icon("arrow", up)}Website<span class="sr"> for {E(r["name"])}</span></a>')
-    text = ' '.join([r['name'], r['place'], r['what'], r['who'], area] + ein_text).lower()
     mailing = irs_mailing(r, irs)
-    return (f'<article class="card g-{NEED[r["need"]]["group"]}" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
+    return (f'<article class="card g-{NEED[r["need"]]["group"]}" id="r-{E(r["id"])}" data-area="{r["area"]}">'
             f'<{h}>{E(r["name"])}</{h}><p class="tags">{tags}</p>'
             f'<p>{E(r["what"])}</p>'
             f'<dl>{f"<dt>Address</dt><dd>{E(address_of(r))}</dd>" if address_of(r) else ""}'
@@ -889,9 +884,9 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219b">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219c">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261219a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261219b" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -952,6 +947,10 @@ def build_home():
 <label for="c">Find your community</label>
 <div class="pick-row"><select id="c" name="c"><option value="">Pick a state, city or neighborhood</option>{options}</select>
 <button class="btn" type="submit">{icon("arrow")}Go</button></div></form>
+<form class="picker zipgo" action="near.html" method="get">
+<label for="hz">Or find groups near a ZIP code</label>
+<div class="pick-row"><input id="hz" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{{5}}" placeholder="43205" required>
+<button class="btn" type="submit">{icon("pin")}Find near me</button></div></form>
 <p class="stats"><span class="t"><strong>{count_all()}</strong> checked listings</span><span class="t"><strong>{len(CITIES) + len(COMMUNITIES)}</strong> community pages</span><span class="t"><strong>{len(STORIES)}</strong> stories</span><span class="t"><a href="states.html"><strong>{E(states_label())}</strong></a></span></p>
 <p class="cta"><a class="btn big" href="build.html">{icon("organize")}Build community</a> <a class="btn big line" href="help.html">{icon("heart")}Find help</a> <a class="btn big line" href="roots.html">{icon("tree")}Roots</a> <a class="btn big line" href="near.html">{icon("pin")}Near me</a></p></div>
 </section>
@@ -1235,6 +1234,9 @@ def nearby_block(key, up):
             f'<p>Other Afromaps city pages close to {E(CITY_NAME[key])}, with how many listings each has.</p><ul class="chips">{links}</ul></section>')
 
 
+CITIES_BY_KEY = {c[0]: c for c in CITIES}
+
+
 def build_communities():
     up = '../'
     for key, name, *_ in CITIES:
@@ -1249,6 +1251,7 @@ def build_communities():
                       f'<p>Want a page for your neighborhood in {E(name)}? <a href="{mail(f"Add a community page in {name}", "Neighborhood name:")}">Ask us to add it</a>.</p></section>')
         body = (f'<h1>{icon("city", up, "ico h1ico")}{E(name)}, Ohio</h1>'
                 f'<p class="lede">{E(CITY_LEDE.get(key, f"The groups, help and places in {name}, what is still missing, and how neighbors, nonprofits and leaders can back each other up."))}</p>'
+                + (near_cta('OH', name, up, (CITIES_BY_KEY[key][2], CITIES_BY_KEY[key][3])) if CITIES_BY_KEY[key][2] is not None else near_cta('OH', 'Ohio', up))
                 + comm_block + history_block(rows, name, up) + stories_block([x for x in STORIES if x['city'] == key], name, up) + top
                 + f'<section class="block" aria-labelledby="here-h"><h2 id="here-h">{icon("pin", up, "ico hico")}Already here ({len(rows)})</h2>'
                 f'<p>Every listing is checked against its own website or a government page.</p>{cards_by_need(rows, up)}</section>'
@@ -1618,9 +1621,10 @@ def plain_finder(label_id, hint):
             '<p class="count" role="status" aria-live="polite" data-count></p></form>')
 
 
-def near_cta(code, short, up):
-    """The way from a state or Ohio page to the Near me map, opened on that state."""
-    return (f'<p class="near-cta"><a class="btn" href="{up}near.html?st={code}">{icon("pin", up)}Closest to me in {E(short)}</a> '
+def near_cta(code, short, up, at=None):
+    """The way from a state, Ohio or city page to the Near me map, opened on that state (or centered on that city)."""
+    href = f'{up}near.html?st={code}' + (f'&amp;ll={at[0]:.4f},{at[1]:.4f}' if at else '')
+    return (f'<p class="near-cta"><a class="btn" href="{href}">{icon("pin", up)}{"See " + E(short) + " on the map" if at else "Closest to me in " + E(short)}</a> '
             f'<a class="btn line" href="{up}saved.html">{icon("heart", up)}My saved list</a> '
             '<span>On the map, type a ZIP code or share your location to see the closest groups first, with call and directions buttons. '
             'Tap Save on any listing to keep it on this phone or computer.</span></p>')
@@ -1867,7 +1871,7 @@ def near_points():
 
 NEAR_HEAD = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
              '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
-             '<script src="assets/near.js?v=20261219b" defer></script>')
+             '<script src="assets/near.js?v=20261219c" defer></script>')
 
 
 def near_block(data, h=2):

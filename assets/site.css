@@ -250,6 +250,8 @@ footer a:focus-visible{outline-color:var(--gold)}
 .picker label{display:block;font-weight:700;margin-bottom:6px}
 .pick-row{display:flex;gap:8px;flex-wrap:wrap}
 .pick-row select{flex:1 1 220px;min-width:0;max-width:100%;width:100%;min-height:46px;font-size:1rem;padding:8px;border-radius:8px;border:1px solid #6f6a62;background:#fff;color:var(--ink)}
+.pick-row input{flex:1 1 140px;min-width:0;max-width:12em;min-height:46px;font-size:1rem;padding:8px;border-radius:8px;border:1px solid #6f6a62;background:#fff;color:var(--ink)}
+.picker.zipgo{margin-top:.4em}
 .kente{height:16px;border-radius:4px;margin:18px 0 1.5em;background:repeating-linear-gradient(90deg,#0d0d0d 0 10px,#f6b400 10px 34px,#0b6e3a 34px 46px,#f6b400 46px 52px,#c8102e 52px 76px,#f6b400 76px 82px,#0b6e3a 82px 94px)}
 .how3{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .how3 li{background:#fff;border:1px solid var(--line);border-top:6px solid var(--green);border-radius:10px;padding:14px 16px;position:relative}

@@ -20,6 +20,13 @@
   var input = form.querySelector('input[type=search]');
   var count = form.querySelector('[data-count]');
   var sections = Array.prototype.slice.call(list.querySelectorAll('section'));
+  // What a card is searched by: its own words (the World page gives a keyword list instead), read once, before the
+  // Save and Share buttons go in. An EIN shows as 12-3456789 and is found without its dash too.
+  Array.prototype.forEach.call(list.querySelectorAll('.card'), function (card) {
+    if (card.hasAttribute('data-text')) return;
+    var t = card.textContent.replace(/\s+/g, ' ').toLowerCase();
+    card.setAttribute('data-text', t + ' ' + (t.match(/\b\d{2}-\d{7}\b/g) || []).map(function (e) { return e.replace('-', ''); }).join(' '));
+  });
 
   function area() {
     var checked = form.querySelector('input[name=area]:checked');
