@@ -27,7 +27,12 @@ jobs:
         run: |
           for y in $(seq "$(date +%Y)" -1 2023); do
             url="https://www2.census.gov/geo/docs/maps-data/data/gazetteer/${y}_Gazetteer/${y}_Gaz_zcta_national.zip"
-            if curl -fsSL --retry 3 -o "$RUNNER_TEMP/zcta.zip" "$url"; then echo "Using $url"; break; fi
+            rm -f "$RUNNER_TEMP/zcta.zip"
+            # A year not out yet can answer with a page instead of the file, so only a real zip counts.
+            if curl -fsSL --retry 3 -o "$RUNNER_TEMP/zcta.zip" "$url" && unzip -l "$RUNNER_TEMP/zcta.zip" >/dev/null 2>&1; then
+              echo "Using $url"; unzip -l "$RUNNER_TEMP/zcta.zip"; break
+            fi
+            echo "Not usable: $url ($(stat -c %s "$RUNNER_TEMP/zcta.zip" 2>/dev/null || echo 0) bytes)"
           done
           test -s "$RUNNER_TEMP/zcta.zip"
           python3 scripts/zips.py "$RUNNER_TEMP/zcta.zip" "$url"

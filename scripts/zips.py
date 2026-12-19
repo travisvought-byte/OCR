@@ -20,6 +20,7 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'assets' / 'near' / 'zip'
+HEAD = []
 
 
 def rows(path):
@@ -31,6 +32,7 @@ def rows(path):
         text = pathlib.Path(path).read_text(encoding='utf-8-sig')
     reader = csv.reader(io.StringIO(text), delimiter='\t')
     head = [c.strip() for c in next(reader)]
+    HEAD[:] = head
     for r in reader:
         yield dict(zip(head, (c.strip() for c in r)))
 
@@ -44,7 +46,7 @@ def main(path, source):
         lat, lon = float(r['INTPTLAT']), float(r['INTPTLONG'])
         by_prefix.setdefault(z[:3], {})[z] = [round(lat, 4), round(lon, 4)]
     if sum(len(v) for v in by_prefix.values()) < 30000:
-        sys.exit('Fewer than 30,000 ZIP codes: the file layout changed.')
+        sys.exit(f'Only {sum(len(v) for v in by_prefix.values())} ZIP codes read: the file layout changed. First columns: {HEAD}')
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob('[0-9][0-9][0-9].json'):
         if f.stem not in by_prefix:
