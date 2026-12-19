@@ -810,11 +810,16 @@ CRUMBS = {'states/': ('states.html', 'States'), 'city/': ('ohio.html', 'Ohio by 
           'world/': ('world.html', 'World')}
 
 
+# A page two folders down names the page above it too (a state's section page: States > New York > Join).
+CRUMB_MID = {}
+
+
 def breadcrumbs(path, title, canonical):
     """BreadcrumbList for pages one folder down, so search results can show Home > States > Tennessee."""
     for prefix, (href, label) in CRUMBS.items():
         if path.startswith(prefix):
-            items = [('Afromaps', SITE['base_url']), (label, SITE['base_url'] + href), (title.split(' | ')[0], canonical)]
+            mid = [(CRUMB_MID[path][1], SITE['base_url'] + CRUMB_MID[path][0])] if path in CRUMB_MID else []
+            items = [('Afromaps', SITE['base_url']), (label, SITE['base_url'] + href)] + mid + [(title.split(' | ')[0], canonical)]
             data = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                 {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(items, 1)]}
             text = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
@@ -852,8 +857,9 @@ def with_page_head(path, body, up):
         crumb = ''
         for prefix, (href, label) in CRUMBS.items():
             if path.startswith(prefix):
+                mid = f'<li><a href="{up}{CRUMB_MID[path][0]}">{E(CRUMB_MID[path][1])}</a></li>' if path in CRUMB_MID else ''
                 crumb = (f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{up}index.html">Afromaps</a></li>'
-                         f'<li><a href="{up}{href}">{E(label)}</a></li><li aria-current="page">{re.sub(r"<[^>]+>", "", m.group(1))}</li></ol></nav>')
+                         f'<li><a href="{up}{href}">{E(label)}</a></li>{mid}<li aria-current="page">{re.sub(r"<[^>]+>", "", m.group(1))}</li></ol></nav>')
         head = (f'<header class="phead">{crumb}{m.group(1)}{m.group(2) or ""}{m.group(3) or ""}'
                 f'<p class="listen">{listen_button(up, notes)}</p></header>')
         return head + note_block('page:' + path, up) + body[m.end():]
@@ -886,7 +892,7 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219e">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261219c" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261219d" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -1677,6 +1683,110 @@ def distance_ctl(short):
             f'<span class="dist-note">Puts the closest listings in {E(short)} first in each section. Your ZIP code and location stay in this browser.</span></fieldset>')
 
 
+# Heavy state pages (December 19, 2026: New York, Florida, Texas and Georgia weighed over 1 MB on phones). When a state's
+# listing cards come to more than STATE_SPLIT_AT bytes, each section with more than SPLIT_MIN listings shows its first
+# FULL_FIRST hand-checked listings as full cards and the rest as short lines (name, where, Call), and gets a section page
+# of its own (states/<state>/<section>.html) with every listing in it as a full card. The short lines keep their #r-
+# anchors, distance points and Call links on the state page, and its search reads states/<state>/find.json for the words
+# on the full cards, fetched only once someone searches. Nothing a visitor could find before is lost.
+STATE_SPLIT_AT = 300_000
+SPLIT_MIN = 10
+FULL_FIRST = 6
+_SPLIT = {}
+
+
+def state_parts(code):
+    """Each section of a state page, in page order: (need, hand-checked rows, federal-file rows)."""
+    rows = [dict(r, area=code) for r in RES[code]]
+    out = []
+    for g in GROUPS:
+        for n in NEEDS:
+            if n['group'] != g['key']:
+                continue
+            part = sorted([r for r in rows if r['need'] == n['key']], key=lambda r: (bool(r.get('reg')), bool(r.get('from')), r['name'].lower()))
+            if part:
+                out.append((n, [r for r in part if not r.get('reg')], [r for r in part if r.get('reg')]))
+    return out
+
+
+def split_needs(code):
+    """The sections of a heavy state page that get short lines and a section page of their own ({} for a light page),
+    each mapped to the ids of its listings that show only as short lines on the state page."""
+    if code not in _SPLIT:
+        parts = state_parts(code)
+        heavy = sum(len(card(r, '../', 4)) for _, mine, fed in parts for r in mine + fed) > STATE_SPLIT_AT
+        # The first FULL_FIRST listings (hand-checked first) stay full cards; the rest become short lines.
+        _SPLIT[code] = {n['key']: {r['id'] for r in (mine + fed)[FULL_FIRST:]}
+                        for n, mine, fed in parts if heavy and len(mine) + len(fed) > SPLIT_MIN}
+    return _SPLIT[code]
+
+
+def section_href(code, need):
+    """A state section page's path from the site root."""
+    return f'states/{STATES[code]["slug"]}/{need}.html'
+
+
+def listing_page(code, r):
+    """Where a state listing's full card is, from the site root: its section page when the state page shows it as a
+    short line, else the state page."""
+    if r.get('id') in split_needs(code).get(r['need'], ()):
+        return f'{section_href(code, r["need"])}#r-{r["id"]}'
+    return f'states/{STATES[code]["slug"]}.html#r-{r["id"]}'
+
+
+def state_row(r, code, need):
+    """One state listing as a short line: its name (to its full card on the section page), where it is, and a call link."""
+    irs = irs_of(r)
+    where = address_of(r) or irs_mailing(r, irs) or r['place']
+    call = f' <a class="rcall" href="tel:{tel(r["phone"])}">{E(r["phone"])}</a>' if r.get('phone') else ''
+    html = (f'<li class="card row" id="r-{E(r["id"])}"><a href="{STATES[code]["slug"]}/{need}.html#r-{E(r["id"])}">{E(r["name"])}</a>'
+            f' <span class="rwhere">{E(where)}</span>{call}</li>')
+    return with_ll(html, r, code)
+
+
+def find_words(r):
+    """The words of a listing's full card that its short line leaves out, for the state page's search (find.json)."""
+    irs = irs_of(r)
+    bits = [r['what'], r.get('who', ''), r.get('start', ''), r['place'], area_name(r['area']), irs_mailing(r, irs)]
+    if r.get('reg'):
+        bits.append('federal college directory' if r.get('reg') == 'college' else 'IRS exempt organizations file')
+    if irs:
+        ein = irs['EIN']
+        bits += [f'{ein[:2]}-{ein[2:]}', ein, irs.get('NAME', ''), f'NTEE code {irs.get("NTEE_CD", "")}']
+    return re.sub(r'\s+', ' ', ' '.join(b for b in bits if b)).lower()
+
+
+def state_cards(rows, code, up, level=4):
+    return '<div class="cards">' + ''.join(with_ll(card(r, up, level), r, code) for r in rows) + '</div>'
+
+
+def build_state_section(code, n, mine, fed):
+    """A heavy state's section page: every listing in the section as a full card, with search and Closest to you."""
+    up = '../../'
+    st = STATES[code]
+    name, short = st['name'], st.get('short', st['name'])
+    path = section_href(code, n['key'])
+    CRUMB_MID[path] = (f'states/{st["slug"]}.html', name)
+    others = ''.join(f'<li><a href="{up}{section_href(code, k)}">{E(NEED[k]["label"])}</a></li>' for k in split_needs(code) if k != n['key'])
+    body = (f'<h1>{icon(n["icon"], up, "ico h1ico")}{E(n["label"])} in {E(name)}</h1>'
+            f'<p class="lede">All {len(mine) + len(fed):,} listings in {E(n["label"])} for Black communities in {E(name)}, with each one\'s address, '
+            'phone, website and the source it was checked against. Tap Save on any listing to keep it on this phone or computer.</p>'
+            f'<p class="meta">Part of the <a href="{up}states/{st["slug"]}.html">{E(name)} page</a>, which has every section for {E(short)}.</p>'
+            + near_cta(code, short, up)
+            + plain_finder('find-h', 'Try: a city, a name, scholarship').replace('<p class="count"', distance_ctl(short) + '<p class="count"', 1)
+            + f'<div data-list><section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h2 class="sr" id="h-{n["key"]}">{E(n["label"])}</h2>'
+            + (state_cards(mine, code, up, 3) if mine else '')
+            + (f'<p class="fedhead">More from the IRS and federal college files ({len(fed):,})</p>' + state_cards(fed, code, up, 3) if fed else '')
+            + '</section></div>'
+            + f'<section class="panel" aria-labelledby="more-h"><h2 id="more-h">{icon("map", up, "ico hico")}More in {E(short)}</h2>'
+            f'<p><a href="{up}states/{st["slug"]}.html">Every section on the {E(name)} page</a>'
+            + (f', or another full list:</p><ul>{others}</ul>' if others else '.</p>') + '</section>'
+            + f'<section class="panel" aria-labelledby="add-h"><h2 id="add-h">{icon("mail", up, "ico hico")}Know a group in {E(short)} that belongs here?</h2>'
+            f'<p><a href="{up}add.html">Send it to us</a> or email <a href="{mail(f"New listing in {name}", "Group name, website, and what it does:")}">{E(SITE["email"])}</a>. Listings are free.</p></section>')
+    page(path, f'{n["label"]} in {name}: Black community groups and help | Afromaps',
+         f'{n["label"]} for Black communities in {name}: {len(mine) + len(fed)} checked listings with address, phone, website and source.', body)
+
+
 def build_state(code):
     up = '../'
     st = STATES[code]
@@ -1685,21 +1795,31 @@ def build_state(code):
     own = [r for r in rows if not r.get('from')]
     shared = [r for r in rows if r.get('from')]
     jump, sections = '', ''
+    split = split_needs(code)
+    parts = state_parts(code)
+    words = {}
     for g in GROUPS:
-        needs = [n for n in NEEDS if n['group'] == g['key']]
         inner = ''
-        for n in needs:
-            part = sorted([r for r in rows if r['need'] == n['key']], key=lambda r: (bool(r.get('reg')), bool(r.get('from')), r['name'].lower()))
-            if not part:
-                continue
-            jump += f'<li><a href="#{n["key"]}">{icon(n["icon"], up)}{E(n["label"])} <span class="count">({len(part)})</span></a></li>'
-            mine = [r for r in part if not r.get('reg')]
-            fed = [r for r in part if r.get('reg')]
-            inner += (f'<section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h3 class="sub" id="h-{n["key"]}">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3>'
-                      + ('<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in mine) + '</div>' if mine else '')
-                      + (f'<p class="fedhead">More from the IRS and federal college files ({len(fed):,})</p>'
-                         '<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in fed) + '</div>' if fed else '')
-                      + '</section>')
+        for n, mine, fed in (p for p in parts if p[0]['group'] == g['key']):
+            jump += f'<li><a href="#{n["key"]}">{icon(n["icon"], up)}{E(n["label"])} <span class="count">({len(mine) + len(fed)})</span></a></li>'
+            inner += f'<section id="{n["key"]}" aria-labelledby="h-{n["key"]}"><h3 class="sub" id="h-{n["key"]}">{icon(n["icon"], up, "ico")}{E(n["label"])}</h3>'
+            if n['key'] in split:
+                lines = split[n['key']]
+                full_mine = [r for r in mine if r['id'] not in lines]
+                full_fed = [r for r in fed if r['id'] not in lines]
+                short_rows = [r for r in mine + fed if r['id'] in lines]
+                words.update((r['id'], find_words(r)) for r in short_rows)
+                build_state_section(code, n, mine, fed)
+                inner += ((state_cards(full_mine, up=up, code=code) if full_mine else '')
+                          + ('<p class="fedhead">From the IRS and federal college files</p>' + state_cards(full_fed, code, up) if full_fed else '')
+                          + f'<p class="fedhead rowhead">{len(short_rows):,} more: tap a name for its address, website and source</p>'
+                          + '<ul class="cards rows">' + ''.join(state_row(r, code, n['key']) for r in short_rows) + '</ul>'
+                          + f'<p><a class="btn line" href="{st["slug"]}/{n["key"]}.html">{icon("arrow", up)}See all {len(mine) + len(fed):,} in {E(n["label"])} with full details</a></p>')
+            else:
+                inner += (('<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in mine) + '</div>' if mine else '')
+                          + (f'<p class="fedhead">More from the IRS and federal college files ({len(fed):,})</p>'
+                             '<div class="cards">' + ''.join(with_ll(card(r, up, 4), r, code) for r in fed) + '</div>' if fed else ''))
+            inner += '</section>'
         if inner:
             gl = {'build': 'Build community', 'help': 'Find help', 'roots': 'Roots: history and genealogy'}[g['key']]
             gi = {'build': 'organize', 'help': 'heart', 'roots': 'tree'}[g['key']]
@@ -1719,7 +1839,7 @@ def build_state(code):
             + near_cta(code, short, up)
             + f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship').replace('<p class="count"', distance_ctl(short) + '<p class="count"', 1)
-            + '<div data-list>' + sections + '</div>'
+            + (f'<div data-list data-more="{st["slug"]}/find.json">' if words else '<div data-list>') + sections + '</div>'
             + learn_panel(up, name)
             # The same state on the family's other free guides, in the same words on every guide (scripts/family_states.py,
             # December 10, 2026; it replaces the list built from data/state-guides.json).
@@ -1728,6 +1848,11 @@ def build_state(code):
             f'<p>National organizations serve {E(short)} too: see <a href="{up}build.html">Build community</a> and <a href="{up}help.html">Find help</a>.</p></section>'
             f'<section class="panel" aria-labelledby="add-h"><h2 id="add-h">{icon("mail", up, "ico hico")}Know a group in {E(short)} that belongs here?</h2>'
             f'<p><a href="{up}add.html">Send it to us</a> or email <a href="{mail(f"New listing in {name}", "Group name, website, and what it does:")}">{E(SITE["email"])}</a>. Listings are free.</p></section>')
+    if words:
+        out = ROOT / 'states' / st['slug'] / 'find.json'
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(words, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        WRITTEN.add(out.relative_to(ROOT).as_posix())
     page(f'states/{st["slug"]}.html', f'Black community groups and help in {name} | Afromaps',
          f'Community building and help for Black communities in {name}: {len(rows)} checked listings, from groups to join and land trusts to legal aid, health and school.', body)
 
@@ -1886,6 +2011,13 @@ def placed(r, pts):
     return [(lat, lon, extra, '') for lat, lon, extra in pts]
 
 
+def near_page(code, r):
+    """A state listing's page on the Near me map: its #r- anchor on the state page (near.js puts the state page in
+    front), or its section page when the state page shows it as a short line."""
+    page = listing_page(code, r)
+    return page[page.index('#'):] if page.startswith(f'states/{STATES[code]["slug"]}.html') else page
+
+
 def near_points():
     """Every listing that names a city. A listing whose street address data/sources/records.json has
     (scripts/addresses.py) gets a pin there (addr filled in). Owner rule: pins go on real street addresses, never city
@@ -1908,7 +2040,7 @@ def near_points():
     for code in STATE_CODES:
         for r in RES[code]:
             for lat, lon, _, addr in placed(r, PLACES.get(f'{code}|{r["place"]}', [])):
-                rows.append([round(lat, 5), round(lon, 5), r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], f'#r-{r["id"]}', code, addr])
+                rows.append([round(lat, 5), round(lon, 5), r['name'], r['need'], r['place'], tel(r['phone']) if r.get('phone') else '', r['url'], near_page(code, r), code, addr])
     rows.sort(key=lambda x: (x[8], x[2].lower()))
     states = {c: [STATES[c]['name'], f'states/{STATES[c]["slug"]}.html'] for c in STATE_CODES}
     states['OH'] = ['Ohio', 'ohio.html']
@@ -2001,11 +2133,16 @@ def remove_stale():
     """Delete pages in the generated folders that this build no longer makes,
     such as a country or business taken out of the data, so they stop being served."""
     for d in GENERATED_DIRS:
-        for f in sorted((ROOT / d).glob('*.html')):
+        # states/ also holds heavy states' section pages and search words, one folder down
+        found = list((ROOT / d).glob('*.html')) + (list((ROOT / d).glob('*/*.html')) + list((ROOT / d).glob('*/find.json')) if d == 'states' else [])
+        for f in sorted(found):
             rel = f.relative_to(ROOT).as_posix()
             if rel not in WRITTEN:
                 f.unlink()
                 print(f'Removed stale page {rel}')
+        for sub in sorted(x for x in (ROOT / d).iterdir() if x.is_dir()) if d == 'states' else []:
+            if not any(sub.iterdir()):
+                sub.rmdir()
 
 
 def build_learn():

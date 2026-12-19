@@ -106,12 +106,19 @@
         card.hidden = !ok;
         if (ok) visible++;
       });
-      // Hide sub-headings whose cards are all hidden
+      // Hide card grids with nothing showing, the line above each, and sub-headings with nothing showing under them
       section.querySelectorAll('.cards').forEach(function (grid) {
         var any = grid.querySelector('.card:not([hidden])');
         grid.hidden = !any;
         var head = grid.previousElementSibling;
-        if (head && head.matches('h3.sub')) head.hidden = !any;
+        if (head && head.matches('.fedhead')) head.hidden = !any;
+      });
+      section.querySelectorAll('h3.sub').forEach(function (h) {
+        var any = false;
+        for (var el = h.nextElementSibling; el && !el.matches('h3.sub'); el = el.nextElementSibling) {
+          if (el.matches('.cards') && !el.hidden) any = true;
+        }
+        h.hidden = !any;
       });
       section.querySelectorAll('.howto, .guide-note, .also, .lede').forEach(function (el) { el.hidden = filtering; });
       section.hidden = filtering && visible === 0;
@@ -124,9 +131,23 @@
     else count.textContent = shown + (shown === 1 ? ' listing shown' : ' listings shown') + (limit && center ? ' within ' + limit + ' miles of ' + centerLabel + '.' : '.') + near;
   }
 
-  input.addEventListener('input', run);
+  // A heavy state page shows most listings as short lines (name, where, Call); the other words on their full cards
+  // (what they do, who they serve, EIN) come from the page's find.json, fetched once, the first time someone searches.
+  var more = list.getAttribute('data-more'), moreAsked = false;
+  function loadMore() {
+    if (!more || moreAsked) return;
+    moreAsked = true;
+    fetch(more).then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (words) {
+      Array.prototype.forEach.call(list.querySelectorAll('.card.row[id]'), function (row) {
+        var w = words[row.id.slice(2)];
+        if (w) row.setAttribute('data-text', (row.getAttribute('data-text') || '') + ' ' + w);
+      });
+      run();
+    }).catch(function () { moreAsked = false; });
+  }
+  input.addEventListener('input', function () { if (input.value.trim()) loadMore(); run(); });
   form.addEventListener('change', run);
-  if (input.value) run();
+  if (input.value) { loadMore(); run(); }
 })();
 
 (function () {

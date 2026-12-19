@@ -91,12 +91,13 @@ expected = ({'index.html', 'build.html', 'help.html', 'roots.html', 'ohio.html',
             | {f'city/{key}.html' for key, *_ in build.CITIES}
             | {f'c/{c["slug"]}.html' for c in build.COMMUNITIES}
             | {f'b/{pg["slug"]}.html' for pg in build.BIZ_PAGES}
-            | {'states.html'} | {f'states/{build.STATES[c]["slug"]}.html' for c in build.STATE_CODES})
+            | {'states.html'} | {f'states/{build.STATES[c]["slug"]}.html' for c in build.STATE_CODES}
+            | {build.section_href(c, need) for c in build.STATE_CODES for need in build.split_needs(c)})
 if set(paths) != expected:
     fail(f'sitemap lists {sorted(paths)}, expected {sorted(expected)}')
 # No leftover pages: every page in the generated folders is one the build makes.
 for d in build.GENERATED_DIRS:
-    for f in sorted((ROOT / d).glob('*.html')):
+    for f in sorted((ROOT / d).glob('*.html')) + (sorted((ROOT / d).glob('*/*.html')) if d == 'states' else []):
         rel = f.relative_to(ROOT).as_posix()
         if rel not in expected:
             fail(f'{rel}: the build no longer makes this page; delete it')
@@ -216,6 +217,34 @@ for area, rows in build.RES.items():
                 fail(f'{r["id"]}: from_url is not https')
         if area == 'OH' and not any(i.endswith('-' + r['id']) for i in pages['ohio.html'].ids):
             fail(f'{r["id"]} is not on ohio.html')
+
+# Heavy state pages (over build.STATE_SPLIT_AT bytes of cards) show most listings as short lines: each one still keeps
+# its #r- anchor on the state page, links to its full card on its section page, and is found by the page's search
+# through find.json.
+for c in build.STATE_CODES:
+    slug = build.STATES[c]['slug']
+    split = build.split_needs(c)
+    words = json.loads((ROOT / 'states' / slug / 'find.json').read_text(encoding='utf-8')) if split else {}
+    for need, lines in split.items():
+        sec = build.section_href(c, need)
+        for r in build.RES[c]:
+            if r['need'] != need:
+                continue
+            if f'r-{r["id"]}' not in pages[sec].ids:
+                fail(f'{r["id"]} has no full card on {sec}')
+            if r['id'] in lines:
+                if f'{slug}/{need}.html#r-{r["id"]}' not in pages[f'states/{slug}.html'].hrefs:
+                    fail(f'{r["id"]}: its short line on states/{slug}.html does not link its full card')
+                if not words.get(r['id']):
+                    fail(f'{r["id"]}: no search words in states/{slug}/find.json')
+    if not split and (ROOT / 'states' / slug / 'find.json').exists():
+        fail(f'states/{slug}/find.json is left over from an earlier build')
+
+# Page weight on phones (December 19, 2026: New York, Florida, Texas and Georgia were over 1 MB, Ohio by city 1.3 MB).
+for name, p in pages.items():
+    limit = 600_000 if name.count('/') > 1 else 450_000
+    if (name.startswith('states/') or name == 'ohio.html') and len(p.text.encode('utf-8')) > limit:
+        fail(f'{name}: {len(p.text.encode("utf-8")):,} bytes, over {limit:,}; lower build.STATE_SPLIT_AT or show fewer full cards')
 
 # Every state with listings has a page, linked from the states index and the home page.
 for c in build.STATE_CODES:
