@@ -276,6 +276,9 @@ if 'p.addr ? L.circleMarker' not in (ROOT / 'assets' / 'near.js').read_text(enco
 for row in near['points']:
     if row[9] and not re.search(r'\d', row[9]):
         fail(f'near map: {row[2]} has an address with no street number: {row[9]}')
+zipdir = ROOT / 'assets' / 'near' / 'zip'
+if len(list(zipdir.glob('[0-9][0-9][0-9].json'))) < 800 or '43205' not in json.loads((zipdir / '432.json').read_text()):
+    fail('assets/near/zip/ is missing its ZIP code files (run the ZIP code points Action)')
 for name in ('index.html', 'near.html', 'about.html'):
     if re.search(r'center of the city', pages[name].text):
         fail(f'{name}: still says listings sit at a city center')
