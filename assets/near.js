@@ -162,7 +162,11 @@
     var hash = (m ? m[1] : (location.hash || '').replace('#', '')).toUpperCase();
     if (hash && d.states[hash]) stateSel.value = hash;
     redraw();
-    if (stateSel.value) fitState();
+    var ll = /[?&]ll=(-?\d+\.?\d*),(-?\d+\.?\d*)/.exec(location.search); // a city page opens the map on that city
+    if (ll) map.setView([parseFloat(ll[1]), parseFloat(ll[2])], 11);
+    else if (stateSel.value) fitState();
+    var zq = /[?&]zip=(\d{5})\b/.exec(location.search); // the home page's ZIP box sends near.html?zip=43205
+    if (zq && zipIn && !window.AfromapsNearPending) { zipIn.value = zq[1]; window.AfromapsNearPending = 'zip'; }
     mapEl.setAttribute('data-ready', '');
     var pending = window.AfromapsNearPending;
     window.AfromapsNearPending = null;

@@ -19,7 +19,7 @@
       l.href = 'assets/' + h;
       document.head.appendChild(l);
     });
-    var files = ['vendor/leaflet.js', 'vendor/leaflet.markercluster.js', 'near.js?v=20261219b'];
+    var files = ['vendor/leaflet.js', 'vendor/leaflet.markercluster.js', 'near.js?v=20261219c'];
     (function next(i) {
       if (i >= files.length) return;
       var s = document.createElement('script');
