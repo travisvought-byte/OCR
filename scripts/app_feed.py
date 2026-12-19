@@ -83,7 +83,7 @@ def regions(B):
         for r in B.RES[code]:
             row = _listing(B, r, code, B.PLACES.get(f'{code}|{r["place"]}', []))
             if r.get('id'):
-                row['page'] = f'{page}#r-{r["id"]}'
+                row['page'] = B.SITE['base_url'] + B.listing_page(code, dict(r, area=code))
             rows.append(row)
         out.append((code, B.STATES[code]['name'], 'state', page, rows))
     us = [_listing(B, r, 'US', []) for r in B.RES['US']]
