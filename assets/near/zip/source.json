@@ -1,0 +1,7 @@
+{
+ "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip",
+ "what": "U.S. Census Bureau gazetteer, ZIP Code Tabulation Areas: each ZIP code's internal point (INTPTLAT, INTPTLONG).",
+ "read": "2026-12-19",
+ "zips": 33791,
+ "files": 896
+}
