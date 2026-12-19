@@ -145,3 +145,117 @@
     show(on, true);
   });
 })();
+
+// Save and Share on every listing, and the My saved list page. A saved listing (its name, where it is, its page and its
+// call, directions and website links, all copied from the card) is kept only in this browser's localStorage; nothing is
+// sent anywhere. Share uses the phone's own share sheet, or copies the listing's link.
+(function () {
+  'use strict';
+  var KEY = 'afromaps-saved';
+  var css = document.querySelector('link[href*="assets/site.css"]');
+  var up = css ? css.getAttribute('href').split('assets/')[0] : '';
+  var live = document.createElement('p');
+  live.className = 'sr';
+  live.setAttribute('role', 'status');
+  document.body.appendChild(live);
+  function say(t) { live.textContent = ''; setTimeout(function () { live.textContent = t; }, 50); }
+  function read() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+  function write(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); return true; } catch (e) { return false; } }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function ico(name) { return '<svg class="ico" aria-hidden="true" focusable="false"><use href="' + up + 'assets/icons.svg#i-' + name + '"></use></svg>'; }
+  function link(card, re) {
+    var a = Array.prototype.filter.call(card.querySelectorAll('a[href]'), function (x) { return re.test(x.textContent); })[0];
+    return a ? a.href : '';
+  }
+  function info(card) {
+    var h = card.querySelector('h3, h4');
+    var name = h ? h.textContent.trim() : '';
+    var place = card.querySelector('.tag.place') || card.querySelector('p');
+    var tel = card.querySelector('a[href^="tel:"]');
+    var hl = h && h.querySelector('a');
+    return {
+      id: card.id, name: name, where: place ? place.textContent.trim() : '',
+      page: location.pathname + '#' + card.id, tel: tel ? tel.getAttribute('href') : '',
+      dir: link(card, /^\s*Directions/), web: link(card, /^\s*Website/) || (hl && /^https?:/.test(hl.getAttribute('href')) ? hl.href : '')
+    };
+  }
+  function shareLink(title, url) {
+    if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { say('Link copied.'); }, function () { window.prompt('Copy this link:', url); });
+    } else window.prompt('Copy this link:', url);
+  }
+
+  var cards = document.querySelectorAll('article.card[id]');
+  if (cards.length) {
+    var saved = {};
+    read().forEach(function (x) { saved[x.page] = 1; });
+    Array.prototype.forEach.call(cards, function (card) {
+      var h = card.querySelector('h3, h4');
+      if (!h) return;
+      var on = !!saved[location.pathname + '#' + card.id];
+      var p = document.createElement('p');
+      p.className = 'cardtools';
+      p.innerHTML = '<button type="button" class="tool" data-save aria-pressed="' + on + '">' + ico('heart') + '<span class="tl">' + (on ? 'Saved' : 'Save') + '</span>' +
+        '<span class="sr"> ' + esc(h.textContent.trim()) + '</span></button>' +
+        '<button type="button" class="tool" data-share>' + ico('share') + 'Share<span class="sr"> ' + esc(h.textContent.trim()) + '</span></button>';
+      card.appendChild(p);
+    });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-save], [data-share]') : null;
+      if (!b) return;
+      var card = b.closest('article.card');
+      if (!card) return;
+      var it = info(card);
+      if (b.hasAttribute('data-share')) { shareLink(it.name + ' | Afromaps', location.origin + it.page); return; }
+      var list = read().filter(function (x) { return x.page !== it.page; });
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      if (on) list.unshift(it);
+      if (!write(list)) { say('This browser is not letting the page save anything, so the list cannot be kept.'); return; }
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.querySelector('.tl').textContent = on ? 'Saved' : 'Save';
+      say(on ? it.name + ' saved to My saved list. ' + list.length + ' saved.' : it.name + ' taken off My saved list.');
+    });
+  }
+
+  var box = document.querySelector('[data-saved]');
+  if (!box) return;
+  var ol = box.querySelector('[data-saved-list]'), empty = box.querySelector('[data-saved-empty]'), tools = box.querySelector('[data-saved-tools]');
+  function draw() {
+    var list = read();
+    empty.hidden = list.length > 0;
+    tools.hidden = list.length === 0;
+    ol.innerHTML = list.map(function (x, i) {
+      var b = '<a class="btn sm" href="' + esc(x.page) + '">More<span class="sr"> about ' + esc(x.name) + '</span></a>';
+      if (x.tel) b += ' <a class="btn sm line" href="' + esc(x.tel) + '">Call<span class="sr"> ' + esc(x.name) + '</span></a>';
+      if (x.dir) b += ' <a class="btn sm line" href="' + esc(x.dir) + '" rel="noopener">Directions<span class="sr"> to ' + esc(x.name) + '</span></a>';
+      if (x.web) b += ' <a class="btn sm line" href="' + esc(x.web) + '" rel="noopener">Website<span class="sr"> for ' + esc(x.name) + '</span></a>';
+      b += ' <button type="button" class="btn sm line" data-remove="' + i + '">Remove<span class="sr"> ' + esc(x.name) + '</span></button>';
+      return '<li><h2><a href="' + esc(x.page) + '">' + esc(x.name) + '</a></h2>' + (x.where ? '<p>' + esc(x.where) + '</p>' : '') +
+        '<p class="pop-actions">' + b + '</p></li>';
+    }).join('');
+  }
+  box.addEventListener('click', function (e) {
+    var r = e.target.closest ? e.target.closest('[data-remove]') : null;
+    if (r) {
+      var list = read(), gone = list.splice(parseInt(r.getAttribute('data-remove'), 10), 1)[0];
+      write(list);
+      draw();
+      say((gone ? gone.name : 'Listing') + ' taken off your list. ' + list.length + ' left.');
+      var next = ol.querySelector('[data-remove]');
+      (next || box.querySelector('a')).focus();
+      return;
+    }
+    if (e.target.closest && e.target.closest('[data-saved-share]')) {
+      var text = read().map(function (x) { return x.name + ': ' + location.origin + x.page; }).join('\n');
+      if (navigator.share) navigator.share({ title: 'My Afromaps list', text: text }).catch(function () {});
+      else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { say('List copied.'); });
+      else window.prompt('Copy your list:', text);
+    }
+  });
+  draw();
+})();

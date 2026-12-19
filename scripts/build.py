@@ -13,6 +13,7 @@ import math
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from family_states import state_section  # noqa: E402
@@ -218,6 +219,13 @@ def tel(phone):
     return '+' + digits
 
 
+def directions(r):
+    """A directions link for a listing whose street address is on file (data/sources/records.json), else ''. The map
+    app reads the name and address; nothing about the visitor goes with it."""
+    addr = address_of(r)
+    return f'https://www.google.com/maps/dir/?api=1&destination={quote(r["name"] + ", " + addr)}' if addr else ''
+
+
 def records(need, area=None, primary_only=True):
     out = []
     for a in (('OH', 'US') if area is None else (area,)):
@@ -246,6 +254,16 @@ def is_business(r):
     return r['need'] == 'shop' and 'Listed as Black-owned' in r['what']
 
 
+def mini_actions(r, up):
+    """Call and Directions for a compact business card, when its phone or street address is on file."""
+    acts = []
+    if r.get('phone'):
+        acts.append(f'<a href="tel:{tel(r["phone"])}">{icon("phone", up, "ico tico")}{E(r["phone"])}</a>')
+    if directions(r):
+        acts.append(f'<a href="{E(directions(r))}" rel="noopener">{icon("map", up, "ico tico")}Directions<span class="sr"> to {E(r["name"])}</span></a>')
+    return f'<p class="actions">{" · ".join(acts)}</p>' if acts else ''
+
+
 def reg_card(r, up, h, irs):
     """A listing from the federal files (scripts/registry.py): compact, so a state's long list stays easy to scan.
     The name links to the group's own website when it has one that loads."""
@@ -256,6 +274,8 @@ def reg_card(r, up, h, irs):
     acts = []
     if r.get('phone'):
         acts.append(f'<a href="tel:{tel(r["phone"])}">{icon("phone", up, "ico tico")}{E(r["phone"])}</a>')
+    if directions(r):
+        acts.append(f'<a href="{E(directions(r))}" rel="noopener">{icon("map", up, "ico tico")}Directions<span class="sr"> to {E(r["name"])}</span></a>')
     if r.get('site'):
         acts.append(f'<a href="{E(r["site"])}" rel="noopener">{icon("arrow", up, "ico tico")}Website<span class="sr"> for {E(r["name"])}</span></a>')
     if r.get('parent') and not r.get('site') and not r.get('phone'):
@@ -280,7 +300,8 @@ def card(r, up='', level=3):
         text = ' '.join([r['name'], r['place'], r['what']] + ein_text).lower()
         return (f'<article class="card mini" id="r-{E(r["id"])}" data-area="{r["area"]}" data-text="{E(text)}">'
                 f'<{h}><a href="{E(up + "b/" + PAGE_FOR_LISTING[r["id"]] + ".html") if r["id"] in PAGE_FOR_LISTING else E(r["url"])}" rel="noopener">{E(r["name"])}</a></{h}>'
-                f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p>' + (irs_line(r, irs) if irs else '') + '</article>')
+                f'<p>{E(kind)} · {E(address_of(r) or r["place"].split(",")[0])}</p>'
+                + mini_actions(r, up) + (irs_line(r, irs) if irs else '') + '</article>')
     area = area_name(r['area'])
     tcls = {'OH': 'oh', 'US': 'us'}.get(r['area'], 'st')
     tags = (f'<span class="tag {tcls}">{E(area)}</span>'
@@ -290,6 +311,8 @@ def card(r, up='', level=3):
         actions.append(f'<a class="btn" href="{up}b/{PAGE_FOR_LISTING[r["id"]]}.html">{icon("pin", up)}Afromaps page</a>')
     if r.get('phone'):
         actions.append(f'<a class="btn" href="tel:{tel(r["phone"])}">{icon("phone", up)}Call {E(r["phone"])}</a>')
+    if directions(r):
+        actions.append(f'<a class="btn line" href="{E(directions(r))}" rel="noopener">{icon("map", up)}Directions<span class="sr"> to {E(r["name"])}</span></a>')
     actions.append(f'<a class="btn line" href="{E(r["url"])}" rel="noopener">{icon("arrow", up)}Website<span class="sr"> for {E(r["name"])}</span></a>')
     text = ' '.join([r['name'], r['place'], r['what'], r['who'], area] + ein_text).lower()
     mailing = irs_mailing(r, irs)
@@ -759,7 +782,7 @@ PLEDGE = ('Money raised through Afromaps stays in the community where it was rai
 NAV = [('build.html', 'Build community'), ('help.html', 'Find help'), ('roots.html', 'Roots'), ('learn.html', 'Learn and build'),
        ('near.html', 'Near me'), ('states.html', 'States'), ('ohio.html', 'Ohio by city'), ('world.html', 'World'),
        ('start-a-nonprofit.html', 'Start a nonprofit'), ('events.html', 'Events'), ('give.html', 'Give local'), ('grow.html', 'Make it work'),
-       ('about.html', 'About')]
+       ('saved.html', 'My saved list'), ('about.html', 'About')]
 NAV_MAIN = 6  # the first six show in the header; the rest sit under "More"
 RELATED = ' · '.join(f'<a href="{url}">{E(name)}</a> ({E(who)})' for name, url, who in GUIDES.values())
 
@@ -866,9 +889,9 @@ def page(path, title, description, body, noindex=False, head='', tiles=False):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(SITE['base_url'])}assets/share.png">
 <meta name="theme-color" content="#0d0d0d">
 {structured_data(path, title, description, canonical)}{breadcrumbs(path, title, canonical)}
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219a">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css?v=20261219b">
 {('<script>' + GC_CONFIG + '</script>') if SHARED_COUNTER else ''}<script data-goatcounter="{E(SITE['counter'])}" async src="https://gc.zgo.at/count.js"></script>
-<script src="{up}assets/site.js?v=20261209a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
+<script src="{up}assets/site.js?v=20261219a" defer></script><script src="{up}assets/read.js?v=20261207b" defer></script>{head}</head>
 <body><a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="{up}index.html">{icon("map", up, "ico bico")}{E(SITE['name'])}</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main">
@@ -1067,6 +1090,7 @@ def build_ohio():
                         + (f'<p>{E(note)}</p>' if note else '') + (f'<p><a class="btn line" href="city/{key}.html">{icon("community")}Open the {E(name)} community page</a></p>' if key not in ('statewide', 'elsewhere') else '') + inner + '</section>')
     body = (f'<div class="split"><div><h1>{icon("city", "", "ico h1ico")}Ohio by city</h1>'
             f'<p class="lede">Ohio is the Heart of America: shaped like a heart, and sitting right where one would be. Every Ohio listing is here, grouped by the city it serves, with community-building first. Groups that serve several cities show up under each one.</p>'
+            + near_cta('OH', 'Ohio', '') +
             f'<nav class="jump" aria-label="Cities"><ul>{jump}</ul></nav></div><div class="hero-map small">{ohio_map()}</div></div>'
             + finder('finder-h').replace('<label><input type="radio" name="area" value="US"> National</label>', '')
             + '<div data-list>' + ''.join(sections) + '</div>'
@@ -1594,6 +1618,14 @@ def plain_finder(label_id, hint):
             '<p class="count" role="status" aria-live="polite" data-count></p></form>')
 
 
+def near_cta(code, short, up):
+    """The way from a state or Ohio page to the Near me map, opened on that state."""
+    return (f'<p class="near-cta"><a class="btn" href="{up}near.html?st={code}">{icon("pin", up)}Closest to me in {E(short)}</a> '
+            f'<a class="btn line" href="{up}saved.html">{icon("heart", up)}My saved list</a> '
+            '<span>On the map, type a ZIP code or share your location to see the closest groups first, with call and directions buttons. '
+            'Tap Save on any listing to keep it on this phone or computer.</span></p>')
+
+
 def build_state(code):
     up = '../'
     st = STATES[code]
@@ -1633,6 +1665,7 @@ def build_state(code):
                'each has filed with the IRS since 2022 and has a website that loads or a phone number, or is a chapter of a national '
                'Black organization whose national website points people to chapters. They come after the hand-checked listings in each section and are rebuilt every month.</p>'
                if REGISTRY.get(code, {}).get('n') else '')
+            + near_cta(code, short, up)
             + f'<nav class="jump" aria-label="Sections on this page"><ul>{jump}</ul></nav>'
             + plain_finder('find-h', 'Try: land trust, legal aid, scholarship')
             + '<div data-list>' + sections + '</div>'
@@ -1834,7 +1867,7 @@ def near_points():
 
 NEAR_HEAD = ('<link rel="stylesheet" href="assets/vendor/leaflet.css"><link rel="stylesheet" href="assets/vendor/markercluster.css">'
              '<script src="assets/vendor/leaflet.js" defer></script><script src="assets/vendor/leaflet.markercluster.js" defer></script>'
-             '<script src="assets/near.js?v=20261219a" defer></script>')
+             '<script src="assets/near.js?v=20261219b" defer></script>')
 
 
 def near_block(data, h=2):
@@ -1884,6 +1917,22 @@ def build_near():
     page('near.html', 'Black community groups and help near you, on a map | Afromaps',
          f'A free map of {n} checked Black community groups and help across the U.S.: share your location or pick a state to see the closest ones.',
          body, head=NEAR_HEAD, tiles=True)
+
+
+def build_saved():
+    """My saved list: the listings someone tapped Save on, kept in their own browser (assets/site.js). Nothing is sent
+    anywhere, so the page is built empty and filled in the browser."""
+    body = (f'<h1>{icon("heart", "", "ico h1ico")}My saved list</h1>'
+            '<p class="lede">The listings you saved, on this phone or computer. Tap Save on any listing on a state, city or Ohio page to add it here.</p>'
+            '<p class="meta">Your list stays in this browser: nothing is stored on our side or sent anywhere. Clearing your browser data clears it.</p>'
+            '<div class="saved" data-saved><p class="note" data-saved-empty>Nothing saved yet. Find a listing on a '
+            '<a href="states.html">state page</a>, <a href="ohio.html">Ohio by city</a> or the <a href="near.html">Near me map</a>, then tap Save.</p>'
+            '<ol class="saved-list" data-saved-list></ol>'
+            f'<p class="cta" data-saved-tools hidden><button type="button" class="btn line" data-print>{icon("papers")}Print my list</button> '
+            f'<button type="button" class="btn line" data-saved-share>{icon("share")}Share my list</button> '
+            '<span class="sr" role="status" data-saved-say></span></p></div>'
+            '<noscript><p>Saving listings needs JavaScript.</p></noscript>')
+    page('saved.html', 'My saved list | Afromaps', 'The Afromaps listings you saved in this browser.', body, noindex=True)
 
 
 def build_sitemap():
@@ -1952,6 +2001,7 @@ def main():
     build_about()
     build_404()
     build_near()
+    build_saved()
     build_sitemap()
     remove_stale()
     sys.path.insert(0, str(Path(__file__).resolve().parent))
