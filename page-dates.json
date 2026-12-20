@@ -1,6 +1,6 @@
 {
 "about.html":{
-"sha256":"2699a1acc8d5a6aedda9805b677e1cfc9e3501a6b448434d4402c161e1a9267b",
+"sha256":"e37a4b5923b096aef0d225dd418fdf5e7c670ed3d007bd255f820f4569bcd03b",
 "date":"2026-12-20"
 },
 "add.html":{
@@ -372,7 +372,7 @@
 "date":"2026-12-20"
 },
 "index.html":{
-"sha256":"8ea98374d343ccfda890c62394d11f7180a133431718408787ab89d35ca8e7b1",
+"sha256":"211bbbfe646509bc0cacd86c85058a76b8e76eaced01e5e03ff52e6bf7c1e562",
 "date":"2026-12-20"
 },
 "learn.html":{
@@ -380,7 +380,7 @@
 "date":"2026-12-19"
 },
 "near.html":{
-"sha256":"db73c27cebcf23b4862b2cc8fa540863a38d9211e28605d6b969681fc3fe2597",
+"sha256":"3ac22e42c67b33a29b6f3cab8b58bd248286069d04ece1d15a701b36bdfac1a9",
 "date":"2026-12-20"
 },
 "ohio.html":{
@@ -396,7 +396,7 @@
 "date":"2026-12-19"
 },
 "states.html":{
-"sha256":"78c20f0c1655958b0f4dc4c5ebbc36b79daf5616dba0d63f653d4813c4dadef3",
+"sha256":"bf5b44d73fbd9df91c0c10fa909b5be494f4ab7b4e0fbb80ea5e1b57bfe13f55",
 "date":"2026-12-20"
 },
 "states/alabama.html":{
@@ -484,7 +484,7 @@
 "date":"2026-12-20"
 },
 "states/connecticut.html":{
-"sha256":"817401b4f809cd6520617158da6293bba210c5003d6e22d19f67e7454953b659",
+"sha256":"1843e8becb3e865a28ddf26795916082b54ea5162b868ce81392ec0ee4f3d199",
 "date":"2026-12-20"
 },
 "states/delaware.html":{
@@ -624,7 +624,7 @@
 "date":"2026-12-19"
 },
 "states/indiana.html":{
-"sha256":"37e214ca9e9f5e27e9742a8e58b47ba0d607fe4a25604dc2ac71d1cc4447c591",
+"sha256":"da361a0d6c0c3f71f9c39636a63e6afdc0d7e16f39f45ce8609326bebefc16e7",
 "date":"2026-12-20"
 },
 "states/iowa.html":{
@@ -640,7 +640,7 @@
 "date":"2026-12-20"
 },
 "states/louisiana.html":{
-"sha256":"2ed38fb22e18d1d9dd254468aa95d885d02bc0404e8c6e5b931e5e32473abd0f",
+"sha256":"b0d5203bbd95c384102d02249b4be7ebd37e1b3d04a2e77465434725e716c4ed",
 "date":"2026-12-20"
 },
 "states/louisiana/business.html":{
@@ -656,7 +656,7 @@
 "date":"2026-12-20"
 },
 "states/louisiana/health.html":{
-"sha256":"55e4b3bc115e92999756a27aa24dd18cefac94be055d081db9b03cb8df56c612",
+"sha256":"40cde5876bbde4a63c5aaa599a590ee55f9f8f4803685500567feae2dec97935",
 "date":"2026-12-20"
 },
 "states/louisiana/join.html":{
@@ -748,11 +748,11 @@
 "date":"2026-12-20"
 },
 "states/michigan.html":{
-"sha256":"13e460590087545522548f48f777df7fb767ba32b02a846d483f788cb25c63f7",
+"sha256":"764ce4e34f0132b372e7f74c90f78d4d96b73c62b3c233ac78fd41150cab3c66",
 "date":"2026-12-20"
 },
 "states/michigan/aid.html":{
-"sha256":"60f7e5a495d3863f1d2e82118997aeac571076dedada3aeb39e7d2d275143d3f",
+"sha256":"c5f18ad789ebd88ebfd8deb531ee0ff225b063c4d705017b479595c2450442b8",
 "date":"2026-12-20"
 },
 "states/michigan/business.html":{
@@ -764,7 +764,7 @@
 "date":"2026-12-20"
 },
 "states/michigan/health.html":{
-"sha256":"e5ce4bd6f3aaee4e3a54e596a72c4e8d25a2597af65a13d52ecf847f57b6a9a6",
+"sha256":"6575c3f2adc06344cc2eb759958117f5c3385013848f378b51289be36f3416aa",
 "date":"2026-12-20"
 },
 "states/michigan/join.html":{
@@ -1000,7 +1000,7 @@
 "date":"2026-12-20"
 },
 "states/south-carolina.html":{
-"sha256":"cc91d214e07426642ae6f33f8c021e016c410528c8b6ec764ead8ac81031a59b",
+"sha256":"04628487bd12c2c1d5114ed71f85102db783fafabfb513e33238d0f906167ccb",
 "date":"2026-12-20"
 },
 "states/south-carolina/business.html":{

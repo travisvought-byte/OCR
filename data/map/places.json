@@ -1950,6 +1950,13 @@
 "Torrington"
 ]
 ],
+"CT|Wallingford, Connecticut": [
+[
+41.457,
+-72.8232,
+"Wallingford"
+]
+],
 "CT|Waterbury, Connecticut": [
 [
 41.5581,
@@ -7022,6 +7029,13 @@
 "East Lansing"
 ]
 ],
+"MI|Escanaba, Michigan": [
+[
+45.7452,
+-87.0646,
+"Escanaba"
+]
+],
 "MI|Farmingtn HLS, Michigan": [],
 "MI|Flint, Michigan": [
 [
@@ -7230,6 +7244,7 @@
 "Schoolcraft"
 ]
 ],
+"MI|Southeast Michigan": [],
 "MI|Southfield, Michigan": [
 [
 42.4734,
@@ -7239,6 +7254,13 @@
 ],
 "MI|St. CLR Shores, Michigan": [],
 "MI|Statewide": [],
+"MI|Taylor, Michigan": [
+[
+42.2409,
+-83.2696,
+"Taylor"
+]
+],
 "MI|Univeristy Center, Michigan": [],
 "MI|Van Buren TWP, Michigan": [],
 "MI|Vandalia, Michigan": [],

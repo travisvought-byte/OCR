@@ -4000,5 +4000,202 @@
   "url": "https://thearetha.com/",
   "source": "https://visitdetroit.com/things-to-do/detroit-concerts-music/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "mi-lakeshore-legal-aid",
+  "name": "Lakeshore Legal Aid",
+  "place": "Southeast Michigan",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm, serving Michigan since 1966, giving free civil legal help to people with low income, older adults and survivors of domestic violence and sexual assault: advice, documents, negotiation, mediation and court representation. It runs the statewide Counsel and Advocacy Law Line (CALL).",
+  "who": "Low-income people, older adults and survivors with a civil legal problem",
+  "start": "Call (888) 783-8190 or apply online through the Guide to Legal Help at michiganlegalhelp.org.",
+  "phone": "888-783-8190",
+  "url": "https://lakeshorelegalaid.org/",
+  "source": "https://lakeshorelegalaid.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mi-legal-aid-of-western-michigan",
+  "name": "Legal Aid of Western Michigan",
+  "place": "Grand Rapids, Michigan",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free legal advice and representation with housing, family, consumer and government benefits problems, with offices in Grand Rapids, Kalamazoo, Holland, Muskegon and St. Joseph serving 17 counties. Interpreters are free.",
+  "who": "Low-income people in western Michigan with a civil legal problem",
+  "start": "Use the I Need Help page on the site.",
+  "url": "https://lawestmi.org/",
+  "source": "https://lawestmi.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "25 Division Ave S, Ste 300",
+   "city": "Grand Rapids",
+   "state": "MI",
+   "zip": "49503"
+  }
+ },
+ {
+  "id": "mi-legal-services-of-eastern-michigan",
+  "name": "Legal Services of Eastern Michigan",
+  "place": "Flint, Michigan",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit that gives free civil legal help to low-income people, working on the causes and effects of poverty.",
+  "who": "Low-income people in eastern Michigan with a civil legal problem",
+  "start": "Call 1-800-322-4512.",
+  "phone": "800-322-4512",
+  "url": "https://www.lsem-mi.org/",
+  "source": "https://www.lsem-mi.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mi-legal-services-of-south-central-michigan",
+  "name": "Legal Services of South Central Michigan (Michigan Advocacy Program)",
+  "place": "Ypsilanti, Michigan",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal advice and representation for low-income people, families and older adults in Barry, Branch, Calhoun, Clinton, Eaton, Hillsdale, Ingham, Jackson, Lenawee, Livingston, Monroe, Shiawassee and Washtenaw counties, with offices in Ypsilanti, Battle Creek, Jackson, Lansing and Monroe and online intake for record expungement and Medicaid help. Part of the Michigan Advocacy Program.",
+  "who": "Low-income people and older adults in south central Michigan",
+  "start": "Call the office for your county, Monday to Friday, 9 a.m. to 5 p.m. (Washtenaw: (734) 665-6181), or use the online forms for expungement or Medicaid.",
+  "phone": "734-665-6181",
+  "url": "https://lsscm.org/",
+  "source": "https://lsscm.org/how-to-get-help",
+  "checked": "2026-12-01",
+  "given_address": {
+   "street": "15 S. Washington Street",
+   "city": "Ypsilanti",
+   "state": "MI",
+   "zip": "48197"
+  }
+ },
+ {
+  "id": "mi-legal-services-of-northern-michigan",
+  "name": "Legal Services of Northern Michigan",
+  "place": "Escanaba, Michigan",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm, since 1966, giving free civil legal help in the Upper Peninsula and northern Lower Peninsula: protection orders and family cases for survivors, eviction and foreclosure, debt and consumer problems, elder law, public benefits and school discipline and special education. Offices in Alpena, Escanaba, Gaylord, Houghton, Marquette, Sault Ste. Marie and Traverse City.",
+  "who": "Low-income residents and adults 60 and older in northern Michigan",
+  "start": "Call the office that serves the county where your case is, or your home county; Ogemaw, Iosco, Oscoda, Gogebic and Ontonagon counties call (800) 872-8432.",
+  "url": "https://www.lsnm.org/",
+  "source": "https://www.lsnm.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "504 Ludington St.",
+   "city": "Escanaba",
+   "state": "MI",
+   "zip": "49829"
+  }
+ },
+ {
+  "id": "mi-gleaners-community-food-bank",
+  "name": "Gleaners Community Food Bank of Southeastern Michigan",
+  "place": "Taylor, Michigan",
+  "need": "aid",
+  "also": [],
+  "what": "The southeast Michigan food bank, working with more than 300 pantry partners, with centers in Taylor, Detroit and Howell and Fresh! by Gleaners in Warren.",
+  "who": "Anyone in southeast Michigan who needs food",
+  "start": "Find a partner pantry or mobile distribution at pantrynet.org or by calling 2-1-1. Main office: 866-453-2637.",
+  "phone": "866-453-2637",
+  "url": "https://www.gcfb.org/",
+  "source": "https://www.gcfb.org/about-us/contact-us/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "21405 Trolley Industrial Drive",
+   "city": "Taylor",
+   "state": "MI",
+   "zip": "48180"
+  }
+ },
+ {
+  "id": "mi-food-bank-of-eastern-michigan",
+  "name": "Food Bank of Eastern Michigan",
+  "place": "Flint, Michigan",
+  "need": "aid",
+  "also": [],
+  "what": "The Flint food bank, with mobile distributions and partner pantries and soup kitchens across eastern and northeast Michigan, and Bridge Card (SNAP) outreach.",
+  "who": "Anyone in eastern Michigan who needs food",
+  "start": "Use Find Food on the site, or call (810) 239-4441.",
+  "phone": "810-239-4441",
+  "url": "https://www.fbem.org/",
+  "source": "https://www.fbem.org/contact/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2300 Lapeer Road",
+   "city": "Flint",
+   "state": "MI",
+   "zip": "48503"
+  }
+ },
+ {
+  "id": "mi-feeding-america-west-michigan",
+  "name": "Feeding America West Michigan",
+  "place": "Kentwood, Michigan",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 40 counties of West Michigan and the Upper Peninsula, with a pantry finder that searches pantries, food clubs, meal sites and mobile pantries by county, ZIP and day.",
+  "who": "Anyone in West Michigan or the Upper Peninsula who needs food",
+  "start": "Search the Find Food page by ZIP or county, and confirm times with the pantry before you go.",
+  "url": "https://www.feedwm.org/",
+  "source": "https://www.feedwm.org/findfood/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mi-michigan-211",
+  "name": "Michigan 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "The statewide 211 service that connects people to local help with utilities, food, clothing, transportation, housing and more.",
+  "who": "Anyone in Michigan who needs help and does not know where to start",
+  "start": "Dial 211 or 844-875-9211, text your ZIP code to 898211, or search on the site.",
+  "phone": "844-875-9211",
+  "url": "https://www.mi211.org/",
+  "source": "https://www.mi211.org/get-help",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mi-department-of-civil-rights",
+  "name": "Michigan Department of Civil Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing",
+   "school"
+  ],
+  "what": "The state civil rights agency, which investigates discrimination in employment, education, housing, public accommodation, public service and law enforcement, by race (including hair texture and protective hairstyles), color, religion, national origin, age, sex, disability, sexual orientation, gender identity, arrest history and more. Contact it within 180 days.",
+  "who": "Anyone in Michigan treated unfairly at work, in housing, at school, by a business or by police",
+  "start": "File through the MDCR Public Portal, or call 1-800-482-3604 (313-456-3700; Michigan Relay 711). Virtual intake on Zoom is Mondays 8 a.m. to noon and Wednesdays 1 to 4 p.m.",
+  "phone": "800-482-3604",
+  "url": "https://www.michigan.gov/mdcr",
+  "source": "https://www.michigan.gov/mdcr/enforcement/investigation",
+  "checked": "2026-12-13"
+ },
+ {
+  "id": "mi-office-of-equity-and-minority-health",
+  "name": "Office of Equity and Minority Health (MDHHS)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health department office that tracks health disparities and works with community groups on health equity for African Americans, American Indians and Alaska Natives, Arab and Chaldean Americans, Asian Americans and Pacific Islanders, and Hispanics and Latinos.",
+  "who": "Michiganders and community groups working on health gaps",
+  "start": "See its programs and health equity reports on the page.",
+  "url": "https://michigan.gov/mdhhs/keep-mi-healthy/multihealth/about-oemh",
+  "source": "https://michigan.gov/mdhhs/keep-mi-healthy/multihealth/about-oemh",
+  "checked": "2026-12-20"
  }
 ]

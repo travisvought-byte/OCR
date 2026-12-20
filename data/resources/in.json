@@ -2387,5 +2387,129 @@
    "state": "IN",
    "zip": "46208"
   }
+ },
+ {
+  "id": "in-indiana-legal-services",
+  "name": "Indiana Legal Services",
+  "place": "Indianapolis, Indiana",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal advice and representation for eligible low-income Hoosiers, with offices in Indianapolis, Bloomington, Lafayette, Evansville, Merrillville, Fort Wayne, New Albany and South Bend. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Hoosiers with a civil legal problem",
+  "start": "Apply online at the Apply Now link, or call 1-844-243-8570, Monday to Thursday, 10 a.m. to 2 p.m. Eastern. If you are unsure whether you qualify, apply anyway.",
+  "phone": "844-243-8570",
+  "url": "https://www.indianalegalservices.org/",
+  "source": "https://indianalegalservices.org/apply",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1200 Madison Ave, Suite 300",
+   "city": "Indianapolis",
+   "state": "IN",
+   "zip": "46225"
+  }
+ },
+ {
+  "id": "in-gleaners-food-bank-of-indiana",
+  "name": "Gleaners Food Bank of Indiana",
+  "place": "Indianapolis, Indiana",
+  "need": "aid",
+  "also": [],
+  "what": "The Indianapolis food bank, working with about 300 partner agencies across 21 counties, mainly in central and southeastern Indiana, with pantries and mobile distributions.",
+  "who": "Anyone in central and southeastern Indiana who needs food",
+  "start": "Use the Find Food tool at gleaners.org/findhelp or dial 2-1-1.",
+  "phone": "317-925-0191",
+  "url": "https://www.gleaners.org/",
+  "source": "https://www.gleaners.org/?p=15290",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3737 Waldemere Ave.",
+   "city": "Indianapolis",
+   "state": "IN",
+   "zip": "46241"
+  }
+ },
+ {
+  "id": "in-community-harvest-food-bank",
+  "name": "Community Harvest Food Bank of Northeast Indiana",
+  "place": "Fort Wayne, Indiana",
+  "need": "aid",
+  "also": [],
+  "what": "The Fort Wayne food bank serving nine northeast Indiana counties, with Farm Wagon and Saturday Helping Hands distributions. No sign-up or voucher is needed.",
+  "who": "Anyone in northeast Indiana who needs food",
+  "start": "Go to a Farm Wagon or Saturday Helping Hands distribution (arrive 15 minutes early), or call (260) 447-3696.",
+  "phone": "260-447-3696",
+  "url": "https://www.communityharvest.org/",
+  "source": "https://www.communityharvest.org/get-help/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "in-indiana-211",
+  "name": "Indiana 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential referral service of the Family and Social Services Administration, open 24 hours, that connects people in all 92 counties with local health and human services.",
+  "who": "Anyone in Indiana who needs help and does not know where to start",
+  "start": "Dial 211 or 866-211-9966, text your ZIP code to 898-211, or search by ZIP at in211.communityos.org.",
+  "phone": "866-211-9966",
+  "url": "https://www.in.gov/fssa/indiana-211",
+  "source": "https://www.in.gov/fssa/indiana-211",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "in-civil-rights-commission",
+  "name": "Indiana Civil Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing",
+   "school"
+  ],
+  "what": "The state agency that takes discrimination complaints in employment, housing, education, public accommodations and credit, by race, color, national origin, ancestry, religion, sex and disability. Filing is free. Housing complaints are due within one year; others within 180 days.",
+  "who": "Anyone in Indiana treated unfairly at work, in housing, at school, by a business or by a lender",
+  "start": "File online, by phone at 317-232-2600, by mail or in person.",
+  "phone": "317-232-2600",
+  "url": "https://www.in.gov/icrc/",
+  "source": "https://www.in.gov/icrc/file-a-discrimination-complaint/how-to-file",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "100 N. Senate Ave., Room N300",
+   "city": "Indianapolis",
+   "state": "IN",
+   "zip": "46204"
+  }
+ },
+ {
+  "id": "in-fssa-benefits-portal",
+  "name": "FSSA Benefits Portal (SNAP and TANF)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The Family and Social Services Administration's online portal for SNAP food assistance and other benefits, run by the Division of Family Resources through county offices.",
+  "who": "Indiana families who need food or cash help",
+  "start": "Apply online at fssabenefits.in.gov, at a local DFR office, or call 800-403-0864.",
+  "phone": "800-403-0864",
+  "url": "https://fssabenefits.in.gov/bp/#/",
+  "source": "https://www.in.gov/fssa/dfr/snap-food-assistance/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "in-office-of-minority-health",
+  "name": "Office of Minority Health (Indiana Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health department office that works on health disparities among minority populations in Indiana, coordinating community programs and publishing an annual Indiana Minority Health Report.",
+  "who": "Hoosiers and community groups working on health gaps",
+  "start": "See its programs and reports on the page.",
+  "url": "https://www.in.gov/health/minority-health/about-office-of-minority-health",
+  "source": "https://www.in.gov/health/minority-health/about-office-of-minority-health",
+  "checked": "2026-12-20"
  }
 ]

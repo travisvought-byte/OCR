@@ -3950,5 +3950,98 @@
   "url": "https://www.tonimorrisonsociety.org/mitchelville.html",
   "source": "https://www.hiltonheadisland.org/gullah",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "sc-south-carolina-legal-services",
+  "name": "South Carolina Legal Services",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for eligible low-income South Carolinians: consumer and finance, education, elder law, employment, family law and orders of protection, health, housing, public benefits, immigration and tax. It does not handle criminal cases.",
+  "who": "Low-income South Carolinians with a civil legal problem",
+  "start": "Call statewide intake toll-free at 1-888-346-5592 (803-744-9430 in the Columbia area), Monday to Thursday, 9 a.m. to 6 p.m., or apply online at lawhelp.org/sc/online-intake.",
+  "phone": "888-346-5592",
+  "url": "https://sclegal.org/",
+  "source": "https://sclegal.org/services/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "sc-harvest-hope-food-bank",
+  "name": "Harvest Hope Food Bank",
+  "place": "Columbia, South Carolina",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 20 South Carolina counties, with centers in Columbia, Florence and Greenville. No appointment is needed at its partner pantries.",
+  "who": "Anyone in its 20 counties who needs food",
+  "start": "Go to a partner pantry in your county during its hours (call first), and bring a picture ID with your current address and birthdates for your household. Midlands 803-254-4432, Pee Dee 843-661-0826, Upstate 864-281-3995.",
+  "phone": "803-254-4432",
+  "url": "https://www.harvesthope.org/",
+  "source": "https://www.harvesthope.org/get-help",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2220 Shop Road",
+   "city": "Columbia",
+   "state": "SC",
+   "zip": "29201"
+  }
+ },
+ {
+  "id": "sc-lowcountry-food-bank",
+  "name": "Lowcountry Food Bank",
+  "place": "Charleston, South Carolina",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for South Carolina's 10 coastal counties, with food centers in Charleston, Early Branch and Myrtle Beach, a pantry finder, a distribution calendar and SNAP and WIC information.",
+  "who": "Anyone in coastal South Carolina who needs food",
+  "start": "Use Find a Pantry Near You on the site, or call the Charleston center at (843) 747-8146, Early Branch at (843) 589-4118 or Myrtle Beach at (843) 448-0341.",
+  "phone": "843-747-8146",
+  "url": "https://lowcountryfoodbank.org/",
+  "source": "https://lowcountryfoodbank.org/addresources/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2864 Azalea Dr.",
+   "city": "Charleston",
+   "state": "SC",
+   "zip": "29405"
+  }
+ },
+ {
+  "id": "sc-human-affairs-commission",
+  "name": "South Carolina Human Affairs Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state civil rights agency that takes discrimination complaints under the South Carolina Human Affairs Law, including job discrimination by race, color, religion, age, sex, pregnancy, national origin and disability, and housing discrimination. You have 180 days from the act to file with it.",
+  "who": "Anyone in South Carolina treated unfairly at work or in housing",
+  "start": "Fill out the online intake questionnaire, or call (803) 737-7800 (711 Relay). Visits are by appointment or walk-in.",
+  "phone": "803-737-7800",
+  "url": "https://schac.sc.gov/",
+  "source": "https://schac.sc.gov/node/63",
+  "checked": "2026-11-30",
+  "given_address": {
+   "street": "8301 Parklane Rd, 2nd Floor",
+   "city": "Columbia",
+   "state": "SC",
+   "zip": "29223"
+  }
+ },
+ {
+  "id": "sc-dss-benefits",
+  "name": "South Carolina DSS benefits (SNAP and TANF)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The Department of Social Services, which runs SNAP food benefits, TANF cash help and child care assistance through county offices and its online benefits portal.",
+  "who": "South Carolina families who need food, cash or child care help",
+  "start": "Apply online through the DSS benefits portal, or call the DSS Connect Call Center at (800) 616-1309.",
+  "phone": "800-616-1309",
+  "url": "https://www.dss.sc.gov/assistance-programs/snap/",
+  "source": "https://dss.sc.gov/contact-dss/",
+  "checked": "2026-12-20"
  }
 ]

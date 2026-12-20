@@ -4346,5 +4346,168 @@
    "city": "Baton Rouge",
    "state": "LA"
   }
+ },
+ {
+  "id": "la-southeast-louisiana-legal-services",
+  "name": "Southeast Louisiana Legal Services",
+  "place": "Hammond, Louisiana",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income people in 22 parishes of southeast Louisiana, including Orleans, Jefferson, East Baton Rouge, St. Tammany, Tangipahoa, Terrebonne and Lafourche, with offices in Covington, Hahnville and Hammond. Emergencies it names include domestic violence, evictions and urgent legal deadlines. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of the parishes it serves with a civil legal problem",
+  "start": "Apply online from the site (not for emergencies), or call 1-844-244-7871 and leave your name, phone number, parish and a short description; staff call back within two business days. In an emergency, call the office closest to you.",
+  "phone": "844-244-7871",
+  "url": "https://slls.org/",
+  "source": "https://slls.org/?p=18",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "la-acadiana-legal-service-corporation",
+  "name": "Acadiana Legal Service Corporation",
+  "place": "Lafayette, Louisiana",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A civil legal aid program with offices in Lafayette, Lake Charles, Alexandria, Monroe, Shreveport and Natchitoches. It runs a Foreclosure Prevention Program with the Louisiana Housing Corporation and Louisiana Bar Foundation and offers free online legal help by answering a few questions. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Louisianans in its service area with a civil legal problem",
+  "start": "Start with the free online legal assistance questions on the site.",
+  "url": "https://www.la-law.org/",
+  "source": "https://www.la-law.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "la-second-harvest-food-bank",
+  "name": "Second Harvest Food Bank of Greater New Orleans and Acadiana",
+  "place": "New Orleans, Louisiana",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 23 parishes of south Louisiana, working through more than 500 partner pantries and programs, with offices in New Orleans and Lafayette and branches in Houma and Lake Charles. Each partner pantry runs its own sign-up.",
+  "who": "Anyone in its south Louisiana service area who needs food",
+  "start": "Find the nearest pantry on the map at no-hunger.org/map or call 2-1-1. For general questions call (504) 734-1322; in the Lafayette area call (337) 232-4357.",
+  "phone": "504-734-1322",
+  "url": "https://no-hunger.org/",
+  "source": "https://no-hunger.org/contact-us/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "700 Edwards Avenue",
+   "city": "New Orleans",
+   "state": "LA",
+   "zip": "70123"
+  }
+ },
+ {
+  "id": "la-greater-baton-rouge-food-bank",
+  "name": "Greater Baton Rouge Food Bank",
+  "place": "Baton Rouge, Louisiana",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 11 parishes: Ascension, Assumption, East Baton Rouge, East Feliciana, Iberville, Livingston, Pointe Coupee, St. Helena, St. James, West Baton Rouge and West Feliciana.",
+  "who": "Anyone in those 11 parishes who needs food",
+  "start": "Call (225) 359-9940 to learn which food help you qualify for; outside business hours, dial 2-1-1.",
+  "phone": "225-359-9940",
+  "url": "https://brfoodbank.org/",
+  "source": "https://brfoodbank.org/about-us/faqs/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "10600 S. Choctaw Drive",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70815"
+  }
+ },
+ {
+  "id": "la-food-bank-of-central-louisiana",
+  "name": "Food Bank of Central Louisiana",
+  "place": "Alexandria, Louisiana",
+  "need": "aid",
+  "also": [],
+  "what": "The Alexandria food bank, with an agency locator for nearby pantries and mobile pantries for rural parts of central Louisiana. Its drive-thru distribution runs Monday to Friday, 8 a.m. to noon and 1 to 3 p.m.",
+  "who": "Anyone in central Louisiana who needs food",
+  "start": "Use the pantry locator or mobile pantry schedule on the Find Food page, or call (318) 445-2773. Bring a photo ID and know your household size and income.",
+  "phone": "318-445-2773",
+  "url": "https://www.fbcenla.org/",
+  "source": "https://fbcenla.squarespace.com/find-food",
+  "checked": "2026-11-13",
+  "given_address": {
+   "street": "3223 Baldwin Ave.",
+   "city": "Alexandria",
+   "state": "LA",
+   "zip": "71301"
+  }
+ },
+ {
+  "id": "la-louisiana-211",
+  "name": "Louisiana 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "The statewide 211 network, run by eight nonprofits, that connects people in all 64 parishes to local help with food, housing, health, disaster recovery and more.",
+  "who": "Anyone in Louisiana who needs help and does not know where to start",
+  "start": "Dial 211, text your ZIP code to 898-211, or search on the site.",
+  "url": "https://www.louisiana211.org/",
+  "source": "https://www.louisiana211.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "la-commission-on-human-rights",
+  "name": "Louisiana Commission on Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work"
+  ],
+  "what": "The state agency that enforces Louisiana discrimination laws covering race, color, national origin, age, sex, pregnancy, religion, sickle cell trait and disability, in work, public accommodations, and banking and lending.",
+  "who": "Anyone in Louisiana treated unfairly at work, by a business or by a lender",
+  "start": "File online at humanrights.la.gov/file-complaint, or call 225-342-6969 (TTY 1-888-248-0859).",
+  "phone": "225-342-6969",
+  "url": "https://humanrights.la.gov/",
+  "source": "https://humanrights.la.gov/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1001 N. 23rd Street, Suite 268",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
+ },
+ {
+  "id": "la-cafe-benefits-portal",
+  "name": "LA CAFE (Louisiana DCFS customer portal)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The Department of Children and Family Services portal for SNAP food benefits, FITAP cash help, child care assistance (CCAP), the Kinship Care Subsidy Program and child support: apply online, send reports and renewals, upload documents and check your case.",
+  "who": "Louisiana families who need food, cash or child care help",
+  "start": "Apply or manage your case in the portal, or call 225-342-6700, Monday to Friday, 8 a.m. to 5 p.m.",
+  "phone": "225-342-6700",
+  "url": "https://sspweb.ie.dcfs.la.gov/selfservice/jsp/selfservice/Home.jsp",
+  "source": "https://sspweb.ie.dcfs.la.gov/customerhelp/ssp/en_robohelp/ACFAQ.htm",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "la-bureau-of-minority-health-access",
+  "name": "Bureau of Minority Health Access (Louisiana Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health office that works to reduce health disparities among underserved Louisianans: minority health data, cultural competency standards, information and referral, and campaigns such as Lift Up Louisiana Month each April.",
+  "who": "Louisianans and community groups working on health gaps",
+  "start": "Call 225-342-4886.",
+  "phone": "225-342-4886",
+  "url": "https://ldh.la.gov/bureau-of-minority-health-access",
+  "source": "https://ldh.la.gov/bureau-of-minority-health-access",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "628 North 4th Street",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "zip": "70802"
+  }
  }
 ]

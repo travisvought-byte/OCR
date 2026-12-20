@@ -1703,5 +1703,79 @@
   "url": "https://thefairfieldcountylinks.org/",
   "source": "https://thefairfieldcountylinks.org/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ct-statewide-legal-services",
+  "name": "Statewide Legal Services of Connecticut (CT Legal Aid)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal advice and referrals for low-income people with civil problems: family, public benefits, housing and unemployment, and (online only) bankruptcy, debt and consumer cases. It does not handle criminal or immigration cases. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Connecticut residents with a civil legal problem",
+  "start": "Call the legal aid hotline at 1-800-453-3320 or apply online at apply.slsct.org. Facing eviction or loss of a Section 8 subsidy: call 1-800-559-1565.",
+  "phone": "800-453-3320",
+  "url": "https://slsct.org/",
+  "source": "https://slsct.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ct-connecticut-foodshare",
+  "name": "Connecticut Foodshare",
+  "place": "Wallingford, Connecticut",
+  "need": "aid",
+  "also": [],
+  "what": "Connecticut's food bank, with a mobile food pantry locator and a pantry locator run with 211 CT.",
+  "who": "Anyone in Connecticut who needs food",
+  "start": "Use the Mobile Food Pantry Locator or Pantry Locator on the Find Food page, or call 203-469-5000.",
+  "phone": "203-469-5000",
+  "url": "https://ctfoodshare.org/",
+  "source": "https://ctfoodshare.org/find-food",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2 Research Parkway",
+   "city": "Wallingford",
+   "state": "CT",
+   "zip": "06492"
+  }
+ },
+ {
+  "id": "ct-commission-on-human-rights-and-opportunities",
+  "name": "Connecticut Commission on Human Rights and Opportunities (CHRO)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state civil rights agency that takes discrimination complaints in employment, housing, public accommodations and credit, with regional offices in Hartford, Bridgeport, Waterbury and Norwich and a Housing Discrimination Unit (860-541-3403). File within 300 days.",
+  "who": "Anyone in Connecticut treated unfairly at work, in housing, by a business or by a lender",
+  "start": "Request an intake appointment online, or call 860-541-3400 (toll-free in Connecticut 800-477-5737).",
+  "phone": "860-541-3400",
+  "url": "https://portal.ct.gov/chro",
+  "source": "https://portal.ct.gov/chro/about-us/contact-offices",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "450 Columbus Boulevard, Suite 2",
+   "city": "Hartford",
+   "state": "CT",
+   "zip": "06103"
+  }
+ },
+ {
+  "id": "ct-dss-connect",
+  "name": "ConneCT (Connecticut DSS benefits)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "The Department of Social Services online application for SNAP food benefits, cash help, HUSKY health care, heating and utility help, child support and more.",
+  "who": "Connecticut residents who need food, cash, health care or heating help",
+  "start": "Apply online through ConneCT, mail Form W-1E, or visit a DSS resource center. For HUSKY A, B and D only, call Access Health at 1-855-805-4325.",
+  "url": "https://www.connect.ct.gov/access/jsp/access/Home.jsp",
+  "source": "https://portal.ct.gov/dss/how-to-apply",
+  "checked": "2026-12-20"
  }
 ]
