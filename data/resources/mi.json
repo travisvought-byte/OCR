@@ -4027,9 +4027,10 @@
   ],
   "what": "A nonprofit law firm giving free legal advice and representation with housing, family, consumer and government benefits problems, with offices in Grand Rapids, Kalamazoo, Holland, Muskegon and St. Joseph serving 17 counties. Interpreters are free.",
   "who": "Low-income people in western Michigan with a civil legal problem",
-  "start": "Use the I Need Help page on the site.",
+  "start": "Call the office for the county where your case is (or where you live): the Grand Rapids office at 616-774-0672 covers Ionia, Kent, Lake, Mecosta, Montcalm, Newaygo and Osceola; other counties' numbers are on the I Need Help page. Lines are open weekdays 8:30 a.m. to noon and 1 to 4:30 p.m. You can also apply online through MichiganLegalHelp.org's guide to legal help.",
+  "phone": "616-774-0672",
   "url": "https://lawestmi.org/",
-  "source": "https://lawestmi.org/",
+  "source": "https://lawestmi.org/location/grand-rapids-2/",
   "checked": "2026-12-20",
   "given_address": {
    "street": "25 Division Ave S, Ste 300",

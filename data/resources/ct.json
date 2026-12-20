@@ -1777,5 +1777,22 @@
   "url": "https://www.connect.ct.gov/access/jsp/access/Home.jsp",
   "source": "https://portal.ct.gov/dss/how-to-apply",
   "checked": "2026-12-20"
+ },
+ {
+  "id": "ct-211-connecticut",
+  "name": "211 Connecticut",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential, multilingual service open 24 hours a day that helps people find health and human services across Connecticut, with an eligibility screener for state and federal programs, child care search and Section 8 waitlist notices. A program of United Way of Connecticut, supported by the state.",
+  "who": "Anyone in Connecticut who needs help and does not know where to start",
+  "start": "Dial 211 (1-800-203-1234 from outside Connecticut; 711 for relay), or search by need and ZIP code on the site.",
+  "phone": "800-203-1234",
+  "url": "https://www.211ct.org/",
+  "source": "https://www.211ct.org/",
+  "checked": "2026-12-20"
  }
 ]

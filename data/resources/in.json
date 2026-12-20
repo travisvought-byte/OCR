@@ -2511,5 +2511,25 @@
   "url": "https://www.in.gov/health/minority-health/about-office-of-minority-health",
   "source": "https://www.in.gov/health/minority-health/about-office-of-minority-health",
   "checked": "2026-12-20"
+ },
+ {
+  "id": "in-food-bank-of-northwest-indiana",
+  "name": "Food Bank of Northwest Indiana",
+  "place": "Merrillville, Indiana",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Lake and Porter counties, with a network of partner pantries (free grocery stores) open to anyone in need, a weekly Mobile Market, order-ahead food lockers and SNAP sign-up help.",
+  "who": "Anyone in Lake or Porter County who needs food",
+  "start": "Find a pantry on the Pantry Locator map at foodbanknwi.org/pantrylocator, or call 219-980-1777.",
+  "phone": "219-980-1777",
+  "url": "https://foodbanknwi.org/",
+  "source": "https://www.foodbanknwi.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "6490 Broadway",
+   "city": "Merrillville",
+   "state": "IN",
+   "zip": "46410"
+  }
  }
 ]

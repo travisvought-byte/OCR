@@ -4043,5 +4043,22 @@
   "url": "https://www.dss.sc.gov/assistance-programs/snap/",
   "source": "https://dss.sc.gov/contact-dss/",
   "checked": "2026-12-20"
+ },
+ {
+  "id": "sc-south-carolina-211",
+  "name": "South Carolina 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential service open 24 hours every day that connects people anywhere in South Carolina to health and social services for everyday needs and non-emergency crises. Run by the United Way Association of South Carolina.",
+  "who": "Anyone in South Carolina who needs help and does not know where to start",
+  "start": "Dial 211 or 866-892-9211, text your ZIP code to 211-211, or search all resources on the site.",
+  "phone": "866-892-9211",
+  "url": "https://www.sc211.org/",
+  "source": "https://www.sc211.org/",
+  "checked": "2026-12-20"
  }
 ]

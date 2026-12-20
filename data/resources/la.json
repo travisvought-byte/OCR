@@ -4509,5 +4509,39 @@
    "state": "LA",
    "zip": "70802"
   }
+ },
+ {
+  "id": "la-food-bank-of-northwest-louisiana",
+  "name": "Food Bank of Northwest Louisiana",
+  "place": "Shreveport, Louisiana",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Caddo, Bossier, Webster, Claiborne, Bienville, Red River and DeSoto parishes, supplying about 150 community and faith-based partners such as church pantries, soup kitchens, shelters and schools.",
+  "who": "Anyone in those seven northwest Louisiana parishes who needs food",
+  "start": "Call (318) 675-2400, Monday to Friday 8 a.m. to 3:30 p.m., to be pointed to a partner pantry near you.",
+  "phone": "318-675-2400",
+  "url": "https://www.foodbanknla.org/",
+  "source": "https://www.foodbanknla.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "285 Mt. Zion Rd.",
+   "city": "Shreveport",
+   "state": "LA",
+   "zip": "71106"
+  }
+ },
+ {
+  "id": "la-food-bank-of-northeast-louisiana",
+  "name": "Food Bank of Northeast Louisiana",
+  "place": "Monroe, Louisiana",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 12 northeast Louisiana parishes: Caldwell, East Carroll, Franklin, Jackson, Lincoln, Madison, Morehouse, Ouachita, Richland, Tensas, Union and West Carroll. Food goes out through partner pantries and drive-thru mobile pantries, first come, first served; it does not deliver. It also helps with SNAP sign-up, and people 60 and over may qualify for a monthly senior food box.",
+  "who": "Anyone in those 12 parishes who needs food",
+  "start": "Use the pantry locator on the Find Food Now page (filter by parish) and call the pantry to confirm its hours, or call the food bank at (318) 322-3567. Bring a photo ID and a utility bill on your first visit.",
+  "phone": "318-322-3567",
+  "url": "https://foodbanknela.org/",
+  "source": "https://foodbanknela.org/find-food-now/",
+  "checked": "2026-12-20"
  }
 ]
