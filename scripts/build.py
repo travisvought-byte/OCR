@@ -2195,6 +2195,8 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import app_feed  # the phone app's offline download (app/v1/), always in step with the pages
     app_feed.write(sys.modules[__name__])
+    import sitemap_lastmod  # last: each page's lastmod is the day its file last changed (page-dates.json)
+    sitemap_lastmod.stamp(ROOT)
     print(f'Built {len(PAGES) + 1} pages from {count_all()} listings.')
 
 
