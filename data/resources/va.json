@@ -3915,5 +3915,298 @@
    "state": "VA",
    "zip": "22903"
   }
+ },
+ {
+  "id": "va-blue-ridge-legal-services",
+  "name": "Blue Ridge Legal Services",
+  "place": "Roanoke, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit legal aid society giving free civil legal help to low-income residents of the Shenandoah Valley and Roanoke Valley, from offices in Winchester, Harrisonburg, Lexington and Roanoke. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of the Shenandoah and Roanoke valleys who pass its intake screening",
+  "start": "Call 1-866-534-5243 (it routes you to the office for your area) or apply online any time from the How to Apply page. With a court date under two weeks away, call or visit an office.",
+  "phone": "866-534-5243",
+  "url": "https://www.brls.org/",
+  "source": "https://brls.org/eligibility-how-to-apply-for-services/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "va-central-virginia-legal-aid-society",
+  "name": "Central Virginia Legal Aid Society",
+  "place": "Richmond, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Lawyers giving free civil legal services and legal education to qualifying low-income people, from offices in Richmond, Charlottesville and Petersburg. Funded by the federal Legal Services Corporation.",
+  "who": "Qualifying low-income residents of Central Virginia",
+  "start": "Call Richmond 804-648-1012 (toll free 800-868-1012), Petersburg 804-862-1100 or Charlottesville 434-296-8851, or see Get Help on the site.",
+  "phone": "804-648-1012",
+  "url": "https://cvlas.org/",
+  "source": "https://cvlas.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "115 S. 15th Street, Suite 400",
+   "city": "Richmond",
+   "state": "VA",
+   "zip": "23219"
+  }
+ },
+ {
+  "id": "va-legal-aid-society-of-eastern-virginia",
+  "name": "Legal Aid Society of Eastern Virginia",
+  "place": "Norfolk, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free help in civil matters to qualifying low-income residents of Hampton Roads and eastern Virginia. It does not take criminal, traffic, medical malpractice, immigration or personal injury cases. Funded by the federal Legal Services Corporation.",
+  "who": "Qualifying low-income residents of Hampton Roads and eastern Virginia",
+  "start": "Call the Community Support Team at 757-827-5078 (Monday, Tuesday, Thursday and Friday, 9 a.m. to 1 p.m.), walk in to an office, or use the web application on the site for non-emergency matters.",
+  "phone": "757-827-5078",
+  "url": "https://www.laseva.org/",
+  "source": "https://www.laseva.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "125 St. Paul's Blvd., Ste. 400",
+   "city": "Norfolk",
+   "state": "VA",
+   "zip": "23510"
+  }
+ },
+ {
+  "id": "va-legal-services-of-northern-virginia",
+  "name": "Legal Services of Northern Virginia",
+  "place": "Fairfax, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free civil legal services to low-income, older and disabled residents of Northern Virginia, from offices in Arlington, Fairfax, Alexandria, Prince William, Loudoun, Route 1 and Fredericksburg. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income, older and disabled residents of Northern Virginia who pass its eligibility screening",
+  "start": "Call intake at 703.778.6800 or use Apply For Services on the site.",
+  "phone": "703-778-6800",
+  "url": "https://www.lsnv.org/",
+  "source": "https://www.lsnv.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "va-southwest-virginia-legal-aid-society",
+  "name": "Southwest Virginia Legal Aid Society",
+  "place": "Marion, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal services for low-income families in 17 counties and four small cities of southwestern Virginia. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income families in southwestern Virginia",
+  "start": "Call 1-888-201-2772 (Monday to Thursday 8:30 a.m. to noon and 1 to 4 p.m., Friday 8:30 a.m. to 12:30 p.m.) or apply online from the site.",
+  "phone": "888-201-2772",
+  "url": "https://www.svlas.org/",
+  "source": "https://www.svlas.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "227 W. Cherry St.",
+   "city": "Marion",
+   "state": "VA",
+   "zip": "24354"
+  }
+ },
+ {
+  "id": "va-virginia-legal-aid-society",
+  "name": "Virginia Legal Aid Society",
+  "place": "Lynchburg, Virginia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in housing, public benefits, family and domestic violence and other matters, from offices in Farmville, Lynchburg, Danville, Martinsville and Suffolk. Funded by the federal Legal Services Corporation.",
+  "who": "Residents of its service area who qualify",
+  "start": "Call the Lawline at 1-866-534-5243 (9 a.m. to 3:30 p.m. Monday, Tuesday, Thursday and Friday) or use Check if You Qualify on the site.",
+  "phone": "866-534-5243",
+  "url": "https://www.vlas.org/",
+  "source": "https://www.vlas.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "va-feed-more",
+  "name": "Feed More",
+  "place": "Richmond, Virginia",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "The regional food bank fighting hunger in Central Virginia, with a help line and help applying for SNAP, WIC and Medicaid.",
+  "who": "Anyone in Central Virginia who needs food",
+  "start": "Use Find Food Near Me on the site or call the Help Line at 804-237-8617. For SNAP, WIC or Medicaid application help call 804-822-4114.",
+  "phone": "804-237-8617",
+  "url": "https://feedmore.org/",
+  "source": "https://feedmore.org/contact-us/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "8020 Villa Park Drive",
+   "city": "Richmond",
+   "state": "VA",
+   "zip": "23228"
+  }
+ },
+ {
+  "id": "va-foodbank-southeastern-virginia",
+  "name": "Foodbank of Southeastern Virginia and the Eastern Shore",
+  "place": "Norfolk, Virginia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for 11 cities and counties of Southeastern Virginia and the Eastern Shore, with branches in Franklin and Tasley.",
+  "who": "Anyone in Southeastern Virginia or on the Eastern Shore who needs food",
+  "start": "Use Find a food distribution near you on the site, or call (757) 627-6599.",
+  "phone": "757-627-6599",
+  "url": "https://foodbankonline.org/",
+  "source": "https://foodbankonline.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "800 Tidewater Drive",
+   "city": "Norfolk",
+   "state": "VA",
+   "zip": "23504"
+  }
+ },
+ {
+  "id": "va-virginia-peninsula-foodbank",
+  "name": "Virginia Peninsula Foodbank",
+  "place": "Hampton, Virginia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Newport News, Hampton, Williamsburg, James City County, Gloucester, Mathews, York, Poquoson and Surry.",
+  "who": "Anyone on the Virginia Peninsula who needs food",
+  "start": "Use Get Help on the site, or call 757-596-7188.",
+  "phone": "757-596-7188",
+  "url": "https://www.hrfoodbank.org/",
+  "source": "https://www.hrfoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2401 Aluminum Ave.",
+   "city": "Hampton",
+   "state": "VA",
+   "zip": "23661"
+  }
+ },
+ {
+  "id": "va-211-virginia",
+  "name": "211 Virginia",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential service, open 24 hours a day all year, that connects Virginians with housing, food, health care and other community help. Shown with the Virginia Department of Social Services.",
+  "who": "Anyone in Virginia who needs help and does not know where to start",
+  "start": "Dial 211, text CONNECT to 247211, or use Live Chat on the site (weekdays 9 a.m. to 5 p.m.).",
+  "phone": "211",
+  "url": "https://www.211virginia.org/",
+  "source": "https://www.211virginia.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "va-office-of-civil-rights",
+  "name": "Virginia Office of Civil Rights (Attorney General)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "school",
+   "housing"
+  ],
+  "what": "Investigates discrimination complaints in employment, public accommodations, schools and colleges and real estate, and pattern-or-practice problems in law enforcement agencies. Housing complaints go to the Virginia Fair Housing Office at 804.367.8530.",
+  "who": "Anyone in Virginia who was treated unfairly at work, by a business, at school or by a police agency",
+  "start": "Use the online OCR Complaint Form on the page (complaints must be signed), or call (804) 225-2292.",
+  "phone": "804-225-2292",
+  "url": "https://www.oag.state.va.us/citizen-resources/civil-rights",
+  "source": "https://www.oag.state.va.us/citizen-resources/civil-rights",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "202 North Ninth Street",
+   "city": "Richmond",
+   "state": "VA",
+   "zip": "23219"
+  }
+ },
+ {
+  "id": "va-office-of-health-equity",
+  "name": "Virginia Office of Health Equity (Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Department of Health office working so that everyone in Virginia has the chance to be healthy: the advisory council on health disparity and health equity, the State Office of Rural Health, the State Primary Care Office, health workforce incentives and Virginia Partners in Prayer and Prevention for faith groups.",
+  "who": "Virginia communities, health workers and faith groups",
+  "start": "See the programs on the page.",
+  "url": "https://www.vdh.virginia.gov/health-equity/",
+  "source": "https://www.vdh.virginia.gov/health-equity/",
+  "checked": "2026-10-28"
+ },
+ {
+  "id": "va-commonhelp-benefits",
+  "name": "CommonHelp (Virginia Department of Social Services)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Virginia's online application for food, cash, child care, heating and cooling assistance and health care coverage.",
+  "who": "Virginians who need food, cash, child care, energy or health coverage help",
+  "start": "Apply on the site, or call the Enterprise Call Center at 855-635-4370. For health coverage help call Cover Virginia at (855) 242-8282.",
+  "phone": "855-635-4370",
+  "url": "https://commonhelp.virginia.gov/",
+  "source": "https://commonhelp.virginia.gov/",
+  "checked": "2026-10-24"
+ },
+ {
+  "id": "va-virginia-union-university",
+  "name": "Virginia Union University",
+  "place": "Richmond, Virginia",
+  "need": "school",
+  "also": [],
+  "what": "A historically Black university in Richmond whose first classes met in 1899, formed from Wayland Seminary and Richmond Theological Seminary, with schools of theology, business, teacher education and psychology, and humanities and social sciences.",
+  "who": "Students looking at HBCUs in Virginia",
+  "start": "Visit the admissions pages on the site.",
+  "url": "https://www.vuu.edu/",
+  "source": "https://www.vuu.edu/about-union/history",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "va-urban-league-of-greater-richmond",
+  "name": "Urban League of Greater Richmond",
+  "place": "Petersburg, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "The National Urban League affiliate for the Richmond area, based in Petersburg.",
+  "who": "Richmond and Petersburg area residents",
+  "start": "Call (804) 451-0980 or visit 22 West Washington Street, Petersburg.",
+  "phone": "804-451-0980",
+  "url": "https://nul.org/affiliate-ceos?page=8",
+  "source": "https://nul.org/affiliate-ceos?page=8",
+  "checked": "2026-12-09",
+  "given_address": {
+   "street": "22 West Washington Street",
+   "city": "Petersburg",
+   "state": "VA",
+   "zip": "23803"
+  }
+ },
+ {
+  "id": "va-urban-league-of-hampton-roads",
+  "name": "Urban League of Hampton Roads",
+  "place": "Norfolk, Virginia",
+  "need": "join",
+  "also": [],
+  "what": "The National Urban League affiliate for Hampton Roads, based in Norfolk.",
+  "who": "Hampton Roads residents",
+  "start": "Call (757) 627-0864.",
+  "phone": "757-627-0864",
+  "url": "https://ulhr.org/",
+  "source": "https://nul.org/affiliate-ceos?page=8",
+  "checked": "2026-12-09"
  }
 ]

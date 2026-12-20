@@ -2564,5 +2564,206 @@
   "url": "https://www.memphistravel.com/trip-ideas/black-history-memphis",
   "source": "https://www.memphistravel.com/trip-ideas/black-history-memphis",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "tn-legal-aid-of-east-tennessee",
+  "name": "Legal Aid of East Tennessee",
+  "place": "Knoxville, Tennessee",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal advice and representation for qualifying older adults, families and victims of abuse in 26 East Tennessee counties, from offices in Knoxville, Chattanooga, Cleveland, Maryville, Johnson City and Morristown. Funded by the federal Legal Services Corporation.",
+  "who": "Qualifying residents of East Tennessee, including Knox and Hamilton counties",
+  "start": "Call the office for your county (Knoxville (865) 637-0484, Chattanooga (423) 756-4013 or (800) 572-7457) or use Start the Process on the site. New applications reopen January 5, 2027 after the holiday closure.",
+  "phone": "865-637-0484",
+  "url": "https://www.laet.org/",
+  "source": "https://www.laet.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "607 W Summit Hill Dr. SW",
+   "city": "Knoxville",
+   "state": "TN",
+   "zip": "37902"
+  }
+ },
+ {
+  "id": "tn-legal-aid-society-middle-tennessee",
+  "name": "Legal Aid Society of Middle Tennessee and the Cumberlands",
+  "place": "Nashville, Tennessee",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help in certain civil cases for low-income and vulnerable people in 48 counties of Middle Tennessee and the Cumberlands, from eight offices, plus free legal clinics and self-help guides. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in Middle Tennessee, including Davidson, Rutherford and Montgomery counties",
+  "start": "Call 1-800-238-1443 or your local office for an appointment, or register for a free legal clinic on the site.",
+  "phone": "800-238-1443",
+  "url": "https://las.org/",
+  "source": "https://las.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1321 Murfreesboro Pike, Suite 400",
+   "city": "Nashville",
+   "state": "TN",
+   "zip": "37217"
+  }
+ },
+ {
+  "id": "tn-west-tennessee-legal-services",
+  "name": "West Tennessee Legal Services",
+  "place": "Jackson, Tennessee",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit giving civil legal help to limited-income people, families and communities in 21 West Tennessee counties, including Shelby County (Memphis), with a free library of legal information. Funded by the federal Legal Services Corporation.",
+  "who": "Limited-income residents of West Tennessee",
+  "start": "Call toll free 800-372-8346 to schedule an appointment, or use Apply For Help on the site.",
+  "phone": "800-372-8346",
+  "url": "https://www.wtls.org/",
+  "source": "https://www.wtls.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "210 West Main Street",
+   "city": "Jackson",
+   "state": "TN",
+   "zip": "38301"
+  }
+ },
+ {
+  "id": "tn-mid-south-food-bank",
+  "name": "Mid-South Food Bank",
+  "place": "Memphis, Tennessee",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for 31 counties around Memphis, supplying partner agencies and mobile pantries.",
+  "who": "Anyone in the Mid-South who needs food",
+  "start": "Use Find Food on the site, or call 901-527-0841.",
+  "phone": "901-527-0841",
+  "url": "https://www.midsouthfoodbank.org/",
+  "source": "https://www.midsouthfoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3865 South Perkins",
+   "city": "Memphis",
+   "state": "TN",
+   "zip": "38118"
+  }
+ },
+ {
+  "id": "tn-second-harvest-middle-tennessee",
+  "name": "Second Harvest Food Bank of Middle Tennessee",
+  "place": "Nashville, Tennessee",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for 46 counties in Middle and West Tennessee.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Use Find Food on the site to find resources in your neighborhood, or call 615.329.3491.",
+  "phone": "615-329-3491",
+  "url": "https://www.secondharvestmidtn.org/",
+  "source": "https://www.secondharvestmidtn.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "331 Great Circle Road",
+   "city": "Nashville",
+   "state": "TN",
+   "zip": "37228"
+  }
+ },
+ {
+  "id": "tn-chattanooga-area-food-bank",
+  "name": "Chattanooga Area Food Bank",
+  "place": "Chattanooga, Tennessee",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for a 20-county area of Southeast Tennessee and Northwest Georgia.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Search the food map on the site to find nearby pantries, their hours and what to expect.",
+  "url": "https://chattfoodbank.org/",
+  "source": "https://chattfoodbank.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "tn-second-harvest-east-tennessee",
+  "name": "Second Harvest Food Bank of East Tennessee",
+  "place": "Maryville, Tennessee",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for an 18-county East Tennessee area that includes Knoxville, with partner pantries and mobile pantries.",
+  "who": "Anyone in East Tennessee who needs food",
+  "start": "Use Find a Food Pantry or the Mobile Pantries schedule on the site, or call 865-521-0000.",
+  "phone": "865-521-0000",
+  "url": "https://secondharvestetn.org/",
+  "source": "https://secondharvestetn.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "136 Harvest Lane",
+   "city": "Maryville",
+   "state": "TN",
+   "zip": "37801"
+  }
+ },
+ {
+  "id": "tn-civil-rights-enforcement-division",
+  "name": "Tennessee Civil Rights Enforcement Division (Attorney General's Office)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work",
+   "school"
+  ],
+  "what": "The state office that investigates and prosecutes violations of the Tennessee Human Rights Act and Tennessee Disability Act in employment, housing, education and public accommodations, including retaliation and malicious harassment.",
+  "who": "Anyone in Tennessee who was treated unfairly at work, in housing, at school or by a business",
+  "start": "Use the Online Complaint Portal on the Contact page, or call (615) 741-5825.",
+  "phone": "615-741-5825",
+  "url": "https://www.tn.gov/humanrights.html",
+  "source": "https://www.tn.gov/attorneygeneral/cred/cred-contact-us.html",
+  "checked": "2026-11-08"
+ },
+ {
+  "id": "tn-office-of-minority-health",
+  "name": "Tennessee Office of Minority Health (Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [
+   "school"
+  ],
+  "what": "Works to reduce health gaps among racial, ethnic and underserved Tennesseans with community, faith-based and academic partners: an HBCU Wellness Project with student health ambassadors, grants for community and faith groups, health disparity reports, minority mental health resources and the free MEND family healthy weight program.",
+  "who": "Tennessee communities, faith groups and HBCU students",
+  "start": "See the programs on the page, which lists the office's contacts.",
+  "url": "https://www.tn.gov/health/omh.html",
+  "source": "https://www.tn.gov/health/omh.html",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "tn-one-dhs-benefits",
+  "name": "One DHS Customer Portal (Tennessee Department of Human Services)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Tennessee's online portal to apply for and manage SNAP, Families First (TANF), child care payment assistance, child support and disaster relief.",
+  "who": "Tennesseans who need food, cash or child care help",
+  "start": "Apply at OneDHS.tn.gov, or call the One DHS Contact Center at 1-833-772-8347.",
+  "phone": "833-772-8347",
+  "url": "https://www.tn.gov/humanservices/apply-online-page/one-dhs-customer-portal.html",
+  "source": "https://www.tn.gov/humanservices/apply-online-page/one-dhs-customer-portal.html",
+  "checked": "2026-12-08"
+ },
+ {
+  "id": "tn-meharry-medical-college",
+  "name": "Meharry Medical College",
+  "place": "Nashville, Tennessee",
+  "need": "school",
+  "also": [
+   "health"
+  ],
+  "what": "One of the nation's oldest and largest historically Black academic health science centers, founded in 1876, with schools of medicine, dentistry and graduate studies (M.D., D.D.S., public health, health sciences and Ph.D. degrees).",
+  "who": "Students looking at HBCUs for medicine, dentistry and health sciences",
+  "start": "See Apply Today on the site.",
+  "url": "https://home.mmc.edu/",
+  "source": "https://home.mmc.edu/",
+  "checked": "2026-12-20"
  }
 ]

@@ -9763,5 +9763,325 @@
    "state": "FL",
    "zip": "32502"
   }
+ },
+ {
+  "id": "fl-bay-area-legal-services",
+  "name": "Bay Area Legal Services",
+  "place": "Tampa, Florida",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free civil legal help to low-income residents of Hillsborough, Pasco, Pinellas, Manatee and Sarasota counties, plus statewide helplines. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of the Tampa Bay area who qualify after an eligibility review",
+  "start": "Call (800) 625-2257 (Monday to Friday, 9 a.m. to 4:30 p.m.) or apply online any time from the site.",
+  "phone": "800-625-2257",
+  "url": "https://www.bals.org/",
+  "source": "https://www.bals.org/",
+  "checked": "2026-12-20",
+  "ein": "591171886"
+ },
+ {
+  "id": "fl-community-legal-services-mid-florida",
+  "name": "Community Legal Services (Mid-Florida)",
+  "place": "Orlando, Florida",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal services for people in Central Florida, from offices in Orlando, Daytona Beach, DeLand, Inverness, Kissimmee, Ocala, Palatka, Sanford, Spring Hill and Tavares. Funded by the federal Legal Services Corporation.",
+  "who": "Central Floridians who meet its eligibility rules",
+  "start": "Call the Helpline at (800) 405-1417 or fill in the online prescreening form linked on the Contact page. Offices see people by appointment only.",
+  "phone": "800-405-1417",
+  "url": "https://www.legalaccessforall.org/",
+  "source": "https://www.legalaccessforall.org/contact-us/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "122 E. Colonial Drive, Suite 200",
+   "city": "Orlando",
+   "state": "FL",
+   "zip": "32801"
+  }
+ },
+ {
+  "id": "fl-florida-rural-legal-services",
+  "name": "Florida Rural Legal Services",
+  "place": "Lakeland, Florida",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "A nonprofit law firm giving free legal help in family law and domestic violence, housing, farmworker rights, public benefits, consumer, elder and education cases in 13 counties from Polk to Palm Beach and Lee. Funded by the federal Legal Services Corporation.",
+  "who": "Qualifying residents of Charlotte, DeSoto, Glades, Hardee, Hendry, Highlands, Indian River, Lee, Martin, Okeechobee, Palm Beach, Polk and St. Lucie counties",
+  "start": "Call the hotline at 1-888-582-3410 (weekdays 8:30 a.m. to 5 p.m.; TTY 800-955-8771) or apply online from the site.",
+  "phone": "888-582-3410",
+  "url": "https://www.frls.org/",
+  "source": "https://www.frls.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "fl-legal-services-of-greater-miami",
+  "name": "Legal Services of Greater Miami",
+  "place": "Miami, Florida",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal services for the low-income communities of Miami-Dade and Monroe counties. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of Miami-Dade and Monroe counties",
+  "start": "Call (305) 576-0080 in Miami-Dade or (866) 686-2760 in Monroe, or use Apply for Services on the site.",
+  "phone": "305-576-0080",
+  "url": "https://www.legalservicesmiami.org/",
+  "source": "https://www.legalservicesmiami.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4343 West Flagler Street, Suite 100",
+   "city": "Miami",
+   "state": "FL",
+   "zip": "33134"
+  }
+ },
+ {
+  "id": "fl-legal-services-of-north-florida",
+  "name": "Legal Services of North Florida",
+  "place": "Tallahassee, Florida",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal aid across the Florida Panhandle, from offices in Tallahassee, Pensacola, Fort Walton Beach, Panama City and Quincy. Funded by the federal Legal Services Corporation.",
+  "who": "Eligible residents of Bay, Calhoun, Escambia, Franklin, Gadsden, Gulf, Holmes, Jackson, Jefferson, Leon, Liberty, Okaloosa, Santa Rosa, Wakulla, Walton and Washington counties",
+  "start": "Call your county's office (Tallahassee (850) 385-9007, Pensacola (850) 432-8222, Panama City (850) 769-3581, Quincy (850) 875-9881, Fort Walton Beach (850) 862-3279) or use Online Intake on the Contact page.",
+  "phone": "850-385-9007",
+  "url": "https://www.lsnf.org/",
+  "source": "https://www.lsnf.org/contact/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2119 Delta Blvd.",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": "32303"
+  }
+ },
+ {
+  "id": "fl-three-rivers-legal-services",
+  "name": "Three Rivers Legal Services",
+  "place": "Gainesville, Florida",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Free civil legal aid since 1978 for low-income families, survivors of abuse, people with disabilities, veterans and older people in 17 North Central Florida counties, with offices in Gainesville, Jacksonville, Lake City and Fernandina Beach. Funded by the federal Legal Services Corporation.",
+  "who": "Eligible residents of North Central Florida, including Jacksonville",
+  "start": "Call 1-866-256-8091 or use Apply for Services on the site.",
+  "phone": "866-256-8091",
+  "url": "https://www.trls.org/",
+  "source": "https://www.trls.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1000 NE 16th Ave, Building I",
+   "city": "Gainesville",
+   "state": "FL",
+   "zip": "32601"
+  }
+ },
+ {
+  "id": "fl-feeding-south-florida",
+  "name": "Feeding South Florida",
+  "place": "Pembroke Park, Florida",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for South Florida, supplying neighborhood pantries and programs across Miami-Dade, Broward and Palm Beach counties, with a Feeding Palm Beach County branch in Boynton Beach.",
+  "who": "Anyone in South Florida who needs food",
+  "start": "Use Find a Neighborhood Pantry on the site, or call the food help line: Broward and Miami-Dade 954-518-1857, Palm Beach 561-659-5070.",
+  "phone": "954-518-1818",
+  "url": "https://feedingsouthflorida.org/",
+  "source": "https://feedingsouthflorida.org/contact-us/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2501 SW 32 Terrace",
+   "city": "Pembroke Park",
+   "state": "FL",
+   "zip": "33023"
+  }
+ },
+ {
+  "id": "fl-feeding-northeast-florida",
+  "name": "Feeding Northeast Florida",
+  "place": "Jacksonville, Florida",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for 12 Northeast Florida counties, rescuing surplus food and sharing it through local pantries, with its Bread of the Mighty branch in Gainesville.",
+  "who": "Anyone in Alachua, Baker, Bradford, Clay, Duval, Flagler, Gilchrist, Levy, Nassau, Putnam, St. Johns or Union County who needs food",
+  "start": "Use Find Food Now on the site to find a pantry near you. Main office (904) 513-1333.",
+  "phone": "904-513-1333",
+  "url": "https://www.feedingnefl.org/",
+  "source": "https://www.feedingnefl.org/contact/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "5245 Old Kings Road",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": "32254"
+  }
+ },
+ {
+  "id": "fl-second-harvest-central-florida",
+  "name": "Second Harvest Food Bank of Central Florida",
+  "place": "Orlando, Florida",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Brevard, Lake, Marion, Orange, Osceola, Seminole and Volusia counties, providing more than 300,000 meals a day through its feeding partners.",
+  "who": "Anyone in those seven Central Florida counties who needs food",
+  "start": "Use the Food Finder on the site, or call 407-295-1066.",
+  "phone": "407-295-1066",
+  "url": "https://www.feedhopenow.org/",
+  "source": "https://www.feedhopenow.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "411 Mercy Drive",
+   "city": "Orlando",
+   "state": "FL",
+   "zip": "32805"
+  }
+ },
+ {
+  "id": "fl-feeding-tampa-bay",
+  "name": "Feeding Tampa Bay",
+  "place": "Tampa, Florida",
+  "need": "aid",
+  "also": [
+   "work"
+  ],
+  "what": "The regional food bank for 10 counties of West Central Florida, offering groceries and meals, health and wellness help, financial resources and job training.",
+  "who": "Anyone in West Central Florida who needs food",
+  "start": "Use Find Food Near You on the site. Main office 813-254-1190.",
+  "phone": "813-254-1190",
+  "url": "https://ftb.org/",
+  "source": "https://ftb.org/contact/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3624 Causeway Blvd",
+   "city": "Tampa",
+   "state": "FL",
+   "zip": "33619"
+  }
+ },
+ {
+  "id": "fl-second-harvest-big-bend",
+  "name": "Second Harvest of the Big Bend",
+  "place": "Tallahassee, Florida",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for a 16-county Big Bend service area around Tallahassee.",
+  "who": "Anyone in the Big Bend who needs food",
+  "start": "Use Find Food on the site, or call (850) 562-3033.",
+  "phone": "850-562-3033",
+  "url": "https://fightinghunger.org/",
+  "source": "https://fightinghunger.org/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "4446 Entrepot Boulevard",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": "32310"
+  }
+ },
+ {
+  "id": "fl-florida-211",
+  "name": "Florida 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential line, open 24 hours a day, that connects Floridians with local help for food, housing, utility bills, health care and mental health crises. Run by the Florida 211 Network of 11 accredited centers (Inform Florida).",
+  "who": "Anyone in Florida who needs help and does not know where to start",
+  "start": "Dial 211, or use Text & Chat on the site's Contact page.",
+  "phone": "211",
+  "url": "https://www.fl211.org/",
+  "source": "https://www.fl211.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "fl-commission-on-human-relations",
+  "name": "Florida Commission on Human Relations",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that enforces the Florida Civil Rights Act against discrimination in employment, housing and public accommodations, and state whistleblower retaliation.",
+  "who": "Anyone in Florida who was treated unfairly at work, in housing or by a business",
+  "start": "Use File a Complaint on the site, or call (850) 488-7082 or toll-free (800) 342-8170.",
+  "phone": "800-342-8170",
+  "url": "https://fchr.myflorida.com/",
+  "source": "https://fchr.myflorida.com/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4075 Esplanade Way, Unit 110",
+   "city": "Tallahassee",
+   "state": "FL",
+   "zip": "32399"
+  }
+ },
+ {
+  "id": "fl-office-of-minority-health",
+  "name": "Florida Office of Minority Health (Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Department of Health office set up by the Legislature (section 20.43(9), Florida Statutes), with local health liaisons and links to WIC, Medicaid, KidCare, county health departments, community health centers and free clinics.",
+  "who": "Floridians looking for public health programs and care",
+  "start": "Use the Local Health Liaisons contact form on the page or call 850-245-4941.",
+  "phone": "850-245-4941",
+  "url": "https://www.floridahealth.gov/individual-family-health/minority-health/",
+  "source": "https://www.floridahealth.gov/individual-family-health/minority-health/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "fl-myaccess-benefits",
+  "name": "MyACCESS Florida (Department of Children and Families)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Florida's one application for SNAP food assistance, Medicaid, Temporary Cash Assistance and refugee services.",
+  "who": "Floridians who need food, health coverage or cash help",
+  "start": "Apply in the MyACCESS portal (myaccess.myflfamilies.com), or call the Customer Call Center at (850) 300-4323 (Florida Relay 711).",
+  "phone": "850-300-4323",
+  "url": "https://www.myflfamilies.com/services/public-assistance",
+  "source": "https://www.myflfamilies.com/services/public-assistance",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "fl-jacksonville-urban-league",
+  "name": "Jacksonville Urban League",
+  "place": "Jacksonville, Florida",
+  "need": "join",
+  "also": [
+   "work",
+   "housing",
+   "business",
+   "veterans"
+  ],
+  "what": "An affiliate of the National Urban League: advocacy and social justice work, including youth crime prevention and help for victims of crime, education and workforce programs, an Entrepreneurship Center, a Housing Department, veterans services and the Historic Springfield Community Learning Center.",
+  "who": "Jacksonville residents looking for jobs, housing, business or family help",
+  "start": "Call (904) 723-4007 or visit the office at 903 W. Union St.",
+  "phone": "904-723-4007",
+  "url": "https://ul-jacksonville.iamempowered.com/",
+  "source": "https://ul-jacksonville.iamempowered.com/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "903 W. Union St.",
+   "city": "Jacksonville",
+   "state": "FL",
+   "zip": "32204"
+  }
  }
 ]

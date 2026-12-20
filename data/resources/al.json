@@ -2534,5 +2534,132 @@
   "url": "https://youroakwoodfarms.com/",
   "source": "https://www.huntsville.org/blog/list/post/black-owned-farms-in-huntsville-and-madison-county/",
   "checked": "2026-11-08"
+ },
+ {
+  "id": "al-legal-services-alabama",
+  "name": "Legal Services Alabama",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A law firm giving free civil legal help to low-income Alabamians, mainly in domestic violence, public benefits, housing and consumer protection, from offices in Anniston/Gadsden, Birmingham, Dothan, Huntsville, Mobile, Montgomery, Selma and Tuscaloosa. Civil cases only. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Alabamians with a civil legal problem",
+  "start": "Call 866-456-4995 (weekdays 8:30 a.m. to 4:30 p.m.) or apply online from the site.",
+  "phone": "866-456-4995",
+  "url": "https://legalservicesalabama.org/",
+  "source": "https://legalservicesalabama.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "al-community-food-bank-central-alabama",
+  "name": "Community Food Bank of Central Alabama",
+  "place": "Bessemer, Alabama",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for a 12-county area of Central Alabama, with partner pantries and distributions.",
+  "who": "Anyone in Central Alabama who needs food",
+  "start": "Use Find Food on the site to find the closest pantry, or call 205-942-8911.",
+  "phone": "205-942-8911",
+  "url": "https://feedingal.org/",
+  "source": "https://feedingal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4336 Turin Drive",
+   "city": "Bessemer",
+   "state": "AL",
+   "zip": "35020"
+  }
+ },
+ {
+  "id": "al-heart-of-alabama-food-bank",
+  "name": "Heart of Alabama Food Bank",
+  "place": "Montgomery, Alabama",
+  "need": "aid",
+  "also": [],
+  "what": "The Montgomery food bank, which sources and distributes food across 35 Alabama counties: 12 directly and 23 through four affiliated food banks.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Use Food Assistance (Find Help) on the site, or call 334-263-3784.",
+  "phone": "334-263-3784",
+  "url": "https://hafb.org/",
+  "source": "https://hafb.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "521 Trade Center St",
+   "city": "Montgomery",
+   "state": "AL",
+   "zip": "36108"
+  }
+ },
+ {
+  "id": "al-feeding-the-gulf-coast",
+  "name": "Feeding the Gulf Coast",
+  "place": "Theodore, Alabama",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank (formerly Bay Area Food Bank) for 24 counties across South Alabama, South Mississippi and the Florida Panhandle, with SNAP application help.",
+  "who": "Anyone on the Gulf Coast who needs food",
+  "start": "Use Find A Food Pantry Near You on the site, or call (251) 653-1617.",
+  "phone": "251-653-1617",
+  "url": "https://www.feedingthegulfcoast.org/",
+  "source": "https://www.feedingthegulfcoast.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "5248 Mobile S St",
+   "city": "Theodore",
+   "state": "AL",
+   "zip": "36582"
+  }
+ },
+ {
+  "id": "al-food-bank-of-north-alabama",
+  "name": "Food Bank of North Alabama",
+  "place": "Huntsville, Alabama",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for 11 North Alabama counties, from Huntsville and Florence.",
+  "who": "Anyone in North Alabama who needs food",
+  "start": "Use Find Food on the site to find an agency partner near you, or call 256-539-2256.",
+  "phone": "256-539-2256",
+  "url": "https://www.foodbanknorthal.org/",
+  "source": "https://www.foodbanknorthal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "225 Finney Drive",
+   "city": "Huntsville",
+   "state": "AL",
+   "zip": "35824"
+  }
+ },
+ {
+  "id": "al-211-connects-alabama",
+  "name": "211 Connects Alabama",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health",
+   "work"
+  ],
+  "what": "One call that connects people with food, housing, health care, jobs and more anywhere in Alabama. Run by United Ways of Alabama.",
+  "who": "Anyone in Alabama who needs help and does not know where to start",
+  "start": "Dial 211 or 888-421-1266, or text your ZIP code to 898-211.",
+  "phone": "211",
+  "url": "https://www.211connectsalabama.org/",
+  "source": "https://www.211connectsalabama.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "al-dhr-food-assistance",
+  "name": "Food Assistance (SNAP) from the Alabama Department of Human Resources",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "How to apply for SNAP food assistance in Alabama: online, or through the Food Assistance Office in the county where you live, followed by an interview with a caseworker.",
+  "who": "Alabamians who need help buying food",
+  "start": "Apply online or at your county DHR office; you can also print the application from the site and mail, fax or bring it in.",
+  "url": "https://dhr.alabama.gov/faq/how-do-i-apply-for-food-stamps/",
+  "source": "https://dhr.alabama.gov/faq/how-do-i-apply-for-food-stamps/",
+  "checked": "2026-12-20"
  }
 ]

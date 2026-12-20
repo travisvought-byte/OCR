@@ -8862,5 +8862,225 @@
    "city": "Atlanta",
    "state": "GA"
   }
+ },
+ {
+  "id": "ga-atlanta-legal-aid-society",
+  "name": "Atlanta Legal Aid Society",
+  "place": "Atlanta, Georgia",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for people who cannot afford a lawyer, from offices in Fulton (downtown headquarters), Clayton, Cobb, DeKalb and Gwinnett counties. Funded by the federal Legal Services Corporation.",
+  "who": "People in metro Atlanta who cannot afford an attorney",
+  "start": "Use Get Legal Help on the site, or call your county office (Fulton and downtown 404-524-5811).",
+  "phone": "404-524-5811",
+  "url": "https://atlantalegalaid.org/",
+  "source": "https://atlantalegalaid.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "54 Ellis St. NE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303"
+  }
+ },
+ {
+  "id": "ga-georgia-legal-services-program",
+  "name": "Georgia Legal Services Program",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free civil legal help to low-income Georgians from regional offices around the state. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income Georgians who meet its eligibility rules",
+  "start": "Call 1-833-GLSPLAW (1-833-457-7529) or use Get Help Today on the site.",
+  "phone": "833-457-7529",
+  "url": "https://www.glsp.org/",
+  "source": "https://www.glsp.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "104 Marietta Street, Suite 250",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30303"
+  }
+ },
+ {
+  "id": "ga-atlanta-community-food-bank",
+  "name": "Atlanta Community Food Bank",
+  "place": "Atlanta, Georgia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for metro Atlanta, supplying a network of partner food pantries.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Use the Food Pantry Map or Get Help page on the site. Main office 404-892-3333.",
+  "phone": "404-892-3333",
+  "url": "https://www.acfb.org/",
+  "source": "https://www.acfb.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3400 North Desert Drive",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30344"
+  }
+ },
+ {
+  "id": "ga-middle-georgia-community-food-bank",
+  "name": "Middle Georgia Community Food Bank",
+  "place": "Macon, Georgia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Middle Georgia, serving over 200 partner agencies and running weekly mobile distributions, plus help applying for SNAP.",
+  "who": "Anyone in Middle Georgia who needs food",
+  "start": "Use Find Food Assistance on the site. For SNAP help call the SNAP Coordinator at 478-342-3218. Main office 478-742-3958.",
+  "phone": "478-742-3958",
+  "url": "https://www.mgcfb.org/",
+  "source": "https://www.mgcfb.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4490 Ocmulgee East Blvd",
+   "city": "Macon",
+   "state": "GA",
+   "zip": "31217"
+  }
+ },
+ {
+  "id": "ga-golden-harvest-food-bank",
+  "name": "Golden Harvest Food Bank",
+  "place": "Augusta, Georgia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for the Augusta area, serving Georgia and South Carolina, with The Master's Table and Urban Farm in Augusta.",
+  "who": "Anyone in the Augusta and Aiken area who needs food",
+  "start": "Use the food search on the Find Help page, or call 706.736.1199.",
+  "phone": "706-736-1199",
+  "url": "https://goldenharvest.org/",
+  "source": "https://goldenharvest.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3310 Commerce Drive",
+   "city": "Augusta",
+   "state": "GA",
+   "zip": "30909"
+  }
+ },
+ {
+  "id": "ga-feeding-the-valley",
+  "name": "Feeding The Valley",
+  "place": "Columbus, Georgia",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for the Columbus, LaGrange and Albany areas, with partner pantries, mobile pantries and a Neighbor Market pantry.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Use Locate a Pantry Near You or the Mobile Pantry Schedule on the site, or call 706-561-4755.",
+  "phone": "706-561-4755",
+  "url": "https://www.feedingthevalley.org/",
+  "source": "https://www.feedingthevalley.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "6744 Flat Rock Rd.",
+   "city": "Midland",
+   "state": "GA",
+   "zip": "31820"
+  }
+ },
+ {
+  "id": "ga-united-way-211",
+  "name": "United Way 211 (Greater Atlanta)",
+  "place": "Atlanta, Georgia",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "Trained, bilingual 211 navigators run by the United Way of Greater Atlanta who connect callers with local help for food, housing, safety and health.",
+  "who": "Anyone in the area who needs help and does not know where to start",
+  "start": "Dial 211 (Monday to Friday, 8 a.m. to 5 p.m.), text your ZIP code and need to 898211, or search the 211 database online.",
+  "phone": "211",
+  "url": "https://unitedwayatlanta.org/about-211",
+  "source": "https://unitedwayatlanta.org/about-211",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ga-commission-on-equal-opportunity",
+  "name": "Georgia Commission on Equal Opportunity",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that enforces the Georgia Fair Housing Law and the Georgia Fair Employment Practices Act (which covers state agencies as employers).",
+  "who": "Anyone in Georgia treated unfairly in housing, or a state employee or applicant treated unfairly at work",
+  "start": "Fill in the Fair Housing or Employment Complaint Questionnaire on the site, or call (404) 656-1736 or toll-free (800) 473-6736.",
+  "phone": "800-473-6736",
+  "url": "https://gceo.georgia.gov/",
+  "source": "https://gceo.georgia.gov/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "205 Jesse Hill Jr. Dr. SE",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30334"
+  }
+ },
+ {
+  "id": "ga-georgia-gateway-benefits",
+  "name": "Georgia Gateway",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Georgia's online application for SNAP food stamps, TANF cash help, medical assistance, CAPS child care help and WIC (WIC also needs an office visit).",
+  "who": "Georgians who need food, cash, health coverage or child care help",
+  "start": "Apply on the site, or call customer service at 1-877-423-4746.",
+  "phone": "877-423-4746",
+  "url": "https://gateway.ga.gov/",
+  "source": "https://gateway.ga.gov/",
+  "checked": "2026-12-07"
+ },
+ {
+  "id": "ga-morris-brown-college",
+  "name": "Morris Brown College",
+  "place": "Atlanta, Georgia",
+  "need": "school",
+  "also": [],
+  "what": "An HBCU in Atlanta, founded in 1881 \"for Black people, by Black people\" and accredited again, offering bachelor's degrees in general studies, music, hospitality management, psychology and management, and certificates.",
+  "who": "Students looking at HBCUs in Georgia",
+  "start": "Use Apply Online on the site, or call 404-458-6085.",
+  "phone": "404-458-6085",
+  "url": "https://morrisbrown.edu/",
+  "source": "https://morrisbrown.edu/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "643 Martin Luther King Jr. Drive",
+   "city": "Atlanta",
+   "state": "GA",
+   "zip": "30314"
+  }
+ },
+ {
+  "id": "ga-urban-league-of-the-river-valley",
+  "name": "Urban League of the River Valley",
+  "place": "Columbus, Georgia",
+  "need": "join",
+  "also": [],
+  "what": "The National Urban League affiliate in Columbus, Georgia.",
+  "who": "Columbus-area residents",
+  "start": "Call (706) 322-6840 or visit 802 First Avenue.",
+  "phone": "706-322-6840",
+  "url": "https://nul.org/affiliate-ceos?page=2",
+  "source": "https://nul.org/affiliate-ceos?page=2",
+  "checked": "2026-12-13",
+  "given_address": {
+   "street": "802 First Avenue",
+   "city": "Columbus",
+   "state": "GA",
+   "zip": "31901"
+  }
  }
 ]
