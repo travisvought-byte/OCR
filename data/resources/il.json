@@ -5002,5 +5002,230 @@
   "url": "https://mmlalphas.squarespace.com/chapter-history",
   "source": "https://mmlalphas.squarespace.com/chapter-history",
   "checked": "2026-10-31"
+ },
+ {
+  "id": "il-legal-aid-chicago",
+  "name": "Legal Aid Chicago",
+  "place": "Chicago, Illinois",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans",
+   "work"
+  ],
+  "what": "Free civil legal help for people living in poverty in Chicago and suburban Cook County, focused on people facing homelessness, seniors and veterans, women and children, survivors of violence and trafficking, people with disabilities, and workers.",
+  "who": "People with low incomes in Cook County",
+  "start": "Call 312-341-1070 (English and Spanish) to be screened, or apply online from the site.",
+  "phone": "312-341-1070",
+  "url": "https://www.legalaidchicago.org/",
+  "source": "https://www.legalaidchicago.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "200 N. LaSalle Street, Ste. 1400",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60601"
+  }
+ },
+ {
+  "id": "il-land-of-lincoln-legal-aid",
+  "name": "Land of Lincoln Legal Aid",
+  "place": "East St. Louis, Illinois",
+  "need": "legal",
+  "also": [
+   "housing",
+   "school"
+  ],
+  "what": "Free civil legal aid for low-income and older residents of central and southern Illinois: housing, family, education, consumer, health and economic security, elder law and disability rights. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income and older people in central and southern Illinois",
+  "start": "Call the Legal Advice & Referral Center at (877) 342-7891 (interpreters available) or apply online from the site.",
+  "phone": "877-342-7891",
+  "url": "https://lincolnlegal.org/",
+  "source": "https://lincolnlegal.org/",
+  "checked": "2026-12-17",
+  "given_address": {
+   "street": "8787 State Street, Suite 201",
+   "city": "East St. Louis",
+   "state": "IL",
+   "zip": "62203"
+  }
+ },
+ {
+  "id": "il-prairie-state-legal-services",
+  "name": "Prairie State Legal Services",
+  "place": "Rockford, Illinois",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Free civil legal help in 36 counties of northern and central Illinois, from offices including Rockford, Joliet, Waukegan, Peoria, Kankakee and West Chicago: safety, housing and fair housing, financial stability, a low-income tax clinic and IL-AFLAN help for veterans. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income, older and vulnerable people in northern and central Illinois",
+  "start": "Call (815) 965-2134, or apply online through Illinois Legal Aid Online.",
+  "phone": "815-965-2134",
+  "url": "https://www.pslegal.org/",
+  "source": "https://www.pslegal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "303 North Main Street, Suite 600",
+   "city": "Rockford",
+   "state": "IL",
+   "zip": "61101"
+  }
+ },
+ {
+  "id": "il-greater-chicago-food-depository",
+  "name": "Greater Chicago Food Depository",
+  "place": "Chicago, Illinois",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Chicago and Cook County, with a Find Food map of pantries and meal programs.",
+  "who": "Anyone in Chicago or Cook County who needs food",
+  "start": "Use Find Food on the site, or call 773-247-3663 (773-247-FOOD).",
+  "phone": "773-247-3663",
+  "url": "https://www.chicagosfoodbank.org/",
+  "source": "https://www.chicagosfoodbank.org/",
+  "checked": "2026-12-20",
+  "ein": "362971864",
+  "given_address": {
+   "street": "4100 W. Ann Lurie Place",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60632"
+  }
+ },
+ {
+  "id": "il-northern-illinois-food-bank",
+  "name": "Northern Illinois Food Bank",
+  "place": "Geneva, Illinois",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 13 counties in northern Illinois, including the collar counties around Chicago and Rockford.",
+  "who": "Anyone in northern Illinois who needs food",
+  "start": "Use Get Groceries & Resources on the site, or call 630-443-6910.",
+  "phone": "630-443-6910",
+  "url": "https://solvehungertoday.org/",
+  "source": "https://solvehungertoday.org/",
+  "checked": "2026-12-20",
+  "ein": "363203648",
+  "given_address": {
+   "street": "273 Dearborn Court",
+   "city": "Geneva",
+   "state": "IL",
+   "zip": "60134"
+  }
+ },
+ {
+  "id": "il-central-illinois-foodbank",
+  "name": "Central Illinois Foodbank",
+  "place": "Springfield, Illinois",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 21 counties in central and southern Illinois, working through 140 partner agencies.",
+  "who": "Anyone in central Illinois who needs food",
+  "start": "See Get Help on the site, or call 217-522-4022.",
+  "phone": "217-522-4022",
+  "url": "https://www.centralilfoodbank.org/",
+  "source": "https://www.centralilfoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1937 East Cook",
+   "city": "Springfield",
+   "state": "IL",
+   "zip": "62703"
+  }
+ },
+ {
+  "id": "il-211-illinois",
+  "name": "211 Illinois",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "The statewide 211 system, open 24 hours, free and confidential, connecting all Illinois residents with local help for housing, utilities, food, mental health, health care and jobs.",
+  "who": "Anyone in Illinois who needs help and does not know where to start",
+  "start": "Dial 211, text your ZIP code to 898211, or search the directory online.",
+  "phone": "211",
+  "url": "https://211illinois.org/",
+  "source": "https://211illinois.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "il-department-of-human-rights",
+  "name": "Illinois Department of Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that enforces the Illinois Human Rights Act, investigating discrimination by race, sex, disability, religion, national origin, age and more in employment, housing, public places, credit and lending, and education.",
+  "who": "Anyone in Illinois treated unfairly at work, in housing or by a business",
+  "start": "See File a Charge on the site, or call the Chicago office at (312) 814-6200 or Springfield at (217) 785-5100. Intake interviews are Monday to Thursday, 8:30 a.m. to 3 p.m., by appointment.",
+  "phone": "312-814-6200",
+  "url": "https://dhr.illinois.gov/",
+  "source": "https://dhr.illinois.gov/about-us/contact-idhr.html",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "555 West Monroe Street, Suite 700",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60661"
+  }
+ },
+ {
+  "id": "il-chicago-commission-on-human-relations",
+  "name": "Chicago Commission on Human Relations",
+  "place": "Chicago, Illinois",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The city agency that enforces the Chicago Human Rights Ordinance and the Chicago Fair Housing Ordinance, investigating discrimination complaints and hate crimes.",
+  "who": "Anyone in Chicago who was treated unfairly",
+  "start": "Submit a service request online (choose Discrimination/Hate Crimes Assistance) or call 312-744-4111 (TTY 312-744-1088).",
+  "phone": "312-744-4111",
+  "url": "https://www.chicago.gov/city/en/depts/cchr.html",
+  "source": "https://www.chicago.gov/city/en/depts/cchr.html",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "740 North Sedgwick Street, Suite 400",
+   "city": "Chicago",
+   "state": "IL",
+   "zip": "60654"
+  }
+ },
+ {
+  "id": "il-center-for-minority-health-services",
+  "name": "Center for Minority Health Services (Illinois Department of Public Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health department center for the health of Illinois's racial and ethnic minority communities, with Wellness on Wheels mobile units for screenings, shots and HIV and STD testing, a Health Disparities Dashboard and minority health grants.",
+  "who": "Illinois residents, community groups and local health departments",
+  "start": "Call 217-785-4311.",
+  "phone": "217-785-4311",
+  "url": "https://dph.illinois.gov/topics-services/life-stages-populations/minority-health.html",
+  "source": "https://dph.illinois.gov/topics-services/life-stages-populations/minority-health.html",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "il-abe-benefits",
+  "name": "ABE: Application for Benefits Eligibility (Illinois)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Illinois's online application for SNAP food benefits, Medicaid and All Kids health care, cash assistance and Medicare Savings Programs, run with the Department of Human Services and the Department of Healthcare and Family Services.",
+  "who": "Illinois residents who need food, health coverage or cash help",
+  "start": "Apply on the site, or apply for health care and SNAP by phone at (800) 843-6154.",
+  "phone": "800-843-6154",
+  "url": "https://abe.illinois.gov/",
+  "source": "https://abe.illinois.gov/",
+  "checked": "2026-12-20"
  }
 ]

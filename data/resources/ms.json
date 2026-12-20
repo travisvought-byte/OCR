@@ -2818,5 +2818,91 @@
   "url": "https://msbluestrail.org/blues-trail-markers/denise-lasalle",
   "source": "https://msbluestrail.org/blues-trail-markers",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "ms-center-for-legal-services",
+  "name": "Mississippi Center for Legal Services",
+  "place": "Hattiesburg, Mississippi",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income Mississippians in a 43-county area of central and southern Mississippi, including an Heirs Property Project to keep families from losing inherited land, and foreclosure help. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in central and southern Mississippi with a civil legal problem",
+  "start": "Use Apply For Help on the site, or call (800) 773-1737.",
+  "phone": "800-773-1737",
+  "url": "https://www.mscenterforlegalservices.org/",
+  "source": "https://www.mscenterforlegalservices.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ms-north-mississippi-rural-legal-services",
+  "name": "North Mississippi Rural Legal Services",
+  "place": "Oxford, Mississippi",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal representation in the northern 39 counties of Mississippi from offices in Clarksdale, Greenville, Oxford and West Point, with an Heirs' Property Program, foreclosure prevention, an Elder Law Project for people 60 and over, a benefits enrollment center and taxpayer help. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in north Mississippi, including the Delta",
+  "start": "Call the intake center at 1-800-898-8731 (Monday to Thursday, 9:30 a.m. to 3:30 p.m.) and follow the prompts.",
+  "phone": "800-898-8731",
+  "url": "https://www.nmrls.com/",
+  "source": "https://www.nmrls.com/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "493 Ryland Way",
+   "city": "Oxford",
+   "state": "MS",
+   "zip": "38655"
+  }
+ },
+ {
+  "id": "ms-msdh-health-disparities",
+  "name": "Health Disparities Office (Mississippi State Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health department team that works to make state programs meet the health needs of Mississippi's minority and limited-English communities, with cultural competency and interpreter training and the yearly Mississippi Health Disparities and Inequalities Report.",
+  "who": "Mississippians, community groups and health workers looking into health gaps",
+  "start": "Call 601-206-1050.",
+  "phone": "601-206-1050",
+  "url": "https://msdh.ms.gov/page/44,0,236.html",
+  "source": "https://msdh.ms.gov/page/44,0,236.html",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ms-mdhs-benefits",
+  "name": "Mississippi Department of Human Services: Apply for Benefits",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "The state agency for SNAP food benefits, TANF and child support, with a Quick Apply portal (access.ms.gov) and document upload for open SNAP and TANF cases.",
+  "who": "Mississippians who need food or cash help",
+  "start": "Use Quick Apply on the site, or call 601-359-4500; regional offices are under Find a Location.",
+  "phone": "601-359-4500",
+  "url": "https://www.mdhs.ms.gov/",
+  "source": "https://www.mdhs.ms.gov/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ms-hinds-cc-utica",
+  "name": "Hinds Community College, Utica Campus",
+  "place": "Utica, Mississippi",
+  "need": "school",
+  "also": [],
+  "what": "The Utica Campus of Hinds Community College, founded in 1903 by William Holtzclaw as Utica Normal and Industrial Institute and later Utica Junior College, which keeps its HBCU designation. It offers transfer courses, career and technical certificates and degrees, and the STEM-UP program.",
+  "who": "Students looking at HBCUs and two-year colleges in Mississippi",
+  "start": "Call 601-857-5261 or see admissions on the site.",
+  "phone": "601-857-5261",
+  "url": "https://www.hindscc.edu/utica",
+  "source": "https://www.hindscc.edu/utica",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "34175 Miss. 18 West",
+   "city": "Utica",
+   "state": "MS",
+   "zip": "39175"
+  }
  }
 ]

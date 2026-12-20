@@ -9851,5 +9851,410 @@
    "state": "NY",
    "zip": "14207"
   }
+ },
+ {
+  "id": "ny-legal-services-nyc",
+  "name": "Legal Services NYC",
+  "place": "New York City, New York",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work",
+   "veterans"
+  ],
+  "what": "The largest civil legal aid group in the country, with more than 700 staff in all five boroughs: housing and tenant rights, foreclosure, government benefits, consumer debt and student loans, family and domestic violence, immigration, disability, education, workers' rights and veterans. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income New Yorkers with a civil legal problem",
+  "start": "Call 917-661-4500 (Monday to Friday, 9:30 a.m. to 4 p.m.; intake staff speak any language) or use Get Help with a Legal Issue on the site.",
+  "phone": "917-661-4500",
+  "url": "https://www.legalservicesnyc.org/",
+  "source": "https://www.legalservicesnyc.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ny-legal-aid-society-mid-new-york",
+  "name": "Legal Aid Society of Mid-New York",
+  "place": "Syracuse, New York",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help from offices in Utica, Syracuse, Binghamton, Watertown, Oswego and Oneonta: tenant defense, foreclosure prevention, domestic violence, disability advocacy, older New Yorkers and agricultural workers. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income people in central New York",
+  "start": "Check eligibility and apply online on the site, or call the Syracuse office at (315) 703-6600 (Monday to Thursday, 8:30 a.m. to 5 p.m.).",
+  "phone": "315-703-6600",
+  "url": "https://www.lasmny.org/",
+  "source": "https://www.lasmny.org/about/office-locations/syracuse/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "221 S Warren St",
+   "city": "Syracuse",
+   "state": "NY",
+   "zip": "13202"
+  }
+ },
+ {
+  "id": "ny-legal-aid-society-northeastern-new-york",
+  "name": "Legal Aid Society of Northeastern New York",
+  "place": "Albany, New York",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income people in 16 counties of northeastern New York, from offices in Albany, Amsterdam, Canton, Gloversville, Plattsburgh and Saratoga Springs. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income people in northeastern New York",
+  "start": "Call 833-628-0087 (TTY via Relay 711) or use Get Help on the site.",
+  "phone": "833-628-0087",
+  "url": "https://www.lasnny.org/",
+  "source": "https://www.lasnny.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "95 Central Avenue",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12206"
+  }
+ },
+ {
+  "id": "ny-legal-assistance-western-new-york",
+  "name": "Legal Assistance of Western New York (LawNY)",
+  "place": "Geneva, New York",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit law firm giving free civil legal help in 14 counties, including Monroe (Rochester): housing, fair housing and eviction defense, foreclosure, family and domestic violence, consumer, employment, education, health, seniors, re-entry and SSI. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income people in the Rochester, Finger Lakes and Southern Tier region",
+  "start": "Apply online on the site, or call (315) 781-1465 or toll-free (866) 781-5235.",
+  "phone": "866-781-5235",
+  "url": "https://www.lawny.org/",
+  "source": "https://www.lawny.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "361 South Main Street",
+   "city": "Geneva",
+   "state": "NY",
+   "zip": "14456"
+  }
+ },
+ {
+  "id": "ny-legal-services-hudson-valley",
+  "name": "Legal Services of the Hudson Valley",
+  "place": "White Plains, New York",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Free civil legal help in Westchester, Putnam, Rockland, Dutchess, Orange, Sullivan and Ulster counties, from offices in Goshen, Kingston, Monticello, Mount Vernon, Nanuet, New Windsor, Peekskill, Poughkeepsie, White Plains and Yonkers: housing, family defense, domestic violence, elder law, Social Security and public benefits, disability, veterans and HIV-related help. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income residents of the Hudson Valley",
+  "start": "Call 1-877-574-8529 or use Get Legal Help Now on the site.",
+  "phone": "877-574-8529",
+  "url": "https://www.lshv.org/",
+  "source": "https://www.lshv.org/",
+  "checked": "2026-12-20",
+  "ein": "136265606",
+  "given_address": {
+   "street": "90 Maple Avenue",
+   "city": "White Plains",
+   "state": "NY",
+   "zip": "10601"
+  }
+ },
+ {
+  "id": "ny-legal-services-long-island",
+  "name": "Legal Services of Long Island",
+  "place": "Hempstead, New York",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Free civil legal help (formerly Nassau Suffolk Law Services) for people with low incomes and disabilities, from offices in Hempstead, Islandia and Riverhead: housing, family, consumer and student debt, public benefits, Social Security, special education and veterans. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income Long Islanders and people with disabilities",
+  "start": "Call Hempstead 516-292-8100, Islandia 631-232-2400 or Riverhead 631-369-1112.",
+  "phone": "516-292-8100",
+  "url": "https://legalservicesli.org/",
+  "source": "https://legalservicesli.org/",
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "ny-neighborhood-legal-services-buffalo",
+  "name": "Neighborhood Legal Services",
+  "place": "Buffalo, New York",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit public interest law firm giving free civil legal help in Erie, Niagara, Genesee, Orleans and Wyoming counties, from offices in Buffalo, Niagara Falls, Lockport and Batavia: housing and eviction prevention, family and divorce, disability, public benefits and health insurance. Funded in part by the federal Legal Services Corporation.",
+  "who": "Low-income people in the Buffalo and Niagara region",
+  "start": "Call 716-847-0650 (Erie County) or apply online on the site (online intake closed December 23, 2026 to January 3, 2027).",
+  "phone": "716-847-0650",
+  "url": "https://www.nls.org/",
+  "source": "https://www.nls.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ny-food-bank-for-nyc",
+  "name": "Food Bank For New York City",
+  "place": "Bronx, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for all five boroughs, with about 800 pantries, meal programs and SNAP help on its Find a Pantry map, and a Community Kitchen at 252 W 116th Street in Harlem.",
+  "who": "Anyone in New York City who needs food",
+  "start": "Use Find a Pantry Near Me on the site, or call 212-566-7855.",
+  "phone": "212-566-7855",
+  "url": "https://www.foodbanknyc.org/",
+  "source": "https://www.foodbanknyc.org/who-we-are/contact/",
+  "checked": "2026-12-10",
+  "ein": "133179546",
+  "given_address": {
+   "street": "355 Food Center Drive",
+   "city": "Bronx",
+   "state": "NY",
+   "zip": "10474"
+  }
+ },
+ {
+  "id": "ny-feedmore-wny",
+  "name": "FeedMore WNY",
+  "place": "Buffalo, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank and meal program for Erie, Niagara, Cattaraugus and Chautauqua counties.",
+  "who": "Anyone in Western New York who needs food",
+  "start": "Use Find Food on the site to find a pantry or dining site, or call 716-822-2002.",
+  "phone": "716-822-2002",
+  "url": "https://www.feedmorewny.org/",
+  "source": "https://www.feedmorewny.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "100 James E. Casey Dr.",
+   "city": "Buffalo",
+   "state": "NY",
+   "zip": "14206"
+  }
+ },
+ {
+  "id": "ny-foodlink",
+  "name": "Foodlink",
+  "place": "Rochester, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Greater Rochester and the Finger Lakes.",
+  "who": "Anyone in the Rochester and Finger Lakes region who needs food",
+  "start": "Use Find Food on the site, or call (585) 328-3380.",
+  "phone": "585-328-3380",
+  "url": "https://foodlinkny.org/",
+  "source": "https://foodlinkny.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2011 Mt. Read Blvd.",
+   "city": "Rochester",
+   "state": "NY",
+   "zip": "14615"
+  }
+ },
+ {
+  "id": "ny-food-bank-central-new-york",
+  "name": "Food Bank of Central New York",
+  "place": "Syracuse, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 11 counties in Central New York, Northern New York and the Mohawk Valley, with partner programs and distribution events.",
+  "who": "Anyone in Central New York who needs food",
+  "start": "Use the Food Finder on the site, or call (315) 437-1899.",
+  "phone": "315-437-1899",
+  "url": "https://www.foodbankcny.org/",
+  "source": "https://www.foodbankcny.org/",
+  "checked": "2026-12-20",
+  "ein": "222816988",
+  "given_address": {
+   "street": "7066 Interstate Island Rd.",
+   "city": "Syracuse",
+   "state": "NY",
+   "zip": "13209"
+  }
+ },
+ {
+  "id": "ny-regional-food-bank-northeastern-ny",
+  "name": "Regional Food Bank of Northeastern New York",
+  "place": "Latham, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 23 counties of northeastern New York, including the Capital Region.",
+  "who": "Anyone in northeastern New York who needs food",
+  "start": "Use Find Food Near Me on the site, or call 518-786-3691.",
+  "phone": "518-786-3691",
+  "url": "https://regionalfoodbank.net/",
+  "source": "https://regionalfoodbank.net/locations/",
+  "checked": "2026-12-20",
+  "ein": "222470885",
+  "given_address": {
+   "street": "965 Albany-Shaker Road",
+   "city": "Latham",
+   "state": "NY",
+   "zip": "12110"
+  }
+ },
+ {
+  "id": "ny-long-island-cares",
+  "name": "Long Island Cares, The Harry Chapin Regional Food Bank",
+  "place": "Hauppauge, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Nassau and Suffolk counties, working through partner pantries and soup kitchens.",
+  "who": "Anyone on Long Island who needs food",
+  "start": "Use the Food Locator on the site, or call 631-582-3663 (631-582-FOOD).",
+  "phone": "631-582-3663",
+  "url": "https://www.licares.org/",
+  "source": "https://www.licares.org/",
+  "checked": "2026-12-20",
+  "ein": "112524512",
+  "given_address": {
+   "street": "10 Davids Drive",
+   "city": "Hauppauge",
+   "state": "NY",
+   "zip": "11788"
+  }
+ },
+ {
+  "id": "ny-island-harvest",
+  "name": "Island Harvest Food Bank",
+  "place": "Melville, New York",
+  "need": "aid",
+  "also": [],
+  "what": "A food bank for Nassau and Suffolk counties with a pantry finder, food distributions and a SNAP hotline.",
+  "who": "Anyone on Long Island who needs food or SNAP help",
+  "start": "Use the Food Pantry Finder on the site, call 631-873-4775, or call the SNAP Hotline at 516-805-1642.",
+  "phone": "631-873-4775",
+  "url": "https://www.islandharvest.org/",
+  "source": "https://www.islandharvest.org/",
+  "checked": "2026-12-20",
+  "ein": "113136350",
+  "given_address": {
+   "street": "126 Spagnoli Road",
+   "city": "Melville",
+   "state": "NY",
+   "zip": "11741"
+  }
+ },
+ {
+  "id": "ny-feeding-westchester",
+  "name": "Feeding Westchester",
+  "place": "Elmsford, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Westchester County, with a pantry locator and mobile pantry schedule.",
+  "who": "Anyone in Westchester County who needs food",
+  "start": "Use the Food Pantry Locator on the site, or call 914-923-1100.",
+  "phone": "914-923-1100",
+  "url": "https://feedingwestchester.org/",
+  "source": "https://feedingwestchester.org/",
+  "checked": "2026-12-20",
+  "ein": "133507988",
+  "given_address": {
+   "street": "200 Clearbrook Road",
+   "city": "Elmsford",
+   "state": "NY",
+   "zip": "10523"
+  }
+ },
+ {
+  "id": "ny-211-and-311",
+  "name": "211 and 311 (New York State Help Hub)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "New York State's guide to its help lines: 211 is free, confidential and open 24 hours a day, with specialists who find local services anywhere in the state; people in New York City can also call 311.",
+  "who": "Anyone in New York who needs help and does not know where to start",
+  "start": "Dial 211. In New York City you can also call 311.",
+  "phone": "211",
+  "url": "https://helphubforfamilies.ny.gov/next-steps/211-or-311/",
+  "source": "https://helphubforfamilies.ny.gov/next-steps/211-or-311/",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "ny-division-of-human-rights",
+  "name": "New York State Division of Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work",
+   "school"
+  ],
+  "what": "The state's civil rights agency, which enforces the Human Rights Law against discrimination by race, religion, disability, age, national origin, gender identity and more at work, in housing, at school and in stores and restaurants. Filing is free and needs no lawyer. Its Hate and Bias Prevention Unit takes reports at (844) 662-4283.",
+  "who": "Anyone in New York who was treated unfairly at work, in housing, at school or by a business",
+  "start": "Call (844) 697-3471 (any language) or use the online report form at dhr.ny.gov/report.",
+  "phone": "844-697-3471",
+  "url": "https://dhr.ny.gov/",
+  "source": "https://dhr.ny.gov/",
+  "checked": "2026-12-17",
+  "given_address": {
+   "street": "One Fordham Plaza",
+   "city": "Bronx",
+   "state": "NY",
+   "zip": "10458"
+  }
+ },
+ {
+  "id": "ny-nyc-commission-on-human-rights",
+  "name": "NYC Commission on Human Rights",
+  "place": "New York City, New York",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The city agency that enforces the NYC Human Rights Law against discrimination at work, at school, in housing and in public places, and the Fair Chance Housing Law, which bars most landlords and sellers from turning people away over arrest or conviction records.",
+  "who": "Anyone in New York City, visitors included, who was treated unfairly",
+  "start": "Report online at nyc.gov/ReportDiscrimination, or call (212) 416-0197 to set an appointment.",
+  "phone": "212-416-0197",
+  "url": "https://www.nyc.gov/site/cchr/index.page",
+  "source": "https://www.nyc.gov/site/cchr/index.page",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ny-office-of-minority-health",
+  "name": "Office of Minority Health and Health Disparities Prevention (NYS Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state health department office that works with communities, government and partners on access to good, affordable health care for New Yorkers, as part of the state's Prevention Agenda.",
+  "who": "New Yorkers and community groups working on health gaps",
+  "start": "Email omhhdp@health.ny.gov.",
+  "url": "https://www.health.ny.gov/community/minority/",
+  "source": "https://www.health.ny.gov/community/minority/",
+  "checked": "2026-12-20",
+  "email": "omhhdp@health.ny.gov"
+ },
+ {
+  "id": "ny-mybenefits",
+  "name": "myBenefits (NYS Office of Temporary and Disability Assistance)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "New York State's online application for SNAP food benefits, HEAP heating help and Public Assistance. For a housing, food, utility or heating emergency, contact your local Department of Social Services.",
+  "who": "New Yorkers who need food, heating or cash help",
+  "start": "Apply on the site.",
+  "url": "https://mybenefits.ny.gov/",
+  "source": "https://mybenefits.ny.gov/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ny-nyc-hra-benefits",
+  "name": "NYC Human Resources Administration: SNAP and Cash Assistance",
+  "place": "New York City, New York",
+  "need": "aid",
+  "also": [],
+  "what": "The city agency for SNAP and Cash Assistance in New York City, with an online portal to apply for and manage both.",
+  "who": "New York City residents who need food or cash help",
+  "start": "Apply through HRA's online portal from the site.",
+  "url": "https://www.nyc.gov/site/hra/index.page",
+  "source": "https://www.nyc.gov/site/hra/index.page",
+  "checked": "2026-12-20"
  }
 ]

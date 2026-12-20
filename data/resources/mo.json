@@ -1880,5 +1880,200 @@
   "url": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
   "source": "https://www.visitmo.com/articles/from-emancipation-to-equality-civil-rights-in-missouri",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "mo-legal-aid-western-missouri",
+  "name": "Legal Aid of Western Missouri",
+  "place": "Kansas City, Missouri",
+  "need": "legal",
+  "also": [
+   "housing",
+   "veterans"
+  ],
+  "what": "Free civil legal help in 40 western Missouri counties, from offices in Kansas City (Central and Paseo), Independence, Joplin, St. Joseph and Warrensburg: housing, consumer, domestic violence, guardianships, health care and public benefits, municipal court defense, immigration, taxpayer and veterans issues. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in western Missouri",
+  "start": "Apply online from the site, or call the Central Office at 816-474-6750. Legal Aid never asks for payment or bank details.",
+  "phone": "816-474-6750",
+  "url": "https://lawmo.org/",
+  "source": "https://lawmo.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4001 Dr. Martin Luther King, Jr. Blvd., Suite 300",
+   "city": "Kansas City",
+   "state": "MO",
+   "zip": "64130"
+  }
+ },
+ {
+  "id": "mo-legal-services-eastern-missouri",
+  "name": "Legal Services of Eastern Missouri",
+  "place": "St. Louis, Missouri",
+  "need": "legal",
+  "also": [
+   "housing",
+   "business"
+  ],
+  "what": "Free civil legal help in 21 eastern Missouri counties from offices in St. Louis, Clayton, Hannibal and Union: eviction defense and foreclosure, family law for domestic violence survivors, vacant-property advocacy in St. Louis City, help for low-income entrepreneurs, consumer, immigration, public benefits, health coverage and elder law. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income and older Missourians in the St. Louis region",
+  "start": "Call 314-534-4200 or 800-444-0514, or use Get Help Now on the site (intake closed December 17 to 27, 2026). Interpreters are free.",
+  "phone": "314-534-4200",
+  "url": "https://lsem.org/",
+  "source": "https://lsem.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "701 Market Street, Suite 1100",
+   "city": "St. Louis",
+   "state": "MO",
+   "zip": "63101"
+  }
+ },
+ {
+  "id": "mo-legal-services-southern-missouri",
+  "name": "Legal Services of Southern Missouri",
+  "place": "Springfield, Missouri",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Civil legal aid in 43 southern Missouri counties: protection orders and safety planning, consumer debt and bankruptcy, public benefits, family matters, housing, elder law, and expungement of Missouri records. Funded mainly by the federal Legal Services Corporation.",
+  "who": "Low-income and older people in southern Missouri",
+  "start": "Call toll-free 800-444-4863.",
+  "phone": "800-444-4863",
+  "url": "https://www.lsosm.org/",
+  "source": "https://www.lsosm.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mo-mid-missouri-legal-services",
+  "name": "Mid-Missouri Legal Services",
+  "place": "Columbia, Missouri",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in Audrain, Boone, Callaway, Chariton, Cole, Cooper, Howard, Miller, Moniteau, Osage and Randolph counties: family, housing, consumer, estate planning, record sealing, public benefits and education. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people and survivors of domestic and sexual violence in mid-Missouri",
+  "start": "Call (573) 442-0116 (Columbia) or (800) 568-4931 (Jefferson City), or see Get Legal Help on the site.",
+  "phone": "573-442-0116",
+  "url": "https://www.mmls.org/",
+  "source": "https://www.mmls.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "117 North Garth Avenue",
+   "city": "Columbia",
+   "state": "MO",
+   "zip": "65203"
+  }
+ },
+ {
+  "id": "mo-st-louis-area-foodbank",
+  "name": "St. Louis Area Foodbank",
+  "place": "Bridgeton, Missouri",
+  "need": "aid",
+  "also": [],
+  "what": "The Feeding America food bank for 26 counties in Missouri and Illinois, including St. Louis and the Metro East, with a pantry locator and food distribution calendar.",
+  "who": "Anyone in the St. Louis region who needs food",
+  "start": "Use Find Food on the site, or call (314) 292-6262.",
+  "phone": "314-292-6262",
+  "url": "https://stlfoodbank.org/",
+  "source": "https://stlfoodbank.org/",
+  "checked": "2026-12-20",
+  "ein": "431253102",
+  "given_address": {
+   "street": "70 Corporate Woods Dr",
+   "city": "Bridgeton",
+   "state": "MO",
+   "zip": "63044"
+  }
+ },
+ {
+  "id": "mo-harvesters",
+  "name": "Harvesters",
+  "place": "Kansas City, Missouri",
+  "need": "aid",
+  "also": [],
+  "what": "The regional food bank for Northeast Kansas and Northwest Missouri, including Kansas City.",
+  "who": "Anyone in the Kansas City region who needs food",
+  "start": "Use the Food Locator on the site, or call (816) 929-3000 or toll-free 877-353-6639.",
+  "phone": "816-929-3000",
+  "url": "https://www.harvesters.org/",
+  "source": "https://www.harvesters.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3801 Topping Avenue",
+   "city": "Kansas City",
+   "state": "MO",
+   "zip": "64129"
+  }
+ },
+ {
+  "id": "mo-united-way-211",
+  "name": "United Way 211 (Missouri and Illinois)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "United Way's 211 line for Missouri and parts of Illinois, open 24 hours, for help from basic needs to child care, utility bills, food, warming centers, free tax help, counseling and disaster relief.",
+  "who": "Anyone in Missouri who needs help and does not know where to start",
+  "start": "Dial 211 or 1-800-427-4626 (TTY 866-385-6525). Chat or text 1-800-427-4626 weekdays 9 a.m. to 5 p.m., or search the directory online.",
+  "phone": "211",
+  "url": "https://www.211helps.org/",
+  "source": "https://www.211helps.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "mo-commission-on-human-rights",
+  "name": "Missouri Commission on Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that enforces the Missouri Human Rights Act against discrimination by race, color, religion, national origin, ancestry, sex and disability (and age at work, family status in housing) in housing, employment and places of public accommodation.",
+  "who": "Anyone in Missouri treated unfairly at work, in housing or by a business",
+  "start": "Start the online Complaint Assessment on the site, call 573-751-3325 or the toll-free hotline 1-877-781-4236, or email MCHRIntake@labor.mo.gov.",
+  "phone": "877-781-4236",
+  "url": "https://labor.mo.gov/mohumanrights",
+  "source": "https://labor.mo.gov/mohumanrights",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "421 E. Dunklin",
+   "city": "Jefferson City",
+   "state": "MO"
+  }
+ },
+ {
+  "id": "mo-office-of-minority-health",
+  "name": "Missouri Office of Minority Health (Department of Health and Senior Services)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The state office set up under section 192.083 RSMo to end health disparities, with Faith and Health, maternal and child health, HIV and STI work, the Paula J. Carter Center on Minority Health and Aging, and grants.",
+  "who": "Missourians and community groups working on health gaps",
+  "start": "Call toll-free 800-877-3180 or email minorityhealth@health.mo.gov.",
+  "phone": "800-877-3180",
+  "url": "https://health.mo.gov/living/families/minorityhealth/",
+  "source": "https://health.mo.gov/living/families/minorityhealth/",
+  "checked": "2026-12-20",
+  "email": "minorityhealth@health.mo.gov"
+ },
+ {
+  "id": "mo-family-support-division-benefits",
+  "name": "Missouri Family Support Division (Department of Social Services)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "The state division for Food Stamps (SNAP), Temporary Assistance, child care, MO HealthNet health coverage and utility help.",
+  "who": "Missourians who need food, health coverage or cash help",
+  "start": "Call the Family Support Division Information Center at 855-373-4636; MO HealthNet applications by phone at 855-373-9994.",
+  "phone": "855-373-4636",
+  "url": "https://dss.mo.gov/",
+  "source": "https://dss.mo.gov/toll",
+  "checked": "2026-12-19"
  }
 ]

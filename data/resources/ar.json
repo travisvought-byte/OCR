@@ -1192,5 +1192,95 @@
   "url": "https://www.uapbalumni.org/chapters/",
   "source": "https://www.uapbalumni.org/chapters/",
   "checked": "2026-10-19"
+ },
+ {
+  "id": "ar-legal-aid-of-arkansas",
+  "name": "Legal Aid of Arkansas",
+  "place": "Jonesboro, Arkansas",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A nonprofit public interest law firm, headquartered in Jonesboro, giving free civil legal help to low-income Arkansans in 31 of the state's 75 counties: protection orders and domestic abuse, evictions and landlord problems, housing discrimination, debt and garnishments, public benefits (Medicaid, SNAP, TEA, SSI), wills and guardianships. Civil cases only. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Arkansans with a civil legal problem",
+  "start": "Call 1-800-952-9243 (1-800-9 LAW AID) or apply online from the site. For housing discrimination anywhere in Arkansas, call the fair housing helpline at 870-338-9834.",
+  "phone": "800-952-9243",
+  "url": "https://www.arlegalaid.org/",
+  "source": "https://www.arlegalaid.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ar-arkansas-foodbank",
+  "name": "Arkansas Foodbank",
+  "place": "Little Rock, Arkansas",
+  "need": "aid",
+  "also": [],
+  "what": "The Little Rock food bank that supplies partner pantries and agencies, with a branch in Warren serving Ashley, Bradley, Calhoun, Chicot, Drew, Ouachita and Union counties and a pantry resource center in Lexa serving the Delta.",
+  "who": "Anyone in its service area who needs food",
+  "start": "Use Find A Pantry on the site to see partner agencies on a map, or call 501-565-8121.",
+  "phone": "501-565-8121",
+  "url": "https://arkansasfoodbank.org/",
+  "source": "https://arkansasfoodbank.org/adapt_dev_faq/where-are-the-arkansas-foodbank-locations/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "4301 W. 65th Street",
+   "city": "Little Rock",
+   "state": "AR",
+   "zip": "72209"
+  }
+ },
+ {
+  "id": "ar-arkansas-211",
+  "name": "Arkansas 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A searchable directory of local help across Arkansas: food, rent, utility and mortgage help, shelter, health care, mental health, transportation, jobs, domestic violence services and disaster relief.",
+  "who": "Anyone in Arkansas who needs help and does not know where to start",
+  "start": "Search the directory by topic and location on the site.",
+  "url": "https://search.arkansas211.org/",
+  "source": "https://search.arkansas211.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ar-fair-housing-commission",
+  "name": "Arkansas Fair Housing Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "The state's quasi-judicial fair housing regulator, which works with HUD to enforce fair housing rules and takes housing discrimination complaints.",
+  "who": "Anyone in Arkansas treated unfairly in renting, buying or lending for a home",
+  "start": "File a complaint with the online form on the page, or call 501-682-3247 or toll-free 1-800-340-9108.",
+  "phone": "800-340-9108",
+  "url": "https://ig.arkansas.gov/fair-housing/",
+  "source": "https://ig.arkansas.gov/fair-housing/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "900 West Capitol Avenue, Suite 310",
+   "city": "Little Rock",
+   "state": "AR",
+   "zip": "72201"
+  }
+ },
+ {
+  "id": "ar-access-arkansas-benefits",
+  "name": "Access Arkansas (Department of Human Services)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Arkansas's online application for Medicaid health care, SNAP food benefits and Transitional Employment Assistance (TEA) cash help, with a screener for about 30 programs.",
+  "who": "Arkansans who need food, health coverage or cash help",
+  "start": "Apply on the site, or call DHS at 1-855-372-1084 (TTY 1-800-285-1131).",
+  "phone": "855-372-1084",
+  "url": "https://access.arkansas.gov/",
+  "source": "https://access.arkansas.gov/",
+  "checked": "2026-12-20"
  }
 ]
