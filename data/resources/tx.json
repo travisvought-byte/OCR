@@ -9754,5 +9754,192 @@
   "url": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
   "source": "https://www.laits.utexas.edu/texasblackhistory/Praries-lakes.html",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "tx-lone-star-legal-aid",
+  "name": "Lone Star Legal Aid",
+  "place": "Houston, Texas",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income Texans in eviction defense, fair housing, foreclosure prevention, family law, consumer, employment, education, public benefits, disaster relief, veterans, crime victims and a low-income taxpayer clinic. Civil cases only. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income Texans in its service area who meet its financial and legal status rules",
+  "start": "Use Apply for Help on the site or call 713-652-0077 or toll free (800) 733-8394. The site lists the office for each county.",
+  "phone": "713-652-0077",
+  "url": "https://www.lonestarlegal.org/",
+  "source": "https://www.lonestarlegal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1415 Fannin Street",
+   "city": "Houston",
+   "state": "TX",
+   "zip": "77002"
+  }
+ },
+ {
+  "id": "tx-legal-aid-of-northwest-texas",
+  "name": "Legal Aid of NorthWest Texas",
+  "place": "Fort Worth, Texas",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in 114 counties of North and West Texas: custody and support, divorce and domestic violence, housing and eviction, debt collection, health coverage, income benefits, immigration, barriers to jobs and housing, and wills. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people and families in North and West Texas",
+  "start": "Apply online or call the Legal Aid Line at 888-529-5277.",
+  "phone": "888-529-5277",
+  "url": "https://legalaidtx.org/",
+  "source": "https://legalaidtx.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "600 East Weatherford St.",
+   "city": "Fort Worth",
+   "state": "TX",
+   "zip": "76102"
+  }
+ },
+ {
+  "id": "tx-texas-riogrande-legal-aid",
+  "name": "Texas RioGrande Legal Aid (TRLA)",
+  "place": "Southwest Texas (68 counties)",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Free legal help in 68 Southwest Texas counties in more than 45 practice areas such as family, employment, foreclosure, subsidized housing, civil rights and farmworker law. Headquarters in Mercedes. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of Southwest Texas",
+  "start": "Visit the site to find the office that serves your county.",
+  "phone": "",
+  "url": "https://www.trla.org/",
+  "source": "https://www.trla.org/about",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "tx-texaslawhelp",
+  "name": "TexasLawHelp.org",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal information for Texans from the Texas Legal Services Center: self-help kits with instructions and court forms, guided forms, a directory of legal aid groups and clinics, and free Ask a Question help from attorneys.",
+  "who": "Anyone in Texas facing a legal problem, especially without a lawyer",
+  "start": "Search your topic, use the guided forms, or open the Legal Help Directory to find legal aid near you.",
+  "phone": "",
+  "url": "https://texaslawhelp.org/",
+  "source": "https://texaslawhelp.org/",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "tx-your-texas-benefits",
+  "name": "Your Texas Benefits",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "The state's site to apply for SNAP food benefits, TANF cash help, health care coverage, WIC and support services.",
+  "who": "Texans with little or no money who need food, cash or health coverage",
+  "start": "Take the prescreening tool to see what you may qualify for, then apply online. Have Social Security numbers, birth dates, income and bills ready.",
+  "phone": "",
+  "url": "https://www.yourtexasbenefits.com/Learn/Home",
+  "source": "https://www.yourtexasbenefits.com/Learn/Home",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "tx-houston-food-bank",
+  "name": "Houston Food Bank",
+  "place": "Houston, Texas",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for the Houston area, with a food finder map and help applying for SNAP.",
+  "who": "Anyone in the Houston area who needs food",
+  "start": "Use Find Food on the site, or call 713-223-3700 about SNAP application help.",
+  "phone": "713-223-3700",
+  "url": "https://www.houstonfoodbank.org/",
+  "source": "https://www.houstonfoodbank.org/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "535 Portwall St.",
+   "city": "Houston",
+   "state": "TX",
+   "zip": "77029"
+  }
+ },
+ {
+  "id": "tx-north-texas-food-bank",
+  "name": "North Texas Food Bank",
+  "place": "Plano, Texas",
+  "need": "aid",
+  "also": [],
+  "what": "A North Texas food bank, with a pantry finder, mobile pantries and help applying for SNAP.",
+  "who": "Anyone in its North Texas service area who needs food",
+  "start": "Use Find a Food Pantry or the Mobile Pantry Schedule on the site. For SNAP help call 214-269-0906.",
+  "phone": "214-330-1396",
+  "url": "https://ntfb.org/",
+  "source": "https://ntfb.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3677 Mapleshade Lane",
+   "city": "Plano",
+   "state": "TX",
+   "zip": "75075"
+  }
+ },
+ {
+  "id": "tx-san-antonio-food-bank",
+  "name": "San Antonio Food Bank",
+  "place": "San Antonio, Texas",
+  "need": "aid",
+  "also": [],
+  "what": "Serves 29 counties in Southwest Texas with food, a walk-in help center and benefits assistance.",
+  "who": "Anyone in its 29-county service area who needs food",
+  "start": "Use Find Food on the site, call 210-337-3663 (Monday to Friday 8 to 6, Saturday 9 to 3), or walk in Monday to Friday 8 to 5.",
+  "phone": "210-337-3663",
+  "url": "https://safoodbank.org/",
+  "source": "https://safoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "5200 Historic Old Hwy 90",
+   "city": "San Antonio",
+   "state": "TX",
+   "zip": "78227"
+  }
+ },
+ {
+  "id": "tx-tarrant-area-food-bank",
+  "name": "Tarrant Area Food Bank",
+  "place": "Fort Worth, Texas",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Fort Worth and 13 surrounding counties.",
+  "who": "Anyone in its 13-county service area who needs food",
+  "start": "Use the Find Food Map on the site or call 817-857-7100.",
+  "phone": "817-857-7100",
+  "url": "https://tafb.org/",
+  "source": "https://tafb.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2600 Cullen Street",
+   "city": "Fort Worth",
+   "state": "TX",
+   "zip": "76107"
+  }
+ },
+ {
+  "id": "tx-central-texas-food-bank",
+  "name": "Central Texas Food Bank",
+  "place": "Austin, Texas",
+  "need": "aid",
+  "also": [],
+  "what": "Serves 21 Central Texas counties, with help applying for SNAP and other benefits.",
+  "who": "Anyone in its 21-county service area who needs food",
+  "start": "Use Find Food Now on the site, or see Benefits and Emergency Services for SNAP help.",
+  "phone": "",
+  "url": "https://www.centraltexasfoodbank.org/",
+  "source": "https://www.centraltexasfoodbank.org/",
+  "checked": "2026-12-20"
  }
 ]

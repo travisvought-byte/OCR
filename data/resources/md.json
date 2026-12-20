@@ -3919,5 +3919,119 @@
   "url": "https://www.visitannapolis.org/events/annual-events-and-festivals/annapolis-juneteenth-parade-festival/",
   "source": "https://www.visitannapolis.org/events/annual-events-and-festivals/annapolis-juneteenth-parade-festival/",
   "checked": "2026-12-01"
+ },
+ {
+  "id": "md-maryland-legal-aid",
+  "name": "Maryland Legal Aid",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "A full range of free civil legal services for Marylanders experiencing poverty, from 12 offices around the state. Funded by the federal Legal Services Corporation.",
+  "who": "Financially eligible Marylanders (income guidelines are on the site)",
+  "start": "Apply online, call (410) 951-7750, go to a free clinic or visit an office.",
+  "phone": "410-951-7750",
+  "url": "https://www.mdlab.org/",
+  "source": "https://www.mdlab.org/",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "md-peoples-law-library",
+  "name": "Maryland People's Law Library",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Plain-language Maryland law from the Thurgood Marshall State Law Library: a directory of free and low-cost legal services, a legal clinic calendar, and guides on family, housing, consumer, criminal and estate topics. The Maryland Courts Help Center gives free legal help on civil matters.",
+  "who": "Anyone in Maryland handling a legal problem",
+  "start": "Search your topic or the Legal Services Directory, or call the Court Help Center at 410-260-1392 (Monday to Friday, 8:30 a.m. to 8 p.m.).",
+  "phone": "410-260-1392",
+  "url": "https://www.peoples-law.org/",
+  "source": "https://www.peoples-law.org/",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "md-commission-on-civil-rights",
+  "name": "Maryland Commission on Civil Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that protects Marylanders from discrimination at work, in housing and in public accommodations.",
+  "who": "Anyone in Maryland who was treated unfairly at work, in housing or by a business",
+  "start": "Use Start A Complaint on the site or call 410-767-8600 (Maryland Relay 7-1-1).",
+  "phone": "410-767-8600",
+  "url": "https://mccr.maryland.gov/",
+  "source": "https://mccr.maryland.gov/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "md-maryland-food-bank",
+  "name": "Maryland Food Bank",
+  "place": "Baltimore, Maryland",
+  "need": "aid",
+  "also": [],
+  "what": "Supplies a statewide network of community food partners from Baltimore, with branches in Salisbury and Hagerstown.",
+  "who": "Anyone in Maryland who needs food",
+  "start": "Use the food finder map on the site, then call the partner to confirm it is open. Main office (410) 737-8282.",
+  "phone": "410-737-8282",
+  "url": "https://mdfoodbank.org/",
+  "source": "https://mdfoodbank.org/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "2200 Halethorpe Farms Rd",
+   "city": "Baltimore",
+   "state": "MD",
+   "zip": "21227"
+  }
+ },
+ {
+  "id": "md-211-maryland",
+  "name": "211 Maryland",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential line, staffed 24 hours a day, that connects Marylanders with local help for food, housing, utilities, health care, mental health, legal services, jobs and transportation. Run by the Maryland Information Network.",
+  "who": "Anyone in Maryland who needs help and does not know where to start",
+  "start": "Dial 211 from any phone, or text a program keyword to 898-211.",
+  "phone": "211",
+  "url": "https://211md.org/",
+  "source": "https://211md.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "md-office-of-minority-health-and-health-disparities",
+  "name": "Maryland Office of Minority Health and Health Disparities",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Maryland Department of Health office working to end health disparities. It runs Minority Outreach and Technical Assistance (MOTA) grants for community groups, health equity data, training and a Minority Health Resource Fair.",
+  "who": "Community groups, health workers and Marylanders looking for health equity programs",
+  "start": "Read about MOTA and the other programs on the page, or call the Department of Health at 1-877-463-3464.",
+  "phone": "877-463-3464",
+  "url": "https://health.maryland.gov/mhhd/Pages/home.aspx",
+  "source": "https://health.maryland.gov/mhhd/Pages/home.aspx",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "md-maryland-health-connection",
+  "name": "Maryland Health Connection",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "Maryland's official health insurance marketplace and the only place to get financial help paying for a private plan; also the place to enroll in Medicaid.",
+  "who": "Marylanders who need health coverage",
+  "start": "Create an account or get an estimate on the site, or call the Consumer Support Center at 1-855-642-8572.",
+  "phone": "855-642-8572",
+  "url": "https://www.marylandhealthconnection.gov/",
+  "source": "https://www.marylandhealthconnection.gov/",
+  "checked": "2026-12-20"
  }
 ]

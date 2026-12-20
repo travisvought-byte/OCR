@@ -5253,5 +5253,113 @@
   "url": "https://utopiaspaandglobalwellness.com/",
   "source": "https://www.discoverdurham.com/community-culture/black-stories/black-owned-businesses/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "nc-legal-aid-of-north-carolina",
+  "name": "Legal Aid of North Carolina",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in every city and town in North Carolina, in domestic violence, housing, consumer protection, government benefits, health care and more. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income North Carolinians",
+  "start": "Apply online through the step-by-step interview on the Get Help page, or apply by phone Monday to Friday, 9 a.m. to 3 p.m.",
+  "phone": "",
+  "url": "https://legalaidnc.org/get-help/",
+  "source": "https://legalaidnc.org/get-help/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nc-211",
+  "name": "NC 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "Free, confidential information and referral for health and human services in your community, from United Way of North Carolina and local United Ways.",
+  "who": "Anyone in North Carolina who needs help and does not know where to start",
+  "start": "Dial 2-1-1 or 1-888-892-1162 to talk with a call specialist, or search the site.",
+  "phone": "888-892-1162",
+  "url": "https://www.nc211.org/",
+  "source": "https://www.nc211.org/",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "nc-second-harvest-food-bank-of-metrolina",
+  "name": "Second Harvest Food Bank of Metrolina",
+  "place": "Charlotte, North Carolina",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Charlotte and 24 counties in North and South Carolina, with a food finder, drive-through distributions with no paperwork, and SNAP help.",
+  "who": "Anyone in Mecklenburg and the surrounding counties who needs food",
+  "start": "Use Find Food Near Me on the site (by ZIP code or county), or call (704) 376-1785.",
+  "phone": "704-376-1785",
+  "url": "https://www.secondharvestmetrolina.org/",
+  "source": "https://www.secondharvestmetrolina.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "500-B Spratt Street",
+   "city": "Charlotte",
+   "state": "NC",
+   "zip": "28206"
+  }
+ },
+ {
+  "id": "nc-food-bank-of-central-eastern-nc",
+  "name": "Food Bank of Central & Eastern North Carolina",
+  "place": "Raleigh, North Carolina",
+  "need": "aid",
+  "also": [],
+  "what": "Supplies food pantries and meal sites in 33 counties, including Wake, Durham, Orange, Edgecombe, Halifax, Nash, Pitt and Wilson.",
+  "who": "Anyone in central and eastern North Carolina who needs food",
+  "start": "Enter your ZIP code under Find Food on the site.",
+  "phone": "",
+  "url": "https://foodbankcenc.org/",
+  "source": "https://foodbankcenc.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nc-second-harvest-food-bank-of-northwest-nc",
+  "name": "Second Harvest Food Bank of Northwest NC",
+  "place": "Winston-Salem, North Carolina",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 18 northwest North Carolina counties, including Forsyth and Guilford.",
+  "who": "Anyone in its 18-county area who needs food",
+  "start": "Use the food finder on the site and call the program before you go, or call 336-784-5770.",
+  "phone": "336-784-5770",
+  "url": "https://www.secondharvestnwnc.org/",
+  "source": "https://www.secondharvestnwnc.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "3330 Shorefair Drive",
+   "city": "Winston-Salem",
+   "state": "NC",
+   "zip": "27105"
+  }
+ },
+ {
+  "id": "nc-office-of-minority-health-and-health-disparities",
+  "name": "NC Office of Minority Health and Health Disparities",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The NC Department of Health and Human Services office working to end health disparities, with community and partner engagement, a data resource center, environmental justice work, the NC Minority Diabetes Prevention Program and the NC Minority Health Advisory Council.",
+  "who": "Community groups and North Carolinians looking for health equity programs",
+  "start": "Call 919-707-5043 or email HealthEquityOffice@dhhs.nc.gov.",
+  "phone": "919-707-5043",
+  "url": "https://www.ncdhhs.gov/divisions/office-health-equity",
+  "source": "https://www.ncdhhs.gov/divisions/office-health-equity",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "5605 Six Forks Road, Building 3",
+   "city": "Raleigh",
+   "state": "NC",
+   "zip": "27609"
+  },
+  "email": "HealthEquityOffice@dhhs.nc.gov"
  }
 ]

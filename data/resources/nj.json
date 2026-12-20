@@ -3314,5 +3314,189 @@
   "url": "https://ncbw.org/membership/",
   "source": "https://ncbw.org/membership/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "nj-legal-services-of-new-jersey",
+  "name": "Legal Services of New Jersey (LSNJ)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Coordinates New Jersey's statewide Legal Services system of free civil legal help for low-income residents, and runs the statewide LSNJLAW hotline.",
+  "who": "Low-income New Jerseyans",
+  "start": "Call 1-888-LSNJ-LAW (1-888-576-5529) or apply online at the LSNJLAW hotline site.",
+  "phone": "888-576-5529",
+  "url": "https://www.lsnj.org/",
+  "source": "https://www.lsnj.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nj-essex-newark-legal-services",
+  "name": "Essex-Newark Legal Services",
+  "place": "Newark, New Jersey",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help in civil matters for Essex County's low-income residents, with family law and housing eviction defense units. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of Essex County",
+  "start": "Use Apply now on the site, call 973-624-4500, or email enls@lsnj.org.",
+  "phone": "973-624-4500",
+  "url": "https://www.essexnewarklegalservices.org/",
+  "source": "https://www.essexnewarklegalservices.org/",
+  "checked": "2026-12-19",
+  "given_address": {
+   "street": "5 Commerce Street, 2nd Floor",
+   "city": "Newark",
+   "state": "NJ",
+   "zip": "07104"
+  },
+  "email": "enls@lsnj.org"
+ },
+ {
+  "id": "nj-northeast-new-jersey-legal-services",
+  "name": "Northeast New Jersey Legal Services",
+  "place": "Paterson, New Jersey",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help in Bergen, Passaic and Hudson counties with housing, family law and domestic violence, public benefits, seniors, consumer protection, federal taxes, immigration, education, veterans and expungement. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of Bergen, Passaic and Hudson counties",
+  "start": "Use Apply for Help on the site, or walk in to the Passaic County office in Paterson during business hours.",
+  "phone": "",
+  "url": "https://www.nnjls.org/",
+  "source": "https://www.nnjls.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nj-legal-services-of-northwest-jersey",
+  "name": "Legal Services of Northwest Jersey",
+  "place": "Northwest New Jersey",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help for eligible people in housing, family, consumer, public entitlements, unemployment, domestic violence, health care and advance planning. Funded by the federal Legal Services Corporation.",
+  "who": "Eligible residents of Hunterdon, Morris, Somerset, Sussex and Warren counties",
+  "start": "Use Apply Now for Legal Help on the site.",
+  "phone": "",
+  "url": "https://www.lsnwj.org/",
+  "source": "https://www.lsnwj.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nj-central-jersey-legal-services",
+  "name": "Central Jersey Legal Services",
+  "place": "Trenton, New Jersey",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help from offices in Trenton, Hamilton, New Brunswick, Perth Amboy and Elizabeth. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents served by its offices in Trenton, Hamilton, New Brunswick, Perth Amboy and Elizabeth",
+  "start": "Call the nearest office: Trenton or Hamilton (609) 695-6249, New Brunswick (732) 249-7600, Perth Amboy (732) 324-1613, Elizabeth (908) 354-4340.",
+  "phone": "609-695-6249",
+  "url": "https://lsnj.org/CJLS/offices.htm",
+  "source": "https://lsnj.org/CJLS/offices.htm",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "198 West State Street",
+   "city": "Trenton",
+   "state": "NJ",
+   "zip": "08608"
+  }
+ },
+ {
+  "id": "nj-south-jersey-legal-services",
+  "name": "South Jersey Legal Services",
+  "place": "South Jersey",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help for low-income clients in selected civil cases, including housing, public benefits and SNAP, Medicaid, Social Security, family law, divorce, bankruptcy, education, expungement, re-entry, unemployment and civil rights. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of South Jersey",
+  "start": "Call 1-800-496-4570 (Monday to Friday, 8:30 a.m. to 4 p.m.) or apply online.",
+  "phone": "800-496-4570",
+  "url": "https://sjlslaw.org/",
+  "source": "https://sjlslaw.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nj-division-on-civil-rights",
+  "name": "New Jersey Division on Civil Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "Enforces New Jersey's Law Against Discrimination for all residents regardless of immigration status, and the Fair Chance in Housing Act, which limits how landlords use criminal records.",
+  "who": "Anyone in New Jersey who faced discrimination or bias-based harassment",
+  "start": "File online through the NJ Bias Investigation Access System (NJBIAS). The division asks people to file within 180 days.",
+  "phone": "",
+  "url": "https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/",
+  "source": "https://www.njoag.gov/about/divisions-and-offices/division-on-civil-rights-home/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "nj-community-foodbank-of-new-jersey",
+  "name": "Community FoodBank of New Jersey",
+  "place": "Hillside, New Jersey",
+  "need": "aid",
+  "also": [],
+  "what": "A food bank with its headquarters in Hillside and a branch and pantry in Egg Harbor Township, with a ZIP code pantry finder.",
+  "who": "Anyone in its New Jersey service area who needs food",
+  "start": "Enter your ZIP code under Find Food on the site, or call (908) 355-3663.",
+  "phone": "908-355-3663",
+  "url": "https://cfbnj.org/",
+  "source": "https://cfbnj.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "31 Evans Terminal",
+   "city": "Hillside",
+   "state": "NJ",
+   "zip": "07205"
+  }
+ },
+ {
+  "id": "nj-food-bank-of-south-jersey",
+  "name": "Food Bank of South Jersey",
+  "place": "Pennsauken, New Jersey",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for South Jersey, with a ZIP code locator for nearby food.",
+  "who": "Anyone in South Jersey who needs food",
+  "start": "Use the Zip Code Locator on the site or call 856-662-4884.",
+  "phone": "856-662-4884",
+  "url": "https://foodbanksj.org/",
+  "source": "https://foodbanksj.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1501 John Tipton Blvd.",
+   "city": "Pennsauken",
+   "state": "NJ",
+   "zip": "08110"
+  }
+ },
+ {
+  "id": "nj-211",
+  "name": "NJ 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential line, open 24 hours a day, and a searchable directory of more than 6,300 programs for housing, food, utilities, health care, income help, child care, homelessness and disasters, with a benefits screener.",
+  "who": "Anyone in New Jersey who needs help and does not know where to start",
+  "start": "Dial 2-1-1, text 898211, or search the directory on the site.",
+  "phone": "211",
+  "url": "https://www.nj211.org/",
+  "source": "https://www.nj211.org/",
+  "checked": "2026-12-20",
+  "email": "info@nj211.org"
  }
 ]

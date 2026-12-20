@@ -5526,5 +5526,266 @@
    "state": "CA",
    "zip": "92501"
   }
+ },
+ {
+  "id": "ca-legal-aid-foundation-of-los-angeles",
+  "name": "Legal Aid Foundation of Los Angeles (LAFLA)",
+  "place": "Los Angeles, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal aid in eviction defense, housing, domestic violence and family law, employment, government benefits, immigration, record clearing, student loans and veterans help, with self-help centers open to people at any income. Funded by the federal Legal Services Corporation.",
+  "who": "Los Angeles County residents with income under 125% of the federal poverty guidelines; others may still qualify, so call to check",
+  "start": "Apply online, call 800-399-4529 (Monday to Friday, 9 a.m. to noon), go to a clinic or visit an office. Offices are in downtown, East and South Los Angeles, Long Beach and Santa Monica.",
+  "phone": "800-399-4529",
+  "url": "https://lafla.org/",
+  "source": "https://lafla.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1550 W. 8th Street",
+   "city": "Los Angeles",
+   "state": "CA",
+   "zip": "90017"
+  }
+ },
+ {
+  "id": "ca-neighborhood-legal-services-la-county",
+  "name": "Neighborhood Legal Services of Los Angeles County (NLSLA)",
+  "place": "Los Angeles, California",
+  "need": "legal",
+  "also": [
+   "health",
+   "housing"
+  ],
+  "what": "Free legal help throughout Los Angeles County with health care, housing, domestic violence and family matters, public benefits, immigration, clean slate (record clearing), workers' rights, consumer debt and education rights, plus self-help centers and workshops. Funded by the federal Legal Services Corporation.",
+  "who": "Los Angeles County residents with low incomes",
+  "start": "Call the hotline at 800-433-6251, or apply online or in person.",
+  "phone": "800-433-6251",
+  "url": "https://nlsla.org/",
+  "source": "https://nlsla.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-bay-area-legal-aid",
+  "name": "Bay Area Legal Aid",
+  "place": "Oakland, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income people in the Bay Area: advice, self-help clinics and representation in housing, public benefits, SSI and disability, health care access, consumer protection, domestic violence, immigration, reentry, veterans and youth justice. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo and Santa Clara counties",
+  "start": "Call the Legal Advice Line at 800-551-5554, or call or visit an office.",
+  "phone": "800-551-5554",
+  "url": "https://www.baylegal.org/",
+  "source": "https://www.baylegal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1735 Telegraph Avenue",
+   "city": "Oakland",
+   "state": "CA",
+   "zip": "94612"
+  }
+ },
+ {
+  "id": "ca-legal-services-of-northern-california",
+  "name": "Legal Services of Northern California",
+  "place": "Sacramento, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal aid and self-help on housing, health, Social Security, CalWORKs, CalFresh, unemployment insurance, general assistance and disaster recovery across Northern California. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in Sacramento and Northern California",
+  "start": "Call the Sacramento office or use the self-help pages on the site.",
+  "phone": "916-551-2150",
+  "url": "https://lsnc.net/",
+  "source": "https://lsnc.net/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "517 12th Street",
+   "city": "Sacramento",
+   "state": "CA",
+   "zip": "95814"
+  }
+ },
+ {
+  "id": "ca-legal-aid-society-of-san-diego",
+  "name": "Legal Aid Society of San Diego",
+  "place": "San Diego, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in eviction defense, landlord-tenant and foreclosure, housing discrimination, family law and restraining orders, public assistance, SSI, health coverage, consumer protection, education rights and immigration, with free walk-in clinics. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income and vulnerable San Diego County residents",
+  "start": "Call 877-534-2524 or go to a walk-in clinic at the Midtown or North County office.",
+  "phone": "877-534-2524",
+  "url": "https://www.lassd.org/",
+  "source": "https://www.lassd.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-inland-counties-legal-services",
+  "name": "Inland Counties Legal Services",
+  "place": "Riverside, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help in housing, consumer, family and domestic violence, public benefits, health, elder law, education, immigration and taxes, plus expungement, guardianship and small business clinics. Funded by the federal Legal Services Corporation.",
+  "who": "Riverside and San Bernardino county residents with limited incomes, disabilities, or age 60 or over",
+  "start": "Apply online from the site or call (888) 245-4257. Offices are in Riverside and Ontario.",
+  "phone": "888-245-4257",
+  "url": "https://www.inlandlegal.org/",
+  "source": "https://www.inlandlegal.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-community-legal-aid-socal",
+  "name": "Community Legal Aid SoCal",
+  "place": "Southern California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal help with expungement, housing, family law, health, immigration, consumer defense, public benefits, domestic violence and senior issues, plus a tenant hotline, self-help center, small claims advisors and free workshops. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income residents of its Southern California service area",
+  "start": "Call 714-571-5200 or use Apply For Help on the site.",
+  "phone": "714-571-5200",
+  "url": "https://www.communitylegalsocal.org/",
+  "source": "https://www.communitylegalsocal.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-california-rural-legal-assistance",
+  "name": "California Rural Legal Assistance (CRLA)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "Free legal help for rural Californians in housing, employment, benefits and health, and K-12 education, through offices across the state. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in rural California, for problems that arose in California",
+  "start": "Call 1-800-337-0690 or use Find an office on the site.",
+  "phone": "800-337-0690",
+  "url": "https://crla.org/",
+  "source": "https://crla.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-central-california-legal-services",
+  "name": "Central California Legal Services",
+  "place": "Fresno, California",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help with benefits, housing, health, family law, guardianship, expungement, consumer protection, immigration, seniors, veterans and small businesses. Funded by the federal Legal Services Corporation.",
+  "who": "Low-income people in Fresno, Kings, Mariposa, Merced, Tulare and Tuolumne counties (health and senior help in Madera; health help in Monterey, San Benito, San Luis Obispo and Stanislaus)",
+  "start": "Apply online or call the Legal Advice Line at (559) 570-1200 or toll free (800) 675-8001.",
+  "phone": "559-570-1200",
+  "url": "https://centralcallegal.org/",
+  "source": "https://centralcallegal.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "2115 Kern Street, Suite 200",
+   "city": "Fresno",
+   "state": "CA",
+   "zip": "93721"
+  }
+ },
+ {
+  "id": "ca-civil-rights-department",
+  "name": "California Civil Rights Department (CRD)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "housing",
+   "work"
+  ],
+  "what": "The state agency that takes complaints of discrimination, harassment and retaliation in employment, housing, businesses and state-funded programs.",
+  "who": "Anyone in California who was treated unfairly at work, in housing or by a business",
+  "start": "File an intake form online through the California Civil Rights System or call 800-884-1684 (relay 711). Employment complaints are due within three years of the last harm; most others within one year.",
+  "phone": "800-884-1684",
+  "url": "https://calcivilrights.ca.gov/complaintprocess/",
+  "source": "https://calcivilrights.ca.gov/complaintprocess/",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "ca-los-angeles-regional-food-bank",
+  "name": "Los Angeles Regional Food Bank",
+  "place": "Los Angeles, California",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Los Angeles County, supplying a network of local pantries and partner agencies, with help qualifying for CalFresh and senior food boxes.",
+  "who": "Anyone in Los Angeles County who needs food",
+  "start": "Use Find a food pantry on the site to see the nearest pantry, or call (323) 234-3030.",
+  "phone": "323-234-3030",
+  "url": "https://www.lafoodbank.org/",
+  "source": "https://www.lafoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1734 East 41st Street",
+   "city": "Los Angeles",
+   "state": "CA",
+   "zip": "90058"
+  }
+ },
+ {
+  "id": "ca-alameda-county-community-food-bank",
+  "name": "Alameda County Community Food Bank",
+  "place": "Oakland, California",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for Alameda County, with help for people losing or applying for CalFresh benefits.",
+  "who": "Anyone in Alameda County who needs food",
+  "start": "Use Get Food on the site to find food near you, or call 510-635-3663.",
+  "phone": "510-635-3663",
+  "url": "https://www.accfb.org/",
+  "source": "https://www.accfb.org/",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ca-san-diego-food-bank",
+  "name": "Jacobs & Cushman San Diego Food Bank",
+  "place": "San Diego, California",
+  "need": "aid",
+  "also": [],
+  "what": "The largest hunger-relief organization in San Diego County, with a Miramar warehouse and a North County site in Vista.",
+  "who": "Anyone in San Diego County who needs food",
+  "start": "Use Get Food on the site, or call 1-866-350-3663 (toll free) or 858-527-1419.",
+  "phone": "858-527-1419",
+  "url": "https://www.sandiegofoodbank.org/",
+  "source": "https://www.sandiegofoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "9850 Distribution Avenue",
+   "city": "San Diego",
+   "state": "CA",
+   "zip": "92121-2320"
+  }
+ },
+ {
+  "id": "ca-sacramento-food-bank-family-services",
+  "name": "Sacramento Food Bank & Family Services",
+  "place": "Sacramento, California",
+  "need": "aid",
+  "also": [],
+  "what": "Sacramento County's food bank.",
+  "who": "Anyone in Sacramento County who needs food",
+  "start": "Use Find Food on the site or call (916) 456-1980.",
+  "phone": "916-456-1980",
+  "url": "https://sacramentofoodbank.org/",
+  "source": "https://sacramentofoodbank.org/",
+  "checked": "2026-12-20",
+  "given_address": {
+   "street": "1951 Bell Avenue",
+   "city": "Sacramento",
+   "state": "CA",
+   "zip": "95838"
+  }
  }
 ]
