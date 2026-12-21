@@ -1234,5 +1234,142 @@
   "url": "https://centralarealinks.org/area-chapters",
   "source": "https://centralarealinks.org/area-chapters",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "ky-legal-aid-society",
+  "name": "Legal Aid Society",
+  "place": "Louisville, Kentucky",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for low-income people in Louisville and 14 nearby counties with problems over income, family, housing, safety and health. Offices downtown, in West Louisville and in Shelbyville; separate hotlines for custody and visitation and for veterans.",
+  "who": "Individuals and families in Breckinridge, Bullitt, Grayson, Hardin, Henry, Jefferson, Larue, Marion, Meade, Nelson, Oldham, Shelby, Spencer, Trimble and Washington counties at or below 125% to 200% of the federal poverty guidelines",
+  "start": "Apply online with the Apply Now button, or call (502) 584-1254 or (800) 292-1862.",
+  "phone": "502-584-1254",
+  "url": "https://yourlegalaid.org/",
+  "source": "https://yourlegalaid.org/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "416 W. Muhammad Ali Boulevard, Suite 300",
+   "city": "Louisville",
+   "state": "KY",
+   "zip": "40202"
+  }
+ },
+ {
+  "id": "ky-legal-aid-of-the-bluegrass",
+  "name": "Legal Aid of the Bluegrass",
+  "place": "Lexington, Kentucky",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help for people living at or near poverty in 33 central and northern Kentucky counties: protection and safety, housing, government benefits, money and debt, family, criminal record expungement, Medicare, tax and more. Offices in Lexington, Covington, Morehead and Ashland.",
+  "who": "Low-income people in central and northern Kentucky, including Fayette, Franklin, Kenton, Campbell, Boone and Boyd counties",
+  "start": "Apply online at the Apply for Help link, or call 859-431-8200, Monday to Thursday 10 a.m. to 3 p.m. and Friday 10 a.m. to 1 p.m. With a court date in three business days, call.",
+  "phone": "859-431-8200",
+  "url": "https://lablaw.org/",
+  "source": "https://lablaw.org/contact-us",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "300 E. Main Street, Suite 210",
+   "city": "Lexington",
+   "state": "KY",
+   "zip": "40507"
+  }
+ },
+ {
+  "id": "ky-kentucky-legal-aid",
+  "name": "Kentucky Legal Aid",
+  "place": "Bowling Green, Kentucky",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal help in 35 western and south central Kentucky counties with public and health benefits (Medicaid, Medicare, SSI, food stamps), lost wages, divorce and custody, domestic abuse, housing and select consumer cases. Offices in Bowling Green, Madisonville, Paducah and Owensboro.",
+  "who": "People with low incomes, people with disabilities and seniors in western and south central Kentucky, including Warren, Daviess, McCracken, Christian and Hopkins counties",
+  "start": "Call the Intake Department at 270-782-5740.",
+  "phone": "270-782-5740",
+  "url": "https://klaid.org/",
+  "source": "https://klaid.org/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "1700 Destiny Lane",
+   "city": "Bowling Green",
+   "state": "KY",
+   "zip": "42104"
+  }
+ },
+ {
+  "id": "ky-dare-to-care-food-bank",
+  "name": "Dare to Care Food Bank",
+  "place": "Louisville, Kentucky",
+  "need": "aid",
+  "also": [],
+  "what": "The Louisville-area food bank, working through partner pantries, senior meals and a community kitchen, with a SNAP help line.",
+  "who": "Anyone in the Louisville area who needs food",
+  "start": "Search for a partner pantry near you on the Need Food page, or call 502-966-3821. For help with SNAP, call (502) 890-5597.",
+  "phone": "502-966-3821",
+  "url": "https://daretocare.org/",
+  "source": "https://daretocare.org/contact-us/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "5803 Fern Valley Road",
+   "city": "Louisville",
+   "state": "KY",
+   "zip": "40228"
+  }
+ },
+ {
+  "id": "ky-commission-on-human-rights",
+  "name": "Kentucky Commission on Human Rights",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state agency that enforces the Kentucky Civil Rights Act (KRS Chapter 344) and takes complaints of discrimination in employment, housing and public accommodations that happened in Kentucky.",
+  "who": "Anyone in Kentucky treated unfairly at work, in housing or by a business",
+  "start": "Fill out the online inquiry form; an intake specialist reviews it and sends a complaint form to sign, notarize and return. Or call 1-800-292-5566.",
+  "phone": "800-292-5566",
+  "url": "https://kchr.ky.gov/",
+  "source": "https://kchr.ky.gov/Pages/File-a-Complaint.aspx",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "312 Whittington Parkway, Suite 020",
+   "city": "Louisville",
+   "state": "KY",
+   "zip": "40222"
+  }
+ },
+ {
+  "id": "ky-kynect-benefits",
+  "name": "kynect benefits (SNAP, KTAP, Medicaid)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Kentucky's online portal to apply for and manage Medicaid, SNAP food assistance, KTAP cash assistance, CCAP child care assistance and KI-HIPP premium help.",
+  "who": "Kentucky families who need food, cash, child care or health coverage help",
+  "start": "Apply online at kynect.ky.gov/benefits, on a phone or computer.",
+  "url": "https://kynect.ky.gov/benefits",
+  "source": "https://chfs.ky.gov/agencies/dms/Pages/kynectben.aspx",
+  "checked": "2026-12-20"
+ },
+ {
+  "id": "ky-health-equity-branch",
+  "name": "Health Equity (Kentucky Department for Public Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Department for Public Health office that produces Kentucky's Minority Health Status Report every two years, as state law requires, comparing health outcomes for minority groups with the general population and recommending ways to close the gaps. Past reports from 2009 to 2025 are on the page.",
+  "who": "Kentuckians and community groups working on health gaps",
+  "start": "Read the latest Minority Health Status Report on the page.",
+  "url": "https://chfs.ky.gov/agencies/dph/oc/Pages/heb.aspx",
+  "source": "https://chfs.ky.gov/agencies/dph/oc/Pages/heb.aspx",
+  "checked": "2026-11-04"
  }
 ]

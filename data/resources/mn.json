@@ -2040,5 +2040,85 @@
   "url": "https://www.visitsaintpaul.com/things-to-do/neighborhoods/little-africa/",
   "source": "https://www.visitsaintpaul.com/things-to-do/neighborhoods/little-africa/",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "mn-mid-minnesota-legal-aid",
+  "name": "Mid-Minnesota Legal Aid",
+  "place": "Minneapolis, Minnesota",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil legal aid in consumer, disability, family, housing, immigration, public benefits, senior, tax and youth law, with offices in Minneapolis, St. Cloud and Willmar. Income-based help covers 20 central Minnesota counties; people 60 and older and people with disabilities are served regardless of income, and the Disability Law Center serves the whole state. It does not take criminal cases.",
+  "who": "Low-income people in central Minnesota, including Hennepin County, plus seniors and Minnesotans with disabilities",
+  "start": "Call intake at 1-877-696-6529 (Disability Law Center 1-800-292-4150), or apply online through LawHelpMN. Lines are busy, so call again if you don't get through.",
+  "phone": "877-696-6529",
+  "url": "https://mylegalaid.org/",
+  "source": "https://mylegalaid.org/about-us/faqs/",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "mn-second-harvest-heartland",
+  "name": "Second Harvest Heartland",
+  "place": "Brooklyn Park, Minnesota",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for much of Minnesota and 18 western Wisconsin counties, supplying food shelves, with a Care Center that helps people find free food and apply for SNAP in English, Spanish, Somali and Hmong, with interpreters for other languages.",
+  "who": "Anyone in Minnesota or western Wisconsin who needs food",
+  "start": "Call or text the Care Center at 866-844-3663, Monday to Friday, 8 a.m. to 4:30 p.m., or use the Food Resource Map on the site.",
+  "phone": "866-844-3663",
+  "url": "https://www.2harvest.org/",
+  "source": "https://2harvest.org/get-help",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "7101 Winnetka Ave N",
+   "city": "Brooklyn Park",
+   "state": "MN",
+   "zip": "55428"
+  }
+ },
+ {
+  "id": "mn-united-way-211",
+  "name": "United Way 211 (Minnesota)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential line, open 24 hours with support in all languages, where trained resource specialists connect people anywhere in Minnesota with health and human services. Greater Twin Cities United Way runs the largest of its three contact centers.",
+  "who": "Anyone in Minnesota who needs help and does not know where to start",
+  "start": "Dial 211 or 800-543-7709, or text your ZIP code to 898-211.",
+  "phone": "800-543-7709",
+  "url": "https://211unitedway.org/",
+  "source": "https://211unitedway.org/about-211",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "mn-mnbenefits",
+  "name": "MNbenefits (SNAP, MFIP, child care)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Minnesota's online application for SNAP food support, MFIP and General Assistance cash, Emergency Assistance, the Child Care Assistance Program and Housing Support. Counties or Tribal Nations decide SNAP within 30 days, or 7 days for people with very low income.",
+  "who": "Minnesota families who need food, cash, child care or housing help",
+  "start": "Apply online at mnbenefits.mn.gov with the Apply now button. For language help call 651-539-7700 (TTY 711).",
+  "url": "https://mnbenefits.mn.gov/",
+  "source": "https://mnbenefits.mn.gov/faq",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "mn-health-equity-division",
+  "name": "Health Equity Strategy and Innovation Division (Minnesota Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Department of Health division, grown out of the Center for Health Equity created in 2013, that works across the agency on health gaps facing communities of color, American Indians, LGBTQ, disability, rural and low-income communities.",
+  "who": "Minnesotans and community groups working on health gaps",
+  "start": "Call 651-201-5813 or email health.equity@state.mn.us.",
+  "phone": "651-201-5813",
+  "url": "https://www.health.state.mn.us/about/org/equitydivision/about.html",
+  "source": "https://www.health.state.mn.us/about/org/equitydivision/about.html",
+  "checked": "2026-12-21"
  }
 ]

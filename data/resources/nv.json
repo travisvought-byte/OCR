@@ -1436,5 +1436,130 @@
    "city": "Las Vegas",
    "state": "NV"
   }
+ },
+ {
+  "id": "nv-legal-aid-center-of-southern-nevada",
+  "name": "Legal Aid Center of Southern Nevada",
+  "place": "Las Vegas, Nevada",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free legal representation for income-qualifying people in southern Nevada in domestic violence, family, immigration, consumer, landlord and tenant, Social Security, bankruptcy and foreclosure cases. It also represents children in Clark County foster care, and offers Ask-A-Lawyer and self-help.",
+  "who": "Income-qualifying people in Clark County and southern Nevada",
+  "start": "Call (702) 386-1070 (TDD (702) 386-1059), or check Do I Qualify? on the site.",
+  "phone": "702-386-1070",
+  "url": "https://www.lacsn.org/",
+  "source": "https://www.lacsn.org/what-we-do/direct-representation",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "725 E. Charleston Blvd.",
+   "city": "Las Vegas",
+   "state": "NV",
+   "zip": "89104"
+  }
+ },
+ {
+  "id": "nv-three-square",
+  "name": "Three Square Food Bank",
+  "place": "Las Vegas, Nevada",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for southern Nevada, serving residents of Clark, Lincoln, Nye and Esmeralda counties through food pantries and meal sites, with a SNAP program.",
+  "who": "Anyone in southern Nevada who needs food",
+  "start": "Use the Find Food page on the site, or call 702-644-3663.",
+  "phone": "702-644-3663",
+  "url": "https://threesquare.org/",
+  "source": "https://threesquare.org/",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "nv-food-bank-of-northern-nevada",
+  "name": "Food Bank of Northern Nevada",
+  "place": "Sparks, Nevada",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for northern Nevada and the eastern California Sierra, with free one-on-one help to apply for, renew or manage SNAP, in person, by phone or online, in several languages. The warehouse is not a food pickup site.",
+  "who": "Anyone in northern Nevada who needs food or SNAP help",
+  "start": "Use the Food Near You tool on the site, or call 775-331-3663 for nearby distribution sites and schedules.",
+  "phone": "775-331-3663",
+  "url": "https://www.fbnn.org/",
+  "source": "https://www.fbnn.org/gethelp",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "550 Italy Drive",
+   "city": "Sparks",
+   "state": "NV",
+   "zip": "89437"
+  }
+ },
+ {
+  "id": "nv-nevada-211",
+  "name": "Nevada 211",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "housing",
+   "health"
+  ],
+  "what": "A free, confidential service, run for the Nevada Department of Human Services, that connects people to health and human services across Nevada. Open Monday to Friday, 9 a.m. to 9 p.m. Pacific, except holidays.",
+  "who": "Anyone in Nevada who needs help and does not know where to start",
+  "start": "Dial 211 or 1-866-535-5654, text your ZIP code to 898211, chat on the website, or search at nevada211.org.",
+  "phone": "866-535-5654",
+  "url": "https://nevada211.org/",
+  "source": "https://nevada211.org/faq",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "nv-equal-rights-commission",
+  "name": "Nevada Equal Rights Commission",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state agency that investigates and resolves discrimination complaints in employment, housing and public accommodation, with offices in Las Vegas and Reno.",
+  "who": "Anyone in Nevada treated unfairly at work, in housing or by a business",
+  "start": "File online by picking a complaint type at mynerccomplaint.nv.gov, or call (702) 486-7161 (Las Vegas) or (775) 823-6690 (Reno). NV Relay 711.",
+  "phone": "702-486-7161",
+  "url": "https://mynerccomplaint.nv.gov/",
+  "source": "https://mynerccomplaint.nv.gov/landing",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "7220 Bermuda Road, Suite 100",
+   "city": "Las Vegas",
+   "state": "NV",
+   "zip": "89119"
+  }
+ },
+ {
+  "id": "nv-access-nevada-snap",
+  "name": "Access Nevada (SNAP, TANF, Medicaid)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "The Division of Social Services' online way to apply for SNAP food benefits; households applying for TANF or Medicaid can apply for SNAP at the same time. Paper applications can be mailed, faxed or dropped off at a local Social Services Office.",
+  "who": "Nevada families who need food, cash or health coverage help",
+  "start": "Apply online through Access Nevada, or print the Application for Assistance and take it to your local Social Services Office.",
+  "url": "https://www.dss.nv.gov/SNAP",
+  "source": "https://www.dss.nv.gov/SNAP",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "nv-office-of-minority-health-and-equity",
+  "name": "Nevada Office of Minority Health and Equity",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "The Department of Human Services office working to avoid or reverse health disparities among Nevada's most vulnerable populations: building health equity into state agencies, giving equity-focused technical help and producing minority-specific health data.",
+  "who": "Nevadans and community groups working on health gaps",
+  "start": "Call 702-486-2151 or see its reports on the page.",
+  "phone": "702-486-2151",
+  "url": "https://www.dhs.nv.gov/Programs/omhe",
+  "source": "https://www.dhs.nv.gov/Programs/omhe",
+  "checked": "2026-10-25"
  }
 ]

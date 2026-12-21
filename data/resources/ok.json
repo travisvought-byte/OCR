@@ -1233,5 +1233,123 @@
   "url": "https://okhistory.org/blackhistory",
   "source": "https://okhistory.org/blackhistory",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "ok-legal-aid-services-of-oklahoma",
+  "name": "Legal Aid Services of Oklahoma",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "legal",
+  "also": [
+   "housing"
+  ],
+  "what": "Free civil (non-criminal) legal help for low-income Oklahomans, with law offices across the state, including Oklahoma City, Tulsa, Lawton, Norman, Ardmore, McAlester and Enid. Each case is decided on income, household size and the legal issue.",
+  "who": "Low-income Oklahoma residents with a civil legal problem",
+  "start": "Apply online, then call the priority number to finish, or call 1-888-534-5243, Monday to Thursday 9 a.m. to 4 p.m.",
+  "phone": "888-534-5243",
+  "url": "https://legalaidok.org/",
+  "source": "https://legalaidok.org/apply/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "2915 North Classen Boulevard, Suite 200",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "zip": "73106"
+  }
+ },
+ {
+  "id": "ok-regional-food-bank-of-oklahoma",
+  "name": "Regional Food Bank of Oklahoma",
+  "place": "Oklahoma City, Oklahoma",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank for 53 counties in central and western Oklahoma, working through partner pantries, with a Food & Resource Center in Moore.",
+  "who": "Anyone in central and western Oklahoma who needs food",
+  "start": "Enter your address on the Get Help page to find a pantry, or call or text 405-972-1111.",
+  "phone": "405-972-1111",
+  "url": "https://www.regionalfoodbank.org/",
+  "source": "https://www.regionalfoodbank.org/contact/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "3355 S. Purdue Ave.",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "zip": "73179"
+  }
+ },
+ {
+  "id": "ok-food-bank-of-eastern-oklahoma",
+  "name": "Community Food Bank of Eastern Oklahoma",
+  "place": "Tulsa, Oklahoma",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank working with feeding programs across 24 counties in eastern Oklahoma, from Tulsa and McAlester, with help applying for SNAP.",
+  "who": "Anyone in eastern Oklahoma who needs food",
+  "start": "Enter your town or ZIP code in the Food Finder, or call 918-585-2800 (Tulsa) or 918-429-7755 (McAlester). Call before visiting.",
+  "phone": "918-585-2800",
+  "url": "https://okfoodbank.org/",
+  "source": "https://okfoodbank.org/find-food/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "1304 N. Kenosha Avenue",
+   "city": "Tulsa",
+   "state": "OK",
+   "zip": "74106"
+  }
+ },
+ {
+  "id": "ok-office-of-civil-rights-enforcement",
+  "name": "Office of Civil Rights Enforcement (Oklahoma Attorney General)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The Attorney General's office that takes complaints of employment, housing and public accommodation discrimination and racial profiling. Employment and public accommodation complaints are due within 180 days; housing within one year.",
+  "who": "Anyone in Oklahoma treated unfairly at work, in housing, by a business or by police",
+  "start": "Fill out the complaint form for your type of complaint and email it to ocre.complaints@oag.ok.gov, or call (405) 521-3921 (Oklahoma City) or (918) 581-2342 (Tulsa).",
+  "phone": "405-521-3921",
+  "url": "https://oklahoma.gov/oag/about/divisions/civil-rights-enforcement.html",
+  "source": "https://oklahoma.gov/oag/about/divisions/civil-rights-enforcement/complaints.html",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "313 NE 21st Street",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "zip": "73105"
+  }
+ },
+ {
+  "id": "ok-okdhs-snap",
+  "name": "Oklahoma Human Services SNAP (OKDHSLive)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [],
+  "what": "Oklahoma Human Services runs SNAP food benefits, with applications online at okdhslive.org any time, or on a paper Request for Benefits form at a local Human Services Center.",
+  "who": "Oklahoma families who need help buying food",
+  "start": "Apply online at okdhslive.org, or mail or drop off the Request for Benefits form. General line (405) 522-5050.",
+  "phone": "405-522-5050",
+  "url": "https://oklahoma.gov/okdhs/services/snap.html",
+  "source": "https://oklahoma.gov/okdhs/services/snap.html",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "ok-office-of-minority-health",
+  "name": "Office of Minority Health and Health Equity (Oklahoma State Department of Health)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "Set up by the State Board of Health to address health disparities across Oklahoma, working on social drivers of health, access to care, partnerships and a state health equity plan.",
+  "who": "Oklahomans and community groups working on health gaps",
+  "start": "Email MinorityHealth@health.ok.gov.",
+  "url": "https://oklahoma.gov/health/health-education/community-outreach/community-development-services/minority-health-and-health-equity/health-equity.html",
+  "source": "https://aem-prod.oklahoma.gov/health/health-education/community-outreach/minority-health.html",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "123 Robert S. Kerr Ave., Suite 1702",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "zip": "73102"
+  }
  }
 ]

@@ -1445,5 +1445,102 @@
   "url": "https://emke.uwm.edu/entry/bronzeville/",
   "source": "https://emke.uwm.edu/entry/bronzeville/",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "wi-feeding-america-eastern-wisconsin",
+  "name": "Feeding America Eastern Wisconsin",
+  "place": "Milwaukee, Wisconsin",
+  "need": "aid",
+  "also": [],
+  "what": "The food bank serving people facing hunger across 35 eastern Wisconsin counties from campuses in Milwaukee and Appleton, through partner pantries, meal programs and shelters, with FoodShare help.",
+  "who": "Anyone in eastern Wisconsin who needs food",
+  "start": "Use the Pantry Locator on the site to find a pantry, meal program or shelter near you, or call 414-931-7400.",
+  "phone": "414-931-7400",
+  "url": "https://feedingamericawi.org/",
+  "source": "https://feedingamericawi.org/",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "1700 W. Fond du Lac Avenue",
+   "city": "Milwaukee",
+   "state": "WI",
+   "zip": "53205"
+  }
+ },
+ {
+  "id": "wi-second-harvest-southern-wisconsin",
+  "name": "Second Harvest Foodbank of Southern Wisconsin",
+  "place": "Madison, Wisconsin",
+  "need": "aid",
+  "also": [],
+  "what": "The Madison food bank working with partners in 16 southwestern Wisconsin counties, with mobile pantries and FoodShare help.",
+  "who": "Anyone in southwestern Wisconsin who needs food",
+  "start": "Use Find Food Near You or the Mobile Pantry Schedule on the site, or call 608-216-7200.",
+  "phone": "608-216-7200",
+  "url": "https://www.secondharvestsw.org/",
+  "source": "https://www.secondharvestsw.org/our-partners/",
+  "checked": "2026-12-08",
+  "given_address": {
+   "street": "2802 Dairy Drive",
+   "city": "Madison",
+   "state": "WI",
+   "zip": "53718"
+  }
+ },
+ {
+  "id": "wi-equal-rights-division",
+  "name": "Equal Rights Division (Wisconsin Department of Workforce Development)",
+  "place": "Statewide",
+  "need": "legal",
+  "also": [
+   "work",
+   "housing"
+  ],
+  "what": "The state office that takes civil rights complaints, including employment discrimination by race, color, creed, ancestry, national origin, age, sex, disability, arrest or conviction record, marital status, sexual orientation and military service. Complaints must be filed within a set number of days of the violation. Offices in Madison and Milwaukee.",
+  "who": "Anyone in Wisconsin treated unfairly at work or in housing",
+  "start": "File online at the File a Complaint page, or call (608) 266-6860 (Madison) or (414) 227-4384 (Milwaukee).",
+  "phone": "608-266-6860",
+  "url": "https://dwd.wisconsin.gov/er/",
+  "source": "https://dwd.wisconsin.gov/er/contact",
+  "checked": "2026-11-18",
+  "given_address": {
+   "street": "819 N 6th St, Room 723",
+   "city": "Milwaukee",
+   "state": "WI",
+   "zip": "53203"
+  }
+ },
+ {
+  "id": "wi-access-benefits",
+  "name": "ACCESS Wisconsin (FoodShare, BadgerCare Plus, W-2)",
+  "place": "Statewide",
+  "need": "aid",
+  "also": [
+   "health"
+  ],
+  "what": "Wisconsin's online portal to apply for FoodShare food benefits, BadgerCare Plus and Medicaid, Wisconsin Works (W-2), Wisconsin Shares child care, Emergency Assistance and other programs.",
+  "who": "Wisconsin families who need food, cash, child care or health coverage help",
+  "start": "Create an account and apply online at access.wisconsin.gov, or contact your local agency to apply by mail, in person or by phone.",
+  "url": "https://access.wisconsin.gov/",
+  "source": "https://access.wi.gov/articles/en_US/Knowledge/Which-programs-can-you-apply-for-using-ACCESS",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "wi-minority-health-program",
+  "name": "Minority Health Program (Wisconsin Department of Health Services)",
+  "place": "Statewide",
+  "need": "health",
+  "also": [],
+  "what": "Statewide leadership on policy to improve the health of vulnerable populations in Wisconsin, working on health disparities through programs, partnerships and grants. Run under the DHS Office of Health Equity since 2021.",
+  "who": "Wisconsin residents and community groups working on health gaps",
+  "start": "Email DHSWIMinorityHealthProgram@dhs.wisconsin.gov, or see its grants and resources on the page.",
+  "url": "https://www.dhs.wisconsin.gov/minority-health/index.htm",
+  "source": "https://www.dhs.wisconsin.gov/minority-health/contacts.htm",
+  "checked": "2026-12-21",
+  "given_address": {
+   "street": "201 E. Washington Ave., Room G200",
+   "city": "Madison",
+   "state": "WI",
+   "zip": "53703"
+  }
  }
 ]
